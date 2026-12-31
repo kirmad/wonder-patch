@@ -1,0 +1,65 @@
+{
+  "shield-volcanoes": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "stratovolcanoes": {
+    "checked": true,
+    "fixes": [
+      "Trace a lower layer where the stack looks undisturbed. -> Trace a lower layer in a stack that stayed upright. Replaced difficult wording and made the layer-order condition explicit, including in the second quiz question. Source: https://www.nps.gov/articles/geologic-principles-superposition-and-original-horizontality.htm",
+      "A time when material comes out of a volcano. -> When a volcano releases lava, ash, or gases. Made the eruption definition more concrete. Sources: https://en.wikipedia.org/wiki/Stratovolcano ; https://pubs.usgs.gov/gip/volc/types.html"
+    ],
+    "unsure": []
+  },
+  "volcanic-ash": {
+    "checked": true,
+    "fixes": [
+      "Volcanic ash is a shower of tiny rocky bits. -> Volcanic ash is made of tiny, hard grains. Defined the material rather than describing only falling ash. Sources: https://en.wikipedia.org/wiki/Volcanic_ash ; https://pubs.usgs.gov/fs/fs027-00/",
+      "Volcanic ash contains tiny fragments of rock and glass. -> Volcanic ash contains rock fragments, glass, and mineral grains. Included the mineral component. Sources: https://en.wikipedia.org/wiki/Volcanic_ash ; https://pubs.usgs.gov/fs/fs027-00/",
+      "Volcanic ash can scratch glass and other surfaces. -> Hard ash grains can scrape and wear away surfaces. Used a general description of abrasion directly supported by the fetched source. Source: https://pubs.usgs.gov/fs/fs027-00/",
+      "Picture-only safety advice -> Retained picture-only exploration and added: Ask a trusted grown-up if ash falls nearby. Source for the ash-exposure concern: https://pubs.usgs.gov/fs/fs027-00/"
+    ],
+    "unsure": []
+  },
+  "atmosphere-layers": {
+    "checked": true,
+    "fixes": [
+      "They look at how temperature changes with height. -> Temperature changes help scientists tell several layers apart. Avoided implying that temperature alone defines every layer; the exosphere also depends on the scarcity of particle collisions. Source: https://en.wikipedia.org/wiki/Atmosphere_of_Earth"
+    ],
+    "unsure": []
+  },
+  "troposphere": {
+    "checked": true,
+    "fixes": [
+      "Cloud explanation mentioned only tiny water drops -> Added: Clouds can also contain tiny pieces of ice. Included frozen cloud particles and added the supporting NOAA source. Source: https://www.nesdis.noaa.gov/our-environment/clouds"
+    ],
+    "unsure": []
+  },
+  "stratosphere": {
+    "checked": true,
+    "fixes": [
+      "In the stratosphere, the line generally bends toward warmer air. -> In this layer, the line generally points toward higher temperatures. Described the temperature axis rather than suggesting that a chart line moves toward a body of air. Sources: https://en.wikipedia.org/wiki/Stratosphere ; https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/",
+      "What gas catches energy from the Sun? -> Which gas helps warm the stratosphere by taking in sunlight? Restricted the quiz to its intended atmospheric process because ozone is not the only gas that absorbs solar energy; aligned the explanation. Sources: https://en.wikipedia.org/wiki/Atmosphere_of_Earth ; https://en.wikipedia.org/wiki/Stratosphere"
+    ],
+    "unsure": []
+  },
+  "ozone-layer": {
+    "checked": true,
+    "fixes": [
+      "UV filtering explanation without practical sun guidance -> Added: Ask a trusted grown-up about sun protection. Ozone does not remove all harmful ultraviolet light. Sources: https://en.wikipedia.org/wiki/Ozone_layer ; https://www.epa.gov/ozone-layer-protection/basic-ozone-layer-science",
+      "Ground-level ozone health warning without adult guidance -> Added: Ask a trusted grown-up about air quality before outdoor play. Source: https://www.epa.gov/ground-level-ozone-pollution/ground-level-ozone-basics"
+    ],
+    "unsure": []
+  },
+  "climate-over-time": {
+    "checked": true,
+    "fixes": [
+      "Compare monthly charts for Miami and Seattle. -> Compare monthly airport records for Miami and Seattle. Identified the actual station-based evidence rather than implying that citywide charts are supplied. Sources: https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00024233.csv ; https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00012839.csv",
+      "Miami stays warmer than Seattle in these records. -> Miami has higher average temperatures in every month. Verified all twelve monthly temperature normals; this describes averages, not every day. NOAA MLY-TAVG-NORMAL values include January 68.6 F versus 42.8 F and July 84.1 F versus 67.1 F. Sources: https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00012839.csv ; https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00024233.csv",
+      "Scientists count melted snow along with rain in these records. -> Precipitation records include rain and the water from melted snow. Clarified liquid-equivalent precipitation and added a supporting NOAA source. The January/July precipitation comparisons and Seattle quiz answer remain correct: Seattle 5.78/0.60 inches; Miami 1.83/7.36 inches. Sources: https://www.weather.gov/gyx/cocorahs_precip_tutorial.html ; https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00024233.csv ; https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00012839.csv",
+      "One number that sums up a group of measurements. -> Add the measurements, then divide by how many. Distinguished an arithmetic average from a total. Source: https://en.wikipedia.org/wiki/Climate (Definition: climate normals use an arithmetic average)"
+    ],
+    "unsure": []
+  }
+}

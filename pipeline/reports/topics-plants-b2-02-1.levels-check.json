@@ -1,0 +1,121 @@
+{
+  "digest": "452830231f966df7cc2e6f4bdd8229989dee1a73411342585f23b93fe2d6b878",
+  "entries": {
+    "carnivorous-plants": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "University of Connecticut Botanical Conservatory: Carnivorous Plants",
+          "url": "https://botanical.eeb.uconn.edu/carnivorous-plants/"
+        },
+        {
+          "title": "NC Extension Gardener Plant Toolbox: Dionaea muscipula",
+          "url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/"
+        },
+        {
+          "title": "Bohm et al. (2016): The Venus Flytrap Dionaea muscipula Counts Prey-Induced Action Potentials to Induce Sodium Uptake",
+          "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4751343/unicode"
+        }
+      ],
+      "fixes": [
+        "Scoped the Level 2 digestive-fluid example to flytraps rather than implying identical digestion across all carnivorous plants; UConn describes several distinct trap groups.",
+        "Specified the Bohm study's contrast between two signals closing a trap and five clearly increasing activity of the digestive enzyme genes tested; revised the reasoning question to measure gene activity rather than imply an absolute absence of enzymes.",
+        "Replaced the inaccessible PMC landing-page citation with the independently read NCBI BioC full text and its actual article title; improved quiz distractors without changing answer positions."
+      ],
+      "uncertain": [
+        "The seasonal contribution of prey to nitrogen in wild flytraps remains an open question here: the cited laboratory study does not establish those field proportions."
+      ],
+      "level1Differences": []
+    },
+    "common-sunflower": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NC Extension Gardener Plant Toolbox: Helianthus annuus",
+          "url": "https://plants.ces.ncsu.edu/plants/helianthus-annuus/"
+        },
+        {
+          "title": "UC Davis: Sunflowers Move by the Clock",
+          "url": "https://www.ucdavis.edu/news/sunflowers-move-clock"
+        },
+        {
+          "title": "OpenStax Biology 2e: Pollination and Fertilization",
+          "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+        }
+      ],
+      "fixes": [
+        "Restricted the fivefold pollinator comparison to morning visits in the reported field experiment, matching UC Davis rather than implying a whole-day or universal effect.",
+        "Replaced a nearly tautological pollen-carrying question with reasoning about pollen-tube failure and fertilization, supported by OpenStax; made other distractors more relevant.",
+        "Removed references not independently read and retained institutional sources supporting annual growth, native range, flower-head structure, unequal stem growth, clock behavior, warming and pollination."
+      ],
+      "uncertain": [
+        "The UC Davis account supports a temperature effect in its experiment, not a universal fivefold benefit or a settled seed-production effect across climates; the latter remains an open question."
+      ],
+      "level1Differences": []
+    },
+    "common-dandelion": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "UC Statewide IPM Program: Dandelion",
+          "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7469.html"
+        },
+        {
+          "title": "NC Extension Gardener Plant Toolbox: Taraxacum officinale",
+          "url": "https://plants.ces.ncsu.edu/plants/taraxacum-officinale/"
+        },
+        {
+          "title": "Seale et al.: Environmental Morphing Enables Informed Dispersal of the Dandelion Diaspore",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9797189/"
+        },
+        {
+          "title": "Wikipedia: Taraxacum officinale",
+          "url": "https://en.wikipedia.org/wiki/Taraxacum_officinale"
+        }
+      ],
+      "fixes": [
+        "Replaced the unverified 60-centimeter root-depth attribution with UC IPM's documented regrowth from root pieces about one inch, or 2.5 centimeters, long.",
+        "Clarified that pappus spacing permits the vortex ring, rather than describing it simply as air flowing through hairs; Seale reports the importance of porosity and restricted airflow.",
+        "Replaced the artificial-disk quiz item, which required information absent from the sections, with reasoning about field evidence needed to test the dispersal model.",
+        "Aligned both evidence sentences with the independently read Seale study's airflow visualization, drop tests and wind-tunnel detachment tests; replaced unread references and improved distractors.",
+        "Verified cypsela terminology against the independently read species account and retained the distinction between the transported fruit and its enclosed seed, consistent with Level 1."
+      ],
+      "uncertain": [
+        "Seale's two- to threefold increase in falling speed follows one hour of laboratory wetting; longer dispersal from selective release is a model result, not a demonstrated outcome for every wet fruit in a lawn."
+      ],
+      "level1Differences": []
+    },
+    "garden-pea": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "University of Minnesota Extension: Growing Peas in Home Gardens",
+          "url": "https://extension.umn.edu/vegetables/growing-peas"
+        },
+        {
+          "title": "NC Extension Gardener Plant Toolbox: Pisum sativum",
+          "url": "https://plants.ces.ncsu.edu/plants/pisum-sativum/"
+        },
+        {
+          "title": "Guerra et al.: Kinematic Evidence of Root-to-Shoot Signaling for the Coding of Support Thickness in Pea Plants",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8945197/"
+        },
+        {
+          "title": "OpenStax Biology 2e: Pollination and Fertilization",
+          "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+        }
+      ],
+      "fixes": [
+        "Added an explicit limit to the Guerra study: measured tendril movements suggest root-to-shoot communication but do not identify a chemical or electrical signal.",
+        "Explained fertilization in plain language before describing seed and pod development, following OpenStax and preserving the seed-versus-fruit distinction.",
+        "Replaced implausible quiz distractors and cited the independently read full-text pea study.",
+        "Verified Minnesota Extension's five-foot height as about 1.5 meters, 55-65 degrees Fahrenheit as about 13-18 degrees Celsius, and 85 degrees Fahrenheit as about 29 degrees Celsius; retained their garden-guide scope."
+      ],
+      "uncertain": [
+        "The signaling mechanism between roots and tendrils remains unresolved in the cited movement study, which calls for physiological investigation; the open question retains that uncertainty.",
+        "The temperature ranges are rounded growing-guide values, not precise physiological cutoffs applying identically to every cultivar."
+      ],
+      "level1Differences": []
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "digest": "2a46e5dbef153e283382ef96ca7460ca4cdf1d4d9095b2dcde5e3a7bb9ed192b",
+  "entries": {
+    "red-eyed-tree-frog": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Agalychnis callidryas",
+          "url": "https://animaldiversity.org/accounts/Agalychnis_callidryas/"
+        },
+        {
+          "title": "GBIF: Agalychnis callidryas taxonomy",
+          "url": "https://api.gbif.org/v1/species/match?name=Agalychnis%20callidryas"
+        },
+        {
+          "title": "Europe PMC: Frog embryos use multiple levels of temporal pattern in risk assessment",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1007/s10071-022-01634-4&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Restored southern Mexico to both levels' range descriptions, consistent with ADW and Level 1.",
+        "Replaced the unverified 1,325-meter museum attribution with ADW's explicitly attributed sea-level-to-1,250-meter account.",
+        "Added the 2022 experiment's evidence for information retention across at least 45 seconds without vibrations; distinguished the open question about multi-day experience.",
+        "Replaced the inaccessible publisher citation with its independently read Europe PMC abstract and used GBIF to confirm Agalychnis callidryas, Amphibia, Anura, and Phyllomedusidae.",
+        "Aligned howWeKnow with the sources actually used and replaced weak quiz distractors."
+      ],
+      "uncertain": [
+        "Adult color-based startling is treated as a possibility, not a result demonstrated by the embryo playback experiment.",
+        "The cited playback experiment does not establish how harmless shaking over several days changes later predator responses."
+      ],
+      "level1Differences": []
+    },
+    "poison-dart-frog": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Amphibian Species of the World: Dendrobatidae",
+          "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Dendrobatoidea/Dendrobatidae"
+        },
+        {
+          "title": "Smithsonian's National Zoo: Poison frogs",
+          "url": "https://nationalzoo.si.edu/animals/poison-frogs"
+        },
+        {
+          "title": "Animal Diversity Web: Older blue poison frog account",
+          "url": "https://animaldiversity.org/accounts/Dendrobates_tinctorius/"
+        },
+        {
+          "title": "Europe PMC: An uptake system for dietary alkaloids in poison frogs",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:7940573&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Preserved the family-wide scope and scientific name multiple; ASW and Smithsonian independently confirm Amphibia, Anura, and Dendrobatidae.",
+        "Defined alkaloids as nitrogen-containing chemicals before explaining their dietary origin.",
+        "Identified the older ADW account as a blue-form example from southern Suriname rather than using it to represent the entire dyeing frog's range.",
+        "Cited the independently read 1994 abstract for selective uptake, absence of the studied alkaloids in captive-raised frogs, and prolonged retention in wild-caught frogs.",
+        "Reworked weak quiz alternatives while retaining varied answer positions and family-level qualifications."
+      ],
+      "uncertain": [
+        "The 1994 feeding results concern selected frogs and compounds, not every species or every skin defense in the modern family.",
+        "The ADW page still uses Dendrobates azureus in its text; it is used only for the described blue-form example and small-prey diet, not current taxonomy."
+      ],
+      "level1Differences": [
+        "The text covers poison dart frogs broadly, but the wiki field names only Dyeing poison dart frog. Use a family-level reference or explicitly label that species as one example; ASW and Smithsonian treat the group as Dendrobatidae with multiple species."
+      ]
+    },
+    "axolotl": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "San Diego Zoo Wildlife Alliance: Axolotl fact sheet",
+          "url": "https://ielc.libguides.com/sdzg/factsheets/axolotl"
+        },
+        {
+          "title": "Animal Diversity Web: Ambystoma mexicanum",
+          "url": "https://animaldiversity.org/accounts/Ambystoma_mexicanum/"
+        },
+        {
+          "title": "GBIF: Ambystoma mexicanum taxonomy",
+          "url": "https://api.gbif.org/v1/species/match?name=Ambystoma%20mexicanum"
+        },
+        {
+          "title": "Europe PMC: Cells keep a memory of their tissue origin during axolotl limb regeneration",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/nature08152&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Qualified hatching time as about two weeks at 20 degrees Celsius in human care and added the zoo's cooler-water interval of up to about four weeks.",
+        "Replaced the narrowly specified skeleton-to-cartilage claim with the 2009 abstract's directly supported finding that rebuilding cells have restricted tissue potential; aligned the reasoning question with that evidence.",
+        "Replaced the unreadable journal-page citation with the independently read research abstract and improved quiz distractors.",
+        "Independently confirmed Ambystoma mexicanum, Amphibia, Caudata, and Ambystomatidae using GBIF and the zoo fact sheet."
+      ],
+      "uncertain": [],
+      "level1Differences": [
+        "The unqualified statement that eggs hatch after about two weeks needs environmental context. The zoo fact sheet gives about two weeks at 20 degrees Celsius in human care but up to four weeks in cooler conditions."
+      ]
+    },
+    "american-bullfrog": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "U.S. Geological Survey: American bullfrog species profile",
+          "url": "https://nas.er.usgs.gov/queries/factsheet.aspx?SpeciesID=71"
+        },
+        {
+          "title": "Amphibian Species of the World: Lithobates catesbeianus",
+          "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Ranidae/Lithobates/Lithobates-catesbeianus"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible quiz distractors with alternatives about swimming, prey switching, local frog impacts, and the limits of call records.",
+        "Independently confirmed Lithobates catesbeianus, Amphibia, Anura, and Ranidae in ASW.",
+        "Checked the USGS-supported body-length scope, 6,000-20,000 eggs, few-day hatching, four-month-to-two-year development interval, and introduced-range predation; retained the existing qualified claims."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "goliath-frog": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Amphibian Species of the World: Conraua goliath",
+          "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Conrauidae/Conraua/Conraua-goliath"
+        },
+        {
+          "title": "Animal Diversity Web: Conraua goliath",
+          "url": "https://animaldiversity.org/accounts/Conraua_goliath/"
+        },
+        {
+          "title": "EurekAlert: World's largest frogs build their own ponds for their young",
+          "url": "https://www.eurekalert.org/news-releases/486662"
+        },
+        {
+          "title": "Genetics and Biodiversity Journal: The Feeding Regime of Goliath Frog",
+          "url": "https://journals.univ-tlemcen.dz/GABJ/index.php/GABJ/en/article/view/177"
+        }
+      ],
+      "fixes": [
+        "Added the 2021 stomach-content study of 65 frogs from three Cameroonian localities, including animal remains and plant material.",
+        "Explained that swallowed plant pieces alone cannot establish deliberate plant feeding; did not incorrectly flag Level 1's omnivore label as an error.",
+        "Expanded howWeKnow to include the diet evidence and replaced weak quiz choices with evidence-based alternatives.",
+        "Changed a timeless claim about unknown parental roles to the narrower finding that the 2019 study did not establish them.",
+        "Confirmed Conraua goliath, Amphibia, Anura, and Conrauidae in ASW; checked large-adult measurements and the 22 potential nests, 14 occupied sites, displaced stones, and single filmed guard against the 2019 research release."
+      ],
+      "uncertain": [
+        "The 2019 team inferred construction from nest changes and displaced material rather than directly filming digging or stone movement; it could not establish the sexes or whether a builder also guarded.",
+        "The 2021 abstract records rare reptile remains but does not establish the specific younger-frog/reptile association stated in Level 1; the higher levels avoid that age-specific claim.",
+        "ASW treats Gabon as only possibly occupied; the higher levels name confirmed Cameroon and Equatorial Guinea records instead."
+      ],
+      "level1Differences": [
+        "Qualify 'Parents make a pool' and the general nighttime guarding statement. The 2019 study included existing rock hollows, inferred clearing or construction, and directly recorded a guard at one nest; it did not establish that both parents or every nest followed the same pattern."
+      ]
+    },
+    "northern-glass-frog": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Amphibian Species of the World: Hyalinobatrachium fleischmanni",
+          "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Centrolenidae/Hyalinobatrachinae/Hyalinobatrachium/Hyalinobatrachium-fleischmanni"
+        },
+        {
+          "title": "Duke Engineering: Glassfrogs Hide Red Blood Cells in Their Liver to Become Transparent",
+          "url": "https://pratt.duke.edu/news/glassfrogs-hide-red-blood-cells-their-liver-become-transparent/"
+        },
+        {
+          "title": "Europe PMC: Glassfrogs conceal blood in their liver to maintain transparency",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36548427&format=json&resultType=core"
+        },
+        {
+          "title": "Animal Diversity Web: Northern glassfrog (older species account)",
+          "url": "https://animaldiversity.org/accounts/Hyalinobatrachium_fleischmanni/"
+        }
+      ],
+      "fixes": [
+        "Replaced confident prey claims with likely small-arthropod feeding and explicitly noted the older account's lack of detailed feeding studies.",
+        "Replaced the broad-scope Wikipedia citation with an explicitly labeled older ADW account, using ASW rather than the older account for current taxonomy and range.",
+        "Made howWeKnow explain the DNA, call, and body-feature comparisons behind the revised species boundaries.",
+        "Replaced weak quiz alternatives and qualified the expected-diet answer.",
+        "Independently confirmed Hyalinobatrachium fleischmanni, Amphibia, Anura, and Centrolenidae in ASW; checked the 2022 study's approximately 89 percent red-cell storage and light-to-sound imaging mechanism."
+      ],
+      "uncertain": [
+        "Older accounts use a broader species concept, so exact prey lists, clutch counts, and development durations cannot automatically be assigned to the currently delimited species.",
+        "The 2022 sources identify safe red-cell packing without clotting as unresolved; the Level 3 open question preserves that uncertainty."
+      ],
+      "level1Differences": [
+        "Replace the southern-Mexico-to-Ecuador range and South America location tag for this scientific species. ASW restricts the current range to parts of Central America and explains the 2020 separation of Hyalinobatrachium viridissimum and reassignment of South American records to Hyalinobatrachium tatayoi.",
+        "Qualify the exact crickets, moths, flies, and spiders menu: the older ADW account explicitly reports a lack of feeding studies, so likely small arthropods is better supported than a verified species-specific menu.",
+        "Recheck the 18-30 eggs and one-to-two-year development claims against current-species evidence. These figures occur in the older broad-scope ADW account; its one-to-two-year interval describes tadpole metamorphosis, not confirmed time to reproductive adulthood."
+      ]
+    }
+  }
+}

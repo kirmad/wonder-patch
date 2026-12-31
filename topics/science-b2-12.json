@@ -1,0 +1,466 @@
+[
+  {
+    "id": "wavelength",
+    "name": "Measuring the Space Between Wave Peaks",
+    "subject": "science",
+    "group": "science-physics",
+    "emoji": "📏",
+    "wiki": "Wavelength",
+    "summary": "Measure from one wave peak to the next.",
+    "sections": {
+      "s1": [
+        "Picture a wave with a row of rounded hills.",
+        "The top of each hill is a crest.",
+        "The low dip between crests is a trough."
+      ],
+      "s2": [
+        "One wavelength reaches from a crest to the next crest.",
+        "Measure straight across, not along the wavy line.",
+        "Wave height measures up from a trough to a crest."
+      ],
+      "s3": [
+        "Look for rows of ripples on a pond.",
+        "From above, their crests can look like rings.",
+        "Measure outward between neighboring rings to find one wavelength."
+      ],
+      "s4": [
+        "Draw a row of bumps with equal spaces between them.",
+        "Mark the tops of two bumps next to each other.",
+        "Use a ruler to measure straight across between your marks."
+      ],
+      "s5": [
+        "Draw taller bumps without changing the spaces between them.",
+        "The wave height grows, but the wavelength stays the same.",
+        "Two waves can have matching wavelengths and different heights."
+      ]
+    },
+    "facts": [
+      {"label": "Another way to measure", "value": "The space between neighboring troughs also gives one wavelength."},
+      {"label": "More than water", "value": "Sound and light waves have wavelengths, too."}
+    ],
+    "words": {
+      "crest": "The highest part of a wave",
+      "trough": "The lowest part of a wave",
+      "wavelength": "The space between neighboring crests or neighboring troughs"
+    },
+    "quiz": [
+      {"q": "Which two points mark one wavelength?", "choices": ["Two neighboring crests", "A crest and the next trough", "Two crests with another between them"], "answer": 0, "why": "A wavelength goes from one crest to its neighbor."},
+      {"q": "Which measurement goes upward from trough to crest?", "choices": ["Wavelength", "Wave speed", "Wave height"], "answer": 2, "why": "Wave height tells how far up the crest is."},
+      {"q": "What stays the same when only the bumps grow taller?", "choices": ["Wave height", "Wavelength", "Crest height"], "answer": 1, "why": "The spaces between the crests do not change."}
+    ],
+    "tryIt": "Draw three wave crests and measure between two neighbors.",
+    "related": ["wave-interference", "wave-diffraction", "electromagnetic-spectrum"],
+    "sources": [
+      {"title": "Wikipedia: Wavelength", "url": "https://en.wikipedia.org/wiki/Wavelength"},
+      {"title": "NASA: Anatomy of an Electromagnetic Wave", "url": "https://science.nasa.gov/ems/02_anatomy/"},
+      {"title": "NOAA: Anatomy of a Wave", "url": "https://oceanservice.noaa.gov/education/tutorial_currents/media/supp_cur03a.html"}
+    ]
+  },
+  {
+    "id": "wave-interference",
+    "name": "When Waves Meet",
+    "subject": "science",
+    "group": "science-physics",
+    "emoji": "🌊",
+    "wiki": "Wave interference",
+    "summary": "Water ripples can make taller bumps where they meet.",
+    "sections": {
+      "s1": [
+        "Picture two drops falling into a still puddle.",
+        "Each drop sends rings across the water.",
+        "Soon the rings from both drops overlap."
+      ],
+      "s2": [
+        "A crest is a high part of a wave.",
+        "Two crests make a higher bump where they meet.",
+        "A trough is a low part of a wave.",
+        "A crest and an equally deep trough can cancel."
+      ],
+      "s3": [
+        "We call these changes where waves overlap interference.",
+        "You might spot crossing ripples from two raindrops.",
+        "Sound waves can overlap and change what you hear."
+      ],
+      "s4": [
+        "On two sheets, draw matching water ripples from above.",
+        "Use solid rings for crests and dotted rings for troughs.",
+        "Hold both sheets together against a bright window.",
+        "Slide one sheet sideways and find two solid rings crossing."
+      ],
+      "s5": [
+        "Now find a solid ring crossing a dotted ring.",
+        "At that moment, the water reaches its usual level there.",
+        "The waves do not vanish from the whole puddle."
+      ]
+    },
+    "facts": [
+      {"label": "Two high spots", "value": "Two crests can lift the water higher together."},
+      {"label": "Two low spots", "value": "Two troughs can make a deeper dip together."}
+    ],
+    "words": {
+      "crest": "The high part of a wave",
+      "trough": "The low part of a wave",
+      "interference": "What happens when waves overlap and combine"
+    },
+    "quiz": [
+      {"q": "What happens where two crests meet?", "choices": ["The water gets flatter", "The water makes a higher bump", "The water makes a deeper dip"], "answer": 1, "why": "Both crests lift the water at the same spot."},
+      {"q": "What can cancel a crest at one spot?", "choices": ["An equally deep trough", "Another crest", "A shallower trough"], "answer": 0, "why": "Equal changes up and down can balance each other."},
+      {"q": "Can ripples still move elsewhere in the puddle?", "choices": ["Only after the puddle dries", "No, they all stop moving", "Yes, away from that meeting spot"], "answer": 2, "why": "Cancellation at one spot does not erase the other ripples."}
+    ],
+    "tryIt": "Slide one ripple drawing over another and find crossings.",
+    "related": ["wavelength", "wave-diffraction", "doppler-effect"],
+    "sources": [
+      {"title": "Wikipedia: Wave interference", "url": "https://en.wikipedia.org/wiki/Wave_interference"},
+      {"title": "OpenStax: Wave Interaction: Superposition and Interference", "url": "https://openstax.org/books/physics/pages/13-3-wave-interaction-superposition-and-interference"}
+    ]
+  },
+  {
+    "id": "wave-diffraction",
+    "name": "Waves Spreading Around Edges",
+    "subject": "science",
+    "group": "science-physics",
+    "emoji": "〰️",
+    "wiki": "Diffraction",
+    "summary": "Waves can fan out after passing through a gap.",
+    "sections": {
+      "s1": [
+        "Picture a shallow tray of water from above.",
+        "Scientists call this kind of tray a ripple tank.",
+        "Inside, two barriers leave a small gap between them."
+      ],
+      "s2": [
+        "Picture straight ripples moving toward the two barriers.",
+        "Some ripples pass through the gap and spread out.",
+        "This spreading past edges is called diffraction."
+      ],
+      "s3": [
+        "Sound waves can spread around edges, too.",
+        "Someone talks next door, beyond your open doorway.",
+        "Their voice can reach you around the doorway's edge."
+      ],
+      "s4": [
+        "Draw two barriers in a tray, leaving a gap.",
+        "Draw straight ripple lines on one side of the gap.",
+        "Draw curved lines fanning out on the other side.",
+        "Trace a path through the gap and off to one side."
+      ],
+      "s5": [
+        "The ripples can spread in water of the same depth.",
+        "Waves can also bend as they enter a different material.",
+        "That kind of bending has another name, refraction."
+      ]
+    },
+    "facts": [
+      {"label": "Gap size", "value": "Ripples spread widely when the gap is about one wavelength."},
+      {"label": "Other waves", "value": "Light waves can spread around edges, too."}
+    ],
+    "words": {
+      "ripple tank": "A shallow tray for watching water waves",
+      "diffraction": "Wave spreading past an edge or through a gap",
+      "refraction": "Wave bending when its speed changes in another material"
+    },
+    "quiz": [
+      {"q": "What can ripples do after passing through a gap?", "choices": ["Always stop there", "Turn into sound", "Spread to the sides"], "answer": 2, "why": "Diffraction lets ripples fan out past the gap."},
+      {"q": "Which other waves can spread around a doorway?", "choices": ["Sound waves", "Pond ripples", "Ocean waves"], "answer": 0, "why": "Sound can reach your ears around the doorway's edge."},
+      {"q": "What do we call bending when waves enter a different material?", "choices": ["Reflection", "Refraction", "Diffraction"], "answer": 1, "why": "Refraction can happen when waves enter a different material."}
+    ],
+    "tryIt": "Sketch ripples fanning out after they pass a gap.",
+    "related": ["wavelength", "wave-interference", "doppler-effect"],
+    "sources": [
+      {"title": "Wikipedia: Diffraction", "url": "https://en.wikipedia.org/wiki/Diffraction"},
+      {"title": "OpenStax: Wave Interaction: Superposition and Interference", "url": "https://openstax.org/books/physics/pages/13-3-wave-interaction-superposition-and-interference"},
+      {"title": "NASA: Wave Behaviors", "url": "https://science.nasa.gov/ems/03_behaviors/"}
+    ]
+  },
+  {
+    "id": "doppler-effect",
+    "name": "Why a Passing Siren Changes Pitch",
+    "subject": "science",
+    "group": "science-physics",
+    "emoji": "🚑",
+    "wiki": "Doppler effect",
+    "summary": "A passing siren can sound higher, then lower.",
+    "sections": {
+      "s1": [
+        "Imagine a passing ambulance while you stand still.",
+        "Its siren keeps making one steady note.",
+        "The note sounds higher as the ambulance comes toward you.",
+        "It sounds lower as the ambulance moves away."
+      ],
+      "s2": [
+        "In front of the moving siren, wave crests bunch together.",
+        "Behind the moving siren, the crests are farther apart.",
+        "The crests all move through still air equally fast.",
+        "More crests pass you each second when they're closer together."
+      ],
+      "s3": [
+        "We call this change from motion the Doppler effect.",
+        "You can hear it when a honking train passes.",
+        "The horn itself can keep making the same note."
+      ],
+      "s4": [
+        "Draw an ambulance with an arrow pointing ahead.",
+        "Draw close lines ahead and widely spaced lines behind.",
+        "Point to the side where the note sounds lower."
+      ],
+      "s5": [
+        "Pitch tells how high or low a sound is.",
+        "More crests per second make the pitch sound higher.",
+        "Loudness tells how loud or quiet it is.",
+        "You can hum a high note very quietly."
+      ]
+    },
+    "facts": [
+      {"label": "Name", "value": "The name comes from a scientist called Christian Doppler."},
+      {"label": "More than sound", "value": "Motion can shift the waves of light, too."}
+    ],
+    "words": {
+      "pitch": "How high or low a sound seems",
+      "Doppler effect": "A change in how often waves reach you because of motion"
+    },
+    "quiz": [
+      {"q": "Where are the moving siren's wave crests closest together?", "choices": ["In front of it", "Behind it", "They are equally spaced everywhere"], "answer": 0, "why": "The wave crests bunch up ahead of the siren."},
+      {"q": "How does the note sound as the siren moves away?", "choices": ["Higher", "Lower", "Always the same"], "answer": 1, "why": "Behind the moving siren, the waves are farther apart."},
+      {"q": "Can a high note also be quiet?", "choices": ["No, high notes are always loud", "Only if it becomes a low note", "Yes, try humming one softly"], "answer": 2, "why": "Pitch and loudness describe different parts of a sound."}
+    ],
+    "tryIt": "Draw close wave lines ahead of a toy ambulance.",
+    "related": ["wavelength", "wave-diffraction", "electromagnetic-spectrum"],
+    "sources": [
+      {"title": "Wikipedia: Doppler effect", "url": "https://en.wikipedia.org/wiki/Doppler_effect"},
+      {"title": "OpenStax: Doppler Effect and Sonic Booms", "url": "https://openstax.org/books/physics/pages/14-3-doppler-effect-and-sonic-booms"}
+    ]
+  },
+  {
+    "id": "electromagnetic-spectrum",
+    "name": "Light Beyond What Eyes Can See",
+    "subject": "science",
+    "group": "science-physics",
+    "emoji": "🌈",
+    "wiki": "Electromagnetic spectrum",
+    "summary": "A rainbow shows only the visible part of sunlight.",
+    "sections": {
+      "s1": [
+        "Sunlight can make a rainbow in falling raindrops.",
+        "We call the colors we can see visible light.",
+        "Other kinds of light reach us without being seen."
+      ],
+      "s2": [
+        "A spectrum puts light waves in order by wavelength.",
+        "Just past red are longer waves called infrared.",
+        "Just past violet are shorter waves called ultraviolet."
+      ],
+      "s3": [
+        "A radio can pick up waves you cannot see.",
+        "Those radio waves have longer wavelengths than visible light.",
+        "Some cameras can pick up invisible infrared light."
+      ],
+      "s4": [
+        "Draw a strip of rainbow colors, red to violet.",
+        "Mark a space for infrared beside the red end.",
+        "Mark a space for ultraviolet beside the violet end."
+      ],
+      "s5": [
+        "Invisible waves are not all harmful.",
+        "Radio waves can bring music to a radio.",
+        "Too much ultraviolet from sunlight can give you sunburn.",
+        "Ask a trusted grown-up about staying safe in sunlight."
+      ]
+    },
+    "facts": [
+      {"label": "Visible part", "value": "Visible light makes up only a small part of the spectrum."},
+      {"label": "Far ends", "value": "Radio waves have longer wavelengths than gamma rays."}
+    ],
+    "words": {
+      "spectrum": "A range of waves arranged by their lengths",
+      "infrared": "Invisible light with wavelengths longer than visible red",
+      "ultraviolet": "Invisible light with wavelengths shorter than visible violet"
+    },
+    "quiz": [
+      {"q": "What kind of light can our eyes see?", "choices": ["Ultraviolet", "Visible light", "Infrared"], "answer": 1, "why": "Visible light is the part that our eyes see."},
+      {"q": "Which band goes just past red on your strip?", "choices": ["Ultraviolet", "Violet", "Infrared"], "answer": 2, "why": "Infrared has longer wavelengths than the red we see."},
+      {"q": "Which light in sunlight can give you sunburn?", "choices": ["Ultraviolet", "Infrared", "Visible violet"], "answer": 0, "why": "Too much ultraviolet light from sunlight can burn skin."}
+    ],
+    "tryIt": "Draw a rainbow strip with room past both ends.",
+    "related": ["wavelength", "thermal-radiation", "doppler-effect"],
+    "sources": [
+      {"title": "Wikipedia: Electromagnetic spectrum", "url": "https://en.wikipedia.org/wiki/Electromagnetic_spectrum"},
+      {"title": "NASA: Introduction to the Electromagnetic Spectrum", "url": "https://science.nasa.gov/ems/01_intro/"},
+      {"title": "NASA: Visible Light", "url": "https://science.nasa.gov/ems/09_visiblelight/"},
+      {"title": "NASA: Infrared Waves", "url": "https://science.nasa.gov/ems/07_infraredwaves/"},
+      {"title": "EPA: Sun Safety Tips", "url": "https://www.epa.gov/sunsafety/sun-safety-tips"}
+    ]
+  },
+  {
+    "id": "conduction-of-heat",
+    "name": "Heat Moving Through a Solid",
+    "subject": "science",
+    "group": "science-physics",
+    "emoji": "🥄",
+    "wiki": "Thermal conduction",
+    "summary": "Heat moves through a metal spoon faster than through wood.",
+    "sections": {
+      "s1": [
+        "Picture a metal spoon and a wooden spoon.",
+        "Their scoops rest in the same warm water.",
+        "The metal handle usually warms up sooner."
+      ],
+      "s2": [
+        "Heat moves from warmer parts to cooler parts.",
+        "It travels from the spoon's bowl toward its handle.",
+        "This way of moving heat is called conduction.",
+        "The spoon stays still as energy moves through it."
+      ],
+      "s3": [
+        "Metal usually passes heat along faster than wood does.",
+        "Some pans have wooden handles for that reason.",
+        "Wood slows heat down, but it can still get hot."
+      ],
+      "s4": [
+        "Draw two spoons resting on a table indoors.",
+        "Label one handle metal and the other one wood.",
+        "Imagine both handles start at the same cool temperature.",
+        "Point to the handle that takes heat from your hand faster."
+      ],
+      "s5": [
+        "The metal takes heat from your warm hand faster.",
+        "That makes the metal handle feel cooler than wood.",
+        "The two handles can still start at the same temperature."
+      ]
+    },
+    "facts": [
+      {"label": "Direction", "value": "Heat moves from a warmer spot to a cooler one."},
+      {"label": "Across a touch", "value": "Conduction can pass heat between things that touch."}
+    ],
+    "words": {
+      "conduction": "Heat passed between touching particles or touching objects",
+      "temperature": "A measure of how warm or cool something is"
+    },
+    "quiz": [
+      {"q": "Which spoon handle usually warms sooner in warm water?", "choices": ["The wooden handle", "Both warm equally fast", "The metal handle"], "answer": 2, "why": "Metal usually carries heat along faster than wood does."},
+      {"q": "Does the spoon have to move for conduction?", "choices": ["No, it can stay still", "Yes, it has to shake", "Yes, it has to turn"], "answer": 0, "why": "Energy moves through the spoon while it stays still."},
+      {"q": "Can both handles start at the same temperature?", "choices": ["No, metal must start colder", "Yes, even if metal feels cooler", "No, wood must start colder"], "answer": 1, "why": "The metal feels cooler because it takes heat faster."}
+    ],
+    "tryIt": "Compare how metal and wood spoons at room temperature feel.",
+    "related": ["convection", "thermal-radiation"],
+    "sources": [
+      {"title": "Wikipedia: Thermal conduction", "url": "https://en.wikipedia.org/wiki/Thermal_conduction"},
+      {"title": "OpenStax: Heat, Specific Heat, and Heat Transfer", "url": "https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer"}
+    ]
+  },
+  {
+    "id": "convection",
+    "name": "Heat Carried by Moving Fluids",
+    "subject": "science",
+    "group": "science-physics",
+    "emoji": "↻",
+    "wiki": "Convection",
+    "summary": "Moving water and air can carry heat along.",
+    "sections": {
+      "s1": [
+        "Picture a pot of water warming from below.",
+        "The water near the bottom warms first.",
+        "That warmer water can rise through the cooler water."
+      ],
+      "s2": [
+        "Water often spreads out a little as it warms.",
+        "Compare equal spoonfuls of warm and cool tap water.",
+        "The warmer spoonful usually weighs a little less.",
+        "Warmer water can rise while cooler water sinks."
+      ],
+      "s3": [
+        "Air and water can both flow and carry heat.",
+        "Air is a gas, but it is still a fluid.",
+        "We call this way of moving heat convection.",
+        "Above warm ground, warmer air can rise through cooler air."
+      ],
+      "s4": [
+        "Draw a pot with one warm spot at the bottom.",
+        "Draw an arrow up from that spot for warmer water.",
+        "Add arrows going across, then down where water cools.",
+        "Draw an arrow back to the warm spot."
+      ],
+      "s5": [
+        "Trace the whole loop with your finger.",
+        "It is the warmer water that rises in your drawing.",
+        "Moving water can carry heat sideways and downward, too."
+      ]
+    },
+    "facts": [
+      {"label": "Fluids", "value": "Liquids and gases are fluids because they can flow."},
+      {"label": "Moving air", "value": "Convection helps move warm air around inside a room."}
+    ],
+    "words": {
+      "convection": "Heat carried along by moving liquid or gas",
+      "fluid": "A liquid or gas that can flow"
+    },
+    "quiz": [
+      {"q": "What can rise in the pot of water?", "choices": ["The cooler water", "The warmer water", "The bottom of the pot"], "answer": 1, "why": "The warmer water can rise through the cooler water."},
+      {"q": "Which other fluid can carry heat as it moves?", "choices": ["A wooden spoon", "A solid rock", "Air"], "answer": 2, "why": "Air can flow and carry heat like water can."},
+      {"q": "Which ways can moving water carry heat?", "choices": ["Up, sideways, and down", "Only straight up", "Only straight down"], "answer": 0, "why": "Heat can travel wherever the moving water carries it."}
+    ],
+    "tryIt": "Draw and trace a loop of arrows inside a pictured pot.",
+    "related": ["conduction-of-heat", "thermal-radiation"],
+    "sources": [
+      {"title": "Wikipedia: Convection", "url": "https://en.wikipedia.org/wiki/Convection"},
+      {"title": "OpenStax: Heat, Specific Heat, and Heat Transfer", "url": "https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer"}
+    ]
+  },
+  {
+    "id": "thermal-radiation",
+    "name": "Heat That Can Cross Empty Space",
+    "subject": "science",
+    "group": "science-physics",
+    "emoji": "☀️",
+    "wiki": "Thermal radiation",
+    "summary": "Light from the Sun carries energy across empty space.",
+    "sections": {
+      "s1": [
+        "Sunlight can warm the ground on a bright day.",
+        "The Sun does not touch the ground.",
+        "Its light carries energy all the way to Earth."
+      ],
+      "s2": [
+        "The hot Sun sends out waves called thermal radiation.",
+        "These waves do not need air or water to travel.",
+        "Conduction needs material, while convection needs moving liquid or gas.",
+        "Radiation can carry energy even through empty space."
+      ],
+      "s3": [
+        "Sunlight brings both visible light and invisible waves.",
+        "The ground takes in some energy from those waves.",
+        "That energy can make the ground warmer."
+      ],
+      "s4": [
+        "Draw the Sun and Earth far apart on paper.",
+        "Draw an arrow from the Sun across the gap.",
+        "Trace how the light reaches the ground on Earth."
+      ],
+      "s5": [
+        "Your body sends out invisible waves called infrared.",
+        "A special camera can pick up these waves.",
+        "It can make a picture even in the dark."
+      ]
+    },
+    "facts": [
+      {"label": "Empty space", "value": "Radiation carries energy where there is no air."},
+      {"label": "Invisible glow", "value": "A warm object can send out infrared without glowing visibly."}
+    ],
+    "words": {
+      "thermal radiation": "Light waves sent out because something has a temperature",
+      "infrared": "Invisible light with wavelengths longer than visible red"
+    },
+    "quiz": [
+      {"q": "What carries energy across space from the Sun?", "choices": ["Light waves", "Moving air", "A solid path"], "answer": 0, "why": "Light carries energy without needing anything to travel through."},
+      {"q": "What can happen when the ground takes in sunlight?", "choices": ["It always gets colder", "It turns into light", "It can get warmer"], "answer": 2, "why": "Some of the light's energy goes into the ground."},
+      {"q": "What invisible waves does your body send out?", "choices": ["Visible light", "Infrared", "Water ripples"], "answer": 1, "why": "A special camera can detect infrared from your body."}
+    ],
+    "tryIt": "Trace sunlight from the Sun to Earth in a drawing.",
+    "related": ["electromagnetic-spectrum", "conduction-of-heat", "convection"],
+    "sources": [
+      {"title": "Wikipedia: Thermal radiation", "url": "https://en.wikipedia.org/wiki/Thermal_radiation"},
+      {"title": "NASA: Anatomy of an Electromagnetic Wave", "url": "https://science.nasa.gov/ems/02_anatomy/"},
+      {"title": "NASA: Infrared Waves", "url": "https://science.nasa.gov/ems/07_infraredwaves/"},
+      {"title": "OpenStax: Heat, Specific Heat, and Heat Transfer", "url": "https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer"}
+    ]
+  }
+]

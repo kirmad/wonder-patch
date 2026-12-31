@@ -1,0 +1,148 @@
+{
+  "digest": "25298173b3acd825ea522148d469efd4ee24f60c80f81369d09af6161bd089da",
+  "entries": {
+    "map-scale": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "U.S. Geological Survey: Map Scales",
+          "url": "https://pubs.usgs.gov/fs/2002/0015/"
+        },
+        {
+          "title": "Wikipedia: Linear scale (scale bars)",
+          "url": "https://en.wikipedia.org/wiki/Bar_scale"
+        },
+        {
+          "title": "Wikipedia: Map projection",
+          "url": "https://en.wikipedia.org/wiki/Map_projection"
+        }
+      ],
+      "fixes": [
+        "Replaced the general scale citation with independently read scale-bar and projection references, and aligned the Level 3 evidence statement with their explanations of variable scale. Checked the unit conversions, enlargement example, route comparisons, and answer keys against those principles."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "map-keys-and-symbols": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Map symbol",
+          "url": "https://en.wikipedia.org/wiki/Map_symbol"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "comparing-island-sizes": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: List of islands by area",
+          "url": "https://en.wikipedia.org/wiki/List_of_islands_by_area"
+        },
+        {
+          "title": "Wikipedia: Map projection",
+          "url": "https://en.wikipedia.org/wiki/Map_projection"
+        },
+        {
+          "title": "Wikipedia: Greenland",
+          "url": "https://en.wikipedia.org/wiki/Greenland"
+        },
+        {
+          "title": "Wikipedia: Borneo",
+          "url": "https://en.wikipedia.org/wiki/Borneo"
+        },
+        {
+          "title": "Wikipedia: Madagascar",
+          "url": "https://en.wikipedia.org/wiki/Madagascar"
+        },
+        {
+          "title": "NOAA: Sea Level Rise",
+          "url": "https://oceanservice.noaa.gov/hazards/sealevelrise/"
+        }
+      ],
+      "fixes": [
+        "Removed the implication that equal-area maps distort shapes only slightly; the projection reference describes potentially substantial shape distortion.",
+        "Added geographic references supporting the island locations and Borneo's three-country scope, and NOAA context for the unresolved shoreline question.",
+        "Added an explicit warning that published area estimates differ, plus an evidence statement tying the arithmetic to the named island table. Its Borneo and Madagascar values support the rounded 723,000 and 593,000 square-kilometer examples and all comparison answers."
+      ],
+      "uncertain": [
+        "The island table gives Borneo 723,154.07 square kilometers, while the separate Borneo article gives 748,168 in its introduction and 743,330 in its geography section. The reason for these differences was not established. Retained the explicitly table-specific, approximate calculation rather than presenting any figure as definitive; the relative ranking used in all three levels is unaffected."
+      ],
+      "level1Differences": []
+    },
+    "firefighters": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "O*NET OnLine: Firefighters",
+          "url": "https://www.onetonline.org/link/summary/33-2011.00"
+        },
+        {
+          "title": "U.S. Fire Administration: Home Fire Escape Plans",
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/home-fire-escape-plans/"
+        },
+        {
+          "title": "U.S. Fire Administration: Smoke Alarms",
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/"
+        }
+      ],
+      "fixes": [
+        "Replaced weak quiz distractors with alternatives about community-worker responsibilities and equipment tasks, preserving the verified answer positions. O*NET supports crash rescue, equipment inspections, protective gear, and drills; USFA supports linked and accessible alarms and the possible escape window of less than two minutes."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "librarians": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "O*NET OnLine: Librarians and Media Collections Specialists",
+          "url": "https://www.onetonline.org/link/summary/25-4022.00"
+        },
+        {
+          "title": "Library of Congress: Understanding MARC Bibliographic, Parts I-VI",
+          "url": "https://www.loc.gov/marc/umb/um01to06.html"
+        }
+      ],
+      "fixes": [
+        "Clarified that a checkout record identifies a borrowed copy, rather than implying every copy not on loan must be available; replaced unrelated distractors with other library-record tasks.",
+        "Added the Library of Congress cataloging reference and an evidence sentence supporting standardized subject headings and descriptive records, beyond O*NET's occupational task summary."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "nurses": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "O*NET OnLine: Registered Nurses",
+          "url": "https://www.onetonline.org/link/summary/29-1141.00"
+        },
+        {
+          "title": "AHRQ Patient Safety Network: Handoffs",
+          "url": "https://psnet.ahrq.gov/primer/handoffs"
+        },
+        {
+          "title": "Starmer et al.: Changes in medical errors after implementation of a handoff program (Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A25372088&resultType=core&format=json"
+        },
+        {
+          "title": "MedlinePlus Medical Encyclopedia: Vital signs",
+          "url": "https://medlineplus.gov/ency/article/002341.htm"
+        }
+      ],
+      "fixes": [
+        "Added the study's observed decrease from 24.5 to 18.8 medical errors per 100 patient admissions, making the denominator and meaning of the rounded 23 percent reduction explicit.",
+        "Improved distractors about symptom timing, measurement trends, study transferability, and testing handoff formats while preserving the reasoning questions and correct positions.",
+        "Added an independently read vital-sign reference supporting the plain-language definition and examples."
+      ],
+      "uncertain": [
+        "The nine-hospital before-and-after study evaluated a multi-part handoff program for doctors in training. It does not isolate a checklist's effect or establish the same percentage change for school nurses; those limits remain explicit in Level 3."
+      ],
+      "level1Differences": []
+    }
+  }
+}

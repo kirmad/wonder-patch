@@ -1,0 +1,94 @@
+{
+  "caudipteryx": {
+    "checked": true,
+    "fixes": [
+      "It was a little under one meter long -> Scientists estimate its length at just under one meter; distinguishes a size estimate from a measurement of a living animal. Wikipedia reports 72.5-89 cm, while NHM rounds to 1 m: https://en.wikipedia.org/wiki/Caudipteryx and https://www.nhm.ac.uk/discover/dino-directory/caudipteryx.html",
+      "As long as a big umbrella -> roughly the length of a folded umbrella; clarifies that the comparison concerns length, not an open umbrella's width."
+    ],
+    "unsure": [
+      "The usual foods and running speed remain inferences. Retained probably and may. Independently fetched Wikipedia API text confirms feather fans, front upper-jaw teeth, two-legged movement, belly stones, tail-feather bands, Liaoning provenance, name meaning, and an age near 124.6 million years; all three quiz answers and both glossary meanings agree: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Caudipteryx",
+      "Published age summaries differ slightly: NHM gives 125-122 million years. The rounded wording about 125 million years is appropriate."
+    ]
+  },
+  "citipati": {
+    "checked": true,
+    "fixes": [
+      "Big ones were nearly three meters long -> Scientists estimate its length at nearly three meters; reflects published length estimates of 2.5-2.9 m: https://en.wikipedia.org/wiki/Citipati",
+      "Sources included an inaccessible AMNH news page and a JavaScript-only full-record page -> retained the directly verified museum research record using its persistent handle. The museum API abstract independently confirms two nesting specimens with matching egg arrangements: https://digitallibrary.amnh.org/server/api/core/items/3f1ac844-9c94-4743-ba49-55d6b1833c0d"
+    ],
+    "unsure": [
+      "Long arm feathers and protection of eggs are inferred, not directly preserved feather evidence here. Retained likely and probably. Usual diet remains uncertain.",
+      "Independently fetched Wikipedia API text verifies the toothless beak, crest, circular egg arrangement, two brooding adults, Mongolia, Gobi Desert, and the approximate 75-71-million-year formation age. Checked all three quiz answers and both glossary meanings: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Citipati"
+    ]
+  },
+  "conchoraptor": {
+    "checked": true,
+    "fixes": [
+      "It was about one and a half meters long -> Its estimated length was about one and a half meters; keeps the size explicitly approximate. NHM gives 1.5 m and Wikipedia gives 1-2 m: https://www.nhm.ac.uk/discover/dino-directory/conchoraptor.html and https://en.wikipedia.org/wiki/Conchoraptor",
+      "Inaccessible Birmingham research listing -> directly fetched open-access primary paper supporting the strong-bite and tough-plant hypotheses: https://pmc.ncbi.nlm.nih.gov/articles/PMC8863891/"
+    ],
+    "unsure": [
+      "Sources disagree on numerical age: NHM gives 81-76 million years, while the fetched Wikipedia text describes about 70 million years and a Maastrichtian formation assignment. Retained Late Cretaceous with exact age uncertain instead of adopting the job's unverified numerical lead.",
+      "The shellfish diet is a historical hypothesis, not a confirmed meal. The 2022 bite-force paper supports possible tough vegetation, not a known menu. Existing qualifications remain.",
+      "Independently fetched Wikipedia API text confirms the toothless beak, absent crest, Mongolian fossils, initial juvenile-Oviraptor interpretation, and distinguishing hand bones. Checked all three quiz answers and both glossary meanings: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Conchoraptor"
+    ]
+  },
+  "gigantoraptor": {
+    "checked": true,
+    "fixes": [
+      "Feathers were discussed only through comparison with relatives -> added No Gigantoraptor fossils show feathers directly, separating fossil evidence from reconstruction: https://en.wikipedia.org/wiki/Gigantoraptor",
+      "Inaccessible Europe PMC article page -> corrected the source title and linked the original paper's DOI. Independently fetched its abstract through the Europe PMC API, which confirms provenance and rapid growth from bone histology: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:17565365&format=json&resultType=core"
+    ],
+    "unsure": [
+      "The Iren Dabasu Formation has competing age assignments. Retained Late Cretaceous and exact age uncertain; no unsupported exact lifespan was added.",
+      "Feather coverage and a mixed diet remain hypotheses. Independently fetched Wikipedia API text confirms the roughly 8 m estimated length, long hindlimbs, toothless lower jaw, missing upper skull, northern Chinese provenance, and growth evidence. All quiz answers and both glossary meanings match: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Gigantoraptor"
+    ]
+  },
+  "heyuannia": {
+    "checked": true,
+    "fixes": [
+      "It was about one and a half meters long -> Its estimated length was about one and a half meters; the published 1.5 m figure is an estimate: https://en.wikipedia.org/wiki/Heyuannia",
+      "That would let some of each shell show -> Some of each eggshell probably stayed above the nest; makes partially exposed eggs concrete and retains uncertainty supported by eggshell porosity: https://pmc.ncbi.nlm.nih.gov/articles/PMC5580385/"
+    ],
+    "unsure": [
+      "Blue-green color is a reconstruction from preserved pigments in eggshells assigned to Heyuannia, not simply the visible color of a fossil. Independently read the 2017 primary paper and retained may, likely, and suggest: https://pmc.ncbi.nlm.nih.gov/articles/PMC5580385/",
+      "The Mongolian species was formerly placed in Ingenia/Ajancingenia; retained some scientists also count rather than presenting the generic assignment as beyond discussion. Diet remains unknown.",
+      "Independently fetched Wikipedia API text confirms the Heyuan name, short toothless skull, short arms and fingers, partial skeletons, southern Chinese provenance, Late Cretaceous age, and Mongolian assignment. Checked all quiz answers and both glossary meanings: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Heyuannia"
+    ]
+  },
+  "khaan": {
+    "checked": true,
+    "fixes": [
+      "Inaccessible Birmingham research listing -> directly fetched open-access primary paper. Its skull reconstructions support the qualified strong-bite and tough-plant claims: https://pmc.ncbi.nlm.nih.gov/articles/PMC8863891/"
+    ],
+    "unsure": [
+      "Feathers and specific foods are inferred. Retained probably, might, and the statement that the usual diet is unknown.",
+      "Independently fetched Wikipedia API text verifies two approximately four-foot skeletons found together, a considerably larger third specimen, distinctive hand structure, the toothless beak, Mongolia, the approximate 75-71-million-year formation age, and the Mongolian name meaning ruler. The broom comparison is reasonable for roughly 1.2 m. All three quiz answers and both glossary meanings agree: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Khaan"
+    ]
+  },
+  "beipiaosaurus": {
+    "checked": true,
+    "fixes": [
+      "A family of long-clawed dinosaurs -> a group of long-clawed dinosaurs; avoids incorrectly treating Therizinosauroidea as a family: https://en.wikipedia.org/wiki/Beipiaosaurus",
+      "It was about two meters long -> Scientists estimate its length at about two meters; rounded estimates in the fetched text span 1.8-2.2 m: https://en.wikipedia.org/wiki/Beipiaosaurus",
+      "Some were short and thin; others were long and wide -> separate concrete descriptions of thin threadlike feathers and longer, wider, probably stiff feathers; distinguishes these simple feathers from modern wing feathers and reflects the primary specimen description: https://pmc.ncbi.nlm.nih.gov/articles/PMC2630069/"
+    ],
+    "unsure": [
+      "The purpose of the long feathers is inferred from their shape and distribution, not observed behavior. Retained might have helped it stand out. The exact plants eaten remain unknown.",
+      "Independently fetched Wikipedia API text verifies the farmer discovery, three main functional toes rather than only three anatomical toes, long claws, Chinese provenance, and approximate 125-million-year age. Independently read the 2009 primary feather paper, confirming two feather forms and impressions by the head and neck. Checked all quiz answers and both glossary meanings: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Beipiaosaurus and https://pmc.ncbi.nlm.nih.gov/articles/PMC2630069/"
+    ]
+  },
+  "erlikosaurus": {
+    "checked": true,
+    "fixes": [
+      "It may have been about three meters long / About three meters -> length estimates range from three to six meters / Roughly three to six meters; estimates vary. Rounded the published 3.4, 4.5, and 6 m estimates instead of selecting only the smallest estimate; changed the comparison to a car rather than a very small car: https://en.wikipedia.org/wiki/Erlikosaurus",
+      "Its skull had space for a beak in front -> Its skull bones suggest a beak at the front; beak inference comes from toothless bone surfaces and associated features, not an empty space for a separate structure: https://pmc.ncbi.nlm.nih.gov/articles/PMC3870693/",
+      "Estimate means a close guess based on clues -> a careful guess based on clues; evidence-based estimates need not be close to the unknown true value."
+    ],
+    "unsure": [
+      "Body length and hand-claw length remain uncertain because the skeleton is incomplete. Long hand claws are inferred from relatives; the preserved foot provides direct evidence for four toes.",
+      "The approximately 96-89-million-year figures summarize formation dating with substantial measurement uncertainty, not the demonstrated duration of this dinosaur's existence. Existing wording refers to rocks, not a species lifespan.",
+      "Independently fetched Wikipedia API text verifies Mongolia, Late Cretaceous age, the nearly complete skull, most of an upper arm bone, four-toed fossil foot, and teeth behind the beak region. Independently read the 2013 primary beak study, supporting the qualified leaf-stripping interpretation. All three quiz answers and both glossary meanings were checked: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Erlikosaurus and https://pmc.ncbi.nlm.nih.gov/articles/PMC3870693/"
+    ]
+  }
+}

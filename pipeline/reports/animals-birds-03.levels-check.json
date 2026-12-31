@@ -1,0 +1,191 @@
+{
+  "digest": "b5690658ac80e24486c70600552631e840a2b014d6b2ef63e08d45b99eacd849",
+  "entries": {
+    "wandering-albatross": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Snowy albatross, article extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Snowy_albatross&format=json"
+        },
+        {
+          "title": "New Zealand Birds Online: Wandering albatross",
+          "url": "https://nzbirdsonline.org.nz/species/wandering-albatross"
+        },
+        {
+          "title": "Flying at no mechanical energy cost: disclosing the secret of wandering albatrosses, full text",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3434196/fullTextXML"
+        },
+        {
+          "title": "Causes and consequences of pair-bond disruption in a sex-skewed population of a long-lived monogamous seabird, full text",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9539511/"
+        },
+        {
+          "title": "GBIF accepted species match: Diomedea exulans",
+          "url": "https://api.gbif.org/v1/species/match?name=Diomedea%20exulans"
+        }
+      ],
+      "fixes": [
+        "Made Level 2 explicitly use Diomedea exulans, matching Level 1's Snowy albatross link; New Zealand Birds Online distinguishes this species from the broader common-name grouping.",
+        "Specified the reported Bird Island mean wingspan as about 3.1 meters rather than rounding away the local measurement.",
+        "Expanded Level 3 dynamic soaring to include the upper downwind turn and lower upwind turn, consistent with the 2012 GPS study.",
+        "Qualified breeding intervals in both levels and added the longitudinal study documenting uncommon consecutive-year nesting.",
+        "Improved nesting-question distractors and replaced the unverified GBIF search citation with the independently read accepted-species match."
+      ],
+      "uncertain": [
+        "Wandering albatross can also name a species complex; these levels explicitly retain the single-species scope indicated by Level 1 rather than applying Diomedea exulans to every member.",
+        "The GPS study establishes a flight mechanism, not the future energetic effects of changing winds at every breeding island; that remains an open question."
+      ],
+      "level1Differences": [
+        "Revise 'The mother lays one egg every other year' and its quiz explanation to distinguish one egg per nesting attempt from the usual interval. The Crozet longitudinal study states that some individuals reproduce every year, although this is uncommon: https://pmc.ncbi.nlm.nih.gov/articles/PMC9539511/.",
+        "Replace 'No living bird has longer wings' and the matching quiz wording with a statement about the greatest wingspan. The Snowy albatross account identifies the record as wingtip-to-wingtip span, not individual wing length: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Snowy_albatross&format=json."
+      ]
+    },
+    "toco-toucan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Toco toucan, article extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Toco_toucan&format=json"
+        },
+        {
+          "title": "Heat exchange from the toucan bill reveals a controllable vascular thermal radiator, published abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscience.1175553&resultType=core&format=json"
+        },
+        {
+          "title": "GBIF accepted species match: Ramphastos toco",
+          "url": "https://api.gbif.org/v1/species/match?name=Ramphastos%20toco"
+        }
+      ],
+      "fixes": [
+        "Added the cooler-air condition to Level 2 bill cooling so both levels describe heat moving from a warmer bill to cooler surroundings.",
+        "Confirmed overlapping male and female bill lengths, fruit-dependent movements, woodpecker-hole reuse, increasing fruit in chick diets, and 17-18-day incubation against the species account; retained the verified classification and answer keys."
+      ],
+      "uncertain": [
+        "The independently read 2009 study abstract supports blood-flow control of heat exchange, but not a single cooling rate for all conditions; neither level gives such a rate.",
+        "Seed transport distances can depend on landscape and fruit availability; the open question does not present a measured effect of riverside woodland loss."
+      ],
+      "level1Differences": []
+    },
+    "indian-peafowl": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Indian peafowl, article extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Indian_peafowl&format=json"
+        },
+        {
+          "title": "Biomechanics of the Peacock's Display: How Feather Structure and Resonance Influence Multimodal Signaling, full text",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4847759/fullTextXML"
+        },
+        {
+          "title": "GBIF accepted species match: Pavo cristatus",
+          "url": "https://api.gbif.org/v1/species/match?name=Pavo%20cristatus"
+        }
+      ],
+      "fixes": [
+        "Replaced the display-study search citation with its independently read full text.",
+        "Replaced implausible egg-moving quiz distractors with alternative warming strategies while retaining the female-incubation answer.",
+        "Confirmed that the train consists of upper tail coverts supported by the true tail, and that the measured 25.6-Hz mean supports the rounded twenty-six movements per second.",
+        "Checked the eyespot mass and interlocking-branch mechanism against feather experiments; retained the verified age, incubation, diet, taxonomy, and reasoning answers."
+      ],
+      "uncertain": [
+        "The display study measured feather motion and structure, but did not isolate the separate effects of rattle sound and nearly stationary eyespots on female attention; the open question preserves that distinction."
+      ],
+      "level1Differences": []
+    },
+    "northern-cardinal": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Cardinalis cardinalis",
+          "url": "https://animaldiversity.org/accounts/Cardinalis_cardinalis/"
+        },
+        {
+          "title": "Wikipedia: Northern cardinal, article extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Northern_cardinal&format=json"
+        },
+        {
+          "title": "GBIF accepted species match: Cardinalis cardinalis",
+          "url": "https://api.gbif.org/v1/species/match?name=Cardinalis%20cardinalis"
+        }
+      ],
+      "fixes": [
+        "Explained crest in the Level 2 body section rather than relying only on the glossary.",
+        "Independently confirmed carotenoid conversion, resident behavior, female incubation, insect-heavy nestling food, continued parental feeding, both-sex song, and reflection defense; retained the supported taxonomy and answer keys."
+      ],
+      "uncertain": [
+        "The descriptive accounts do not separate the causal effects of milder winters, habitat changes, and feeders on range expansion. Level 3 appropriately calls weather and feeders proposed contributors rather than proven independent causes."
+      ],
+      "level1Differences": []
+    },
+    "blue-jay": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Cyanocitta cristata",
+          "url": "https://animaldiversity.org/accounts/Cyanocitta_cristata/"
+        },
+        {
+          "title": "Wikipedia: Blue jay, article extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Blue_jay&format=json"
+        },
+        {
+          "title": "From Selection to Seedlings: Tracking the Fate of Chestnuts and Acorns Cached by Blue Jays",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13811752/"
+        },
+        {
+          "title": "From Selection to Seedlings, published abstract and metadata",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1002%2Fece3.74769&resultType=core&format=json"
+        },
+        {
+          "title": "GBIF accepted species match: Cyanocitta cristata",
+          "url": "https://api.gbif.org/v1/species/match?name=Cyanocitta%20cristata"
+        }
+      ],
+      "fixes": [
+        "Identified the seed study as a 2026 Appalachian study and kept the 150-meter measurement relative to seed collection sites, not parent trees.",
+        "Distinguished experimental planting at cache sites from tracking the fate of every naturally cached seed, and supplied the reported 2.6-percent white-oak first-year seedling result.",
+        "Replaced the seed-study search citations with the successfully read NCBI article after Europe PMC full-text retrieval failed.",
+        "Confirmed structural blue coloration, partial migration, parental roles, fledging interval, alarm calls, and hawk imitation; retained the verified classification and answer keys."
+      ],
+      "uncertain": [
+        "The caching distances and seedling result describe one study, not universal outcomes for blue jays or all tree species.",
+        "The species account explicitly leaves individual migration decisions unexplained; the open question treats weather and food as possible influences, not settled causes."
+      ],
+      "level1Differences": []
+    },
+    "common-kingfisher": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Common kingfisher, article extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Common_kingfisher&format=json"
+        },
+        {
+          "title": "British Trust for Ornithology: Kingfisher BirdFacts",
+          "url": "https://www.bto.org/learn/about-birds/birdfacts/kingfisher"
+        },
+        {
+          "title": "Animal Diversity Web: Alcedo atthis",
+          "url": "https://animaldiversity.org/accounts/Alcedo_atthis/"
+        },
+        {
+          "title": "GBIF accepted species match: Alcedo atthis",
+          "url": "https://api.gbif.org/v1/species/match?name=Alcedo%20atthis"
+        }
+      ],
+      "fixes": [
+        "Replaced the uncorroborated fin-folding explanation with documented prey handling and head-first swallowing.",
+        "Avoided presenting one tunnel-length range as typical across the species; Animal Diversity Web documents occasional tunnels longer than one meter.",
+        "Scoped BTO movement evidence to Britain and Ireland and checked nestling duration against BTO nest records.",
+        "Reworked the eye-covering quiz to compare plausible protective coverings; independently verified the taxonomy, seasonal movements, shallow feeding, refraction explanation, and answer keys."
+      ],
+      "uncertain": [
+        "Wikipedia and Animal Diversity Web give different typical tunnel lengths, so Level 3 now states a documented possible length rather than choosing an unsupported universal norm.",
+        "Accounts differ on underwater visual reliance: Wikipedia describes open eyes behind a transparent membrane, while Animal Diversity Web emphasizes touch. The lessons claim protection and light transmission, not sharp underwater vision or a proven sensory control mechanism."
+      ],
+      "level1Differences": []
+    }
+  }
+}

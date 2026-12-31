@@ -1,0 +1,81 @@
+{
+  "erketu": {
+    "checked": true,
+    "fixes": [
+      "Neck twice its body's length -> long neck inferred from elongated neck bones; avoids confusing the trunk with the whole animal. Updated the drawing activity too. Sources: https://en.wikipedia.org/wiki/Erketu (English Wikipedia extracts API); Ksepka and Norell 2006, https://archive.org/stream/erketuellisonil00ksep/erketuellisonil00ksep_djvu.txt",
+      "Unreadable AMNH item link -> accessible archived text of the AMNH description. The paper confirms CT scans, small internal chambers, the partial leg, and the 2002 discovery; the Wikipedia API text confirms Mongolia, the current Late Cretaceous assignment, and three additional neck bones recovered in 2003."
+    ],
+    "unsure": [
+      "The complete neck length and exact food plants are unknown. High feeding remains an inference, not an observed behavior.",
+      "The 2006 paper used an Early Cretaceous age; the current Wikipedia account places the locality in the Late Cretaceous. Retained the newer broad age rather than giving an exact numerical date."
+    ]
+  },
+  "euhelopus": {
+    "checked": true,
+    "fixes": [
+      "General comparison about skull preservation -> explicit warning that the remaining skeleton is incomplete. Source: https://en.wikipedia.org/wiki/Euhelopus (English Wikipedia extracts API), which also confirms forward-inclined teeth, seventeen neck vertebrae, Shandong, Early Cretaceous age, and disputed relationships."
+    ],
+    "unsure": [
+      "Its closest relatives remain disputed. Leaf-reaching is a cautious inference; the exact plants eaten are not established by these sources."
+    ]
+  },
+  "europatitan": {
+    "checked": true,
+    "fixes": [
+      "Shoulder blade near the top of the back -> flat bone where the front leg meets the body; avoids a human-centered anatomical description. Sources: https://en.wikipedia.org/wiki/Europatitan (English Wikipedia extracts API); the scapula description in https://pmc.ncbi.nlm.nih.gov/articles/PMC5490465/."
+    ],
+    "unsure": [
+      "The plant species eaten and exact feeding reach are unknown. Retained cautious feeding language."
+    ]
+  },
+  "fukuititan": {
+    "checked": true,
+    "fixes": [
+      "Sauropod glossary described only shape -> added plant-eating to make the meaning more informative. Sources: https://en.wikipedia.org/wiki/Fukuititan (English Wikipedia extracts API); https://www.dinosaur.pref.fukui.jp/en/dinosaurs.html."
+    ],
+    "unsure": [
+      "The partial skeleton does not establish exact food plants or a precise placement among its relatives."
+    ]
+  },
+  "fusuisaurus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Neck height and detailed feeding behavior remain unknown; the plant diet stays qualified. Sources compared: https://en.wikipedia.org/wiki/Fusuisaurus (English Wikipedia extracts API) and https://open-paleo.org/genus/fusuisaurus/.",
+      "The linked original paper returned HTTP 403, so its full text was not independently inspected. The hip features and three joined, incomplete tail bones were checked against the diagnosis and material list reproduced by Open Paleo."
+    ]
+  },
+  "gandititan": {
+    "checked": true,
+    "fixes": [
+      "Which plants it liked best -> which plants it ate; removes an unsupported claim about preferences. Sources: https://en.wikipedia.org/wiki/Gandititan (English Wikipedia extracts API); https://api.figshare.com/v2/articles/25013593.",
+      "Claim that the joined bones helped researchers find the tail's beginning -> observable joined hip-region and tail bones, followed by the missing skull. Reworded the third quiz to test preservation, not an undocumented research step. The original research abstract confirms six joined neck vertebrae, a sacrum joined to the first seventeen tail vertebrae, narrow underside openings, and a partial pelvis: https://api.figshare.com/v2/articles/25013593.",
+      "Unavailable Chinese Academy repository link -> publisher-hosted research abstract and supporting-data record: https://tandf.figshare.com/articles/dataset/A_new_titanosaurian_sauropod_i_Gandititan_cavocaudatus_i_gen_et_sp_nov_from_the_Late_Cretaceous_of_southern_China/25013593",
+      "Generic long-neck-and-tail glossary -> a dinosaur belonging to a group of long-necked plant eaters; distinguishes a named group from a body shape. The Wikipedia API text and publisher abstract support Titanosauria, Ganzhou, and the early Late Cretaceous age."
+    ],
+    "unsure": [
+      "Its precise food plants and feeding height are unknown; long-necked plant-reaching remains explicitly tentative."
+    ]
+  },
+  "gannansaurus": {
+    "checked": true,
+    "fixes": [
+      "Near the end of the Cretaceous -> Late Cretaceous in the section and fact card; keeps the age at the level directly supported by the fetched account. Source: https://en.wikipedia.org/wiki/Gannansaurus (English Wikipedia extracts API)."
+    ],
+    "unsure": [
+      "Two surviving vertebrae cannot establish exact diet, overall proportions, or precise relationships; retained cautious dietary wording.",
+      "The original article abstract was returned by web search, but its publisher page and the existing bibliographic link did not expose readable article text. The K-shaped ridge comparison and discovery details were also checked against the Wikipedia API text."
+    ]
+  },
+  "garumbatitan": {
+    "checked": true,
+    "fixes": [
+      "Rare well-preserved dinosaur feet -> rare well-preserved feet among long-necked dinosaurs; narrows the comparison to the sauropods discussed by the researchers. Source: University of Lisbon release, https://sciencesources.eurekalert.org/news-releases/1003035.",
+      "Thigh bone was about two meters -> scientists think it reached about two meters; preserves the researchers' estimated rather than measured length. Source: https://sciencesources.eurekalert.org/news-releases/1003035.",
+      "Site held bones from several dinosaurs -> site held parts of several dinosaurs; makes incomplete preservation explicit. Sources: https://en.wikipedia.org/wiki/Garumbatitan (English Wikipedia extracts API); https://sciencesources.eurekalert.org/news-releases/1003035."
+    ],
+    "unsure": [
+      "The two-meter thigh length is an estimate. Exact food plants and feeding reach remain unknown."
+    ]
+  }
+}

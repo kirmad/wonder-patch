@@ -1,0 +1,209 @@
+{
+  "digest": "8984ec52baf82d375c2fefac2a7a9689b91d39662c0e5d0c7f843958c8a3fe27",
+  "entries": {
+    "brydes-whale": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Bryde's Whale",
+          "url": "https://www.fisheries.noaa.gov/species/brydes-whale"
+        },
+        {
+          "title": "Frontiers in Marine Science: Bryde's whales produce biotwang calls",
+          "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2024.1394695/full"
+        },
+        {
+          "title": "NCBI BioC full text: Chromosome-Level Genome Assembly of Eden's Whale Clarifies the Taxonomy and Speciation of Bryde's Whale Complex",
+          "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC12492004/unicode"
+        },
+        {
+          "title": "WoRMS API: Balaenoptera brydei taxon record",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/242603"
+        },
+        {
+          "title": "WoRMS API: Balaenoptera edeni taxon record",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/137089"
+        },
+        {
+          "title": "WoRMS API: Balaenoptera edeni classification",
+          "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/137089"
+        }
+      ],
+      "fixes": [
+        "Replaced unnecessary sighting totals with the independently read biotwang study's paired visual/acoustic methods and 2018/2021 survey dates.",
+        "Reworked the life chapter and birth-interval question around repeated observations of identified mothers, distinguishing evidence of presence from reproductive timing.",
+        "Replaced weak quiz distractors with competing explanations about throat capacity and birth intervals; rechecked answer keys and varied answer positions.",
+        "Retained the broad coastal/offshore scope of Level 1 and science.name='multiple'. WoRMS independently confirms Mammalia, Cetartiodactyla and Balaenopteridae for both named forms."
+      ],
+      "uncertain": [
+        "Species boundaries remain disputed: NOAA retains a single species with two forms, the 2025 genome paper supports a split, and WoRMS lists B. brydei as taxon inquirendum.",
+        "Seasonal or annual changes in biotwang detections cannot by themselves distinguish movements from changes in calling activity."
+      ],
+      "level1Differences": [
+        "Review the life chapter's reproductive ranges: NOAA gives calves every two to three years and nursing for about twelve months. Level 1 gives about two years and six to twelve months; use the supported range or add evidence for the shorter nursing period."
+      ]
+    },
+    "edens-whale": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "University of Tokyo: Scientists discover passive feeding in baleen whale species",
+          "url": "https://www.u-tokyo.ac.jp/en/utokyo-research/research-news/scientists-discover-passive-feeding-in-baleen-whale-species.html"
+        },
+        {
+          "title": "NOAA Fisheries: Bryde's Whale, including the coastal Eden's form",
+          "url": "https://www.fisheries.noaa.gov/species/brydes-whale"
+        },
+        {
+          "title": "NCBI BioC full text: Chromosome-Level Genome Assembly of Eden's Whale Clarifies the Taxonomy and Speciation of Bryde's Whale Complex",
+          "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC12492004/unicode"
+        },
+        {
+          "title": "WoRMS API: Balaenoptera edeni taxon record",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/137089"
+        }
+      ],
+      "fixes": [
+        "Explained DNA inline at Level 2 and replaced quiz distractors with relevant mistaken inferences about appearance, species boundaries and feeding rewards.",
+        "Verified the Thailand oxygen mechanism, near-stationary feeding, direct observations and body-mounted loggers against the University of Tokyo account.",
+        "Confirmed B. edeni, Mammalia, Cetartiodactyla and Balaenopteridae using WoRMS; retained the explicitly coastal Eden's scope."
+      ],
+      "uncertain": [
+        "NOAA's treatment and the 2025 genome study differ over species versus subspecies status; the text correctly attributes those positions.",
+        "Adult-calf feeding observations suggest opportunities for social learning but do not prove copying or establish that the technique is exclusive to Thailand."
+      ],
+      "level1Differences": []
+    },
+    "omuras-whale": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NCBI BioC full text: Omura's whales off northwest Madagascar: ecology, behaviour and conservation needs",
+          "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4632516/unicode"
+        },
+        {
+          "title": "Frontiers in Marine Science: Global Distribution of Omura's Whales and Assessment of Range-Wide Threats",
+          "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2019.00067/full"
+        },
+        {
+          "title": "Wikipedia: Omura's whale",
+          "url": "https://en.wikipedia.org/wiki/Omura%27s_whale"
+        },
+        {
+          "title": "WoRMS API: Balaenoptera omurai taxon record",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/343896"
+        }
+      ],
+      "fixes": [
+        "Updated both food chapters: the 2015 study could not identify prey, but the 2019 review reports Pseudeuphausia latifrons as prey off Madagascar. Added the later source and dated the older limitation.",
+        "Corrected the zooplankton definition to describe animals carried by currents, rather than broadly including swimming animals; added krill to the Level 2 glossary.",
+        "Replaced the older seasonal-presence question with an unresolved question about song function, accounting for later residency evidence.",
+        "Improved photographic-identification and call-association distractors. Verified the 10-24 meter interquartile encounter depths, 18 sampled adults, four mothers and repeat sighting against the original paper.",
+        "Confirmed B. omurai, Mammalia, Cetartiodactyla and Balaenopteridae using WoRMS."
+      ],
+      "uncertain": [
+        "Identifying one krill prey species does not establish a complete diet across the whale's range.",
+        "Songlike recordings suggest communication or reproductive behavior but do not establish the songs' specific function."
+      ],
+      "level1Differences": []
+    },
+    "rices-whale": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Rice's Whale",
+          "url": "https://www.fisheries.noaa.gov/species/rices-whale"
+        },
+        {
+          "title": "NCBI BioC full text: Critically endangered Rice's whales selectively feed on high-quality prey in the Gulf of Mexico",
+          "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC10130045/unicode"
+        },
+        {
+          "title": "WoRMS API: Balaenoptera ricei taxon record",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/1576133"
+        }
+      ],
+      "fixes": [
+        "Explained DNA inline at Level 2 and strengthened quiz distractors about shared traits, acoustic presence, feeding depth and independent species evidence.",
+        "Verified the 2021 description, 100-400 meter habitat depths, western and Mexican Gulf detections, two tagged whales and approximately 15 meter nighttime surface layer against NOAA.",
+        "Verified skin/prey isotope comparisons and the modeled importance of silver-rag driftfish against the diet paper; retained the distinction between modeled diet and counted meals.",
+        "Confirmed B. ricei, Mammalia, Cetartiodactyla and Balaenopteridae using WoRMS."
+      ],
+      "uncertain": [
+        "The day/night dive pattern comes from only two tagged whales and cannot establish behavior for every individual or season.",
+        "The diet study sampled ten adults, mostly during June/July 2018-2019; its northeastern Gulf estimates do not settle diets across the entire Gulf or year.",
+        "NOAA's reproductive timing estimates rely on related Bryde's whales rather than direct Rice's whale measurements."
+      ],
+      "level1Differences": [
+        "Revise 'Only about 50 are left' and the corresponding quiz: NOAA identifies approximately 50 as a northeastern Gulf estimate from 2017-2018 surveys, not an exact current Gulf-wide total.",
+        "Revise 'Most stay in one strip' to describe where most sightings occurred. NOAA reports sightings and calls in the western Gulf and confirmed calls in Mexican waters; sighting concentration does not prove that most individuals stay near Florida.",
+        "Qualify the species-wide daytime feeding and nighttime surface statements as findings from two tagged whales, as NOAA does.",
+        "Use 'scientists described it as a separate species in 2021' rather than wording that could suggest the species first came into existence that year."
+      ]
+    },
+    "common-minke-whale": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Minke Whale",
+          "url": "https://www.fisheries.noaa.gov/species/minke-whale"
+        },
+        {
+          "title": "Europe PMC indexed primary-study abstracts: North Pacific boing source, Antarctic feeding rates and Rice's whale diet",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1242/jeb.106682%20OR%20DOI:10.1121/1.2046747%20OR%20DOI:10.1038/s41598-023-33905-6&format=json&resultType=core"
+        },
+        {
+          "title": "WoRMS API: Balaenoptera acutorostrata taxon record",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/137087"
+        }
+      ],
+      "fixes": [
+        "Replaced the Level 2 boing question's unrelated distractors with plausible alternative interpretations of geographic call differences.",
+        "Verified northern versus dwarf markings, unnamed southern form, migration exceptions, approximately 11 meter maximum size and reproductive estimates against NOAA.",
+        "Read the 2005 boing paper's abstract through Europe PMC after the publisher blocked access; it explicitly supports the three surveys and 3.6 versus 2.6 second call durations.",
+        "Confirmed B. acutorostrata, Mammalia, Cetartiodactyla and Balaenopteridae using WoRMS."
+      ],
+      "uncertain": [
+        "Distinct eastern and central boing types do not by themselves establish separate populations or demonstrate whether individual whales can use both types."
+      ],
+      "level1Differences": []
+    },
+    "antarctic-minke-whale": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Minke Whale, Antarctic appearance comparison",
+          "url": "https://www.fisheries.noaa.gov/species/minke-whale"
+        },
+        {
+          "title": "Europe PMC indexed primary-study abstracts: Antarctic feeding rates, North Pacific boing source and Rice's whale diet",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1242/jeb.106682%20OR%20DOI:10.1121/1.2046747%20OR%20DOI:10.1038/s41598-023-33905-6&format=json&resultType=core"
+        },
+        {
+          "title": "NCBI BioC full text: Mysterious bio-duck sound attributed to the Antarctic minke whale",
+          "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC4013705/unicode"
+        },
+        {
+          "title": "Wikipedia: Antarctic minke whale",
+          "url": "https://en.wikipedia.org/wiki/Antarctic_minke_whale"
+        },
+        {
+          "title": "WoRMS API: Balaenoptera bonaerensis taxon record",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/231405"
+        }
+      ],
+      "fixes": [
+        "Clarified that the six-month nursing estimate concerns dependence on milk, not a measured deadline for first catching food.",
+        "Replaced unrelated quiz distractors with relevant misconceptions about ice habitat, body size and what recordings can establish.",
+        "Verified asymmetric baleen and 200-300 plates per side against NOAA, and the maximum of 24 lunges per dive against the primary feeding-study abstract.",
+        "Verified the 2013 two-whale acoustic tagging study, historical recording comparisons and simultaneous winter occurrence against the full bio-duck paper; checked gestation and nursing estimates in the species reference.",
+        "Confirmed B. bonaerensis, Mammalia, Cetartiodactyla and Balaenopteridae using WoRMS."
+      ],
+      "uncertain": [
+        "The acoustic tags could record the tagged whale or nearby Antarctic minkes; the study established the species source, not the identity of each caller.",
+        "Simultaneous winter calls at different latitudes support partial migration as a possibility but do not trace individual routes; bio-duck function remains unresolved."
+      ],
+      "level1Differences": []
+    }
+  }
+}

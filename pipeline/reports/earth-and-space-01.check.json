@@ -1,0 +1,74 @@
+{
+  "weather": {
+    "checked": true,
+    "fixes": [
+      "Weather tells us what the air is like now. -> Weather describes the air and sky at one place now. Clarifies that weather is local as well as current; https://en.wikipedia.org/wiki/Weather (English Wikipedia API extract)."
+    ],
+    "unsure": []
+  },
+  "clouds": {
+    "checked": true,
+    "fixes": [
+      "Clouds gather tiny bits of water high above us. -> Clouds contain tiny water drops, ice crystals, or both. Names the visible materials and avoids implying every cloud is high above us; https://en.wikipedia.org/wiki/Cloud (English Wikipedia API extract).",
+      "A cloud can form right near the ground. / We call that low cloud fog. -> A cloud can form right at ground level. / That ground-level cloud is called fog. Distinguishes fog from other low clouds; https://en.wikipedia.org/wiki/Cloud (English Wikipedia API extract).",
+      "fog: A cloud close to the ground. -> A cloud that touches the ground. Fog reaches the surface, rather than merely being nearby; https://en.wikipedia.org/wiki/Cloud (English Wikipedia API extract)."
+    ],
+    "unsure": []
+  },
+  "rain": {
+    "checked": true,
+    "fixes": [
+      "In gentle rain, tiny drops dot a sidewalk. -> In gentle rain, scattered drops dot a sidewalk. Gentle rainfall describes the rate of rainfall, not a requirement that every drop is tiny; https://en.wikipedia.org/wiki/Rain (English Wikipedia API extract).",
+      "Only the joining-droplets route described -> Added: Other raindrops start as ice inside cold clouds. / The ice melts while falling through warmer air. Includes the other common route without implying all rain forms through liquid-drop collisions; https://en.wikipedia.org/wiki/Rain (English Wikipedia API extract).",
+      "Wikipedia-only source list -> Added fetched USGS sources supporting soaking into soil, downhill flow, streams, and root water uptake; https://www.usgs.gov/water-science-school/water-cycle and https://www.usgs.gov/water-science-school/science/evapotranspiration-and-water-cycle."
+    ],
+    "unsure": []
+  },
+  "snow": {
+    "checked": true,
+    "fixes": [
+      "Snow starts as tiny ice crystals in cold clouds. -> Snow usually starts as ice crystals in cold clouds. Allows for rare clear-sky snow crystal formation; https://en.wikipedia.org/wiki/Snow (English Wikipedia API extract).",
+      "Where do snow crystals start to grow? / Snow crystals begin to grow in cold clouds. -> Where do snow crystals usually start to grow? / Snow crystals usually begin growing inside cold clouds. Keeps the quiz consistent with the qualified explanation; https://en.wikipedia.org/wiki/Snow (English Wikipedia API extract).",
+      "crystals: Solid pieces that grow in patterns. -> Solids with tiny parts arranged in repeating patterns. Describes internal order instead of suggesting any patterned solid is a crystal; https://en.wikipedia.org/wiki/Snow (English Wikipedia API extract, crystalline ice and crystal growth)."
+    ],
+    "unsure": []
+  },
+  "wind": {
+    "checked": true,
+    "fixes": [
+      "The loose end points where the air moves. -> A stretched flag points where the wind is going. Makes this a clue from an extended flag rather than an absolute claim about any loose end; https://en.wikipedia.org/wiki/Wind (English Wikipedia API extract) and https://www.weather.gov/mfl/beaufort.",
+      "Wikipedia-only source list -> Added fetched NWS sources supporting moving leaves, rustling, an extended flag, and staying indoors away from windows during storms; https://www.weather.gov/mfl/beaufort and https://www.weather.gov/safety/lightning-indoors."
+    ],
+    "unsure": []
+  },
+  "thunderstorms": {
+    "checked": true,
+    "fixes": [
+      "If you hear thunder, go inside a sturdy building. -> If you hear thunder, head inside a home or school. Replaces an overly broad shelter description that could include an unsafe shed or picnic shelter; https://www.weather.gov/safety/lightning-safety and https://www.weather.gov/safety/lightning-indoors.",
+      "Quiz choice: Inside a sturdy building -> Inside a home or school. Keeps the correct answer aligned with the safer concrete examples; https://www.weather.gov/safety/lightning-indoors.",
+      "electricity: Energy that can power lights or make lightning flash. -> The effects of tiny electric charges gathering or moving. Avoids defining electricity itself simply as energy; https://en.wikipedia.org/wiki/Electricity (English Wikipedia API extract).",
+      "Source list -> Added the fetched NWS indoor-lightning guidance and Wikipedia Electricity article supporting the shelter and glossary corrections; https://www.weather.gov/safety/lightning-indoors and https://en.wikipedia.org/wiki/Electricity."
+    ],
+    "unsure": []
+  },
+  "tornadoes": {
+    "checked": true,
+    "fixes": [
+      "A tornado is a tight swirl of spinning air. -> A tornado has spinning air between a cloud and ground. Adds the connection that distinguishes a tornado from other swirls; https://en.wikipedia.org/wiki/Tornado (English Wikipedia API extract) and https://www.weather.gov/safety/tornado.",
+      "After a while, the spinning wind breaks apart. -> The spinning air eventually weakens, and the tornado ends. Describes weakening without suggesting the tornado must split into pieces; https://en.wikipedia.org/wiki/Tornado (English Wikipedia API extract, dissipating stage).",
+      "Follow local directions to find a safe place inside. -> Follow your grown-up's plan and local directions for safe shelter. / Stay away from windows while you shelter. Keeps responsibility with adults and adds an important shelter precaution; https://www.weather.gov/safety/tornado-during."
+    ],
+    "unsure": []
+  },
+  "tropical-storms-and-hurricanes": {
+    "checked": true,
+    "fixes": [
+      "It starts over warm ocean water. -> It usually starts over warm ocean water. Avoids making the usual warm-water formation conditions an exceptionless rule; https://en.wikipedia.org/wiki/Tropical_cyclone (English Wikipedia API extract).",
+      "tropical cyclone: A spinning storm that starts over warm ocean water. -> A spinning storm that usually starts over warm ocean water. Matches the qualified explanation; https://en.wikipedia.org/wiki/Tropical_cyclone (English Wikipedia API extract).",
+      "warning: A message that tells you danger is coming. -> A message that dangerous weather is happening or expected. A warning can concern danger already occurring, not only future danger; https://www.weather.gov/safety/tornado-ww and https://oceanservice.noaa.gov/facts/watch-warning.html.",
+      "What name do people use in the northwest Pacific? -> What are these stronger storms called in the northwest Pacific? Limits the typhoon answer to stronger tropical cyclones, rather than every storm in that ocean; https://oceanservice.noaa.gov/facts/cyclone.html.",
+      "Source list -> Added the fetched NWS alert definitions supporting the general warning glossary meaning; https://www.weather.gov/safety/tornado-ww."
+    ],
+    "unsure": []
+  }
+}

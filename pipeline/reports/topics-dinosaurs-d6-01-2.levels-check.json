@@ -1,0 +1,102 @@
+{
+  "digest": "fb8991398caf810b19d6a25b6b3cc94f80317c6a441949659c5c9acccb676c12",
+  "entries": {
+    "kank": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Taylor & Francis: Kank discovery, anatomy, and possible fishing behavior",
+          "url": "https://e3.eurekalert.org/news-releases/1129844"
+        },
+        {
+          "title": "Kank: fossil inventory and classification",
+          "url": "https://en.wikipedia.org/wiki/Kank"
+        }
+      ],
+      "fixes": [
+        "Removed the OpenAlex abstract citation because that endpoint supplied no readable abstract during verification; retained the independently read publisher announcement and fossil inventory."
+      ],
+      "uncertain": [
+        "The publisher announcement presents fishing as an anatomical hypothesis; nearby fish fossils do not establish meals or dietary proportions.",
+        "The roughly three-meter length is an estimate based on comparison with Neuquenraptor, not a complete Kank skeleton.",
+        "The fossil inventory identifies one neck vertebra as the holotype; proximity alone cannot establish that the associated teeth and toe bones belonged to that individual."
+      ],
+      "level1Differences": []
+    },
+    "kuru": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "American Museum of Natural History: Kuru description abstract and erratum",
+          "url": "https://digitallibrary.amnh.org/server/api/core/items/c77e1163-5876-4a00-a43a-aaefecf213b1"
+        },
+        {
+          "title": "Napoli and colleagues (2026): Cryptic species in the dinosaur fossil record",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13896686/"
+        },
+        {
+          "title": "Kuru kulla: anatomy, setting, and differing family-tree results",
+          "url": "https://en.wikipedia.org/wiki/Kuru_kulla"
+        }
+      ],
+      "fixes": [
+        "Updated both levels' feather comparison, quiz explanation, and evidence notes to Pterolestes: the December 2026 study assigns feather-bearing specimen MPC-D 100/3503 to Pterolestes fenex rather than Velociraptor.",
+        "Explained the historical identification in Level 3 and replaced the inaccessible older feather-study citation with the independently read 2026 paper.",
+        "Corrected serrations from notches to the small points forming a jagged edge, consistently across prose, glossary, and quiz.",
+        "Replaced two unrelated quiz distractors with plausible anatomical or relationship misconceptions; retained the correct answer positions.",
+        "Used the museum's readable metadata API for the original description, which verifies the backward-outward eye horn, two jaw openings, and opening depth of about 30 percent."
+      ],
+      "uncertain": [
+        "Feathers remain inferred for Kuru from relatives, not directly preserved with its specimen; the 2026 reclassification does not remove that broader evidence.",
+        "The original description places Kuru closest to Adasaurus, but subsequent analyses summarized in the reference give differing relationships."
+      ],
+      "level1Differences": [
+        "Update Level 1's feather-evidence citation and its title identifying the comparison animal as Velociraptor: Napoli and colleagues (2026), https://pmc.ncbi.nlm.nih.gov/articles/PMC13896686/, reassign the quill-knob specimen MPC-D 100/3503 to Pterolestes fenex. The Level 1 statement that Kuru probably had feathers remains consistent with the evidence."
+      ]
+    },
+    "pectinodon": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Snyder and colleagues (2024): Tooth type and position in a hypothetical Pectinodon bakkeri jaw",
+          "url": "https://knowledge.e.southern.edu/achieve/2266/"
+        },
+        {
+          "title": "Pectinodon: classification, naming, tooth anatomy, and age",
+          "url": "https://en.wikipedia.org/wiki/Pectinodon"
+        }
+      ],
+      "fixes": [
+        "Identified the Level 3 tooth-cluster evidence as a 2024 conference poster rather than leaving its publication status unspecified; the repository abstract reports more than 500 teeth and three major clusters."
+      ],
+      "uncertain": [
+        "The poster proposes tooth positions without a known fossil jaw to test them; clusters need not represent separate species.",
+        "The reference and poster support a teeth-only fossil record; tooth shape and wear do not identify an exact diet."
+      ],
+      "level1Differences": []
+    },
+    "tamarro": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Selles and colleagues (2021): A fast-growing basal troodontid from the latest Cretaceous of Europe",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7921422/"
+        },
+        {
+          "title": "Tamarro: known material, classification, and island setting",
+          "url": "https://en.wikipedia.org/wiki/Tamarro"
+        }
+      ],
+      "fixes": [
+        "Clarified that the family-tree analysis compares available features across many dinosaurs, not many preserved Tamarro bones; the original description names only a partial right second metatarsal.",
+        "Described the missing growth-ending tissue as tightly layered tissue rather than generic closely packed layers, matching the paper's absence of an external fundamental system."
+      ],
+      "uncertain": [
+        "The original paper supports a rapidly growing subadult from bone tissue, but a single incomplete foot bone cannot establish typical adult size.",
+        "The paper's placement near Asian jinfengopterygine troodontids is tentative; the timing and route of the proposed migration remain unresolved.",
+        "The approximately 200,000-year interval before the end-Cretaceous extinction is the paper's calibrated estimate for the fossil-bearing layer, not a directly measured lifespan."
+      ],
+      "level1Differences": []
+    }
+  }
+}

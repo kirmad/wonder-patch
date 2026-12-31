@@ -1,0 +1,494 @@
+{
+  "soil-horizons": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A photo of a soil bank can show what lies under your feet.",
+          "A soil profile is a view from the side that shows how soil changes with depth.",
+          "Start at the ground surface so you know which way is up.",
+          "Follow one stripe across the picture to see whether it keeps the same thickness."
+        ],
+        "s2": [
+          "Horizons are layers changed by processes that form soil.",
+          "Topsoil is the upper layer of mineral soil, where bits of dead plants often collect.",
+          "Those bits can make topsoil darker than the soil beneath.",
+          "Sometimes a separate layer of partly rotted leaves covers the topsoil."
+        ],
+        "s3": [
+          "Water from rain can seep through several layers.",
+          "It can carry tiny clay pieces along with it.",
+          "Some of the clay may collect in the subsoil, below the topsoil.",
+          "Over time, this movement can make two neighboring layers feel different."
+        ],
+        "s4": [
+          "Look for a change in color that continues across part of the profile.",
+          "Then check for a change in how fine or coarse the soil looks.",
+          "A sudden change makes the edge of a layer easier to spot.",
+          "When the change is gradual, it can be hard to draw a single line."
+        ],
+        "s5": [
+          "Two profiles can have the same kinds of layers but in different thicknesses.",
+          "Some profiles have no clear bands at all.",
+          "Deep plowing can mix layers that were once easy to tell apart.",
+          "A neat stack in a drawing is only one example of how soil can look."
+        ]
+      },
+      "words": {
+        "soil profile": "A side view of soil from the surface down.",
+        "horizons": "Layers with features produced as soil forms.",
+        "topsoil": "The upper mineral soil, often mixed with decayed plant material.",
+        "subsoil": "Soil below the topsoil that has developed its own features."
+      },
+      "quiz": [
+        {"q": "Which picture would best show how thick a dark layer is?", "choices": ["A close photo of the lawn from above", "A side view with a ruler beside the soil", "A close photo of crumbs from the dark layer"], "answer": 1, "why": "The side view shows both edges of the layer, and the ruler gives their distance apart."},
+        {"q": "What could help explain why the topsoil is darker?", "choices": ["Bits of broken rock collected far below", "Clay moved out of the topsoil", "Dead leaves and roots broke down there"], "answer": 2, "why": "Remains of leaves and roots can build up near the surface and darken the soil."},
+        {"q": "What might happen if water carries clay out of one layer and leaves it lower down?", "choices": ["The deeper layer may become richer in clay", "The upper layer may gain the clay it lost", "Both layers must end up with equal amounts of clay"], "answer": 0, "why": "The deeper layer can gain some of the clay that the upper layer loses."},
+        {"q": "What is a likely result of deep plowing that mixes two layers?", "choices": ["Their old edge becomes sharper", "Their old edge becomes harder to see", "Both layers become thicker without mixing"], "answer": 1, "why": "Mixing blends soil from both sides of the old edge."}
+      ],
+      "howWeKnow": [
+        "The FAO soil diagram shows how a side view makes several layers visible at once.",
+        "Iowa State describes clay coatings on grains in subsoil as evidence that clay can collect there."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Soil and Water (FAO)", "url": "https://www.fao.org/4/r4082e/r4082e03.htm"},
+        {"title": "Soil horizon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Soil_horizon"},
+        {"title": "Soil Texture (Soil Judging in Iowa, Iowa State University)", "url": "https://iastate.pressbooks.pub/isudp-2026-254/chapter/soil-texture/"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A soil profile is a vertical view from the ground surface into deeper material.",
+          "The FAO illustrates profiles with a pit at least one meter deep.",
+          "That depth is an example rather than a rule for where soil ends.",
+          "A horizon is a layer with features produced by processes that form soil.",
+          "Recording the depths of both edges gives a measurement of horizon thickness."
+        ],
+        "s2": [
+          "Soil scientists use capital letters as labels for major horizons.",
+          "An O horizon consists mainly of organic matter, material from living or once living things.",
+          "An A horizon near the surface is usually mineral soil mixed with decayed material.",
+          "A B horizon has features formed below the surface, such as a buildup of clay.",
+          "A C layer shows much less change from soil formation than the horizons above."
+        ],
+        "s3": [
+          "Eluviation is the removal of material from a soil layer by water moving through it.",
+          "An E horizon forms where enough material has been removed to leave a distinct layer.",
+          "Loss of iron compounds or clay can leave this layer paler than its neighbors.",
+          "Illuviation is the buildup of transported material in another layer, often farther down.",
+          "Clay coatings on individual grains can be a clue that clay was deposited in the subsoil."
+        ],
+        "s4": [
+          "Compare the color and feel of neighboring layers before deciding where one ends.",
+          "Check color at similar moisture levels because wet soil often looks darker than dry soil.",
+          "Look sideways to see whether a suspected boundary follows the shape of the ground above.",
+          "A boundary may be gradual enough that its measured depth is only an estimate.",
+          "One exposed face cannot show how much the thickness changes across an entire hillside."
+        ],
+        "s5": [
+          "A stripe can come from sediment laid down before the soil formed.",
+          "A stripe is not necessarily a horizon just because it looks different from its neighbors.",
+          "Deposition can bury an old surface layer under new sediment.",
+          "A dark band deep in a profile could therefore be an old A horizon.",
+          "A sample of the band itself offers more evidence than its position alone."
+        ]
+      },
+      "words": {
+        "soil profile": "A vertical view showing how soil varies with depth.",
+        "horizon": "A layer distinguished by changes that happened as soil formed.",
+        "organic matter": "Material made by living things or left by their remains.",
+        "eluviation": "Loss of material from a soil layer as water carries it away.",
+        "illuviation": "Accumulation of material carried into a soil layer."
+      },
+      "quiz": [
+        {"q": "A pale band sits above soil with clay coatings on its grains. Which explanation fits both clues?", "choices": ["Clay moved upward into the pale band", "Clay was removed from the higher band and deposited lower down", "Fresh leaves colored the lower band without any clay movement"], "answer": 1, "why": "Loss above and buildup below could explain the pale band and the clay coatings together."},
+        {"q": "A dark patch expands just after rain. What would best test whether it marks a horizon?", "choices": ["Compare it with a wet patch of the same color elsewhere", "Measure how far the rainwater flowed downhill", "Compare the layers again when the soil has similar moisture throughout"], "answer": 2, "why": "Matching moisture makes it easier to tell a lasting color difference from temporary darkening."},
+        {"q": "A flood lays new sediment over a grassland. What might a later profile show?", "choices": ["An older dark surface layer underneath the newer sediment", "An older surface layer shifted to the top of the new sediment", "An older surface layer made paler simply by being covered"], "answer": 0, "why": "The flood can leave the former surface in place while adding material on top."},
+        {"q": "A horizon is 12 centimeters thick in one pit. What would best reveal whether that thickness is typical across the hill?", "choices": ["Measure the same boundary twice at the same pit", "Measure the horizon in several profiles across the hill", "Compare the color of the surface soil at several spots"], "answer": 1, "why": "Several profiles reveal differences in thickness that repeat measurements at one spot cannot."},
+        {"q": "Which observation most strengthens the case that a stripe was shaped by soil formation rather than simply deposited?", "choices": ["The stripe stands out in a photograph", "The stripe contains a mix of grain sizes", "Clay coats pore walls inside the stripe"], "answer": 2, "why": "Clay lining spaces in the soil points to movement and deposition within the layer."}
+      ],
+      "howWeKnow": [
+        "The FAO profile diagram shows how layer positions can be recorded against depth.",
+        "The Iowa State soil judging guide describes clay coatings that help distinguish transported clay from loose grains."
+      ],
+      "openQuestion": "How will changes in seasonal rainfall affect the rate of clay movement between horizons in different soils?",
+      "sources": [
+        {"title": "Soil horizon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Soil_horizon"},
+        {"title": "Soil and Water (FAO)", "url": "https://www.fao.org/4/r4082e/r4082e03.htm"},
+        {"title": "Soil Texture (Soil Judging in Iowa, Iowa State University)", "url": "https://iastate.pressbooks.pub/isudp-2026-254/chapter/soil-texture/"}
+      ]
+    }
+  },
+  "soil-texture": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Some soil grains are big enough to pick out in a close photo.",
+          "Those grains may be sand, the biggest of the three soil grain groups.",
+          "Silt is finer than sand, and clay is finer still.",
+          "Clay pieces are so tiny that a smudge can hold many more than you can see."
+        ],
+        "s2": [
+          "Soil texture describes how much sand, silt, and clay are in the mix.",
+          "Pebbles do not count when scientists name a soil's texture.",
+          "A soil called loam has a mix where no one grain group dominates how it behaves.",
+          "Loam does not need equal amounts of all three groups."
+        ],
+        "s3": [
+          "Water changes how soil feels without changing the sizes of its grains.",
+          "Moist soil with plenty of clay can stick together when squeezed.",
+          "That same soil can feel hard after drying.",
+          "In soils with many large gaps, water often passes through faster.",
+          "Sandy soils often have larger gaps than soils rich in clay."
+        ],
+        "s4": [
+          "Sand grains feel gritty when they rub against your fingers.",
+          "A pinch of dry silt can feel soft and powdery.",
+          "Soil testers press moist soil into a flat strip called a ribbon.",
+          "A sample that makes a long ribbon often has more clay than one that quickly crumbles."
+        ],
+        "s5": [
+          "Two brown soils can have very different mixes of grains.",
+          "One might feel scratchy while the other feels smooth.",
+          "Even layers from the same spot can have different textures.",
+          "Scientists can test samples from each layer instead of guessing from the surface."
+        ]
+      },
+      "words": {
+        "soil texture": "The mix of sand, silt, and clay in soil.",
+        "silt": "Grains smaller than sand but larger than clay.",
+        "loam": "Soil with a mix of sand, silt, and clay that behave in a balanced way.",
+        "ribbon": "A flat strip made by pressing moist soil between fingers."
+      },
+      "quiz": [
+        {"q": "Two brown soils look alike. What is the best way to compare their textures?", "choices": ["Compare how they feel when equally moist", "Compare how dark they look in sunlight", "Compare how many pebbles lie on top"], "answer": 0, "why": "Feel gives clues to grain size, and using similar moisture makes the comparison fairer."},
+        {"q": "What happens to the texture when the same soil dries without losing any grains?", "choices": ["It becomes a sandier texture", "It stays the same even if the feel changes", "It becomes a more clay-rich texture"], "answer": 1, "why": "Drying changes the amount of water, not the grain mix."},
+        {"q": "Which moist sample most likely has more clay?", "choices": ["The one that feels gritty and falls apart", "The one that feels powdery and barely holds together", "The one that sticks and presses into a long strip"], "answer": 2, "why": "A moist sample that stays together as a strip often contains plenty of clay."},
+        {"q": "Why can water often pass through sandy soil quickly?", "choices": ["The spaces between the grains are often larger", "The grains tend to turn into silt when wet", "The grains usually stick tightly together when wet"], "answer": 0, "why": "Larger connected spaces give water an easier path."}
+      ],
+      "howWeKnow": [
+        "Iowa State's field guide compares what sand, silt, and clay feel like.",
+        "The FAO shows water entering sand faster than clay in a comparison using two containers."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Soil Texture (Soil Judging in Iowa, Iowa State University)", "url": "https://iastate.pressbooks.pub/isudp-2026-254/chapter/soil-texture/"},
+        {"title": "Soil and Water (FAO)", "url": "https://www.fao.org/4/r4082e/r4082e03.htm"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Soil texture describes the shares of sand, silt, and clay by dry mass.",
+          "In the USDA system, those shares are measured in the soil portion smaller than 2 millimeters.",
+          "Sand ranges from 0.05 millimeters up to that cutoff.",
+          "Silt starts at 0.002 millimeters and stops where sand begins.",
+          "Clay particles are smaller than 0.002 millimeters."
+        ],
+        "s2": [
+          "The texture triangle is a chart that matches three grain percentages to a texture name.",
+          "The percentages of the three sizes add up to 100 within the part being classified.",
+          "Loam is a texture class in which the three sizes have a relatively balanced influence on soil behavior.",
+          "A sample with 40 percent sand, 40 percent silt, and 20 percent clay is one example.",
+          "A sample with roughly a third of each size is instead classed as clay loam."
+        ],
+        "s3": [
+          "A pore is a space in the soil that can hold air or water.",
+          "Sandy soils often have larger pores than clay-rich soils.",
+          "Water can enter quickly when those larger spaces connect.",
+          "Soil structure is the way particles group together into clumps.",
+          "Spaces between clumps can alter water flow even when grain sizes stay the same."
+        ],
+        "s4": [
+          "In the field, a long strip of pressed moist soil can point to a higher clay content.",
+          "That strip gives an estimate rather than an exact percentage.",
+          "In a lab, sieves separate coarser particles by letting smaller ones pass through holes.",
+          "Sedimentation is the settling of particles through a liquid.",
+          "After clumps are broken apart, fine clay generally stays suspended longer than coarser grains."
+        ],
+        "s5": [
+          "Soils of the same color can belong to different texture classes.",
+          "The texture of one layer can differ from the texture of the soil just below it.",
+          "Clay carried down by water can coat grains in deeper layers.",
+          "Testing a mixture from both layers can hide a real difference between them.",
+          "A useful profile description reports texture separately for each layer sampled."
+        ]
+      },
+      "words": {
+        "soil texture": "The shares by dry mass of sand, silt, and clay in the fine part of soil.",
+        "texture triangle": "A chart for naming soil textures from three grain percentages.",
+        "loam": "A texture class in which sand, silt, and clay have relatively balanced effects.",
+        "pore": "An open space in soil that air or water can fill.",
+        "soil structure": "The way soil particles are grouped into clumps.",
+        "sedimentation": "The settling of particles through a liquid."
+      },
+      "quiz": [
+        {"q": "A sample contains many pebbles. Which comparison would fairly test whether it is sandier than another sample?", "choices": ["Compare sand as a share of the total mass, including pebbles", "Compare the weights of the pebbles in the two samples", "Compare sand percentages in the portion below 2 millimeters"], "answer": 2, "why": "USDA texture percentages compare the same size range in both samples."},
+        {"q": "Why can a soil with almost equal amounts of all three grain sizes be clay loam rather than loam?", "choices": ["Clay can have a strong effect without making up most of the mass", "Equal shares make all the grains the same size", "A texture chart gives the largest grains the most influence"], "answer": 0, "why": "Clay strongly affects how soil behaves, so equal shares do not guarantee a balanced texture."},
+        {"q": "Two samples have the same texture, but one takes in water faster. Which observation could explain the difference?", "choices": ["The faster sample has fewer connected spaces between clumps", "The faster sample has more connected spaces between clumps", "Both samples contain the same share of clay"], "answer": 1, "why": "Connected gaps can speed water flow even when the mix of grain sizes is unchanged."},
+        {"q": "After soil clumps are separated in water, which material should remain suspended longest?", "choices": ["The largest sand grains", "Most of the silt", "Much of the clay"], "answer": 2, "why": "Under similar conditions, the finest grains generally settle more slowly than larger ones."},
+        {"q": "Which sampling plan would best test whether clay content increases with depth?", "choices": ["Measure the clay percentage of each layer separately", "Mix all the layers and measure their combined clay percentage", "Compare how dark the layers look after a rain"], "answer": 0, "why": "Separate measurements preserve the difference between layers instead of averaging it away."}
+      ],
+      "howWeKnow": [
+        "Iowa State's particle size table and texture chart distinguish individual grain sizes from the names given to mixtures.",
+        "Lab methods estimate fine particle sizes from settling, while the ribbon test estimates texture from feel."
+      ],
+      "openQuestion": "How much do changes in soil structure over repeated droughts alter water entry in soils with the same texture?",
+      "sources": [
+        {"title": "Soil Texture (Soil Judging in Iowa, Iowa State University)", "url": "https://iastate.pressbooks.pub/isudp-2026-254/chapter/soil-texture/"},
+        {"title": "Soil and Water (FAO)", "url": "https://www.fao.org/4/r4082e/r4082e03.htm"},
+        {"title": "Soil texture (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Soil_texture"}
+      ]
+    }
+  },
+  "ocean-currents": {
+    "2": {
+      "sections": {
+        "s1": [
+          "On a map of the Atlantic, find the southeastern United States.",
+          "The Gulf Stream carries warm water north past Florida.",
+          "Off North Carolina, the flow heads out across the Atlantic.",
+          "A map arrow shows the direction water moves, not the edge of a river."
+        ],
+        "s2": [
+          "A current is water flowing from one place to another.",
+          "Wind can push the ocean's upper layers along.",
+          "There are also flows far below the waves.",
+          "Some deep flows start where surface water sinks."
+        ],
+        "s3": [
+          "Density tells how much matter fits into a given space.",
+          "Adding salt makes water denser when its temperature stays the same.",
+          "Cooling seawater can also increase its density.",
+          "If surface water becomes denser than water underneath, it can sink."
+        ],
+        "s4": [
+          "Compare the arrows for upper and deeper flows on an ocean diagram.",
+          "Water can move in different directions at different depths.",
+          "A picture of the surface cannot show every flow beneath it.",
+          "A warm current can carry heat toward places that receive less direct sunlight."
+        ],
+        "s5": [
+          "A tide is a regular rise or fall in sea level.",
+          "As the tide comes in, water may flow into a bay.",
+          "When the tide goes out, the flow may turn the other way.",
+          "The changing height and the moving water describe different parts of the same event."
+        ]
+      },
+      "words": {
+        "Gulf Stream": "A warm current that flows past Florida and across the North Atlantic.",
+        "current": "Water moving from place to place.",
+        "density": "How much matter is packed into a certain amount of space.",
+        "tide": "A regular change in the height of the sea."
+      },
+      "quiz": [
+        {"q": "What might happen where surface seawater becomes denser than water underneath?", "choices": ["It stays on top because it is colder", "It spreads only along the surface", "It sinks and can feed a deeper flow"], "answer": 2, "why": "Surface water that becomes denser than water below can sink and feed deeper currents."},
+        {"q": "What does a Gulf Stream arrow pointing north past Florida tell you?", "choices": ["Water is moving north there", "The sea is rising higher to the north", "Wind always blows north there"], "answer": 0, "why": "A current arrow marks the direction of water movement, not sea height or wind direction."},
+        {"q": "What suggests a bay's current is driven by the tide?", "choices": ["It always flows out at the same speed", "It often reverses around the same stages of the tide", "It grows stronger whenever the air warms"], "answer": 1, "why": "Tidal currents change in step with the regular rise and fall of the sea."},
+        {"q": "What does a warm current carry to cooler parts of the ocean?", "choices": ["Extra heat from the water's starting region", "Higher tides wherever the current goes", "Stronger wind at every point along its path"], "answer": 0, "why": "Water can carry heat as it moves from one region to another."}
+      ],
+      "howWeKnow": [
+        "NOAA shows satellite images of warm surface water tracing bends in the Gulf Stream.",
+        "NOAA describes tidal flows that repeat regularly enough for people to predict their timing."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "What is a current? (NOAA)", "url": "https://oceanservice.noaa.gov/facts/current.html"},
+        {"title": "How fast is the Gulf Stream? (NOAA)", "url": "https://oceanservice.noaa.gov/facts/gulfstreamspeed.html"},
+        {"title": "Thermohaline Circulation (NOAA)", "url": "https://oceanservice.noaa.gov/education/tutorial_currents/05conveyor1.html"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "An ocean current is a flow of seawater with a measurable direction and speed.",
+          "The Gulf Stream is a warm current that runs north past Florida.",
+          "Its route turns away from the coast near North Carolina.",
+          "NOAA gives about 6.4 kilometers per hour as its average speed.",
+          "The speed varies across the current and with depth."
+        ],
+        "s2": [
+          "Moving air transfers some of its motion to the water at the surface.",
+          "Across an ocean basin, winds help maintain flows that stretch for thousands of kilometers.",
+          "Density is the amount of mass in a given volume.",
+          "Density differences help drive currents thousands of meters below the surface.",
+          "The wind-driven and deeper flows are parts of a connected ocean."
+        ],
+        "s3": [
+          "Salinity measures how much dissolved salt seawater contains.",
+          "Higher salinity raises density when temperature stays the same.",
+          "Cooling seawater can raise its density even without adding salt.",
+          "As some seawater freezes, much of its salt stays in the surrounding liquid.",
+          "Where water becomes dense enough compared with water below, it can sink.",
+          "Thermohaline circulation is water movement driven by density differences related to temperature and salinity."
+        ],
+        "s4": [
+          "On April 16, 2013, a satellite captured a view of the Gulf Stream east of New Jersey.",
+          "The infrared image uses heat detected from the surface to show patterns in water temperature.",
+          "A warm ribbon can help reveal the path of the surface current.",
+          "One picture does not show how fast the ribbon is moving.",
+          "It also cannot reveal the path of cold water moving far below."
+        ],
+        "s5": [
+          "A tidal current is a flow linked to the regular rise and fall of the tide.",
+          "Water can flow into a bay while it is filling.",
+          "The flow can reverse as the bay empties.",
+          "At some locations, strong tidal currents reach eight knots, or about 15 kilometers per hour.",
+          "Such a current can move water quickly without carrying it far over a full cycle."
+        ]
+      },
+      "words": {
+        "ocean current": "A flow of seawater that can be described by speed and direction.",
+        "density": "Mass packed into a given volume.",
+        "salinity": "The amount of dissolved salt in seawater.",
+        "thermohaline circulation": "Water movement driven by density differences caused by temperature and salt.",
+        "tidal current": "Water flow tied to tides."
+      },
+      "quiz": [
+        {"q": "Two surface patches are equally cold, but one is saltier. Which is more likely to sink beneath the other?", "choices": ["The saltier patch because it has more mass per volume", "The fresher patch because it has less dissolved salt", "Neither patch because equal temperatures mean equal densities"], "answer": 0, "why": "For the comparison given, more dissolved salt makes the saltier patch denser."},
+        {"q": "A single infrared picture shows a warm ribbon offshore. What does it support most directly?", "choices": ["The speed of the water within the ribbon", "The position of a band of warm surface water", "The direction of water several kilometers below it"], "answer": 1, "why": "The image shows a temperature pattern at one time, not the speed or direction of deep water."},
+        {"q": "A bay current reverses at predictable times even on calm days. Which cause is most consistent with this evidence?", "choices": ["Shifting wind over the bay", "Seasonal changes in water temperature", "Water filling and draining the bay with the tides"], "answer": 2, "why": "A regular reversal on calm days fits tidal filling and draining better than wind or seasonal changes."},
+        {"q": "Fresh meltwater mixes into cold North Atlantic surface water without changing its temperature. How could this affect sinking?", "choices": ["Lower density could make sinking less likely", "Higher density could make sinking more likely", "Unchanged temperature would keep density unchanged"], "answer": 0, "why": "Adding freshwater lowers salinity, reducing density when temperature is unchanged."},
+        {"q": "Two currents flow equally fast, but one reverses halfway through the day. Which comparison is best?", "choices": ["The steady current should return nearer its starting point", "The reversing current may finish nearer its starting point", "Both must finish equally far away because their speeds match"], "answer": 1, "why": "Opposite movements can cancel, so equal speeds do not guarantee equal distances from the starting point."}
+      ],
+      "howWeKnow": [
+        "NOAA's dated infrared image shows warm bends in the Gulf Stream against cooler surface water.",
+        "NOAA reports current speeds separately from the image and describes predictable changes in tidal flow."
+      ],
+      "openQuestion": "How much will warming and added freshwater change the strength of deep North Atlantic circulation over the coming decades?",
+      "sources": [
+        {"title": "What is a current? (NOAA)", "url": "https://oceanservice.noaa.gov/facts/current.html"},
+        {"title": "How fast is the Gulf Stream? (NOAA)", "url": "https://oceanservice.noaa.gov/facts/gulfstreamspeed.html"},
+        {"title": "Thermohaline Circulation (NOAA)", "url": "https://oceanservice.noaa.gov/education/tutorial_currents/05conveyor1.html"}
+      ]
+    }
+  },
+  "ocean-upwelling": {
+    "2": {
+      "sections": {
+        "s1": [
+          "In a side view of a coast, find where the ocean meets the land.",
+          "Look for a place where surface water moves away from land.",
+          "A second arrow can show water coming up from below.",
+          "Together, the arrows show how the moving water near shore gets replaced."
+        ],
+        "s2": [
+          "Upwelling happens when water from deeper in the ocean moves toward the surface.",
+          "Wind blowing along some coasts can help move the upper water away from shore.",
+          "Water from below rises to take its place.",
+          "The rising water is often cooler than the water it replaces."
+        ],
+        "s3": [
+          "Rising water often carries extra nutrients, materials that living things need to grow.",
+          "Phytoplankton are tiny drifting organisms that use sunlight to grow.",
+          "They can grow faster when upwelling supplies nutrients near the sunny surface.",
+          "These tiny organisms help feed other ocean life."
+        ],
+        "s4": [
+          "On a map of water temperatures, look for cool patches close to shore.",
+          "Check whether the wind has been blowing in a direction that could move water offshore.",
+          "Cool water alone does not show why it cooled.",
+          "The two clues together can help scientists decide where to look more closely."
+        ],
+        "s5": [
+          "Water can rise even far from land if surface water moves apart.",
+          "Around San Francisco, coastal upwelling often happens in summer.",
+          "Changing winds can instead pile surface water against the shore.",
+          "When that water sinks, the process is called downwelling."
+        ]
+      },
+      "words": {
+        "upwelling": "Water rising from deeper in the ocean toward the surface.",
+        "nutrients": "Materials living things need to grow.",
+        "phytoplankton": "Tiny drifting organisms that use sunlight to grow.",
+        "downwelling": "Surface water sinking into deeper parts of the ocean."
+      },
+      "quiz": [
+        {"q": "What can happen after the wind helps move surface water away from a coast?", "choices": ["Deeper water rises toward the surface", "Deeper water always sinks farther", "The surface water stays in place"], "answer": 0, "why": "Water from below can replace the surface water that moved away."},
+        {"q": "Which pair of clues is stronger evidence of coastal upwelling?", "choices": ["Cool air and a higher tide", "Warm nearshore water and tall waves", "Cool nearshore water and wind that helps move surface water offshore"], "answer": 2, "why": "The wind explains why surface water could move away, and the cool patch fits replacement from below."},
+        {"q": "How can upwelling help feed fish without bringing fish up from deep water?", "choices": ["It blocks sunlight and stops tiny drifters from growing", "It brings nutrients that help tiny drifters grow", "It keeps all of the nutrients away from the surface"], "answer": 1, "why": "Tiny drifters can grow with the added nutrients and provide food for other ocean life."},
+        {"q": "What might happen if surface water piles up against a coast instead of moving away?", "choices": ["Some of it may sink", "Water below must rise faster", "Surface water must stop moving altogether"], "answer": 0, "why": "Water pushed together can sink instead of being replaced by rising water."}
+      ],
+      "howWeKnow": [
+        "NOAA's coastal diagram shows where rising water replaces surface water pushed away from shore.",
+        "The NOAA West Coast example links summer winds with cold coastal water near San Francisco."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "What is upwelling? (NOAA)", "url": "https://oceanservice.noaa.gov/facts/upwelling.html"},
+        {"title": "Upwelling (NOAA National Ocean Service Education)", "url": "https://oceanservice.noaa.gov/education/tutorial_currents/03coastal4.html"},
+        {"title": "Upwelling (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Upwelling"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Upwelling is the flow of deeper seawater toward the surface.",
+          "Off the California coast, it can make nearshore water cooler than water farther offshore.",
+          "Around San Francisco, summer winds often favor this pattern.",
+          "On a map, cooler surface water is a clue about where upwelling may be happening.",
+          "A cool patch alone does not prove that water rose from below."
+        ],
+        "s2": [
+          "The Coriolis effect is the apparent sideways deflection of motion when viewed from the rotating Earth.",
+          "Ekman transport is the combined movement of the upper ocean layers driven by wind on a rotating Earth.",
+          "In a simple model, the combined movement points about 90 degrees from the wind direction.",
+          "The movement is to the wind's right in the Northern Hemisphere.",
+          "In the Southern Hemisphere, it is to the wind's left.",
+          "Where that movement takes surface water away from a coast, deeper water rises to replace it."
+        ],
+        "s3": [
+          "Bits of once living material sink from surface water.",
+          "As they break down, they release nutrients into the deeper water.",
+          "Upwelling can return some of those nutrients to the sunlit surface layer.",
+          "Phytoplankton are tiny drifting organisms that use light to make food.",
+          "More available nutrients can help these organisms grow when enough light is present.",
+          "Their growth can support the animals that feed on them."
+        ],
+        "s4": [
+          "Chlorophyll is a green coloring material that helps phytoplankton capture light.",
+          "Satellites use ocean color to estimate the amount of chlorophyll near the surface.",
+          "NASA reports these estimates in milligrams of chlorophyll per cubic meter of seawater.",
+          "A cool strip with extra chlorophyll fits the pattern expected from upwelling.",
+          "Wind records can show whether surface water was likely pushed away from the coast.",
+          "Comparing these clues is more useful than treating any one of them as proof."
+        ],
+        "s5": [
+          "Downwelling is the sinking of surface water into the ocean below.",
+          "A wind reversal can send upper water toward shore instead of away from it.",
+          "The surface water that gathers there can then sink.",
+          "Near the equator in the Pacific, surface water can spread away on both sides.",
+          "Deeper water can rise between those flows without any coast nearby."
+        ]
+      },
+      "words": {
+        "upwelling": "The rise of deeper ocean water toward the surface.",
+        "Coriolis effect": "The apparent turn in moving air or water as seen from the rotating Earth.",
+        "Ekman transport": "The net movement across the wind of the upper water layers in a rotating ocean.",
+        "phytoplankton": "Microscopic drifters that use sunlight to make food.",
+        "chlorophyll": "A green coloring material that absorbs light used to make food.",
+        "downwelling": "Sinking of water from the surface into deeper water."
+      },
+      "quiz": [
+        {"q": "A wind blows south along a Northern Hemisphere coast with ocean to the west. What does the simple transport model predict?", "choices": ["Upper water moves mainly east toward land", "Upper water moves mainly west away from land", "Upper water moves mainly south along the shore"], "answer": 1, "why": "West is to the right of a southward motion, so the combined upper flow heads offshore in the model."},
+        {"q": "A satellite sees cold water near a coast. What additional evidence best supports an upwelling explanation?", "choices": ["The air above the cold patch is also cold", "Waves are tall near the cold patch", "Recent winds favored offshore transport and chlorophyll later increased"], "answer": 2, "why": "Those clues point to removal of surface water and a possible response to nutrients brought from below."},
+        {"q": "Suppose equally nutrient-rich water rises at two sites, but much less light reaches one. What difference might you expect?", "choices": ["Phytoplankton may grow more slowly at the darker site", "Phytoplankton must grow equally fast at both sites", "Phytoplankton must grow faster at the darker site"], "answer": 0, "why": "A supply of nutrients cannot replace the light phytoplankton need."},
+        {"q": "If a change in wind starts pushing upper water toward the coast, what may happen there?", "choices": ["Upwelling must continue at the same rate", "Surface water can build up and sink", "Surface water must spread farther offshore"], "answer": 1, "why": "Transport toward shore can pile up water that then moves downward."},
+        {"q": "Why can the equatorial Pacific have upwelling even far from land?", "choices": ["Winds push water together at the surface", "Breaking waves mix surface water without removing it", "Surface water spreads apart, making room for water from below"], "answer": 2, "why": "What matters is the movement of surface water away from an area, not whether it is next to land."}
+      ],
+      "howWeKnow": [
+        "NOAA links recurring summer winds along the United States West Coast with cold coastal water near San Francisco.",
+        "NASA's Aqua satellite maps show high chlorophyll near the equator, where cool, nutrient-rich water often rises."
+      ],
+      "openQuestion": "How will future coastal wind changes affect whether phytoplankton growth matches the feeding season of young fish?",
+      "sources": [
+        {"title": "What is upwelling? (NOAA)", "url": "https://oceanservice.noaa.gov/facts/upwelling.html"},
+        {"title": "Upwelling (NOAA National Ocean Service Education)", "url": "https://oceanservice.noaa.gov/education/tutorial_currents/03coastal4.html"},
+        {"title": "Upwelling (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Upwelling"},
+        {"title": "The Ekman Spiral (NOAA National Ocean Service Education)", "url": "https://oceanservice.noaa.gov/education/tutorial_currents/04currents4.html"},
+        {"title": "Chlorophyll (NASA Earth Observatory)", "url": "https://science.nasa.gov/earth/earth-observatory/global-maps/chlorophyll/"}
+      ]
+    }
+  }
+}

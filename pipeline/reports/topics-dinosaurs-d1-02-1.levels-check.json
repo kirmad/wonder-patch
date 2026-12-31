@@ -1,0 +1,105 @@
+{
+  "digest": "11b2cb11df315a409eb46af68352fee0cb6cd446f98d06b031f3c7d6228e4c98",
+  "entries": {
+    "galeamopus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Tschopp and Mateus (2017): Osteology of Galeamopus pabsti",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5417106/"
+        },
+        {
+          "title": "Galeamopus: classification, specimens, and geological setting",
+          "url": "https://en.wikipedia.org/wiki/Galeamopus"
+        }
+      ],
+      "fixes": [
+        "Qualified reproductive maturity as an inference: the 2017 paper associates the specimen's microscopic bone stage with probable sexual maturity, not directly observed reproduction.",
+        "Replaced attached ribs with ribs preserved beside matching vertebrae; the paper reports unfused cervical ribs and closely associated or partly articulated ribs at the neck-to-back boundary.",
+        "Separated the evidence summary into single-idea sentences and revised quiz distractors and the missing-tail question to avoid implausible alternatives or ambiguous gaps."
+      ],
+      "uncertain": [
+        "The 2017 study supports paired tooth wear patches, but exact preferred plants and feeding-height partitioning remain interpretations rather than observed behavior.",
+        "The roughly 155-million-year age concerns the Galeamopus hayi occurrence; the paper reports a younger dated Colorado quarry for Galeamopus pabsti, so it must not become a single date for every specimen.",
+        "No independently read reference established Level 1's approximately 23-meter estimate for Galeamopus hayi; this audit does not establish that the estimate is false."
+      ],
+      "level1Differences": [
+        "Level 1 gives about 23 meters for Galeamopus hayi. Add a traceable source for that particular body-length reconstruction or omit the figure pending verification; neither the independently read reference article nor the 2017 Galeamopus pabsti study substantiates that number. This is an evidence gap, not a demonstrated contradictory measurement."
+      ]
+    },
+    "inawentu": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Filippi and colleagues: Inawentu description, accepted manuscript in CONICET",
+          "url": "https://ri.conicet.gov.ar/server/api/core/bitstreams/3a3ad7b4-c678-4903-9be4-a57d03c085e6/content"
+        },
+        {
+          "title": "Inawentu: anatomy, classification, and fossil setting",
+          "url": "https://en.wikipedia.org/wiki/Inawentu"
+        }
+      ],
+      "fixes": [
+        "Located the inferred multidirectional movement near the base of the neck and described movement of the whole neck, matching the manuscript's proposed neck-to-back pivot.",
+        "Replaced the unrestricted lowest-count claim with an unusually low count, avoiding certainty beyond the limited sample of complete titanosaur necks.",
+        "Clarified that several titanosaurs from one formation demonstrate regional diversity without proving that all lived together.",
+        "Revised quiz alternatives to distinguish direct fossil observations from inferences about movement, diet, and age."
+      ],
+      "uncertain": [
+        "Low feeding and multidirectional neck movement are anatomical interpretations; the bones do not establish usual feeding height or exact movement ranges.",
+        "The accepted manuscript supports twelve neck vertebrae, a Santonian age, and a 30-centimeter sandy flood deposit above the fossil-bearing mudstone.",
+        "Closest relatives remain unsettled; the independently read reference summarizes differing published family trees."
+      ],
+      "level1Differences": [
+        "Level 1's introduction and facts give an approximately ten-meter body length. The independently read original description provides no total-length estimate and documents a skeleton lacking the tail and limbs. Supply a documented reconstruction or replace the numerical estimate with an explicit statement that total length is uncertain."
+      ]
+    },
+    "jinchuanloong": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Li and colleagues (2025): A new eusauropod from the Middle Jurassic of Gansu, full text through NCBI BioC",
+          "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC12102329/ascii"
+        },
+        {
+          "title": "Jinchuanloong: discovery, anatomy, and geological setting",
+          "url": "https://en.wikipedia.org/wiki/Jinchuanloong"
+        }
+      ],
+      "fixes": [
+        "Replaced the inaccessible article-page link with the NCBI BioC endpoint through which the full original paper was independently read.",
+        "Separated skeletal-development evidence from geological dating in howWeKnow so each sentence presents one idea.",
+        "Improved quiz distractors and specified a similar growth stage rather than the ambiguous similar age when testing the length estimate."
+      ],
+      "uncertain": [
+        "The paper supports a 31-centimeter skull, five front neck vertebrae, 29 middle-to-rear tail vertebrae, and an approximately five-meter separation used in the roughly ten-meter reconstruction.",
+        "Unfused skeletal components support incomplete skeletal maturity, not a precise age or known adult body size.",
+        "Burial deformation may affect apparent snout breadth; the late Bathonian assignment comes from associated fossil assemblages, not a direct numerical date on the skeleton."
+      ],
+      "level1Differences": []
+    },
+    "jobaria": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "University of Chicago: Jobaria discovery announcement and original interpretations",
+          "url": "https://paulsereno.uchicago.edu/discoveries/jobaria_tiguidensis/paul_serenos_press_release/"
+        },
+        {
+          "title": "Jobaria: skeleton, size estimates, relationships, and revised geological age",
+          "url": "https://en.wikipedia.org/wiki/Jobaria"
+        }
+      ],
+      "fixes": [
+        "Revised Level 2 quiz alternatives to distinguish anatomy from behavioral frequency and the animal's size from the geological age of its rocks."
+      ],
+      "uncertain": [
+        "The discovery announcement's approximately 135-million-year Early Cretaceous age is historical; the independently read reference summarizes the later Middle to early Late Jurassic reassessment. Precise age remains uncertain.",
+        "The roughly 16-to-18-meter range summarizes different published reconstructions, not a direct measurement or a demonstrated range of adult sizes.",
+        "Elephant comparisons concern whether rearing was possible, not whether it was usual. Mixed-age bones alone do not prove a living herd.",
+        "Published analyses differ on Jobaria's exact position among sauropods; the broad sauropod classification is appropriate at both levels."
+      ],
+      "level1Differences": []
+    }
+  }
+}

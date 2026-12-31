@@ -1,0 +1,111 @@
+{
+  "digest": "9ac0162cbf009734ec7beb2bb2b948afcc6aaa3aca1879d32a04c4219d09e121",
+  "entries": {
+    "angolatitan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Mateus and colleagues (2011): Angolatitan adamastor, a new sauropod dinosaur and the first record from Angola",
+          "url": "https://www.scielo.br/j/aabc/a/ywGbVKj396nmGs6xN4SbtFz/?lang=en"
+        },
+        {
+          "title": "Wikipedia: Angolatitan",
+          "url": "https://en.wikipedia.org/wiki/Angolatitan"
+        },
+        {
+          "title": "Open Paleo: Angolatitan genus record and cited age revision",
+          "url": "https://open-paleo.org/genus/angolatitan/"
+        }
+      ],
+      "fixes": [
+        "Clarified that the large limb bone belongs to the front leg and supplied its reported 110-centimeter length in Level 3; Wikipedia identifies this measurement as the humerus.",
+        "Separated the ammonite definition from the revised-age claim and distinguished dating the Iembe locality from precisely dating the skeleton. The 2011 paper uses late Turonian, while the read Wikipedia and Open Paleo accounts report a later Coniacian reassignment.",
+        "Replaced wording suggesting local coexistence with titanosaurs: the discovery paper supports survival of a non-titanosaurian branch during a period of titanosaur abundance, not a confirmed shared fossil bed."
+      ],
+      "uncertain": [
+        "The approximately 13-meter body length is a reconstruction reported by Open Paleo, not a measurement of a complete skeleton; only a partial right forelimb is known.",
+        "The later Coniacian reassignment was checked through Wikipedia and Open Paleo. The cited 2019 chapter could not be read because its host returned a browser challenge, so no exact burial age is asserted.",
+        "Plant eating and a long neck are inferred from sauropod relationships; the preserved limb does not reveal particular food plants or neck length."
+      ],
+      "level1Differences": []
+    },
+    "niebla": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "CONICET: A new medium-sized abelisaurid from the Maastrichtian Allen Formation of Northern Patagonia",
+          "url": "https://bicyt.conicet.gov.ar/fichas/produccion/en/12002628"
+        },
+        {
+          "title": "Wikipedia: Niebla antiqua",
+          "url": "https://en.wikipedia.org/wiki/Niebla_antiqua"
+        }
+      ],
+      "fixes": [
+        "Replaced the repository link that returned only a DSpace application shell with CONICET's readable study abstract in both levels. The abstract independently confirms adult maturity from bone tissue, the preserved skeletal regions, abelisaurid classification, and the Maastrichtian northern Patagonian setting."
+      ],
+      "uncertain": [
+        "The 4 to 4.5-meter length is an estimate from an incomplete skeleton, not a direct full-body measurement.",
+        "Bone tissue supports adult maturity for the known individual, but that individual cannot establish the range of adult sizes.",
+        "Other animals from the Allen Formation are possible ecological associates, not demonstrated prey; the shoulder resemblance to Carnotaurus does not establish identical hunting behavior."
+      ],
+      "level1Differences": []
+    },
+    "rajasaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Natural History Museum: Rajasaurus",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/rajasaurus.html"
+        },
+        {
+          "title": "Wikipedia: Rajasaurus",
+          "url": "https://en.wikipedia.org/wiki/Rajasaurus"
+        },
+        {
+          "title": "Open Paleo: bibliographic record and summary of Wilson and colleagues (2003)",
+          "url": "https://open-paleo.org/reference/wilson2003a/"
+        }
+      ],
+      "fixes": [
+        "Aligned the Level 2 length estimate with the 6.6 meters used in Level 1, Level 3, and the Natural History Museum entry.",
+        "Reworked two Level 2 quiz items to compare plausible anatomical evidence and distinguish inferred short arms from directly preserved arms; retained correct zero-based answer keys.",
+        "Relabeled the Open Paleo citation as a summary rather than implying that the full discovery study had been read."
+      ],
+      "uncertain": [
+        "The Natural History Museum treats short arms as an inference from relatives because Rajasaurus arm fossils are unknown.",
+        "The horn's function remains uncertain; display and physical contact are possibilities, not observed behavior.",
+        "The skeleton's position below egg-bearing limestone was checked through Open Paleo's summary of the discovery study, not the original full paper; that position does not identify the egg layer."
+      ],
+      "level1Differences": []
+    },
+    "sinraptor": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Sinraptor",
+          "url": "https://en.wikipedia.org/wiki/Sinraptor"
+        },
+        {
+          "title": "Hendrickx and colleagues (2020): Dental anatomy of the apex predator Sinraptor dongi, abstract via Crossref",
+          "url": "https://api.crossref.org/works/10.1139/cjes-2019-0231"
+        },
+        {
+          "title": "Xu and colleagues (2022): The Shishugou Fauna of the Middle-Late Jurassic Transition Period, abstract via Crossref",
+          "url": "https://api.crossref.org/works/10.1111/1755-6724.14996"
+        }
+      ],
+      "fixes": [
+        "Explicitly distinguished Sinraptor's Late Jurassic occurrence from the roughly 164 to 159-million-year range for the wider Shishugou fauna, which spans the Middle-Late Jurassic transition."
+      ],
+      "uncertain": [
+        "The dental study supports different functions for front and side teeth and similarity to Allosaurus, but it does not document particular prey; stegosaurs remain a possibility.",
+        "The wider fauna's radiometric age range is not a precise date for the Sinraptor skeleton.",
+        "The healed rib records survival after injury, while the skull marks do not identify the animal responsible."
+      ],
+      "level1Differences": [
+        "Level 1 s5 and its third quiz present teeth as the certain cause of the skull marks. Qualify this as an interpretation and adjust the quiz accordingly, matching the cautious wording in Levels 2 and 3. The Wikipedia injury account describes tooth-like grooves and punctures but supplies no identified biter; the dental study does not independently establish the cause of these injuries."
+      ]
+    }
+  }
+}

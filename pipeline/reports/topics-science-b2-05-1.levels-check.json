@@ -1,0 +1,128 @@
+{
+  "digest": "cc6dd552a3498e484ce009be07dadaf43acf46148baa0b053313b8751c7ef1e4",
+  "entries": {
+    "decomposers": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e: Characteristics of Fungi",
+          "url": "https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi"
+        },
+        {
+          "title": "OpenStax Biology 2e: Energy Flow through Ecosystems",
+          "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems"
+        },
+        {
+          "title": "Keuskamp and colleagues: Tea Bag Index study abstract, Crossref",
+          "url": "https://api.crossref.org/works/10.1111/2041-210X.12097"
+        },
+        {
+          "title": "Tea Bag Index: Frequently asked questions",
+          "url": "https://www.teatime4science.org/faq/"
+        }
+      ],
+      "fixes": [
+        "Used OpenStax for fungal digestion outside cells, absorption, and nutrient recycling; replaced the unverified decomposer citation.",
+        "Added the project's damaged-bag warning so tea loss is not automatically attributed to decomposition.",
+        "Matched timing to the project's three-month guidance and explained that Tea Bag Index estimates depend on different decay stages.",
+        "Clarified that the stabilization estimate concerns remaining easily decomposed material, not simply an inherently resistant fraction.",
+        "Revised quiz choices and evidence descriptions to match the sources actually examined."
+      ],
+      "uncertain": [
+        "The project FAQ describes assumptions and possible measurement biases; tea estimates do not establish how long actual forest leaves or soil carbon persist."
+      ],
+      "level1Differences": []
+    },
+    "mutualism": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Mutualism (biology)",
+          "url": "https://en.wikipedia.org/wiki/Mutualism_(biology)"
+        },
+        {
+          "title": "Wikipedia: Bluestreak cleaner wrasse",
+          "url": "https://en.wikipedia.org/wiki/Bluestreak_cleaner_wrasse"
+        },
+        {
+          "title": "Cleaner wrasse prefer client mucus: study abstract, Europe PMC",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1098%2Frsbl.2003.0077&format=json&resultType=core"
+        },
+        {
+          "title": "Cleaner fish drives local fish diversity on coral reefs: study abstract, Europe PMC",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Cleaner+Fish+Drives+Local+Fish+Diversity+on+Coral+Reefs%22&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Removed an unsupported claim about the cleaner's search effort and simplified the first ectoparasite explanation.",
+        "Explained gnathiids as tiny crustaceans rather than introducing an unexplained animal name.",
+        "Changed the final Level 3 question to compare client health with and without cleaner access; bite counts alone cannot establish net benefit.",
+        "Improved Level 2 quiz contrasts while retaining the distinction between parasite removal and mucus feeding.",
+        "Confirmed the plate experiment's mucus and parasite preferences and the separate experiment's 18-month exclusion and visitor-versus-resident distinction."
+      ],
+      "uncertain": [
+        "Plate preferences and reef visitor counts do not measure the net health benefit of every cleaning visit; the text retains those limits."
+      ],
+      "level1Differences": [
+        "Level 1 s5 says finding food helps both fish without qualification, and s2 presents parasite reduction as guaranteed. Revise these claims to describe visits that remove parasites and say cleaning can benefit clients. The food-choice experiment (10.1098/rsbl.2003.0077) found cleaners preferred client mucus to common gnathiid parasites, demonstrating a conflict of interests; not every meal helps the client. Level 1 was left unchanged."
+      ]
+    },
+    "competition-for-resources": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Competition (biology)",
+          "url": "https://en.wikipedia.org/wiki/Competition_(biology)"
+        },
+        {
+          "title": "Competition for light causes plant biodiversity loss after eutrophication: study abstract, Europe PMC",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscience.1169640&format=json&resultType=core"
+        },
+        {
+          "title": "Competition for Light Causes Plant Biodiversity Loss After Eutrophication: Crossref record",
+          "url": "https://api.crossref.org/works/10.1126/science.1169640"
+        },
+        {
+          "title": "OpenStax Biology 2e: Energy Flow through Ecosystems",
+          "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems"
+        }
+      ],
+      "fixes": [
+        "Made resource scarcity explicit in the Level 2 competition explanation and glossary, consistent with the competition reference and Level 1.",
+        "Revised quiz distractors to focus on light, resource availability, and the difference between plant numbers and species counts.",
+        "Verified the 2009 study's understory-light intervention, prevention of diversity loss, and absence of a detectable soil-resource contribution in those experimental communities."
+      ],
+      "uncertain": [
+        "The light experiment does not establish that belowground competition is unimportant in other grasslands; the Level 3 scope limitation is retained."
+      ],
+      "level1Differences": []
+    },
+    "biodiversity": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Biodiversity",
+          "url": "https://en.wikipedia.org/wiki/Biodiversity"
+        },
+        {
+          "title": "Wikipedia: Species diversity",
+          "url": "https://en.wikipedia.org/wiki/Species_diversity"
+        },
+        {
+          "title": "Biodiversity increases the resistance of ecosystem productivity to climate extremes: study abstract, Europe PMC",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fnature15374&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Changed Level 2's claim about what usually happens to the study-supported statement about average productivity changes.",
+        "Clarified that evenness concerns relative abundance, avoiding wording that could suggest spatial spacing.",
+        "Improved the equal-search-time quiz choices.",
+        "Verified 46 experiments, the one-or-two versus 16-to-32 species groups, approximately 50 versus 25 percent productivity changes, and no detectable biodiversity dependence of recovery by one year."
+      ],
+      "uncertain": [
+        "The climate-study percentages are pooled changes, not guaranteed losses or predictions for an individual plot; no detectable recovery relationship is not proof of no possible effect."
+      ],
+      "level1Differences": []
+    }
+  }
+}

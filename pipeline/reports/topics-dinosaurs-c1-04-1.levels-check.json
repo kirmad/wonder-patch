@@ -1,0 +1,105 @@
+{
+  "digest": "14f1a9d12a123fe809d4f0de4f623731fac624041c7f6d08c2d8e47b8dc9c05f",
+  "entries": {
+    "therizinosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Therizinosaurus (Wikipedia; full text read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Therizinosaurus"
+        },
+        {
+          "title": "Dinosaur claws used for digging and display (University of Bristol via ScienceDaily)",
+          "url": "https://www.sciencedaily.com/releases/2023/02/230227132633.htm"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible ungual quiz distractors with competing measurement interpretations; Wikipedia distinguishes the claw bone from the full finger and hand."
+      ],
+      "uncertain": [
+        "Wikipedia describes incomplete remains: the nine-to-ten-meter body length and missing head are reconstructions, not measurements of a complete skeleton.",
+        "The Bristol modeling study supports poor claw performance under tested loads, but display remains an interpretation rather than directly observed behavior."
+      ],
+      "level1Differences": []
+    },
+    "oviraptor": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Oviraptor (Wikipedia; full text read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Oviraptor"
+        },
+        {
+          "title": "A theropod dinosaur embryo and the affinities of the Flaming Cliffs dinosaur eggs (Science, 1994; Europe PMC abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A17730398&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Qualified claims about the original adult's precise posture: Wikipedia's account of the 1999 reassessment says preparation separated the adult and nest.",
+        "Added reported lizard remains as a direct dietary clue at both levels and in Level 3 howWeKnow; Wikipedia reports their discovery in the original skeleton's body cavity.",
+        "Clarified that an embryo identifies its own family, not a particular adult parent, and revised distractors to test that distinction."
+      ],
+      "uncertain": [
+        "The 1994 embryo abstract identifies Oviraptoridae, not Oviraptor itself; the family-level shell comparison supports, but does not individually prove, parentage.",
+        "Brooding is supported by family-level nesting evidence, but the original adult's exact activity and Oviraptor's usual diet remain uncertain."
+      ],
+      "level1Differences": []
+    },
+    "gallimimus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Gallimimus (Wikipedia; full text read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Gallimimus"
+        },
+        {
+          "title": "Palaeontology. The beaks of ostrich dinosaurs (Nature, 2001; Europe PMC abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A11528466&format=json&resultType=core"
+        },
+        {
+          "title": "Feathered non-avian dinosaurs from North America provide insight into wing origins (Science, 2012; Europe PMC abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3AOrnithomimus+AND+TITLE_ABS%3Afeathers&format=json&resultType=core&pageSize=3"
+        }
+      ],
+      "fixes": [
+        "Changed the categorical claim of preserved beak tissue to recorded beak details; Wikipedia discusses an alternative interpretation as a natural cast of the beak's inner surface.",
+        "Replaced weak quiz distractors with competing explanations about growth, beak comparisons, feather evidence and running mechanics."
+      ],
+      "uncertain": [
+        "The 2001 Nature abstract proposes aquatic straining; Wikipedia also describes later arguments for plant processing, so the diet and ridge function remain qualified.",
+        "The 2012 Science abstract documents feathers in Ornithomimus, not Gallimimus; Gallimimus feathering remains an inference from a relative."
+      ],
+      "level1Differences": []
+    },
+    "coelophysis": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Coelophysis (Wikipedia; full text read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Coelophysis"
+        },
+        {
+          "title": "Dinos Large and Small, NNLs Got 'Em All (U.S. National Park Service)",
+          "url": "https://www.nps.gov/articles/000/nnl-dinosaurs.htm"
+        },
+        {
+          "title": "Coelophysis (Natural History Museum, London)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/coelophysis.html"
+        },
+        {
+          "title": "Osteohistology of a Triassic dinosaur population reveals highly variable growth trajectories typified early dinosaur ontogeny (Scientific Reports, 2022; Europe PMC abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3ACoelophysis+AND+TITLE_ABS%3Abonebed&format=json&resultType=core&pageSize=3"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible quiz distractors with competing interpretations of balance, fossil concentrations, individual variation and bone growth evidence."
+      ],
+      "uncertain": [
+        "Closely packed remains do not establish routine group living or pack hunting; Wikipedia discusses several possible accumulation and burial processes.",
+        "Source scope differs: the museum lists African records and a 225-to-190-million-year range, while Wikipedia separates African Megapnosaurus. The levels retain the Late Triassic U.S. scope.",
+        "The 2022 study supports estimated ages below one year to at least four years in 24 sampled individuals, not a maximum lifespan for the species."
+      ],
+      "level1Differences": []
+    }
+  }
+}

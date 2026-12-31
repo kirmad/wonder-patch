@@ -1,0 +1,99 @@
+{
+  "digest": "0458b89ff87b45e23017df79da7fa5679bf5eebea900a6c43c3b7bdf042e4d2f",
+  "entries": {
+    "zanabazar": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Zanabazar junior (Wikipedia; read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Zanabazar_junior"
+        },
+        {
+          "title": "Zanabazar genus diagnosis, Norell and colleagues, 2009 (Zenodo taxonomic treatment)",
+          "url": "https://zenodo.org/records/5454726"
+        }
+      ],
+      "fixes": [
+        "Retitled the Zenodo citation to identify the genus diagnosis actually available there, rather than imply access to the entire paper. The treatment independently supports the 272-millimeter skull measurement, braincase distinctions, name, locality and fossil-based age assignment."
+      ],
+      "uncertain": [
+        "The approximately 2.3-meter body length is a reconstruction, not a direct measurement of a complete skeleton. The preserved material does not establish its usual diet."
+      ],
+      "level1Differences": []
+    },
+    "acheroraptor": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Acheroraptor (Wikipedia; read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Acheroraptor"
+        },
+        {
+          "title": "Evans, Larson and Currie, 2013: original Acheroraptor description, abstract (Europe PMC)",
+          "url": "https://europepmc.org/article/MED/24248432"
+        }
+      ],
+      "fixes": [
+        "Replaced Level 2's definite long-snout reconstruction with the limits of the incomplete facial evidence. The independently read abstract diagnoses the animal using an almost complete maxilla, tooth ridges and jaw openings, not a complete snout.",
+        "Labeled the original-study citations as abstracts to match the material independently read. Checked the reported four-meter separation, 15 preserved lower-jaw sockets and competing family-tree placements against the Wikipedia account."
+      ],
+      "uncertain": [
+        "The separate lower jaw is referred material rather than a jaw preserved attached to the holotype. Proximity does not establish a single individual, and exact relationships within Dromaeosauridae remain unsettled.",
+        "The accessible original-study abstract does not independently establish the full snout proportions or a measured total body length. The Royal Ontario Museum discovery page returned HTTP 403 and was not used as evidence."
+      ],
+      "level1Differences": [
+        "Level 1's long-snout claim needs a directly supporting anatomical comparison or softer wording. The Evans and colleagues abstract and the Wikipedia specimen inventory establish incomplete jaw material; they do not independently demonstrate the complete snout proportions. This is a support limitation, not evidence that the snout was short."
+      ]
+    },
+    "achillobator": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Achillobator (Wikipedia; read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Achillobator"
+        },
+        {
+          "title": "Calcite U-Pb age of the Cretaceous vertebrate-bearing Bayn Shire Formation: publisher abstract supplied through Crossref",
+          "url": "https://api.crossref.org/works/10.1111/ter.12456"
+        }
+      ],
+      "fixes": [
+        "Clarified that the formation yielded two mineral-age estimates, rather than treating those estimates as the dinosaur's lifespan. Added the published ages of 95.9 and 89.6 million years and their respective uncertainties of plus or minus 6 and 4 million years in Level 3.",
+        "Explained radiometric dating through radioactive elements and their decay products. Separated the holotype definition from its discovery and description dates to reduce sentence-level concept load.",
+        "Checked the dromaeosaurid classification, incomplete skeleton, 29-centimeter maxilla, 50.5-centimeter femur, 49-centimeter shin, inferred feathers and reassigned hand claw against the independently read reference."
+      ],
+      "uncertain": [
+        "Formation-wide calcite ages do not directly date the skeleton or establish the species' first and last appearances. Feathers, exact running speed and specific prey remain inferred or unknown."
+      ],
+      "level1Differences": [
+        "Revise Level 1's unqualified '96 to 89 million years ago' statement and When fact so they do not suggest a measured species duration. The calcite study reports formation samples dated to 95.9 plus or minus 6.0 and 89.6 plus or minus 4.0 million years, not the endpoints of Achillobator's existence."
+      ]
+    },
+    "adasaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Adasaurus (Wikipedia; read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Adasaurus"
+        },
+        {
+          "title": "Bishop, 2019: Testing the function of dromaeosaurid sickle claws through musculoskeletal modelling and optimization (full text)",
+          "url": "https://europepmc.org/articles/PMC6717499"
+        }
+      ],
+      "fixes": [
+        "Replaced the vague rounded articulation attributed to the claw with the hinge-shaped joint on the preceding toe bone. Bishop explicitly places the retained hinge-like, backward-bending joint surfaces on the penultimate phalanges.",
+        "Distinguished the blunt fossil claw bone from its missing outer covering in both levels, avoiding certainty about the living claw's exact tip.",
+        "Explained ungual using finger or toe rather than the additional undefined term digit. Updated the reasoning question and answer explanation to match the corrected joint anatomy.",
+        "Verified that the force model used Deinonychus, not Adasaurus, and retained its results only as comparative evidence. Checked the two original specimens, approximate 27-centimeter thigh and estimated 2.4-meter holotype length against the specimen account."
+      ],
+      "uncertain": [
+        "A model of Deinonychus does not establish how Adasaurus used its reduced claw. Similar joint surfaces alone do not prove identical movement or gripping performance.",
+        "The second specimen's larger foot suggests a larger individual, but neither incomplete skeleton directly preserves total body length."
+      ],
+      "level1Differences": [
+        "Qualify Level 1's 'blunt tip' wording, claw quiz and rounded-tip drawing prompt as descriptions of the fossil claw bone rather than the complete living claw. The Adasaurus anatomy account concerns an ungual, and Bishop distinguishes the bony core from the outer covering present in life."
+      ]
+    }
+  }
+}

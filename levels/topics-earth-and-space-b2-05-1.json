@@ -1,0 +1,507 @@
+{
+  "black-holes": {
+    "2": {
+      "sections": {
+        "s1": [
+          "At the Milky Way's center, several stars race around the same small patch of sky.",
+          "An orbit is a path that one object follows around another.",
+          "The stars' orbits show that something heavy pulls on them from that patch.",
+          "The hidden object there is a black hole called Sagittarius A*, said as Sagittarius A-star."
+        ],
+        "s2": [
+          "Gravity is the pull that keeps those stars from flying away.",
+          "Close to a black hole, gravity also bends the paths that light takes.",
+          "The event horizon is the boundary beyond which there is no way back out.",
+          "It is not a hard shell that light bounces off."
+        ],
+        "s3": [
+          "A black hole can grow when gas from a nearby star comes close.",
+          "The gas can circle the black hole in a hot, spinning disk.",
+          "Some of the circling gas slowly moves closer to the center.",
+          "Gas that crosses the horizon adds to the black hole's mass.",
+          "Mass measures how hard it is to change an object's motion."
+        ],
+        "s4": [
+          "Draw a large circle to stand for the horizon.",
+          "Put one flash inside the circle and one well outside it.",
+          "Draw an arrow from the outside flash pointing away from the circle.",
+          "That arrow shows one possible escape path for light.",
+          "Leave the inside flash without an escape arrow because its light cannot cross back out."
+        ],
+        "s5": [
+          "A black hole does not swallow everything nearby.",
+          "Far from the horizon, stars can swing past and loop around again.",
+          "Imagine replacing a star with a black hole of the same mass.",
+          "From far away, the strength of gravity would stay about the same.",
+          "A distant orbit would not suddenly become a plunge."
+        ]
+      },
+      "words": {
+        "orbit": "a path one object follows around another",
+        "gravity": "the pull between objects with mass",
+        "event horizon": "the boundary beyond which nothing can escape",
+        "mass": "a measure of how hard it is to change an object's motion"
+      },
+      "quiz": [
+        {"q": "Which clue points to a hidden heavy object?", "choices": ["Several stars change color", "Several stars race around one spot", "Several stars appear the same size"], "answer": 1, "why": "A strong pull from one spot can bend several stars' paths around it."},
+        {"q": "Where could a light flash escape?", "choices": ["Well outside the horizon", "Just inside the horizon", "Deep inside the horizon"], "answer": 0, "why": "Far outside, light pointed away can travel out into space."},
+        {"q": "Which change would make the black hole grow?", "choices": ["A distant star completes an orbit", "Light from nearby gas reaches Earth", "A stream of gas crosses the horizon"], "answer": 2, "why": "The falling gas adds mass to the black hole."},
+        {"q": "What happens to the pull far away if the central object changes but its mass stays the same?", "choices": ["It suddenly gets much stronger", "It stays about the same", "It suddenly gets much weaker"], "answer": 1, "why": "At the same large distance, equal masses have about the same pull."}
+      ],
+      "howWeKnow": [
+        "Astronomers tracked stars over many years to see how they moved around our galaxy's center.",
+        "Radio telescopes also picked up a bright ring of light around a dark patch there."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Black Hole Basics (NASA)", "url": "https://science.nasa.gov/universe/black-holes/"},
+        {"title": "Black Hole Anatomy (NASA)", "url": "https://science.nasa.gov/universe/black-holes/anatomy/"},
+        {"title": "Stellar Orbits at the Milky Way's Center (ESO)", "url": "https://www.eso.org/public/news/eso2119/"},
+        {"title": "First Image of the Milky Way's Central Black Hole (ESO)", "url": "https://www.eso.org/public/news/eso2208-eht-mw/"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Astronomers inferred the presence of Sagittarius A* by tracking stars at the center of the Milky Way.",
+          "An orbit is the path an object follows under the pull of another body's gravity.",
+          "The shapes and speeds of several stellar orbits revealed how much mass must lie near their shared focus.",
+          "A 2021 analysis put that mass at about 4.3 million times the Sun's mass.",
+          "The tight paths also showed that all that mass was packed into a small region."
+        ],
+        "s2": [
+          "General relativity is Einstein's theory describing gravity through curved space and time.",
+          "Light follows that bent geometry even though it has no mass.",
+          "The event horizon is the boundary between places that can send signals outward to distant space and places that cannot.",
+          "Inside it, even light aimed outward has no path back across the boundary.",
+          "That is why the horizon is a boundary, not a solid surface."
+        ],
+        "s3": [
+          "Accretion is growth by taking in surrounding material.",
+          "Gas can retain enough sideways motion to circle the black hole instead of falling directly into it.",
+          "As it drifts inward, the gas can heat up and shine before it reaches the horizon.",
+          "A black hole can also grow by merging with another black hole.",
+          "In 2015, LIGO detectors picked up ripples in space and time made by two black holes joining.",
+          "The resulting black hole had less mass than the original two combined because the ripples carried away energy."
+        ],
+        "s4": [
+          "In 2022, the Event Horizon Telescope team released a radio image of Sagittarius A*.",
+          "The team made the image by combining observations from eight observatories.",
+          "Gravitational lensing is the bending of light's path as it passes near a mass.",
+          "Lensing helps shape the bright ring by bending light that comes from hot gas around the black hole.",
+          "The shadow is the dark region in that ring where much less light reaches us.",
+          "The shadow is larger than the horizon, so its visible edge is not the boundary itself."
+        ],
+        "s5": [
+          "Far away, a black hole and an equally massive star exert nearly the same pull at the same distance.",
+          "Replacing a star with an equally massive black hole would barely affect a distant companion's orbit.",
+          "Closer in, a black hole's spin can slightly turn the paths of nearby orbiting stars.",
+          "Astronomers need particularly close stellar orbits to separate that small effect from the much larger effect of mass.",
+          "Better measurements of those paths could reveal how fast Sagittarius A* spins."
+        ]
+      },
+      "words": {
+        "orbit": "a path followed under the pull of another object's gravity",
+        "general relativity": "Einstein's description of gravity as bending in space and time",
+        "event horizon": "the boundary beyond which signals cannot reach distant space",
+        "accretion": "growth by taking in material",
+        "gravitational lensing": "bending of light's path near a mass",
+        "shadow": "the dark central area seen against glowing material around a black hole"
+      },
+      "quiz": [
+        {"q": "Why does tracking several stars strengthen the case for a single compact central mass?", "choices": ["Their different colors reveal the temperature of the center", "Their combined light makes the central object directly visible", "One compact central object can account for several independent paths"], "answer": 2, "why": "Their paths respond to the same gravitational pull and can be tested against a single model."},
+        {"q": "If a flash occurs just inside the horizon, why can't a more sensitive telescope detect it far away?", "choices": ["Its light has no path out to the telescope", "Its light leaves only in radio waves", "Its light escapes but blends into the bright ring"], "answer": 0, "why": "The limit is on where light can travel, not on how faint a telescope can see."},
+        {"q": "If the flow of hot gas thins, what might fade without the black hole itself disappearing?", "choices": ["The central mass inferred from distant orbits", "The glow coming from outside the horizon", "The boundary that prevents signals from escaping"], "answer": 1, "why": "The glow comes from material around the black hole, not from inside it."},
+        {"q": "Why would tracing the edge of the shadow give the wrong horizon size?", "choices": ["The dark patch marks the disk's outer edge", "The horizon is always exactly as wide as the ring", "Bent light makes the dark patch wider than the horizon"], "answer": 2, "why": "The shadow depends on which light rays reach us, not just where the horizon lies."},
+        {"q": "Which new finding would be most useful for measuring the black hole's spin from stellar motion?", "choices": ["A well-tracked star passing much closer than previously tracked stars", "A brighter star in an orbit far from the center", "A distant star with the same color as a nearby one"], "answer": 0, "why": "The spin's influence on a stellar path is easier to detect nearer the black hole."}
+      ],
+      "howWeKnow": [
+        "ESO researchers fitted models to measured stellar positions and speeds, finding that one compact mass explained multiple orbits.",
+        "The Event Horizon Telescope team checked the measured radio ring size against predictions from general relativity."
+      ],
+      "openQuestion": "How fast does Sagittarius A* spin, and can the paths of nearby stars pin down that rate?",
+      "sources": [
+        {"title": "Black Hole Basics (NASA)", "url": "https://science.nasa.gov/universe/black-holes/"},
+        {"title": "Black Hole Anatomy (NASA)", "url": "https://science.nasa.gov/universe/black-holes/anatomy/"},
+        {"title": "Stellar Orbits at the Milky Way's Center (ESO)", "url": "https://www.eso.org/public/news/eso2119/"},
+        {"title": "First Image of the Milky Way's Central Black Hole (ESO)", "url": "https://www.eso.org/public/news/eso2208-eht-mw/"},
+        {"title": "Observation of Gravitational Waves from a Binary Black Hole Merger (LIGO and Virgo)", "url": "https://arxiv.org/abs/1602.03837"}
+      ]
+    }
+  },
+  "accretion-disks": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Some growing stars are surrounded by a broad disk of gas and dust.",
+          "An accretion disk is a flat swirl that feeds material to an object in its middle.",
+          "A disk like this can also form around a black hole.",
+          "In both places, the gas keeps circling as it slowly moves inward."
+        ],
+        "s2": [
+          "Gravity is the pull that draws gas toward the center.",
+          "Gas moving sideways does not fall straight in.",
+          "Instead it follows an orbit, a path that carries it around the middle.",
+          "As gas streams affect each other's motion, some gas can move into smaller orbits."
+        ],
+        "s3": [
+          "Gas can spiral inward by going around while getting closer with each turn.",
+          "As gas moves inward, some released energy warms it.",
+          "When the gas reaches a young star, it adds material to the star.",
+          "Not all the gas in the disk ends up in the star.",
+          "Some young stars send streams of gas away from the inner disk."
+        ],
+        "s4": [
+          "Look at a picture of a bright ring around a black hole.",
+          "The light comes from hot material around the black hole.",
+          "The event horizon is the boundary that light cannot escape from once it crosses inward.",
+          "Telescopes can detect the ring because its light starts outside that boundary."
+        ],
+        "s5": [
+          "A black hole does not always have a bright ring around it.",
+          "The glow needs gas that can heat up as it moves inward.",
+          "If little fresh gas arrives, there may be less hot gas to shine.",
+          "A black hole can still be there even when its surroundings look dark."
+        ]
+      },
+      "words": {
+        "accretion disk": "a flattened swirl of material feeding a central object",
+        "gravity": "the pull between objects with mass",
+        "orbit": "a path around an object",
+        "spiral": "to go around while moving closer to or farther from the center",
+        "event horizon": "the boundary beyond which nothing can escape"
+      },
+      "quiz": [
+        {"q": "What keeps moving gas from dropping straight to the center?", "choices": ["Its sideways motion", "Its glow", "Its dust"], "answer": 0, "why": "Sideways motion carries the gas around while gravity pulls inward."},
+        {"q": "Which path shows disk gas feeding a young star?", "choices": ["It circles at one distance", "It circles farther out each time", "It circles closer each time"], "answer": 2, "why": "The inward spiral can eventually bring the gas to the star."},
+        {"q": "Where did the light from a black hole's bright ring start?", "choices": ["Far inside the boundary", "Outside the boundary", "Just inside the boundary"], "answer": 1, "why": "Light can reach us from hot gas outside the horizon."},
+        {"q": "What might happen if almost no new gas reaches a bright disk?", "choices": ["It may grow dimmer", "It must grow brighter", "It must keep shining just as brightly"], "answer": 0, "why": "Less fuel can mean less hot gas giving off light."}
+      ],
+      "howWeKnow": [
+        "Telescopes in Chile measured the motion of gas streaming away from a growing star.",
+        "Radio telescopes mapped glowing matter around the Milky Way's central black hole."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "A Jet from the Inner Disk of a Young Star (ALMA Observatory)", "url": "https://www.almaobservatory.org/en/audiences/alma-captures-the-birthplace-of-a-magnetized-protostellar-jet-for-the-first-time/"},
+        {"title": "Black Hole Anatomy (NASA)", "url": "https://science.nasa.gov/universe/black-holes/anatomy/"},
+        {"title": "First Image of the Milky Way's Central Black Hole (ESO)", "url": "https://www.eso.org/public/news/eso2208-eht-mw/"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "An accretion disk is a flattened flow that moves material toward an object at its center.",
+          "One place to find such a disk is around a protostar, a star that is still forming.",
+          "Black holes can also have disks if they have a source of nearby gas.",
+          "In a close pair, a star can supply gas to a black hole's disk.",
+          "The material brings sideways motion with it instead of dropping straight inward."
+        ],
+        "s2": [
+          "Angular momentum measures how much motion something has around a point, accounting for its mass and distance from that point.",
+          "For gas to settle into a smaller orbit, it must give up some angular momentum.",
+          "Across much of a disk, inner gas circles faster than outer gas.",
+          "In gas that responds strongly to magnetic fields, this difference can drive turbulence, or irregular motions in the flow.",
+          "Those motions and magnetic forces can pass angular momentum outward while some gas moves inward."
+        ],
+        "s3": [
+          "A jet is a narrow stream of material that shoots away from the disk region.",
+          "A jet can remove some angular momentum from the gas left behind.",
+          "ALMA measured gas in a jet from a young star called HH 211.",
+          "The gas traveled away at more than 100 kilometers per second.",
+          "From its motion, researchers inferred that the jet began close to the disk's inner edge.",
+          "They estimated the launch point at about two percent of the Earth-Sun distance from the young star."
+        ],
+        "s4": [
+          "As gas moves inward, gravitational energy becomes heat.",
+          "The heated material can then give off light.",
+          "Very hot gas in a black hole disk can give off X-rays, a form of light our eyes cannot see.",
+          "The event horizon is the boundary past which light cannot reach a distant observer.",
+          "The glow we detect therefore comes from matter that has not crossed the horizon.",
+          "The black hole's gravity can bend light from the far side of the disk into our view."
+        ],
+        "s5": [
+          "Some black holes are hard to detect because their surroundings give off very little light.",
+          "With a low gas supply, a hot flow can have less material to radiate.",
+          "A bright disk can also lose gas in an outflow before all of it reaches the center.",
+          "That makes the amount of incoming gas different from the amount the central object gains.",
+          "Measurements of outflows can help scientists work out where the missing material goes."
+        ]
+      },
+      "words": {
+        "accretion disk": "a flattened flow of material feeding a central object",
+        "protostar": "a star that is still forming",
+        "angular momentum": "a measure of motion around a point",
+        "turbulence": "irregular, changing motions in a flow",
+        "jet": "a narrow stream of material shooting outward",
+        "event horizon": "the boundary beyond which signals cannot reach distant space"
+      },
+      "quiz": [
+        {"q": "If a parcel of gas cannot give up any angular momentum, what becomes harder?", "choices": ["Giving off light at its current distance", "Settling into a smaller orbit", "Passing a telescope's line of sight"], "answer": 1, "why": "The gas needs to shed some angular momentum to settle closer to the center."},
+        {"q": "Which measurement would best test whether a young star's jet carries angular momentum away?", "choices": ["The color of distant stars behind the disk", "The apparent width of the jet alone", "How gas rotates around the jet's axis"], "answer": 2, "why": "Rotation of the outflowing gas helps reveal how much angular momentum the jet carries."},
+        {"q": "If we see light from the far side of a disk appear above a black hole, what could explain it?", "choices": ["Gravity bent its path into our view", "Gas inside the horizon reflected it toward us", "The far side of the disk must bend upward"], "answer": 0, "why": "Light emitted outside the horizon can follow a curved path around the black hole."},
+        {"q": "Two black holes have the same mass, but one has much less hot gas nearby. What might we observe?", "choices": ["The gas-poor one must shine more brightly", "The gas-poor one may be much harder to detect by its glow", "The two must have equally bright surroundings"], "answer": 1, "why": "Black hole surroundings can differ in brightness because the light comes from gas."},
+        {"q": "If more of the arriving gas is diverted into an outflow, what can happen to growth at the center?", "choices": ["It must speed up", "It must stay unchanged", "It can slow because less gas arrives there"], "answer": 2, "why": "Material that escapes the flow is not available to add mass at the center."}
+      ],
+      "howWeKnow": [
+        "The HH 211 team used measured jet motion to estimate a launch location and compare it with a magnetic model.",
+        "Simulations show how magnetic forces and irregular gas flows can redistribute angular momentum within a disk."
+      ],
+      "openQuestion": "How much angular momentum do jets carry away from disks around young stars at different stages of growth?",
+      "sources": [
+        {"title": "A Jet from the Inner Disk of a Young Star (ALMA Observatory)", "url": "https://www.almaobservatory.org/en/audiences/alma-captures-the-birthplace-of-a-magnetized-protostellar-jet-for-the-first-time/"},
+        {"title": "Enhanced Angular Momentum Transport in Accretion Disks (Steven Balbus)", "url": "https://arxiv.org/abs/astro-ph/0306208"},
+        {"title": "Black Hole Anatomy (NASA)", "url": "https://science.nasa.gov/universe/black-holes/anatomy/"}
+      ]
+    }
+  },
+  "binary-stars": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Two stars can look like neighbors even when one is much farther away.",
+          "A binary star is a pair held together by the stars' pull on each other.",
+          "A telescope can show two separate points of light in some pairs.",
+          "By watching over time, astronomers can tell if the stars circle each other."
+        ],
+        "s2": [
+          "Each star follows an orbit, a path that takes it around a shared point.",
+          "The center of mass is the place where the pair would balance.",
+          "The pull between the stars keeps changing the direction each star travels.",
+          "If both stars have the same mass, the balance point is halfway between them."
+        ],
+        "s3": [
+          "An eclipse happens when one star hides part or all of the other from our view.",
+          "The two stars then look dimmer together because we receive less light.",
+          "When the stars move apart in our view, we see both again.",
+          "The dips in brightness can repeat as the stars go around."
+        ],
+        "s4": [
+          "Draw one circle with a dot at its center.",
+          "For two equal-mass stars, place marks at opposite points on the circle.",
+          "Slide both marks a quarter turn in the same direction.",
+          "Notice how the center stays halfway between the stars even though both stars move."
+        ],
+        "s5": [
+          "Now picture a pair in which one star has much more mass than the other.",
+          "The shared balance point lies closer to the more massive star.",
+          "That star follows a smaller path, but it does not stand still.",
+          "Both stars take the same amount of time to finish one trip around the balance point."
+        ]
+      },
+      "words": {
+        "binary star": "two stars held together by their pull on each other",
+        "orbit": "a path around an object or shared point",
+        "center of mass": "the balance point of the pair",
+        "eclipse": "when one object in space blocks our view of another"
+      },
+      "quiz": [
+        {"q": "Which observation best shows that two nearby-looking dots are a true pair?", "choices": ["One looks brighter than the other", "They look close together on one night", "They move around each other over time"], "answer": 2, "why": "A single view does not show whether their paths are linked."},
+        {"q": "Where is the balance point for two stars with equal mass?", "choices": ["Halfway between them", "At the brighter star", "Outside the pair"], "answer": 0, "why": "Neither star has more mass, so the balance point is in the middle."},
+        {"q": "Why does the pair look dimmer during an eclipse?", "choices": ["Both stars move farther from Earth", "One star blocks some light from the other", "Both stars make less light"], "answer": 1, "why": "The light that is blocked cannot reach us even though the star keeps shining."},
+        {"q": "Which star moves along a smaller loop when the stars have different masses?", "choices": ["The star with less mass", "Whichever star looks brighter", "The star with more mass"], "answer": 2, "why": "The center of mass lies closer to the star with more mass."}
+      ],
+      "howWeKnow": [
+        "Repeated telescope images show how one star shifts position compared with its partner.",
+        "Brightness measurements show repeated dips when some pairs pass in front of each other."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Measuring Stellar Masses (OpenStax Astronomy 2e)", "url": "https://openstax.org/books/astronomy-2e/pages/18-2-measuring-stellar-masses"},
+        {"title": "Types of Binary Stars (CSIRO Australia Telescope National Facility)", "url": "https://www.atnf.csiro.au/resources/education/senior-astrophysics/binary-variable/binary-types/"},
+        {"title": "Mizar Binary Star (NASA Astronomy Picture of the Day)", "url": "https://science.nasa.gov/image-article/apod-1997-february-19-mizar-binary-star/"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A binary star is a pair of stars held together by their mutual gravity.",
+          "An optical pair is two stars that line up in our view but are not bound to each other.",
+          "A single image cannot tell those cases apart.",
+          "In a visual binary, a telescope can show both stars separately so their changing positions can be tracked.",
+          "For example, Alpha Centauri A and B take about 80 years to complete one circuit around their balance point."
+        ],
+        "s2": [
+          "The center of mass is the point where the two stars would balance.",
+          "Both stars travel around that point rather than one star staying fixed.",
+          "If one star has twice the mass of the other, it stays half as far from the balance point.",
+          "The distance between the stars can change if their paths are oval rather than circular.",
+          "Even on oval paths, both stars finish each circuit in the same amount of time."
+        ],
+        "s3": [
+          "An eclipse occurs when one star blocks some or all of the other star's light from our view.",
+          "Eclipses are possible when we view the stars' paths nearly edge-on.",
+          "A light curve is a graph that shows how brightness changes over time.",
+          "One trip around the balance point can produce two dips as the stars take turns blocking each other.",
+          "Equal areas can hide different amounts of light if one star's surface is hotter.",
+          "How much surface is hidden also affects each dip's depth."
+        ],
+        "s4": [
+          "For a circular model, sketch two circles of different sizes around the same center.",
+          "Place one star on each circle, on opposite sides of their shared center along a straight line.",
+          "Move the stars through the same fraction of a turn to keep them on opposite sides.",
+          "The star on the larger circle covers more distance in the same time.",
+          "Use the smaller circle for the more massive star."
+        ],
+        "s5": [
+          "Even if two stars look like one point, their combined light can betray their motion.",
+          "Astronomers split that light by wavelength to look for dark lines left by gases in the stars.",
+          "A Doppler shift is a change in measured wavelength caused by motion toward or away from us.",
+          "If both stars leave visible lines, those lines can shift in opposite directions as the stars circle.",
+          "The shifts can be hard to detect when one star supplies almost all the light.",
+          "They also shrink when the stars move mostly across our view rather than toward or away from us."
+        ]
+      },
+      "words": {
+        "binary star": "two stars bound by their mutual gravity",
+        "optical pair": "two stars that look close but are not bound together",
+        "visual binary": "a bound pair whose stars can be seen separately with a telescope",
+        "center of mass": "the balance point of objects taken together",
+        "eclipse": "one object blocking our view of another",
+        "light curve": "a graph of brightness over time",
+        "Doppler shift": "a change in measured wavelength due to motion toward or away from an observer"
+      },
+      "quiz": [
+        {"q": "Which observation would best favor a binary over a chance alignment?", "choices": ["Both stars appear the same color", "Measurements over time trace a curved, repeating path of one star relative to the other", "One image shows the stars very close together"], "answer": 1, "why": "A repeating path is evidence of orbital motion, unlike color or apparent closeness."},
+        {"q": "If one star has three times its partner's mass, how far from the balance point is it compared with its partner?", "choices": ["Three times as far", "The same distance", "One third as far"], "answer": 2, "why": "A star's larger mass is balanced by a shorter distance from the center of mass."},
+        {"q": "How would an eclipsing pair's light curve change if we could look straight down on its paths?", "choices": ["The dips due to eclipses would vanish", "The dips due to eclipses would become deeper", "The dips due to eclipses would last longer"], "answer": 0, "why": "Seen from above the paths, neither star would cross in front of the other."},
+        {"q": "In the circular model, why does the star on the larger circle move faster?", "choices": ["It completes each trip in less time", "It covers more distance per trip in the same time", "It moves closer to the center each trip"], "answer": 1, "why": "Both stars take the same time for one circuit, but the outer loop is longer."},
+        {"q": "A single point of light shows two sets of dark lines shifting in opposite directions over and over. What fits best?", "choices": ["One star moves steadily away from us", "Two unrelated stars stay at fixed distances", "Two stars trade places as they orbit a shared point"], "answer": 2, "why": "As the pair orbits, one star can approach us while the other recedes, and then they switch."}
+      ],
+      "howWeKnow": [
+        "Repeated position measurements trace the relative orbit of Alpha Centauri A and B.",
+        "The Hipparcos light curve for HIP 59683 shows two dips of different depths that repeat with the orbit."
+      ],
+      "openQuestion": "How common are very faint stellar companions that current surveys miss around stars that appear single?",
+      "sources": [
+        {"title": "Measuring Stellar Masses (OpenStax Astronomy 2e)", "url": "https://openstax.org/books/astronomy-2e/pages/18-2-measuring-stellar-masses"},
+        {"title": "Types of Binary Stars (CSIRO Australia Telescope National Facility)", "url": "https://www.atnf.csiro.au/resources/education/senior-astrophysics/binary-variable/binary-types/"},
+        {"title": "Mizar Binary Star (NASA Astronomy Picture of the Day)", "url": "https://science.nasa.gov/image-article/apod-1997-february-19-mizar-binary-star/"}
+      ]
+    }
+  },
+  "open-star-clusters": {
+    "2": {
+      "sections": {
+        "s1": [
+          "On a map of Taurus, look for the small bunch of stars called the Pleiades.",
+          "The group looks packed together because its stars really are neighbors in space.",
+          "The Pleiades is an open cluster, a group of stars born in the same cloud.",
+          "Under a dark sky, you can see its brightest members without a telescope."
+        ],
+        "s2": [
+          "Stars form where parts of a large gas cloud gather together.",
+          "When several stars form in that cloud, they start out close to each other.",
+          "Gravity is the pull that helps keep the group together.",
+          "The stars still move around inside the group as it travels through the Milky Way."
+        ],
+        "s3": [
+          "As stars pass each other, their pulls can change how fast they move.",
+          "Some stars move far enough from the group to escape its hold.",
+          "The galaxy's pull can spread these stars into long trails.",
+          "The escaped stars keep moving through the galaxy even after they leave the group."
+        ],
+        "s4": [
+          "Compare the little bunch in Taurus with the wide W in Cassiopeia.",
+          "Cassiopeia is a constellation, a named part of the sky.",
+          "Two bright stars in its W are much farther apart than the pattern suggests.",
+          "A drawing on a sky map does not show how deep into space each star lies."
+        ],
+        "s5": [
+          "Our eyes pick out only a few of the Pleiades stars.",
+          "Many members are too faint for us to see without help.",
+          "Binoculars collect more light than our eyes alone, so they can show more stars.",
+          "Astronomers count more than a thousand stars in the whole group."
+        ]
+      },
+      "words": {
+        "open cluster": "a group of stars born together and loosely held by gravity",
+        "gravity": "the pull between objects with mass",
+        "constellation": "a named region of the sky, often recognized by a star pattern",
+        "binoculars": "two small telescopes joined together for both eyes"
+      },
+      "quiz": [
+        {"q": "What keeps open cluster stars from spreading out right away?", "choices": ["The bright light between them", "The pull they have on each other", "The pattern they make from Earth"], "answer": 1, "why": "The stars' shared gravity keeps many of them together."},
+        {"q": "What can happen when stars at the edge of a cluster escape?", "choices": ["They must stay in a compact ball", "They must follow identical paths forever", "They can spread into long trails"], "answer": 2, "why": "The pull of the galaxy can spread departing stars out along the cluster's path."},
+        {"q": "Which check could show that two stars only look like neighbors from Earth?", "choices": ["Measuring how far away each star is", "Seeing whether their pattern makes a letter", "Counting the points in their pattern"], "answer": 0, "why": "A big difference in distance can show that the stars are not near each other."},
+        {"q": "Why do binoculars show more of the Pleiades?", "choices": ["They make the stars move apart", "They collect more light from faint stars", "They make faint stars produce more light"], "answer": 1, "why": "With more light reaching our eyes, we can see fainter stars."}
+      ],
+      "howWeKnow": [
+        "Telescopes show many faint stars in the Pleiades beyond those we can see by eye.",
+        "Gaia's distance and motion measurements helped scientists trace stars leaving another cluster called the Hyades."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Open cluster (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Open_cluster"},
+        {"title": "Messier 45: The Pleiades (NASA Hubble)", "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-45/"},
+        {"title": "The W in Cassiopeia (NASA Astronomy Picture of the Day)", "url": "https://science.nasa.gov/image-article/apod-2016-march-18-the-w-in-cassiopeia/"},
+        {"title": "Is the Nearest Star Cluster to the Sun Being Destroyed? (ESA)", "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/is-the-nearest-star-cluster-to-the-sun-being-destroyed"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A light-year is the distance that light travels in one year.",
+          "The Pleiades, in Taurus, lie roughly 445 light-years away.",
+          "Their brightest stars stand out in a dark sky even without binoculars.",
+          "They belong to an open cluster, a group of stars born together and still loosely held by gravity.",
+          "A patch of sky full of stars is not necessarily a cluster because unrelated stars can line up by chance."
+        ],
+        "s2": [
+          "The stars in an open cluster form from different parts of one cloud of gas.",
+          "This shared birthplace means the stars are generally close in age.",
+          "The newborn stars already move through space as a group.",
+          "Their mutual gravity keeps many of them from drifting away.",
+          "The whole group also travels around the Milky Way."
+        ],
+        "s3": [
+          "Passing stars tug on one another inside a cluster and change each other's speeds.",
+          "Repeated encounters can send some stars toward the outskirts.",
+          "The Milky Way pulls with different strengths across the cluster, helping strip some stars away.",
+          "Tidal tails are trails of escaped stars stretched out by such differences in gravitational pull.",
+          "One tail can stretch ahead of the cluster and the other behind it."
+        ],
+        "s4": [
+          "Cassiopeia's W includes Shedar, about 230 light-years away, and Gamma Cassiopeiae, about 550 light-years away.",
+          "Those distances show how a sky pattern can hide a large gap in depth.",
+          "Proper motion is a star's measured drift across the sky over time.",
+          "Stars at similar distances with similar proper motions are more promising cluster candidates than stars grouped by appearance alone.",
+          "An escaped star's motion may no longer match the cluster's closely, so searches for tails also use models."
+        ],
+        "s5": [
+          "More than a thousand stars belong to the Pleiades, but unaided eyes detect only a few.",
+          "Escaping members can be harder to identify than faint stars near a cluster's center.",
+          "A 2021 study used Gaia measurements to identify possible former members of the Hyades.",
+          "The candidates traced two trails whose combined reach was thousands of light-years.",
+          "One trail seemed to contain fewer stars than expected.",
+          "A simulated encounter with a massive clump could explain the imbalance without proving the clump exists."
+        ]
+      },
+      "words": {
+        "light-year": "the distance light travels in a year",
+        "open cluster": "a group of stars born together and loosely held by gravity",
+        "tidal tails": "trails of escaped stars stretched out by uneven gravitational pull",
+        "proper motion": "a star's measured drift across the sky"
+      },
+      "quiz": [
+        {"q": "Two clumps look alike in a photograph. Which evidence would best support one being an open cluster?", "choices": ["Its stars have similar distances and move together across the sky", "Its brightest stars draw a more regular shape", "Its stars cover a smaller patch of the photograph"], "answer": 0, "why": "A shared distance and motion support real nearness and a link between the stars."},
+        {"q": "Why might close passes inside a cluster help create a tail?", "choices": ["They trap escaping stars at the cluster's center", "They can redirect stars toward the outskirts where they can escape", "They make all stars move faster by the same amount"], "answer": 1, "why": "The stars exchange tugs, and some can reach places where the cluster's hold is weaker."},
+        {"q": "What do the estimated distances to Shedar and Gamma Cassiopeiae tell us about the W?", "choices": ["Its stars must share a birthplace because we see them together", "Its width on the sky gives the distance to the whole pattern", "Its stars can look close while being separated by hundreds of light-years in depth"], "answer": 2, "why": "The two stars lie about 320 light-years apart in distance from Earth alone."},
+        {"q": "What might happen if a search accepts only stars moving almost exactly like the Hyades today?", "choices": ["It could miss former members whose paths have changed", "It would find every former member no matter when it left", "It would select old escapees more easily than recent ones"], "answer": 0, "why": "Stars that escaped long ago have had more time for their paths to diverge."},
+        {"q": "What does a simulation that reproduces the uneven tails after a close encounter show?", "choices": ["It identifies the clump's exact makeup", "It shows that an encounter is a possible explanation", "It rules out the need for further observations"], "answer": 1, "why": "A model can show that a process fits the measurements without establishing what actually happened."}
+      ],
+      "howWeKnow": [
+        "Researchers used Gaia's measured positions and motions to look for the paths predicted for stars leaving the Hyades.",
+        "They compared the two candidate tails with simulations to test whether a strong nearby pull could explain the difference."
+      ],
+      "openQuestion": "What caused the apparent shortage of stars in the Hyades' trailing tail?",
+      "sources": [
+        {"title": "Open cluster (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Open_cluster"},
+        {"title": "Messier 45: The Pleiades (NASA Hubble)", "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-45/"},
+        {"title": "The W in Cassiopeia (NASA Astronomy Picture of the Day)", "url": "https://science.nasa.gov/image-article/apod-2016-march-18-the-w-in-cassiopeia/"},
+        {"title": "Is the Nearest Star Cluster to the Sun Being Destroyed? (ESA)", "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/is-the-nearest-star-cluster-to-the-sun-being-destroyed"},
+        {"title": "The 800 pc Long Tidal Tails of the Hyades Star Cluster (Jerabkova and colleagues)", "url": "https://arxiv.org/abs/2103.12080"}
+      ]
+    }
+  }
+}

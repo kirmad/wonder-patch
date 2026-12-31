@@ -1,0 +1,191 @@
+{
+  "digest": "4539d87b0f833c7396c63a4558c002c376a2820ff8d2a83eec62b77e869560ab",
+  "entries": {
+    "australian-marbled-catshark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Fishes of Australia: Marbled Catshark",
+          "url": "https://fishesofaustralia.net.au/home/species/1412"
+        },
+        {
+          "title": "FishBase: Atelomycterus macleayi",
+          "url": "https://www.fishbase.se/summary/Atelomycterus-macleayi.html"
+        },
+        {
+          "title": "Wikipedia: Australian marbled catshark, read through MediaWiki extracts",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Australian_marbled_catshark"
+        },
+        {
+          "title": "WoRMS REST: accepted name and classification of Atelomycterus macleayi",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Atelomycterus%20macleayi?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Separated the embryo definition from yolk nourishment in Level 3, keeping each sentence focused on one idea.",
+        "Replaced weak quiz distractors with misconceptions about development, identification, diet evidence, and depth sampling; changed a food-preference question to ask what feeding observations actually establish.",
+        "Confirmed the museum's markings, Port Hedland to Melville Island distribution, 10-centimeter hatchlings, maturity lengths, 1939 description, name origin, and dated photograph; FishBase independently supports paired eggs and yolk nourishment.",
+        "Independently confirmed the accepted species name, Elasmobranchii, Carcharhiniformes, and Atelomycteridae through WoRMS; no classification correction was needed."
+      ],
+      "uncertain": [
+        "Depth summaries disagree: Fishes of Australia reports records to 80 meters, FishBase displays 0 to 4 meters, and Wikipedia states 245 meters. Retained the explicitly attributed museum account, not an absolute depth limit.",
+        "Wikipedia describes restriction to Western Australia, whereas the museum includes Melville Island in the Northern Territory. Followed the museum's more detailed distribution, consistent with Level 1's northern and western Australia scope.",
+        "The sources read do not establish a typical diet. Kept feeding studies hypothetical and the diet question unresolved rather than naming unverified prey."
+      ],
+      "level1Differences": []
+    },
+    "pyjama-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Pyjama shark, read through MediaWiki extracts",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Pyjama_shark"
+        },
+        {
+          "title": "Human 2006: A taxonomic revision of the catshark genus Poroderma, abstract",
+          "url": "https://mapress.com/zt/article/view/zootaxa.1229.1.1"
+        },
+        {
+          "title": "WoRMS REST: accepted name and classification of Poroderma africanum",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Poroderma%20africanum?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Split Level 3 barbel and dorsal-fin definitions from species-specific features so each sentence introduces only one idea.",
+        "Improved distractors about barbel identification, egg attachment, controlled camouflage comparisons, depth sampling, and aquarium-to-wild inference; retained the verified answer keys.",
+        "Verified the South African scope, contrasting barbel lengths, 1.1-meter length, deeper Algoa Bay records, False Bay lobster diet, daytime squid ambushes, attached eggs, aquarium hatching interval, and defensive curl in the species account.",
+        "The revision abstract independently supports two Poroderma species and an identification key; WoRMS confirms Poroderma africanum, Elasmobranchii, Carcharhiniformes, and Scyliorhinidae."
+      ],
+      "uncertain": [
+        "Five and a half months describes aquarium hatching observations, not a universal wild incubation period.",
+        "The account describes stripes disrupting the shark's outline among squid eggs but does not quantify their effect on detection; the Level 3 question asks about that unresolved magnitude."
+      ],
+      "level1Differences": []
+    },
+    "leopard-catshark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Leopard catshark, read through MediaWiki extracts",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Leopard_catshark"
+        },
+        {
+          "title": "Human 2006: A taxonomic revision of the catshark genus Poroderma, abstract",
+          "url": "https://mapress.com/zt/article/view/zootaxa.1229.1.1"
+        },
+        {
+          "title": "WoRMS REST: accepted name and classification of Poroderma pantherinum",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Poroderma%20pantherinum?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Separated rosette, melanistic, nocturnal, spawning, and egg-capsule definitions from the observations that apply them.",
+        "Replaced weak distractors with alternatives about individual growth histories, intermediate patterns, sampling, egg attachment, and evidence of movement.",
+        "Verified variable adult patterns, large-spotted hatchlings, tentative paedomorphosis, local color forms, night feeding, squid ambushes, egg-case dimensions, and aquarium hatching measurements.",
+        "The revision abstract independently confirms that P. marleyi is a synonym rather than a separate species; WoRMS confirms Poroderma pantherinum, Elasmobranchii, Carcharhiniformes, and Scyliorhinidae."
+      ],
+      "uncertain": [
+        "The 256-meter occurrence is a reported exceptional record in the secondary account, not the normal depth distribution.",
+        "Retaining juvenile spots is described as a proposed explanation for the marleyi pattern, not a demonstrated genetic mechanism.",
+        "Geographic pattern differences alone do not establish population isolation or distinguish inherited causes from environmental ones."
+      ],
+      "level1Differences": []
+    },
+    "puffadder-shyshark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Puffadder shyshark, read through MediaWiki extracts",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Puffadder_shyshark"
+        },
+        {
+          "title": "Human 2007: A taxonomic revision of the catshark genus Haploblepharus, abstract",
+          "url": "https://mapress.com/zt/article/view/zootaxa.1451.1.1"
+        },
+        {
+          "title": "WoRMS REST: accepted name and classification of Haploblepharus edwardsii",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Haploblepharus%20edwardsii?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Changed both levels' eastward depth statements to historical reports needing identification checks; replaced the Level 2 temperature explanation quiz with an identification-evidence question.",
+        "Separated saddles, nictitating membrane, benthic, and polychaete explanations from their species-specific applications.",
+        "Explicitly attributed the approximately three-month hatching interval to a species account instead of presenting it as an established timetable for all conditions.",
+        "Improved distractors about egg attachment, curling, single-meal evidence, matched diet comparisons, range records, and temperature sampling.",
+        "Verified 8 to 10 saddles, slit pupils, crustacean and worm diets, sea-fan attachment, 3.5-to-5-centimeter egg cases, approximately 9-centimeter hatchlings, and the 2006 separation of the Natal shyshark.",
+        "WoRMS independently confirms Haploblepharus edwardsii, Elasmobranchii, Carcharhiniformes, and Scyliorhinidae; retained that explicitly verified taxonomy."
+      ],
+      "uncertain": [
+        "Wikipedia places this species in Pentanchidae, whereas WoRMS and the historical revision place it in Scyliorhinidae. The science block follows WoRMS; family placement is not uniform across the sources read.",
+        "The species account excludes older Durban records as probable misidentifications but also repeats depth values from KwaZulu-Natal. The revision documents confusion with H. pictus; neither the eastward depth trend nor its proposed temperature cause should be treated as settled.",
+        "The account's approximately three-month hatching statement does not specify enough conditions to establish a universal development time.",
+        "The proposed benefit of curling is plausible but is not established by observing the posture alone."
+      ],
+      "level1Differences": [
+        "Qualify habitat's 'Farther east, they live in deeper water.' The Wikipedia account itself flags older far-eastern records as misidentifications, and Human's 2007 revision documents confusion with H. pictus and revised distributions. Describe this as an older reported pattern requiring verified identifications; keep cooler-water selection a hypothesis."
+      ]
+    },
+    "dark-shyshark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Dark shyshark, read through MediaWiki extracts",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Dark_shyshark"
+        },
+        {
+          "title": "Human 2007: A taxonomic revision of the catshark genus Haploblepharus, abstract",
+          "url": "https://mapress.com/zt/article/view/zootaxa.1451.1.1"
+        },
+        {
+          "title": "WoRMS REST: accepted name and classification of Haploblepharus pictus",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Haploblepharus%20pictus?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Replaced the unexplained denticle term 'crowns' with 'tops' without changing the described shape.",
+        "Strengthened distractors about color variation, size-related diet patterns, shared curling behavior, comparable prey availability, movement tracking, and the limits of genetic evidence.",
+        "Verified the Namibia-to-Eastern-Cape range, approximately 35-meter depth, variable markings, diet size pattern, egg-case dimensions, 104-day observation versus typical wild 6-to-10-month hatching, and the reported three-gene comparison.",
+        "The revision abstract independently documents color-driven confusion with the puffadder shyshark; WoRMS confirms Haploblepharus pictus, Elasmobranchii, Carcharhiniformes, and Scyliorhinidae.",
+        "Checked Level 1's approximately 15-year maturity and 25-year lifespan against the species account; both are supported there and require no discrepancy note."
+      ],
+      "uncertain": [
+        "Wikipedia places the dark shyshark in Pentanchidae, but WoRMS reports Scyliorhinidae. Retained WoRMS consistently with the puffadder entry and recorded this classification disagreement.",
+        "The 104-day egg is one observation, not an estimate of the typical wild incubation period; retained the distinction.",
+        "The relationship from three mitochondrial genes is an attributed historical result, not a complete modern genome-based assessment.",
+        "Movement across sandy gaps is suggested rather than measured in the account, so crossing frequency remains an appropriate open question."
+      ],
+      "level1Differences": []
+    },
+    "blackmouth-catshark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Blackmouth catshark, read through MediaWiki extracts",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Blackmouth_catshark"
+        },
+        {
+          "title": "Zicarelli and colleagues 2023: Diet and Plastic Ingestion in the Blackmouth Catshark Galeus melastomus in Italian Waters",
+          "url": "https://www.mdpi.com/2076-2615/13/6/1039"
+        },
+        {
+          "title": "WoRMS REST: accepted name and classification of Galeus melastomus",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Galeus%20melastomus?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Separated the first explanation of rod cells from the observation about sensitivity to glowing prey.",
+        "Improved distractors on light detection, electrical sensing, regional diet variation, sampling design, and size-related egg output.",
+        "Clarified the Level 3 electroreception comparison: the device is otherwise unchanged when its electrical signal is switched on, avoiding competing sensory cues.",
+        "Read the Italian study itself and confirmed 259 stomachs, five areas in the Tyrrhenian and Ionian Seas, lanternfish importance, and regional differences involving squid and crustaceans.",
+        "Verified tail denticles, regional length differences, typical slope depths, sensory anatomy, multiple developing eggs, estimated annual egg output, and egg-case darkening in the species account.",
+        "WoRMS independently confirms Galeus melastomus, Elasmobranchii, Carcharhiniformes, and Pentanchidae; no classification correction was needed."
+      ],
+      "uncertain": [
+        "Stomach remains establish consumed prey, not whether each meal was hunted or scavenged; retained that evidence limit.",
+        "The 60-to-100 annual egg figure is an estimate associated with female size, not a fixed count for every female.",
+        "Anatomy and measured visual sensitivity support possible sensory functions but do not establish the relative contribution of sight and electrical cues during individual wild strikes."
+      ],
+      "level1Differences": []
+    }
+  }
+}

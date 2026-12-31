@@ -1,0 +1,201 @@
+{
+  "digest": "b4e3f39411eb587883a74603d67ff07ec6d1b4ac6f016334d0170da7aa811241",
+  "entries": {
+    "finetooth-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Finetooth Shark",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/finetooth-shark/"
+        },
+        {
+          "title": "Higgs and colleagues: Finetooth shark reproduction, abstract supplied to Crossref",
+          "url": "https://api.crossref.org/works/10.1071/mf20120"
+        },
+        {
+          "title": "Finetooth shark: independently read through the MediaWiki extracts API",
+          "url": "https://en.wikipedia.org/wiki/Finetooth_shark"
+        },
+        {
+          "title": "WoRMS: accepted Carcharhinus isodon and classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Carcharhinus%20isodon?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Replaced the inaccessible NOAA study citation with the independently read, publisher-supplied Crossref abstract; it confirms 11-12 months of gestation and the 32 annual versus 18 biennial females.",
+        "Added the independently read species account to Level 2 sources for schooling, surf feeding, and regional diet evidence.",
+        "Replaced implausible quiz alternatives with marine habitats and shark prey; the menhaden question now states its southeastern United States scope."
+      ],
+      "uncertain": [
+        "The NOAA landing page and publisher DOI destination returned HTTP 403. The reproductive numbers were verified in the primary study's abstract through Crossref, not its full text.",
+        "The museum page conflicts with the species account on maximum size and litter range; neither disputed numerical claim is used in these levels.",
+        "The sources establish mixed breeding schedules, but do not establish why individual females follow different schedules; the Level 3 question remains open."
+      ],
+      "level1Differences": [
+        "Revise the universal claim that mothers give birth every other year. Higgs and colleagues found evidence of annual reproduction in 32 of 50 northern Gulf females sampled during ovulation, and biennial reproduction in 18.",
+        "Qualify the glossary's description of nurseries as safe places: the sources describe shallow areas supporting young sharks, not freedom from predators or other risks."
+      ]
+    },
+    "blacknose-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Blacknose Shark",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/blacknose-shark/"
+        },
+        {
+          "title": "Blacknose shark: independently read through the MediaWiki extracts API",
+          "url": "https://en.wikipedia.org/wiki/Blacknose_shark"
+        },
+        {
+          "title": "WoRMS: accepted Carcharhinus acronotus and classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Carcharhinus%20acronotus?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Replaced a freshwater-lake nursery distractor and non-animal diet distractors with plausible marine habitats and alternative shark prey groups, preserving the answer keys."
+      ],
+      "uncertain": [
+        "The museum and species account agree on the cited female maturity estimates of 4.5 and 6.6 years; these remain regional estimates, not universal ages.",
+        "The apparent warning display is reported from captive encounters; posture does not establish an animal's emotional state or the display's exact function."
+      ],
+      "level1Differences": [
+        "Replace the definite emotion 'worried' in the fun section and quiz with an observed posture or a possible warning display. The independently read species account describes captive observations and calls the display apparent, not proof of worry."
+      ]
+    },
+    "smalltail-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Smalltail shark: independently read through the MediaWiki extracts API",
+          "url": "https://en.wikipedia.org/wiki/Smalltail_shark"
+        },
+        {
+          "title": "Santana, Feitosa, and Lessa (2020): From plentiful to critically endangered",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0236146"
+        },
+        {
+          "title": "WoRMS: accepted Carcharhinus porosus and classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Carcharhinus%20porosus?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Changed the Level 2 northern Brazil statement to historical importance rather than implying abundant sharks remain there; Santana and colleagues document severe decline.",
+        "Explained pores as tiny skin openings at their first Level 3 appearance.",
+        "Replaced implausible habitat, diet-change, and fishing-impact distractors with marine habitats and ecological misconceptions, retaining the original correct positions."
+      ],
+      "uncertain": [
+        "The six-year female maturity value is derived from a growth model; it is not an observed birthday shared by every shark.",
+        "The 937 sharks were sampled in 1984-1987, and 90.6 percent were estimated to be juveniles. That result describes historical catches, not the current population's age structure.",
+        "Historical range records do not establish current occupation throughout the Gulf of Mexico-to-Brazil range. The Atlantic species is distinct from the Pacific smalltail, Carcharhinus cerdale."
+      ],
+      "level1Differences": [
+        "Clarify 'grown up at about six years old' as estimated reproductive maturity in the studied northern Brazilian population, not completion of growth. Santana and colleagues explicitly derive maturity age from a growth model.",
+        "Label the Gulf of Mexico-to-Brazil distribution as a historical range rather than assuming continuous present occupation. Santana and colleagues describe range contraction and possible local extinctions along Brazil."
+      ]
+    },
+    "pigeye-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Fishes of Australia: Pigeye Shark",
+          "url": "https://fishesofaustralia.net.au/home/species/2882"
+        },
+        {
+          "title": "Knip and colleagues (2011): Ontogenetic shifts in movement and habitat use of juvenile pigeye sharks",
+          "url": "https://www.int-res.com/journals/meps/articles/meps09006"
+        },
+        {
+          "title": "Pigeye shark: independently read through the MediaWiki extracts API",
+          "url": "https://en.wikipedia.org/wiki/Pigeye_shark"
+        },
+        {
+          "title": "WoRMS: accepted Carcharhinus amboinensis and classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Carcharhinus%20amboinensis?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Made the cartilage composition of shark vertebrae explicit in Level 3, consistent with the existing glossary rather than implying bony vertebrae.",
+        "Explained juvenile as not yet mature in the tracking-study sentence.",
+        "Replaced irrelevant or impossible quiz distractors with shared bull-shark features, marine feeding locations, and alternative interpretations of tidal movements."
+      ],
+      "uncertain": [
+        "Knip and colleagues tracked 43 juveniles with 58 receivers in Cleveland Bay during 2008-2010; these results do not directly establish habitat use for all populations.",
+        "The sources suggest refuge, competition, and feeding explanations for tidal habitat use, but tracks alone do not settle which mechanism dominates.",
+        "The nine- versus twelve-month gestation and newborn-size comparisons are regional observations; they do not prove that gestation length causes the size difference."
+      ],
+      "level1Differences": [
+        "Replace 'bones in the back' with vertebrae, or pieces of a cartilaginous backbone. WoRMS places this species in Elasmobranchii; the species account supports comparing precaudal vertebral counts, not counting bones.",
+        "Scope the young sharks' rising- and falling-tide behavior to the studied Australian bay. Knip and colleagues document local juvenile habitat use, not a universal schedule for every pigeye shark."
+      ]
+    },
+    "graceful-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Graceful shark: independently read through the MediaWiki extracts API",
+          "url": "https://en.wikipedia.org/wiki/Graceful_shark"
+        },
+        {
+          "title": "IUCN species account reproduced by Observation.org: Queensland shark",
+          "url": "https://observation.org/species/790875/"
+        },
+        {
+          "title": "WoRMS: accepted Carcharhinus amblyrhynchoides and classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Carcharhinus%20amblyrhynchoides?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Changed Level 2 litter wording to an average of about three in northern Australian records, matching the IUCN account's mean rather than implying a measured frequency.",
+        "Changed the Level 3 placenta quiz into a prediction about interrupted maternal nutrition so it tests the mechanism rather than simple recall.",
+        "Replaced implausible quiz alternatives with competing survey methods, age-versus-tide explanations, and geographical misconceptions."
+      ],
+      "uncertain": [
+        "The IUCN text hosted by Observation.org explicitly derives from an older assessment; its biological observations are used, not its status as a current conservation assessment.",
+        "The Groote Eylandt figure concerns stomachs containing food: 88.5 percent contained fish, and over 60 percent of fish eaten were carangids. It is not a percentage of every shark or a range-wide diet estimate.",
+        "The causes of gaps in recorded distribution remain unresolved; the species account notes both rarity and confusion with similar species."
+      ],
+      "level1Differences": [
+        "Replace 'a favorite' for jacks with a statement that jacks were common in the local stomach study. High occurrence does not establish preference without measuring prey availability.",
+        "Clarify the life-section and quiz claim about three pups as an average, not proof that most litters contain exactly three. The IUCN account gives a mean of three and a range of one to nine.",
+        "Scope the nine- to ten-month pregnancy statement to northern Australian evidence; the read IUCN account says available life-history data came from that region."
+      ]
+    },
+    "spottail-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "FishBase: Carcharhinus sorrah, Spot-tail shark",
+          "url": "https://www.fishbase.se/summary/SpeciesSummary.php?ID=884&AT=West+Australian+whaler+shark"
+        },
+        {
+          "title": "Spot-tail shark: independently read through the MediaWiki extracts API",
+          "url": "https://en.wikipedia.org/wiki/Spot-tail_shark"
+        },
+        {
+          "title": "Harry and colleagues: Age, growth and reproductive biology of the spot-tail and Australian blacktip sharks",
+          "url": "https://researchonline.jcu.edu.au/26880/"
+        },
+        {
+          "title": "WoRMS: accepted Carcharhinus sorrah and classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Carcharhinus%20sorrah?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Specified that the Level 3 distribution extends to some Pacific islands, replacing the vague 'and beyond'; FishBase lists the Solomon and Santa Cruz islands.",
+        "Replaced impossible nursery and non-animal diet distractors with plausible marine habitats and alternative animal prey, preserving correct-answer positions."
+      ],
+      "uncertain": [
+        "FishBase, Wikipedia, and the Great Barrier Reef study give differing age summaries. Retained the primary study's region-specific estimates of nine years for males and fourteen for females, with its failed annual-band validation caveat.",
+        "First-year growth differs between the read summaries: Wikipedia gives about 20 centimeters and FishBase about 25 centimeters. The levels appropriately retain only qualitative rapid early growth.",
+        "The sources report a day-to-night depth shift but do not establish that it occurs everywhere or explain its cause; the levels use qualified wording and retain an open question."
+      ],
+      "level1Differences": [
+        "Revise the female lifespan ceiling of about seven years. Harry and colleagues estimated fourteen years for Great Barrier Reef females, and warned that backbone bands might still underestimate older sharks' ages.",
+        "Do not present about eight inches of first-year growth as universal: Wikipedia reports about 20 centimeters, while FishBase reports about 25 centimeters. Use a study-specific estimate or qualitative wording.",
+        "Qualify the definite daily seabed-to-surface schedule as a reported pattern. FishBase summarizes that behavior but does not establish that every individual follows it.",
+        "Clarify that the bold tail marking is on the lower tail lobe. FishBase and the species account distinguish it from the upper lobe and other dark fin edging."
+      ]
+    }
+  }
+}

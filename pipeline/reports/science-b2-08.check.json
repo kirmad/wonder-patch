@@ -1,0 +1,85 @@
+{
+  "reaction-rates": {
+    "checked": true,
+    "fixes": [
+      "An iron gate can take months to show rust. -> Rust can form slowly on an iron gate. Removed a condition-dependent timescale; https://en.wikipedia.org/wiki/Reaction_rate",
+      "A fizzing tablet in water can bubble within seconds. -> A fizzing tablet in water can start bubbling quickly. Removed unnecessary timing precision; https://www.acs.org/education/celebrating-chemistry-editions/2021-ncw/fizz-race.html",
+      "Matching tablets in two cups -> matching fizzing tablets in equal water amounts, added simultaneously. The picture now compares the cups early, before the warm reaction finishes; https://www.acs.org/education/celebrating-chemistry-editions/2021-ncw/fizz-race.html",
+      "Science Buddies citation -> American Chemical Society Fizz Race citation, supporting the tablet example. Added stoichiometry support for the distinction between reaction speed and total gas produced; https://www.acs.org/education/celebrating-chemistry-editions/2021-ncw/fizz-race.html; https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry"
+    ],
+    "unsure": []
+  },
+  "catalysts": {
+    "checked": true,
+    "fixes": [
+      "Many enzymes act as catalysts inside your body. -> Enzymes act as catalysts inside your body. Catalysis is their defining role, not an optional property; https://en.wikipedia.org/wiki/Catalysis; https://openstax.org/books/chemistry-2e/pages/12-7-catalysis",
+      "Something that speeds up a chemical reaction without being used up -> A reusable helper that speeds up a chemical reaction. The surrounding text still explains participation and regeneration; https://en.wikipedia.org/wiki/Catalysis",
+      "Helpers that speed up changes in living things -> Helpers that speed up chemical reactions in living things. Restricted the glossary to chemical changes; https://openstax.org/books/chemistry-2e/pages/12-7-catalysis",
+      "No separate digestion reference -> added NIDDK support for enzymes breaking food into smaller parts; https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"
+    ],
+    "unsure": []
+  },
+  "acids": {
+    "checked": true,
+    "fixes": [
+      "Tiny hydrogen pieces -> hydrogen ions, introduced as tiny particles and defined by positive electric charge. Updated the lesson, glossary, and quiz distractor consistently; https://en.wikipedia.org/wiki/Acid",
+      "Acid in each spoonful -> acid in each equal spoonful. Made the fixed-volume comparison explicit in the lesson, glossary, and quiz explanation; https://openstax.org/books/chemistry-2e/pages/3-3-molarity",
+      "Same acid after adding water -> added an explicit distinction: water lowers concentration, not the acid's own strength; https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases; https://openstax.org/books/chemistry-2e/pages/3-3-molarity",
+      "General chemistry sources only -> added molarity and NIDDK references for dilution and stomach digestion; https://openstax.org/books/chemistry-2e/pages/3-3-molarity; https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"
+    ],
+    "unsure": []
+  },
+  "bases": {
+    "checked": true,
+    "fixes": [
+      "A base can react with an acid. -> A base can take hydrogen ions from an acid. Explained the charged particles and tightened the glossary so merely reacting with acid is not the identifying definition; https://en.wikipedia.org/wiki/Base_(chemistry)",
+      "Dissolves: cannot see separate bits -> spreads evenly through a liquid as tiny particles. Avoided treating visual disappearance alone as proof of dissolving; https://openstax.org/books/chemistry-2e/pages/3-3-molarity",
+      "Only ask about unknown powders -> also explicitly say not to touch or taste them. Replaced the cabbage citation with direct drain-cleaner safety evidence; https://www.poison.org/articles/whats-in-drain-cleaner",
+      "Kansas State University: Chemical Leavening -> BC Cook Articulation Committee: Chemical Leavening, via LibreTexts. Corrected the displayed author attribution while retaining the course-hosted URL; https://med.libretexts.org/Courses/Kansas_State_University/FNDH_313:_Science_of_Food/05:_Grains_Flours_Pasta_and_Bread/5.02:_Leavening_Agents/5.2.02:_Chemical_Leavening",
+      "No direct baking-soda pH reference -> added PubChem measurements, including pH 8.3 for a freshly prepared 0.1 molar solution at 25 C; https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/516892/JSON?heading=pH"
+    ],
+    "unsure": []
+  },
+  "ph-scale": {
+    "checked": true,
+    "fixes": [
+      "Ten times the hydrogen ion activity, explained as availability to react -> One step lower means ten times as acidic. Replaced advanced thermodynamic wording with a simple acidity comparison, not a claim about adding ten times more acid; https://en.wikipedia.org/wiki/PH; https://www.usgs.gov/water-science-school/science/ph-and-water",
+      "Hydrogen ions only appeared in the difficult activity explanation -> introduced them as tiny electrically charged particles and revised their glossary wording; https://en.wikipedia.org/wiki/PH",
+      "Water with baking soda sits between eight and nine. -> Water with baking soda often sits between eight and nine. Qualified an example that depends on the solution; https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/516892/JSON?heading=pH",
+      "Neither acidic nor basic -> Neither acidic nor basic, as pure water is. Kept room-temperature qualifications for the numerical neutral point; https://en.wikipedia.org/wiki/PH",
+      "Cabbage experiment citation -> PubChem pH measurements and OpenStax concentration reference, supporting the example range and distinction between pH and total acid concentration; https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/516892/JSON?heading=pH; https://openstax.org/books/chemistry-2e/pages/3-3-molarity"
+    ],
+    "unsure": []
+  },
+  "acid-base-indicators": {
+    "checked": true,
+    "fixes": [
+      "Red cabbage has a color we can use as a clue. -> Red cabbage has pigments that change color with pH. Named the relevant material property rather than color alone; https://en.wikipedia.org/wiki/PH_indicator",
+      "Unqualified illustrated color labels -> labels explicitly describe the example cups, with an added reminder that exact shades depend on the mixture; https://www.acs.org/education/activities/red-cabbage-indicator.html; https://www.igb.illinois.edu/sites/default/files/uploads/Cabbage%20pH%20indicator%20Activity_0.pdf",
+      "Match color to a chart -> retained chart comparison but added that it gives rough clues, not exact pH numbers or a complete substance identity; https://en.wikipedia.org/wiki/PH_indicator; https://openstax.org/books/chemistry-2e/pages/14-7-acid-base-titrations",
+      "Something that changes to give a clue about pH -> A substance that gives pH clues through color changes. Made the glossary concrete for the pictured indicator; https://en.wikipedia.org/wiki/PH_indicator",
+      "Independent cabbage experiment website -> university pigment/color reference and ACS indicator reference; https://www.igb.illinois.edu/sites/default/files/uploads/Cabbage%20pH%20indicator%20Activity_0.pdf; https://www.acs.org/education/activities/red-cabbage-indicator.html"
+    ],
+    "unsure": [
+      "Cabbage shades are not universal: ACS describes neutral mixtures as purple or blue, while the university chart places blue near pH eight. The text retains possible example colors, not a fixed calibration. ACS evidence was available through search excerpts; its page fetch returned an access error."
+    ]
+  },
+  "acid-base-neutralization": {
+    "checked": true,
+    "fixes": [
+      "Tiny hydrogen piece -> hydrogen ion, explained as a tiny charged particle. Updated the quiz choice and explanation to match the proton-transfer model; https://en.wikipedia.org/wiki/Acid; https://en.wikipedia.org/wiki/Base_(chemistry)",
+      "Drawing instructions without an explicit mixing boundary -> Use drawings, and leave real mixing to grown-ups. Kept the activity representational rather than directing children to mix chemicals; https://www.poison.org/articles/whats-in-drain-cleaner",
+      "Even when both react fully, the new mixture isn't always neutral. -> explained that new materials also affect pH, so neutralization does not always make a neutral liquid. Preserved leftover-acid and leftover-base cases; https://openstax.org/books/chemistry-2e/pages/14-7-acid-base-titrations"
+    ],
+    "unsure": []
+  },
+  "metals": {
+    "checked": true,
+    "fixes": [
+      "Metals have useful traits, from carrying heat to bending easily. -> Many metals carry heat well and bend without breaking. Avoided implying that every metal bends easily; https://en.wikipedia.org/wiki/Metal",
+      "A magnet sticks to things made of iron. -> A fridge magnet sticks to plain iron. Specified the familiar magnet and unalloyed metal rather than implying identical behavior for all iron-containing materials; https://en.wikipedia.org/wiki/Metal; https://periodic-table.rsc.org/element/26/iron",
+      "Copper and aluminum sources only -> added iron and museum references for the magnetic comparison. Retained copper conduction, aluminum foil, and the warning that shine is not a metal test; https://periodic-table.rsc.org/element/26/iron; https://www.exploratorium.edu/snacks/eddy-currents; https://periodic-table.rsc.org/element/29/copper; https://periodic-table.rsc.org/element/13/aluminium"
+    ],
+    "unsure": []
+  }
+}

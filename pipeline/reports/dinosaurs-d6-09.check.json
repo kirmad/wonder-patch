@@ -1,0 +1,75 @@
+{
+  "chiayusaurus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "The Chinese tooth does not reliably distinguish a separate dinosaur. The Korean tooth shares no diagnostic feature with it, so their grouping remains doubtful. Checked the English Wikipedia API text, especially its account of Barrett and colleagues' 2002 review: https://en.wikipedia.org/wiki/Chiayusaurus",
+      "The tooth does not establish body size, neck length, or particular food plants. Plant eating and a long neck are inferred from sauropod relationships, consistent with the museum overview: https://www.nhm.ac.uk/discover/dino-directory/body-shape/sauropod/gallery.html"
+    ]
+  },
+  "clasmodosaurus": {
+    "checked": true,
+    "fixes": [
+      "Some scientists doubted the name because similar dinosaurs had narrow teeth. -> Some scientists once doubted these teeth showed a separate dinosaur. Removed an unsupported explanation for the historical doubt; narrow teeth alone are not the stated reason. The fetched English Wikipedia API text reports both historical doubt and a diagnostic combination of tooth features: https://en.wikipedia.org/wiki/Clasmodosaurus"
+    ],
+    "unsure": [
+      "Historical doubts do not justify presenting the name as currently rejected. The fetched Wikipedia text describes five teeth with a distinctive combination of features. Its cited 2024 study could not be read through the publisher or repository landing pages, so its full argument was not independently verified: https://doi.org/10.1016/j.cretres.2023.105735",
+      "Exact body dimensions and feeding height are not established by the teeth. The plant-eating inference is consistent with the Natural History Museum's sauropod overview: https://www.nhm.ac.uk/discover/dino-directory/body-shape/sauropod/gallery.html"
+    ]
+  },
+  "dinodocus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "The incomplete bones do not reliably distinguish a separate dinosaur. The fetched English Wikipedia API text supports the original pliosaur assignment, subsequent renaming, leg and hip remains, Hythe locality, Early Cretaceous age, and doubtful status: https://en.wikipedia.org/wiki/Dinodocus",
+      "Four-legged walking and plant eating are sauropod-based inferences, not preserved meals or a complete skeleton. Checked against the museum overview: https://www.nhm.ac.uk/discover/dino-directory/body-shape/sauropod/gallery.html"
+    ]
+  },
+  "jiutaisaurus": {
+    "checked": true,
+    "fixes": [
+      "Some doubt the tail shows enough to give it a name. -> Some scientists doubt these bones show a separate dinosaur. Clarified that the issue is distinguishing the animal, not permission to name fossils; the fetched English Wikipedia API text reports Wilson and Upchurch's 2009 doubtful-name assessment: https://en.wikipedia.org/wiki/Jiutaisaurus"
+    ],
+    "unsure": [
+      "The eighteen joined tail vertebrae are documented, but their proposed positions, eleventh through twenty-eighth, are a hypothesis. The middle-tail wording remains explicitly tentative. Its exact relationships and diagnostic status remain uncertain: https://en.wikipedia.org/wiki/Jiutaisaurus",
+      "The source places the rocks near the Early/Late Cretaceous boundary, supporting the broad middle-Cretaceous wording rather than the job lead's precise age range. The fossils do not establish neck length or particular food plants: https://en.wikipedia.org/wiki/Jiutaisaurus"
+    ]
+  },
+  "qinlingosaurus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "The source tentatively dates the fossil-bearing rocks to the Maastrichtian and gives alternative formation assignments. Retained the qualified end-Cretaceous wording rather than an exact numerical range: https://en.wikipedia.org/wiki/Qinlingosaurus",
+      "The fetched English Wikipedia API text supports an ilium, an ischium, three vertebrae, a convex upper ilium edge, the Qinling Mountains name, and the Luonan locality. These incomplete remains leave its exact relationships and distinctness doubtful: https://en.wikipedia.org/wiki/Qinlingosaurus"
+    ]
+  },
+  "rugocaudia": {
+    "checked": true,
+    "fixes": [
+      "Some supposed special marks may come from bone damage. -> Some unusual marks may come from damage to the bones. Simplified the wording while retaining the source's caution that damage can explain proposed distinguishing features: https://en.wikipedia.org/wiki/Rugocaudia",
+      "That's why some scientists doubt Rugocaudia needs its own name. -> Scientists doubt these marks show a separate kind of dinosaur. Explained the diagnostic problem rather than suggesting naming is optional; the fetched English Wikipedia API text summarizes D'Emic and Foreman's objections involving shared, unobservable, or damage-related features: https://en.wikipedia.org/wiki/Rugocaudia"
+    ],
+    "unsure": [
+      "Distinctness remains disputed. The eighteen tail vertebrae, Montana locality, Early Cretaceous age, wrinkle-and-tail name, and river floodplain setting are supported by the fetched English Wikipedia API text: https://en.wikipedia.org/wiki/Rugocaudia",
+      "Full size and specific food plants are not established by these remains. The page correctly avoids treating a tail-based size estimate or general sauropod diet as direct fossil evidence: https://en.wikipedia.org/wiki/Rugocaudia"
+    ]
+  },
+  "zizhongosaurus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "The three specimens probably belonged to one animal, but that association is not certain. The fetched English Wikipedia API text supports the partial back vertebra, upper arm bone, pubis, Zizhong County name, Early Jurassic age, and doubtful status: https://en.wikipedia.org/wiki/Zizhongosaurus",
+      "Exact relationships and distinctness remain uncertain. A long neck and plant eating are reasonable sauropod-based inferences, but these bones do not identify particular food plants: https://en.wikipedia.org/wiki/Zizhongosaurus"
+    ]
+  },
+  "gilmoreosaurus": {
+    "checked": true,
+    "fixes": [
+      "Bones from several Gilmoreosaurus dinosaurs turned up together. -> Gilmoreosaurus fossils include bones from at least four dinosaurs. Removed the implication of one shared find; the museum study describes remains from at least four individuals and two quarries. Fetched its abstract and locality metadata directly from the museum API: https://digitallibrary.amnh.org/server/api/core/items/ad60ee42-08a4-47ce-9f49-e62ba5b8ea64"
+    ],
+    "unsure": [
+      "The exact age is not settled by the broad Late Cretaceous assignment, and the fragmentary Uzbekistan species have doubtful assignments. Retained those qualifications instead of the job lead's exact 96-million-year date: https://en.wikipedia.org/wiki/Gilmoreosaurus",
+      "The upper jaw with teeth, lack of a complete articulated skull, and river-associated vegetation are supported by the fetched English Wikipedia API text. Specific food plants remain unknown: https://en.wikipedia.org/wiki/Gilmoreosaurus"
+    ]
+  }
+}

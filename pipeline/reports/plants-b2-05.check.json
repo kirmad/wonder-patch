@@ -1,0 +1,30 @@
+{
+  "coconut-palm": {
+    "checked": true,
+    "fixes": [
+      "Under the skin, the husk is full of tough fibers. -> The skin covers a thick layer of tough fibers. Together, the skin and fibers make the husk. This distinguishes the fibrous layer from the whole husk, which includes the skin; source: https://en.wikipedia.org/wiki/Coconut (English Wikipedia API, fruit anatomy).",
+      "They grow best in sunshine and do not like freezing. -> They need plenty of sunshine and warmth. Replaced human-like wording with the plant's growing needs; sources: https://en.wikipedia.org/wiki/Coconut and https://gardeningsolutions.ifas.ufl.edu/plants/trees-and-shrubs/palms-and-cycads/coconut-palm/.",
+      "Sources listed only Coconut and UF/IFAS -> Added the independently fetched Drupe reference for the peach comparison and hard-layer glossary meaning; source: https://en.wikipedia.org/wiki/Drupe (English Wikipedia API)."
+    ],
+    "unsure": []
+  },
+  "ginkgo-tree": {
+    "checked": true,
+    "fixes": [
+      "No close relatives of the ginkgo are alive today. -> All other kinds in the ginkgo family died out. Specified the family rather than implying ginkgo has no related living seed plants; source: https://en.wikipedia.org/wiki/Ginkgo_biloba (English Wikipedia API, classification and fossil relatives).",
+      "veins: tiny tubes that carry water through a leaf -> leaf parts that carry water and food. Veins contain transport tissues rather than being individual tubes, and carry products of photosynthesis as well as water; source: https://en.wikipedia.org/wiki/Leaf (English Wikipedia API, veins).",
+      "Sources listed only Ginkgo biloba and NC State -> Added the independently fetched Leaf reference for the corrected vein meaning; source: https://en.wikipedia.org/wiki/Leaf."
+    ],
+    "unsure": []
+  },
+  "african-baobab": {
+    "checked": true,
+    "fixes": [
+      "Small leaflets spread from one spot like fingers. -> On grown trees, leaflets spread outward like fingers. A leaf often has five to seven leaflets. -> Grown trees often have five to seven leaflets per leaf. Qualified the description because seedlings and new shoots can have simple leaves; sources: https://en.wikipedia.org/wiki/Adansonia_digitata (English Wikipedia API, leaves) and https://apps.worldagroforestry.org/treedb/AFTPDFS/Adansonia_digitata.PDF (page 1).",
+      "The wide trunk can store water for dry times. -> The broad trunk holds water inside its wood. Kept the supported storage fact without implying unrestricted access to stored water throughout drought; source: https://en.wikipedia.org/wiki/Adansonia_digitata (English Wikipedia API, water storage).",
+      "stalks: thin parts that hold up leaves, flowers, or fruits -> thin plant parts that carry leaves, flowers, or fruits. The definition now includes the hanging flower and fruit stalks described here; sources: https://en.wikipedia.org/wiki/Adansonia_digitata and https://apps.worldagroforestry.org/treedb/AFTPDFS/Adansonia_digitata.PDF (page 1).",
+      "Kew Science reference, unavailable with HTTP 403 -> World Agroforestry species profile, fetched and read directly. Its first three pages support the trunk, leaflets, hanging white flowers, fruit shell, bat pollination, and seasonally dry savanna habitat; source: https://apps.worldagroforestry.org/treedb/AFTPDFS/Adansonia_digitata.PDF. Added Oregon State University's species profile, which also confirms juvenile simple leaves, leaf growth before the rains, large branches, hanging flower stalks, and many seeds per fruit; source: https://landscapeplants.oregonstate.edu/plants/adansonia-digitata."
+    ],
+    "unsure": []
+  }
+}

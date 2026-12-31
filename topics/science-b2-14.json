@@ -1,0 +1,472 @@
+[
+  {
+    "id": "lens-focal-length",
+    "name": "How Far Away Is a Lens's Focus?",
+    "subject": "science",
+    "group": "science-physics",
+    "emoji": "🔍",
+    "wiki": "Focal length",
+    "summary": "Some lenses bring light together closer than others do.",
+    "sections": {
+      "s1": [
+        "Picture two thin glass lenses in air.",
+        "Both lenses bulge outward in the middle.",
+        "Each one is a convex lens.",
+        "Draw parallel rays pointing straight toward each lens.",
+        "Keep those rays near the middle of each lens.",
+        "Each lens bends those rays toward a point called the focus."
+      ],
+      "s2": [
+        "One lens brings the rays together close by.",
+        "The other brings them together farther away.",
+        "Here, focal length measures from lens center to focus.",
+        "That distance is not the width of the lens."
+      ],
+      "s3": [
+        "A magnifying glass uses a convex lens.",
+        "A camera can use several lenses together.",
+        "A longer focal length can make distant things look bigger."
+      ],
+      "s4": [
+        "Sketch two convex lenses with the same width.",
+        "Mark a focus close to the first lens.",
+        "Mark a focus farther from the second lens.",
+        "Which drawing shows the shorter focal length?"
+      ],
+      "s5": [
+        "A concave lens is thinner in the middle.",
+        "It spreads those parallel rays apart instead.",
+        "Trace the spreading rays backward with dotted lines.",
+        "The dotted lines meet where the rays seem to start."
+      ]
+    },
+    "facts": [
+      {"label": "Real focus", "value": "These parallel rays meet beyond each convex lens."},
+      {"label": "Apparent focus", "value": "The backward lines meet on the incoming side."}
+    ],
+    "words": {
+      "focus": "A point where rays meet or seem to start",
+      "focal length": "A thin convex lens's distance to its focus",
+      "rays": "Lines that show which way light travels"
+    },
+    "quiz": [
+      {"q": "Which lens in the sketch has the shorter focal length?", "choices": ["The first lens", "The second lens", "Both have the same focal length"], "answer": 0, "why": "The first lens has its focus closer by."},
+      {"q": "What does a thin convex lens's focal length measure?", "choices": ["The width of the lens", "The distance from lens center to focus", "The space between incoming rays"], "answer": 1, "why": "It measures how far the focus is from the lens center."},
+      {"q": "How do you find the concave lens's apparent focus?", "choices": ["Measure across the lens", "Follow the rays farther apart", "Trace the spreading rays backward"], "answer": 2, "why": "The backward lines meet at the apparent focus."}
+    ],
+    "tryIt": "Draw two spreading rays and trace them backward with dots.",
+    "related": ["curved-spacetime", "photons"],
+    "sources": [
+      {"title": "Wikipedia: Focal length", "url": "https://en.wikipedia.org/wiki/Focal_length"},
+      {"title": "OpenStax: Lenses", "url": "https://openstax.org/books/physics/pages/16-3-lenses"}
+    ]
+  },
+  {
+    "id": "relativity-and-time",
+    "name": "Can Two Clocks Tick at Different Rates?",
+    "subject": "science",
+    "group": "science-physics",
+    "emoji": "⏱️",
+    "wiki": "Time dilation",
+    "summary": "Two matching clocks can count different times on different journeys.",
+    "sections": {
+      "s1": [
+        "Picture two matching clocks side by side.",
+        "Both start with the same time.",
+        "For now, we set aside gravity's effects on clocks.",
+        "One stays home while the other takes a speedy trip.",
+        "The traveling clock turns around and comes back."
+      ],
+      "s2": [
+        "Compare the clocks when they meet again.",
+        "In this example, less time passes on the traveling clock.",
+        "This difference is called time dilation.",
+        "Each clock ticks normally for someone beside it."
+      ],
+      "s3": [
+        "Scientists use very exact clocks to measure tiny differences.",
+        "In one test, scientists made one clock's atom move faster.",
+        "That clock ticked slightly slower than its partner."
+      ],
+      "s4": [
+        "Draw a clock at the end of each journey.",
+        "Put fewer tick marks beside the one that traveled.",
+        "Your marks show which clock records less time."
+      ],
+      "s5": [
+        "Light from far away takes time to reach you.",
+        "But the clocks do not need to stay far apart.",
+        "Their readings differ even when they sit side by side."
+      ]
+    },
+    "facts": [
+      {"label": "Everyday trips", "value": "The effect is too small to notice on a walk."},
+      {"label": "Height matters", "value": "A clock higher above Earth can tick slightly faster."}
+    ],
+    "words": {
+      "time dilation": "A difference in time measured by matching clocks"
+    },
+    "quiz": [
+      {"q": "Which clock records less time in the story?", "choices": ["The clock that stays home", "The clock that travels and returns", "Neither clock"], "answer": 1, "why": "Less time passes on the clock that travels and returns."},
+      {"q": "When do the clocks sit together for comparison?", "choices": ["On the way out", "At the spot where one turns", "After the traveling clock returns"], "answer": 2, "why": "The clocks meet when the traveling clock comes home."},
+      {"q": "What helps scientists measure tiny differences in time?", "choices": ["Very exact clocks", "Very bright lights", "Very large drawings"], "answer": 0, "why": "Very exact clocks can pick up tiny differences."}
+    ],
+    "tryIt": "Draw two journeys that start and end together.",
+    "related": ["curved-spacetime", "quantum-energy-levels"],
+    "sources": [
+      {"title": "Wikipedia: Time dilation", "url": "https://en.wikipedia.org/wiki/Time_dilation"},
+      {"title": "NIST: Aluminum clocks reveal relativity", "url": "https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale"}
+    ]
+  },
+  {
+    "id": "curved-spacetime",
+    "name": "Gravity and Curved Spacetime",
+    "subject": "science",
+    "group": "science-physics",
+    "emoji": "🌀",
+    "wiki": "General relativity",
+    "summary": "Even light can follow a curved path near a star.",
+    "sections": {
+      "s1": [
+        "Picture a ray of light passing near a star.",
+        "Now picture another ray passing much farther away.",
+        "The path near the star bends more."
+      ],
+      "s2": [
+        "Scientists use spacetime to talk about space and time together.",
+        "A star changes the shape of spacetime around it.",
+        "Light follows paths shaped by that curve.",
+        "Einstein used this idea to explain gravity."
+      ],
+      "s3": [
+        "A group of galaxies can bend light, too.",
+        "It can bend light from a galaxy behind it.",
+        "In telescope pictures, the far galaxy can look stretched."
+      ],
+      "s4": [
+        "Draw a big dot to stand for a star.",
+        "Draw one path curving near the dot.",
+        "Draw another path bending less, farther away."
+      ],
+      "s5": [
+        "A sketch might show a dip in rubber.",
+        "That dip helps us picture a curve.",
+        "The sketch does not show all of spacetime.",
+        "Spacetime needs no outside space to curve into."
+      ]
+    },
+    "facts": [
+      {"label": "A ring of light", "value": "A far galaxy can even look like a ring."},
+      {"label": "When", "value": "Einstein shared this theory of gravity in 1915."}
+    ],
+    "words": {
+      "spacetime": "Space and time thought of together",
+      "galaxies": "Huge groups of stars, gas, and dust"
+    },
+    "quiz": [
+      {"q": "Which light path bends more in the drawing?", "choices": ["The one farther from the star", "Both bend the same amount", "The one closer to the star"], "answer": 2, "why": "The path near the star bends more."},
+      {"q": "What two things does spacetime put together?", "choices": ["Space and time", "Stars and moons", "Light and sound"], "answer": 0, "why": "Spacetime helps us talk about space and time together."},
+      {"q": "How can a far galaxy look through bent light?", "choices": ["Like a nearby star", "Stretched in a picture", "Unchanged in every picture"], "answer": 1, "why": "Bent light can stretch the far galaxy's image."}
+    ],
+    "tryIt": "Sketch two light paths that pass a star.",
+    "related": ["relativity-and-time", "lens-focal-length"],
+    "sources": [
+      {"title": "Wikipedia: General relativity", "url": "https://en.wikipedia.org/wiki/General_relativity"},
+      {"title": "NASA: Hubble's Gravitational Lenses", "url": "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubbles-gravitational-lenses/"}
+    ]
+  },
+  {
+    "id": "photons",
+    "name": "Photons: Packets of Light Energy",
+    "subject": "science",
+    "group": "science-physics",
+    "emoji": "💡",
+    "wiki": "Photon",
+    "summary": "Light can pass energy along in tiny packets.",
+    "sections": {
+      "s1": [
+        "Picture sunlight landing on a dark rock.",
+        "The rock takes in some energy from the light.",
+        "Light gives up that energy in packets called photons."
+      ],
+      "s2": [
+        "When a material absorbs a photon, it gains energy.",
+        "Some of that energy can warm the material.",
+        "A photon is not a little glowing ball.",
+        "We cannot track it like a rolling marble."
+      ],
+      "s3": [
+        "Some machines count photons from very dim light.",
+        "A sensor makes a signal when it absorbs a photon.",
+        "That signal can mark energy from just one photon.",
+        "Sometimes, a sensor gives a signal without catching light."
+      ],
+      "s4": [
+        "Look for the edge of a shadow indoors.",
+        "Notice which side gets more light.",
+        "The shadow gets less light from that direction."
+      ],
+      "s5": [
+        "Not all photons carry the same energy.",
+        "A blue photon carries more energy than a red one.",
+        "Even radio waves carry energy in photons."
+      ]
+    },
+    "facts": [
+      {"label": "In empty space", "value": "Photons travel at the speed of light."},
+      {"label": "No charge", "value": "Photons carry no positive or negative electric charge."}
+    ],
+    "words": {
+      "photons": "Tiny packets that carry light energy",
+      "absorbs": "Takes something in",
+      "sensor": "A tool that notices things like light"
+    },
+    "quiz": [
+      {"q": "What does a rock take in from sunlight?", "choices": ["Sound", "Air", "Energy"], "answer": 2, "why": "Light gives some of its energy to the rock."},
+      {"q": "What can one sensor signal mark?", "choices": ["Energy arriving from one photon", "A marble rolling down a track", "A shadow moving across the floor"], "answer": 0, "why": "A photon can give the sensor energy, making a signal."},
+      {"q": "Which photon carries more energy?", "choices": ["A red photon", "A blue photon", "Both carry the same energy"], "answer": 1, "why": "One blue photon carries more energy than one red photon."}
+    ],
+    "tryIt": "Find a shadow and point to a brighter spot nearby.",
+    "related": ["wave-particle-duality", "quantum-energy-levels"],
+    "sources": [
+      {"title": "Wikipedia: Photon", "url": "https://en.wikipedia.org/wiki/Photon"},
+      {"title": "U.S. Department of Energy: Photons", "url": "https://www.energy.gov/science/doe-explainsphotons"},
+      {"title": "NIST: Superconductive Nanowire Single-Photon Detectors", "url": "https://www.nist.gov/noac/technology/quantum-optics-and-radiometry/superconductive-nanowire-single-photon-detectors"}
+    ]
+  },
+  {
+    "id": "wave-particle-duality",
+    "name": "When Tiny Things Make Wave Patterns",
+    "subject": "science",
+    "group": "science-physics",
+    "emoji": "🌊",
+    "wiki": "Wave–particle duality",
+    "summary": "Tiny things can leave single dots that build wave patterns.",
+    "sections": {
+      "s1": [
+        "Picture a screen that shows one tiny dot.",
+        "Then another dot appears in a different spot.",
+        "At first, the dots look scattered.",
+        "After many dots, a striped pattern shows up."
+      ],
+      "s2": [
+        "Scientists send electrons toward two narrow openings.",
+        "They can send just one electron at a time.",
+        "No sensor checks which opening each electron uses.",
+        "Each electron makes one dot when the screen catches it.",
+        "The stripes appear only after many arrivals."
+      ],
+      "s3": [
+        "Picture puddle ripples meeting and overlapping.",
+        "In some spots, the ripples make bigger waves.",
+        "In other spots, they almost cancel out.",
+        "That helps explain stripes with more or fewer dots."
+      ],
+      "s4": [
+        "Draw one little dot on a page.",
+        "Add more dots to make several bands.",
+        "Leave spaces with fewer dots between those bands.",
+        "Notice what many dots show that one cannot.",
+        "Your drawing models the pattern, not a real experiment."
+      ],
+      "s5": [
+        "One dot looks like a hit from a tiny ball.",
+        "Many dots show a pattern that waves can make.",
+        "Neither a ball nor a water wave explains everything."
+      ]
+    },
+    "facts": [
+      {"label": "Light, too", "value": "Light can also make stripes with two openings."},
+      {"label": "One at a time", "value": "Electrons do not need to bump into each other."}
+    ],
+    "words": {
+      "electrons": "Tiny bits found in all atoms",
+      "ripples": "Small waves that spread across water"
+    },
+    "quiz": [
+      {"q": "What does one electron leave on the screen?", "choices": ["A whole stripe", "One dot", "A set of stripes"], "answer": 1, "why": "The screen catches each electron in one spot."},
+      {"q": "When does the striped pattern show up?", "choices": ["Before the first dot", "With just the first dot", "After many dots appear"], "answer": 2, "why": "It takes many arrivals to see the stripes."},
+      {"q": "What helps explain the bands of many dots?", "choices": ["Ripples overlapping", "Marbles sitting still", "Water filling a cup"], "answer": 0, "why": "Overlapping ripples can make stronger and weaker spots."}
+    ],
+    "tryIt": "Make several dotted bands, one pencil dot at a time.",
+    "related": ["photons", "quantum-energy-levels"],
+    "sources": [
+      {"title": "Wikipedia: Wave–particle duality", "url": "https://en.wikipedia.org/wiki/Wave%E2%80%93particle_duality"},
+      {"title": "Physics World: The double-slit experiment", "url": "https://physicsworld.com/a/the-double-slit-experiment/"}
+    ]
+  },
+  {
+    "id": "quantum-energy-levels",
+    "name": "Energy Steps Inside an Atom",
+    "subject": "science",
+    "group": "science-physics",
+    "emoji": "🪜",
+    "wiki": "Atomic electron transition",
+    "summary": "A change inside an atom can give off colored light.",
+    "sections": {
+      "s1": [
+        "Picture a ladder with gaps between its steps.",
+        "Each step stands for an allowed amount of energy.",
+        "We call these amounts energy levels.",
+        "An electron in an atom can have those energies."
+      ],
+      "s2": [
+        "An electron can gain energy and change levels.",
+        "It can also change to a lower energy level.",
+        "Then the atom can send out a photon.",
+        "That photon carries the energy lost in the jump."
+      ],
+      "s3": [
+        "Different energy gaps can give us different colors.",
+        "Scientists can split the light into thin colored lines.",
+        "The set of lines is part of a spectrum.",
+        "That pattern can help identify a kind of atom."
+      ],
+      "s4": [
+        "Draw three ladder steps with two different gaps.",
+        "Draw a short arrow down across the small gap.",
+        "Draw a longer arrow down across the big gap.",
+        "Which arrow stands for more energy given away?"
+      ],
+      "s5": [
+        "The atom has no ladder inside it.",
+        "The steps do not show where an electron sits.",
+        "They only show the energies it can have."
+      ]
+    },
+    "facts": [
+      {"label": "Energy in", "value": "An atom can take in a photon and gain energy."},
+      {"label": "Beyond our eyes", "value": "Some jumps give off light we cannot see."}
+    ],
+    "words": {
+      "energy levels": "The amounts of energy allowed in an atom",
+      "photon": "One tiny packet of light energy",
+      "spectrum": "Light sorted by color, including light we cannot see"
+    },
+    "quiz": [
+      {"q": "What can an atom send out after a downward jump?", "choices": ["A photon", "A tiny ladder", "An extra atom"], "answer": 0, "why": "A photon can carry away the lost energy."},
+      {"q": "What can help tell one kind of atom from another?", "choices": ["A row of drawn arrows", "Its pattern of colored lines", "The shape of a ladder"], "answer": 1, "why": "The pattern of colored lines gives scientists a clue."},
+      {"q": "What do the drawn ladder steps stand for?", "choices": ["Shelves inside the atom", "Places for electrons to sit", "Allowed amounts of energy"], "answer": 2, "why": "Each step shows an energy the electron can have."}
+    ],
+    "tryIt": "Draw two jumps between steps with different gaps.",
+    "related": ["photons", "wave-particle-duality"],
+    "sources": [
+      {"title": "Wikipedia: Atomic electron transition", "url": "https://en.wikipedia.org/wiki/Atomic_electron_transition"},
+      {"title": "NIST: Atomic Spectra Database", "url": "https://www.nist.gov/pml/atomic-spectra-database"}
+    ]
+  },
+  {
+    "id": "investigable-questions",
+    "name": "Questions We Can Investigate",
+    "subject": "science",
+    "group": "science-scientific-thinking",
+    "emoji": "❓",
+    "wiki": "Research question",
+    "summary": "A clear question gives you something real to look for.",
+    "sections": {
+      "s1": [
+        "You ask, how shady is our playground?",
+        "That big question leaves many places to look.",
+        "Pick one thing you can look for."
+      ],
+      "s2": [
+        "Ask a question about one bench.",
+        "Is more of the bench in shade before or after lunch?",
+        "Now you know where and when to look."
+      ],
+      "s3": [
+        "Look at the same bench both times.",
+        "Check on one day while sunshine stays steady.",
+        "Draw how much of it sits in shade.",
+        "Each drawing records an observation.",
+        "Compare your two drawings to answer your question."
+      ],
+      "s4": [
+        "Pick one spot you can see from indoors.",
+        "Ask when it gets more shade.",
+        "Name two times when you can check."
+      ],
+      "s5": [
+        "Your question does not tell you the answer.",
+        "Your drawings show shade at those two times.",
+        "They do not explain why it changes."
+      ]
+    },
+    "facts": [
+      {"label": "Ways to record", "value": "You can use pictures, words, or numbers."},
+      {"label": "Another check", "value": "You can check the same bench on another day."}
+    ],
+    "words": {
+      "observation": "Something you notice or measure"
+    },
+    "quiz": [
+      {"q": "Which question can the bench drawings help answer?", "choices": ["Which playground is the best?", "When does the bench get more shade?", "Why does the playground have a bench?"], "answer": 1, "why": "The drawings show how much shade it gets each time."},
+      {"q": "What do you keep the same when you check?", "choices": ["The time of day", "The amount of shade", "The bench you look at"], "answer": 2, "why": "Looking at one bench lets you compare two times."},
+      {"q": "What does an observation tell you?", "choices": ["What you notice or measure", "Why every shadow moves", "Which question is the most fun"], "answer": 0, "why": "An observation records what you find when you look."}
+    ],
+    "tryIt": "Ask a shade question about one spot near a window.",
+    "related": ["testable-hypotheses", "photons"],
+    "sources": [
+      {"title": "Wikipedia: Research question", "url": "https://en.wikipedia.org/wiki/Research_question"},
+      {"title": "UC Berkeley Understanding Science: Observation beyond our eyes", "url": "https://undsci.berkeley.edu/understanding-science-101/how-science-works/observation-beyond-our-eyes/"}
+    ]
+  },
+  {
+    "id": "testable-hypotheses",
+    "name": "An Idea We Can Test",
+    "subject": "science",
+    "group": "science-scientific-thinking",
+    "emoji": "🧪",
+    "wiki": "Hypothesis",
+    "summary": "A hypothesis suggests an explanation that evidence can help test.",
+    "sections": {
+      "s1": [
+        "Two paper towels hold drops of water.",
+        "One wet spot looks bigger the next time you look.",
+        "You wonder what made the water spread."
+      ],
+      "s2": [
+        "Maybe the folds in one towel slow the spreading.",
+        "That possible explanation is a hypothesis you can test.",
+        "If folds slow spreading, the folded towel gets a smaller spot.",
+        "That expected result is called a prediction."
+      ],
+      "s3": [
+        "Start with two matching squares of paper towel.",
+        "Fold one piece and leave the other flat.",
+        "Put a drop of the same size on each towel.",
+        "Give each wet spot ten seconds to spread.",
+        "Then compare the sizes of the two wet spots."
+      ],
+      "s4": [
+        "With a grown-up, try it on a tray.",
+        "Point to the towel you think gets the smaller spot.",
+        "Then look to see what happens."
+      ],
+      "s5": [
+        "The spots might not match your prediction.",
+        "That result can help you change your idea.",
+        "Even a match does not prove the idea."
+      ]
+    },
+    "facts": [
+      {"label": "For comparison", "value": "Both drops get the same amount of time."},
+      {"label": "Try again", "value": "A repeat test can show whether results match."}
+    ],
+    "words": {
+      "hypothesis": "A possible explanation you can test",
+      "prediction": "What you expect to find in a test"
+    },
+    "quiz": [
+      {"q": "What is the possible explanation about the towels?", "choices": ["The wet spots look different", "We wait ten seconds", "Folds slow the spread of water"], "answer": 2, "why": "The idea explains why one spot might stay smaller."},
+      {"q": "What does that idea predict for the folded towel?", "choices": ["It gets a smaller wet spot", "It gets a larger wet spot", "It turns a new color"], "answer": 0, "why": "If water spreads less, the wet spot stays smaller."},
+      {"q": "What if the result does not match your prediction?", "choices": ["Hide the result", "Use it to rethink your idea", "Say your idea is proven"], "answer": 1, "why": "A surprise can help you change your explanation."}
+    ],
+    "tryIt": "With a grown-up, compare wet spots on two towels.",
+    "related": ["investigable-questions", "wave-particle-duality"],
+    "sources": [
+      {"title": "Wikipedia: Hypothesis", "url": "https://en.wikipedia.org/wiki/Hypothesis"},
+      {"title": "UC Berkeley Understanding Science: Testing scientific ideas", "url": "https://undsci.berkeley.edu/understanding-science-101/how-science-works/testing-scientific-ideas/"}
+    ]
+  }
+]

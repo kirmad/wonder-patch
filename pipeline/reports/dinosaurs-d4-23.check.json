@@ -1,0 +1,76 @@
+{
+  "proa": {
+    "checked": true,
+    "fixes": [
+      "Scientists found three incomplete skeletons and pieces of skulls. -> Scientists studied incomplete skeletons and pieces of several skulls.; avoids presenting the three skeletons used in the description as the full discovery count. The research foundation reports bones from at least six individuals: https://fundaciondinopolis.org/un-nuevo-dinosaurio/"
+    ],
+    "unsure": [
+      "Compared every lesson claim, fact, glossary meaning and quiz answer with the English Wikipedia API extract and the Dinopolis research foundation account. These support the pointed lower-jaw tip, boat-name meaning, curved tooth row, relationship, plant diet, Early Cretaceous age, approximate 110-million-year date and Arino mine locality. Beak use is a reasonable, explicitly qualified inference; particular food plants are unknown."
+    ]
+  },
+  "probactrosaurus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Compared every lesson claim, fact, glossary meaning and quiz answer with the English Wikipedia API extract: https://en.wikipedia.org/wiki/Probactrosaurus . It supports the small thumb spike, slender arms and hands, narrow snout, long lower jaw, flattened tooth batteries, plant diet, Early Cretaceous age, Inner Mongolia locality and two incomplete skeletons, one with a skull. The text correctly qualifies tooth function; the thumb spike's exact use is unknown."
+    ]
+  },
+  "probrachylophosaurus": {
+    "checked": true,
+    "fixes": [
+      "Bones from Alberta, Canada, may belong to this kind, too.; possible finds in Alberta -> Scientists also linked bones from Alberta, Canada, to this dinosaur.; Alberta listed without 'possible'. The 2021 referrals are to the genus, not to the named species: https://en.wikipedia.org/wiki/Probrachylophosaurus"
+    ],
+    "unsure": [
+      "Compared every lesson claim, fact, glossary meaning and quiz answer with the English Wikipedia API extract and the original description: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0141304 . These support the short backward crest, triangular rear view, central crest peak, broad beak, many teeth, plant diet, approximately 80-million-year age, Montana skull and partial skeleton, and comparisons with other duck-bills. Crest display remains a hypothesis. The Alberta material is not assigned confidently to the same species."
+    ]
+  },
+  "prosaurolophus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Compared every lesson claim, fact, glossary meaning and quiz answer with the English Wikipedia API extract: https://en.wikipedia.org/wiki/Prosaurolophus . It supports the small solid crest before the eyes, broad beak, juvenile skin with small scales, plant-chewing teeth, approximately 75-million-year age, Alberta and Montana localities, damaged original snout, later corrective fossils and Montana bonebed containing several individuals. Group living is a cautious interpretation of the bonebed, not proof of year-round herds."
+    ]
+  },
+  "qantassaurus": {
+    "checked": true,
+    "fixes": [
+      "Wikipedia and specimen-catalog sources only -> added the Australian Museum account, which independently supports the unusually short, deep jaw and plant diet: https://australian.museum/learn/dinosaurs/fact-sheets/qantassaurus-intrepidus/"
+    ],
+    "unsure": [
+      "Compared every lesson claim, fact, glossary meaning and quiz answer with the English Wikipedia API extract, the fetched Australian Museum account and the fetched Museums Victoria holotype record: https://collections.museumsvictoria.com.au/specimens/1048459 . These support the jaw shape, leaf-shaped ridged teeth, plant diet, inferred two-legged posture, Early Cretaceous age, coastal discovery near Inverloch, more southerly ancient geography and tentative additional jaw referrals. The sources differ on narrower geological stage and numerical age, so the lesson appropriately keeps only Early Cretaceous. No leg bones securely establish this animal's running speed. The Australian Museum also notes continuing review of the identification and relationships of these fragmentary Australian ornithopods."
+    ]
+  },
+  "qianjiangsaurus": {
+    "checked": true,
+    "fixes": [
+      "The hollow crest may have helped it make low calls. -> The hollow crest may have made its low calls louder.; updated the matching quiz question, answer and explanation to distinguish proposed amplification from sound production. CT-based resonance work supports amplification as a hypothesis: https://doi.org/10.3390/biology15080615",
+      "About 85 million years ago -> Late Cretaceous, in the lesson and fact box. The fetched English Wikipedia API extract supports the period but does not establish that numerical age: https://en.wikipedia.org/wiki/Qianjiangsaurus",
+      "hollow: having empty space inside -> having open spaces on the inside; retains the correct meaning in a child-friendly definition of at least five words, consistent with the crest cavities described in https://doi.org/10.3390/biology15080615"
+    ],
+    "unsure": [
+      "Compared every lesson claim, fact, glossary meaning and quiz answer with the English Wikipedia API extract and indexed original-paper text. These support the hollow nasal crest, fan-shaped hip-bone expansion, duck-bill relationship, plant-diet inference, Qianjiang locality, first jaw/hip/tail remains, later referred skull and CT scans. The DOI resolved correctly, but direct publisher and XML retrieval returned HTTP 403; indexed abstract and peer-review text independently confirm the crest and acoustic study. Its exact sounds, crest function and precise numerical age remain uncertain."
+    ]
+  },
+  "ratchasimasaurus": {
+    "checked": true,
+    "fixes": [
+      "A farmer found the only known bone of Ratchasimasaurus. -> Ratchasimasaurus is known from one long, flat lower jaw.; also opens the first chapter with the distinctive fossil rather than the finder: https://en.wikipedia.org/wiki/Ratchasimasaurus",
+      "The jaw bone had no teeth left in it. -> The fossil jaw no longer held any teeth.; clarifies that the preserved bone, not the living animal, lacked teeth: https://en.wikipedia.org/wiki/Ratchasimasaurus",
+      "Some scientists think it is too similar to other dinosaurs' jaws. -> Some scientists question whether its jaw is different enough.; simpler wording preserves the published doubt about diagnostic characters: https://en.wikipedia.org/wiki/Ratchasimasaurus"
+    ],
+    "unsure": [
+      "Compared every lesson claim, fact, glossary meaning and quiz answer with the English Wikipedia API extract. It supports the single complete left toothless dentary, long flat portion, farmer and pond discovery, place-based genus name, Early Cretaceous age and Nakhon Ratchasima locality. The diet is an inference from anatomy and relatives. At least one study considers the name doubtful because the proposed distinguishing features are widespread; additional fossils could help resolve this."
+    ]
+  },
+  "kelmayisaurus": {
+    "checked": true,
+    "fixes": [
+      "A deep groove ran along the side of its jaw. -> A deep groove marked the front of its lower jaw.; updated the matching quiz to locate the diagnostic accessory groove on the front outer jaw, rather than confuse it with the primary groove: https://www.app.pan.pl/archive/published/app57/app20100125.pdf",
+      "Scientists found some teeth with the jaw bones. -> One new tooth was still growing inside the upper jaw.; the original study describes a replacement tooth in the upper jaw but no clearly preserved erupted or replacement teeth in the lower jaw. Diet wording and its quiz explanation now refer to the jaw and relatives: https://www.app.pan.pl/archive/published/app57/app20100125.pdf",
+      "Near Karamay in western China -> near Wuerho in western China; uses the original study's precise type locality: https://www.app.pan.pl/archive/published/app57/app20100125.pdf"
+    ],
+    "unsure": [
+      "Compared every lesson claim, fact, glossary meaning and quiz answer with the English Wikipedia API extract, original-study abstract and fetched full PDF. These support the groove's upward curve toward the back, complete left lower-jaw dentary, partial left upper jaw, replacement tooth, Early Cretaceous age, Xinjiang locality and comparative jaw study. Meat eating and two-legged posture follow the theropod relationship; particular prey and complete body length cannot be established from the known jaws."
+    ]
+  }
+}

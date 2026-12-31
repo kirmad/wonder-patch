@@ -1,0 +1,83 @@
+{
+  "agathaumas": {
+    "checked": true,
+    "fixes": [
+      "Agathaumas may be another name for a dinosaur we know -> These bones do not clearly show a separate kind; changed the linked quiz question to test the fossil limitation rather than an assumed match. Source: https://en.wikipedia.org/wiki/Agathaumas (English Wikipedia text fetched through the API)."
+    ],
+    "unsure": [
+      "Checked the Wyoming locality, approximate 66-million-year age, hip/spine/rib material, missing skull, fossil leaves, dietary inference, glossary, and all quiz answers against the fetched Wikipedia text. The bones cannot securely identify a separate genus or establish synonymy with Triceratops or Torosaurus; the revised text leaves that unresolved."
+    ]
+  },
+  "brachyceratops": {
+    "checked": true,
+    "fixes": [
+      "frill: a bony shield behind the head -> a bony collar extending behind the skull; describes its structure without assigning a defensive purpose. Sources: https://en.wikipedia.org/wiki/Brachyceratops and https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0022710."
+    ],
+    "unsure": [
+      "Compared the five original young individuals, jumbled bones, skull features, Montana locality, approximate 74-million-year age, plant-eating inference, growth changes, glossary, and all quiz answers with the API-fetched Wikipedia text and McDonald (2011). The original juveniles cannot be assigned securely to a distinct kind. Staying together is speculation, not demonstrated social behavior; the text explicitly says so."
+    ]
+  },
+  "ceratops": {
+    "checked": true,
+    "fixes": [
+      "Cretaceous: a time when many kinds of dinosaurs lived -> a time ending about 66 million years ago; gives the named period a more useful, accurate meaning. Source: https://en.wikipedia.org/wiki/Ceratops (English Wikipedia text fetched through the API)."
+    ],
+    "unsure": [
+      "Verified the two brow horn cores, rear skull fragment, Montana locality, Late Cretaceous age, namesake dinosaur group, dietary inference, glossary, and quiz keys against the fetched Wikipedia text and Mallon et al. (2016): https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0154218. These remains cannot distinguish Ceratops from several other horned dinosaurs; no precise age or certain subfamily is asserted."
+    ]
+  },
+  "kulceratops": {
+    "checked": true,
+    "fixes": [
+      "Kulceratops is an early relative of famous horned dinosaurs / Just one broken jaw bone carries the name -> One broken upper jaw gave Kulceratops its name / It belonged to the wider horned dinosaur group; leads with its distinctive fossil evidence. Source: https://en.wikipedia.org/wiki/Kulceratops (English Wikipedia text fetched through the API).",
+      "The piece is too incomplete to show a separate kind -> This incomplete piece cannot clearly show a separate kind; makes the limit of identification explicit. Source: https://en.wikipedia.org/wiki/Kulceratops.",
+      "jaw: a bone that holds teeth -> bones that form the upper or lower mouth; avoids implying that every jaw must hold teeth. Source context: the left maxilla described at https://en.wikipedia.org/wiki/Kulceratops."
+    ],
+    "unsure": [
+      "Checked the left upper jaw, missing front end, Uzbekistan locality, late Albian age rounded to about 100 million years, dietary inference, glossary, and all quiz answers against the API-fetched article. Its precise relationships and identity remain uncertain because the naming specimen is incomplete."
+    ]
+  },
+  "microceratus": {
+    "checked": true,
+    "fixes": [
+      "A wasp already had this dinosaur's first name -> A wasp group already used this dinosaur's first name; the competing name belongs to a genus, not one individual. Sources: https://en.wikipedia.org/wiki/Microceratus (English Wikipedia text fetched through the API) and Mateus (2008), https://doi.org/10.1666/07-069.1.",
+      "We do not know how it moved around -> This jaw alone cannot show how its legs moved; limits the claim to what the fragment preserves rather than claiming that no locomotor inference exists. Sources: https://open-paleo.org/genus/microceratus/ and https://en.wikipedia.org/wiki/Microceratus.",
+      "jaw: a bone that holds teeth -> bones that form the upper or lower mouth; fossil: a clue left by something that lived long ago -> ancient remains or traces of living things. These definitions avoid requiring teeth in every jaw or treating any old clue as a fossil. Source context: the fossil dentary record at https://open-paleo.org/genus/microceratus/."
+    ],
+    "unsure": [
+      "The API-fetched Wikipedia overview broadly says Mongolia and describes a small biped, while the fetched Open Paleo record distinguishes the fragmentary naming dentary from material reassigned to Graciliceratops and locates the type site in Inner Mongolia, China. Retained the more specific locality and jaw-based account, checked all quiz keys, and added the directly fetched naming paper to the topic sources.",
+      "The lower-jaw material and type-site details are supported here by a secondary record citing Bohlin (1953), Sereno (2000), and Evans et al. (2021). Full primary descriptions could not be retrieved; the fetched Mateus extract independently confirms the naming conflict. Exact age, limb anatomy, and a distinct identity cannot be established from the jaw; no numerical age or certain body reconstruction is asserted."
+    ]
+  },
+  "dysganus": {
+    "checked": true,
+    "fixes": [
+      "Its name means rough enamel, the outside of a tooth -> Its name refers to rough tooth enamel; removes a source-like name translation and leaves the more accurate hard-coat explanation in the glossary. Source: https://en.wikipedia.org/wiki/Dysganus (English Wikipedia text fetched through the API).",
+      "The teeth do not show a separate kind of dinosaur -> These teeth cannot clearly show a separate dinosaur kind; distinguishes an identification limit from proof that no separate kind existed. Sources: https://en.wikipedia.org/wiki/Dysganus and https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0154218."
+    ],
+    "unsure": [
+      "Compared the detached naming teeth, ridges, name meaning, Montana locality, Late Cretaceous age, plant-eating interpretation, glossary, and all quiz answers with the API-fetched article; Mallon et al. (2016) also lists the named Dysganus species as invalid. Historical referrals included teeth from other dinosaur groups. The text concerns the Montana naming teeth, not every tooth ever referred to Dysganus."
+    ]
+  },
+  "polyonax": {
+    "checked": true,
+    "fixes": [
+      "fossil: a clue left by something that lived long ago -> ancient remains or traces of living things; defines preserved biological evidence rather than any old clue. Source context: the fossil material catalogued at https://research.amnh.org/paleontology/search.php?action=detail&specimen_id=46569."
+    ],
+    "unsure": [
+      "Checked the horn-core fragments, back and limb material, Colorado locality, broad end-Cretaceous age, inferred four-footed plant-eating lifestyle, glossary, and all quiz answers against the API-fetched Wikipedia article and the directly fetched AMNH FR 3950 record. The museum uses the historical rock-unit label Laramie, while Wikipedia uses Denver Formation; neither formation name nor an exact age is asserted in the topic.",
+      "Fragmentary remains do not securely distinguish Polyonax or prove it is Triceratops or Agathaumas. The text retains possible synonymy as a possibility, not a conclusion."
+    ]
+  },
+  "nomingia": {
+    "checked": true,
+    "fixes": [
+      "A bird can have joined tail bones too -> Modern birds have joined tail bones too; makes the living comparison concrete. Source: https://en.wikipedia.org/wiki/Nomingia (English Wikipedia text fetched through the API).",
+      "Some bones look just like bones from Elmisaurus / The two names may mean the same kind of dinosaur -> Some bones match those of another dinosaur called Elmisaurus / Some scientists think both names describe the same dinosaur kind; attributes the proposed synonymy and introduces the unfamiliar name. Source: Funston et al. (2021), https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0254564.",
+      "skeleton: the bones that give a body its shape -> the bones that form a body's frame; beak: the hard mouth part of a bird or some dinosaurs -> a hard mouth covering in birds and some dinosaurs; clarifies the skeletal frame and distinguishes a beak covering from underlying jaw bones. Source context: https://en.wikipedia.org/wiki/Nomingia and https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0254564."
+    ],
+    "unsure": [
+      "Verified the five fused tail-tip bones, preserved pelvis and lower leg, missing original skull, beaked relatives, inferred feather fan, Mongolian Gobi locality, Late Cretaceous age, glossary, and all quiz answers against the API-fetched Wikipedia text and Funston et al. (2021). The original skeleton does not preserve the proposed fan's shape or colors. The paper argues for synonymy with Elmisaurus, but the topic appropriately presents this as a scientific interpretation."
+    ]
+  }
+}

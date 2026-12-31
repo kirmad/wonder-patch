@@ -1,0 +1,98 @@
+{
+  "digest": "85162252bbc8a7bf9023d23520c75f7b8f60d61ff1949942f41988baf2e695da",
+  "entries": {
+    "allosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Allosaurus (Wikipedia, read through the MediaWiki HTML API)",
+          "url": "https://en.wikipedia.org/w/rest.php/v1/page/Allosaurus/html"
+        }
+      ],
+      "fixes": [
+        "Defined formation at its first Level 3 occurrence, rather than in the following sentence; retained the source-supported Morrison Formation context."
+      ],
+      "uncertain": [
+        "The reported healing puncture is consistent with a Stegosaurus spike, but does not establish which animal initiated the encounter.",
+        "As the reference explains, evidence of numerous individuals does not settle whether Allosaurus hunted cooperatively."
+      ],
+      "level1Differences": []
+    },
+    "giganotosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Giganotosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Giganotosaurus"
+        },
+        {
+          "title": "Crossref publication metadata for Albian zircon U-Pb crystallization ages from tuff beds in the Candeleros and Huincul formations",
+          "url": "https://api.crossref.org/works/10.1016/j.gr.2026.06.020"
+        }
+      ],
+      "fixes": [
+        "Replaced definite Early Cretaceous placement with Cretaceous and explicit age uncertainty in both levels. Wikipedia identifies the reported zircon results as maximum depositional ages, not exact fossil dates.",
+        "Explained zircon before using its ages and distinguished the approximately 111-million-year crystal result from an upper age limit for sampled sediment and from a dinosaur's full time range.",
+        "Corrected howWeKnow so crystal dates constrain sediment age rather than directly dating a layer or dinosaur.",
+        "Removed the primary-paper citation from both teaching levels because only its metadata could be independently read; retained the independently read Wikipedia account supporting the qualified discussion.",
+        "Changed the juvenile-sauropod explanation from easier capture to a potentially less dangerous target, matching the reference's tentative manageable-prey interpretation without implying running ability."
+      ],
+      "uncertain": [
+        "Crossref confirms the 2026 paper and its title, but publisher access and the public Elsevier response did not expose its scientific text. The numerical result and maximum-depositional-age interpretation were checked against Wikipedia, not the paper's full methods.",
+        "A larger isolated lower jaw does not establish a proportionately longer body; Wikipedia discusses uncertainty in scaling from that specimen.",
+        "Juvenile sauropods remain possible prey rather than a demonstrated preferred diet."
+      ],
+      "level1Differences": [
+        "Revise the When fact, which presents 111 to 106 million years ago as the dinosaur's lifespan. Wikipedia instead reports maximum depositional ages of approximately 111.4 million years for Candeleros and 106.2 million years for the overlying Huincul Formation. Limits from two formations do not establish the first and last occurrence of Giganotosaurus. Qualify the definite early-Cretaceous statement until the fossil horizon's age is securely supported."
+      ]
+    },
+    "carnotaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Carnotaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Carnotaurus"
+        },
+        {
+          "title": "Dinosaur Speed Demon: The Caudal Musculature of Carnotaurus sastrei and Implications for the Evolution of South American Abelisaurids (PLOS ONE)",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0025763"
+        }
+      ],
+      "fixes": [
+        "Redistributed a Level 2 quiz key so correct choices use all three positions; preserved the correct rock-age explanation.",
+        "Confirmed the distinction between reconstructed sprinting potential and measured speed against the primary muscle study, and checked the irregular large-scale pattern against Wikipedia's account of the 2021 skin reassessment."
+      ],
+      "uncertain": [
+        "The primary muscle study infers sprinting potential and reduced tight-turning ability from reconstructed anatomy; it does not supply an observed top speed.",
+        "Horn function remains unresolved, and the known skin patches cannot establish coloration or the pattern across every body region."
+      ],
+      "level1Differences": []
+    },
+    "parasaurolophus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Parasaurolophus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Parasaurolophus"
+        },
+        {
+          "title": "Scientists Use Digital Paleontology to Produce Voice of Parasaurolophus Dinosaur (Sandia National Laboratories, article body read through its public WordPress API)",
+          "url": "https://newsreleases.sandia.gov/scientists-use-digital-paleontology-to-produce-voice-of-parasaurolophus-dinosaur/"
+        },
+        {
+          "title": "Ontogeny in the tube-crested dinosaur Parasaurolophus (Hadrosauridae) and heterochrony in hadrosaurids (PeerJ)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3807589/"
+        }
+      ],
+      "fixes": [
+        "Redistributed a Level 3 quiz key so correct choices use all three positions while retaining the comparative sound-model reasoning.",
+        "Independently confirmed Sandia's approximately 350 CT cross sections at three-millimeter intervals and simulations with and without vocal cords; confirmed the juvenile's low rounded crest against the primary PeerJ study."
+      ],
+      "uncertain": [
+        "Sandia describes the reconstructed sounds as approximations dependent on missing soft tissues, not recordings or exact recovered calls.",
+        "The juvenile study supports changing crest shape during growth, but does not establish the actual calls or communication behavior of living juveniles."
+      ],
+      "level1Differences": []
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "digest": "2eb61d5dbb760cf812629d72303b851b8b59828a59baa0bc48e33e6b349a0687",
+  "entries": {
+    "chadititan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Chadititan (Wikipedia, independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Chadititan"
+        },
+        {
+          "title": "Descubren en Patagonia restos de una nueva fauna de 75 millones de anos de antiguedad (CONICET, 2025)",
+          "url": "https://www.conicet.gov.ar/descubren-en-patagonia-restos-de-una-nueva-fauna-de-75-millones-de-anos-de-antiguedad/"
+        }
+      ],
+      "fixes": [
+        "Made the juvenile assignment tentative and singular: the fossil inventory identifies one possible juvenile, not several securely identified young individuals.",
+        "Changed the Level 3 referral wording from partial skeletons to fossil specimens, since the referred material varies greatly in completeness."
+      ],
+      "uncertain": [
+        "Seven meters is a reconstructed length, not a whole-skeleton measurement; Wikipedia gives this estimate, while CONICET describes the animal more broadly as under ten meters.",
+        "CONICET supports the unusual downward-curving tail base and freshwater setting, but the incomplete remains do not establish exact tail mobility or particular food plants."
+      ],
+      "level1Differences": []
+    },
+    "chebsaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Chebsaurus (Wikipedia, independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Chebsaurus"
+        },
+        {
+          "title": "The Giant of Ksour, a Middle Jurassic sauropod dinosaur from Algeria (Mahammed and colleagues, 2005; full discovery paper)",
+          "url": "https://dinonews.net/rubriq/articles.php?action=open&ref=2005_chebsaurus_mahammed"
+        },
+        {
+          "title": "New anatomical data and phylogenetic relationships of Chebsaurus algeriensis (Lang and Mahammed, 2010; abstract through OpenAlex)",
+          "url": "https://api.openalex.org/works/doi:10.1080/08912960903515570?select=id,title,abstract_inverted_index,best_oa_location"
+        },
+        {
+          "title": "Evolution des milieux de depot et traces des dinosauriens du Jurassique superieur dans les Monts des Ksour (Estudios Geologicos, 2026; article abstract)",
+          "url": "https://estudiosgeol.revistas.csic.es/index.php/estudiosgeol/article/view/1154"
+        }
+      ],
+      "fixes": [
+        "Added the discovery paper as a source at both levels and restored specific evidence about broad tooth crowns and unfused vertebral parts.",
+        "Added Level 3 explanations of D-shaped tooth cross sections, V-shaped tooth wear, and how unfused backbone parts support juvenile status.",
+        "Clarified that the eight-to-nine-meter estimate concerns an immature animal rather than an adult.",
+        "Removed the unverified greenish-clay detail and replaced it with the original paper's northern-hillside locality.",
+        "Reworded the geology evidence note to match the structural and sedimentological comparisons actually described in the independently read abstract."
+      ],
+      "uncertain": [
+        "The 2005 discovery paper and 2010 anatomy abstract assign the fossils to the Middle Jurassic; the 2026 geology abstract assigns the Aissa Formation to the Late Jurassic and explicitly links Chebsaurus to its western exposures.",
+        "The read references do not provide a direct numerical date for the exact dinosaur-bearing layer, so the conflicting assignments remain explicit.",
+        "Both skeletons are juvenile; adult length is unknown, and the 2010 comparison leaves closest relationships within non-neosauropod Eusauropoda unresolved."
+      ],
+      "level1Differences": [
+        "Qualify the unqualified Middle Jurassic age in s4 and the When fact. That age follows Mahammed and colleagues (2005) and Lang and Mahammed (2010), but the 2026 Estudios Geologicos abstract assigns the Aissa Formation containing the Chebsaurus locality to the Late Jurassic. Preserve the disagreement rather than replacing it with a certain Late Jurassic date. The discovery paper independently supports Level 1's spoon-like tooth tips and unfused backbone parts."
+      ]
+    },
+    "chuanjiesaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Re-examination of Chuanjiesaurus anaensis (Sekiya, 2011; full museum paper)",
+          "url": "https://www.dinosaur.pref.fukui.jp/archive/memoir/memoir010-001.pdf"
+        },
+        {
+          "title": "Chuanjiesaurus (Wikipedia, independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Chuanjiesaurus"
+        },
+        {
+          "title": "A revision of the referred specimen of Chuanjiesaurus anaensis (Ren and colleagues, 2020; abstract through OpenAlex)",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1080/08912963.2020.1747450"
+        }
+      ],
+      "fixes": [
+        "Split the Level 3 tail-projection comparison into separate sentences for the 2020 comparison and each dinosaur's preserved pattern."
+      ],
+      "uncertain": [
+        "The 2011 paper combined the holotype with material reassigned to Analong in 2020; the revised text keeps that second specimen's neck anatomy out of direct evidence for Chuanjiesaurus.",
+        "The holotype lacks a skull, so the entries appropriately treat particular food plants and biting mechanics as unknown."
+      ],
+      "level1Differences": []
+    },
+    "chubutisaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "The osteology of Chubutisaurus insignis (Carballido and colleagues, 2011; full museum-hosted paper)",
+          "url": "https://staff.mef.org.ar/images/investigadores/jose_luis_carballido/Papers/Carballido_et_al._2011_Chubutisaurus.pdf"
+        },
+        {
+          "title": "Chubutisaurus (Wikipedia, independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Chubutisaurus"
+        }
+      ],
+      "fixes": [
+        "Qualified the Level 3 relationship statement with the 2011 analysis and its weak support for the precise family-tree position.",
+        "Replaced the unnecessary Venenosaurus comparison with the primary paper's relatively slender radius and expanded ends.",
+        "Added the small internal spaces documented inside the trunk vertebrae.",
+        "Corrected the age-study summary: the 2011 paper discusses older assignments but explicitly prefers a Cenomanian age and requests further geological work.",
+        "Added the absence of duplicate skeletal elements as another reason the authors assigned the quarry material to one individual."
+      ],
+      "uncertain": [
+        "About 100 million years is an approximation, not a direct date from the skeleton; the 2011 authors favor the Cenomanian while noting stratigraphic uncertainty.",
+        "The single-individual assignment rests jointly on quarry association, compatible sizes, and no duplicated elements.",
+        "The incomplete skeleton does not establish a precise total length or normal feeding height."
+      ],
+      "level1Differences": []
+    }
+  }
+}

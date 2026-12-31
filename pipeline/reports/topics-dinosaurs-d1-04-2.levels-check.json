@@ -1,0 +1,117 @@
+{
+  "digest": "945282d984b0688bfa887c50ab13f576fddbd655b0787e7a53f74afd3e6c0892",
+  "entries": {
+    "alvarezsaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Alvarezsaurus (Wikipedia; read through the MediaWiki API)",
+          "url": "https://en.wikipedia.org/wiki/Alvarezsaurus"
+        },
+        {
+          "title": "Alvarezsaurus (Natural History Museum, London)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/alvarezsaurus.html"
+        },
+        {
+          "title": "Multiple alvarezsaurian species within Gondwanan Mesozoic ecosystems and the role of growth strategies in alvarezsaurian evolution (2026)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13873395/"
+        }
+      ],
+      "fixes": [
+        "Added the known specimen's immaturity at both levels and distinguished reconstructed length from adult size, following the December 2026 study.",
+        "Explained formation at its first Level 3 occurrence and identified alvarezsaurids plainly as a dinosaur family."
+      ],
+      "uncertain": [
+        "Published estimates differ: Wikipedia gives a length of 1-1.4 meters and an age around 86-83 million years; the museum gives 2 meters and 89-85 million years. The text retains approximate, attributed estimates rather than implying exact agreement.",
+        "Adult size, usual diet, maximum running speed, and feathers on Alvarezsaurus itself remain unestablished by the evidence reviewed."
+      ],
+      "level1Differences": [
+        "Add that the known skeleton was immature, and clarify that the listed 1-2-meter reconstruction does not establish adult size. The December 2026 study independently identifies Alvarezsaurus as skeletally immature; Level 1 currently omits this qualification."
+      ]
+    },
+    "aorun": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Aorun (Wikipedia; read through the MediaWiki API)",
+          "url": "https://en.wikipedia.org/wiki/Aorun"
+        },
+        {
+          "title": "GW Biologist Discovers New Dinosaur in China (George Washington University)",
+          "url": "https://gwtoday.gwu.edu/gw-biologist-discovers-new-dinosaur-china"
+        }
+      ],
+      "fixes": [
+        "Added a plain-language theropod classification at both levels without asserting a settled alvarezsaur relationship.",
+        "Described tooth serrations as sawlike points rather than notches, consistent with the denticles described in the anatomical account.",
+        "Reworked two Level 3 questions to test growth-related classification errors and the limits of size evidence, preserving varied answer positions."
+      ],
+      "uncertain": [
+        "The 1.5-kilogram estimate concerns the known youngster, not an adult; adult size remains unknown.",
+        "Competing studies place Aorun differently on the theropod family tree, and juvenile anatomy complicates those comparisons.",
+        "Lizards are plausible prey inferred from teeth, not an identified preserved meal."
+      ],
+      "level1Differences": []
+    },
+    "bannykus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Bannykus (Wikipedia; read through the MediaWiki API)",
+          "url": "https://en.wikipedia.org/wiki/Bannykus"
+        },
+        {
+          "title": "Two Early Cretaceous Fossils Document Transitional Stages in Alvarezsaurian Dinosaur Evolution (2018 abstract, Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1016/j.cub.2018.07.057&resultType=core&format=json"
+        },
+        {
+          "title": "Range of motion and myology support a digging function for the forelimbs of alvarezsauroid dinosaurs (2026 abstract, Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1098/rspb.2026.0565&resultType=core&format=json"
+        },
+        {
+          "title": "Direct evidence of carnivory in the early-diverging Alvarezsaurian Bannykus (2025)",
+          "url": "https://doi.org/10.59717/j.xinn-geo.2025.100143"
+        }
+      ],
+      "fixes": [
+        "Defined the alvarezsaurian group through its relationship to Alvarezsaurus.",
+        "Separated anatomical finger count from functional reliance on one finger by naming the single-fingered Linhenykus comparison.",
+        "Replaced weak Level 3 distractors with competing interpretations of dietary evidence and ancestry."
+      ],
+      "uncertain": [
+        "Shoulder and elbow models support possible digging movements but cannot establish which movements Bannykus regularly performed.",
+        "Microscopy and Raman measurements support bone-derived intestinal material, not identification of prey species or the proportions of foods in its usual diet."
+      ],
+      "level1Differences": []
+    },
+    "bonapartenykus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Bonapartenykus (Wikipedia; read through the MediaWiki API)",
+          "url": "https://en.wikipedia.org/wiki/Bonapartenykus"
+        },
+        {
+          "title": "New alvarezsaurid from uppermost Cretaceous of north-western Patagonia with associated eggs (2012 abstract, CONICET)",
+          "url": "https://bicyt.conicet.gov.ar/fichas/produccion/12666716"
+        },
+        {
+          "title": "New information on Bonapartenykus clarifies the Patagonykinae body plan (2025)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11781669/"
+        }
+      ],
+      "fixes": [
+        "Split the hip-bone explanation into simpler sentences and explained pubis in plain language.",
+        "Added microscopic shell comparisons to distinguish egg-type identification from spatial association.",
+        "Replaced the Level 2 water-transport question's impossible bone-to-egg distractor with an evidence-interpretation question.",
+        "Added the independently read 2025 anatomical reassessment to both source lists."
+      ],
+      "uncertain": [
+        "The original description associates two incomplete eggs with the skeleton, but proximity alone does not establish the egg layer's identity or brooding behavior.",
+        "Diet and reliable running speed remain unknown; length is reconstructed from incomplete material.",
+        "The 2025 study tentatively refers additional bones to Bonapartenykus; its sediment comparisons support, but do not conclusively establish, a shared fossil horizon."
+      ],
+      "level1Differences": []
+    }
+  }
+}

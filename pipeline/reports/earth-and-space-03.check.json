@@ -1,0 +1,66 @@
+{
+  "sun-at-midnight": {
+    "checked": true,
+    "fixes": [
+      "Find Alaska near the North Pole on a globe. -> Find northern Alaska on a globe with a grown-up. Avoid treating all Alaska as a polar-day location; https://en.wikipedia.org/wiki/Midnight_sun (English Wikipedia API text, including Utqiagvik and the Fairbanks distinction).",
+      "The tilted pole stays in sunlight as Earth spins. -> In summer, that pole stays sunlit while Earth spins. Make the seasonal limit explicit; https://en.wikipedia.org/wiki/Midnight_sun and https://spaceplace.nasa.gov/seasons/en/.",
+      "Sources omit support for the Sun-viewing warning -> add NASA's eye-safety guidance; https://science.nasa.gov/eclipses/safety/."
+    ],
+    "unsure": []
+  },
+  "rocks": {
+    "checked": true,
+    "fixes": [
+      "Granite: A rock that often has specks you can see. -> A rock that forms when melted rock cools slowly underground. Give its origin rather than a clue shared by many rocks; https://en.wikipedia.org/wiki/Rock_(geology) (English Wikipedia API text), https://www.nps.gov/subjects/geology/igneous.htm and https://www.usgs.gov/educational-resources/whats-new-weeks-9-12.",
+      "Grand Canyon source uses home.nps.gov -> use the successfully fetched www.nps.gov address; https://www.nps.gov/grca/learn/nature/grca-geology.htm.",
+      "Sources lack a direct freeze-cracking reference -> add NPS Weathering; https://www.nps.gov/subjects/erosion/weathering.htm. Independently compared the cracking explanation with https://en.wikipedia.org/wiki/Frost_weathering through the English Wikipedia API."
+    ],
+    "unsure": []
+  },
+  "minerals": {
+    "checked": true,
+    "fixes": [
+      "They can use hardness and shape together to name it. -> Hardness and shape help scientists tell minerals apart. These are useful clues, not a promise that two checks always identify a mineral; https://en.wikipedia.org/wiki/Mineral (English Wikipedia API text) and https://www.nps.gov/subjects/geology/minerals.htm.",
+      "A single mineral can grow into many separate crystals. -> One kind of mineral can form many separate crystals. Distinguish a mineral kind from one specimen; https://en.wikipedia.org/wiki/Mineral and https://en.wikipedia.org/wiki/Quartz (English Wikipedia API text).",
+      "What shape can halite grow into? -> Which shape is common in halite crystals? Also change the explanation to commonly. The original distractor Curled loops is not safely impossible: rare halite grows curling fibers. Cubes are the typical form; https://en.wikipedia.org/wiki/Halite (English Wikipedia API text) and https://qrius.si.edu/browse/object/12471300.",
+      "Sources omit the directly checked quartz, unusual halite habit, and NPS property references -> add https://en.wikipedia.org/wiki/Quartz, https://en.wikipedia.org/wiki/Halite and https://www.nps.gov/subjects/geology/minerals.htm."
+    ],
+    "unsure": []
+  },
+  "rocks-from-cooled-melt": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "rocks-built-in-layers": {
+    "checked": true,
+    "fixes": [
+      "In some photos, a row of grains changes color. -> The grains sit together instead of lying loose. Replace an unclear photo-dependent color claim with an observable result of cementation; https://en.wikipedia.org/wiki/Sedimentary_rock (English Wikipedia API text) and https://www.nps.gov/subjects/geology/sedimentary.htm."
+    ],
+    "unsure": []
+  },
+  "rocks-changed-by-heat-and-pressure": {
+    "checked": true,
+    "fixes": [
+      "The push from the rocks above is called pressure. -> That squeezing push is called pressure. Keep the buried-rock example without suggesting pressure only comes from above; https://en.wikipedia.org/wiki/Metamorphic_rock (English Wikipedia API text).",
+      "The old rock changes without melting all the way. -> The old rock changes while staying mostly solid. Apply the same clarification to the glossary and rewrite the melting quiz and explanation to show melting is not required; https://en.wikipedia.org/wiki/Metamorphic_rock (English Wikipedia API text) and https://www.usgs.gov/educational-resources/whats-new-weeks-9-12."
+    ],
+    "unsure": []
+  },
+  "the-rock-cycle": {
+    "checked": true,
+    "fixes": [
+      "Another rock can change under heat and pressure without fully melting. -> Another rock changes under heat and pressure while staying mostly solid. Keep the metamorphic path consistent with the clarified topic; https://en.wikipedia.org/wiki/Rock_cycle and https://en.wikipedia.org/wiki/Metamorphic_rock (English Wikipedia API text).",
+      "A rock can even break apart and form the same kind again. -> Sandstone can break into grains and become sandstone again. Make the repeated path concrete without implying fragments of every rock type simply join into their original type; https://en.wikipedia.org/wiki/Rock_cycle (English Wikipedia API text), https://www.nps.gov/subjects/geology/sedimentary.htm and https://www.usgs.gov/educational-resources/whats-new-weeks-9-12."
+    ],
+    "unsure": []
+  },
+  "erosion": {
+    "checked": true,
+    "fixes": [
+      "Grand Canyon source uses home.nps.gov -> use the successfully fetched www.nps.gov address; https://www.nps.gov/grca/learn/nature/grca-geology.htm.",
+      "Sources lack a focused weathering-versus-transport reference -> add NPS Weathering and Erosion; https://www.nps.gov/articles/000/weathering-erosion.htm. Compared the explanations, sediment movement, rain grooves, wind, ice, distances, glossary, and quiz answers with https://en.wikipedia.org/wiki/Erosion through the English Wikipedia API and the fetched NPS sources."
+    ],
+    "unsure": []
+  }
+}

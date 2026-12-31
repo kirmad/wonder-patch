@@ -1,0 +1,129 @@
+{
+  "digest": "752fc12e88adad75c98d0137a41da859bc0c0f6ae55fc6dbf8d9cee331a14b32",
+  "entries": {
+    "spinner-dolphin": {
+      "checked": true,
+      "sources": [
+        {"title": "NOAA Fisheries: Spinner Dolphin", "url": "https://www.fisheries.noaa.gov/species/spinner-dolphin"},
+        {"title": "World Register of Marine Species: Stenella longirostris", "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Stenella%20longirostris?like=false&marine_only=true"},
+        {"title": "Wikipedia: Spinner dolphin, independently read article extract", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&exlimit=1&titles=Spinner%20dolphin&format=json"}
+      ],
+      "fixes": [
+        "Defined dorsal fin at its first Level 2 appearance and replaced weak resting-behavior distractors; NOAA supports the fin location and slow, close resting formation."
+      ],
+      "uncertain": [
+        "NOAA presents communication and removal of attached remoras as explanations for spinning, not a demonstrated reason for every leap; both levels retain this distinction.",
+        "NOAA uses Cetacea as an order, while WoRMS uses Cetartiodactyla. All four science fields match the accepted WoRMS species record; the difference concerns rank conventions, not species identity."
+      ],
+      "level1Differences": [
+        "Scope the food sentence about teams circling prey to observed Hawaiian hunting, rather than implying every spinner population does this. The independently read Wikipedia extract describes cooperative circling off Oahu and different feeding habitat for dwarf spinners."
+      ]
+    },
+    "clymene-dolphin": {
+      "checked": true,
+      "sources": [
+        {"title": "NOAA Fisheries: Clymene Dolphin", "url": "https://www.fisheries.noaa.gov/species/clymene-dolphin"},
+        {"title": "World Register of Marine Species: Stenella clymene", "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Stenella%20clymene?like=false&marine_only=true"},
+        {"title": "PLOS ONE: Hybrid Speciation in a Marine Mammal: The Clymene Dolphin", "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0083645"}
+      ],
+      "fixes": [
+        "Explained habitat within Level 2 and separated the Level 3 hybridization definition from the study date and research question.",
+        "Improved identification and ancestry distractors without changing correct answer positions; NOAA supports overlapping color patterns, and the 2014 paper supports discordant genetic relationships.",
+        "Replaced the study's DOI citation with the independently read PLOS full-text URL."
+      ],
+      "uncertain": [
+        "The 2014 authors favor hybrid speciation but discuss later introgression and incomplete lineage sorting as alternatives. The levels correctly avoid treating ancient hybrid ancestry as settled.",
+        "NOAA states that lifespan and much reproductive biology remain unknown; its newborn mass estimate does not remove those wider gaps.",
+        "WoRMS independently confirms Stenella clymene, Mammalia, Cetartiodactyla, and Delphinidae; NOAA's Cetacea order label reflects a different rank convention."
+      ],
+      "level1Differences": [
+        "Qualify the fun sentence and first quiz asserting that spinner and striped dolphins definitely founded the species. The independently read 2014 PLOS paper presents evidence for this hypothesis but explicitly considers alternative explanations.",
+        "Revise the claim that newborn size is unknown and the associated third quiz. NOAA reports a single newborn calf weighing about 22 pounds, approximately 10 kilograms; uncertainty about other measurements should be stated specifically.",
+        "Reconsider the unqualified usual group size of about 40. NOAA describes usual groups of 60 to 80 and occasional groups up to 200; identify the source or explain that group estimates vary rather than presenting one fixed number."
+      ]
+    },
+    "frasers-dolphin": {
+      "checked": true,
+      "sources": [
+        {"title": "NOAA Fisheries: Fraser's Dolphin", "url": "https://www.fisheries.noaa.gov/species/frasers-dolphin"},
+        {"title": "World Register of Marine Species: Lagenodelphis hosei", "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Lagenodelphis%20hosei?like=false&marine_only=true"},
+        {"title": "Animal Diversity Web: Lagenodelphis hosei", "url": "https://animaldiversity.org/accounts/Lagenodelphis_hosei/"}
+      ],
+      "fixes": [
+        "Made the first continental shelf definition agree with its glossary by explicitly calling the submerged continental edge shallow.",
+        "Replaced implausible or repetitive distractors about calf stripes, echolocation, identification, and dive depths; preserved the correct keys and the distinction between roughly 600-meter dives and roughly 1,000-meter habitat water depths."
+      ],
+      "uncertain": [
+        "NOAA documents mixed-species groups but does not establish that both species benefit through shared hunting; the open question remains unresolved.",
+        "The older Animal Diversity Web account and NOAA differ on group and maturity estimates. The levels attribute the retained figures to NOAA rather than treating every estimate as universal.",
+        "WoRMS independently confirms Lagenodelphis hosei, Mammalia, Cetartiodactyla, and Delphinidae; NOAA uses the alternative order label Cetacea."
+      ],
+      "level1Differences": []
+    },
+    "rough-toothed-dolphin": {
+      "checked": true,
+      "sources": [
+        {"title": "NOAA Fisheries: Rough-Toothed Dolphin", "url": "https://www.fisheries.noaa.gov/species/rough-toothed-dolphin"},
+        {"title": "Animal Diversity Web: Steno bredanensis", "url": "https://animaldiversity.org/accounts/Steno_bredanensis/"},
+        {"title": "World Register of Marine Species: Steno bredanensis", "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Steno%20bredanensis?like=false&marine_only=true"},
+        {"title": "Wikipedia: Rough-toothed dolphin, independently read article extract", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&exlimit=1&titles=Rough-toothed%20dolphin&format=json"}
+      ],
+      "fixes": [
+        "Explained ridges at first appearance, added a Level 2 distinction between dive time and movement direction, and replaced the gills question with a supported inference about dive depth.",
+        "Improved island-habitat and equal-duration dive distractors while retaining the answer positions. NOAA supports prey-dependent habitat and about 15 minutes underwater; Animal Diversity Web supports the sensory and feeding descriptions."
+      ],
+      "uncertain": [
+        "Animal Diversity Web explicitly identifies the length of the mother-calf relationship as unknown; both levels and the open question preserve this gap.",
+        "NOAA says up to 15 minutes, Animal Diversity Web says as long as 15 minutes, and Wikipedia says at least 15 minutes. The levels retain an approximate reported duration without claiming a proven physiological limit.",
+        "WoRMS independently confirms Steno bredanensis, Mammalia, Cetartiodactyla, and Delphinidae; NOAA uses Cetacea as its order."
+      ],
+      "level1Differences": [
+        "Qualify the fun sentence saying at least 15 minutes. Although Wikipedia uses that wording, NOAA and Animal Diversity Web describe about 15 minutes as an upper reported duration. Use a reported approximate dive time instead of asserting an established lower bound."
+      ]
+    },
+    "rissos-dolphin": {
+      "checked": true,
+      "sources": [
+        {"title": "NOAA Fisheries: Risso's Dolphin", "url": "https://www.fisheries.noaa.gov/species/rissos-dolphin"},
+        {"title": "World Register of Marine Species: Grampus griseus", "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Grampus%20griseus?like=false&marine_only=true"},
+        {"title": "Europe PMC abstract: Dynamic biosonar adjustment strategies in deep-diving Risso's dolphins driven partly by prey evasion", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1242/jeb.216283&format=json&resultType=core"},
+        {"title": "Royal Society Open Science via Europe PMC: Context-driven communication during deep-sea foraging in a social toothed whale", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11288665/fullTextXML"},
+        {"title": "Wikipedia: Risso's dolphin, independently read article extract", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&exlimit=1&titles=Risso%27s%20dolphin&format=json"}
+      ],
+      "fixes": [
+        "Explained echolocation at its first Level 2 appearance and added observed daytime hunting to avoid reducing the feeding schedule to nighttime alone.",
+        "Added the 2024 study's eight-animal sample and its observed 623-meter feeding depth, explicitly scoped to an Azorean tagging study.",
+        "Improved shelf-movement, prey-depth, and foraging-buzz distractors while preserving correct answer positions.",
+        "Replaced blocked publisher DOI destinations with the independently read Europe PMC abstract and full-text XML. The biosonar abstract supports rapid buzz transitions; the full communication paper supports the sample, depths, and timing claims."
+      ],
+      "uncertain": [
+        "The communication paper interprets call timing and orientation as evidence for maintaining contact or sharing information, but says the nature of the information remains to be understood. The levels do not claim a decoded message or demonstrated listener response.",
+        "The biosonar publisher page was blocked; its substantive abstract was independently read through Europe PMC. The communication study was independently read in full-text XML.",
+        "WoRMS independently confirms Grampus griseus, Mammalia, Cetartiodactyla, and Delphinidae; NOAA uses the alternative order label Cetacea."
+      ],
+      "level1Differences": [
+        "Change the food sentence saying all teeth are in the lower jaw to a qualified statement. NOAA reports two to seven lower-jaw pairs and usually no upper-jaw teeth, rather than asserting that upper teeth never occur."
+      ]
+    },
+    "melon-headed-whale": {
+      "checked": true,
+      "sources": [
+        {"title": "NOAA Fisheries: Melon-Headed Whale", "url": "https://www.fisheries.noaa.gov/species/melon-headed-whale"},
+        {"title": "World Register of Marine Species: Peponocephala electra", "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Peponocephala%20electra?like=false&marine_only=true"},
+        {"title": "Marine Mammal Science abstract via Crossref: Population structure of melon-headed whales in the Hawaiian Archipelago", "url": "https://api.crossref.org/works/10.1111/j.1748-7692.2011.00517.x"},
+        {"title": "Wikipedia: Melon-headed whale, independently read article extract", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Rough-toothed_dolphin%7CRisso%27s_dolphin%7CMelon-headed_whale%7CSpinner_dolphin&format=json"}
+      ],
+      "fixes": [
+        "Explained dorsal fin at its first Level 2 appearance and improved repeat-sighting and encounter-depth distractors.",
+        "Explicitly distinguished water depth beneath a sighting from the whale's dive depth within the Level 3 habitat section.",
+        "Replaced the blocked publisher DOI destination with the independently read Crossref study abstract. It verifies 1,433 identified individuals, 381- and 1,662-meter encounter-depth medians, and resident resightings up to 22 years apart."
+      ],
+      "uncertain": [
+        "The study provides evidence for two largely independent Hawaiian populations, not proof that movement between them never occurs. The separation mechanism remains a genuine open question.",
+        "The publisher page was blocked; the complete substantive study abstract was independently read through Crossref. Retained study-specific numbers are all stated in that abstract.",
+        "WoRMS independently confirms Peponocephala electra, Mammalia, Cetartiodactyla, and Delphinidae, preserving the species scope and dolphin-family classification despite the common name."
+      ],
+      "level1Differences": []
+    }
+  }
+}

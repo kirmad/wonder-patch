@@ -1,0 +1,121 @@
+[
+  {
+    "id": "models-in-science",
+    "name": "Models Help Us Think",
+    "subject": "science",
+    "group": "science-scientific-thinking",
+    "emoji": "🌕",
+    "wiki": "Scientific modelling",
+    "summary": "A simple model helps us notice what matters.",
+    "sections": {
+      "s1": [
+        "A model stands for something we want to study.",
+        "A smooth ball can stand for the Moon.",
+        "It shows the Moon's round shape.",
+        "The ball is not the real Moon."
+      ],
+      "s2": [
+        "A diagram can show the Moon's path around Earth.",
+        "An arrow can show which way the Moon moves.",
+        "The ball shows shape, but the diagram shows motion."
+      ],
+      "s3": [
+        "A Moon diagram can fit on one page.",
+        "The page can show Earth and the Moon together.",
+        "It may leave out the true distance between them."
+      ],
+      "s4": [
+        "Find a ball and look at its shape.",
+        "Draw Earth with a curved arrow around it.",
+        "Draw the Moon beside this curved arrow.",
+        "Point to the model that shows the Moon's path."
+      ],
+      "s5": [
+        "A smooth ball leaves out the Moon's craters.",
+        "We can leave out details on purpose.",
+        "We keep the parts that help answer our question."
+      ]
+    },
+    "facts": [
+      {"label": "Ball model", "value": "A smooth ball shows shape but leaves out craters."},
+      {"label": "Diagram", "value": "An arrow can show the Moon's direction of travel."}
+    ],
+    "words": {
+      "model": "Something that shows parts of a real thing",
+      "diagram": "A drawing that helps explain something",
+      "craters": "Hollows left when space rocks hit a surface"
+    },
+    "quiz": [
+      {"q": "What does the ball show about the Moon?", "choices": ["Its path around Earth", "Its round shape", "Its distance from Earth"], "answer": 1, "why": "The ball is round like the Moon."},
+      {"q": "What can an arrow in the diagram show?", "choices": ["How deep the craters are", "How heavy the Moon is", "Which way the Moon moves"], "answer": 2, "why": "The arrow points along the Moon's path."},
+      {"q": "Why can we leave out some details?", "choices": ["They may not help answer our question", "A model must show only things that move", "The model becomes the real thing"], "answer": 0, "why": "We keep the parts we need for our question."}
+    ],
+    "tryIt": "Draw an arrow to show the Moon's path around Earth.",
+    "related": ["learning-from-unexpected-results"],
+    "sources": [
+      {"title": "Wikipedia: Scientific modelling", "url": "https://en.wikipedia.org/wiki/Scientific_modelling"},
+      {"title": "NASA: Moon Phases", "url": "https://science.nasa.gov/moon/moon-phases/"},
+      {"title": "NASA: Moon Facts", "url": "https://science.nasa.gov/moon/facts/"},
+      {"title": "NASA: Moon Craters", "url": "https://science.nasa.gov/moon/lunar-craters/"}
+    ]
+  },
+  {
+    "id": "learning-from-unexpected-results",
+    "name": "Learning from Unexpected Results",
+    "subject": "science",
+    "group": "science-scientific-thinking",
+    "emoji": "🔎",
+    "wiki": "Reproducibility",
+    "summary": "A surprise in a test can spark another question.",
+    "sections": {
+      "s1": [
+        "Imagine your group floats foil boats in water.",
+        "You add coins of the same kind, one by one.",
+        "Count the coins it holds while still floating.",
+        "That count is the result of your test.",
+        "One boat holds more coins than you guessed."
+      ],
+      "s2": [
+        "Write down the count instead of erasing it.",
+        "Write down how you made and loaded the boat.",
+        "Another group follows your steps with its own boat.",
+        "Then you compare their count with yours."
+      ],
+      "s3": [
+        "The other group's count might also beat your guess.",
+        "The groups might get different counts instead.",
+        "Scientists check how each group did the test."
+      ],
+      "s4": [
+        "Imagine the other boat holds fewer coins.",
+        "Draw two boats with coin piles in different spots.",
+        "Could where the coins sit change the count?"
+      ],
+      "s5": [
+        "Different counts do not always mean someone made a mistake.",
+        "A small change in how you load coins might matter.",
+        "That gives both groups a new question to test."
+      ]
+    },
+    "facts": [
+      {"label": "What to save", "value": "Keep your count and notes about your steps."},
+      {"label": "Who checks", "value": "Another group follows your steps and counts for itself."}
+    ],
+    "words": {
+      "result": "What you find out from a test",
+      "compare": "Look for what matches and what differs"
+    },
+    "quiz": [
+      {"q": "What do you do with the surprise count?", "choices": ["Erase it from your notes", "Change it to match your guess", "Write it down and keep it"], "answer": 2, "why": "A surprise is still part of what you found."},
+      {"q": "How does the other group check your result?", "choices": ["They follow your steps with their own boat", "They copy your count without a test", "They build a paper plane instead"], "answer": 0, "why": "The other group tests and gets its own count."},
+      {"q": "Do different counts always mean someone made a mistake?", "choices": ["Yes, the first group is always wrong", "No, how each boat is loaded might matter", "Yes, the second group is always wrong"], "answer": 1, "why": "A difference can give both groups something to check."}
+    ],
+    "tryIt": "Draw two foil boats with coins in different spots.",
+    "related": ["models-in-science"],
+    "sources": [
+      {"title": "Wikipedia: Reproducibility", "url": "https://en.wikipedia.org/wiki/Reproducibility"},
+      {"title": "National Academies: Reproducibility and Replicability in Science, Report Brief", "url": "https://nap.nationalacademies.org/resource/25303/R&R.pdf"},
+      {"title": "DiscoverE and Liberty Science Center: Foil Boats", "url": "https://discovere.org/engineering-activities/foil-boats-student-instruction/"}
+    ]
+  }
+]

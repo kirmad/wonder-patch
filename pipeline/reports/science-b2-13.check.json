@@ -1,0 +1,68 @@
+{
+  "thermal-expansion": {
+    "checked": true,
+    "fixes": [
+      "Its metal parts can stretch a tiny bit as they warm. -> Its metal parts can grow slightly longer as they warm. This distinguishes thermal lengthening from stretching by pulling; https://en.wikipedia.org/wiki/Thermal_expansion and https://openstax.org/books/college-physics-2e/pages/13-2-thermal-expansion-of-solids-and-liquids",
+      "Wikipedia-only source list -> added the independently fetched OpenStax explanation of bridge joints and increased average particle spacing; https://openstax.org/books/college-physics-2e/pages/13-2-thermal-expansion-of-solids-and-liquids"
+    ],
+    "unsure": []
+  },
+  "electric-charge": {
+    "checked": true,
+    "fixes": [
+      "Pull toward each other -> Pull objects closer to each other. Expanded the attract glossary entry to meet the simple wording length while retaining the verified meaning; https://en.wikipedia.org/wiki/Electric_charge and https://www.eia.gov/energyexplained/electricity/the-science-of-electricity.php"
+    ],
+    "unsure": []
+  },
+  "electric-current": {
+    "checked": true,
+    "fixes": [
+      "Electric current tells how fast charge passes a spot. -> Electric current measures charge passing a spot each second. Current measures charge transfer rate, not the speed of individual electrons; https://en.wikipedia.org/wiki/Electric_current",
+      "Unqualified equal electron entry and exit rates -> explicitly described a steadily glowing lamp without charge buildup. Charge is conserved, and a simple series circuit has the same current throughout; https://en.wikipedia.org/wiki/Electric_charge and https://en.wikipedia.org/wiki/Series_and_parallel_circuits"
+    ],
+    "unsure": []
+  },
+  "voltage": {
+    "checked": true,
+    "fixes": [
+      "Voltage does not tell how much charge flows. -> Voltage alone does not tell how much charge flows. This avoids suggesting voltage has no relationship to current; https://en.wikipedia.org/wiki/Voltage and https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance",
+      "The difference in energy for each bit of charge -> Energy difference per charge between two points. The glossary now includes the essential comparison between two locations; https://en.wikipedia.org/wiki/Voltage"
+    ],
+    "unsure": []
+  },
+  "electrical-resistance": {
+    "checked": true,
+    "fixes": [
+      "What Slows Electric Current? -> Why Some Paths Carry Less Electric Current. Resistance concerns current at a given voltage, rather than simply particle speed; https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance",
+      "Look at a picture of the inside of a cord. -> Picture a copper wire inside a rubber cover. The matching quiz now asks about this explicitly imagined wire rather than an unavailable illustration; https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance",
+      "Wire geometry comparisons without a temperature condition -> Compare wires at the same temperature. Copper resistance also depends on temperature; https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance"
+    ],
+    "unsure": []
+  },
+  "series-circuits": {
+    "checked": true,
+    "fixes": [
+      "Put an X through one lamp on each drawing. -> Draw a gap beside one lamp on each drawing. The following sentence now identifies that gap as the break, distinguishing an open path from a crossed-out or bypassed lamp; https://en.wikipedia.org/wiki/Series_and_parallel_circuits"
+    ],
+    "unsure": []
+  },
+  "transformers": {
+    "checked": true,
+    "fixes": [
+      "Same metal piece and a metal ring -> same iron piece and an iron ring. An arbitrary metal is not necessarily a suitable magnetic core; https://en.wikipedia.org/wiki/Transformer",
+      "Undefined direct current -> added Direct current flows in one direction. The separate steady-current condition remains explicit; https://en.wikipedia.org/wiki/Electric_current and https://en.wikipedia.org/wiki/Transformer",
+      "More or fewer turns on the second coil raise or lower voltage -> explicitly compared those turns with the first coil and used usually for a real transformer's approximate turns-to-voltage relationship; https://en.wikipedia.org/wiki/Transformer",
+      "The space where magnetic pushes and pulls act -> An effect around magnets and currents that pushes or pulls. A magnetic field is not merely the space containing it; https://en.wikipedia.org/wiki/Electric_charge and https://en.wikipedia.org/wiki/Transformer"
+    ],
+    "unsure": []
+  },
+  "convex-lenses": {
+    "checked": true,
+    "fixes": [
+      "Nearby letters without a stated distance condition -> defined focal length in the text and glossary, then added Keep the page less than one focal length away. The magnified view that cannot be projected requires an object inside the focal distance; https://en.wikipedia.org/wiki/Lens and https://openstax.org/books/college-physics-2e/pages/25-6-image-formation-by-lenses",
+      "Unsupervised indoor magnifier activity -> grown-up-supported indoor print activity with an explicit instruction never to look at the Sun through a lens. A magnifier concentrates sunlight; https://openstax.org/books/college-physics-2e/pages/25-6-image-formation-by-lenses",
+      "Two Physics Classroom references -> the independently fetched OpenStax lens chapter supporting refraction, focal points, magnification, inverted real images, and screen projection; https://openstax.org/books/college-physics-2e/pages/25-6-image-formation-by-lenses"
+    ],
+    "unsure": []
+  }
+}

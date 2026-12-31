@@ -1,0 +1,106 @@
+{
+  "digest": "a74207a4999f1672c9de72f4400b828a1ae3894959aaff17a8bc4c3d9b3d778b",
+  "entries": {
+    "afrovenator": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Afrovenator: article independently read through the MediaWiki API",
+          "url": "https://en.wikipedia.org/wiki/Afrovenator"
+        }
+      ],
+      "fixes": [
+        "Improved distractors in both quizzes while preserving their answer keys and reasoning focus.",
+        "Removed museum citations not independently read; the verified article supports the maxilla's fourteen sockets, reconstruction estimates, classification and revised geological age."
+      ],
+      "uncertain": [
+        "The Tiourarén Formation's age remains uncertain; roughly 167 to 161 million years ago is a proposed interval, not a direct date for this skeleton.",
+        "Length is reconstructed, and the fossil does not establish maximum adult size, preferred prey or running speed."
+      ],
+      "level1Differences": [
+        "Clarify 'Its teeth were missing' as referring to the preserved upper jaw, not every known Afrovenator fossil. The independently read article confirms that jaw's missing teeth but also reports referred isolated teeth and additional specimens; this is a scope clarification, not evidence that the original jaw retained teeth."
+      ]
+    },
+    "aucasaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Aucasaurus: article independently read through the MediaWiki API",
+          "url": "https://en.wikipedia.org/wiki/Aucasaurus"
+        },
+        {
+          "title": "Baiano and colleagues: axial skeleton study abstract, independently read through Crossref",
+          "url": "https://api.crossref.org/works/10.7717/peerj.16236"
+        }
+      ],
+      "fixes": [
+        "Improved quiz distractors about hand evidence and CT scans without changing the correct answers.",
+        "Removed the unread museum citation. The article supports the hand and skeleton descriptions; the primary abstract independently supports lower Campanian placement, ligament attachment evidence, inferred rigidity and CT evidence of pneumatic structures."
+      ],
+      "uncertain": [
+        "Tail stiffness and its consequences for movement are anatomical inferences, not measurements of running speed or turning ability.",
+        "The skull's damage does not demonstrate a fight; the diet's specific prey remain unknown."
+      ],
+      "level1Differences": []
+    },
+    "berthasaura": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "De Souza and colleagues: The first edentulous ceratosaur from South America, abstract via Europe PMC",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=Berthasaura%20AND%20FIRST_PDATE:2021&format=json&resultType=core"
+        },
+        {
+          "title": "Pierossi and colleagues: second dentary study abstract and dataset description via DataCite",
+          "url": "https://api.datacite.org/dois/10.5061/dryad.p5hqbzkzw"
+        },
+        {
+          "title": "Berthasaura: alternative classifications and growth evidence",
+          "url": "https://en.wikipedia.org/wiki/Berthasaura"
+        },
+        {
+          "title": "Goio-Erê Formation: alternative age estimates and site assignments",
+          "url": "https://en.wikipedia.org/wiki/Goio-Er%C3%AA_Formation"
+        }
+      ],
+      "fixes": [
+        "Replaced categorical noasaurid placement with its original classification and the later alternative placement outside that family, documented in the independently read Berthasaura article.",
+        "Introduced and defined theropod, retained a first-use explanation of noasaurid, and kept the Level 3 glossary within seven terms.",
+        "Changed the beak-covering statement to an inference from bone shape and an observation of non-preservation, rather than a definite account of how the covering disappeared.",
+        "Improved the convergence quiz distractors and cited the original-description abstract actually read through Europe PMC.",
+        "Checked the second jaw's socket vestiges and jaw-shape comparisons against the researchers' abstract, retaining tooth loss and tough-plant feeding as interpretations rather than direct observations."
+      ],
+      "uncertain": [
+        "Closest family relationships remain debated: the original study placed Berthasaura in Noasauridae, whereas a later analysis placed it outside that family.",
+        "Socket vestiges suggest tooth loss during growth, but do not establish its exact timing.",
+        "A plant-based or mixed diet is inferred; particular foods and the inferred beak covering are not directly preserved.",
+        "Early and Late Cretaceous ages have both been proposed, and some studies assign the quarry to a different formation; no precise age is treated as settled."
+      ],
+      "level1Differences": [
+        "Revise Berthasaura's placement in the 'dinosaurs-other-big-meat-eaters' group. The approximately one-meter immature specimen and inferred plant-based or mixed feeding do not support presenting it as a big meat eater. The original-description abstract supports dietary uncertainty, and the second-dentary study supports possible tough-plant feeding. Level 1's cautious body text is consistent with those sources."
+      ]
+    },
+    "concavenator": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Concavenator: article independently read through the MediaWiki API",
+          "url": "https://en.wikipedia.org/wiki/Concavenator"
+        }
+      ],
+      "fixes": [
+        "Identified six meters as a reconstruction estimate rather than a directly measured complete living animal.",
+        "Replaced the unverified Spinosaurus comparison with the contrast between the two tall projections and other back bones documented in the verified article.",
+        "Explained quill knobs as attachment sites for feather-anchoring bands, matching the article's ligament-mediated mechanism.",
+        "Improved distractors about body covering, relatedness and repeated crest evidence, preserving varied answer positions.",
+        "Removed unread museum citations and retained the independently verified article."
+      ],
+      "uncertain": [
+        "The crest's soft-tissue outline and function remain unresolved; display is a hypothesis, not a demonstrated behavior.",
+        "The forearm bumps have competing feather-attachment and muscle-related interpretations; scales elsewhere do not resolve that disagreement.",
+        "Reconstructed length is approximate, and specific habitual prey are not established."
+      ],
+      "level1Differences": []
+    }
+  }
+}

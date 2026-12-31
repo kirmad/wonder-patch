@@ -1,0 +1,99 @@
+{
+  "digest": "f2d052b5d08dbac0db2016a2fdb6abc07768db2ae6ad143dabf4d313cdba015b",
+  "entries": {
+    "brain-coral": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "University of Michigan Animal Diversity Web: Diploria labyrinthiformis",
+          "url": "https://animaldiversity.org/accounts/Diploria_labyrinthiformis/"
+        },
+        {
+          "title": "NOAA: What are corals?",
+          "url": "https://oceanservice.noaa.gov/education/tutorial_corals/coral01_intro.html"
+        },
+        {
+          "title": "NOAA: What is zooxanthellae?",
+          "url": "https://oceanservice.noaa.gov/education/tutorial_corals/coral02_zooxanthellae.html"
+        },
+        {
+          "title": "NOAA: How do corals reproduce?",
+          "url": "https://oceanservice.noaa.gov/education/tutorial_corals/coral06_reproduction.html"
+        },
+        {
+          "title": "Frontiers in Marine Science: De novo Assembly of the Brain Coral Platygyra sinensis Genome",
+          "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2021.732650/full"
+        },
+        {
+          "title": "World Register of Marine Species: Diploria labyrinthiformis accepted taxon record",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Diploria%20labyrinthiformis?like=false&marine_only=true"
+        },
+        {
+          "title": "World Register of Marine Species: Platygyra sinensis accepted taxon record",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Platygyra%20sinensis?like=false&marine_only=true"
+        },
+        {
+          "title": "Wikipedia MediaWiki API: Brain coral",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Brain%20coral&format=json"
+        }
+      ],
+      "fixes": [
+        "Made the shared common-name scope explicit in Level 2. WoRMS confirms Diploria labyrinthiformis and Platygyra sinensis are accepted species in different families, Faviidae and Merulinidae; both are Hexacorallia, Scleractinia. Retained multiple for scientific name and family.",
+        "Reworded Level 2 evidence to distinguish a university account reporting skeletal measurements from researchers directly collecting spawning bundles. ADW supports the 5-10 millimeter valley range; the Frontiers methods describe collectors enclosing three Thai colonies.",
+        "Replaced implausible larval-dispersal distractors with misconceptions about budding and fertilization, retaining the source-supported answer from NOAA.",
+        "Removed the unread EPA reference because the independently read NOAA algae tutorial supports suspended material reducing light. Replaced the taxonomy citation with the WoRMS taxon endpoint actually read."
+      ],
+      "uncertain": [
+        "Wikipedia gives a broad 900-year lifespan without species-specific age evidence in the retrieved extract; ADW explicitly calls Diploria labyrinthiformis lifespan unknown. No universal numerical lifespan was added to Levels 2 or 3.",
+        "The Frontiers study identifies unresolved genetic responses to heat stress, supporting a research question rather than a prediction of recovery after repeated warming."
+      ],
+      "level1Differences": [
+        "Qualify or replace the 900-year statement and corresponding quiz answer with a species-specific, evidence-backed estimate. Wikipedia repeats 900 years for the common-name group, but ADW reports lifespan unknown for Diploria labyrinthiformis; these sources do not establish a group-wide age limit.",
+        "Scope and revise the daytime tentacle description: ADW describes Diploria labyrinthiformis retracting tentacles by day, whereas Wikipedia's broad summary describes wrapping them over grooves. Levels 2 and 3 use species-scoped nighttime feeding without presenting the disputed daytime description as universal."
+      ]
+    },
+    "barrel-sponge": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "University of the West Indies: Xestospongia muta, Giant or Caribbean Barrel Sponge",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Xestospongia_muta%20-%20Giant%20or%20Caribbean%20Barrel%20Sponge.pdf"
+        },
+        {
+          "title": "McMurray, Blum and Pawlik, 2008: Redwood of the reef, growth and age of the giant barrel sponge",
+          "url": "https://people.uncw.edu/pawlikj/2008MarBiolMcMurray.pdf"
+        },
+        {
+          "title": "McMurray, Pawlik and Finelli, 2014: Trait-mediated ecosystem impacts, how morphology and size affect pumping rates",
+          "url": "https://people.uncw.edu/pawlikj/2014McMurrayAquatBiol2.pdf"
+        },
+        {
+          "title": "Crossref abstract: Selective feeding by the giant barrel sponge enhances foraging efficiency",
+          "url": "https://api.crossref.org/works/10.1002/lno.10287"
+        },
+        {
+          "title": "BCO-DMO: Carbon flux for the Caribbean giant barrel sponge Xestospongia muta",
+          "url": "https://www.bco-dmo.org/dataset/685783/description"
+        },
+        {
+          "title": "World Register of Marine Species: Xestospongia muta accepted taxon record",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Xestospongia%20muta?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Added dissolved food to Level 2 rather than implying all food consists of particles. The independently read feeding abstract reports that dissolved organic carbon dominated the measured diet; BCO-DMO describes paired incoming and outgoing samples.",
+        "Narrowed the Level 2 127-year estimate to the largest sponge in marked study plots, matching the 2008 paper rather than implying it was the largest throughout the surrounding reef.",
+        "Replaced weak spawning and age-model distractors while retaining varied, source-supported answer positions.",
+        "Verified the Level 1 giant barrel sponge scope and unchanged classification against WoRMS: Xestospongia muta, Demospongiae, Haplosclerida, Petrosiidae. Confirmed 15, 20 and 30 meter study depths, 1.23 meter height, and 127-year estimate in the growth paper; confirmed 274 pumping-study specimens and 32 carbon-sampling specimens in their separate sources."
+      ],
+      "uncertain": [
+        "The roughly 2,300-year age is a growth-model extrapolation for an exceptionally large sponge, not a directly observed lifespan; the 2008 authors explicitly warn of greater error outside the measured size range.",
+        "BCO-DMO treats sponge and associated microbes together because microbes may contribute to dissolved carbon retention. Their separate contributions remain an appropriate open question."
+      ],
+      "level1Differences": [
+        "Explain that the more-than-2,000-year age is an uncertain extrapolation from size and modeled growth, not a directly established lifespan. The 2008 growth paper estimates about 127 years for the largest sponge in its transects and about 2,300 years for a much larger specimen, with an explicit extrapolation warning.",
+        "Replace the generic egg-release sentence with separate female egg release and male sperm release for giant barrel sponges. The UWI species account describes separate sexes and external fertilization; Levels 2 and 3 already preserve that distinction."
+      ]
+    }
+  }
+}

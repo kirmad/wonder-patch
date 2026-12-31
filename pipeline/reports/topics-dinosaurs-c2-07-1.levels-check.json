@@ -1,0 +1,121 @@
+{
+  "digest": "81af67eb2b4368b423b0d877290ea34c4507642ebdb7a130b33afb8b32321255",
+  "entries": {
+    "dreadnoughtus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A gigantic, exceptionally complete titanosaurian sauropod dinosaur from southern Patagonia, Argentina",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5385829/fullTextXML"
+        },
+        {
+          "title": "Downsizing a giant and original discovery study: independently read research abstracts",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Downsizing%20a%20giant%22%20OR%20%22A%20gigantic%2C%20exceptionally%20complete%20titanosaurian%22&resultType=core&format=json&pageSize=4"
+        },
+        {
+          "title": "Dreadnoughtus: classification, fossil age and posture",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Dreadnoughtus&format=json"
+        }
+      ],
+      "fixes": [
+        "Replaced the vague house-size comparison with a direct statement about titanosaur plant eating, consistent with the original study.",
+        "Revised feeding and mass-estimation quiz distractors to remove fantastical mechanisms and irrelevant unit or listing-order differences; answer keys remain correct.",
+        "Replaced secondary discovery links with the independently read original study; retained the 2015 mass reassessment as a clearly identified abstract."
+      ],
+      "uncertain": [
+        "The original study reconstructs approximately 26 meters using a relative's missing neck proportions; growth tissue supports immaturity but cannot establish eventual adult size.",
+        "The original limb-based estimate of 59.3 metric tons conflicts with the 2015 volumetric reassessment; neither is presented as a settled living mass.",
+        "The approximate 76-70-million-year range follows the reference article; the original description used the broader Campanian-Maastrichtian interval."
+      ],
+      "level1Differences": []
+    },
+    "europasaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Bone histology indicates insular dwarfism in a new Late Jurassic sauropod dinosaur: abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:16760975%20AND%20SRC:MED&resultType=core&format=json"
+        },
+        {
+          "title": "Europasaurus dental anatomy, tooth wear and replacement: PeerJ full text",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11328839/fullTextXML"
+        },
+        {
+          "title": "Europasaurus: fossil locality, age and growth evidence",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Europasaurus&format=json"
+        }
+      ],
+      "fixes": [
+        "Scoped the Level 2 six-meter adult estimate to the first study instead of implying a current maximum: the 2006 sample reached 6.2 meters, while the 2024 dental study describes adults around 6-8 meters.",
+        "Replaced impossible island-size quiz distractors and the Level 3 marine-burial item's nonsensical alternatives with relevant mistaken inferences.",
+        "Verified that tooth wear and replacement claims match the dental study, and that maturity evidence comes from thigh and shin bone histology."
+      ],
+      "uncertain": [
+        "Bone histology supports small adult size and reduced growth rate; limited island food remains a proposed evolutionary pressure rather than a demonstrated sole cause.",
+        "Marine burial layers do not establish the exact home island or preferred plants.",
+        "Published adult length estimates differ; Level 1's estimate for one adult remains compatible with the original sample."
+      ],
+      "level1Differences": []
+    },
+    "giraffatitan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Giraffatitan: classification, measurements and composite skeleton",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Giraffatitan&format=json"
+        },
+        {
+          "title": "The World of Dinosaurs: Museum fuer Naturkunde Berlin",
+          "url": "https://www.museumfuernaturkunde.berlin/en/plan-your-visit/exhibition/the-world-of-dinosaurs/"
+        },
+        {
+          "title": "Giraffatitan anterior tail range-of-motion study: Royal Society Open Science full text",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12345363/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Corrected Level 3's evidence summary: the tail study compared fixed versus movable haemal arches, rather than simply models with versus without those bones.",
+        "Qualified reduced downward tail bending as a result of fixing the small bones in the model; added that their movement in life remains uncertain.",
+        "Revised feeding and tail-model quiz distractors while preserving correct answer positions.",
+        "Confirmed the approximately 22-meter individual estimate, composite mount, brachiosaurid classification and 1909-1913 colonial expedition context against the independently read references."
+      ],
+      "uncertain": [
+        "The tail model omits some soft-tissue constraints and tests alternative joint assumptions; it estimates possible motion rather than daily behavior.",
+        "The mount combines material from multiple sources and is not an exact measurement of a single individual.",
+        "High shoulders and a long neck support tall reach but do not establish habitual feeding height."
+      ],
+      "level1Differences": []
+    },
+    "mamenchisaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Re-assessment of Mamenchisaurus sinocanadorum and the evolution of exceptionally long necks: UCL repository abstract",
+          "url": "https://discovery.ucl.ac.uk/id/eprint/10169082/"
+        },
+        {
+          "title": "Comparative sauropod neck anatomy and measurements: PeerJ full text",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3628838/fullTextXML"
+        },
+        {
+          "title": "Mamenchisaurus: specimen identities, classification and rock ages",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Mamenchisaurus&format=json"
+        }
+      ],
+      "fixes": [
+        "Explicitly identified Mamenchisaurus as a sauropod at both levels without narrowing the entry to M. sinocanadorum.",
+        "Attributed the Hechuan neck's 19-vertebra count to a study rather than presenting it as uncontested; the comparative paper reports 19, while the reference article also discusses an 18-vertebra interpretation.",
+        "Replaced implausible air-space, feeding-height and geological-range quiz distractors with relevant anatomical or identification alternatives.",
+        "Confirmed that the approximately 9.5-meter complete neck concerns the Hechuan individual, whereas the over-14-meter estimate and CT evidence concern M. sinocanadorum."
+      ],
+      "uncertain": [
+        "The 2023 study finds that currently assigned Mamenchisaurus species do not form a single exclusive group of closest relatives; genus assignments require revision.",
+        "The over-14-meter M. sinocanadorum neck length depends on scaling incomplete remains to relatives, not a complete preserved neck.",
+        "The long-rib stabilization mechanism is a hypothesis; actual neck flexibility and feeding posture remain unresolved.",
+        "The approximately 114-million-year occurrence extends the genus's range only if the younger fossils remain assigned to it.",
+        "The comparative study measures the Hechuan neck at 9.5 meters; other reconstructions report about 9.3 meters and differ over the neck-back boundary."
+      ],
+      "level1Differences": []
+    }
+  }
+}

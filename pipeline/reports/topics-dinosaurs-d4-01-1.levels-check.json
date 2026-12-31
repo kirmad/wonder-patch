@@ -1,0 +1,94 @@
+{
+  "digest": "ab8594e00624db3026fb2f6d8dc9aa36043600a226153b3d7e1a1578ba0cb10b",
+  "entries": {
+    "astigmasaura": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Astigmasaura discovery paper abstract (CONICET)",
+          "url": "https://bicyt.conicet.gov.ar/fichas/produccion/en/12785556"
+        },
+        {
+          "title": "Astigmasaura skeleton inventory and discovery account (Wikipedia API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Astigmasaura&format=json"
+        }
+      ],
+      "fixes": [
+        "Clarified articulated in Level 3 and its glossary: neighboring bones remain connected, without implying that the bent burial posture was the normal living pose. CONICET describes articulated hindquarters; the skeleton inventory records the backward-angled legs.",
+        "Retained the late Cenomanian age supported by the discovery paper, rather than adopting the contradictory age in Wikipedia."
+      ],
+      "uncertain": [
+        "The independently read Wikipedia account labels the Huincul rocks Early Cretaceous and Albian, contradicting the discovery paper's explicit upper Cenomanian assignment. Both levels correctly follow the primary paper.",
+        "The head and neck are not preserved. Low feeding is a qualified inference from rebbachisaurid relatives, not a direct observation of Astigmasaura's feeding height."
+      ],
+      "level1Differences": []
+    },
+    "ruixinia": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Ruixinia anatomy, discovery and competing classifications (Wikipedia API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Ruixinia&format=json"
+        }
+      ],
+      "fixes": [
+        "Restricted the Level 2 explanation of joint movement to separate tail bones, avoiding a generalization about all joints. The reference describes fused terminal vertebrae, not a wholly rigid tail."
+      ],
+      "uncertain": [
+        "The reference reports competing titanosaur and euhelopodid placements in the 2022, 2024 and 2025 analyses; the levels appropriately leave the exact relationship unsettled.",
+        "A function for the fused tail tip is not established by its shape or the single known skeleton.",
+        "The original ScienceDirect paper was blocked. The counts, size estimates and classification history were independently checked against the accessible Wikipedia account, not the full primary papers."
+      ],
+      "level1Differences": []
+    },
+    "bonitasaura": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Bonitasaura discovery paper abstract (Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1007%2Fs00114-004-0560-6&format=json&resultType=core"
+        },
+        {
+          "title": "Cranial anatomy and phylogenetic position of Bonitasaura salgadoi (Acta Palaeontologica Polonica)",
+          "url": "https://www.app.pan.pl/article/item/app20100011.html"
+        },
+        {
+          "title": "Bonitasaura locality and geological setting (Wikipedia API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Bonitasaura&format=json"
+        }
+      ],
+      "fixes": [
+        "Replaced the difficult Level 2 word inferred with a plain explanation distinguishing the preserved ridge from its proposed covering.",
+        "Replaced the blocked Springer citation in both levels with the original discovery abstract actually read through Europe PMC.",
+        "Retained the short, deep skull reconstruction supported by Gallina and Apesteguia's 2011 study, rather than Wikipedia's conflicting description of a low, long skull."
+      ],
+      "uncertain": [
+        "The discovery abstract interprets a keratin covering and plant-cutting function from jaw anatomy. The covering, matching upper cutting surface and exact diet remain hypotheses rather than directly preserved observations.",
+        "The full skull outline is reconstructed from incomplete material; the preserved dentary provides more direct evidence for the squared lower jaw."
+      ],
+      "level1Differences": []
+    },
+    "borealosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Borealosaurus original discovery abstract (Crossref)",
+          "url": "https://api.crossref.org/works/10.1111/j.1755-6724.2004.tb00212.x"
+        },
+        {
+          "title": "Borealosaurus classification and later reassessment (Wikipedia API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Borealosaurus&format=json"
+        }
+      ],
+      "fixes": [
+        "Clarified that the nearby fossil is an upper arm bone, while its assignment to Borealosaurus is uncertain. The discovery abstract identifies a right humerus but refers it only provisionally."
+      ],
+      "uncertain": [
+        "The isolated tooth, middle tail vertebra and upper arm bone were provisionally referred from the same locality and horizon; they are not securely linked parts of the holotype skeleton.",
+        "The proposed relationship with Opisthocoelicaudia and later placement outside Lithostrotia depend on limited material. The latter also uses a tentatively referred middle tail vertebra.",
+        "The single naming vertebra cannot establish total body length, exact tail mobility or a specific plant diet."
+      ],
+      "level1Differences": []
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "tyrannomimus": {
+    "checked": true,
+    "fixes": [
+      "A bump on its hip -> a hip ridge; the naming feature is an extended ridge, not just a bump. Sources: https://en.wikipedia.org/wiki/Tyrannomimus (fresh English Wikipedia API extract); https://www.dinosaur.pref.fukui.jp/research/202309ornitho/ (museum announcement fetched directly).",
+      "Fossil list alone -> explicit statement that bones came from several incomplete skeletons. The museum confirms mixed individuals around two meters long, potentially growing larger. Replaced its PDF citation with the fetched museum announcement.",
+      "Checked remaining anatomy, Harpymimus relationship, Deinocheiridae assignment, approximate 120-million-year age, Katsuyama location, size conversion, doorway comparison, glossary meanings, and all quiz answers against the API extract and museum announcement; retained supported claims."
+    ],
+    "unsure": [
+      "Full adult size and diet remain unknown. The two-meter estimate describes represented individuals, not a proven maximum."
+    ]
+  },
+  "hexing": {
+    "checked": true,
+    "fixes": [
+      "About 14 centimeters (5 inches) -> about 14 centimeters (5.5 inches). The reported skull measures 136 millimeters, approximately 13.6 centimeters or 5.35 inches. Source: https://en.wikipedia.org/wiki/Hexing (fresh English Wikipedia API extract).",
+      "Single crane-name sentence -> two short sentences distinguishing the name reference from the bird description; reworded the matching quiz explanation.",
+      "Checked skull, downturned upper beak, lower-jaw teeth, incomplete backbone, retained limb bones, Liaoning discovery by a farmer, Early Cretaceous age, two-legged inference, glossary meanings, and every quiz answer against the API extract. Retained the crayon-box comparison as an approximate everyday comparison."
+    ],
+    "unsure": [
+      "Full length and exact diet remain unknown. Did not add the job lead's precise 125-million-year date: the fetched article reports a different age range, so only Early Cretaceous is retained.",
+      "The original specimen was altered before professional preparation; the article says added material was removed. Wording describes the professionally studied remains."
+    ]
+  },
+  "tototlmimus": {
+    "checked": true,
+    "fixes": [
+      "Its bones don't show how long it was -> these few bones leave its full length uncertain, avoiding the implication that incomplete fossils cannot inform size at all. Source: https://en.wikipedia.org/wiki/Tototlmimus (fresh English Wikipedia API extract).",
+      "Checked Nahuatl name meaning, finger and toe remains, narrow foot claw, absence of a skull, three metatarsal contacts, Sonora in northern Mexico, tentative 72-million-year age, Ornithomimidae assignment, two-legged inference, glossary meanings, and every quiz answer against the API extract."
+    ],
+    "unsure": [
+      "The late Campanian age, about 72 million years, is tentative. Full length and specific diet are not established by these remains."
+    ]
+  },
+  "suzhousaurus": {
+    "checked": true,
+    "fixes": [
+      "Broken geojournals fossil-description link -> second-skeleton study by Li, You and Zhang (2008), Canadian Journal of Earth Sciences. The old URL returns an article-not-found message. Replacement study text retrieved through web search: https://www.researchgate.net/profile/Hai-Lu-You/publication/233625038_A_new_specimen_of_Suzhousaurus_megatherioides_Dinosauria_Therizinosauroidea_from_the_Early_Cretaceous_of_northwestern_China/links/00b7d529d397b3a5da000000/A-new-specimen-of-Suzhousaurus-megatherioides-Dinosauria-Therizinosauroidea-from-the-Early-Cretaceous-of-northwestern-China.pdf.",
+      "Both skeletons had a similarly shaped hip bone -> the hip bones shared a telling shape, in the quiz explanation. The second-skeleton study identifies the distinctive pubic-shaft shape as the referral evidence.",
+      "Checked six-meter estimated length and feet conversion, small-bus comparison, large humerus, two partial skeletons, preserved back and leg bones, lack of skulls and hand claws in those skeletons, inferred plant eating and claws, Early Cretaceous age, Gansu location, glossary meanings, and every quiz answer. Sources: https://en.wikipedia.org/wiki/Suzhousaurus (fresh English Wikipedia API extract) and the second-skeleton study."
+    ],
+    "unsure": [
+      "Exact foods and hand-claw form are not directly preserved by the two skeletons. An isolated tooth has been referred to Suzhousaurus, which does not make either skeleton's skull complete.",
+      "Its exact family placement varies among analyses; the child-facing text appropriately uses the broader long-clawed group."
+    ]
+  },
+  "eshanosaurus": {
+    "checked": true,
+    "fixes": [
+      "No factual correction needed. Checked every statement and quiz answer against https://en.wikipedia.org/wiki/Eshanosaurus, retrieved through the English Wikipedia API: three pieces of left lower jaw with teeth, Early Jurassic age, Yunnan location, contested therizinosaur relationship, and cautious plant-eating inference.",
+      "Checked jawbone glossary meaning against the jaw encyclopedia entry; retained the simple wording. No size, claws, or precise numerical age were invented."
+    ],
+    "unsure": [
+      "Therizinosaur identity remains disputed; the article discusses possible sauropodomorph affinities. The existing conditional wording is necessary.",
+      "Actual diet, overall size, and hand anatomy remain unknown from the known jaw."
+    ]
+  },
+  "yingshanosaurus": {
+    "checked": true,
+    "fixes": [
+      "Middle Jurassic stated without qualification -> Jurassic; exact age uncertain, with a sentence explaining ongoing rock-age research. Sources: https://en.wikipedia.org/wiki/Yingshanosaurus (fresh English Wikipedia API extract); original-description abstract and Late Jurassic keyword at https://www.zhangqiaokeyan.com/academic-journal-cn_sichuan-cultural-relics_thesis/02012113467262.html (fetched directly).",
+      "Discovery paragraph -> added that the fossil skeleton remains incomplete; the source lists a partial skeleton, not a whole animal.",
+      "It walked on four feet -> this dinosaur walked on four feet, keeping the quiz explanation within the requested sentence length.",
+      "Checked 4-to-5-meter length and feet conversion, car comparison, longer hindlimbs, shoulder spine, paired-plate inference, four-legged plant eating, cautious defensive role, Sichuan location, house-foundation discovery, glossary meanings, and every quiz answer against the API extract and available original-study abstract."
+    ],
+    "unsure": [
+      "The recent approximately 164-million-year zircon result cited by Wikipedia concerns another locality within the Upper Shaximiao Formation, not a direct date of this skeleton. Its publisher page could not be fetched; search exposed only an abstract snippet. No exact date was transferred to this dinosaur.",
+      "Plate arrangement is inferred from matching plates; the plates' purposes are unresolved. The text keeps those limits explicit."
+    ]
+  },
+  "ferganocephale": {
+    "checked": true,
+    "fixes": [
+      "Other scientists found the teeth didn't match that group well -> later studies questioned that first dome-head label, simplifying the sentence while retaining the disputed classification. Source: https://en.wikipedia.org/wiki/Ferganocephale (fresh English Wikipedia API extract).",
+      "Scientists compare the teeth with those of other dinosaurs -> these teeth may not identify a distinct dinosaur kind. This adds the missing warning that the name is considered doubtful, not merely that close relatives are unknown.",
+      "The only known fossils are teeth -> scientists know this dinosaur from teeth alone, an original rewording of the quiz explanation. Expanded the skull definition without changing its meaning.",
+      "Checked teeth-only evidence, absent sawlike tooth edges, lack of a skull or leg bones, uncertain size and movement, Middle Jurassic age, Fergana Valley in Kyrgyzstan, valley and skull glossary meanings, and all quiz answers against the API extract."
+    ],
+    "unsure": [
+      "The genus is doubtful because the available teeth may not diagnose a distinct animal. Later analyses do not securely assign it to dome-headed dinosaurs; the fixed pipeline group is not treated as a settled biological classification.",
+      "Diet, body size, head shape, and exact relationships cannot be established confidently from these teeth."
+    ]
+  },
+  "pampadromaeus": {
+    "checked": true,
+    "fixes": [
+      "Pampadromaeus walked on two legs -> Pampadromaeus walked using its two back legs, preserving the fact while meeting the requested sentence length.",
+      "Checked all claims and quiz answers against https://en.wikipedia.org/wiki/Pampadromaeus (fresh English Wikipedia API extract) and the directly fetched anatomical study https://pmc.ncbi.nlm.nih.gov/articles/PMC6382151/. The study's diagnosis explicitly estimates about 1.5 meters; retained that value, the approximately five-foot conversion, and the small-couch comparison.",
+      "Checked early sauropodomorph relationships, name meaning, serrated teeth, bipedal posture, long-lower-leg running inference, Late Triassic age, southern Brazilian location, partial skull/leg/tail skeleton from one individual, glossary meanings, and all quiz answers. Retained roughly 230 million years rather than implying an exact dated lifespan."
+    ],
+    "unsure": [
+      "Exact dietary mixture and precise relationships among early sauropodomorphs remain uncertain. Running ability is an anatomical inference, not a measured speed.",
+      "The Wikipedia article gives older 230-to-228-million-year estimates alongside an approximately 233-million-year formation date; neither justifies a precise single-year age for this individual."
+    ]
+  }
+}

@@ -1,0 +1,550 @@
+{
+  "cells": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A cell is the smallest living unit.",
+          "A thin onion peel can look like a sheet of bricks under a microscope.",
+          "Each bricklike outline marks a cell wall that helps the cell keep its shape.",
+          "Cheek cells have no stiff walls, so their edges can look less regular.",
+          "The outlines tell you something about the cells, but not everything inside them."
+        ],
+        "s2": [
+          "A cell membrane separates the inside of each cell from what surrounds it.",
+          "The membrane lets some materials cross more easily than others.",
+          "Cells take in useful materials and get rid of some wastes this way.",
+          "Oxygen can spread from where there is more of it to where there is less."
+        ],
+        "s3": [
+          "Cells that work together can form a tissue, such as the lining of your cheek.",
+          "The flat surface cells fit together to cover the inside of your mouth.",
+          "The clear peel between onion layers is a tissue too.",
+          "Its closely packed cells form a thin covering over the onion layer."
+        ],
+        "s4": [
+          "Compare prepared microscope pictures of an onion peel and cheek cells.",
+          "Trace several outlines in each picture instead of choosing only one cell.",
+          "Mark which outlines share long, straight borders with their neighbors.",
+          "Check the scale bars before deciding which cells are bigger in real life."
+        ],
+        "s5": [
+          "A single cell can also be a whole living thing.",
+          "An amoeba can push part of its cell outward to change shape.",
+          "Those temporary extensions help it creep along or surround food.",
+          "The same cell does jobs that several kinds of cells do in your body."
+        ]
+      },
+      "words": {
+        "cell wall": "A supporting layer outside the membrane of a plant cell",
+        "cell membrane": "The thin boundary that separates a cell from its surroundings",
+        "tissue": "A group of cells that work together",
+        "scale bars": "Lines on images that stand for labeled real distances",
+        "amoeba": "A shape-changing living thing made of one cell"
+      },
+      "quiz": [
+        {"q": "Why do neighboring onion peel cells often look like bricks?", "choices": ["Their cell walls help hold their shapes", "Their nuclei form the straight borders", "Their membranes alone make stiff corners"], "answer": 0, "why": "The stiff outer walls help give onion peel cells their regular outlines."},
+        {"q": "A cheek cell looks larger in one picture than in another. What should you check first?", "choices": ["How dark the picture is", "What distance each scale bar represents", "How many cells touch the edge"], "answer": 1, "why": "Pictures can enlarge cells by different amounts, and scale bars help you compare real sizes."},
+        {"q": "Many flat cells meet along their edges. Which job does that arrangement best support?", "choices": ["Storing large food reserves", "Sending signals over long distances", "Covering the inside of a cheek"], "answer": 2, "why": "Many flat cells together cover much more of the mouth than one cell could."},
+        {"q": "How can an amoeba move without muscle cells?", "choices": ["It beats tiny hairs covering its surface", "It pushes part of its cell outward", "It spins a long tail like a propeller"], "answer": 1, "why": "An amoeba changes its own shape as it moves."}
+      ],
+      "howWeKnow": [
+        "Microscope pictures show cell outlines and use scale bars to show real distances.",
+        "Descriptions of onion peel and mouth lining explain which tissues the pictures represent."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax Biology 2e: Studying Cells", "url": "https://openstax.org/books/biology-2e/pages/4-1-studying-cells"},
+        {"title": "OpenStax Biology 2e: Eukaryotic Cells", "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"},
+        {"title": "OpenStax Biology 2e: Passive Transport", "url": "https://openstax.org/books/biology-2e/pages/5-2-passive-transport"},
+        {"title": "Wikipedia: Onion epidermal cell", "url": "https://en.wikipedia.org/wiki/Onion_epidermal_cell"},
+        {"title": "Wikipedia: Oral mucosa", "url": "https://en.wikipedia.org/wiki/Oral_mucosa"},
+        {"title": "Wikipedia: Amoeba", "url": "https://en.wikipedia.org/wiki/Amoeba"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A cell is the smallest unit of life.",
+          "A micrograph is a picture made with a microscope.",
+          "In a micrograph of onion peel, the stiff cell walls mark the borders between neighbors.",
+          "A cheek cell lacks that outer support, so its visible outline is often less regular.",
+          "DNA carries inherited information that cells use.",
+          "The nucleus is a compartment that holds most of the DNA in either cell.",
+          "An ordinary light microscope can show a stained nucleus without resolving all the structures inside it.",
+          "Resolution is the ability to see two nearby details as separate."
+        ],
+        "s2": [
+          "Every cell exchanges materials with its surroundings across a membrane.",
+          "Diffusion is the overall spread of particles from where they are crowded to where they are less crowded.",
+          "Oxygen can enter a cell by diffusion when its concentration is higher outside.",
+          "Surface area measures how much outer surface a cell has available for exchange.",
+          "Volume is how much space the cell takes up.",
+          "As similarly shaped cells get larger, they have less surface area for each unit of volume."
+        ],
+        "s3": [
+          "Many cells with nuclei are between 10 and 100 micrometers across.",
+          "A micrometer is one millionth of a meter.",
+          "Many bacteria are closer to 1 micrometer across.",
+          "That short distance helps materials spread quickly across a bacterial cell.",
+          "Some large cells have internal structures that help move materials farther than diffusion alone can manage quickly."
+        ],
+        "s4": [
+          "Draw a cube that measures two units along each edge.",
+          "Its six faces add up to 24 square units.",
+          "Now draw eight separate cubes, each with edges one unit long.",
+          "The two drawings represent the same total volume.",
+          "The separate cubes have 48 square units of exposed surface in all.",
+          "The model shows how dividing a volume into smaller pieces creates more exposed surface."
+        ],
+        "s5": [
+          "An amoeba can live as one cell even though it contains a nucleus.",
+          "It can extend a temporary bulge that helps it move forward.",
+          "The amoeba can also wrap such extensions around food.",
+          "A moving outline in a series of images can reveal changes that a still picture cannot.",
+          "Watching cells grow over time also helps researchers study how cells of the same type reach similar sizes."
+        ]
+      },
+      "words": {
+        "micrograph": "An image taken through a microscope",
+        "nucleus": "The enclosed compartment containing most of the DNA in many cells",
+        "resolution": "How closely spaced two details can be and still appear separate",
+        "diffusion": "Net spreading from a region of higher concentration to one of lower concentration",
+        "surface area": "The total area of an object's outer surface",
+        "volume": "The amount of space something occupies",
+        "micrometer": "A millionth of a meter"
+      },
+      "quiz": [
+        {"q": "Two images show the same cell equally enlarged. One reveals two details where the other shows one blur. What improved?", "choices": ["The amount of light the cell produces", "The resolution of the image", "The actual size of the cell"], "answer": 1, "why": "Better resolution separates close details even when overall magnification does not change."},
+        {"q": "If a cell uses up oxygen and oxygen remains available outside, what favors more oxygen entering by diffusion?", "choices": ["The same oxygen concentration on both sides", "A higher oxygen concentration inside", "A higher oxygen concentration outside"], "answer": 2, "why": "The difference favors net movement from the more concentrated surroundings into the cell."},
+        {"q": "If two cube-shaped cells differ only in size, which has more membrane area per unit of volume?", "choices": ["The smaller cell", "The larger cell", "Both have the same amount per unit"], "answer": 0, "why": "Volume increases faster than surface area as the edges of a cube get longer."},
+        {"q": "Which observation would best test whether an amoeba crawls by extending its outline?", "choices": ["A sharper still image of its nucleus", "A timed series of images of the same moving cell", "A size comparison of two different amoebas"], "answer": 1, "why": "A series can show whether an extension forms before the rest of the cell moves."},
+        {"q": "Why might a large cell need more help distributing materials internally than a small cell?", "choices": ["Its surface area increases faster than its volume", "Diffusion becomes faster over longer distances", "Materials may have farther to travel"], "answer": 2, "why": "Diffusion is effective over short distances but gets much slower over longer ones."}
+      ],
+      "howWeKnow": [
+        "OpenStax compares light and electron micrographs to show how different instruments reveal different levels of detail.",
+        "Published cell size ranges and the cube model show why distance and exposed area matter at different scales.",
+        "A cell size review compares evidence for different ways cells link growth to division."
+      ],
+      "openQuestion": "How do different types of growing plant cells tell when they have reached the right size to divide?",
+      "sources": [
+        {"title": "OpenStax Biology 2e: Studying Cells", "url": "https://openstax.org/books/biology-2e/pages/4-1-studying-cells"},
+        {"title": "OpenStax Biology 2e: Prokaryotic Cells", "url": "https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells"},
+        {"title": "OpenStax Biology 2e: Eukaryotic Cells", "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"},
+        {"title": "OpenStax Biology 2e: Passive Transport", "url": "https://openstax.org/books/biology-2e/pages/5-2-passive-transport"},
+        {"title": "Wikipedia: Onion epidermal cell", "url": "https://en.wikipedia.org/wiki/Onion_epidermal_cell"},
+        {"title": "Wikipedia: Amoeba", "url": "https://en.wikipedia.org/wiki/Amoeba"},
+        {"title": "Annual Review of Cell and Developmental Biology: Eukaryotic Cell Size Control and Its Relation to Biosynthesis and Senescence", "url": "https://doi.org/10.1146/annurev-cellbio-120219-040142"},
+        {"title": "Cold Spring Harbor Perspectives in Biology: Cell-Size Control", "url": "https://doi.org/10.1101/cshperspect.a019083"}
+      ]
+    }
+  },
+  "cell-membranes": {
+    "2": {
+      "sections": {
+        "s1": [
+          "The cell membrane is the boundary between the cell's contents and its surroundings.",
+          "It is much thinner than the edge you might draw in a picture.",
+          "Two layers of fatty material make up the main part of this boundary.",
+          "Many of its pieces can slide sideways, so the membrane can change shape."
+        ],
+        "s2": [
+          "The membrane is selective because some materials cross it more easily than others.",
+          "Oxygen can pass directly through the fatty layers.",
+          "Proteins built into the membrane help many other materials cross.",
+          "A channel is one kind of protein that makes a path across.",
+          "Some channels help water cross more quickly."
+        ],
+        "s3": [
+          "An onion peel cell has a supportive cell wall outside its membrane.",
+          "The wall helps the cell keep its shape.",
+          "A cheek cell has a membrane but no cell wall.",
+          "Both cells need a membrane to keep their contents separate from their surroundings."
+        ],
+        "s4": [
+          "Draw a square room with a heavy outside wall.",
+          "Draw a thin lining just inside the wall to model the membrane.",
+          "Add a path across the lining to model a channel.",
+          "Remember that the channel in a real membrane only lets certain materials pass."
+        ],
+        "s5": [
+          "Some cells along your small intestine have tiny fingerlike bumps at their surface.",
+          "The membrane covers the bumps as well as the spaces between them.",
+          "Those bumps give the cell more surface to take in nutrients.",
+          "You can fit extra surface into a small space by folding it."
+        ]
+      },
+      "words": {
+        "boundary": "An edge that separates two places",
+        "selective": "Letting some things through more easily than others",
+        "channel": "A protein that provides a path through a membrane for certain particles",
+        "cell wall": "A supporting outer layer found in plant cells"
+      },
+      "quiz": [
+        {"q": "What is the main job of a channel in a cell membrane?", "choices": ["To stiffen the whole cell", "To help certain materials cross", "To make oxygen for the cell"], "answer": 1, "why": "A channel provides a path for particular materials, not for everything."},
+        {"q": "What could still control entry into an onion cell if its wall were missing?", "choices": ["Its cell membrane", "The cell wall of another onion cell", "Its nucleus"], "answer": 0, "why": "The membrane is the selective boundary, while the wall helps support the cell."},
+        {"q": "Why do tiny bumps help some intestine cells take in nutrients?", "choices": ["They increase the volume of each nutrient", "They make the cell wall stronger", "They provide more membrane surface"], "answer": 2, "why": "More membrane surface is available to contact the material flowing past the cells."},
+        {"q": "Two materials spread equally quickly without a barrier. With it, only one slows greatly. What does that suggest?", "choices": ["The barrier lets some materials through more easily", "The barrier affects both materials equally", "The barrier's ability to bend explains the difference"], "answer": 0, "why": "The comparison shows that the barrier affects the two materials differently."}
+      ],
+      "howWeKnow": [
+        "Close microscope images show the tiny bumps on the surface of intestine cells.",
+        "Transport studies show that water crosses faster when certain channel proteins are present."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax Biology 2e: Components and Structure", "url": "https://openstax.org/books/biology-2e/pages/5-1-components-and-structure"},
+        {"title": "OpenStax Biology 2e: Passive Transport", "url": "https://openstax.org/books/biology-2e/pages/5-2-passive-transport"},
+        {"title": "OpenStax Biology 2e: Eukaryotic Cells", "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"},
+        {"title": "Wikipedia: Onion epidermal cell", "url": "https://en.wikipedia.org/wiki/Onion_epidermal_cell"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A plasma membrane is the thin boundary that encloses a cell.",
+          "Many plasma membranes are only 5 to 10 nanometers thick.",
+          "A nanometer is one billionth of a meter.",
+          "A phospholipid is a membrane building block with a head that mixes well with water and tails that do not.",
+          "A bilayer is a pair of layers arranged so the phospholipid tails point toward each other.",
+          "The heads face the watery surroundings on either side."
+        ],
+        "s2": [
+          "Selective permeability means a barrier lets some substances through more readily than others.",
+          "Small oxygen molecules can cross directly through the bilayer.",
+          "The oily center of the bilayer makes direct crossing difficult for charged particles.",
+          "Some proteins form channels that give particular charged particles a path through the membrane.",
+          "An aquaporin is a protein channel that lets water cross quickly.",
+          "Blocking aquaporins can slow water movement without stopping every water molecule from crossing."
+        ],
+        "s3": [
+          "An onion cell has a plasma membrane immediately inside its wall when the cell is full of water.",
+          "The wall gives support, while the membrane controls exchange.",
+          "A cheek cell has no cell wall outside its membrane.",
+          "Microvilli are tiny fingerlike projections on the surface of some cells.",
+          "On the side facing the intestine's contents, microvilli give cells extra membrane area for taking up nutrients."
+        ],
+        "s4": [
+          "Draw a cross section with one row of circles above another.",
+          "Add two tails to each circle and point the two rows of tails toward one another.",
+          "Put a channel through both rows to show an alternate route across the membrane.",
+          "Use arrows to compare which route oxygen and charged particles are likely to take.",
+          "Keep the drawing labeled as a model because a light microscope cannot resolve the individual membrane layers."
+        ],
+        "s5": [
+          "A membrane is not fixed like the tiles on a wall.",
+          "Many phospholipids can move sideways within their layer.",
+          "Lipids are fatty or fatlike molecules that form much of the membrane.",
+          "The two layers can contain different mixes of lipids.",
+          "Cholesterol is one of the lipids found in animal cell membranes.",
+          "Researchers use model membranes to test how the mix of lipids in one layer affects the other.",
+          "Results from those models do not automatically tell us how cholesterol is arranged in a living cell."
+        ]
+      },
+      "words": {
+        "plasma membrane": "The cell's outer boundary",
+        "nanometer": "A billionth of a meter",
+        "phospholipid": "A molecule with a water-friendly head and tails that avoid water",
+        "bilayer": "Two layers of membrane molecules with their tails facing in",
+        "selective permeability": "A boundary's ability to let some substances cross more readily than others",
+        "aquaporin": "A membrane protein that provides a quick path for water",
+        "microvilli": "Tiny cell surface projections that add membrane area"
+      },
+      "quiz": [
+        {"q": "What would likely happen to water movement if many aquaporins stopped working?", "choices": ["Water would always reverse direction", "Oxygen would stop crossing too", "Water would usually cross less quickly"], "answer": 2, "why": "Aquaporins provide fast routes for water, but the rest of the membrane is not completely impermeable to it."},
+        {"q": "A membrane loses its working channels but keeps an intact bilayer. Which material would have the most difficulty crossing?", "choices": ["A charged particle", "An oxygen molecule", "A small molecule that mixes easily with oil"], "answer": 0, "why": "Charged particles have difficulty entering the oily interior of the bilayer."},
+        {"q": "Two intestine cells have the same width, but one has many more microvilli. What advantage could that cell have?", "choices": ["It needs less membrane material to enclose itself", "It has more area for absorbing nutrients", "Its membrane becomes equally permeable to all nutrients"], "answer": 1, "why": "Projecting surfaces increase the amount of membrane exposed to the intestine's contents."},
+        {"q": "Why is a sharp outline in a light microscope image not enough to demonstrate a bilayer?", "choices": ["The two layers are too close together for that microscope to separate", "The two layers can be told apart only where the membrane bends", "The layers can be resolved just by enlarging the image"], "answer": 0, "why": "A membrane only several nanometers thick is below the resolving power of an ordinary light microscope."},
+        {"q": "A model shows that changing one layer changes the other. What evidence would best test whether that happens in living cells?", "choices": ["A more detailed drawing of the same model", "Measurements of cholesterol in the model alone", "Measurements of both layers after a change in living cells"], "answer": 2, "why": "Measuring both sides in living cells tests whether the model's result applies there."}
+      ],
+      "howWeKnow": [
+        "Early electron microscopy supported a two-layer membrane, and later models accounted for the motion and variety of its components.",
+        "Membrane transport studies distinguish water movement through aquaporins from slower passage through the bilayer.",
+        "Studies of membranes with different lipid mixtures on each side test how one layer can influence the other."
+      ],
+      "openQuestion": "How do the different lipid mixtures on the two sides of a living animal cell membrane control where cholesterol gathers?",
+      "sources": [
+        {"title": "OpenStax Biology 2e: Components and Structure", "url": "https://openstax.org/books/biology-2e/pages/5-1-components-and-structure"},
+        {"title": "OpenStax Biology 2e: Passive Transport", "url": "https://openstax.org/books/biology-2e/pages/5-2-passive-transport"},
+        {"title": "OpenStax Biology 2e: Studying Cells", "url": "https://openstax.org/books/biology-2e/pages/4-1-studying-cells"},
+        {"title": "OpenStax Biology 2e: Eukaryotic Cells", "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"},
+        {"title": "Wikipedia: Onion epidermal cell", "url": "https://en.wikipedia.org/wiki/Onion_epidermal_cell"},
+        {"title": "Biophysical Reviews: Domains or no domains? That is the question: insights from asymmetric bilayer models into plasma membrane lipid organization", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13751941/"}
+      ]
+    }
+  },
+  "cell-nuclei": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A nucleus often looks like a dark patch inside a stained cheek cell.",
+          "The nucleus is a separate space inside the cell.",
+          "It holds most of the cell's DNA, which carries instructions the cell uses.",
+          "A boundary keeps the nucleus separate from the rest of the cell."
+        ],
+        "s2": [
+          "The nuclear envelope is the pair of membranes around the nucleus.",
+          "Tiny openings called pores pass through both membranes.",
+          "The pores let certain materials travel in or out.",
+          "The cell can make a message from part of its DNA.",
+          "That message can leave through a pore while the DNA stays inside."
+        ],
+        "s3": [
+          "Many cells in animals and plants have nuclei.",
+          "A cheek cell has its nucleus inside the cell membrane.",
+          "An onion peel cell has one inside its cell wall and membrane.",
+          "A large space holding watery liquid can push the onion cell's nucleus toward the edge."
+        ],
+        "s4": [
+          "Look at a picture of a prepared cheek cell under a microscope.",
+          "Find the big cell outline before looking for a darker patch inside it.",
+          "Compare the picture with a diagram that labels the nucleus.",
+          "The pores are too small for an ordinary classroom microscope to show."
+        ],
+        "s5": [
+          "Bacteria carry DNA without keeping it inside a nucleus.",
+          "Their DNA still holds instructions they use to live and grow.",
+          "Some parts of plant and animal cells carry a little DNA outside the nucleus too.",
+          "Finding DNA does not always mean you have found a nucleus."
+        ]
+      },
+      "words": {
+        "nucleus": "A compartment that holds most of the DNA in many cells",
+        "DNA": "The material that carries a cell's inherited instructions",
+        "nuclear envelope": "The two membranes that enclose the nucleus",
+        "pores": "Tiny passages through the covering around a nucleus",
+        "bacteria": "Tiny living things whose cells have DNA but no nucleus"
+      },
+      "quiz": [
+        {"q": "How can the rest of a cheek cell use instructions from its DNA without moving the DNA?", "choices": ["The whole nucleus must travel to wherever instructions are needed", "A message from the DNA passes out through a pore", "The covering must open completely to share the instructions"], "answer": 1, "why": "A message can cross the nuclear envelope while the original DNA stays inside."},
+        {"q": "An onion cell's dark patch sits near one edge. Why might that happen?", "choices": ["Its stiff wall pulls the nucleus toward one side", "Its nucleus always moves toward incoming light", "A large watery space takes up much of the middle"], "answer": 2, "why": "The space can leave the nucleus in the thinner layer of cell contents near the edge."},
+        {"q": "Why can you mark pores on a drawing but not see them in a classroom microscope picture?", "choices": ["A drawing can show features too small for that microscope", "A darker stain always makes every pore visible", "Enlarging a picture alone reveals every tiny feature"], "answer": 0, "why": "A diagram can include details that the classroom microscope cannot separate clearly."},
+        {"q": "A bacterium has no nucleus. What can you still expect it to have?", "choices": ["A nuclear envelope", "DNA", "A pore for sending messages out of a nucleus"], "answer": 1, "why": "Bacteria keep their DNA inside the cell without enclosing it in a nucleus."}
+      ],
+      "howWeKnow": [
+        "Microscope pictures and drawings show the difference between a whole cell and its nucleus.",
+        "Researchers study how messages reach the rest of the cell through tiny pores."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax Biology 2e: Studying Cells", "url": "https://openstax.org/books/biology-2e/pages/4-1-studying-cells"},
+        {"title": "OpenStax Biology 2e: Prokaryotic Cells", "url": "https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells"},
+        {"title": "OpenStax Biology 2e: Eukaryotic Cells", "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"},
+        {"title": "Wikipedia: Onion epidermal cell", "url": "https://en.wikipedia.org/wiki/Onion_epidermal_cell"},
+        {"title": "Journal of Cell Science: Cargo transport through the nuclear pore complex at a glance", "url": "https://doi.org/10.1242/jcs.247874"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A nucleus is a compartment that holds most of the DNA in many cells.",
+          "DNA carries inherited information that cells use.",
+          "The nuclear envelope is the pair of membranes that surround the nucleus.",
+          "Inside the nucleus, chromatin is the material made of DNA and the proteins that help organize it.",
+          "Chromosomes are organized packages of this material.",
+          "In many cells between divisions, the threads of chromatin are too loosely packed to distinguish individual chromosomes with ordinary light microscopy.",
+          "A stain can make the whole nucleus easier to pick out without making its smallest structures visible."
+        ],
+        "s2": [
+          "A nuclear pore complex is a group of proteins that forms a selective passage through both nuclear membranes.",
+          "Some small molecules can cross without help.",
+          "Many large molecules need helper proteins that recognize molecular tags.",
+          "Messenger RNA is a working copy of information from DNA that can guide protein making.",
+          "Messenger RNA travels through nuclear pores with the help of proteins.",
+          "Ribosomes are cell structures that read messenger RNA to build proteins outside the nucleus."
+        ],
+        "s3": [
+          "A typical human cheek cell keeps 46 chromosomes in its nucleus.",
+          "Mitochondria are cell compartments that help release usable energy from food.",
+          "These compartments contain a small separate supply of DNA.",
+          "In an onion peel cell, a large fluid-filled compartment can press the nucleus toward the edge.",
+          "A bacterium lacks a nuclear envelope.",
+          "A nucleoid is the region where a bacterium's main DNA is gathered without a surrounding membrane."
+        ],
+        "s4": [
+          "Compare a stained cell image with a diagram of the nuclear envelope.",
+          "Use the image to note where the nucleus sits within the cell.",
+          "Use the diagram to trace how a molecule would cross both membranes through one pore complex.",
+          "Some of the larger structures carried through these pores measure more than 15 nanometers across.",
+          "A nanometer is one billionth of a meter.",
+          "That distance is far smaller than the detail an ordinary light microscope can resolve.",
+          "Do not count the dark spots in a classroom microscope image as individual pores."
+        ],
+        "s5": [
+          "A large molecule's size does not tell the whole story of whether it can cross a nuclear pore.",
+          "Its flexibility, or ease of changing shape, may also affect transport.",
+          "Some tests find that proteins that deform more easily enter nuclei faster than stiffer proteins.",
+          "Researchers can compare similarly sized structures to test the effect of flexibility.",
+          "A fair comparison also accounts for whether the structures carry the same transport tags."
+        ]
+      },
+      "words": {
+        "nucleus": "A compartment holding most of the DNA in many cells",
+        "nuclear envelope": "The pair of membranes around a nucleus",
+        "chromatin": "DNA together with the proteins that package it",
+        "nuclear pore complex": "A group of proteins that forms a selective passage through the nuclear envelope",
+        "messenger RNA": "A copy of genetic information used to guide the building of a protein",
+        "ribosomes": "Cell structures that build proteins from messenger RNA instructions",
+        "nucleoid": "The region holding a bacterium's main DNA without an enclosing membrane"
+      },
+      "quiz": [
+        {"q": "If a cell could no longer send a particular messenger RNA out of its nucleus, what would you expect?", "choices": ["The same protein would be made faster directly from the DNA", "The cell would gain extra copies of its chromosomes", "Ribosomes would get less of the message for that protein"], "answer": 2, "why": "The ribosomes outside the nucleus need the message to make that protein."},
+        {"q": "Two large proteins have the same size, but only one carries a tag for entering the nucleus. Which is more likely to enter with help?", "choices": ["The tagged protein", "The untagged protein", "Both are equally likely because their sizes match"], "answer": 0, "why": "Transport helpers can recognize tags, so a match in size does not guarantee a match in entry."},
+        {"q": "A cell contains DNA, but its main DNA region has no surrounding membrane. Which comparison fits best?", "choices": ["A stained cheek cell's nucleus", "A bacterium's nucleoid", "An onion cell's nuclear envelope"], "answer": 1, "why": "A nucleoid gathers bacterial DNA in a region without sealing it inside a membrane."},
+        {"q": "Which result would best support the claim that flexibility affects passage through a pore?", "choices": ["Both structures are easier to see when stained", "Two equally flexible structures cross at the same rate", "The more flexible of two otherwise similar structures crosses more often"], "answer": 2, "why": "Holding size and transport tags steady makes flexibility a better explanation for the difference."},
+        {"q": "Which method would best test whether a pore spans both nuclear membranes?", "choices": ["Imaging thin sections with an electron microscope", "Making a classroom light micrograph larger on a screen", "Counting dark patches in more classroom light micrographs"], "answer": 0, "why": "Electron microscopy can distinguish details too close together for an ordinary light microscope to separate."}
+      ],
+      "howWeKnow": [
+        "Electron microscopy reveals the envelope's membranes and pore structures too small for ordinary light microscopes.",
+        "Studies measure protein stiffness and track how quickly labeled proteins enter nuclei.",
+        "Reviews distinguish measured transport changes from still-uncertain explanations of how forces affect passage."
+      ],
+      "openQuestion": "For the largest molecules that enter a nucleus, how much does their ability to bend affect passage when size and transport tags match?",
+      "sources": [
+        {"title": "OpenStax Biology 2e: Studying Cells", "url": "https://openstax.org/books/biology-2e/pages/4-1-studying-cells"},
+        {"title": "OpenStax Biology 2e: Prokaryotic Cells", "url": "https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells"},
+        {"title": "OpenStax Biology 2e: Eukaryotic Cells", "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"},
+        {"title": "Wikipedia: Onion epidermal cell", "url": "https://en.wikipedia.org/wiki/Onion_epidermal_cell"},
+        {"title": "Journal of Cell Science: Cargo transport through the nuclear pore complex at a glance", "url": "https://doi.org/10.1242/jcs.247874"},
+        {"title": "APL Bioengineering: Understanding the role of mechanics in nucleocytoplasmic transport", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9246425/"}
+      ]
+    }
+  },
+  "chloroplasts": {
+    "2": {
+      "sections": {
+        "s1": [
+          "In a close view of a green leaf cell, you might see several green bodies.",
+          "These bodies are chloroplasts, parts of the cell that help it use light.",
+          "A green material called chlorophyll catches some of the light that reaches them.",
+          "Chlorophyll absorbs green light less strongly than red or blue light.",
+          "Some green light bounces back to your eyes."
+        ],
+        "s2": [
+          "Photosynthesis is how plants use light energy to make sugars.",
+          "A chloroplast uses light energy to help split water.",
+          "That splitting releases oxygen from the water.",
+          "Carbon dioxide is a gas that supplies carbon for building sugars.",
+          "The chloroplast also uses captured energy to turn carbon dioxide into sugar building blocks.",
+          "The plant can use those building blocks to make sugars for growth or storage."
+        ],
+        "s3": [
+          "Many cells inside a green leaf have chloroplasts.",
+          "The broad leaf helps those cells catch light.",
+          "The clear peel inside an onion bulb has no chloroplasts.",
+          "The bulb stores food made elsewhere in the onion plant."
+        ],
+        "s4": [
+          "Compare prepared microscope pictures of a green leaf and a clear onion peel.",
+          "Look inside each cell outline instead of only at its edges.",
+          "Mark the small green bodies you can see in the leaf picture.",
+          "Compare several cells because a single picture may not show every detail clearly."
+        ],
+        "s5": [
+          "Chloroplasts can change position inside some leaf cells.",
+          "In dim light, they can spread across surfaces that catch more light.",
+          "In very bright light, they can move toward side walls.",
+          "That change can reduce the light they absorb and help protect them from damage."
+        ]
+      },
+      "words": {
+        "chloroplasts": "Cell parts that use light energy to help make sugars",
+        "chlorophyll": "A green material that absorbs light for photosynthesis",
+        "photosynthesis": "Using light energy to build sugars from carbon dioxide and water",
+        "carbon dioxide": "A gas that supplies the carbon plants use to build sugars"
+      },
+      "quiz": [
+        {"q": "Why does chlorophyll look green under ordinary daylight?", "choices": ["It sends green light back more readily than red or blue light", "It turns all the light it absorbs into green light", "It absorbs green light more strongly than all other colors"], "answer": 0, "why": "Some green light is left to reach your eyes because chlorophyll absorbs it less strongly."},
+        {"q": "Why would you expect to see green bodies in a leaf cell but not in clear onion bulb peel?", "choices": ["Bulb peel contains chloroplasts, but its wall hides their color", "Leaf cells use chloroplasts to capture light, while the clear bulb peel lacks them", "All onion cells lack chloroplasts, including green leaf cells"], "answer": 1, "why": "The green bodies are chloroplasts, and the clear peel inside the bulb does not contain them."},
+        {"q": "Which step releases oxygen during photosynthesis?", "choices": ["Moving chloroplasts to a side wall", "Storing sugar in the bulb", "Using light energy to split water"], "answer": 2, "why": "The released oxygen comes from water during the light-powered reactions."},
+        {"q": "What change could help protect chloroplasts in very bright light?", "choices": ["Moving so they catch less of the strong light", "Spreading out to catch more light", "Staying in the best position to catch dim light"], "answer": 0, "why": "Moving to the sides can reduce the amount of incoming light the chloroplasts absorb."}
+      ],
+      "howWeKnow": [
+        "Scientists compare which colors chlorophyll absorbs strongly and which colors it absorbs less strongly.",
+        "Studies of leaves under different brightness levels show that chloroplasts can change positions."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax Biology 2e: Eukaryotic Cells", "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"},
+        {"title": "OpenStax Biology 2e: The Light-Dependent Reactions of Photosynthesis", "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis"},
+        {"title": "OpenStax Biology 2e: Using Light Energy to Make Organic Molecules", "url": "https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules"},
+        {"title": "Wikipedia: Onion epidermal cell", "url": "https://en.wikipedia.org/wiki/Onion_epidermal_cell"},
+        {"title": "Plants: FKF1 Interacts with CHUP1 and Regulates Chloroplast Movement in Arabidopsis", "url": "https://doi.org/10.3390/plants12030542"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A chloroplast is a compartment in a plant or algal cell that captures light energy to help make sugars.",
+          "Photosynthesis is the process that uses light energy to build sugars from carbon dioxide and water.",
+          "A thylakoid is a flattened membrane sac where a chloroplast captures energy from light.",
+          "Chlorophyll is a green light-absorbing material found in the thylakoid membrane.",
+          "Wavelength is the distance between neighboring peaks of a light wave.",
+          "Different forms of chlorophyll absorb some wavelengths more strongly than others.",
+          "Visible light spans roughly 400 to 700 nanometers.",
+          "A nanometer is one billionth of a meter."
+        ],
+        "s2": [
+          "Light absorbed by chlorophyll gives energy to electrons in the thylakoid membrane.",
+          "Splitting water replaces lost electrons and releases oxygen.",
+          "The light-powered reactions provide short-lived carriers of energy and electrons for the next steps.",
+          "The stroma is the fluid around the thylakoids inside a chloroplast.",
+          "The Calvin cycle is a series of reactions there that builds three-carbon sugar molecules using carbon dioxide.",
+          "The cycle uses the carriers supplied by the light-powered reactions.",
+          "These small molecules supply building blocks for larger sugars."
+        ],
+        "s3": [
+          "A single leaf cell can contain dozens of chloroplasts.",
+          "Some single-celled algae do photosynthesis with only one chloroplast.",
+          "The number in one species is not a reliable guide to the number in another.",
+          "The clear epidermis, a thin covering inside the onion bulb, lacks chloroplasts.",
+          "That bulb stores materials the plant can use later rather than serving as its main light-catching organ."
+        ],
+        "s4": [
+          "Compare prepared images of green leaf cells and clear onion peel cells at a known scale.",
+          "Look for green bodies inside the cells instead of treating every visible outline as a chloroplast.",
+          "A single image can miss bodies that lie above or below the plane in focus.",
+          "Compare counts across several well-focused cells of the same type before making a claim about typical numbers.",
+          "A light microscope can show individual chloroplasts without showing all the thylakoid membranes inside them."
+        ],
+        "s5": [
+          "A phototropin is a protein that senses blue light and can help control where chloroplasts move.",
+          "In Arabidopsis, a small plant often studied in labs, chloroplasts gather where they catch more weak light.",
+          "Under very bright light, they can shift toward side walls and intercept less of it.",
+          "Researchers measure how much light passes through the leaf as one clue that chloroplasts have moved.",
+          "They also check thin views across the leaf to see where the chloroplasts are.",
+          "Experiments suggest that the blue-light sensor FKF1 works with other proteins to affect the bright-light response.",
+          "The exact steps connecting FKF1 to changes in chloroplast movement are still being investigated."
+        ]
+      },
+      "words": {
+        "chloroplast": "A cell compartment that captures light energy and helps make sugars",
+        "photosynthesis": "The use of light energy to build sugars from carbon dioxide and water",
+        "thylakoid": "A flattened membrane sac where the light-powered reactions take place",
+        "chlorophyll": "A green substance that absorbs certain wavelengths of light",
+        "stroma": "The fluid inside a chloroplast surrounding its thylakoids",
+        "Calvin cycle": "A series of reactions that uses carbon dioxide to make small sugar molecules",
+        "phototropin": "A protein that senses blue light and helps control plant responses"
+      },
+      "quiz": [
+        {"q": "If a chloroplast cannot split water but the same amount of light still reaches it, what output would fall directly?", "choices": ["Carbon dioxide released by the Calvin cycle", "Oxygen released by the light-powered reactions", "Green light already reflected by its pigments"], "answer": 1, "why": "The oxygen released in the light-powered reactions comes from splitting water."},
+        {"q": "What would likely happen to sugar building if light-powered reactions could no longer supply their carriers?", "choices": ["Sugar building would slow because the Calvin cycle needs the carriers", "Sugar building would speed up because more carbon dioxide would enter", "Sugar building would stay unchanged because the cycle is in the stroma"], "answer": 0, "why": "Being in a different part of the chloroplast does not free the Calvin cycle from its need for those carriers."},
+        {"q": "Which observation would best support the idea that chloroplasts moved rather than simply absorbed less light?", "choices": ["The leaf lets more light pass through after bright light", "The leaf looks a little paler under a different lamp", "Images show chloroplasts shifting from broad faces toward side walls"], "answer": 2, "why": "Seeing their positions change is more direct evidence of movement than measuring how much light got through."},
+        {"q": "Why might two counts of chloroplasts in the same leaf cell differ if the microscope focus changes?", "choices": ["Each focus setting makes green bodies absorb different colors", "One view can miss chloroplasts above or below the sharp layer", "Every sharply focused view shows the cell's entire depth"], "answer": 1, "why": "A microscope can show a slice of the depth clearly while other parts of the same cell remain blurred."},
+        {"q": "Which response would help an Arabidopsis leaf cell make better use of weak light?", "choices": ["Moving chloroplasts where they intercept more incoming light", "Moving chloroplasts to side walls as in very bright light", "Packing chloroplasts behind one another so fewer face the light"], "answer": 0, "why": "A wider spread across surfaces facing the light helps more chloroplasts catch it."}
+      ],
+      "howWeKnow": [
+        "Measurements of light absorption show that chlorophyll absorbs blue and red light more strongly than green light.",
+        "An Arabidopsis study paired measurements of light passing through leaves with cross sections that showed chloroplast positions."
+      ],
+      "openQuestion": "How does the blue-light sensor FKF1 change the activity of proteins that move chloroplasts in bright light?",
+      "sources": [
+        {"title": "OpenStax Biology 2e: Studying Cells", "url": "https://openstax.org/books/biology-2e/pages/4-1-studying-cells"},
+        {"title": "OpenStax Biology 2e: The Light-Dependent Reactions of Photosynthesis", "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis"},
+        {"title": "OpenStax Biology 2e: Using Light Energy to Make Organic Molecules", "url": "https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules"},
+        {"title": "Wikipedia: Chloroplast", "url": "https://en.wikipedia.org/wiki/Chloroplast"},
+        {"title": "Wikipedia: Onion epidermal cell", "url": "https://en.wikipedia.org/wiki/Onion_epidermal_cell"},
+        {"title": "Plants: FKF1 Interacts with CHUP1 and Regulates Chloroplast Movement in Arabidopsis", "url": "https://doi.org/10.3390/plants12030542"},
+        {"title": "Molecular Horticulture: The action of enhancing weak light capture via phototropic growth and chloroplast movement in plants", "url": "https://doi.org/10.1007/s44154-022-00066-x"}
+      ]
+    }
+  }
+}

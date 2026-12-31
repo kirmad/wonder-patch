@@ -1,0 +1,119 @@
+{
+  "digest": "6d6db86b98d9f161b1f94837ccdc6a0c940fb68dabb6405b84bc960ac5d753cd",
+  "entries": {
+    "climate-zones": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Köppen climate classification (Wikipedia, full article API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=K%C3%B6ppen_climate_classification&format=json"
+        },
+        {
+          "title": "High-resolution (1 km) Köppen-Geiger maps for 1901-2099 based on constrained CMIP6 projections (Europe PMC abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMC10593765&resultType=core&format=json"
+        },
+        {
+          "title": "Climate and Earth's Energy Budget (NASA Earth Observatory)",
+          "url": "https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/"
+        },
+        {
+          "title": "Climate Change: Global Temperature (NOAA Climate.gov)",
+          "url": "https://www.climate.gov/news-features/understanding-climate/climate-change-global-temperature"
+        }
+      ],
+      "fixes": [
+        "Clarified that climate classification uses patterns over many years. Added the tropical monthly temperature minimum of 18 degrees Celsius and the Af monthly precipitation minimum of 60 millimeters, verified in the full Wikipedia article.",
+        "Replaced the brief Wikipedia summary and unreadable map-site citation with independently read article, study-abstract, and NASA energy-budget references. The study abstract confirms the approximately 5% historical main-group shift, its two comparison periods, and exclusion of Antarctica.",
+        "Replaced a forest-dependent rainfall distractor with plausible errors about daily weather and wettest-month rainfall; retained the correct answer about seasonal rainfall."
+      ],
+      "uncertain": [
+        "The study's historical area shift is an estimate, and future shifts depend on emissions scenarios. Retained approximate and conditional wording rather than presenting projections as certain local forecasts."
+      ],
+      "level1Differences": []
+    },
+    "greenhouse-effect": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "The Causes of Climate Change (NASA)",
+          "url": "https://science.nasa.gov/climate-change/causes/"
+        },
+        {
+          "title": "Climate and Earth's Energy Budget (NASA Earth Observatory)",
+          "url": "https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/"
+        },
+        {
+          "title": "Clouds and Radiation (NASA Earth Observatory)",
+          "url": "https://earthobservatory.nasa.gov/features/Clouds"
+        }
+      ],
+      "fixes": [
+        "Reworded the low-cloud and high-cloud comparison independently while preserving NASA's distinction between reflected sunlight and reduced infrared loss.",
+        "Made the second Level 3 evidence sentence describe the satellite maps actually read in NASA's energy-budget article, rather than attributing a separate cloud-map analysis.",
+        "Changed the Level 2 energy-loss question to compare faster, unchanged, and slower loss rates, replacing the implausible claim that the ground stops emitting infrared."
+      ],
+      "uncertain": [
+        "NASA explains that cloud effects depend on cloud properties and that energy-flow estimates have uncertainty. Retained qualified cloud statements and left the future low-ocean-cloud response as an open question."
+      ],
+      "level1Differences": []
+    },
+    "climate-change": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Climate Change: Global Temperature (NOAA Climate.gov)",
+          "url": "https://www.climate.gov/news-features/understanding-climate/climate-change-global-temperature"
+        },
+        {
+          "title": "Assessing the Global Climate in 2024 (NOAA NCEI)",
+          "url": "https://www.ncei.noaa.gov/news/global-climate-202413"
+        },
+        {
+          "title": "Climate Change: Atmospheric Carbon Dioxide (NOAA Climate.gov)",
+          "url": "https://www.climate.gov/news-features/understanding-climate/climate-change-atmospheric-carbon-dioxide"
+        },
+        {
+          "title": "The Causes of Climate Change (NASA)",
+          "url": "https://science.nasa.gov/climate-change/causes/"
+        },
+        {
+          "title": "Evidence of Climate Change (NASA)",
+          "url": "https://science.nasa.gov/climate-change/evidence/"
+        }
+      ],
+      "fixes": [
+        "Added NOAA NCEI's independently read annual briefing to Level 3 sources. It directly confirms 2024 warming of 1.46 degrees Celsius above 1850-1900, resolving conflicting numbers in the Climate.gov page's highlights.",
+        "Verified the approximately 423 carbon dioxide molecules per million as a rounded 2024 global annual concentration, not the higher Mauna Loa concentration. Retained the existing dated value and roughly 280-per-million preindustrial comparison.",
+        "Independently checked anomaly-baseline reasoning, fossil-fuel causation, the solar-only model comparison, ocean warming, ice-bubble evidence, and all answer keys; no changes to those explanations were needed."
+      ],
+      "uncertain": [
+        "The Climate.gov carbon dioxide page gives 422.7 ppm in its highlights and 422.8 ppm in its body; both support the deliberately rounded value of about 423 used here.",
+        "Future warming remains conditional on future emissions and climate response. The 2100 question is unresolved, not a prediction with a known answer."
+      ],
+      "level1Differences": []
+    },
+    "soil": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Chapter 2: Soil and Water (FAO)",
+          "url": "https://www.fao.org/4/r4082e/r4082e03.htm"
+        },
+        {
+          "title": "Soil organic matter in cropping systems (University of Minnesota Extension)",
+          "url": "https://extension.umn.edu/soil-management-and-health/soil-organic-matter-cropping-systems"
+        }
+      ],
+      "fixes": [
+        "Described FAO's equal-water comparison as an illustration rather than implying an independently documented experimental dataset. Retained its supported result that water enters dry sand faster than dry clay in that example.",
+        "Replaced the source's 15-millimeter-per-hour example with an original average-rate calculation: 10 millimeters over two hours equals five millimeters per hour.",
+        "Specified stable carbon, rather than a whole organic-material sample, in the age evidence. University of Minnesota Extension reports 1,510-year-old stable carbon in the top eight inches of a Lamberton soil; the text rounds this to about 1,500 years.",
+        "Improved Level 2 distractors about oxygen, drainage, leaf breakdown, and worm tunnels. Revised the Level 3 clay-protection question to compare similar microbial remains rather than unlike spoons of material; Extension describes protection of microbial remains bound to clay."
+      ],
+      "uncertain": [
+        "The old-carbon example concerns one Minnesota soil and does not establish a universal lifetime for soil organic matter. Retained conditional language about clay protection and an unresolved question about persistence under warming."
+      ],
+      "level1Differences": []
+    }
+  }
+}

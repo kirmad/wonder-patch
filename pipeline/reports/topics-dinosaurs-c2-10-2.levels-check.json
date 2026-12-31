@@ -1,0 +1,111 @@
+{
+  "digest": "9459b8eaaed5b20bbf45acbcf786c4911e7ed4408062c5d8c382f8dde55df724",
+  "entries": {
+    "beishanlong": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Makovicky and colleagues: A giant ornithomimosaur from the Early Cretaceous of China",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2842665/?report=xml"
+        },
+        {
+          "title": "Beishanlong: Wikipedia article text through MediaWiki",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Beishanlong&format=json"
+        },
+        {
+          "title": "Garudimimus: Wikipedia article text through MediaWiki",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Garudimimus&format=json"
+        }
+      ],
+      "fixes": [
+        "Clarified that an estimate is evidence-based rather than necessarily a close guess; the original paper derives 626 kilograms from a femoral-length model.",
+        "Replaced a tooth-presence question with reasoning about the limits of dietary inference, and made the foot-comparison question depend on preserved anatomy.",
+        "Improved the ankle-growth question's distractors and explanation; the paper uses unfused ankle bones alongside histology as evidence of unfinished growth.",
+        "Updated the primary-paper citation to the independently read institutional version."
+      ],
+      "uncertain": [
+        "The 626-kilogram value is a model estimate for one still-growing individual, not a measured mass or an adult maximum.",
+        "The paper interprets thirteen to fourteen growth marks as approximately annual; it does not establish how much additional growth was typical.",
+        "No skull is known, so diet and tooth presence remain uncertain; retained classification at the supported ornithomimosaur level."
+      ],
+      "level1Differences": []
+    },
+    "deinocheirus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Lee and colleagues: Resolving the long-standing enigmas of a giant ornithomimosaur Deinocheirus mirificus, research abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:25337880&resultType=core&format=json"
+        },
+        {
+          "title": "Deinocheirus: Wikipedia article text through MediaWiki",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Deinocheirus&format=json"
+        }
+      ],
+      "fixes": [
+        "Added the fish backbones and scales found among stomach stones to Level 3 before drawing its omnivory inference; these remains are described in the independently read article.",
+        "Replaced implausible stomach-stone distractors with alternatives about food handling.",
+        "Replaced the unread REST representation citations with citations to the corresponding Wikipedia article read through MediaWiki."
+      ],
+      "uncertain": [
+        "Fish remains establish ingestion by one individual, not how frequently fish were eaten or whether they were actively caught.",
+        "Stomach stones may have processed food, and the bill suggests soft vegetation; these interpretations do not establish dietary proportions.",
+        "About eleven meters and seventy million years are approximate reconstruction and age values, respectively."
+      ],
+      "level1Differences": []
+    },
+    "garudimimus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Garudimimus: Wikipedia article text through MediaWiki, including the 2005 redescription and fossil setting",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Garudimimus&format=json"
+        }
+      ],
+      "fixes": [
+        "Reworded the growth comparison to describe joined parts within backbones, avoiding the implication that whole backbones normally fuse together.",
+        "Improved the supposed-horn distractors; the article identifies the projection as a displaced prefrontal bone.",
+        "Reworked the isolated-toe question around testing distinctive anatomy rather than implausible absolute claims about fossils."
+      ],
+      "uncertain": [
+        "The roughly 3.5-meter individual was probably immature; the known skeleton does not establish maximum adult size.",
+        "Leg proportions support a relative difference in running adaptations, not a numerical top speed.",
+        "Usual foods and the assignment of additional remains remain uncertain; published analyses disagree on detailed family relationships, so classification stays at ornithomimosaur."
+      ],
+      "level1Differences": []
+    },
+    "harpymimus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Harpymimus: Natural History Museum, London",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/harpymimus.html"
+        },
+        {
+          "title": "Harpymimus: Wikipedia article text through MediaWiki",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Harpymimus&format=json"
+        },
+        {
+          "title": "Makovicky and colleagues: A giant ornithomimosaur from the Early Cretaceous of China, anatomical comparisons",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2842665/?report=xml"
+        },
+        {
+          "title": "Garudimimus: Wikipedia article text through MediaWiki, toothless-jaw comparison",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Garudimimus&format=json"
+        }
+      ],
+      "fixes": [
+        "Made the apparently toothless upper jaw explicit in Level 3, separating that inference from the probable beak.",
+        "Replaced a repetitive age sentence with the Khuren Dukh Formation attribution, adding geological context supported by the article.",
+        "Improved skull-damage, tooth-pattern and tooth-function distractors; revised the final Level 3 question to weigh direct evidence of deformation.",
+        "Updated citations to the article and institutional paper versions independently read."
+      ],
+      "uncertain": [
+        "The two-meter length is explicitly attributed to the Natural History Museum rather than presented as a complete skeleton measurement.",
+        "The crushed skull obscures some details; the upper beak remains an anatomical inference.",
+        "Blunt lower teeth suggest holding food, but neither their shape nor the probable beak establishes usual foods or proves omnivory."
+      ],
+      "level1Differences": []
+    }
+  }
+}

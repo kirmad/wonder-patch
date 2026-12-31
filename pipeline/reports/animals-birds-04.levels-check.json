@@ -1,0 +1,179 @@
+{
+  "digest": "7c2df63b2bfa0e281b8bfd533907b2090fe507ff0a1470befda00be4ab46a5c9",
+  "entries": {
+    "budgerigar": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian Museum: Budgerigar",
+          "url": "https://australian.museum/learn/animals/birds/budgerigar/"
+        },
+        {
+          "title": "Animal Diversity Web: Melopsittacus undulatus",
+          "url": "https://animaldiversity.org/accounts/Melopsittacus_undulatus/"
+        },
+        {
+          "title": "Europe PMC: Budgerigar fluorescence research abstracts",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3Abudgerigar+AND+TITLE_ABS%3Afluorescence&resultType=core&format=json&pageSize=5"
+        },
+        {
+          "title": "GBIF taxonomy: Melopsittacus undulatus",
+          "url": "https://api.gbif.org/v1/species/match?name=Melopsittacus+undulatus&kingdom=Animalia&strict=true"
+        }
+      ],
+      "fixes": [
+        "Qualified flock movement and removed the absolute contrast between nomadism and seasonal routes: the museum describes nomadism, while Animal Diversity Web also describes seasonal movement.",
+        "Added seed-cover removal from Animal Diversity Web and replaced the unsupported claim that both call types are brief.",
+        "Added a defined fluorescence term and evidence from the 2003 study abstract, distinguishing particular fluorescent feather patches from their undetectable contribution to yellow head color under daylight-like lighting.",
+        "Reworked weak quiz alternatives into comparisons of sampling conditions, nesting resources, call responses, and lighting controls; retained varied, verified answer positions."
+      ],
+      "uncertain": [
+        "The 2003 fluorescence result concerns measured patches and lighting conditions; it does not prove that every possible signaling function is absent outdoors."
+      ],
+      "level1Differences": [
+        "Qualify 'Their feathers glow under special ultraviolet light' to identify some feather patches rather than implying all feathers glow. The 2003 research abstract reports fluorescence in yellow crown and hidden white chest feathers, but not green chest or blue tail feathers; it found no measurable fluorescence contribution to yellow crown color under daylight-like lighting."
+      ]
+    },
+    "emu": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian Museum: Emu",
+          "url": "https://australian.museum/learn/animals/birds/emu/"
+        },
+        {
+          "title": "Smithsonian's National Zoo: Emu",
+          "url": "https://nationalzoo.si.edu/animals/emu"
+        },
+        {
+          "title": "Animal Diversity Web: Dromaius novaehollandiae",
+          "url": "https://animaldiversity.org/accounts/Dromaius_novaehollandiae/"
+        },
+        {
+          "title": "GBIF taxonomy: Dromaius novaehollandiae",
+          "url": "https://api.gbif.org/v1/species/match?name=Dromaius+novaehollandiae&kingdom=Animalia&strict=true"
+        }
+      ],
+      "fixes": [
+        "Added a plainly defined gizzard and the grinding role of swallowed stones, independently supported by Smithsonian's account and consistent with Level 1.",
+        "Described the museum's roughly 50 kilometers per hour figure as an upper speed rather than implying a documented sprint duration or normal travel pace.",
+        "Reworked quiz distractors and evidence questions about resource access, journey timing, stored energy, and sex identification from calls.",
+        "Cross-checked about eight weeks of incubation, five to seven months of paternal care, and sex differences in calls against the museum and Smithsonian accounts."
+      ],
+      "uncertain": [
+        "Family placement depends on the classification used: GBIF and Smithsonian list Dromaiidae, while the Australian Museum lists Casuariidae. The science fields retain the independently matched GBIF classification.",
+        "The Australian Museum reports a usual clutch of 5 to 15 eggs, while Smithsonian describes larger nests containing eggs from several females. The level text retains the museum's qualified usual range rather than treating it as a maximum."
+      ],
+      "level1Differences": []
+    },
+    "southern-cassowary": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian Museum: Southern Cassowary",
+          "url": "https://australian.museum/learn/animals/birds/southern-cassowary/"
+        },
+        {
+          "title": "Animal Diversity Web: Casuarius casuarius",
+          "url": "https://animaldiversity.org/accounts/Casuarius_casuarius/"
+        },
+        {
+          "title": "Europe PMC: Cassowary casque study abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A30760849%20AND%20SRC%3AMED&resultType=core&format=json"
+        },
+        {
+          "title": "GBIF taxonomy: Casuarius casuarius",
+          "url": "https://api.gbif.org/v1/species/match?name=Casuarius+casuarius&kingdom=Animalia&strict=true"
+        }
+      ],
+      "fixes": [
+        "Changed the heat-imaging description from an experiment to a study and identified 2019 as publication year, not an independently established observation date.",
+        "Added seed dispersal at both levels and defined it on first Level 3 use. Attributed the 70-of-78 plant-species germination result to the study summarized by Animal Diversity Web.",
+        "Added attributed habitat elevation, a 47-to-61-day incubation range, and approximate nine-month independence from Animal Diversity Web, increasing Level 3 depth without treating these as universal limits.",
+        "Replaced weak quiz choices with more useful comparisons of survey evidence, feeding schedules, learned locations, and what thermal images can establish."
+      ],
+      "uncertain": [
+        "The Australian Museum profile lists Struthioniformes, whereas the GBIF exact species match lists Casuariiformes. The science fields consistently retain GBIF's order.",
+        "The heat-study abstract supports a heat-exchange role but does not establish that this is the casque's only function or quantify its benefits in every wild setting.",
+        "The independently read accounts describe good jumping ability but do not establish the specific grown-up-height jump claimed in Level 1."
+      ],
+      "level1Differences": [
+        "The sentence 'Young birds leave him when they are about one' is missing an age unit. Replace it with a supported, qualified duration: Animal Diversity Web reports independence at about nine months, while the museum describes independence without a fixed age.",
+        "Document or soften the comparison 'jump about as high as a tall grown-up.' Animal Diversity Web supports good jumping ability but gives no measured jump height, and the museum profile does not substantiate that comparison."
+      ]
+    },
+    "greater-roadrunner": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "National Audubon Society: Greater Roadrunner",
+          "url": "https://www.audubon.org/field-guide/bird/greater-roadrunner"
+        },
+        {
+          "title": "GBIF taxonomy: Geococcyx californianus",
+          "url": "https://api.gbif.org/v1/species/match?name=Geococcyx+californianus&kingdom=Animalia&strict=true"
+        }
+      ],
+      "fixes": [
+        "Attributed the 52-to-54-centimeter bill-to-tail range to Audubon's guide rather than presenting that guide's range as the full limits for the species.",
+        "Clarified that the field guide lists measurements and summarizes observed hunts, without claiming independent access to its underlying measurement records.",
+        "Reworked quiz alternatives about bill-to-tail measurements, shrub removal, and continued parental feeding after nest departure.",
+        "Independently confirmed roughly 20 days of incubation, nest departure around 18 to 21 days, and feeding for weeks afterward; checked the scientific name and classification against GBIF."
+      ],
+      "uncertain": [
+        "Audubon's listed length range is narrower than Level 1's 52 to 62 centimeters. This alone does not establish that Level 1's broader range is wrong, so the level text explicitly attributes its measurement range."
+      ],
+      "level1Differences": []
+    },
+    "american-robin": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "National Audubon Society: American Robin",
+          "url": "https://www.audubon.org/field-guide/bird/american-robin"
+        },
+        {
+          "title": "U.S. Naval Observatory: Rise, Set, and Twilight Definitions",
+          "url": "https://aa.usno.navy.mil/faq/RST_defs"
+        },
+        {
+          "title": "GBIF taxonomy: Turdus migratorius",
+          "url": "https://api.gbif.org/v1/species/match?name=Turdus+migratorius&kingdom=Animalia&strict=true"
+        }
+      ],
+      "fixes": [
+        "Improved the juvenile-identification quiz alternatives and replaced implausible winter-survey alternatives with an evidence-gathering comparison of lawns and fruiting trees.",
+        "Independently checked juvenile spotting, winter fruit use, northern wintering, nest construction, female incubation for 12 to 14 days, and nest departure around 14 to 16 days against Audubon.",
+        "Retained appropriately cautious wording about sight in earthworm detection rather than claiming the field account proves the mechanism; verified all science fields with GBIF."
+      ],
+      "uncertain": [],
+      "level1Differences": [
+        "Revise the Level 1 glossary definition of dawn, 'the time when the sun comes up,' to distinguish first morning light from sunrise. The Naval Observatory explains that morning twilight precedes sunrise, and Audubon reports robin singing around dawn, sometimes before first light."
+      ]
+    },
+    "house-sparrow": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "National Audubon Society: House Sparrow",
+          "url": "https://www.audubon.org/field-guide/bird/house-sparrow"
+        },
+        {
+          "title": "Animal Diversity Web: Passer domesticus",
+          "url": "https://animaldiversity.org/accounts/Passer_domesticus/"
+        },
+        {
+          "title": "GBIF taxonomy: Passer domesticus",
+          "url": "https://api.gbif.org/v1/species/match?name=Passer+domesticus&kingdom=Animalia&strict=true"
+        }
+      ],
+      "fixes": [
+        "Reworked all five Level 3 questions to use plausible comparisons involving release records, alternate seed sources, enclosed branch nests, local nest defense, and sex-biased counts.",
+        "Independently checked the native Eurasian and northern African range, the documented 1851 New York release, adult markings, nest construction, and 10-to-14-day incubation against Audubon and Animal Diversity Web.",
+        "Verified Passer domesticus, Aves, Passeriformes, and Passeridae against the exact GBIF match; retained the species-level scope."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    }
+  }
+}

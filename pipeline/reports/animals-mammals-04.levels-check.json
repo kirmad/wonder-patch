@@ -1,0 +1,209 @@
+{
+  "digest": "334597c2d07f3fc9b3cacaca2b9365b78c7662d0309adfcdbba5c9e5c3173cce",
+  "entries": {
+    "giant-anteater": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Smithsonian National Zoo: Giant Anteater",
+          "url": "https://nationalzoo.si.edu/animals/giant-anteater"
+        },
+        {
+          "title": "MediaWiki extract: Giant anteater",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Giant+anteater"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Myrmecophaga tridactyla",
+          "url": "https://api.gbif.org/v1/species/match?name=Myrmecophaga+tridactyla&kingdom=Animalia"
+        }
+      ],
+      "fixes": [
+        "Reworked Level 3 choices to compare temperature evidence, feeding adaptations, habitat plans, and the limits of tongue-speed estimates. Smithsonian supports the feeding mechanism; Wikipedia describes the Pantanal habitat observations."
+      ],
+      "uncertain": [
+        "Tongue-speed summaries differ: Smithsonian gives up to 150 movements per minute; Wikipedia gives around 160. The levels explicitly attribute 150 to Smithsonian rather than treating it as a universal measurement.",
+        "Developmental timing also differs: Smithsonian describes nursing for about six months and leaving the mother by age two; Wikipedia describes nursing and departure at ten months. The levels retain a qualitative account without a fixed independence age.",
+        "Smithsonian labels the order Xenarthra, whereas GBIF places this species in Pilosa. Retained the independently verified GBIF classification: Mammalia, Pilosa, Myrmecophagidae."
+      ],
+      "level1Differences": [
+        "Qualify 'It leaves her at about 10 months old' rather than presenting one independence age as settled. Wikipedia supports ten months, but Smithsonian describes a longer period of maternal association.",
+        "Consider attributing or qualifying the Level 1 tongue rate of 160 per minute: Wikipedia supports approximately 160, while Smithsonian reports up to 150."
+      ]
+    },
+    "moose": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Alaska Department of Fish and Game: Moose Species Profile",
+          "url": "https://www.adfg.alaska.gov/index.cfm?adfg=moose.main"
+        },
+        {
+          "title": "Wikipedia: Moose (REST article)",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/html/Moose"
+        },
+        {
+          "title": "Animal Diversity Web: Alces alces",
+          "url": "https://animaldiversity.org/accounts/Alces_alces/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Alces",
+          "url": "https://api.gbif.org/v1/species/match?name=Alces&kingdom=Animalia"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Alces alces",
+          "url": "https://api.gbif.org/v1/species/match?name=Alces+alces&kingdom=Animalia"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Alces americanus",
+          "url": "https://api.gbif.org/v1/species/match?name=Alces+americanus&kingdom=Animalia"
+        }
+      ],
+      "fixes": [
+        "Clarified that a genus can contain one or more species, preserving the worldwide Alces scope verified against GBIF.",
+        "Replaced irrelevant Level 3 distractors with competing explanations about ground pressure, food minerals, and the distinction between weaning and leaving the mother.",
+        "Replaced the rate-limited MediaWiki citation with the independently read REST article, which supports the insulation, hoof mechanics, and aquatic-food discussion."
+      ],
+      "uncertain": [
+        "GBIF accepts Alces alces and Alces americanus separately, while Alaska's profile uses Alces alces for its moose. Retained genus-level Alces, with Mammalia, Artiodactyla, and Cervidae, rather than silently narrowing the page.",
+        "Wikipedia's introductory calf-separation age conflicts with its reproduction section. Used Alaska wildlife biologists' account of separation shortly before the next spring birth."
+      ],
+      "level1Differences": [
+        "Revise 'A calf stays with its mother for over a year' to a qualified account of staying through the first winter, often until just before the next spring birth. Alaska's profile explicitly describes that sequence.",
+        "Revise 'Grown males drop their antlers before winter' so shedding is not confined to before winter. Animal Diversity Web describes annual shedding in winter."
+      ]
+    },
+    "harbor-seal": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Harbor Seal",
+          "url": "https://www.fisheries.noaa.gov/species/harbor-seal"
+        },
+        {
+          "title": "Wikipedia: Harbor seal (REST article)",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/html/Harbor_seal"
+        },
+        {
+          "title": "Animal Diversity Web: Phoca vitulina",
+          "url": "https://animaldiversity.org/accounts/Phoca_vitulina/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Phoca vitulina",
+          "url": "https://api.gbif.org/v1/species/match?name=Phoca+vitulina&kingdom=Animalia"
+        }
+      ],
+      "fixes": [
+        "Changed the Level 3 glossary and evidence account from satellite-specific tags to tracking tags. NOAA supports tracking-based travel records but does not identify those records as satellite transmissions on the cited species page.",
+        "Revised quiz alternatives to test energy supply, prey depth, and flipper support instead of unrelated coat, sound, or ear features.",
+        "Added independently read sources for fish and squid prey, river feeding, blubber, and resting-site use. NOAA and GBIF independently agree on Phoca vitulina, Mammalia, Carnivora, and Phocidae."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "california-sea-lion": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: California Sea Lion",
+          "url": "https://www.fisheries.noaa.gov/species/california-sea-lion"
+        },
+        {
+          "title": "NOAA National Ocean Service: What is upwelling?",
+          "url": "https://oceanservice.noaa.gov/facts/upwelling.html"
+        },
+        {
+          "title": "Wikipedia: California sea lion (REST article)",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/html/California_sea_lion"
+        },
+        {
+          "title": "NOAA Fisheries: Harbor Seal",
+          "url": "https://www.fisheries.noaa.gov/species/harbor-seal"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Zalophus californianus",
+          "url": "https://api.gbif.org/v1/species/match?name=Zalophus+californianus&kingdom=Animalia"
+        },
+        {
+          "title": "Wikipedia: Squid (REST article)",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/html/Squid"
+        }
+      ],
+      "fixes": [
+        "Added NOAA's wind-driven replacement mechanism to the Level 3 upwelling explanation, connecting the rising water to a physical cause.",
+        "Reworked flipper, prey-shortage, recognition, and dive-study choices into relevant competing explanations while retaining varied correct positions.",
+        "Replaced the unread MediaWiki citation with the independently read REST article, which supports front-flipper propulsion, gliding, and the contrast between dives approaching ten minutes and typical dives under three minutes. NOAA and GBIF agree on the classification."
+      ],
+      "uncertain": [],
+      "level1Differences": [
+        "Correct the Level 1 squid glossary definition 'soft sea animals with ten arms'. The independently read squid reference distinguishes eight arms from two longer tentacles; 'eight arms and two tentacles' is more accurate."
+      ]
+    },
+    "dugong": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian Museum: Dugong",
+          "url": "https://australian.museum/learn/animals/mammals/dugong/"
+        },
+        {
+          "title": "Wikipedia: Dugong (REST article)",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/html/Dugong"
+        },
+        {
+          "title": "Animal Diversity Web: Dugong dugon",
+          "url": "https://animaldiversity.org/accounts/Dugong_dugon/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Dugong dugon",
+          "url": "https://api.gbif.org/v1/species/match?name=Dugong+dugon&kingdom=Animalia"
+        }
+      ],
+      "fixes": [
+        "Described three meters as an approximate adult size, not an implied upper limit. Australian Museum gives three meters, while Animal Diversity Web includes larger adults.",
+        "Clarified that the distribution is fragmented across the range, not along one continuous coastline, and made the Level 2 meadow definition include seagrasses.",
+        "Replaced the unread MediaWiki citation with the independently read REST article and added the university account for the qualified size statement. Museum and GBIF classifications agree on Dugong dugon, Mammalia, Sirenia, and Dugongidae."
+      ],
+      "uncertain": [
+        "Australian Museum describes an exclusively seagrass diet, but Wikipedia summarizes occasional invertebrate consumption in some populations. Retained 'main' or 'most' for seagrass and kept the population qualification rather than extending animal prey to every dugong."
+      ],
+      "level1Differences": [
+        "The Level 1 size field treats about three meters as an upper limit. Animal Diversity Web gives adult lengths of 2.4 to 4 meters; present three meters as a typical approximate size and allow for larger animals."
+      ]
+    },
+    "meerkat": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Smithsonian National Zoo: Meerkat",
+          "url": "https://nationalzoo.si.edu/animals/meerkat"
+        },
+        {
+          "title": "Animal Diversity Web: Suricata suricatta",
+          "url": "https://animaldiversity.org/accounts/Suricata_suricatta/"
+        },
+        {
+          "title": "Teaching in Wild Meerkats: research abstract",
+          "url": "https://api.crossref.org/works/10.1126/science.1128727"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Suricata suricatta",
+          "url": "https://api.gbif.org/v1/species/match?name=Suricata+suricatta&kingdom=Animalia"
+        }
+      ],
+      "fixes": [
+        "Aligned the approximate head-and-body length with Smithsonian's 25 to 35 centimeters, explicitly excluding the tail.",
+        "Replaced the stone-turning detail with the digging mechanism directly documented in the independently read accounts.",
+        "Made the evidence account match the 2006 study abstract: helpers respond to changing begging calls, and practice with live prey accelerates learning.",
+        "Reworked the practice question and irrelevant reasoning distractors, retaining comparison of equally old pups as the strongest learning evidence.",
+        "Replaced the unread MediaWiki citation with the independently read university account. Smithsonian and GBIF agree on Suricata suricatta, Mammalia, Carnivora, and Herpestidae."
+      ],
+      "uncertain": [
+        "Litter-size summaries differ: Smithsonian gives two to five young; Animal Diversity Web reports three to seven in studies of dominant females. These are differently scoped summaries, not evidence that every mother has one universal litter range."
+      ],
+      "level1Differences": [
+        "Qualify 'groups of up to 30' as a common description rather than a universal ceiling: Smithsonian describes up to 30, but Animal Diversity Web reports groups of 2 to 50.",
+        "Qualify 'usually has three to seven pups' with population context, or use a less rigid description. That range appears in Animal Diversity Web's field-study summary, while Smithsonian gives two to five."
+      ]
+    }
+  }
+}

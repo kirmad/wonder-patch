@@ -1,0 +1,146 @@
+{
+  "digest": "130b0f87ce6dcf373a3d9cd0632df93803b81cf0b5da9f913daca17c817c5752",
+  "entries": {
+    "mitochondria": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Mitochondrion (independently read MediaWiki text)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&titles=Mitochondrion&format=json"
+        },
+        {
+          "title": "MedlinePlus Genetics: Mitochondrial DNA",
+          "url": "https://medlineplus.gov/genetics/chromosome/mitochondrial-dna/"
+        },
+        {
+          "title": "OpenStax Biology 2e: Oxidative Phosphorylation",
+          "url": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation"
+        },
+        {
+          "title": "OpenStax Biology 2e: Eukaryotic Origins",
+          "url": "https://openstax.org/books/biology-2e/pages/23-1-eukaryotic-origins"
+        },
+        {
+          "title": "OpenStax Anatomy and Physiology 2e: Muscle Fiber Contraction and Relaxation",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation"
+        },
+        {
+          "title": "OpenStax Anatomy and Physiology 2e: Erythrocytes",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes"
+        },
+        {
+          "title": "Martijn and colleagues: Deep Mitochondrial Origin Outside the Sampled Alphaproteobacteria (2018 abstract via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29695865&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Separated ATP and matrix definitions from their functions, defined electrons in plain words, and simplified the historical comparison sentence while retaining Level 3 depth.",
+        "Clarified endosymbiosis without implying that every instance is necessarily a mutually beneficial partnership; the bacterial origin explanation agrees with OpenStax Eukaryotic Origins.",
+        "Replaced implausible quiz distractors while preserving varied answer positions and the correct membrane-area, oxygen, and ATP mechanisms supported by Wikipedia and OpenStax.",
+        "Replaced the inaccessible PubMed link with the independently read Europe PMC abstract and supplied independently read references for membrane structure and organelle ancestry. MedlinePlus supports approximately 16,500 base pairs specifically for human mitochondrial DNA."
+      ],
+      "uncertain": [
+        "The 2018 family-tree result is a proposed placement, not a settled identification of the closest ancient bacterial relatives; the lesson preserves that distinction and retains an ancestry question."
+      ],
+      "level1Differences": []
+    },
+    "cell-division": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e: The Cell Cycle",
+          "url": "https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle"
+        },
+        {
+          "title": "OpenStax Anatomy and Physiology 2e: Layers of the Skin",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin"
+        },
+        {
+          "title": "OpenStax Anatomy and Physiology 2e: Erythrocytes",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes"
+        },
+        {
+          "title": "OpenStax Biology 2e: Roots",
+          "url": "https://openstax.org/books/biology-2e/pages/30-3-roots"
+        },
+        {
+          "title": "Besson and Dumais: Universal Rule for the Symmetric Division of Plant Cells (2011 abstract via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.1011866108&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Replaced the snapshot-to-hours conversion with the directly observed fraction: 25 of 100 sampled cells means 25 percent. OpenStax presents stage duration as an estimate; equal cycling rates alone do not make a snapshot a direct time measurement.",
+        "Revised the matching Level 3 question to distinguish observed stage frequency from individual cell duration, preserving five reasoning questions.",
+        "Replaced implausible distractors and made red blood cell replacement a prediction based on marrow production. OpenStax supports skin renewal, root-tip division, loss of the red blood cell nucleus, and different plant and animal division mechanisms."
+      ],
+      "uncertain": [
+        "The plant study proposes a geometry-based default when other cues are absent, not a universal smallest-wall rule. The lesson retains the unresolved, context-dependent question about shape and neighboring signals. Its abstract was read through Europe PMC; full-text requests returned server or browser-check pages."
+      ],
+      "level1Differences": []
+    },
+    "dna": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "National Human Genome Research Institute: Deoxyribonucleic Acid (DNA) Fact Sheet",
+          "url": "https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet"
+        },
+        {
+          "title": "MedlinePlus Genetics: What Is Noncoding DNA?",
+          "url": "https://medlineplus.gov/genetics/understanding/basics/noncodingdna/"
+        },
+        {
+          "title": "OpenStax Biology 2e: Eukaryotic Origins",
+          "url": "https://openstax.org/books/biology-2e/pages/23-1-eukaryotic-origins"
+        },
+        {
+          "title": "OpenStax Biology 2e: Basics of DNA Replication",
+          "url": "https://openstax.org/books/biology-2e/pages/14-3-basics-of-dna-replication"
+        }
+      ],
+      "fixes": [
+        "Explained RNA in plain words before using it in the Level 3 gene definition, avoiding an unexplained step between DNA and protein production.",
+        "Added independently read support for organelle DNA and copying, and tied the Level 3 evidence paragraph to labeled-DNA experiments supporting one original strand per copied molecule, as described by OpenStax.",
+        "Replaced implausible leaf-cell sequencing distractors while retaining the correct distinction between nuclear and organelle DNA. Retained the approximately three-billion-base-pair quantity for one human nuclear chromosome set, not both sets in a typical body cell."
+      ],
+      "uncertain": [
+        "MedlinePlus explicitly says that the identity and roles of all noncoding functional regions are not fully understood. The open question concerns predicting effects in particular cell types, not whether all noncoding DNA lacks a function."
+      ],
+      "level1Differences": []
+    },
+    "chromosomes": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "National Human Genome Research Institute: Chromosomes Fact Sheet",
+          "url": "https://www.genome.gov/about-genomics/fact-sheets/Chromosomes-Fact-Sheet"
+        },
+        {
+          "title": "National Human Genome Research Institute: Nucleosome",
+          "url": "https://www.genome.gov/genetics-glossary/Nucleosome"
+        },
+        {
+          "title": "National Human Genome Research Institute: Telomere",
+          "url": "https://www.genome.gov/genetics-glossary/Telomere"
+        },
+        {
+          "title": "OpenStax Biology 2e: The Cell Cycle",
+          "url": "https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle"
+        },
+        {
+          "title": "Demanelis and colleagues: Determinants of Telomere Length Across Human Tissues (2020 abstract via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1126/science.aaz6876&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Clarified the centromere as a chromosome region rather than the whole joining mechanism, consistently across both levels and their glossaries, following NHGRI's description.",
+        "Replaced implausible distractors about protein becoming DNA and chromosomes disappearing outside division while preserving the reasoning questions and varied answer positions.",
+        "Added the independently read NHGRI nucleosome reference and removed the unverified Wikipedia citation. Independently confirmed the typical human 46-chromosome count, fruit fly eight-chromosome count, and the telomere study's 952 individuals and more than 20 tissue types."
+      ],
+      "uncertain": [
+        "The telomere study reports tissue differences and associations, not the causal share attributable to cell-division history; the open question retains that uncertainty. Its abstract was independently read through Europe PMC; full-text requests returned server or browser-check pages."
+      ],
+      "level1Differences": []
+    }
+  }
+}

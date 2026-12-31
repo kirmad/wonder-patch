@@ -1,0 +1,744 @@
+{
+  "moving-plates": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A map of Earth's plates has lines that do not match country borders.",
+          "One plate can carry both dry land and part of an ocean floor.",
+          "The Mid-Atlantic Ridge is a long mountain chain mostly hidden beneath the Atlantic Ocean.",
+          "In Iceland, part of this ridge rises high enough to see on land."
+        ],
+        "s2": [
+          "Tectonic plates are huge slabs of Earth's stiff outer rock.",
+          "A plate boundary is where two plates meet.",
+          "Hot rock beneath the plates can slowly change shape without melting.",
+          "Over many years, careful measurements can show that the plates shift."
+        ],
+        "s3": [
+          "At some boundaries, plates move apart and melted rock rises.",
+          "That melted rock cools and adds new rock to the ocean floor.",
+          "At other boundaries, one plate can sink beneath its neighbor.",
+          "When two continents collide, the squeeze can build mountains instead."
+        ],
+        "s4": [
+          "A fault is a break in rock where the sides have moved.",
+          "On the San Andreas Fault, the sides mostly move sideways past each other.",
+          "Parts of a fault can stick even while plates keep moving.",
+          "When stuck rock slips suddenly, it can shake the ground."
+        ],
+        "s5": [
+          "Mid-Atlantic Ridge plates separate by about two or three centimeters yearly, on average.",
+          "That is only about the width of a large grape.",
+          "At that average rate, separation would reach about 25 kilometers in a million years.",
+          "The Atlantic Ocean grew wider as new seafloor formed this way."
+        ]
+      },
+      "words": {
+        "tectonic plates": "large slabs of stiff rock that move across Earth's surface",
+        "plate boundary": "the place where two plates meet",
+        "fault": "a break in rock where the sides have moved"
+      },
+      "quiz": [
+        {"q": "Where could new ocean floor form?", "choices": ["Where two plates pull apart", "Where one plate sinks", "Where two plates only slide sideways"], "answer": 0, "why": "Melted rock can rise between separating plates and cool into new seafloor."},
+        {"q": "Why can part of the Mid-Atlantic Ridge be seen in Iceland?", "choices": ["The ridge is exposed only when the tide falls", "Part of the ridge rises above the ocean", "Iceland sits beside the ridge rather than across it"], "answer": 1, "why": "Iceland straddles the ridge where part of it stands above sea level."},
+        {"q": "What best explains shaking where the sides of a fault were stuck?", "choices": ["The sides kept bending without slipping", "The sides slid smoothly without getting stuck", "The stuck rock suddenly slipped"], "answer": 2, "why": "A sudden slip sends shaking through nearby rock."},
+        {"q": "How can a few centimeters of movement each year change an ocean?", "choices": ["A little movement adds up over millions of years", "Each year's movement cancels the last year's movement", "Slow movement stops after the first few years"], "answer": 0, "why": "Small shifts can add up to thousands of kilometers over very long times."}
+      ],
+      "howWeKnow": [
+        "Scientists check the positions of the same ground stations again and again using satellites.",
+        "They also measure how far apart matching rocks have moved on opposite sides of faults."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Understanding Plate Motions (U.S. Geological Survey)", "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "The crust is Earth's outermost rock layer.",
+          "The mantle is the thick layer of rock beneath the crust.",
+          "The lithosphere is Earth's stiff outer shell, including the crust and the stiff uppermost mantle.",
+          "The lithosphere is broken into plates that can include both continents and seafloor.",
+          "A map of earthquakes can help show where plates meet beneath an ocean.",
+          "Iceland straddles a boundary between the North American and Eurasian plates."
+        ],
+        "s2": [
+          "A divergent boundary is a place where two plates move away from each other.",
+          "As hot mantle rock rises at a spreading ridge, the pressure on it drops.",
+          "The pressure drop lets some of the rising rock melt.",
+          "Some of the melt cools to make new ocean crust.",
+          "At the Mid-Atlantic Ridge, the plates separate by about 2.5 centimeters per year on average.",
+          "Ocean crust is generally youngest near a spreading ridge and older farther away."
+        ],
+        "s3": [
+          "A convergent boundary is where two plates move toward each other.",
+          "Subduction happens when one plate sinks beneath another.",
+          "Old oceanic plate material can become denser than the hotter mantle below it.",
+          "Denser material has more mass packed into the same volume.",
+          "Gravity can pull this dense plate material downward.",
+          "A deep trench can mark where one plate begins to bend downward.",
+          "Earthquakes can trace the sinking plate, becoming deeper farther inland from the trench.",
+          "When buoyant continents collide, their crust can thicken instead of readily sinking into the mantle."
+        ],
+        "s4": [
+          "A transform boundary is a place where two plates slide past each other sideways.",
+          "The San Andreas Fault zone in California lies along this kind of boundary.",
+          "Rough surfaces can temporarily lock parts of a fault together.",
+          "Continued plate movement then strains the rocks nearby.",
+          "A sudden slip releases some of that stored energy as an earthquake."
+        ],
+        "s5": [
+          "Geodesy is the science of measuring Earth's shape, size, and changes in position on its surface.",
+          "Satellite signals allow researchers to locate a ground station very precisely.",
+          "Repeating the measurements reveals how its position changes over time.",
+          "Offsets between matching rock layers can show motion that happened long before satellites existed.",
+          "The older evidence gives an average over a much longer time than the satellite record."
+        ]
+      },
+      "words": {
+        "lithosphere": "the stiff crust and uppermost mantle that form Earth's plates",
+        "divergent boundary": "a plate boundary where the two sides separate",
+        "convergent boundary": "a plate boundary where the two sides move toward each other",
+        "subduction": "the sinking of one plate beneath another",
+        "transform boundary": "a plate boundary where the sides move past each other sideways",
+        "geodesy": "the study of Earth's size, shape, and changing surface positions"
+      },
+      "quiz": [
+        {"q": "Which pattern would support the idea that a ridge makes new ocean floor?", "choices": ["The youngest rocks occur farthest from the ridge", "The youngest rocks occur near the ridge on both sides", "Rocks have no age pattern relative to the ridge"], "answer": 1, "why": "Crust forms at the ridge and moves outward as the plates separate."},
+        {"q": "Which observation is strongest evidence that one plate is sinking beneath another?", "choices": ["Earthquakes remain shallow along a spreading ridge", "Shallow earthquakes follow a sideways fault", "Earthquakes get deeper inland from an ocean trench"], "answer": 2, "why": "The changing depths can trace the plate as it descends."},
+        {"q": "What does a growing sideways offset between stations across a fault most strongly suggest?", "choices": ["The plates are sliding past each other", "The plates are moving straight apart", "Both stations are moving together at the same speed"], "answer": 0, "why": "The important clue is how one station moves relative to the other."},
+        {"q": "If spreading continued at 2.5 centimeters per year for a million years, how far apart would the plates move?", "choices": ["About 2.5 kilometers", "About 25 kilometers", "About 250 kilometers"], "answer": 1, "why": "Multiplying the yearly rate by a million years gives 25 kilometers."},
+        {"q": "Why compare a plate's satellite record with offsets in old rock?", "choices": ["Only the satellite record contains evidence of movement", "The old rocks measure shifts more precisely this year", "The two records reveal movement over different lengths of time"], "answer": 2, "why": "Satellites track recent movement, while dated offsets can reveal much longer averages."}
+      ],
+      "howWeKnow": [
+        "The USGS describes repeated satellite measurements that reveal changes in the distance between ground stations.",
+        "Geologists estimate older rates by matching displaced rock formations and measuring how far the two sides have shifted."
+      ],
+      "openQuestion": "How does a new subduction zone first begin where no plate is already sinking?",
+      "sources": [
+        {"title": "Understanding Plate Motions (U.S. Geological Survey)", "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html"},
+        {"title": "Plate tectonics (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Plate_tectonics"},
+        {"title": "Magma (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Magma"},
+        {"title": "Subduction (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Subduction"}
+      ]
+    }
+  },
+  "mountains": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Look for the Himalayas on a map of Asia.",
+          "This mountain range grew where the land carrying India met the rest of Asia.",
+          "The Appalachians in eastern North America grew through much older collisions.",
+          "Parts of that ancient mountain belt now stand on opposite Atlantic shores."
+        ],
+        "s2": [
+          "The summit is the highest point of a mountain.",
+          "Elevation tells how high a place is above sea level.",
+          "A mountain can stand high above the sea but only a little above nearby land.",
+          "To see how far a peak rises locally, compare it with a nearby valley floor."
+        ],
+        "s3": [
+          "When plates push together, rock can bunch up into thicker layers.",
+          "The thicker mass of rock can raise the land.",
+          "A volcano can build a mountain in another way.",
+          "Each flow can leave another layer of solid rock when it cools."
+        ],
+        "s4": [
+          "In a photo of a bare slope, look for curved bands of rock.",
+          "Folds are bends in rock layers that may once have been flat.",
+          "A chain of folds can be a clue that a whole region was squeezed.",
+          "A mountain's outline alone cannot tell you how the mountain formed."
+        ],
+        "s5": [
+          "Erosion carries rock away from mountains in water, ice, or other moving material.",
+          "Rivers can carry sand and gravel downhill.",
+          "Ice can scrape slopes and change the shapes of peaks.",
+          "Even a range once lifted high can become much lower over time."
+        ]
+      },
+      "words": {
+        "summit": "the highest point on a mountain",
+        "elevation": "height above sea level",
+        "folds": "bends in rock layers",
+        "erosion": "the movement of rock or soil away from where it was"
+      },
+      "quiz": [
+        {"q": "Which clue best supports the idea that rock was squeezed?", "choices": ["A high summit", "Snow left on the peak", "Many bent rock layers"], "answer": 2, "why": "A squeeze can bend layers that once lay flat."},
+        {"q": "How could two summits have the same elevation but different heights above nearby valleys?", "choices": ["One can have a higher valley floor beside it", "Both valley floors must have equal elevations", "Summit elevation also measures each valley's depth"], "answer": 0, "why": "The height above nearby land depends on how high that land already is."},
+        {"q": "How can a lava flow help a mountain grow?", "choices": ["It washes loose rock off the mountain", "It cools into a new layer of rock", "It bends old rock without adding material"], "answer": 1, "why": "A cooled flow can add solid material to the mountain."},
+        {"q": "What could lower an old mountain range over time?", "choices": ["Rock collecting on its slopes", "Continents squeezing the rocks upward", "Rivers and ice carrying rock away"], "answer": 2, "why": "A mountain can get lower if it loses rock faster than the land rises."}
+      ],
+      "howWeKnow": [
+        "Park geologists map bent layers and compare rocks in mountain ranges on opposite Atlantic shores.",
+        "These clues help connect ranges that are now far apart."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Collisional Mountain Ranges (National Park Service)", "url": "https://www.nps.gov/subjects/geology/plate-tectonics-collisional-mountain-ranges.htm"},
+        {"title": "Geology of Yosemite National Park (National Park Service)", "url": "https://www.nps.gov/yose/learn/nature/geology.htm"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Elevation is the height of a place above sea level.",
+          "Local relief is the difference in elevation between high and low points within an area.",
+          "A summit on a high plateau can have a large elevation but little relief above its surroundings.",
+          "In the Yosemite area, the Sierra Nevada crest reaches more than 13,000 feet above sea level.",
+          "A map of the range shows a gentler western slope and a steeper eastern side."
+        ],
+        "s2": [
+          "A continental collision occurs when two continents press together as their plates converge.",
+          "The collision that built the Himalayas began roughly 50 million years ago.",
+          "Compression is a squeezing force that can shorten a section of Earth's crust.",
+          "The squeezed crust can thicken as pieces of rock shift over one another.",
+          "That thickening can cause uplift, or an upward movement of the land."
+        ],
+        "s3": [
+          "Not every mountain range grows by squeezing continents together.",
+          "A fault is a break in rock along which the sides have moved.",
+          "The Sierra Nevada is a tilted block of crust bounded on its eastern side by faults.",
+          "A volcanic mountain can instead grow by accumulating material from eruptions.",
+          "A single peak's shape is not enough to distinguish all these paths."
+        ],
+        "s4": [
+          "A fold is a bend in layers of rock.",
+          "Matching folds and rock types across a region can reveal where rocks were squeezed.",
+          "Some Appalachian rock layers were bent during collisions roughly 500 to 300 million years ago.",
+          "Related rocks are found in ranges on the far side of the Atlantic.",
+          "Those rocks help trace an ancient mountain belt that split when the Atlantic opened."
+        ],
+        "s5": [
+          "Erosion removes rock from mountains and transports the pieces elsewhere.",
+          "Flowing ice can grind valleys deeper while leaving some peaks above the ice.",
+          "This can increase local relief even while the mountains lose rock overall.",
+          "The Appalachians have lost much of their original rock over hundreds of millions of years.",
+          "Their modern summit elevations do not directly reveal how high the ancient peaks once were."
+        ]
+      },
+      "words": {
+        "elevation": "height above sea level",
+        "local relief": "the height difference between high and low ground in an area",
+        "continental collision": "the meeting and squeezing of continents on converging plates",
+        "compression": "a force that squeezes material together",
+        "uplift": "upward movement of land",
+        "fault": "a break in rock with movement along it",
+        "erosion": "the removal and transport of rock or soil"
+      },
+      "quiz": [
+        {"q": "Two peaks have equal elevation, but one overlooks a much deeper valley. Which has greater relief above its valley?", "choices": ["The peak above the shallower valley", "The peak above the deeper valley", "Both peaks have the same relief"], "answer": 1, "why": "Relief depends on the difference between the top and nearby low ground."},
+        {"q": "Which evidence would best link two separated ranges to a single ancient collision?", "choices": ["Matching ancient rock layers and folds", "Similar snowfall on present peaks", "Equal distances from the sea today"], "answer": 0, "why": "Matching rocks and structures can preserve a shared history even after an ocean opens."},
+        {"q": "What happens to local relief if a glacier deepens a valley without lowering its highest peaks?", "choices": ["It decreases", "It does not change", "It increases"], "answer": 2, "why": "The elevation difference grows when the valley floor drops and the peaks stay high."},
+        {"q": "Which observation best distinguishes a mountain built by eruptions from one made mostly of folded rock?", "choices": ["The peak has several slopes", "The slopes contain stacked, solidified lava flows", "A river drains the slopes"], "answer": 1, "why": "Stacked lava flows directly record repeated additions of volcanic material."},
+        {"q": "Why is a modern Appalachian profile a poor measurement of the range's original height?", "choices": ["Erosion removed rock after the collisions", "The modern valley floors mark the ancient summits", "The original surface survived beneath today's soil"], "answer": 0, "why": "The land has changed since the range formed, so today's surface is not the ancient one."}
+      ],
+      "howWeKnow": [
+        "The National Park Service maps folded and broken layers in the Appalachians and compares them with rocks across the Atlantic.",
+        "In Yosemite, the park compares the slopes of the Sierra Nevada and describes the different shapes left by moving ice."
+      ],
+      "openQuestion": "How high did the tallest Appalachian peaks rise before erosion removed their uppermost rocks?",
+      "sources": [
+        {"title": "Collisional Mountain Ranges (National Park Service)", "url": "https://www.nps.gov/subjects/geology/plate-tectonics-collisional-mountain-ranges.htm"},
+        {"title": "Understanding Plate Motions (U.S. Geological Survey)", "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html"},
+        {"title": "Geology of Yosemite National Park (National Park Service)", "url": "https://www.nps.gov/yose/learn/nature/geology.htm"}
+      ]
+    }
+  },
+  "valleys": {
+    "2": {
+      "sections": {
+        "s1": [
+          "On a map of California, find Yosemite Valley in the Sierra Nevada.",
+          "The Merced River runs through low ground between tall rock walls.",
+          "A map with heights shows how much higher those walls are than the river.",
+          "At one end of a valley, the low ground may open onto a plain."
+        ],
+        "s2": [
+          "The valley floor is the low ground between the sides.",
+          "In a narrow valley, a stream may take up much of the floor.",
+          "A wider valley can have room for bends in the river.",
+          "Sand and mud left by water can help fill low places.",
+          "A lake can grow shallower as streams leave more sand and mud inside it."
+        ],
+        "s3": [
+          "A river can wear away its bed as it carries sand and stones.",
+          "Rock from the sides can tumble down toward the river.",
+          "Together, these changes can leave slopes that narrow toward the bottom.",
+          "A glacier is a large body of ice that moves slowly over land.",
+          "Its ice can wear away the walls as well as the floor."
+        ],
+        "s4": [
+          "Imagine looking across a valley instead of along it.",
+          "A river valley may narrow to a V at the bottom.",
+          "Yosemite Valley has steep sides and a broad floor, more like a U.",
+          "Long scratches on rock can give another clue that ice scraped past."
+        ],
+        "s5": [
+          "A hanging valley is a side valley with its floor high above the main valley.",
+          "Thicker ice in the main valley could dig deeper than ice in the side valley.",
+          "After the ice melted, the side valley still ended high above the main floor.",
+          "Water pouring over that drop can make a waterfall."
+        ]
+      },
+      "words": {
+        "valley floor": "the low ground between a valley's sides",
+        "glacier": "a large body of ice that moves slowly",
+        "hanging valley": "a side valley that ends above the floor of a deeper valley"
+      },
+      "quiz": [
+        {"q": "Why can a glacier leave a wider valley than a river does?", "choices": ["Ice can wear away rock higher up both walls", "Ice only wears away the middle of the floor", "Ice always adds rock to the sides"], "answer": 0, "why": "A deep glacier can make contact with much more of the valley than a river."},
+        {"q": "What might happen where a stream leaves a hanging valley?", "choices": ["It may enter the main valley without changing height", "It may fall over a steep drop", "It may spread across a flat plain instead"], "answer": 1, "why": "The floor of the side valley sits higher than the floor of the main valley."},
+        {"q": "What extra clue would help show that moving ice passed over a valley wall?", "choices": ["A stream on the valley floor", "Snow in a shaded spot", "Parallel scratches in exposed rock"], "answer": 2, "why": "Stones stuck in the base of moving ice can scratch grooves into rock."},
+        {"q": "What could make a shallow valley lake gradually fill?", "choices": ["Streams keep dropping sand and mud into it", "Ice scrapes the floor deeper", "Water flows out without leaving any material"], "answer": 0, "why": "Layers of sand and mud can build up from the bottom."}
+      ],
+      "howWeKnow": [
+        "Park geologists describe broad valley floors and scratches cut into Yosemite's rock by moving ice.",
+        "They connect some waterfalls to side valleys left high above deeper ones."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Geology of Yosemite National Park (National Park Service)", "url": "https://www.nps.gov/yose/learn/nature/geology.htm"},
+        {"title": "Hydrology of Yosemite National Park (National Park Service)", "url": "https://www.nps.gov/yose/learn/nature/hydrology.htm"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Yosemite Valley cuts through granite in California's Sierra Nevada.",
+          "A cross section is a view of a slice through something, such as a valley.",
+          "In cross section, Yosemite Valley has steep walls above a relatively broad floor.",
+          "A river cutting mainly into its bed can leave a narrower cross section.",
+          "The modern river does not by itself explain the whole shape of Yosemite Valley."
+        ],
+        "s2": [
+          "Bedrock is the solid rock beneath loose material such as soil.",
+          "Rivers can carry stones that wear away bedrock on the valley floor.",
+          "This scraping action is called abrasion.",
+          "Abrasion also occurs when stones trapped in moving ice scrape the valley walls.",
+          "Successive glaciers can modify a valley that a river started."
+        ],
+        "s3": [
+          "A glacier is a mass of ice thick enough to flow under its own weight.",
+          "Meltwater beneath the ice can help it slide over rock.",
+          "In 2012, stakes at Yosemite's Maclure Glacier showed movement of about 2.5 centimeters per day during the measurement.",
+          "A repeat measurement in 2022 found slower movement, about 1.9 centimeters per day.",
+          "Most of Yosemite's widespread Ice Age ice had melted by about 10,000 years ago.",
+          "The smaller glaciers studied today are not the same size as the ones that shaped the largest valleys."
+        ],
+        "s4": [
+          "Glacial striations are scratches made by rock fragments carried in moving ice.",
+          "Groups of parallel scratches can reveal the direction along which ice traveled.",
+          "The broad form of a valley provides evidence at a much larger scale.",
+          "Scratches and valley shape together make a stronger case for past ice than shape alone.",
+          "Cracks in the granite also influenced where ice could remove rock easily."
+        ],
+        "s5": [
+          "A tributary valley is a smaller valley that joins a larger one.",
+          "Thicker ice in the larger valley can cut farther down than thinner ice in its tributary.",
+          "This can leave the smaller valley hanging above the main floor.",
+          "Streams that cross the height difference can form waterfalls such as Bridalveil Fall.",
+          "In other places, sand and mud carried by water can slowly fill a lake left by ice."
+        ]
+      },
+      "words": {
+        "cross section": "a view of the shape revealed by making an imaginary slice",
+        "bedrock": "solid rock beneath loose material",
+        "abrasion": "wear caused by scraping or grinding",
+        "glacial striations": "scratches in rock left by stones in moving ice",
+        "tributary valley": "a smaller valley that joins a larger one"
+      },
+      "quiz": [
+        {"q": "Which pair of clues would best support ice having shaped an empty valley?", "choices": ["A river and trees on the floor", "A low floor and rain on the walls", "A broad cross section and aligned scratches on exposed rock"], "answer": 2, "why": "The shape suggests broad erosion, and scratches preserve direct evidence of scraping by debris in the ice."},
+        {"q": "If the main glacier cut deeper than its smaller neighbor, what would you expect after melting?", "choices": ["The side valley could end above the main floor", "Both floors would have to meet at the same height", "The main floor would stand above the side valley"], "answer": 0, "why": "More cutting in the main valley leaves a step at the junction."},
+        {"q": "Why should researchers not use the 2012 stake measurement as an exact speed for Ice Age glaciers?", "choices": ["The measurement gives an average for every glacier", "The smaller modern glacier moved under different conditions", "The measurement describes the entire Ice Age"], "answer": 1, "why": "Ice thickness and water beneath a glacier affect how it moves, and even Maclure's measured speed changed by 2022."},
+        {"q": "If cracks made some granite easier to remove, what pattern might follow?", "choices": ["Uncracked areas would consistently lose more rock", "Crack patterns would have no effect on erosion", "Erosion could be greater where cracks are common"], "answer": 2, "why": "Moving ice can more readily loosen and remove rock already divided by cracks."},
+        {"q": "What is likely if streams bring more sand and mud to a lake than they carry away?", "choices": ["The lake gradually becomes shallower", "The lake gradually becomes deeper", "The floor stays at the same height"], "answer": 0, "why": "The extra material builds up on the lake floor."}
+      ],
+      "howWeKnow": [
+        "Yosemite geologists compare the shapes of main and side valleys with scratches preserved on granite.",
+        "Researchers measured the change in position of stakes in Maclure Glacier to test whether its ice was moving."
+      ],
+      "openQuestion": "How much of Yosemite Valley's current depth was cut during each of its ancient glaciations?",
+      "sources": [
+        {"title": "Geology of Yosemite National Park (National Park Service)", "url": "https://www.nps.gov/yose/learn/nature/geology.htm"},
+        {"title": "Glaciers of Yosemite National Park (National Park Service)", "url": "https://www.nps.gov/yose/learn/nature/glaciers.htm"}
+      ]
+    }
+  },
+  "volcanoes": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Find the Hawaiian Islands far out in the Pacific Ocean.",
+          "They are part of a chain of volcanoes that stretches far beyond the islands.",
+          "Many volcanoes in the chain are hidden below the waves.",
+          "The Hawaiian volcanoes grew far from the edges of the Pacific Plate."
+        ],
+        "s2": [
+          "Magma is rock that has melted beneath Earth's surface.",
+          "When melted rock flows out at the surface, we call it lava.",
+          "A vent is an opening where melted rock or gas can escape.",
+          "A volcano can have vents on its sides as well as near its top."
+        ],
+        "s3": [
+          "When hot lava loses enough heat, it hardens into rock.",
+          "A later flow can spread across an older one.",
+          "Runny lava can travel far before it hardens.",
+          "Many wide flows can build a broad mountain with gently sloping sides."
+        ],
+        "s4": [
+          "A shield volcano is a broad volcano with gently sloping sides.",
+          "Mauna Loa is an example on the island of Hawaii.",
+          "A side view shows how gradually its slopes rise.",
+          "In photos taken years apart, new flows may cover parts of older flows."
+        ],
+        "s5": [
+          "Some Hawaiian volcanoes have never reached the surface of the ocean.",
+          "A volcano becomes an island if enough rock builds up above the water.",
+          "As the Pacific Plate moves, it carries old volcanoes along with it.",
+          "The oldest rocks on Kauai are much older than exposed rocks on Hawaii Island."
+        ]
+      },
+      "words": {
+        "magma": "melted rock below Earth's surface",
+        "lava": "melted rock that has reached Earth's surface",
+        "vent": "an opening where melted rock or gas can escape",
+        "shield volcano": "a broad volcano with gently sloping sides"
+      },
+      "quiz": [
+        {"q": "When does the name for melted rock change from magma to lava?", "choices": ["When it first starts to rise underground", "When it reaches the surface", "When it becomes solid"], "answer": 1, "why": "Magma is below the surface, but lava has reached it."},
+        {"q": "What shape can many wide flows of runny lava help build?", "choices": ["A narrow mountain made mostly of short, thick flows", "A steep cone made mostly of loose volcanic pieces", "A broad, gently sloping volcano"], "answer": 2, "why": "Lava that spreads far adds wide layers of rock."},
+        {"q": "What would make an underwater volcano become an island?", "choices": ["New rock builds up past sea level", "Erosion lowers its summit beneath sea level", "Its base sinks without more rock building up"], "answer": 0, "why": "Some of the volcano has to rise above the water."},
+        {"q": "How could an eruption hide an older lava flow?", "choices": ["The new flow stops before reaching the older rock", "A later flow spreads across the older rock", "The new flow follows a separate valley"], "answer": 1, "why": "New lava sometimes spreads over the path taken by an older flow."}
+      ],
+      "howWeKnow": [
+        "A park profile describes Mauna Loa's shape and reports its height above sea level.",
+        "Geologists compared the ages of volcanic rocks on Kauai and Hawaii Island."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Volcanoes of Hawaii Volcanoes National Park (National Park Service)", "url": "https://www.nps.gov/havo/learn/nature/volcanoes.htm"},
+        {"title": "Mauna Loa (National Park Service)", "url": "https://www.nps.gov/havo/learn/nature/mauna-loa.htm"},
+        {"title": "Hotspots: Mantle Thermal Plumes (U.S. Geological Survey)", "url": "https://pubs.usgs.gov/gip/dynamic/hotspots.html"},
+        {"title": "Lava (National Park Service)", "url": "https://www.nps.gov/havo/learn/nature/lava.htm"},
+        {"title": "What Is the Difference Between Magma and Lava? (U.S. Geological Survey)", "url": "https://www.usgs.gov/faqs/what-difference-between-magma-and-lava"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Volcanoes can grow far from plate edges, as they do in Hawaii.",
+          "A hotspot is a region of persistent volcanic activity that can lie far from plate boundaries.",
+          "A rising column of hot rock is the leading explanation for Hawaii's hotspot.",
+          "Rising rock can partly melt as the pressure on it falls.",
+          "The Pacific Plate carries its volcanoes northwest relative to the source of melting.",
+          "New volcanoes can form near the southeastern end of the chain."
+        ],
+        "s2": [
+          "Magma is melted rock beneath Earth's surface.",
+          "It often contains solid crystals and dissolved gases as well as liquid rock.",
+          "A vent is an opening through which melted rock or gas can reach the surface.",
+          "A single volcano may have vents at several locations.",
+          "Magma that reaches the surface is called lava.",
+          "A new flow can partially bury a vent left by an earlier eruption."
+        ],
+        "s3": [
+          "Viscosity is how strongly a liquid resists flowing.",
+          "Lava with low viscosity can spread a long way before hardening.",
+          "A shield volcano is a broad volcano built largely by flows that spread in thin layers.",
+          "Repeated flows from Mauna Loa have built outward and upward.",
+          "Mauna Loa reaches about 4,170 meters above sea level."
+        ],
+        "s4": [
+          "An age pattern along a chain can help test how the volcanoes formed.",
+          "A plate moving over a hotspot should carry older volcanoes farther from the source.",
+          "Kauai's oldest volcanic rocks are about 5.5 million years old.",
+          "The oldest exposed volcanic rocks on Hawaii Island are less than 700,000 years old.",
+          "Those ages support movement of the plate relative to the source of melting."
+        ],
+        "s5": [
+          "A seamount is an underwater mountain rising from the ocean floor.",
+          "Many long extinct volcanoes in the Hawaiian chain are now seamounts.",
+          "Some growing volcanoes in the chain are also still below sea level.",
+          "A seamount can become an island if eruptions build it above the surface.",
+          "Being underwater today does not tell you whether a volcano is young or old."
+        ]
+      },
+      "words": {
+        "hotspot": "an area of volcanism fed by hot material from Earth's interior",
+        "magma": "melted rock below the surface",
+        "vent": "an opening that lets melted rock or gas reach the surface",
+        "viscosity": "a liquid's resistance to flowing",
+        "shield volcano": "a wide volcano with gentle slopes built mostly by spreading lava",
+        "seamount": "an underwater mountain rising from the ocean floor"
+      },
+      "quiz": [
+        {"q": "What age pattern fits a plate moving northwest over a hotspot?", "choices": ["Older volcanoes toward the northwest", "Older volcanoes toward the southeast", "All volcanoes the same age"], "answer": 0, "why": "The plate carries volcanoes northwest after they form near the source."},
+        {"q": "Equal volumes of lava cover different areas. Which comparison of their average thicknesses makes sense?", "choices": ["The flow covering more area is thicker on average", "The flow covering more area is thinner on average", "Both flows have the same average thickness"], "answer": 1, "why": "Spreading the same volume over a larger area reduces its average thickness."},
+        {"q": "Which clue would best distinguish a growing seamount from a much older, inactive one?", "choices": ["It has a rounded outline underwater", "It rises above the nearby ocean floor", "New volcanic rock is forming on it"], "answer": 2, "why": "New volcanic rock records recent activity, but shape and depth alone do not reveal age."},
+        {"q": "Two volcanoes have equal summit elevations, but one has a deeper underwater base. How do their base-to-summit heights compare?", "choices": ["The volcano with the deeper base is taller", "Their base-to-summit heights are equal", "The volcano with the shallower base is taller"], "answer": 0, "why": "Summit elevation leaves out the underwater part, which adds to the total height above the base."},
+        {"q": "Why might a map of visible vents miss some sites of past eruptions?", "choices": ["Every eruption reuses the same summit opening", "Later lava can hide earlier vents", "Visible vents preserve every earlier opening"], "answer": 1, "why": "Lava from later eruptions can cover the surface where an earlier vent opened."}
+      ],
+      "howWeKnow": [
+        "USGS geologists compared rock ages from Kauai and Hawaii Island to test the hotspot model's prediction.",
+        "Park descriptions of Mauna Loa document its broad slopes and separate its height above sea level from its underwater base."
+      ],
+      "openQuestion": "How wide is the deep region feeding the Hawaiian hotspot, and how does that width vary with depth?",
+      "sources": [
+        {"title": "Hotspots: Mantle Thermal Plumes (U.S. Geological Survey)", "url": "https://pubs.usgs.gov/gip/dynamic/hotspots.html"},
+        {"title": "Volcanoes of Hawaii Volcanoes National Park (National Park Service)", "url": "https://www.nps.gov/havo/learn/nature/volcanoes.htm"},
+        {"title": "Mauna Loa (National Park Service)", "url": "https://www.nps.gov/havo/learn/nature/mauna-loa.htm"},
+        {"title": "Lava (National Park Service)", "url": "https://www.nps.gov/havo/learn/nature/lava.htm"},
+        {"title": "Magma (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Magma"}
+      ]
+    }
+  },
+  "caves": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Mammoth Cave in Kentucky has passages below wooded hills.",
+          "One entrance can lead to a much larger system below ground.",
+          "Rain can seep through soil and reach hidden cracks in the rock.",
+          "That water can move underground without forming a stream you see on the surface."
+        ],
+        "s2": [
+          "Limestone is a kind of rock that weakly acidic water can wear away.",
+          "Water picks up a gas called carbon dioxide as it passes through soil.",
+          "Some dissolved gas reacts with the water to make a weak acid.",
+          "That weak acid helps the water dissolve some of the limestone."
+        ],
+        "s3": [
+          "Water can dissolve rock by carrying tiny parts of it away in the liquid.",
+          "The water takes those parts with it as it flows.",
+          "As a crack gets wider, more water may fit through it.",
+          "Over many years, some cracks become wide enough to form rooms or passages."
+        ],
+        "s4": [
+          "A picture of a cave can show where water once dripped.",
+          "Stalactites are solid shapes that grow down from the ceiling.",
+          "Stalagmites are solid mounds that grow upward from the floor.",
+          "A single drip path can help build both shapes."
+        ],
+        "s5": [
+          "Water that once took away stone can also leave some behind.",
+          "A hanging drop can lose some of its carbon dioxide to the cave air.",
+          "Some material in the water can then become solid.",
+          "If deposits from the floor and ceiling meet, they can make a pillar."
+        ]
+      },
+      "words": {
+        "limestone": "a rock that weakly acidic water can slowly dissolve",
+        "dissolve": "to become spread through a liquid as particles too small to see",
+        "stalactites": "mineral shapes that grow down from a cave ceiling",
+        "stalagmites": "mineral shapes that grow up from a cave floor"
+      },
+      "quiz": [
+        {"q": "Why can water passing through soil dissolve more limestone than plain rainwater?", "choices": ["Soil removes the water's dissolved carbon dioxide", "Soil always makes the water less acidic", "It can pick up carbon dioxide and become more acidic"], "answer": 2, "why": "Dissolved carbon dioxide helps make an acid that reacts with limestone."},
+        {"q": "What change can let more water through a limestone crack?", "choices": ["The water slowly widens the crack", "The crack fills with solid rock", "The crack becomes narrower"], "answer": 0, "why": "Water can carry away some of the rock along the walls and make more room."},
+        {"q": "Where could a stalagmite form if water kept dripping from one spot?", "choices": ["Across the ceiling", "On the floor below the drips", "On the floor farthest from the drips"], "answer": 1, "why": "Repeated drops can leave solid material where they land."},
+        {"q": "What might happen if growth keeps bringing a stalactite and a stalagmite closer together?", "choices": ["The gap between them keeps widening", "The floor mound starts shrinking instead", "They can join to make a pillar"], "answer": 2, "why": "The deposit growing down can eventually meet the one growing up."}
+      ],
+      "howWeKnow": [
+        "Park geologists describe how acidic water widens cracks and how cave drips leave solid deposits.",
+        "They compare deposits hanging from ceilings with mounds beneath the drip points."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Nature at Mammoth Cave (National Park Service)", "url": "https://www.nps.gov/maca/learn/nature/index.htm"},
+        {"title": "Solution Caves (National Park Service)", "url": "https://www.nps.gov/subjects/caves/solution-caves.htm"},
+        {"title": "Speleothems (National Park Service)", "url": "https://www.nps.gov/subjects/caves/speleothems.htm"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A solution cave forms underground as water dissolves rock, carrying its material away in the liquid.",
+          "Calcium carbonate is a compound that contains calcium, carbon, and oxygen.",
+          "Limestone is a rock made mostly of calcium carbonate.",
+          "Water can reach underground limestone by following breaks in the rock.",
+          "Mammoth Cave in Kentucky has a network of passages in limestone."
+        ],
+        "s2": [
+          "Carbonic acid is a weak acid that forms when some dissolved carbon dioxide reacts with water.",
+          "Water moving through soil can take up extra carbon dioxide.",
+          "The acidic water reacts with the calcium carbonate in limestone.",
+          "Moving water carries the dissolved material away.",
+          "Widened cracks can allow more water through and continue to enlarge."
+        ],
+        "s3": [
+          "Some solution caves form from water moving down from the surface.",
+          "Other caves form where water rises from deeper underground.",
+          "A hypogene cave is a cave formed by water rising from depth.",
+          "The rising water can have a different chemical makeup from rainwater that filters through soil.",
+          "South Dakota's Jewel Cave is an example with more than 200 miles of mapped passages."
+        ],
+        "s4": [
+          "A speleothem is a mineral deposit that takes shape inside a cave.",
+          "Calcite is a common mineral made of calcium carbonate.",
+          "A ceiling drip can lose carbon dioxide to the surrounding cave air.",
+          "Some dissolved material can then form solid calcite around the edge of the drop.",
+          "Repeated drops can build a narrow tube that hangs from the ceiling."
+        ],
+        "s5": [
+          "A stalactite grows downward from a cave ceiling.",
+          "A stalagmite grows upward where drops land on a cave floor.",
+          "A falling drop may still carry dissolved material after leaving a ceiling deposit.",
+          "Material left on the floor can build a second deposit beneath the first.",
+          "The two deposits can eventually meet and form a single column."
+        ]
+      },
+      "words": {
+        "solution cave": "a cave made as water dissolves rock",
+        "calcium carbonate": "a compound of calcium, carbon, and oxygen common in limestone",
+        "carbonic acid": "a weak acid formed from water and dissolved carbon dioxide",
+        "hypogene cave": "a cave shaped by water that rose from deep underground",
+        "speleothem": "a mineral deposit that formed inside a cave",
+        "calcite": "a common mineral made of calcium carbonate"
+      },
+      "quiz": [
+        {"q": "What could happen if a widened crack lets more acidic water reach fresh limestone?", "choices": ["The passage could widen further", "The faster flow would prevent further dissolving", "The opening would automatically seal with new limestone"], "answer": 0, "why": "More acidic water in contact with the rock can carry more dissolved material away."},
+        {"q": "Which observation would best support upward flow as the cause of a cave's passages?", "choices": ["Rain sometimes falls above the cave", "The cave is in limestone", "The passage pattern traces a path from a deeper water source"], "answer": 2, "why": "A connection to rising water helps distinguish this origin from water entering from above."},
+        {"q": "What can happen when a drip carrying dissolved limestone loses carbon dioxide to the cave air?", "choices": ["The drip becomes more acidic and dissolves more limestone", "Some dissolved material forms solid calcite", "The dissolved material must all remain in the water"], "answer": 1, "why": "Carbon dioxide loss can allow calcium carbonate to leave the water as solid calcite."},
+        {"q": "Why might a floor mound grow directly beneath a ceiling deposit?", "choices": ["Both receive material from the same path of dripping water", "Only water flowing sideways along the floor supplies both", "All dissolved material leaves the water before drops fall"], "answer": 0, "why": "Drops can add material on the ceiling before falling and leaving more material below."},
+        {"q": "If explorers connect a newly surveyed passage to Jewel Cave, what would the extra mapped length show?", "choices": ["The passage must have formed since the last survey", "The cave has started dissolving more slowly", "The known network is longer than the earlier survey showed"], "answer": 2, "why": "A cave map records passages people have measured, not when those passages formed."}
+      ],
+      "howWeKnow": [
+        "Cave surveys map the lengths of explored passages, providing a minimum size for Jewel Cave's network.",
+        "The National Park Service describes hollow ceiling tubes and solid floor mounds that record different ways dripping water leaves minerals."
+      ],
+      "openQuestion": "How much of Jewel Cave's passage network remains beyond the connections that surveyors have mapped?",
+      "sources": [
+        {"title": "Nature at Mammoth Cave (National Park Service)", "url": "https://www.nps.gov/maca/learn/nature/index.htm"},
+        {"title": "Solution Caves (National Park Service)", "url": "https://www.nps.gov/subjects/caves/solution-caves.htm"},
+        {"title": "Speleothems (National Park Service)", "url": "https://www.nps.gov/subjects/caves/speleothems.htm"},
+        {"title": "Jewel Cave National Monument (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Jewel_Cave_National_Monument"},
+        {"title": "Calcite (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Calcite"}
+      ]
+    }
+  },
+  "canyons": {
+    "2": {
+      "sections": {
+        "s1": [
+          "In northern Arizona, the Colorado River flows through the Grand Canyon.",
+          "On a map, follow the river as it winds below the surrounding land.",
+          "Smaller streams have cut side canyons that join the main one.",
+          "A map showing heights helps explain why the river looks small from above."
+        ],
+        "s2": [
+          "The rim is the upper edge of a canyon.",
+          "From the rim, the walls may look striped.",
+          "Each broad stripe can mark a layer of a different kind of rock.",
+          "Rock that wears away easily can leave gentler slopes below harder cliffs."
+        ],
+        "s3": [
+          "Uplift is the rising of a wide area of land.",
+          "Uplift raised the region where the Grand Canyon now lies.",
+          "As the Colorado River crossed the region, it cut into rock below it.",
+          "Sand and stones in the water could scrape away more rock along the bottom."
+        ],
+        "s4": [
+          "The riverbed is the ground beneath a river.",
+          "Cutting into the riverbed deepens the canyon.",
+          "Pieces of rock can also break off from the walls.",
+          "When water carries that loose rock away, the canyon can grow wider."
+        ],
+        "s5": [
+          "A fossil is a preserved trace or part of something that lived long ago.",
+          "Some rocks near the rim were once on an ocean floor.",
+          "Fossils of sea animals in these rocks are clues to that older setting.",
+          "The rocks formed long before the river cut the canyon that shows them."
+        ]
+      },
+      "words": {
+        "rim": "the high edge at the top of a canyon",
+        "uplift": "upward movement of land",
+        "riverbed": "the ground a river flows over",
+        "fossil": "preserved remains or traces of an organism from long ago"
+      },
+      "quiz": [
+        {"q": "Why can stripes in a canyon wall look different from one another?", "choices": ["They can be made of different kinds of rock", "Every stripe is the same material formed in the same setting", "Sunlight alone makes identical layers look different"], "answer": 0, "why": "Layers can come from materials that formed in different settings."},
+        {"q": "What can sand carried by a river do to rock below the water?", "choices": ["It can protect the bed while staying suspended above it", "It can scrape the rock in the riverbed", "It can only scrape the walls above the water"], "answer": 1, "why": "Moving grains rub against the bed and can wear it down."},
+        {"q": "What best explains sea-animal fossils inside rock high above the Colorado River?", "choices": ["The rock formed in a freshwater river like today's", "The animals lived on dry land when that rock formed", "That rock formed under a sea and the land later rose"], "answer": 2, "why": "The fossils tell where the rock formed, not where it is now."},
+        {"q": "What could make a canyon wider without cutting its floor lower?", "choices": ["Rocks break from the walls and are carried away", "Sand piles up in the middle of the river", "The river cuts deeper in the same narrow channel"], "answer": 0, "why": "Removing rock from the sides lets the walls move farther apart."}
+      ],
+      "howWeKnow": [
+        "Park geologists use fossils and rock layers to reconstruct environments that existed before the canyon.",
+        "They also track where the river and its side streams continue to cut rock."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Geology of Grand Canyon National Park (National Park Service)", "url": "https://www.nps.gov/grca/learn/nature/grca-geology.htm"},
+        {"title": "Grand Canyon Geologic Activity (National Park Service)", "url": "https://www.nps.gov/grca/learn/nature/geologicactivity.htm"},
+        {"title": "Geologic Formations of Grand Canyon National Park (National Park Service)", "url": "https://www.nps.gov/grca/learn/nature/geologicformations.htm"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A plateau is a broad area of high land that is mostly flat on top.",
+          "The Colorado River crosses the high Colorado Plateau in northern Arizona.",
+          "From above, the main canyon branches where smaller streams join it.",
+          "A tributary is a stream that flows into a larger stream or river.",
+          "Tributaries can carry loose rock and sand into the main canyon."
+        ],
+        "s2": [
+          "Strata are layers of rock.",
+          "The Kaibab Limestone lies at the rim in much of Grand Canyon National Park.",
+          "It preserves evidence that these rocks formed beneath a sea.",
+          "Uplift is the upward movement of Earth's surface.",
+          "The ancient seafloor rock now reaches elevations as high as 9,000 feet on the Colorado Plateau."
+        ],
+        "s3": [
+          "Incision is the deepening of a river channel as the river cuts into its bed.",
+          "Moving sand and stones can scrape bits from the underlying rock.",
+          "Scientists estimate that the Colorado River began cutting the connected canyon about five to six million years ago.",
+          "Some rocks in the inner gorge formed nearly two billion years ago.",
+          "Dating a rock does not directly tell us when the river exposed it."
+        ],
+        "s4": [
+          "Weathering is the breakdown of rock in place.",
+          "Loosened pieces can fall from the walls onto slopes or the canyon floor.",
+          "Streams can carry that loose material away.",
+          "Layers that resist wear can form cliffs above more easily worn slopes.",
+          "Different rates of wear help give parts of the canyon wall a stepped profile."
+        ],
+        "s5": [
+          "Volcanic eruptions once sent lava into the western Grand Canyon.",
+          "Solidified lava sometimes blocked the Colorado River.",
+          "Some lava dams rose more than 1,000 feet.",
+          "The barriers held back water and formed lakes upstream.",
+          "Over time the river cut through much of the rock that had blocked it."
+        ]
+      },
+      "words": {
+        "plateau": "a wide area of high land with a mostly flat top",
+        "tributary": "a stream that joins a larger river or stream",
+        "strata": "layers of rock",
+        "uplift": "upward movement of Earth's surface",
+        "incision": "downward cutting that deepens a river channel",
+        "weathering": "breakdown of rock where it is"
+      },
+      "quiz": [
+        {"q": "What best explains an ancient seafloor layer lying high on the Colorado Plateau?", "choices": ["Erosion raised the layer by cutting the riverbed deeper", "Uplift raised the rocks after the layer formed", "A falling sea level alone explains all of its present height"], "answer": 1, "why": "Rock formed in a marine setting can later rise with the land."},
+        {"q": "How can rock in a canyon wall be nearly two billion years old if the river is much younger?", "choices": ["The river cut through rock that was already there", "The rock and the canyon formed at the same time", "The exposed rock formed after the river cut the canyon"], "answer": 0, "why": "The rock had to form before the river cut through it."},
+        {"q": "Which observation would support the idea that different rock layers wear away at different rates?", "choices": ["A slope has the same angle across every layer", "The sun lights one side before the other", "The same layer repeatedly forms a ledge above a gentler slope"], "answer": 2, "why": "Repeated ledges indicate that one rock layer resists wear better than the layer below it."},
+        {"q": "Where would water first collect when lava blocked the flowing Colorado River?", "choices": ["Only downstream of the new barrier", "Upstream of the new barrier", "Equally on both sides of the barrier"], "answer": 1, "why": "Flow entering from upstream backs up behind the dam."},
+        {"q": "How would the shape change if the river cut down while loose rock also fell from both walls?", "choices": ["The canyon could become both deeper and wider", "The canyon could become shallower and narrower", "Lowering the bed would prevent any widening"], "answer": 0, "why": "Cutting lowers the bed while rock falling away makes the walls recede."}
+      ],
+      "howWeKnow": [
+        "Park geologists compare the ages of exposed strata with evidence for the much later establishment of the Colorado River.",
+        "Remnants of lava in the western canyon show that eruptions once blocked a river already flowing through it."
+      ],
+      "openQuestion": "What combination of processes lifted the Colorado Plateau while leaving so many of its rock layers nearly flat?",
+      "sources": [
+        {"title": "Geology of Grand Canyon National Park (National Park Service)", "url": "https://www.nps.gov/grca/learn/nature/grca-geology.htm"},
+        {"title": "Grand Canyon Geologic Activity (National Park Service)", "url": "https://www.nps.gov/grca/learn/nature/geologicactivity.htm"},
+        {"title": "Geologic Formations of Grand Canyon National Park (National Park Service)", "url": "https://www.nps.gov/grca/learn/nature/geologicformations.htm"}
+      ]
+    }
+  }
+}

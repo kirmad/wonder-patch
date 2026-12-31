@@ -1,0 +1,148 @@
+{
+  "digest": "67760e3afbbca88e78de841e0d1c2fb37e3082e728ce504fc2eb6c5011788423",
+  "entries": {
+    "boiling": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e: Phase Transitions",
+          "url": "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions"
+        },
+        {
+          "title": "OpenStax Chemistry 2e: Solubility",
+          "url": "https://openstax.org/books/chemistry-2e/pages/11-3-solubility"
+        },
+        {
+          "title": "Wikipedia: Nucleate Boiling",
+          "url": "https://en.wikipedia.org/wiki/Nucleate_boiling"
+        },
+        {
+          "title": "USGS: Condensation and the Water Cycle",
+          "url": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle"
+        }
+      ],
+      "fixes": [
+        "Restricted the nearly constant boiling-temperature statement to pure water at steady pressure, matching the scope of OpenStax's phase-transition explanation.",
+        "Added OpenStax's solubility photographs as evidence for dissolved-air bubbles during warming, distinct from vapor bubbles during boiling.",
+        "Confirmed the approximately 100 degrees Celsius boiling point at approximately 101 kilopascals, pressure-dependent cooking explanation, bubble collapse in cooler liquid, and all answer keys against OpenStax and the nucleate-boiling reference."
+      ],
+      "uncertain": [
+        "The nucleate-boiling reference describes incomplete understanding of bubble interactions; the surface-pattern question remains exploratory rather than claiming one universally best design."
+      ],
+      "level1Differences": []
+    },
+    "condensation": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "USGS: Condensation and the Water Cycle",
+          "url": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle"
+        },
+        {
+          "title": "National Weather Service: Dew Point vs Humidity",
+          "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity"
+        },
+        {
+          "title": "OpenStax Chemistry 2e: Phase Transitions",
+          "url": "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions"
+        },
+        {
+          "title": "Wikipedia: Dew",
+          "url": "https://en.wikipedia.org/wiki/Dew"
+        },
+        {
+          "title": "Wikipedia: Adiabatic Process",
+          "url": "https://en.wikipedia.org/wiki/Adiabatic_process"
+        },
+        {
+          "title": "NASA Earth Observatory: Aerosols: Tiny Particles, Big Impact",
+          "url": "https://science.nasa.gov/earth/earth-observatory/aerosols/"
+        }
+      ],
+      "fixes": [
+        "Added the unchanged-pressure condition to the dew-point definition, as specified by the National Weather Service.",
+        "Made the cup comparison conditional rather than guaranteeing droplets, and clarified the condensation quiz's distinction from leaks or spills.",
+        "Added directly read references for radiative dew formation and expansion cooling; confirmed that 10 micrometers equals one hundredth of a millimeter.",
+        "Added NASA-backed depth about particle numbers and droplet formation, improved the salt-particle distractors, and replaced the unsupported, narrowly localized fog question with an established particle-cloud research question."
+      ],
+      "uncertain": [
+        "NASA describes particle-cloud effects as dependent on particle properties and environmental conditions; the open question makes no definite rainfall prediction."
+      ],
+      "level1Differences": []
+    },
+    "sublimation": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e: Phase Transitions",
+          "url": "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions"
+        },
+        {
+          "title": "USGS: Sublimation and the Water Cycle",
+          "url": "https://www.usgs.gov/water-science-school/science/sublimation-and-water-cycle"
+        },
+        {
+          "title": "Rutgers University: Fog Formation",
+          "url": "https://chem.sas.rutgers.edu/cldf-demos/1029-cldf-demo-fog-formation"
+        },
+        {
+          "title": "NSF NCAR Earth Observing Laboratory: Sublimation of Snow",
+          "url": "https://www.eol.ucar.edu/field_projects/sos"
+        }
+      ],
+      "fixes": [
+        "Clarified solid-particle motion as vibration around fixed positions rather than wording that might imply movement between positions.",
+        "Controlled energy input in the snow-comparison question because USGS identifies both energy supply and dry wind as relevant; improved the mist-evidence distractors.",
+        "Confirmed dry ice's approximately minus 78.5 degrees Celsius sublimation temperature, atmospheric-pressure scope, deposition, and the water-droplet origin of the mist.",
+        "Verified the Colorado project's November 2022 to June 2023 dates and its wind, surface-flux, energy-balance, and snow-scan methods against EOL."
+      ],
+      "uncertain": [
+        "EOL's project addresses snow-loss measurements across differing terrain and conditions; future basin-specific sublimation shares are left as an open question, not assigned a fixed percentage."
+      ],
+      "level1Differences": []
+    },
+    "plasma-state": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "U.S. Department of Energy: DOE Explains Plasma",
+          "url": "https://www.energy.gov/science/doe-explainsplasma"
+        },
+        {
+          "title": "NASA: Sun Facts",
+          "url": "https://science.nasa.gov/sun/facts/"
+        },
+        {
+          "title": "NASA: Parker Solar Probe",
+          "url": "https://science.nasa.gov/mission/parker-solar-probe/"
+        },
+        {
+          "title": "Wikipedia: Neon Sign",
+          "url": "https://en.wikipedia.org/wiki/Neon_sign"
+        },
+        {
+          "title": "Wikipedia: Glow Discharge",
+          "url": "https://en.wikipedia.org/wiki/Glow_discharge"
+        },
+        {
+          "title": "Wikipedia: Nonthermal Plasma",
+          "url": "https://en.wikipedia.org/wiki/Nonthermal_plasma"
+        },
+        {
+          "title": "Cleveland Clinic: Plasma",
+          "url": "https://my.clevelandclinic.org/health/body/22865-plasma"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible quiz distractors with misconceptions about ionization, charge balance, excitation, sign color, and magnetic guidance.",
+        "Specified an initially neutral atom in the excitation question and uncoated, colorless tubes in the color comparison, avoiding ambiguity from charged atoms or fluorescent coatings.",
+        "Added directly read references for excitation without ionization and energetic electrons in cooler gas; kept the coronal-heating question within NASA's explicitly unresolved scope.",
+        "Verified NASA's approximately 5,500 degrees Celsius photosphere, approximately 2 million degrees Celsius corona, and 2021 direct coronal sampling; independently confirmed Level 1's separate meaning of liquid blood plasma."
+      ],
+      "uncertain": [
+        "NASA identifies the source of coronal heating as unresolved; the text does not select a single heating mechanism."
+      ],
+      "level1Differences": []
+    }
+  }
+}

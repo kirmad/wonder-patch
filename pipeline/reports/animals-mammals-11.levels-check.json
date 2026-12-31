@@ -1,0 +1,196 @@
+{
+  "digest": "313dd67bc7217672d04b213498ed7797f66b544ea87beb314045521239167cce",
+  "entries": {
+    "south-american-sea-lion": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: South American sea lion",
+          "url": "https://animaldiversity.org/accounts/Otaria_flavescens/"
+        },
+        {
+          "title": "GBIF: accepted name and classification of Otaria byronia",
+          "url": "https://api.gbif.org/v1/species/match?name=Otaria+byronia&strict=true"
+        },
+        {
+          "title": "Society for Marine Mammalogy: species checklist and Otaria naming notes",
+          "url": "https://marinemammalscience.org/science-and-publications/list-marine-mammal-species-subspecies/"
+        },
+        {
+          "title": "Europe PMC: independently read abstracts of the 2020 feeding and 2024 blubber-chemistry studies",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A32235837+OR+EXT_ID%3A39667209+OR+EXT_ID%3A20685695+OR+EXT_ID%3A30799500+OR+EXT_ID%3A37231996+OR+EXT_ID%3A33199633+OR+EXT_ID%3A41029446%29&resultType=core&format=json&pageSize=20"
+        }
+      ],
+      "fixes": [
+        "Separated the Level 3 fatty-acid definition from the dietary-transfer explanation; the 2020 study supports the regional comparison, not identification of an exact meal.",
+        "Replaced implausible walking and cooling distractors while preserving correct answer positions.",
+        "Identified research citations as abstracts and used DOI identifiers supplied by Europe PMC instead of inaccessible PubMed pages.",
+        "Confirmed Otaria byronia, Mammalia, Carnivora, and Otariidae against GBIF and the Society for Marine Mammalogy."
+      ],
+      "uncertain": [
+        "The Society for Marine Mammalogy accepts Otaria byronia but documents continued use of Otaria flavescens; both names in the reading refer to this species.",
+        "The 2024 abstract attributes blubber variation potentially to both food and temperature-related metabolism; their relative contributions remain unresolved."
+      ],
+      "level1Differences": []
+    },
+    "australian-sea-lion": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian sea lion: classification, distribution, diet, and breeding",
+          "url": "https://en.wikipedia.org/wiki/Australian_sea_lion"
+        },
+        {
+          "title": "GBIF: accepted name and classification of Neophoca cinerea",
+          "url": "https://api.gbif.org/v1/species/match?name=Neophoca+cinerea&strict=true"
+        },
+        {
+          "title": "Europe PMC: independently read abstracts of the 2010 scent-recognition and 2019 scent-chemistry studies",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A32235837+OR+EXT_ID%3A39667209+OR+EXT_ID%3A20685695+OR+EXT_ID%3A30799500+OR+EXT_ID%3A37231996+OR+EXT_ID%3A33199633+OR+EXT_ID%3A41029446%29&resultType=core&format=json&pageSize=20"
+        }
+      ],
+      "fixes": [
+        "Clarified that Seal Bay evidence included hard prey remains in stomach samples and regurgitated food; separated the sampling method from the benthic-prey finding.",
+        "Revised Level 2 breeding and maternal-feeding distractors without changing the supported approximately 18-month colony cycle.",
+        "Identified the independently read research as abstracts and supplied their verified DOI identifiers.",
+        "Confirmed Neophoca cinerea, Mammalia, Carnivora, and Otariidae against GBIF."
+      ],
+      "uncertain": [
+        "The 2010 experiment establishes recognition from scent alone under its test conditions, not that smell is the only cue used naturally.",
+        "The 2019 chemical-profile study explicitly leaves the underlying recognition process incompletely understood; the open question remains appropriately unresolved."
+      ],
+      "level1Differences": []
+    },
+    "new-zealand-sea-lion": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "New Zealand sea lion: body measurements, breeding range, and inland movements",
+          "url": "https://en.wikipedia.org/wiki/New_Zealand_sea_lion"
+        },
+        {
+          "title": "New Zealand Geographic: Sea lions, pride of the southern seas",
+          "url": "https://www.nzgeo.com/stories/sea-lions-pride-of-the-southern-seas/"
+        },
+        {
+          "title": "GBIF: accepted name and classification of Phocarctos hookeri",
+          "url": "https://api.gbif.org/v1/species/match?name=Phocarctos+hookeri&strict=true"
+        },
+        {
+          "title": "OpenAlex: indexed abstract of the 2025 New Zealand sea lion whisker-isotope study",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.jembe.2025.152121"
+        }
+      ],
+      "fixes": [
+        "Separated the first explanation of recolonization from the inference based on the recorded 1993 mainland birth.",
+        "Replaced implausible diet, walking, and breeding-establishment distractors with relevant alternatives.",
+        "Changed the isotope citation to the independently accessible indexed abstract, which confirms 160 pup whiskers from five breeding areas.",
+        "Confirmed Phocarctos hookeri, Mammalia, Carnivora, and Otariidae against GBIF."
+      ],
+      "uncertain": [
+        "The 2025 abstract identifies maternal prey use and regional isotope baselines among several possible explanations; whisker differences alone do not identify their separate contributions.",
+        "The historical New Zealand Geographic account supports observed births and inland behavior, but its old population estimates were not used."
+      ],
+      "level1Differences": []
+    },
+    "spotted-seal": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: spotted seal biology and scientific classification",
+          "url": "https://www.fisheries.noaa.gov/species/spotted-seal"
+        },
+        {
+          "title": "Spotted seal: flipper propulsion, juvenile prey, and molting gatherings",
+          "url": "https://en.wikipedia.org/wiki/Spotted_seal"
+        },
+        {
+          "title": "GBIF: accepted name and classification of Phoca largha",
+          "url": "https://api.gbif.org/v1/species/match?name=Phoca+largha&strict=true"
+        },
+        {
+          "title": "Europe PMC: independently read abstract of the Yellow Sea seasonal tracking study",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A32235837+OR+EXT_ID%3A39667209+OR+EXT_ID%3A20685695+OR+EXT_ID%3A30799500+OR+EXT_ID%3A37231996+OR+EXT_ID%3A33199633+OR+EXT_ID%3A41029446%29&resultType=core&format=json&pageSize=20"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible coat-growth and seasonal-map distractors; rewrote the early-breakup question as an evidence comparison grounded in NOAA's post-weaning ice dependence.",
+        "Retained NOAA's three-to-six-week nursing range and the limited scope of the Yellow Sea tracking results.",
+        "Identified the tracking citation as an independently read abstract and supplied its verified DOI identifier.",
+        "Confirmed Phoca largha, Mammalia, Carnivora, and Phocidae against both NOAA and GBIF."
+      ],
+      "uncertain": [
+        "The tracking study describes the Yellow Sea population, not every spotted seal population.",
+        "NOAA documents continued partial ice dependence after weaning but does not establish which replacement shore sites will support pups successfully after unusually early breakup."
+      ],
+      "level1Differences": []
+    },
+    "ringed-seal": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: ringed seal biology, regional birth shelters, and classification",
+          "url": "https://www.fisheries.noaa.gov/species/ringed-seal"
+        },
+        {
+          "title": "Society for Marine Mammalogy: ringed, Ladoga, and Saimaa seal taxonomy",
+          "url": "https://marinemammalscience.org/science-and-publications/list-marine-mammal-species-subspecies/"
+        },
+        {
+          "title": "GBIF: accepted name and classification of Pusa hispida",
+          "url": "https://api.gbif.org/v1/species/match?name=Pusa+hispida&strict=true"
+        }
+      ],
+      "fixes": [
+        "Separated first-use explanations of foreflippers and invertebrates from the associated body and diet facts.",
+        "Reworked distractors and the multiple-breathing-hole question into a comparison of plausible field observations.",
+        "Confirmed the approximately 1.8-metre ice measurement against NOAA's six feet or more, retaining the lower-bound wording.",
+        "Confirmed Pusa hispida, Mammalia, Carnivora, and Phocidae; retained Ladoga within the species and explicitly explained differing treatments of Saimaa."
+      ],
+      "uncertain": [
+        "The Society for Marine Mammalogy now lists Saimaa as Pusa saimensis, whereas NOAA still treats it as a ringed seal subspecies; the checklist also records reservations among some committee members.",
+        "Reliable future Arctic birth shelter under reduced snow cover is not established by observations of current regional shelter use."
+      ],
+      "level1Differences": [
+        "Qualify the Level 1 snow-den description as typical where snow permits, rather than applicable throughout the range. NOAA says Okhotsk mothers apparently rely mainly on ice hummocks, although snow-lair use has been reported."
+      ]
+    },
+    "baikal-seal": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Baikal seal range, ice use, and pup development",
+          "url": "https://animaldiversity.org/accounts/Pusa_sibirica/"
+        },
+        {
+          "title": "Baikal seal: adult length, fish prey, and possible prehistoric origins",
+          "url": "https://en.wikipedia.org/wiki/Baikal_seal"
+        },
+        {
+          "title": "GBIF: accepted name and classification of Pusa sibirica",
+          "url": "https://api.gbif.org/v1/species/match?name=Pusa+sibirica&strict=true"
+        },
+        {
+          "title": "Europe PMC: independently read abstracts of the 2020 amphipod-feeding and 2025 search-behavior studies",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A32235837+OR+EXT_ID%3A39667209+OR+EXT_ID%3A20685695+OR+EXT_ID%3A30799500+OR+EXT_ID%3A37231996+OR+EXT_ID%3A33199633+OR+EXT_ID%3A41029446%29&resultType=core&format=json&pageSize=20"
+        }
+      ],
+      "fixes": [
+        "Made Level 2 explicitly distinguish catching amphipods individually from swallowing or filtering a whole group, following the 2020 camera-and-teeth study.",
+        "Expanded the Level 3 endemic range to include connected rivers documented by Animal Diversity Web.",
+        "Separated first-use explanations of amphipods and lanugo from feeding and coat-color facts.",
+        "Clarified that the 2025 movement study estimated catches using body acceleration checked against video; described shorter horizontal movement rather than implying identical dive positions.",
+        "Improved distractors, identified abstract-only research access, and added the search-behavior source to Level 2 because its explanation also uses that evidence.",
+        "Confirmed Pusa sibirica, Mammalia, Carnivora, and Phocidae against GBIF."
+      ],
+      "uncertain": [
+        "The mean of 57 amphipods per observed feeding dive does not establish the annual energy share from amphipods.",
+        "The prehistoric route into Lake Baikal remains uncertain; modern tracking cannot resolve past water connections.",
+        "Wikipedia describes the amphipod behavior as filter-feeding, but the original 2020 abstract explicitly identifies single-prey, nonfilter feeding; the primary research takes precedence."
+      ],
+      "level1Differences": [
+        "Replace or clarify Level 1's statement that the seal can 'strain tiny swimming animals from the water.' The 2020 study records individual amphipod captures, with comb-like teeth allowing water to escape while prey is retained, not bulk capture by filtering a swarm."
+      ]
+    }
+  }
+}

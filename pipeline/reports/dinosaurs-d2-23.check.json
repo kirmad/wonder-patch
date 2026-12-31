@@ -1,0 +1,92 @@
+{
+  "yandusaurus": {
+    "checked": true,
+    "fixes": [
+      "Two bicycles lined up -> two small bicycles; clarifies the approximate comparison for the three-meter estimate, https://en.wikipedia.org/wiki/Yandusaurus",
+      "One length estimate without alternatives -> notes that other estimates are longer; Wikipedia reports estimates of 3, 3.2 and 3.8 meters, https://en.wikipedia.org/wiki/Yandusaurus"
+    ],
+    "unsure": [
+      "Exact length is uncertain because the skeleton is incomplete and damaged. The three-meter estimate is retained as a guess, not a measured complete skeleton.",
+      "Wikipedia and Open Paleo disagree about the fossil-bearing member of the Shaximiao Formation and give different age ranges. The child-facing text therefore retains Jurassic without a precise numerical age or formation member: https://en.wikipedia.org/wiki/Yandusaurus ; https://open-paleo.org/genus/yandusaurus/",
+      "Compared all text, facts, quiz answers and glossary meanings with the Wikipedia API extract and Open Paleo record. The name, vertical tooth ridges, two-legged movement, likely plant diet, locality, machinery damage and museum recovery are supported; exact foods remain unknown."
+    ]
+  },
+  "yueosaurus": {
+    "checked": true,
+    "fixes": [
+      "Around 100 million years ago -> Cretaceous; exact age uncertain, in both the section and fact box. Available sources give broad geological-stage ranges rather than a precise fossil date: https://en.wikipedia.org/wiki/Yueosaurus ; https://open-paleo.org/genus/yueosaurus/ ; https://www.sciencedirect.com/science/article/abs/pii/S0195667111001790"
+    ],
+    "unsure": [
+      "The one-meter length and guitar comparison remain qualified estimates, supported by the fetched Open Paleo record rather than a complete skeleton.",
+      "Exact relationships are disputed. The job's Orodrominae lead is not established by the fetched sources, so no such classification is added.",
+      "Compared all text, facts, quiz answers and glossary meanings with the Wikipedia API extract and Open Paleo record. These support the name, Tiantai locality, partial articulated skeleton, ribs, limb bones, absence of a skull, likely plant diet and two-legged movement. The publisher blocked direct article access; a separately fetched search result supplied its abstract, which gives Aptian-Cenomanian rather than Wikipedia's Albian-Cenomanian."
+    ]
+  },
+  "ondogurvel": {
+    "checked": true,
+    "fixes": [
+      "Foot bones fused where they touched -> fused along much of their length; avoids implying that their entire lengths were fused. The detailed diagnosis specifies contact over two thirds of their length: https://open-paleo.org/genus/ondogurvel/"
+    ],
+    "unsure": [
+      "The 80-centimeter length and skateboard comparison are approximate estimates supported by the fetched Open Paleo record.",
+      "Long legs support an inference about running, not a measured running speed. Exact food remains unknown.",
+      "Compared all text, facts, quiz answers and glossary meanings with the Wikipedia API extract and Open Paleo record. These support the Mongolian name meaning, southern Mongolian locality, Late Cretaceous age, partial skeleton, hand and hip material, two-legged movement and distinctive foot-bone fusion. Direct access to the original description was blocked: https://www.sciencedirect.com/science/article/pii/S0195667122000325"
+    ]
+  },
+  "parvicursor": {
+    "checked": true,
+    "fixes": [
+      "Nearly all of one back leg -> hip bones and parts of a back leg; states the securely verified preserved material without claiming unsupported completeness: https://en.wikipedia.org/wiki/Parvicursor ; https://api.figshare.com/v2/articles/18665634",
+      "The youngster was as long as a bowling pin -> it may have been that long; emphasizes that the 39-centimeter length is reconstructed from incomplete remains, https://en.wikipedia.org/wiki/Parvicursor",
+      "Quiz asking which part was almost complete -> quiz asking which bones were present; correct answer and explanation now refer to back leg bones, https://en.wikipedia.org/wiki/Parvicursor"
+    ],
+    "unsure": [
+      "Adult size and exact food are unknown. Possible insect-digging is described only for relatives and remains a hypothesis.",
+      "Compared all text, facts, quiz answers and glossary meanings with the Wikipedia API extract and the 2022 reappraisal abstract fetched through Figshare's public API. The latter explicitly confirms unfused hip bones and juvenile status. The name, locality, Late Cretaceous age, slender running legs and approximate juvenile length are supported."
+    ]
+  },
+  "shishugounykus": {
+    "checked": true,
+    "fixes": [
+      "Likely ate small animals -> may have eaten insects or other small animals; explicitly states that exact meals remain unknown rather than presenting a dietary inference as established, https://pmc.ncbi.nlm.nih.gov/articles/PMC6692367/ ; https://open-paleo.org/genus/shishugounykus/",
+      "Partial preservation left implicit -> explicitly says scientists have only part of the skeleton, https://pmc.ncbi.nlm.nih.gov/articles/PMC6692367/"
+    ],
+    "unsure": [
+      "Its exact relationships remain debated; the Wikipedia API extract notes that its alvarezsaurian placement has been questioned.",
+      "The 1.4-meter length and bathtub comparison remain approximate, supported by the fetched Open Paleo record. Its direct-feather-evidence flag is not corroborated by the original description and is not adopted.",
+      "Compared all text, facts, quiz answers and glossary meanings with the Wikipedia API extract, Open Paleo record and original 2019 description. The primary paper supports the name, nearly complete hand, two similarly sized hand claws, leg and rib remains, Xinjiang locality and approximately 160.2-million-year fossil-bed estimate; the rounded 160-million-year date is retained."
+    ]
+  },
+  "trierarchuncus": {
+    "checked": true,
+    "fixes": [
+      "Probably had short arms and feathers like its cousins -> separates the arm inference from the feather inference and calls feathers a guess based on relatives. The known material is fragmentary bones, not a preserved feathered body: https://en.wikipedia.org/wiki/Trierarchuncus",
+      "The claws came from dinosaurs at different growth stages -> the claws may show different growth stages; the original description treats the growth series as an interpretation, https://novataxa.blogspot.com/2020/07/trierarchuncus.html"
+    ],
+    "unsure": [
+      "Full appearance, exact diet and insect-digging behavior are inferred from relatives; the text keeps them qualified.",
+      "Compared all text, facts, quiz answers and glossary meanings with the Wikipedia API extract and the original paper's abstract and highlights reproduced on Novataxa. These support Montana, an age near 66 million years, three hand claws, unusually strong claw curvature, the name's hook component and occurrence near the end of the Cretaceous. Direct publisher access was blocked: https://www.sciencedirect.com/science/article/abs/pii/S0195667120302469"
+    ]
+  },
+  "xiyunykus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Exact diet and arm use remain uncertain; the text presents feeding use as a possibility.",
+      "The two-meter length and couch comparison are rounded estimates; the fetched Open Paleo record gives 2.1 meters. Seven feet is an appropriate rounded conversion.",
+      "Compared all text, facts, quiz answers and glossary meanings with the Wikipedia API extract, Open Paleo record and Chinese Academy of Sciences discovery report. These support the western-claw name, Xinjiang locality, Early Cretaceous age, partial skeleton, robust upper arm, relatively longer arms than later relatives and gradual changes in arm anatomy: https://en.wikipedia.org/wiki/Xiyunykus ; https://open-paleo.org/genus/xiyunykus/ ; https://ivpp.cas.cn/xwdt/ttyw/201812/t20181210_5209565.html"
+    ]
+  },
+  "achillesaurus": {
+    "checked": true,
+    "fixes": [
+      "Tiny marks showed it was still growing -> inner bone layers showed it was still growing; juvenile identification uses the overall bone tissue and lack of growth-ending tissue, not simply the presence of marks, https://pmc.ncbi.nlm.nih.gov/articles/PMC13873395/",
+      "New bone studies -> a newer study; accurately attributes the recent evidence distinguishing Achillesaurus from Alvarezsaurus to the fetched December 2026 study, https://pmc.ncbi.nlm.nih.gov/articles/PMC13873395/"
+    ],
+    "unsure": [
+      "Adult size and exact food remain unknown. The fossil's estimated 40.84 kilograms rounds to 41 kilograms or 90 pounds; the large-dog comparison is reasonable and remains qualified.",
+      "The approximately 85-million-year date is a rounded Santonian age, not a precise date of the animal's death.",
+      "Compared all text, facts, quiz answers and glossary meanings with the Wikipedia API extract and full December 16, 2026 Royal Society Open Science paper. These support the heel-related naming, northern Patagonian locality, partial leg and tail material, tibial sampling, juvenile status, mass estimate and evidence favoring a distinct species: https://en.wikipedia.org/wiki/Achillesaurus ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13873395/"
+    ]
+  }
+}

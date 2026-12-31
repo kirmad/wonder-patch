@@ -1,0 +1,98 @@
+{
+  "arcusaurus": {
+    "checked": true,
+    "fixes": [
+      "Gaps between some bones suggest they were still growing. -> Some bones had not yet joined tightly together. That suggests the dinosaurs were still growing. Distinguishes unfused bone joins from bones simply separating after death; https://en.wikipedia.org/wiki/Arcusaurus (English text fetched through the Wikipedia API).",
+      "Up to about 15 centimeters in the young animals found -> Up to about 15 centimeters in the likely youngsters found. Juvenile status is inferred, not certain; https://en.wikipedia.org/wiki/Arcusaurus and the publisher-indexed text of Yates, Bonnan and Neveling, https://doi.org/10.1080/02724634.2011.560626."
+    ],
+    "unsure": [
+      "Adult body size and exact diet remain uncertain. The pencil comparison concerns an estimated skull length, not a complete skull or adult body. The primary paper's indexed text supports skulls no longer than 150 mm, but its full publisher page was inaccessible.",
+      "Sources differ on the precise Early Jurassic stage. Retained only Early Jurassic rather than adding an unsupported narrow numerical range; https://en.wikipedia.org/wiki/Arcusaurus and https://open-paleo.org/genus/arcusaurus/."
+    ]
+  },
+  "asylosaurus": {
+    "checked": true,
+    "fixes": [
+      "Its known bones do not show what it ate. -> Its bones do not show exactly what it ate. Avoids ruling out cautious dietary inferences; https://en.wikipedia.org/wiki/Asylosaurus (English Wikipedia API text)."
+    ],
+    "unsure": [
+      "Whether Asylosaurus is distinct from other named dinosaurs remains disputed; the page already explains this. The dispute is discussed at https://open-paleo.org/genus/asylosaurus/.",
+      "No exact diet is established by these partial remains. The two-meter length and bed comparison are estimates, not measurements of a complete skeleton; https://en.wikipedia.org/wiki/Asylosaurus."
+    ]
+  },
+  "blikanasaurus": {
+    "checked": true,
+    "fixes": [
+      "shin: the front part of the leg below the knee -> the front of the leg between knee and ankle. Gives clearer anatomical bounds; https://api.dictionaryapi.dev/api/v2/entries/en/shin."
+    ],
+    "unsure": [
+      "Four-meter body length is a rough reconstruction from very incomplete fossils, not a measured skeleton. The size estimate and short, robust foot bones were corroborated with https://open-paleo.org/genus/blikanasaurus/.",
+      "Four-legged walking and plant eating are inferences; retained qualifying language. The exact position among long-necked dinosaur relatives remains disputed, so no narrower classification was added; https://en.wikipedia.org/wiki/Blikanasaurus and https://open-paleo.org/genus/blikanasaurus/."
+    ]
+  },
+  "efraasia": {
+    "checked": true,
+    "fixes": [
+      "One big thigh bone showed how long Efraasia could grow. -> One big thigh bone helped scientists estimate Efraasia's length. Makes the reconstructed length an estimate rather than a directly known maximum; https://en.wikipedia.org/wiki/Efraasia (English Wikipedia API text).",
+      "A large one could stretch as far as two small canoes. -> A large one was roughly as long as three beds. Uses a more familiar approximate comparison for the estimated 6.5-meter length; https://en.wikipedia.org/wiki/Efraasia.",
+      "A bigger thigh bone showed that adults grew much larger. -> A bigger thigh bone helped scientists estimate a larger adult size. Keeps the quiz explanation consistent with the estimated length; https://en.wikipedia.org/wiki/Efraasia.",
+      "thigh: the part of a leg above the knee -> the upper leg, from the hip to the knee. Specifies both ends; https://en.wikipedia.org/wiki/Thigh (English Wikipedia API introduction).",
+      "Sources without an accessible corroborating size/locality record -> added https://open-paleo.org/genus/efraasia/."
+    ],
+    "unsure": [
+      "Whether Efraasia sometimes walked on four feet is disputed; the existing wording correctly says so. Gripping food is a plausible use of its mobile fingers, not observed feeding behavior.",
+      "The adult length is reconstructed from fossils including a larger thigh bone. Retained the approximate 210-million-year date rather than treating it as an exact year; https://en.wikipedia.org/wiki/Efraasia.",
+      "The primary Yates paper was not fully accessible. Its size and locality claims were compared with the fetched Wikipedia article and https://open-paleo.org/genus/efraasia/."
+    ]
+  },
+  "corythoraptor": {
+    "checked": true,
+    "fixes": [
+      "No naming caveat -> added Scientists disagree about whether Corythoraptor needs its own name. It may be the same kind as Huanansaurus. The 2026 analysis proposes one species for the two names; https://academic.oup.com/zoolinnean/article-abstract/206/4/zlag049/8661084 (publisher-indexed abstract), corroborated by the English Wikipedia API article.",
+      "Inaccessible Nature primary-source URL -> accessible full paper at https://pmc.ncbi.nlm.nih.gov/articles/PMC5532250/; added the Hao and Xu naming study to sources."
+    ],
+    "unsure": [
+      "Naming is unsettled: Cau (2024) instead linked Corythoraptor to Banji. Did not rename this topic or present either synonymy as universally accepted; https://en.wikipedia.org/wiki/Corythoraptor and https://open-paleo.org/reference/cau2024a/.",
+      "The crest's display role and exact diet remain uncertain. The known specimen was still growing, so the 1.6-meter estimate and bathtub comparison are not adult maximum sizes; https://pmc.ncbi.nlm.nih.gov/articles/PMC5532250/."
+    ]
+  },
+  "incisivosaurus": {
+    "checked": true,
+    "fixes": [
+      "Sources without a direct skull-scan reference -> added the University of Texas DigiMorph account, https://digimorph.geo.utexas.edu/specimens/Incisivosaurus_gauthieri/."
+    ],
+    "unsure": [
+      "The identity of the feathered juvenile specimens remains uncertain; retained might have been rather than claiming definite Incisivosaurus feathers; https://en.wikipedia.org/wiki/Incisivosaurus.",
+      "A plant diet is inferred from tooth wear, not preserved meals. Other foods cannot be ruled out; https://europepmc.org/article/MED/12239565 and https://en.wikipedia.org/wiki/Incisivosaurus."
+    ]
+  },
+  "infernogallus": {
+    "checked": true,
+    "fixes": [
+      "A grown one weighed about as much as a large turkey. -> The known adult weighed about as much as a large turkey. Limits the estimate to the measured fossil individual; https://pmc.ncbi.nlm.nih.gov/articles/PMC13748659/.",
+      "Scientists do not know exactly which fruits it ate. -> Fruit eating is a guess based on its jaws. Avoids presupposing direct proof of fruit consumption; https://pmc.ncbi.nlm.nih.gov/articles/PMC13748659/.",
+      "Estimated adult weight -> Estimated weight of the known adult. The primary paper estimates 12 plus or minus 3 kilograms for its mature specimen, not every adult; https://pmc.ncbi.nlm.nih.gov/articles/PMC13748659/.",
+      "What did a grown Infernogallus weigh about as much as? / Even fully grown, it weighed about as much as a turkey. -> What matched the known adult's estimated weight? / Its estimated weight matched that of a large turkey. Keeps the quiz tied to the individual estimate and the large-turkey comparison; https://pmc.ncbi.nlm.nih.gov/articles/PMC13748659/.",
+      "mash: press something soft until it breaks into bits -> press food until it becomes soft and squashed. Distinguishes mashing from merely breaking food into pieces; https://api.dictionaryapi.dev/api/v2/entries/en/mash.",
+      "Inaccessible museum news and Nature article URLs -> accessible full primary paper, https://pmc.ncbi.nlm.nih.gov/articles/PMC13748659/."
+    ],
+    "unsure": [
+      "Fruit eating is a functional interpretation of skull and jaw anatomy, not identified fruit remains. The exact foods remain unknown; https://pmc.ncbi.nlm.nih.gov/articles/PMC13748659/.",
+      "The mass estimate for the known mature individual is 9-15 kilograms, centered on 12 kilograms. The turkey comparison is approximate, not a measured equality; https://pmc.ncbi.nlm.nih.gov/articles/PMC13748659/."
+    ]
+  },
+  "anomalipes": {
+    "checked": true,
+    "fixes": [
+      "The bones came from part of one left leg. -> The fossils include bones from a left leg. States the preserved anatomy without first presenting the single-individual inference as certain; https://pmc.ncbi.nlm.nih.gov/articles/PMC5864915/.",
+      "Without a skull, scientists cannot tell what it ate. -> Its few bones do not show exactly what it ate. Avoids implying that dietary inferences always require a skull; https://pmc.ncbi.nlm.nih.gov/articles/PMC5864915/.",
+      "That helped scientists tell they came from one animal. -> That suggests the bones came from one animal. The describing authors infer association from proximity and the absence of other nearby theropod remains; https://pmc.ncbi.nlm.nih.gov/articles/PMC5864915/.",
+      "All the bones came from part of one left leg. -> The fossils include only bones from a left leg. Keeps the quiz explanation about side rather than certainty of individual association; https://pmc.ncbi.nlm.nih.gov/articles/PMC5864915/.",
+      "shin: the front part of the leg below the knee -> the front of the leg between knee and ankle. Gives clearer anatomical bounds; https://api.dictionaryapi.dev/api/v2/entries/en/shin."
+    ],
+    "unsure": [
+      "Body length and precise diet are not securely established from this partial hindlimb. The spoon comparison concerns one metatarsal, not the whole foot or body; https://pmc.ncbi.nlm.nih.gov/articles/PMC5864915/.",
+      "Assignment of all the bones to one animal is an inference from their close association and the absence of other nearby theropod remains, rather than an articulated skeleton; https://pmc.ncbi.nlm.nih.gov/articles/PMC5864915/."
+    ]
+  }
+}

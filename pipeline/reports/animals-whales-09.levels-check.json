@@ -1,0 +1,142 @@
+{
+  "digest": "dfce018ca2cf6aa1f62cd485a88685937dabc76072b2112dc5a90c438bd93ea4",
+  "entries": {
+    "blue-whale": {
+      "checked": true,
+      "sources": [
+        {"title": "NOAA Fisheries: Blue Whale", "url": "https://www.fisheries.noaa.gov/species/blue-whale"},
+        {"title": "World Cetacea Database: accepted Balaenoptera musculus record and classification", "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Balaenoptera%20musculus?like=false&marine_only=true"},
+        {"title": "Blue whale: size, anatomy, and reproduction, read through MediaWiki extracts", "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&prop=extracts&explaintext=1&titles=Blue+whale%7CHumpback+whale%7COrca%7CCommon+bottlenose+dolphin%7CFin+whale%7CSei+whale"},
+        {"title": "Blue whales optimize foraging efficiency by balancing oxygen use and energy gain as a function of prey density: research abstract", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126/sciadv.1500469&format=json&resultType=core"},
+        {"title": "Society for Marine Mammalogy: List of Marine Mammal Species and Subspecies", "url": "https://marinemammalscience.org/science-and-publications/list-marine-mammal-species-subspecies/"}
+      ],
+      "fixes": [
+        "Changed the Level 2 age statement to cessation of nursing, which is what NOAA estimates at six to seven months; that estimate does not establish when independent feeding begins.",
+        "Used roughly 100 feet in Level 3 rather than an unqualified 110-foot maximum, retaining NOAA's Antarctic-versus-northern size distinction. The independently read Wikipedia account distinguishes confirmed lengths from larger historical reports.",
+        "Verified the prey-density result against Hazen and colleagues' abstract: concurrent tag and acoustic prey measurements showed higher feeding frequency in denser prey. Existing quiz keys and evidence statements are consistent with that finding.",
+        "Confirmed Balaenoptera musculus, Mammalia, Cetartiodactyla, and Balaenopteridae in the accepted WoRMS record."
+      ],
+      "uncertain": [
+        "Maximum length depends on record quality: NOAA reports about 110 feet in Antarctic waters, while the Wikipedia account gives confirmed maxima around 98 to 100 feet and discusses larger historical estimates.",
+        "NOAA treats nursing age, calving season, northern Indian Ocean residence, and long-distance sound transmission with qualifications; these remain qualified in both levels.",
+        "The Level 1 elephant-tongue weight comparison was not substantiated by quantitative evidence in the references read and remains unverified.",
+        "Order follows WoRMS terminology, Cetartiodactyla; the Society for Marine Mammalogy instead uses Artiodactyla for the containing order."
+      ],
+      "level1Differences": []
+    },
+    "humpback-whale": {
+      "checked": true,
+      "sources": [
+        {"title": "NOAA Fisheries: Humpback Whale", "url": "https://www.fisheries.noaa.gov/species/humpback-whale"},
+        {"title": "World Cetacea Database: Megaptera novaeangliae record and classification", "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Megaptera%20novaeangliae?like=false&marine_only=true"},
+        {"title": "Humpback whale song revolutions continue to spread from the central into the eastern South Pacific: research abstract", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1098/rsos.220158&format=json&resultType=core"},
+        {"title": "University of Michigan Animal Diversity Web: Megaptera novaeangliae, naming and natural history", "url": "https://animaldiversity.org/accounts/Megaptera_novaeangliae/"},
+        {"title": "Society for Marine Mammalogy: List of Marine Mammal Species and Subspecies", "url": "https://marinemammalscience.org/science-and-publications/list-marine-mammal-species-subspecies/"}
+      ],
+      "fixes": [
+        "Replaced the Level 2 reference to colder months with travel and reduced feeding; NOAA describes winter migration to warm waters fueled by stored fat.",
+        "Defined blubber precisely as a fat layer beneath the skin before explaining its energy-storage function in a separate sentence.",
+        "Checked the 18-foot tail span, approximately 3,000-mile Alaska-Hawaii journey, 28-day minimum journey example, 11-month pregnancy, and 13-to-16-foot newborn range against NOAA.",
+        "Verified the 2016-2018 song comparison and the 2018 Ecuador matches against the study abstract; retained the distinction between evidence of transmission and unknown meeting locations.",
+        "Confirmed Megaptera novaeangliae, Mammalia, Cetartiodactyla, and Balaenopteridae in WoRMS."
+      ],
+      "uncertain": [
+        "The song study supports transmission across populations but does not identify the exact places where singers learned new material; the open question appropriately preserves this gap.",
+        "Order follows WoRMS terminology, Cetartiodactyla; the Society for Marine Mammalogy uses Artiodactyla."
+      ],
+      "level1Differences": []
+    },
+    "orca": {
+      "checked": true,
+      "sources": [
+        {"title": "NOAA Fisheries: Killer Whale", "url": "https://www.fisheries.noaa.gov/species/killer-whale"},
+        {"title": "World Cetacea Database: Orcinus orca record and classification", "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Orcinus%20orca?like=false&marine_only=true"},
+        {"title": "Society for Marine Mammalogy: List of Marine Mammal Species and Subspecies, including the Orcinus taxonomy discussion", "url": "https://marinemammalscience.org/science-and-publications/list-marine-mammal-species-subspecies/"},
+        {"title": "Wikipedia whale articles through MediaWiki revisions: orca newborn coloration and fin whale sound history", "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=content&rvslots=main&titles=Blue+whale%7CHumpback+whale%7COrca%7CCommon+bottlenose+dolphin%7CFin+whale%7CSei+whale"}
+      ],
+      "fixes": [],
+      "uncertain": [
+        "Species boundaries remain under review. The independently read Society for Marine Mammalogy discussion provisionally recognizes resident and Bigg's forms as Orcinus orca subspecies, pending broader global comparisons; the existing text accurately reflects this.",
+        "NOAA's Pacific Northwest diet examples include squid for Bigg's orcas; the text correctly limits these diet comparisons geographically rather than applying them to every orca.",
+        "Order follows the accepted WoRMS record, Cetartiodactyla; the Society for Marine Mammalogy uses Artiodactyla. WoRMS independently confirms Orcinus orca, Mammalia, and Delphinidae."
+      ],
+      "level1Differences": []
+    },
+    "bottlenose-dolphin": {
+      "checked": true,
+      "sources": [
+        {"title": "NOAA Fisheries: Common Bottlenose Dolphin", "url": "https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin"},
+        {"title": "World Cetacea Database: Tursiops genus record and classification", "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Tursiops?like=false&marine_only=true"},
+        {"title": "Bottlenose dolphins can use learned vocal labels to address each other: research abstract", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1073/pnas.1304459110&format=json&resultType=core"},
+        {"title": "Multi-network-based diffusion analysis reveals vertical cultural transmission of sponge tool use within dolphin matrilines: research abstract", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1098/rsbl.2019.0227&format=json&resultType=core"},
+        {"title": "Society for Marine Mammalogy: List of Marine Mammal Species and Subspecies", "url": "https://marinemammalscience.org/science-and-publications/list-marine-mammal-species-subspecies/"}
+      ],
+      "fixes": [
+        "Made Level 3 scope explicit: this page includes common and Indo-Pacific bottlenose dolphins. Retained science.name as multiple rather than incorrectly assigning all behavior to Tursiops truncatus.",
+        "Replaced the final Level 3 quiz item's implausible alternatives with plausible overgeneralizations, preserving the correct answer position and testing limits of population-level evidence.",
+        "Verified that the whistle playback study concerns Tursiops truncatus and the Shark Bay sponge-transmission study concerns Tursiops aduncus; existing behavior descriptions correctly distinguish them.",
+        "Checked the approximately 12-month pregnancy, 20-month nursing average, three-to-six-year maternal association, prey capture, and calf swimming position against NOAA.",
+        "Confirmed Tursiops as a genus in Mammalia, Cetartiodactyla, and Delphinidae through WoRMS."
+      ],
+      "uncertain": [
+        "Sponge transmission is strongly supported by analysis accounting for social, ecological, and genetic factors, but that result does not establish its prevalence in other populations.",
+        "NOAA describes reduced drag in the calf's position as a possible benefit; the Level 3 mechanism appropriately remains qualified.",
+        "Order follows WoRMS terminology, Cetartiodactyla; the Society for Marine Mammalogy uses Artiodactyla."
+      ],
+      "level1Differences": [
+        "Level 1 links to Common bottlenose dolphin but includes sponge use without identifying the species. The independently read Wild and colleagues study concerns Indo-Pacific bottlenose dolphins, Tursiops aduncus, whereas the whistle study concerns Tursiops truncatus. Label the sponge example and clarify the broader Tursiops scope, or separate the species; do not silently narrow the existing page."
+      ]
+    },
+    "fin-whale": {
+      "checked": true,
+      "sources": [
+        {"title": "NOAA Fisheries: Fin Whale", "url": "https://www.fisheries.noaa.gov/species/fin-whale"},
+        {"title": "World Cetacea Database: Balaenoptera physalus record and classification", "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Balaenoptera%20physalus?like=false&marine_only=true"},
+        {"title": "Fin whale song characteristics and potential subpopulation identity in the New York Bight: research abstract", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41598-024-52228-8&format=json&resultType=core"},
+        {"title": "Characterization of fin whale song off the Western Antarctic Peninsula: research abstract", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1371/journal.pone.0264214&format=json&resultType=core"},
+        {"title": "University of Michigan Animal Diversity Web: Balaenoptera physalus, nursing and maternal association", "url": "https://animaldiversity.org/accounts/Balaenoptera_physalus/"},
+        {"title": "Wikipedia whale articles through MediaWiki revisions: fin whale sound history", "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=content&rvslots=main&titles=Blue+whale%7CHumpback+whale%7COrca%7CCommon+bottlenose+dolphin%7CFin+whale%7CSei+whale"},
+        {"title": "Society for Marine Mammalogy: List of Marine Mammal Species and Subspecies", "url": "https://marinemammalscience.org/science-and-publications/list-marine-mammal-species-subspecies/"}
+      ],
+      "fixes": [
+        "Replaced a largely factual jaw-color quiz item with a comparison question about avoiding left-right identification errors, using NOAA's description of asymmetric jaw color.",
+        "Verified 50-to-100 throat pleats, 11-to-12-month gestation, approximately 18-foot newborns, physical maturity near 25 years, and uncertain breeding-ground locations against NOAA.",
+        "Checked the 2017-2020 New York Bight recordings and usual fall-winter versus spring note spacing against the study abstract; retained both population change and behavioral change as explanations.",
+        "Confirmed Balaenoptera physalus, Mammalia, Cetartiodactyla, and Balaenopteridae in WoRMS."
+      ],
+      "uncertain": [
+        "Song differences alone do not establish separate subpopulations; the New York Bight authors explicitly retain behavioral change as an alternative explanation.",
+        "NOAA describes the autumn acoustic flow pattern and possible regional residency without resolving every individual's route or the main winter breeding grounds; the text retains these limits.",
+        "Order follows WoRMS terminology, Cetartiodactyla; the Society for Marine Mammalogy uses Artiodactyla."
+      ],
+      "level1Differences": []
+    },
+    "sei-whale": {
+      "checked": true,
+      "sources": [
+        {"title": "NOAA Fisheries: Sei Whale", "url": "https://www.fisheries.noaa.gov/species/sei-whale"},
+        {"title": "World Cetacea Database: Balaenoptera borealis record and classification", "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Balaenoptera%20borealis?like=false&marine_only=true"},
+        {"title": "Stable isotope records of sei whale baleens from Chilean Patagonia as archives for feeding and migration behavior: research abstract", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1002/ece3.5939&format=json&resultType=core"},
+        {"title": "University of Michigan Animal Diversity Web: Balaenoptera borealis, distribution and swimming speed", "url": "https://animaldiversity.org/accounts/Balaenoptera_borealis/"},
+        {"title": "Wikipedia whale articles through MediaWiki revisions: sei whale short-distance speed and historical endurance observation", "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=content&rvslots=main&titles=Blue+whale%7CHumpback+whale%7COrca%7CCommon+bottlenose+dolphin%7CFin+whale%7CSei+whale"},
+        {"title": "Society for Marine Mammalogy: List of Marine Mammal Species and Subspecies", "url": "https://marinemammalscience.org/science-and-publications/list-marine-mammal-species-subspecies/"}
+      ],
+      "fixes": [
+        "Removed the potentially misleading description of crustaceans as shelled relatives; copepods are now introduced simply as tiny crustaceans related to crabs and shrimp.",
+        "Separated the stable-isotope definition into short sentences explaining mass differences and radioactive stability, keeping one new idea per sentence.",
+        "Checked the 15-foot newborn length, six-to-nine-month nursing interval, 11-to-13-month pregnancy, two-to-three-year breeding interval, and five-to-20-minute feeding dives against NOAA.",
+        "Verified that the isotope study analyzed seven baleen plates from six individuals, not seven whales. Existing text correctly reports six whales and treats migration as an interpretation rather than a mapped route.",
+        "Confirmed Balaenoptera borealis, Mammalia, Cetartiodactyla, and Balaenopteridae in WoRMS."
+      ],
+      "uncertain": [
+        "The baleen isotope study supports possible seasonal movements but also considers food-source differences; chemistry alone cannot establish exact travel routes.",
+        "NOAA emphasizes poorly known movements and irregular returns to feeding areas; neither level should imply a fully established migration schedule.",
+        "Order follows WoRMS terminology, Cetartiodactyla; the Society for Marine Mammalogy uses Artiodactyla."
+      ],
+      "level1Differences": [
+        "Qualify the categorical summer-cool/winter-warm migration sentence. NOAA explicitly says movement patterns are not well known and describes irregular regional appearances; present the seasonal pattern as a tendency, not a confirmed rule for all sei whales.",
+        "Qualify or replace the assertion that sei whales race briefly and then get tired. The Wikipedia account attributes the endurance claim to an old naturalist's observation, while NOAA reports high swimming speed without establishing a universal fatigue pattern. A short-distance speed statement avoids presenting the historical observation as settled physiology."
+      ]
+    }
+  }
+}

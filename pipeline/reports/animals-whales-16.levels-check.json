@@ -1,0 +1,151 @@
+{
+  "digest": "0617b38466c142a5ee5bf734eebb75d6b1755bb899c4553135d4763fc8658577",
+  "entries": {
+    "ramaris-beaked-whale": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Carroll and colleagues (2021): Ramari's beaked whale species description, NCBI full text",
+          "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC8548795/unicode"
+        },
+        {
+          "title": "Wikipedia: Ramari's beaked whale, specimen and diet account",
+          "url": "https://en.wikipedia.org/wiki/Ramari%27s_beaked_whale"
+        },
+        {
+          "title": "New Zealand Department of Conservation: Beaked whales",
+          "url": "https://www.doc.govt.nz/nature/native-animals/marine-mammals/whales/beaked-whales/"
+        },
+        {
+          "title": "World Register of Marine Species: Mesoplodon eueu, accepted taxonomy",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Mesoplodon%20eueu?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Replaced the inaccessible PMC landing-page citation with the independently read NCBI full-text API. The 2021 description confirms skull differences, southern DNA records, Nihongore's 5.06-meter length, and the naming history.",
+        "Replaced weak quiz distractors with competing interpretations of skull, stomach, distribution, and reproduction evidence; retained varied correct positions.",
+        "Added independently read WoRMS taxonomy references to both levels. Mesoplodon eueu, Mammalia, Cetartiodactyla, and Ziphiidae are accepted there."
+      ],
+      "uncertain": [
+        "The species description confirms genetic records in South Africa, Australia, and New Zealand, but these do not demonstrate movements between regions.",
+        "The reviewed diet account reports squid and fish from one South African stomach. Prey importance and species-specific feeding behavior remain poorly documented."
+      ],
+      "level1Differences": []
+    },
+    "perrins-beaked-whale": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Whale and Dolphin Conservation: Perrin's beaked whale",
+          "url": "https://au.whales.org/whales-dolphins/species-guide/perrins-beaked-whale/"
+        },
+        {
+          "title": "Wikipedia: Perrin's beaked whale, original specimens and biological evidence",
+          "url": "https://en.wikipedia.org/wiki/Perrin%27s_beaked_whale"
+        },
+        {
+          "title": "World Register of Marine Species: Mesoplodon perrini, accepted taxonomy",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Mesoplodon%20perrini?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Changed the definite claim that a young whale had been drinking milk to an inference from its fringed tongue, the evidence described in the reviewed specimen account.",
+        "Rounded the upper juvenile length to 2.5 meters rather than 2.4 meters because the account gives 2.45 meters for the largest original calf.",
+        "Improved a tooth-layer quiz distractor and added independently read WoRMS taxonomy citations to both levels; all four classification fields were confirmed."
+      ],
+      "uncertain": [
+        "Both reviewed species accounts support California strandings but do not establish the full offshore range or confirmed routine behavior at sea.",
+        "The female's squid remains establish consumption, not the proportion of squid in the species' usual diet. Tooth-layer estimates for two adults do not establish lifespan."
+      ],
+      "level1Differences": [
+        "In life, replace 'still small enough to drink milk' with wording that a fringe on the young whale's tongue suggested nursing. The reviewed Perrin's specimen account identifies tongue structure, not small size alone, as the evidence."
+      ]
+    },
+    "pygmy-beaked-whale": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Whale and Dolphin Conservation: Pygmy beaked whale",
+          "url": "https://au.whales.org/whales-dolphins/species-guide/pygmy-beaked-whale/"
+        },
+        {
+          "title": "Wikipedia: Pygmy beaked whale, description and specimen history",
+          "url": "https://en.wikipedia.org/wiki/Pygmy_beaked_whale"
+        },
+        {
+          "title": "World Register of Marine Species: Mesoplodon peruvianus, accepted taxonomy",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Mesoplodon%20peruvianus?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Removed the unsupported 'at birth' qualification from calf length. WDC lists a maximum calf length of 1.6 meters, not a measured birth length applicable to every newborn.",
+        "Replaced the Huacho locality and Lima repository claims, which were not established by the independently read sources, with the documented ten Peruvian specimens from 1976-1989 and 3.72-meter male holotype.",
+        "Corrected howWeKnow to identify the species account actually used rather than imply museum documentation of the holotype had been examined.",
+        "Added the independently read specimen-history and WoRMS API sources to both levels and replaced weak quiz alternatives with evidence-related distractors. All four taxonomy fields were confirmed."
+      ],
+      "uncertain": [
+        "WDC describes squid, small fish, and shrimp as likely foods, while the Wikipedia account lists stomach remains. The lessons retain uncertainty about the usual diet rather than rank prey from these differing summaries.",
+        "WDC treats the New Zealand stranding as outside the ordinary eastern Pacific range; one record does not establish a resident population. Lasting social partnerships are also unresolved."
+      ],
+      "level1Differences": []
+    },
+    "stejnegers-beaked-whale": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Stejneger's beaked whale",
+          "url": "https://www.fisheries.noaa.gov/species/stejnegers-beaked-whale"
+        },
+        {
+          "title": "World Register of Marine Species: Mesoplodon stejnegeri, accepted taxonomy",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Mesoplodon%20stejnegeri?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Removed the misleading description of the feeding tusks as front teeth; retained the NOAA-supported arched jaw, forward-and-inward tooth direction, and suction mechanism.",
+        "Replaced implausible quiz distractors with misconceptions about tooth eruption, feeding, acoustic detection, dive surveys, and abundance.",
+        "Added independently read WoRMS taxonomy citations to both levels. Retained its accepted Cetartiodactyla order convention, rather than NOAA's different rank treatment of Cetacea."
+      ],
+      "uncertain": [
+        "NOAA reports a fall acoustic-detection peak in the northern Gulf of Alaska. Detection counts alone cannot distinguish more whales from changes in sound production or detectability.",
+        "NOAA's prey list does not quantify the relative importance of squid, fish, and tunicates. Its dive durations and lifespan remain attributed estimates, not absolute limits."
+      ],
+      "level1Differences": [
+        "The statement that groups are often two to six differs from NOAA's account of tight groups averaging five to fifteen. Use 'small groups' unless the numerical difference can be reconciled with species-specific observations.",
+        "NOAA describes pale radiating lines beneath the flukes of adults, not just females. Avoid using the Level 1 tail-marking sentence as a female-only identification rule.",
+        "Level 1 says the species eats mostly squid, but the reviewed NOAA account lists deepwater fish, tunicates, and squid without ranking them. Qualify or substantiate the claimed dietary dominance."
+      ]
+    },
+    "spade-toothed-whale": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "New Zealand Department of Conservation: Beaked whales and spade-toothed whale records",
+          "url": "https://www.doc.govt.nz/nature/native-animals/marine-mammals/whales/beaked-whales/"
+        },
+        {
+          "title": "Te Rūnanga o Ōtākou and partners: Spade-toothed whale reveals new discoveries, 13 December 2024",
+          "url": "https://www.doc.govt.nz/news/media-releases/2024-media-releases/spade-toothed-whale-reveals-new-discoveries/"
+        },
+        {
+          "title": "World Register of Marine Species: Mesoplodon traversii, accepted taxonomy",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Mesoplodon%20traversii?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Broadened the Level 2 stranding definition to include whales washing ashore, not only animals becoming stuck alive.",
+        "Replaced implausible quiz distractors and made the normal-behavior question compare observations at sea, strandings, and preserved bones.",
+        "Added independently read WoRMS taxonomy references to both levels; confirmed Mesoplodon traversii, Mammalia, Cetartiodactyla, and Ziphiidae.",
+        "Confirmed against DOC that the 2017 live stranding is distinct from an unconfirmed live sighting at sea. Retained the individual-specific scope of the 2024 nine-chamber stomach and squid remains."
+      ],
+      "uncertain": [
+        "DOC's reviewed page lists seven records, six from New Zealand; these are documented finds rather than an estimate of living abundance.",
+        "The 2024 examination establishes squid consumption by Ōnumia but not species-wide prey frequencies, hunting depths, or mother-calf association length."
+      ],
+      "level1Differences": [
+        "The life statement 'Nobody has ever reported seeing one alive' and the final quiz answer/explanation are incorrect as written. DOC records a live stranding at Waipiro Bay, Gisborne, in 2017. Revise them to say there is no confirmed live sighting at sea.",
+        "DOC calls the species thought to be the world's rarest whale, but its seven records do not establish the smallest living population. Keep 'rarest' explicitly about documented finds or preserve the source's uncertainty."
+      ]
+    }
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "digest": "832ac8052fc8dc615effad3c1a5fe7a4f1ceec3608af26e0353baa9ff028aa96",
+  "entries": {
+    "horse": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Equus caballus",
+          "url": "https://animaldiversity.org/accounts/Equus_caballus/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Equus caballus",
+          "url": "https://api.gbif.org/v1/species/match?name=Equus+caballus"
+        },
+        {
+          "title": "Merck Veterinary Manual: Nutritional requirements of horses and other equids",
+          "url": "https://www.merckvetmanual.com/management-and-nutrition/nutrition-horses/nutritional-requirements-of-horses-and-other-equids?autoredirectid=14406"
+        },
+        {
+          "title": "University of Minnesota Extension: Caring for your horse in the winter",
+          "url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter"
+        },
+        {
+          "title": "Europe PMC: The origins and spread of domestic horses from the Western Eurasian steppes (2021 abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41586-021-04018-9&format=json&resultType=core"
+        },
+        {
+          "title": "Equine vision: Field of view",
+          "url": "https://en.wikipedia.org/wiki/Equine_vision"
+        }
+      ],
+      "fixes": [
+        "Replaced the Crossref metadata citation with the independently read research abstract, which confirms 273 ancient genomes, the lower Volga-Don region, and expansion around 2000 BCE; identified the study as published in 2021.",
+        "Added the independently read vision source to Level 2 so its blind-area explanation has direct support.",
+        "Reworked the mobility-and-dependence question to require evidence of both abilities, and replaced weak Level 2 foal distractors; the nursing answer follows ADW's newborn-development account."
+      ],
+      "uncertain": [
+        "The ancestry account is explicitly the 2021 study's result. Its genetic comparisons do not by themselves determine the separate contributions of trade, migration, and breeding exchanges."
+      ],
+      "level1Differences": []
+    },
+    "cow": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Bos taurus",
+          "url": "https://animaldiversity.org/accounts/Bos_taurus/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Bos taurus",
+          "url": "https://api.gbif.org/v1/species/match?name=Bos+taurus"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Bos indicus synonym match",
+          "url": "https://api.gbif.org/v1/species/match?name=Bos+indicus"
+        },
+        {
+          "title": "University of Minnesota Extension: The ruminant digestive system",
+          "url": "https://extension.umn.edu/agriculture/animals-and-livestock/dairy/the-ruminant-digestive-system"
+        },
+        {
+          "title": "University of Minnesota Extension: Heat stress in dairy cattle",
+          "url": "https://extension.umn.edu/agriculture/animals-and-livestock/dairy/heat-stress-in-dairy-cattle"
+        },
+        {
+          "title": "Cattle: Domestication and competing classifications",
+          "url": "https://en.wikipedia.org/wiki/Cattle"
+        },
+        {
+          "title": "Zebu: South Asian origin, shoulder hump, and competing classifications",
+          "url": "https://en.wikipedia.org/wiki/Zebu"
+        }
+      ],
+      "fixes": [
+        "Changed the scientific-name field from multiple to Bos taurus under the independently verified GBIF convention, which includes indicine cattle; explicitly explained this convention without excluding either domestic lineage.",
+        "Replaced the unfetched GBIF subspecies-record citation with the Bos indicus match actually read, and added the independently read zebu account for origin and hump claims.",
+        "Corrected the calf milk-bypass mechanism: a stomach groove closes into a tube during nursing, rather than a vaguely located fold in a food passage; Minnesota Extension describes this reflex.",
+        "Reworked the cud question around particle breakdown and improved heat-stress and mixed-ancestry distractors using the Extension explanations and cattle lineage sources."
+      ],
+      "uncertain": [
+        "Domestic-cattle species boundaries differ among classifications. GBIF accepts Bos taurus and matches Bos indicus as a synonym within it; the text also acknowledges classifications recognizing Bos indicus separately."
+      ],
+      "level1Differences": []
+    },
+    "domestic-rabbit": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Oryctolagus cuniculus",
+          "url": "https://animaldiversity.org/accounts/Oryctolagus_cuniculus/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Oryctolagus cuniculus",
+          "url": "https://api.gbif.org/v1/species/match?name=Oryctolagus+cuniculus"
+        },
+        {
+          "title": "Merck Veterinary Manual: Management of rabbits",
+          "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rabbits/management-of-rabbits"
+        },
+        {
+          "title": "Merck Veterinary Manual: Nutrition of rabbits",
+          "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rabbits/nutrition-of-rabbits"
+        },
+        {
+          "title": "RSPCA: Rabbit environment",
+          "url": "https://www.rspca.org.uk/adviceandwelfare/pets/rabbits/environment"
+        },
+        {
+          "title": "RSPCA: Rabbit diet",
+          "url": "https://www.rspca.org.uk/adviceandwelfare/pets/rabbits/diet"
+        }
+      ],
+      "fixes": [
+        "Replaced a length-only housing recommendation that omitted the other minimum dimensions with RSPCA-supported continuous exercise access and the choice to rest in separate hides.",
+        "Updated the housing reasoning question to match the revised explanation.",
+        "Improved newborn-insulation and alarm-response distractors while retaining Merck-supported limited temperature control during the first week and ADW-supported warning thumps.",
+        "Qualified the sound-response inference so repeated thumping does not establish a specific threat or rule out unnoticed cues."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "lion": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Smithsonian's National Zoo: Lion",
+          "url": "https://nationalzoo.si.edu/animals/lion"
+        },
+        {
+          "title": "Animal Diversity Web: Panthera leo",
+          "url": "https://animaldiversity.org/accounts/Panthera_leo/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Panthera leo",
+          "url": "https://api.gbif.org/v1/species/match?name=Panthera+leo"
+        },
+        {
+          "title": "Europe PMC: Sexual selection, temperature, and the lion's mane (2002 abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1126/science.1073257&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Replaced the Crossref metadata citation with the research abstract actually read, which reports Serengeti mane-color associations with social responses, nutrition, testosterone, and surface temperature.",
+        "Corrected confusing grammar in the cooperative-hunting question without changing its answer; Smithsonian describes multi-angle approaches and ADW documents cooperative pride behavior."
+      ],
+      "uncertain": [
+        "The mane discussion describes the cited Serengeti study's surface-temperature findings, not a universal increase in core body temperature. Effects of future hot spells remain an open question."
+      ],
+      "level1Differences": []
+    },
+    "tiger": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Smithsonian's National Zoo: Tiger",
+          "url": "https://nationalzoo.si.edu/animals/tiger"
+        },
+        {
+          "title": "Animal Diversity Web: Panthera tigris",
+          "url": "https://animaldiversity.org/accounts/Panthera_tigris/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Panthera tigris",
+          "url": "https://api.gbif.org/v1/species/match?name=Panthera+tigris"
+        },
+        {
+          "title": "San Diego Zoo Wildlife Alliance: Tiger",
+          "url": "https://animals.sandiegozoo.org/animals/tiger"
+        },
+        {
+          "title": "WWF: Tiger facts, including quiet toe pads and camouflage",
+          "url": "https://www.wwf.org.uk/learn/fascinating-facts/tigers"
+        },
+        {
+          "title": "Europe PMC: Tigers and their prey: Predicting carnivore densities from prey abundance (2004 abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Tigers%20and%20their%20prey%22&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Replaced the inaccessible PMC article citation with the independently read Europe PMC abstract; expressed the study period as 1995 to 2003 and retained its eleven-site Indian scope.",
+        "Replaced the confusing reference to one photograph showing both flanks with an explanation of unreliable blurry matches, consistent with the zoo accounts' stripe-based identification method.",
+        "Replaced the paired-camera quiz item with a reasoning question about identification uncertainty and counting errors rather than relying on methods not available in the abstract read.",
+        "Added the independently read San Diego Zoo reference for camouflage, ambush hunting, and individual stripe patterns."
+      ],
+      "uncertain": [
+        "The field-study abstract supports its dates, sites, prey-density comparison, and attention to detectability, but does not provide detailed camera placement methods; those details are no longer asserted."
+      ],
+      "level1Differences": [
+        "Qualify habitat's claim that each tiger has its own territory. ADW describes sometimes-shared home ranges, and Smithsonian describes dependent cubs sharing their mother's area. A suitable revision is: Adult tigers usually roam large home areas, which can overlap."
+      ]
+    },
+    "african-elephant": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Loxodonta africana",
+          "url": "https://animaldiversity.org/accounts/Loxodonta_africana/"
+        },
+        {
+          "title": "Animal Diversity Web: Loxodonta cyclotis",
+          "url": "https://animaldiversity.org/accounts/Loxodonta_cyclotis/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Loxodonta africana",
+          "url": "https://api.gbif.org/v1/species/match?name=Loxodonta+africana"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Loxodonta cyclotis",
+          "url": "https://api.gbif.org/v1/species/match?name=Loxodonta+cyclotis"
+        },
+        {
+          "title": "San Diego Zoo Wildlife Alliance: Elephant",
+          "url": "https://animals.sandiegozoo.org/animals/elephant"
+        },
+        {
+          "title": "IUCN: African elephant species assessed separately following new genetic evidence (2021)",
+          "url": "https://www.iucn.org/news/species/202103/african-elephant-species-now-endangered-and-critically-endangered-iucn-red-list"
+        },
+        {
+          "title": "Turkalo, Wrege, and Wittemyer: Demography of a forest elephant population (2018)",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0192777"
+        }
+      ],
+      "fixes": [
+        "Added the independently read IUCN account directly supporting the genetic evidence for two African elephant species, while retaining multiple in the scientific-name field for the broad Level 1 scope.",
+        "Added the independently read San Diego Zoo account supporting the trunk's nose-and-upper-lip anatomy and tusks as incisors.",
+        "Refined the sound explanation to say calls include sounds near 20 hertz, avoiding the implication that a complex call has only one frequency; ADW supports the approximate value."
+      ],
+      "uncertain": [
+        "The 1990 to 2010 Dzanga Bai reproductive results describe identifiable visitors to one clearing. The paper cautions against applying a single population's demographic rates to all forest elephants."
+      ],
+      "level1Differences": [
+        "The title and rainforest habitat cover both African species, but the wiki field names only African bush elephant. IUCN and both GBIF records recognize Loxodonta africana and Loxodonta cyclotis separately; revise Level 1's reference scope to include both rather than silently dropping forest elephants.",
+        "Specify that African savanna elephants are the largest living land animals rather than applying the size superlative to both species. ADW distinguishes the smaller forest elephant, and San Diego Zoo identifies the largest recorded elephant as an African savanna elephant."
+      ]
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "digest": "4b3ef031b91006bb9fc8d15f294c6a6aab2c96d7833a5ac03bdd0e151fb78786",
+  "entries": {
+    "arabian-carpetshark": {
+      "checked": true,
+      "sources": [
+        {"title": "Wikipedia: Arabian carpetshark, read through MediaWiki extracts", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Arabian_carpetshark"},
+        {"title": "Shark References: Chiloscyllium arabicum", "url": "https://shark-references.com/species/view/Chiloscyllium-arabicum"},
+        {"title": "WoRMS: accepted Chiloscyllium arabicum and classification", "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Chiloscyllium%20arabicum?like=false&marine_only=true"}
+      ],
+      "fixes": [
+        "Replaced the unverified FishBase female measurement of 89 centimeters with an attributed 78-centimeter record actually read in Shark References; the text does not claim an absolute maximum.",
+        "Replaced unread FishBase citations with the specialist account. Both accounts read support the range, fin-base distinction, egg laying and reported hatching interval.",
+        "Improved weak quiz distractors while retaining the correct answer positions. WoRMS independently confirms the existing species name, class Elasmobranchii, order Orectolobiformes and family Hemiscylliidae."
+      ],
+      "uncertain": [
+        "The original 89-centimeter female record could not be independently verified. Shark References labels its 78-centimeter record male/unsexed, so it does not settle the female maximum.",
+        "The 33-case annual average and 70-80-day hatching interval are captive observations; the latter applies at 24 degrees Celsius. Development schedules on wild reefs remain unestablished by these sources.",
+        "The species account explicitly leaves overlap with the grey bamboo shark's range uncertain."
+      ],
+      "level1Differences": [
+        "Qualify the life chapter's annual egg total as an aquarium average, not a universal wild rate. The Arabian carpetshark account identifies the reproductive observations as captive and associates the 70-80-day interval with 24 degrees Celsius; add that temperature or otherwise limit the hatching claim."
+      ]
+    },
+    "tasselled-wobbegong": {
+      "checked": true,
+      "sources": [
+        {"title": "Wikipedia: Tasselled wobbegong, read through MediaWiki extracts", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Tasselled_wobbegong"},
+        {"title": "WoRMS: accepted Eucrossorhinus dasypogon and classification", "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Eucrossorhinus%20dasypogon?like=false&marine_only=true"}
+      ],
+      "fixes": [
+        "Removed FishBase citations that were not independently read. The species account supports branched head flaps, repeated shelters, reef depths, reliable lengths near 1.8 meters and the captive tail observations.",
+        "Replaced implausible quiz distractors with mistaken but relevant interpretations of camouflage, shelter use and ambush feeding.",
+        "Retained explicitly inferred reproduction and yolk nourishment rather than presenting them as observed species-specific mechanisms. WoRMS confirms the existing name and all three classification fields."
+      ],
+      "uncertain": [
+        "The species account describes live birth and yolk-supported embryos as presumed; reproductive timing and frequency are poorly known.",
+        "Captive observations show tail movements when food is nearby, but do not establish how frequently those movements attract prey successfully on wild reefs."
+      ],
+      "level1Differences": [
+        "Soften the fun chapter's assertion that the shark waves its tail to bring fish near, and the first quiz explanation's assertion that it does bring fish close. The species account presents captive movements as apparent luring behavior; use 'may attract fish' rather than a demonstrated outcome in the wild."
+      ]
+    },
+    "spotted-wobbegong": {
+      "checked": true,
+      "sources": [
+        {"title": "Australian Museum: Spotted Wobbegong", "url": "https://australian.museum/learn/animals/fishes/spotted-wobbegong-orectolobus-maculatus-bonnaterre-1788/"},
+        {"title": "Wikipedia: Spotted wobbegong, read through MediaWiki extracts", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Spotted_wobbegong"},
+        {"title": "Macquarie University via Phys.org: Spotted wobbegong sharks demonstrate social clique behaviour", "url": "https://phys.org/news/2016-05-wobbegong-sharks-social-clique-behaviour.html"},
+        {"title": "Huveneers and colleagues: Quantitative diet assessment, research abstract", "url": "https://api.crossref.org/works/10.1093/icesjms/fsm111"},
+        {"title": "Reproductive synchrony of three sympatric wobbegong species, research abstract", "url": "https://api.crossref.org/works/10.1071/mf06187"},
+        {"title": "WoRMS: accepted Orectolobus maculatus and classification", "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Orectolobus%20maculatus?like=false&marine_only=true"}
+      ],
+      "fixes": [
+        "Replaced the claimed common litter range of 20-37 with the primary New South Wales study's mean of 21 pups, explicitly limited to that study. Its abstract also supports gestation of about 10-11 months and births in September-October.",
+        "Replaced the unread Australian Geographic citation with the independently read Macquarie University release hosted by Phys.org, which supports repeated partner associations in different parts of the reserve.",
+        "Improved quiz distractors and updated the litter-size explanation to distinguish an average from one mother's count.",
+        "Checked the museum's roughly three-meter maximum and approximately 20-centimeter birth length, the diet study's bony-fish result, and the existing WoRMS taxonomy."
+      ],
+      "uncertain": [
+        "A mean litter count does not establish a typical range or the fraction of mothers with at least 20 pups.",
+        "The social evidence comes from one small reserve; association records do not reveal conscious choice, the reasons for association, or whether the same pattern occurs elsewhere."
+      ],
+      "level1Differences": [
+        "Replace or qualify 'There are often 20 or more in a litter.' The primary reproduction study reports a mean of 21 for sampled spotted wobbegongs, not the frequency of litters above 20.",
+        "Label the stated 1.5-1.8-meter size as a usual size rather than a size limit; the Australian Museum reports a maximum of about three meters.",
+        "Change the last quiz explanation from sharks 'choose certain partners' to repeated associations with particular individuals. The Macquarie report supports partner preference inferred from associations, not demonstrated conscious intent."
+      ]
+    },
+    "ornate-wobbegong": {
+      "checked": true,
+      "sources": [
+        {"title": "Australian Museum: Banded Wobbegong, Orectolobus ornatus", "url": "https://australian.museum/learn/animals/fishes/banded-wobbegong-orectolobus-ornatus-de-vis-1883/"},
+        {"title": "Huveneers 2006: Redescription of ornate and Gulf wobbegongs, publisher abstract", "url": "https://doi.org/10.11646/zootaxa.1284.1.2"},
+        {"title": "Huveneers and colleagues: Quantitative diet assessment, research abstract", "url": "https://api.crossref.org/works/10.1093/icesjms/fsm111"},
+        {"title": "Reproductive synchrony of three sympatric wobbegong species, research abstract", "url": "https://api.crossref.org/works/10.1071/mf06187"},
+        {"title": "Wikipedia: Ornate wobbegong, read through MediaWiki extracts", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Ornate_wobbegong"},
+        {"title": "WoRMS: accepted Orectolobus ornatus and classification", "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Orectolobus%20ornatus?like=false&marine_only=true"}
+      ],
+      "fixes": [
+        "Corrected the depth sentence: the range extends down to at least 50 meters, rather than suggesting the species occurs only at depths of at least 50 meters.",
+        "Added the independently read reproduction abstract supporting the nearly year-long gestation and Australian spring births.",
+        "Improved quiz distractors. Checked the 2006 abstract's range, reduced head proportions, fewer preorbital lobes and lower vertebral counts against the two-species explanation.",
+        "Retained the smaller-crevice diet explanation as a hypothesis, as required by the diet study abstract. WoRMS confirms the existing name and classification."
+      ],
+      "uncertain": [
+        "The Australian Museum lists a length up to 1.1 meters, while the Wikipedia account lists 1.2 meters. Level 1's 1.2-meter value has secondary-source support, so this disagreement is not treated as a demonstrated error.",
+        "The diet study suggests, rather than demonstrates, that smaller adults gain access to octopuses in tighter crevices.",
+        "Records outside Australia require identification checks; the species account describes conflicting geographical claims."
+      ],
+      "level1Differences": []
+    },
+    "japanese-wobbegong": {
+      "checked": true,
+      "sources": [
+        {"title": "Shark References: Orectolobus japonicus", "url": "https://shark-references.com/species/view/Orectolobus-japonicus"},
+        {"title": "Wikipedia: Japanese wobbegong, read through MediaWiki extracts", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Japanese_wobbegong"},
+        {"title": "Chen and colleagues: Complete mitochondrial genome, Europe PMC research abstract", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.3109/19401736.2013.819499&format=json&resultType=core"},
+        {"title": "WoRMS: accepted Orectolobus japonicus and classification", "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Orectolobus%20japonicus?like=false&marine_only=true"}
+      ],
+      "fixes": [
+        "Removed unverified FishBase-specific precision: the 118-centimeter maximum, 200-meter depth limit, sand or mud preference, and detailed prey list. Replaced these with attributed specialist information on a 100-centimeter length record, coastal rocky and coral habitats, fish feeding, yolk nourishment and litters up to 20.",
+        "Distinguished electrical sense organs from their skin openings, and revised the reasoning quiz to test evidence about habitat use and sensory contributions rather than unsupported diet details.",
+        "Cited the actual genome abstract instead of Crossref metadata without an abstract. It confirms that 16,706 base pairs describes mitochondrial DNA, not the whole hereditary material.",
+        "Clarified a base pair as building blocks paired across DNA strands, rather than suggesting identical chemical units.",
+        "Updated evidence statements and distractors. WoRMS independently confirms the existing species name and classification."
+      ],
+      "uncertain": [
+        "The removed FishBase measurements and detailed prey claims were not disproved; they could not be independently checked from readable sources in this audit.",
+        "The sources read do not independently corroborate Level 1's particular aquarium birth of 17 pups, newborn weight comparison or Vienna specimen history; those anecdotes were not carried into the higher levels.",
+        "The relative contribution of electrical and visual clues during hunting is not quantified by the sources read."
+      ],
+      "level1Differences": [
+        "Replace the unsupported superlative 'Staying still is its best hiding trick' with a qualified statement that stillness can help conceal it. The species accounts describe both camouflage and daytime inactivity but do not rank their effectiveness."
+      ]
+    },
+    "cobbler-wobbegong": {
+      "checked": true,
+      "sources": [
+        {"title": "Australian Museum: Cobbler Wobbegong", "url": "https://australian.museum/learn/animals/fishes/cobbler-wobbegong-sutorectus-tentaculatus/"},
+        {"title": "Wikipedia: Cobbler wobbegong, read through MediaWiki extracts", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Cobbler_wobbegong"},
+        {"title": "WoRMS: accepted Sutorectus tentaculatus and classification", "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Sutorectus%20tentaculatus?like=false&marine_only=true"}
+      ],
+      "fixes": [
+        "Replaced the species-specific site-fidelity assertion with the independently supported Australian range and an explanation of what occurrence maps cannot show. Replaced the glossary term with 'endemic' and aligned the habitat reasoning question.",
+        "Improved quiz distractors while retaining the correct answer positions.",
+        "Checked the museum's 92-centimeter size and central Western Australia to eastern South Australia range, the secondary account's 22-centimeter newborn and single female with 12 embryos, and the existing WoRMS taxonomy."
+      ],
+      "uncertain": [
+        "The site-fidelity claim appears in the secondary account, but the museum's occurrence map does not verify individual residence or return movements. A species-specific tracking source is still needed before treating that behavior as established.",
+        "One female with 12 embryos is an individual observation, not a species average or annual reproductive rate."
+      ],
+      "level1Differences": []
+    }
+  }
+}

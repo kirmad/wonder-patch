@@ -1,0 +1,213 @@
+{
+  "digest": "d6837b38f0082a3e3c837983a9873502ec4368299903a53b5165d28c4b240ccf",
+  "entries": {
+    "manatee": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "GBIF Backbone Taxonomy: Trichechus",
+          "url": "https://api.gbif.org/v1/species/match?name=Trichechus"
+        },
+        {
+          "title": "Manatee (article text read through MediaWiki API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Manatee"
+        },
+        {
+          "title": "U.S. Fish and Wildlife Service: West Indian Manatee",
+          "url": "https://www.fws.gov/species/manatee-trichechus-manatus"
+        },
+        {
+          "title": "Animal Diversity Web: Amazonian Manatee",
+          "url": "https://animaldiversity.org/accounts/Trichechus_inunguis/"
+        },
+        {
+          "title": "Save the Manatee Club: Manatee Facts",
+          "url": "https://savethemanatee.org/manatees/manatee-facts/"
+        }
+      ],
+      "fixes": [
+        "Retained the genus-wide scope: GBIF identifies Trichechus as Mammalia, Sirenia, Trichechidae, and the Manatee article distinguishes three living species.",
+        "Replaced the inaccessible marine mammal checklist citation and evidence statements with independently read GBIF records; split the first Level 3 genus explanation into single-idea sentences.",
+        "Revised the route-learning question to distinguish supporting evidence from proof: repeated routes could also reflect shared habitat or other cues.",
+        "Replaced weak quiz distractors with relevant misconceptions while retaining varied, verified answer positions.",
+        "Confirmed the approximately 20 degrees Celsius prolonged-exposure threshold, tooth replacement, nursing position, and two-year mother-calf association against FWS; preserved Florida or West Indian qualifiers."
+      ],
+      "uncertain": [
+        "Future use of replacement winter refuges is a predictive research question, not an established outcome; FWS identifies warm-water habitat loss as a threat."
+      ],
+      "level1Differences": [
+        "The Level 1 wiki field names West Indian manatee, but its African and American range describes the broader genus. Use a genus-wide reference such as Manatee rather than silently narrowing the entry; GBIF and the Manatee article support Trichechus.",
+        "Qualify the Level 1 size and life-history figures by species rather than implying identical values for all manatees. FWS describes West Indian adults reaching over 13 feet, while Animal Diversity Web reports an Amazonian maximum of 2.8 meters in its account. The genus includes differently sized species."
+      ]
+    },
+    "northern-fur-seal": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Northern Fur Seal",
+          "url": "https://www.fisheries.noaa.gov/species/northern-fur-seal"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Callorhinus ursinus",
+          "url": "https://api.gbif.org/v1/species/match?name=Callorhinus+ursinus"
+        },
+        {
+          "title": "Europe PMC: Fur Seals Suppress REM Sleep for Very Long Periods without Subsequent Rebound",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29887309&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible quiz distractors with feeding, migration, sampling, and nursing misconceptions; clarified that the returning mother is nursing a pup.",
+        "Verified Callorhinus ursinus, Mammalia, Carnivora, and Otariidae independently in GBIF and NOAA.",
+        "Verified NOAA's approximately 46,500 fur fibers per square centimeter, more than 300 adult days at sea annually, initial five-to-six-day nursing period, four-month weaning, and nearly two years at sea for weaned pups.",
+        "Confirmed that the sleep study reports greatly reduced REM sleep in seawater and little or no subsequent rebound, not complete absence of sleep."
+      ],
+      "uncertain": [
+        "The sleep experiment does not establish how much REM sleep free-ranging seals obtain during months offshore; the Level 3 open question preserves that distinction."
+      ],
+      "level1Differences": []
+    },
+    "guadalupe-fur-seal": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Guadalupe Fur Seal",
+          "url": "https://www.fisheries.noaa.gov/species/guadalupe-fur-seal"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Arctocephalus townsendi synonym record",
+          "url": "https://api.gbif.org/v1/species/match?name=Arctocephalus+townsendi"
+        },
+        {
+          "title": "WoRMS: Arctocephalus townsendi classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Arctocephalus%20townsendi?like=false&marine_only=false"
+        },
+        {
+          "title": "Guadalupe fur seal (article text read through MediaWiki API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Guadalupe_fur_seal"
+        }
+      ],
+      "fixes": [
+        "Removed the unverified claim that a marine mammal committee's genomic evidence establishes separate species; replaced it with the independently observed disagreement between NOAA and GBIF.",
+        "Added a plain-language taxonomy definition, a source-comparison reasoning question, and an evidence statement that explicitly acknowledges conflicting classifications.",
+        "Retained NOAA's Arctocephalus townsendi species treatment and independently confirmed Mammalia, Carnivora, and Otariidae; documented the alternative treatment rather than silently merging the two seal entries.",
+        "Replaced the unread committee source with the independently read WoRMS record.",
+        "Verified NOAA's roughly 20-meter average and 76-meter reported maximum dive depths, late-June birth peak, nine-month weaning, 1954 cave discovery, and recent breeding beyond Guadalupe Island.",
+        "Revised quiz distractors to address relevant identification, nursing, sampling, and evidence misconceptions."
+      ],
+      "uncertain": [
+        "Species boundaries differ by authority: NOAA recognizes Arctocephalus townsendi; GBIF marks that name as a synonym within Arctocephalus philippii; WoRMS returns Arctocephalus philippii townsendi. These are alternative classifications of the Guadalupe population.",
+        "The Society for Marine Mammalogy page and its alternative API endpoint returned HTTP 403, so neither is cited as independently verified evidence.",
+        "NOAA's described satellite sample covers juveniles, adult females, and weaned pups, not adult males; male offshore habitat remains the open question."
+      ],
+      "level1Differences": [
+        "Qualify the pale neck hairs in Level 1 as an adult male feature. NOAA specifically describes tan or yellow guard hairs on adult males' manes; the present unqualified wording can imply that all individuals have this feature."
+      ]
+    },
+    "juan-fernandez-fur-seal": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "GBIF Backbone Taxonomy: Arctocephalus philippii",
+          "url": "https://api.gbif.org/v1/species/match?name=Arctocephalus+philippii"
+        },
+        {
+          "title": "Juan Fernandez fur seal (article text read through MediaWiki API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Juan_Fern%C3%A1ndez_fur_seal"
+        },
+        {
+          "title": "Crossref abstract: A protracted foraging and attendance cycle in female Juan Fernandez fur seals",
+          "url": "https://api.crossref.org/works/10.1111/j.1748-7692.1998.tb00742.x"
+        },
+        {
+          "title": "Crossref abstract: Interannual variation in birth mass and postnatal growth rate of Juan Fernandez fur seals",
+          "url": "https://api.crossref.org/works/10.1139/z98-024"
+        }
+      ],
+      "fixes": [
+        "Dated the 100-trip feeding study to its 1998 publication and restricted the similar male-female growth-rate finding to the measured first two months.",
+        "Revised weak quiz distractors without converting Level 3 reasoning questions into fact recall.",
+        "Verified Arctocephalus philippii, Mammalia, Carnivora, and Otariidae in GBIF.",
+        "Checked the original attendance abstract: 100 trips averaged 12.3 days, 91 shore visits averaged 5.3 days, and the maximum recorded trip was 25 days.",
+        "Checked the original growth abstract: male and female birth masses averaged 6.1 and 5.5 kilograms; early growth rates did not differ significantly.",
+        "Retained the primary study's inferred nighttime feeding mostly above 10 meters rather than adopting the encyclopedia's inconsistent, broader dive-depth description."
+      ],
+      "uncertain": [
+        "The attendance and growth measurements describe particular study samples, not fixed limits for every animal.",
+        "The cited feeding evidence concerns nursing females and does not establish adult male diets outside breeding season; this remains explicitly unresolved."
+      ],
+      "level1Differences": []
+    },
+    "galapagos-fur-seal": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "GBIF Backbone Taxonomy: Arctocephalus galapagoensis",
+          "url": "https://api.gbif.org/v1/species/match?name=Arctocephalus+galapagoensis"
+        },
+        {
+          "title": "Galapagos Conservation Trust: Galapagos Fur Seal",
+          "url": "https://galapagosconservation.org.uk/species/galapagos-fur-seal/"
+        },
+        {
+          "title": "Galapagos fur seal (article text read through MediaWiki API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Gal%C3%A1pagos_fur_seal"
+        },
+        {
+          "title": "Europe PMC: Individual foraging strategies reveal niche overlap between endangered galapagos pinnipeds",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:23967096&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Corrected the ambiguous quiz wording about a mother's call and replaced weak distractors with relevant recognition, weaning, and sampling misconceptions.",
+        "Verified Arctocephalus galapagoensis, Mammalia, Carnivora, and Otariidae independently in GBIF.",
+        "Checked the smallest-eared-seal description, approximate adult lengths, shaded rocky habitat, nighttime feeding, first-week maternal attendance, and sound-and-scent recognition.",
+        "Confirmed the primary Fernandina abstract's mostly nighttime 0-80-meter dives and retained their site-specific scope rather than presenting 80 meters as a species maximum.",
+        "Retained delayed weaning and sibling competition as conditional outcomes, and kept niche overlap distinct from demonstrated loss of food."
+      ],
+      "uncertain": [
+        "The cited dive study supports potential competition, not a measured amount of food lost to sea lions.",
+        "Galapagos Conservation Trust presents deeper prey on bright nights as a probable explanation; both levels retain appropriately conditional wording.",
+        "How prey competition changes among different El Nino events remains an open research question."
+      ],
+      "level1Differences": []
+    },
+    "south-american-fur-seal": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "GBIF Backbone Taxonomy: Arctocephalus australis",
+          "url": "https://api.gbif.org/v1/species/match?name=Arctocephalus+australis"
+        },
+        {
+          "title": "WoRMS: Arctocephalus australis",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Arctocephalus%20australis?like=false&marine_only=false"
+        },
+        {
+          "title": "Animal Diversity Web: Arctocephalus australis",
+          "url": "https://animaldiversity.org/accounts/Arctocephalus_australis/"
+        },
+        {
+          "title": "South American fur seal (article text read through MediaWiki API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=South_American_fur_seal"
+        },
+        {
+          "title": "Marine Ecology Progress Series: Geographic variation in the foraging behaviour of South American fur seals",
+          "url": "https://www.int-res.com/journals/meps/articles/meps12557"
+        }
+      ],
+      "fixes": [
+        "Added the independently read Animal Diversity Web account to both levels for regional diets, male manes, nursing, variable weaning, and individual recognition calls.",
+        "Replaced implausible quiz distractors with relevant diet, nursing, recognition, and sampling misconceptions; clarified the nursing-mother context.",
+        "Confirmed Arctocephalus australis, Mammalia, Carnivora, and Otariidae independently in GBIF and WoRMS without importing the encyclopedia's questionable subspecies list.",
+        "Checked the original Falklands abstract: nine females, 150 trips over seven months, colonies 200 kilometers apart, and mean trips of 15.2 versus 5.3 days.",
+        "Retained the distinction between local tracking results and species-wide behavior; verified that the article does not support assuming the nearest feeding grounds were always used."
+      ],
+      "uncertain": [
+        "The Falklands study has nine tracked females from two colonies; its averages cannot represent all regions, seasons, sexes, or individuals.",
+        "The study discusses several possible influences on colony differences, so prey distribution is retained as a research question rather than asserted as the sole cause."
+      ],
+      "level1Differences": []
+    }
+  }
+}

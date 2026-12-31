@@ -1,0 +1,192 @@
+{
+  "digest": "c711fc47e7e57ac9a65df3a0bb87f2d6ff1f4e9b837b7468923640aeff06c7d8",
+  "entries": {
+    "what-was-a-dinosaur": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Dinosaur — Wikipedia, MediaWiki extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Dinosaur&format=json"
+        },
+        {
+          "title": "How dinosaurs evolved into birds — Natural History Museum",
+          "url": "https://www.nhm.ac.uk/discover/how-dinosaurs-evolved-into-birds.html"
+        }
+      ],
+      "fixes": [
+        "Narrowed the ancestor definition to actual descent, rather than any earlier family member, and defined the Triassic as a geological period.",
+        "Reworked weak quiz alternatives while retaining the verified answer positions and ancestry-based classification.",
+        "Replaced the bibliography with independently read references. The Dinosaur extract supports the approximately 233-million-year-old Brazilian fossils, closed sockets in some early dinosaurs, and differently constructed upright hips outside Dinosauria."
+      ],
+      "uncertain": [
+        "The closest early relatives and exact origin of Dinosauria remain uncertain; dated fossils establish presence by a time, not an exact branching date."
+      ],
+      "level1Differences": []
+    },
+    "dinosaur-sizes": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Microraptor — Natural History Museum",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/microraptor.html"
+        },
+        {
+          "title": "Tyrannosaurus — Natural History Museum",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/tyrannosaurus.html"
+        },
+        {
+          "title": "Patagotitan — Natural History Museum",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/patagotitan.html"
+        },
+        {
+          "title": "Dinosaur size — Wikipedia, MediaWiki extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Dinosaur_size&format=json"
+        },
+        {
+          "title": "Downsizing a giant: re-evaluating Dreadnoughtus body mass — Biology Letters",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4528471/fullTextXML"
+        },
+        {
+          "title": "A universal scaling relationship between body mass and proximal limb bone dimensions in quadrupedal terrestrial tetrapods — Europe PMC abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22A+universal+scaling+relationship+between+body+mass+and+proximal+limb+bone+dimensions+in+quadrupedal+terrestrial+tetrapods%22&resultType=core&format=json"
+        }
+      ],
+      "fixes": [
+        "Replaced the single lowest Dreadnoughtus volume result with the 2015 study's approximately 22–38 metric-tonne model range, contrasted with the earlier approximately 59-tonne limb estimate.",
+        "Identified the two bones in the circumference method as the upper arm bone and femur, following the primary mass-model paper.",
+        "Made the body-volume quiz hold length and height constant and replaced weak distractors. Added independently read museum measurements and primary methods references."
+      ],
+      "uncertain": [
+        "Mass reconstructions depend on tissue volume, density and extrapolation from living animals; neither method weighs the extinct animal.",
+        "The museum supports 0.8 metres for Microraptor and a 2.38-metre Patagotitan femur. Its usual Tyrannosaurus estimate is about 12 metres, with exceptional specimens almost 13 metres; the levels describe different size examples, not conflicting measurements."
+      ],
+      "level1Differences": []
+    },
+    "dinosaur-family-trees": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Dinosaur classification — Wikipedia, MediaWiki extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Dinosaur_classification&format=json"
+        },
+        {
+          "title": "How dinosaurs evolved into birds — Natural History Museum",
+          "url": "https://www.nhm.ac.uk/discover/how-dinosaurs-evolved-into-birds.html"
+        },
+        {
+          "title": "A new hypothesis of dinosaur relationships and early dinosaur evolution — Europe PMC abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22A+new+hypothesis+of+dinosaur+relationships+and+early+dinosaur+evolution%22&resultType=core&format=json"
+        }
+      ],
+      "fixes": [
+        "Replaced unsupported numerical specificity about the 2017 character count with a verified description of comparing fossil features.",
+        "Replaced unread bibliography items with the classification extract, museum bird-evolution account and 2017 primary abstract.",
+        "Improved quiz alternatives while preserving reasoning about missing data, convergence, shared ancestors and informative new fossils."
+      ],
+      "uncertain": [
+        "The 2017 Ornithoscelida proposal places theropods with ornithischians instead of sauropodomorphs. The classification reference describes this deep split as debated, not a settled replacement for the traditional tree.",
+        "Uncertainty about those deeper branches does not overturn the independently supported placement of living birds within theropods."
+      ],
+      "level1Differences": []
+    },
+    "dinosaur-feathers": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Dinosaurs Evolved Feathers for Far More Than Flight — Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/science-nature/dinosaurs-evolved-feathers-for-far-more-than-flight-180985012/"
+        },
+        {
+          "title": "Microraptor — Natural History Museum",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/microraptor.html"
+        },
+        {
+          "title": "Aerodynamic performance of the feathered dinosaur Microraptor and the evolution of feathered flight — Europe PMC abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22Aerodynamic+performance+of+the+feathered+dinosaur+Microraptor%22&resultType=core&format=json"
+        }
+      ],
+      "fixes": [
+        "Replaced the Juravenator example with the Smithsonian account of scaly Psittacosaurus and its tail bristles, explicitly distinguishing resemblance from established feather ancestry.",
+        "Improved quiz comparisons about preservation, heat retention and testing feathered hind-limb positions.",
+        "Independently checked the Sinosauropteryx and Yutyrannus coverings and the Microraptor wind-tunnel result; retained cautious language about function and actual flight posture."
+      ],
+      "uncertain": [
+        "Whether simple coverings on distant dinosaur branches share a single evolutionary origin remains unresolved; bristle-like structures are not automatically identical to bird feathers.",
+        "The 2013 experiment found little performance difference among anatomically plausible configurations. This does not establish which posture a living Microraptor actually used."
+      ],
+      "level1Differences": []
+    },
+    "dinosaur-eggs-and-nests": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Were dinosaurs good parents? — Natural History Museum",
+          "url": "https://www.nhm.ac.uk/discover/were-dinosaurs-good-parents.html"
+        },
+        {
+          "title": "Dinosaur egg — Wikipedia, MediaWiki extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Dinosaur+egg&format=json"
+        }
+      ],
+      "fixes": [
+        "Added Level 3 depth by explaining gas movement through pores and the association between faster shell gas exchange and buried nests.",
+        "Used shell structure together with pores for identification rather than presenting pores alone as decisive.",
+        "Clarified that embryo bones identify the animal growing inside the shell, without implying that it hatched. Expanded howWeKnow to cover shell comparisons and embryo evidence."
+      ],
+      "uncertain": [
+        "The approximately 75-million-year-old Citipati posture supports brooding but cannot by itself separate warming, shading and protection.",
+        "The museum describes Maiasaura parental feeding as debated. The nest-ring explanation for very large birdlike dinosaurs is a supported hypothesis, not a behavior directly witnessed in fossils."
+      ],
+      "level1Differences": [
+        "For precision, revise 'nest maker' in s5 and quiz 3 to the kind of dinosaur developing inside the egg. Embryos directly identify the egg's occupant, not necessarily the animal that built or tended the nest; the museum also discusses possible mixed-species nest use. Level 1 was not edited."
+      ]
+    },
+    "how-dinosaur-bodies-worked": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "SUE the T. rex — Field Museum, older growth estimates",
+          "url": "https://www.fieldmuseum.org/blog/sue-t-rex"
+        },
+        {
+          "title": "Gigantism and comparative life-history parameters of tyrannosaurid dinosaurs — Europe PMC abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22Gigantism+and+comparative+life-history+parameters%22&resultType=core&format=json"
+        },
+        {
+          "title": "Prolonged growth and extended subadult development in the Tyrannosaurus rex species complex revealed by expanded histological sampling and statistical modeling — PeerJ, 2026",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12811967/fullTextXML"
+        },
+        {
+          "title": "Dinosaur Ridge Trail — Dinosaur Ridge",
+          "url": "https://dinoridge.org/visit-dinosaur-ridge/dinosaur-ridge-trail/"
+        },
+        {
+          "title": "Dinosaur Ridge — Wikipedia, MediaWiki extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Dinosaur+Ridge&format=json"
+        },
+        {
+          "title": "Physiology of dinosaurs — Wikipedia, MediaWiki extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Physiology+of+dinosaurs&format=json"
+        },
+        {
+          "title": "The 'Goldilocks' effect: preservation bias in vertebrate track assemblages — Europe PMC abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3AGoldilocks+AND+FIRST_PDATE%3A%5B2010-01-01+TO+2013-12-31%5D&resultType=core&format=json&pageSize=100"
+        }
+      ],
+      "fixes": [
+        "Updated both levels for the 2026 histological study of 17 Tyrannosaurus individuals. Its preferred counting model suggests prolonged growth approaching an asymptote at about 35–40 years, rather than treating the older teenage-spurt timetable as settled.",
+        "Removed the unqualified 28-year SUE age and explicitly labeled the museum's age-19 full-size account as an older estimate. Kept the new population model separate from an age measurement of SUE.",
+        "Explained faint growth marks, annual-mark assumptions and debated species assignments. Updated howWeKnow and quiz wording accordingly.",
+        "Independently checked tracksite identification and substrate-preservation modeling; strengthened quiz comparisons about missing front prints, bone growth and stride rather than relying on unrelated distractors."
+      ],
+      "uncertain": [
+        "The 2026 result depends on how faint marks and closely spaced marks are counted as years; the sampled Tyrannosaurus species complex also has disputed species assignments. The revised timetable is a model-supported interpretation, not a settled age for every individual.",
+        "The footprint study models how load and substrate affect track formation. Missing front prints alone cannot establish that an animal switched to two feet.",
+        "Growth and track evidence do not directly measure exact body temperature or resting energy use."
+      ],
+      "level1Differences": [
+        "Qualify the teenage-growth account in s2 and quiz 2 as an older interpretation rather than settled timing. The 2026 PeerJ study models a longer subadult growth period and an asymptote near 35–40 years, approximately 15 years later than earlier models. This does not mean teenagers grew slowly; it changes confidence in the compressed timetable. Level 1 was not edited."
+      ]
+    }
+  }
+}

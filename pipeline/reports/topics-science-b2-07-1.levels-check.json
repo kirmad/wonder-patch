@@ -1,0 +1,90 @@
+{
+  "digest": "4a1a6f1007c0903239c228f85cee515ec809195beb6624525567c49571188e62",
+  "entries": {
+    "periodic-table": {
+      "checked": true,
+      "sources": [
+        {"title": "OpenStax Chemistry 2e: The Periodic Table", "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table"},
+        {"title": "Wikipedia: Periodic table", "url": "https://en.wikipedia.org/wiki/Periodic_table"},
+        {"title": "Wikipedia: Oganesson", "url": "https://en.wikipedia.org/wiki/Oganesson"},
+        {"title": "Wikipedia: Argon", "url": "https://en.wikipedia.org/wiki/Argon"},
+        {"title": "Wikipedia: Gallium", "url": "https://en.wikipedia.org/wiki/Gallium"},
+        {"title": "Wikipedia: Iron", "url": "https://en.wikipedia.org/wiki/Iron"},
+        {"title": "Wikipedia: Aluminium", "url": "https://en.wikipedia.org/wiki/Aluminium"},
+        {"title": "OpenStax Chemistry 2e: Ionic and Molecular Compounds", "url": "https://openstax.org/books/chemistry-2e/pages/2-6-ionic-and-molecular-compounds"}
+      ],
+      "fixes": [
+        "Replaced weak quiz distractors about names, symbol lengths and gap sizes with misconceptions about mass, neutrons, neighboring elements and independent evidence. Correct answer positions are unchanged.",
+        "Replaced inaccessible RSC citations with independently read element references supporting argon's uses, Fe in steel and Al in foil.",
+        "Verified proton-based ordering, group patterns and ion formation against OpenStax; its history confirms Mendeleev's 1869 table and gallium's 1875 discovery."
+      ],
+      "uncertain": [
+        "Oganesson's predicted reactivity is not measured chemistry: the independently read Oganesson reference reports that its known isotope is too short-lived for chemical studies."
+      ],
+      "level1Differences": []
+    },
+    "isotopes": {
+      "checked": true,
+      "sources": [
+        {"title": "Wikipedia: Isotope", "url": "https://en.wikipedia.org/wiki/Isotope"},
+        {"title": "OpenStax Chemistry 2e: Atomic Structure and Symbolism", "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism"},
+        {"title": "Wikipedia: Carbon-14", "url": "https://en.wikipedia.org/wiki/Carbon-14"},
+        {"title": "Wikipedia: Miyake event", "url": "https://en.wikipedia.org/wiki/Miyake_event"}
+      ],
+      "fixes": [
+        "Reworded the first discussion of stable carbon isotopes so the glossary term radioactive decay first appears with its explanation in section s3.",
+        "Verified carbon isotope proton and neutron counts, carbon-14's conversion to nitrogen-14, the approximately 5,700-year half-life and calibration using dated records. The mass-spectrometry account preserves the equal-charge condition."
+      ],
+      "uncertain": [
+        "The Miyake event reference supports extreme solar particle events as a likely explanation, but does not establish one cause for every recorded radiocarbon spike; both the lesson and open question preserve that limit."
+      ],
+      "level1Differences": []
+    },
+    "molecules": {
+      "checked": true,
+      "sources": [
+        {"title": "Wikipedia: Molecule", "url": "https://en.wikipedia.org/wiki/Molecule"},
+        {"title": "OpenStax Chemistry 2e: Chemical Formulas", "url": "https://openstax.org/books/chemistry-2e/pages/2-4-chemical-formulas"},
+        {"title": "OpenStax Chemistry 2e: Molecular Structure and Polarity", "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity"},
+        {"title": "Wikipedia: Molecular geometry", "url": "https://en.wikipedia.org/wiki/Molecular_geometry"},
+        {"title": "Wikipedia: Properties of water", "url": "https://en.wikipedia.org/wiki/Properties_of_water"},
+        {"title": "USGS: Water Density", "url": "https://www.usgs.gov/water-science-school/science/water-density"},
+        {"title": "Wikipedia: List of interstellar and circumstellar molecules", "url": "https://en.wikipedia.org/wiki/List_of_interstellar_and_circumstellar_molecules"},
+        {"title": "Wikipedia: Diffuse interstellar bands", "url": "https://en.wikipedia.org/wiki/Diffuse_interstellar_bands"},
+        {"title": "Wikipedia: Sucrose", "url": "https://en.wikipedia.org/wiki/Sucrose"}
+      ],
+      "fixes": [
+        "Replaced an incoherent melting distractor with a clear atom-count misconception while preserving the answer key.",
+        "Added independently read formula and geometry references; Molecular geometry supports water's approximately 104.5-degree angle. Removed an unnecessary source-specific attribution from howWeKnow.",
+        "Corrected the diffuse interstellar bands citation to the independently read plural article.",
+        "Verified that melting changes intermolecular arrangement rather than H2O composition, and retained the ordinary-ice and near-freezing scope of the density comparison. Sucrose's C12H22O11 formula also supports Level 1's statement that a sugar molecule can contain dozens of atoms."
+      ],
+      "uncertain": [
+        "The diffuse interstellar bands reference leaves most carriers unidentified. The open question appropriately asks about possible molecular explanations rather than claiming confirmed identities."
+      ],
+      "level1Differences": []
+    },
+    "chemical-compounds": {
+      "checked": true,
+      "sources": [
+        {"title": "Wikipedia: Chemical compound", "url": "https://en.wikipedia.org/wiki/Chemical_compound"},
+        {"title": "OpenStax Chemistry 2e: Ionic and Molecular Compounds", "url": "https://openstax.org/books/chemistry-2e/pages/2-6-ionic-and-molecular-compounds"},
+        {"title": "OpenStax Chemistry 2e: Chemical Formulas", "url": "https://openstax.org/books/chemistry-2e/pages/2-4-chemical-formulas"},
+        {"title": "Wikipedia: Sodium chloride", "url": "https://en.wikipedia.org/wiki/Sodium_chloride"},
+        {"title": "Wikipedia: X-ray crystallography", "url": "https://en.wikipedia.org/wiki/X-ray_crystallography"},
+        {"title": "Zhang and colleagues: Unexpected Stable Stoichiometries of Sodium Chlorides", "url": "https://export.arxiv.org/api/query?id_list=1310.7674"}
+      ],
+      "fixes": [
+        "Replaced Level 2's formula-and-model descriptions in howWeKnow with experimentally grounded element-ratio and X-ray evidence; added independently read supporting references.",
+        "Specified six nearest chloride neighbors around sodium in ordinary NaCl, supported by Sodium chloride, and replaced absolute wording about solid-state charge flow with restricted ion mobility.",
+        "Added the high-pressure study's 2013 date and reported 55-to-70-gigapascal synthesis range for NaCl3, with a rounded comparison exceeding 500,000 times ordinary air pressure.",
+        "Limited statements about unconfirmed predicted ratios to the 2013 experiments and reframed the open question so it does not assume those particular ratios remain unconfirmed today.",
+        "Improved the oxygen-versus-compound distractors and verified the 801-degree-Celsius salt melting point, water's approximately zero-degree-Celsius melting point, ion ratios and molten-salt conduction against OpenStax."
+      ],
+      "uncertain": [
+        "The independently read 2013 abstract confirms synthesis of NaCl3 and Na3Cl but does not establish the present status of every other predicted sodium-chlorine compound. The revised historical wording avoids making that unsupported current claim."
+      ],
+      "level1Differences": []
+    }
+  }
+}

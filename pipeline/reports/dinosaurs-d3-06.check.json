@@ -1,0 +1,82 @@
+{
+  "chakisaurus": {
+    "checked": true,
+    "fixes": [
+      "Early part of the Late Cretaceous -> Early Cretaceous, based on new rock dates; updated the section to describe the new tests. The 2026 dating study revises the Huincul Formation to the Albian, superseding the age used by the 2024 description and government announcement: https://www.sciencedirect.com/science/article/pii/S1342937X26002005; independently corroborated its abstract at https://bicyt.conicet.gov.ar/fichas/produccion/13239992. Did not turn a dated ash layer into an exact lifespan for this dinosaur.",
+      "The bones near its hips fit together at an angle. -> Tail bones near its hips suggest this downward bend. Updated the quiz explanation likewise, distinguishing the relevant tail bones from the hip itself and preserving uncertainty: https://www.sciencedirect.com/science/article/pii/S0195667124000478; https://rionegro.gov.ar/articulo/49111/descubren-en-rio-negro-un-dinosaurio-que-vivio-hace-90-millones-de-anos.",
+      "Repository application shell -> readable original-description abstract; added the 2026 dating paper. Compared all remaining claims and quiz answers with the independently fetched English Wikipedia API text, original-description abstract and government account: https://en.wikipedia.org/wiki/Chakisaurus. These support the partial back, tail and limb skeletons, juvenile individuals, Patagonia and Rio Negro locality, inferred plant diet and two-legged running. Checked hips and skeletons against https://en.wikipedia.org/wiki/Hip and https://en.wikipedia.org/wiki/Skeleton."
+    ],
+    "unsure": [
+      "The downward tail posture and running abilities are interpretations of incomplete bones, not observed behavior; speed and head appearance remain unknown. The exact numerical age of the fossil individuals is not established by the dated ash layer. Older sources retain a Late Cretaceous age; the text explicitly follows the newer rock tests."
+    ]
+  },
+  "charonosaurus": {
+    "checked": true,
+    "fixes": [
+      "forearms: the parts of the arms below the elbows -> the parts of the arms between elbows and wrists, specifying both anatomical boundaries: https://en.wikipedia.org/wiki/Forearm.",
+      "Diet inference lacked a general family source -> added https://en.wikipedia.org/wiki/Hadrosauridae. Independently fetched the English Wikipedia API article https://en.wikipedia.org/wiki/Charonosaurus and extracted the museum paper's PDF text, including its diagnosis and forearm description: https://biblio.naturalsciences.be/rbins-publications/bulletin-of-the-royal-belgian-institute-of-natural-sciences-earth-sciences/71-2001/bulletin71-article4.pdf. Compared all retained claims, numbers and quiz answers: unusually slender elongated forearms, large Asian duck-bill, approximately 10 meters or 33 feet, late Cretaceous age, Jiayin in northeastern China near the Amur and Russian border, incomplete skull, inferred backward hollow crest, and referred young and adult bones. Checked crest against https://en.wikipedia.org/wiki/Crest_(anatomy)."
+    ],
+    "unsure": [
+      "The complete crest outline is not preserved. The nearby body bones are referred to Charonosaurus rather than all being attached to the named skull. Exact food plants remain unknown; the text retains these distinctions. The locality is China, not a confirmed occurrence in Russia."
+    ]
+  },
+  "choyrodon": {
+    "checked": true,
+    "fixes": [
+      "One set of bones came from a nearly grown Choyrodon. -> Bone clues suggest one Choyrodon was not fully grown. The paper infers a subadult growth stage from histology, rather than directly establishing how close the animal was to adult size: https://pmc.ncbi.nlm.nih.gov/articles/PMC6078070/.",
+      "jaw: a bone that helps the mouth open or close -> a bony part of the mouth used for biting. Avoided implying that every jaw bone moves when the mouth opens: https://en.wikipedia.org/wiki/Jaw.",
+      "Added https://en.wikipedia.org/wiki/Ornithopoda for the explicitly inferred plant diet and replaced the old PMC redirect with the current article URL. Independently compared the English Wikipedia API article https://en.wikipedia.org/wiki/Choyrodon and the original PeerJ paper's abstract, locality, specimens and diagnosis. Verified the opening before the eye socket, contrast with Altirhinus, downward lower jaw, three incomplete skulls from separate sites, associated bones, Mongolia and Albian Early Cretaceous age; checked every quiz answer. Checked eye socket against https://en.wikipedia.org/wiki/Orbit_(anatomy)."
+    ],
+    "unsure": [
+      "Whether the opening closed with growth is unresolved; the study tests alternative adult states. The text correctly avoids treating Choyrodon as a known juvenile Altirhinus. Exact food plants remain unknown."
+    ]
+  },
+  "claosaurus": {
+    "checked": true,
+    "fixes": [
+      "General Yale collection page -> direct Claosaurus taxonomic treatment: https://zenodo.org/records/5294866. Independently checked this treatment and the cited hip-bone figure https://zenodo.org/records/5290961 for the wide hip ridge, forward position and incomplete skull and skeleton. Compared all other claims, the 1871 date and every quiz answer with the English Wikipedia API text https://en.wikipedia.org/wiki/Claosaurus: Kansas near the Smoky Hill River, Late Cretaceous age, plant diet, articulated remains, uncertain adult size and placement outside true hadrosaurids. Checked ridge against https://en.wikipedia.org/wiki/Crest_(anatomy), skull against https://en.wikipedia.org/wiki/Skull and skeleton against https://en.wikipedia.org/wiki/Skeleton."
+    ],
+    "unsure": [
+      "The hip ridge's lower edge is incomplete; the primary treatment explains the reconstructed position. The article correctly gives only a broad Late Cretaceous age: the 2011 treatment specifies late Coniacian, whereas the fetched genus article labels it Santonian-Campanian. Adult size and precise food plants remain uncertain."
+    ]
+  },
+  "coahuilasaurus": {
+    "checked": true,
+    "fixes": [
+      "Big bumps like teeth inside its upper beak -> big toothlike bumps beneath its upper beak bones; draw bumps along its inside edge -> draw toothlike bumps on the mouth's roof. The distinctive large structures are palatal bony projections, not the smaller denticles along the beak's biting edge. Verified against independently fetched indexed passages of the original paper: https://www.mdpi.com/1424-2818/16/9/531/xml.",
+      "Compared every retained factual claim, numerical estimate and quiz answer with the English Wikipedia API text https://en.wikipedia.org/wiki/Coahuilasaurus and independently retrieved original-paper search passages. These support the sharply downturned lower jaw, partial jaw tips and other skull fragments, northern Mexican Coahuila locality, Late Campanian age around 72.5 million years ago (rounded to about 73), inferred 8-9 meter or 26-30 foot length, and possible tough-plant feeding. Checked beak against https://en.wikipedia.org/wiki/Beak and palms against https://en.wikipedia.org/wiki/Arecaceae."
+    ],
+    "unsure": [
+      "The complete skeleton, exact adult size and actual food plants are unknown. Tough-plant cutting and palm feeding are hypotheses, not direct observations. Direct MDPI requests returned HTTP 403; the abstract and relevant anatomical and dietary passages were readable through independently fetched search results."
+    ]
+  },
+  "convolosaurus": {
+    "checked": true,
+    "fixes": [
+      "Draw four teeth and give each a stripe. -> Draw four teeth with a groove on each. A colored stripe need not represent the physical trough that distinguishes the teeth: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207935.",
+      "Added https://en.wikipedia.org/wiki/Ornithopoda for the inferred plant diet. Independently compared the English Wikipedia API text https://en.wikipedia.org/wiki/Convolosaurus and the PLOS paper's abstract, introduction, material counts, holotype and diagnosis. Checked four grooved teeth on each upper snout half, different growth stages, unknown adult size, closely clustered small skeletons and possible juvenile groups, Aptian Early Cretaceous age, Proctor Lake in Texas, at least 29 animals and nearly every skeletal element, including every quiz answer. The linked correction https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0217232 only repairs a character-matrix supplement. Checked snout against https://en.wikipedia.org/wiki/Snout and skeleton against https://en.wikipedia.org/wiki/Skeleton."
+    ],
+    "unsure": [
+      "Clustered young skeletons suggest, but do not prove, group living. The largest described individual was not fully grown; adult size remains unknown. The text avoids an exact numerical date for the incompletely constrained formation."
+    ]
+  },
+  "craspedodon": {
+    "checked": true,
+    "fixes": [
+      "Disagreement only about relatives -> also states Scientists also question whether it needs its own name. The 2007 authors could not decide whether the three teeth reliably diagnose a distinct taxon: https://biblio.naturalsciences.be/rbins-publications/bulletin-of-the-royal-belgian-institute-of-natural-sciences-earth-sciences/77-2007/irscnb_p4087_0273a2x_77_bulletin-7.pdf; https://en.wikipedia.org/wiki/Craspedodon.",
+      "Independently fetched the English Wikipedia API article and extracted the original museum PDF text. Compared all retained claims and quiz answers: exactly three isolated teeth, prominent and secondary ridges, absent associated skull or body skeleton, inferred plant diet, Late Cretaceous Lonzée in Belgium, and competing iguanodontian/hadrosauroid and neoceratopsian identifications. Checked the raised-line meaning of ridges against the paper's tooth descriptions and https://en.wikipedia.org/wiki/Crest_(anatomy)."
+    ],
+    "unsure": [
+      "Both the dinosaur's closest relatives and the validity of its separate name remain uncertain. Its site category is not a settled scientific classification. Whole-body appearance and exact food plants cannot be established from these teeth."
+    ]
+  },
+  "cumnoria": {
+    "checked": true,
+    "fixes": [
+      "Added https://en.wikipedia.org/wiki/Ornithopoda to support the plant diet inferred from relatives. Independently compared every retained factual claim and quiz answer with the English Wikipedia API text https://en.wikipedia.org/wiki/Cumnoria: distinctive shoulder-region coracoid ridge, oval upper-arm muscle scar, unfused vertebrae indicating youth, bipedal build, Late Jurassic age, Oxfordshire clay pit near Cumnor, worker retrieval from a waste heap, partial skull and skeleton, and village-based name. Independently read the 2023 study abstract through its repository API https://api.figshare.com/v2/articles/21940120, confirming the Late Jurassic Kimmeridge Clay locality and distinct shoulder-girdle anatomy. Checked ridge against https://en.wikipedia.org/wiki/Crest_(anatomy) and oval against https://en.wikipedia.org/wiki/Oval."
+    ],
+    "unsure": [
+      "Adult size and exact food plants are unknown; the available skeleton is immature. The 2023 study recognizes Cumnoria as distinct from Camptosaurus, though past studies differed. The repository landing page did not render, but its API supplied the study abstract; detailed shoulder anatomy and find history were checked against the genus article."
+    ]
+  }
+}

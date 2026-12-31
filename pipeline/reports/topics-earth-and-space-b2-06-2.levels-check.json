@@ -1,0 +1,87 @@
+{
+  "digest": "68687a30436061c2f66a642d3f20367542bd62f5eca339cb65ad3b58cbc3bacb",
+  "entries": {
+    "titan-moon": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Titan Facts (NASA)",
+          "url": "https://science.nasa.gov/saturn/moons/titan/facts/"
+        },
+        {
+          "title": "Titan Lakes (NASA)",
+          "url": "https://science.nasa.gov/photojournal/titan-lakes/"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "NASA identifies the source replenishing atmospheric methane as unresolved. The Level 3 question appropriately leaves it open, and dune composition remains qualified as an inference."
+      ],
+      "level1Differences": []
+    },
+    "enceladus-moon": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Enceladus (NASA)",
+          "url": "https://science.nasa.gov/saturn/moons/enceladus/"
+        },
+        {
+          "title": "Enceladus (Wikipedia article extract via MediaWiki API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Enceladus"
+        }
+      ],
+      "fixes": [
+        "Added gravity and wobble evidence for the subsurface ocean to both levels, following NASA's account of Cassini measurements; Level 3 specifies the ocean's global extent.",
+        "Changed the 2005 observation wording to flybys and replaced the confusing 'ice vapor' quiz distractor with distinct explanations of how grains might reach the ring. NASA distinguishes falling ice from escaping grains."
+      ],
+      "uncertain": [
+        "Hydrothermal vents are inferred from silica and other evidence, not photographed directly, as the text explains. NASA supports this distinction.",
+        "The ocean's duration and heating history remain uncertain; the independently read Wikipedia account describes differing age estimates and competing thermal histories. The open question does not present a model age as established."
+      ],
+      "level1Differences": []
+    },
+    "comets": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Comet Facts (NASA)",
+          "url": "https://science.nasa.gov/solar-system/comets/facts/"
+        },
+        {
+          "title": "The Long-Haired Comets (OpenStax Astronomy 2e)",
+          "url": "https://openstax.org/books/astronomy-2e/pages/13-3-the-long-haired-comets"
+        }
+      ],
+      "fixes": [
+        "Scoped orbital period to a returning comet rather than implying every comet completes a repeating trip; OpenStax distinguishes returning comets from those that may not return.",
+        "Replaced weak quiz distractors about dust turning into rock and the solar wind reversing with misconceptions tied to tail visibility and warming. NASA and OpenStax support the unchanged answer keys."
+      ],
+      "uncertain": [
+        "NASA's Stardust account supports transport of heat-formed grains to cold comet-forming regions but does not establish one exclusive transport process. The Level 3 question appropriately asks which processes operated."
+      ],
+      "level1Differences": []
+    },
+    "kuiper-belt": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Kuiper Belt Facts (NASA)",
+          "url": "https://science.nasa.gov/solar-system/kuiper-belt/facts/"
+        },
+        {
+          "title": "Dwarf Planets (NASA)",
+          "url": "https://science.nasa.gov/dwarf-planets/"
+        }
+      ],
+      "fixes": [
+        "Replaced the insufficient Level 2 definition based only on sharing space with the orbital-neighborhood clearing criterion, retaining the non-moon condition. Clarified those conditions in Level 3 and added NASA's dwarf-planet reference.",
+        "Replaced weak Level 3 distractors with misconceptions about orbital geometry and the evidence needed to determine an orbit. NASA's account supports the unchanged resonance, scattering, and observation answer keys."
+      ],
+      "uncertain": [
+        "Arrokoth's preserved lobes support gentle assembly but do not prove every early pair formed that way. NASA describes low-speed joining as a leading explanation; the text and open question preserve that limitation."
+      ],
+      "level1Differences": []
+    }
+  }
+}

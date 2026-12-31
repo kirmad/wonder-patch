@@ -1,0 +1,120 @@
+{
+  "digest": "2d10e40b68fb0b9297ea0720348435f856fa2d8c20faa42d3e5f8c502480b9fd",
+  "entries": {
+    "between-two-rivers": {
+      "checked": true,
+      "sources": [
+        {"title": "The Ahwar of Southern Iraq (UNESCO World Heritage Centre)", "url": "https://whc.unesco.org/en/list/1481/"},
+        {"title": "Mesopotamia (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/wiki/Mesopotamia"},
+        {"title": "Uruk period (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/wiki/Uruk_period"},
+        {"title": "Sumerian barley distribution tablet (The Met Collection API)", "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/329081"}
+      ],
+      "fixes": [
+        "Made the clay-writing explanation broad enough for early signs rather than implying that all used later wedge-impressing techniques; the Met identifies its example as proto-cuneiform.",
+        "Replaced the river-changing quiz distractor with a competing explanation of political organization.",
+        "Added the Uruk period reference for the relationship among farming, specialized work, administration and early writing."
+      ],
+      "uncertain": [
+        "The organization of early irrigation and the importance of agricultural surplus remain debated; the Uruk period reference discusses competing reconstructions.",
+        "Level 1's British Museum object page returned HTTP 403. The independently read Met record confirms barley distribution around 3100-2900 BCE, but does not identify recipients as workers; that specific Level 1 attribution remains unverified, not disproved."
+      ],
+      "level1Differences": []
+    },
+    "cities-of-the-indus-valley": {
+      "checked": true,
+      "sources": [
+        {"title": "Archaeological Ruins at Moenjodaro (UNESCO World Heritage Centre)", "url": "https://whc.unesco.org/en/list/138/"},
+        {"title": "Indus Valley Civilisation (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"},
+        {"title": "Indus script (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/wiki/Indus_script"},
+        {"title": "Fluvial landscapes of the Harappan civilization (PNAS abstract via Europe PMC)", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:22645375&resultType=core&format=json"}
+      ],
+      "fixes": [
+        "Replaced unrelated rainfall and inscription distractors with plausible mistakes about water supplies, food dependence and the limits of interpretation.",
+        "Added Giosan and colleagues' research abstract as evidence connecting weakening monsoons, less reliable farming and settlement changes. Read the abstract through Europe PMC after the full-text API failed; no claim of reading the complete paper is made."
+      ],
+      "uncertain": [
+        "The relative contribution of changing water supplies to particular cities' decline remains uncertain; the wording does not assign one cause to every settlement.",
+        "Indus signs have no generally accepted decipherment, and their linguistic status remains debated. Shared weights do not by themselves establish a single government."
+      ],
+      "level1Differences": []
+    },
+    "life-on-ancient-crete": {
+      "checked": true,
+      "sources": [
+        {"title": "Minoan Palatial Centres (UNESCO World Heritage Centre)", "url": "https://whc.unesco.org/en/list/1733/"},
+        {"title": "Minoan civilization (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/wiki/Minoan_civilization"},
+        {"title": "Minoan pottery (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/wiki/Minoan_pottery"},
+        {"title": "Bronze Age (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/wiki/Bronze_Age"},
+        {"title": "Pithos (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/wiki/Pithos"},
+        {"title": "Fresco (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/wiki/Fresco"}
+      ],
+      "fixes": [
+        "Replaced the vague copper-based description of the Bronze Age with separate explanations of the period's name and bronze as a metal mixture, usually copper and tin.",
+        "Added independently read references supporting the Bronze Age, pithos and fresco definitions."
+      ],
+      "uncertain": [
+        "The Minoan civilization reference describes continuing debate about palace functions and political organization; the open question does not assume palaces controlled all trade.",
+        "Linear A has no generally accepted decipherment. Linear B identifies Greek administrative records, not the language spoken in every household.",
+        "UNESCO documents extensive twentieth-century reconstruction at Knossos, so restored scenes must not be treated as wholly surviving Bronze Age evidence."
+      ],
+      "level1Differences": []
+    },
+    "ancient-greek-communities": {
+      "checked": true,
+      "sources": [
+        {"title": "Ancient Greece (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/wiki/Ancient_Greece"},
+        {"title": "Economy of ancient Greece (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/wiki/Economy_of_ancient_Greece"},
+        {"title": "Athenian democracy (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/wiki/Athenian_democracy"},
+        {"title": "Sparta (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/wiki/Sparta"},
+        {"title": "Metic (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/wiki/Metic"},
+        {"title": "Acropolis, Athens (UNESCO World Heritage Centre)", "url": "https://whc.unesco.org/en/list/404/"}
+      ],
+      "fixes": [
+        "Corrected the implication that every metic came from elsewhere: the Metic reference explains that locally born descendants and former enslaved people could also have this status.",
+        "Aligned the metic glossary definition with the corrected section and added the supporting reference.",
+        "Added age-appropriate time anchors for city-state development and Athenian voting, including the sixth-century BCE development of democracy at Level 3.",
+        "Replaced unrelated or unclear grain-trade and voting distractors with plausible errors about shipping dependence, citizenship and voting eligibility."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "ancient-roman-life": {
+      "checked": true,
+      "sources": [
+        {"title": "Ancient Rome (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/wiki/Ancient_Rome"},
+        {"title": "Domus (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/wiki/Domus"},
+        {"title": "Insula (building) (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/wiki/Insula_(building)"},
+        {"title": "Roads in Roman Britain (English Heritage)", "url": "https://www.english-heritage.org.uk/learn/story-of-england/romans/roman-roads/"},
+        {"title": "Archaeological Areas of Pompei, Herculaneum and Torre Annunziata (UNESCO World Heritage Centre)", "url": "https://whc.unesco.org/en/list/829/"}
+      ],
+      "fixes": [
+        "Added a Level 2 time anchor for rule by emperors and replaced a vague public-building sentence with UNESCO's specific evidence for temples beside Pompeii's forum.",
+        "Added housing references supporting the difference between multi-level rental apartments and wealthy private town houses.",
+        "Replaced implausible road-use distractors with transport misconceptions; English Heritage explicitly notes that water transport was cheaper than road transport."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "maya-cities-and-calendars": {
+      "checked": true,
+      "sources": [
+        {"title": "Tikal National Park (UNESCO World Heritage Centre)", "url": "https://whc.unesco.org/en/list/64/"},
+        {"title": "Maya civilization (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/wiki/Maya_civilization"},
+        {"title": "Mayan languages (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/wiki/Mayan_languages"},
+        {"title": "Maya calendar (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/wiki/Maya_calendar"},
+        {"title": "Tikal (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/wiki/Tikal"}
+      ],
+      "fixes": [
+        "Added a Level 2 time anchor for the decline of Tikal and some other southern cities.",
+        "Made self-government explicit in the Level 3 city-state definition.",
+        "Explained the Calendar Round in plain words at first mention, separating its paired-date mechanism from the lengths of its two cycles.",
+        "Added dedicated calendar and Tikal references supporting the 18,980-day repeat and Stela 29's 292 CE and Stela 11's 869 CE dates. UNESCO's text inconsistently labels the first year as BC elsewhere; the independently read Tikal account explicitly supports 292 CE."
+      ],
+      "uncertain": [
+        "The Maya civilization reference gives multiple proposed causes of southern city decline; their relative importance at Tikal remains unresolved.",
+        "A last known dated monument is evidence about monument production, not an exact date when all residents left. The Tikal reference describes continued occupation after royal power weakened."
+      ],
+      "level1Differences": []
+    }
+  }
+}

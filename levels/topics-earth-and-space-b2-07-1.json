@@ -1,0 +1,358 @@
+{
+  "exoplanets": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Most known exoplanets, or planets beyond our solar system, travel around other stars.",
+          "A star usually shines much more brightly than its planets.",
+          "That glare makes it hard to take a picture of a planet.",
+          "Instead, scientists often look for changes in the star's light."
+        ],
+        "s2": [
+          "TRAPPIST-1 e is a rocky world a little smaller than Earth.",
+          "Another world, 51 Pegasi b, is a gas giant that circles a different star.",
+          "A gas giant has a deep layer of light gases such as hydrogen.",
+          "Measuring a world's size and mass helps scientists work out what it is made of."
+        ],
+        "s3": [
+          "An orbit is the path a planet follows around its star.",
+          "A planet on a tight orbit has less distance to travel each time around.",
+          "The tight orbit of 51 Pegasi b takes a little over four Earth days.",
+          "TRAPPIST-1 e takes just over six Earth days to circle its own star."
+        ],
+        "s4": [
+          "An atmosphere is a layer of gas around a world.",
+          "During a crossing, starlight can filter through the planet's atmosphere, if it has one.",
+          "Each kind of gas can soak up certain colors of light.",
+          "By comparing the light during and outside the crossing, scientists can look for missing colors."
+        ],
+        "s5": [
+          "The habitable zone is a band around a star where surface water could stay liquid.",
+          "A dimmer star warms planets less at the same distance.",
+          "That means its habitable zone sits closer in than a brighter star's.",
+          "A planet in this band still needs water and suitable conditions to have an ocean."
+        ]
+      },
+      "words": {
+        "exoplanets": "Planets beyond our solar system.",
+        "gas giant": "A large planet made mostly of light gases.",
+        "orbit": "The path one object follows around another in space.",
+        "atmosphere": "The gases held around a world.",
+        "habitable zone": "The range of distances from a star where surface water could stay liquid."
+      },
+      "quiz": [
+        {
+          "q": "Why can a planet be hard to see in a picture of its star?",
+          "choices": ["The star's glare can hide it", "The star always passes in front of it", "A planet needs to glow to be seen"],
+          "answer": 0,
+          "why": "A nearby planet can look very faint next to its bright star."
+        },
+        {
+          "q": "What would help tell two same-sized planets apart?",
+          "choices": ["Measuring their widths more precisely", "Comparing their masses", "Comparing how long their years last"],
+          "answer": 1,
+          "why": "Different masses at the same size can point to different materials inside."
+        },
+        {
+          "q": "What can missing colors in starlight during a crossing help reveal?",
+          "choices": ["How long the crossing lasted", "How wide the planet is", "Gases around the planet"],
+          "answer": 2,
+          "why": "Different gases remove different colors from the light that passes through them."
+        },
+        {
+          "q": "Where would you look for the habitable zone of a dimmer star?",
+          "choices": ["Closer to the star", "Farther from the star", "At the same distance for every star"],
+          "answer": 0,
+          "why": "A dimmer star gives less warmth at the same distance."
+        }
+      ],
+      "howWeKnow": [
+        "Astronomers found 51 Pegasi b by measuring a repeating change in its star's light.",
+        "The change showed the star moving back and forth as the planet tugged on it."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "NASA: What Is an Exoplanet?", "url": "https://science.nasa.gov/exoplanets/planet-types/"},
+        {"title": "NASA: How We Find and Classify Exoplanets", "url": "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/"},
+        {"title": "NASA: The Habitable Zone", "url": "https://science.nasa.gov/exoplanets/habitable-zone/"},
+        {"title": "NASA Exoplanet Archive: Records for 51 Pegasi b and TRAPPIST-1 e", "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select%20pl_name,disc_year,pl_orbper,pl_rade,pl_bmasse,pl_trandep,pl_trandur%20from%20pscomppars%20where%20pl_name%20in%20(%2751%20Peg%20b%27,%27TRAPPIST-1%20e%27)&format=csv"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "An exoplanet is a planet beyond our solar system.",
+          "Astronomers often detect an exoplanet by measuring its effect on its star.",
+          "A planet's gravity pulls its star into a small orbit.",
+          "Radial velocity is the speed of an object toward or away from an observer.",
+          "A wavelength is the distance between matching points on neighboring light waves.",
+          "A star's motion shifts patterns in its light toward shorter wavelengths when it moves toward us.",
+          "The same patterns shift toward longer wavelengths when the star moves away.",
+          "A repeating shift revealed 51 Pegasi b in 1995, the first confirmed exoplanet around a Sun-like star."
+        ],
+        "s2": [
+          "A planet's radius is the distance from its center to its outer edge.",
+          "The measured radius of TRAPPIST-1 e is about 0.92 times Earth's.",
+          "Its estimated mass is about 0.69 times Earth's.",
+          "Density measures how much mass is packed into a given volume.",
+          "Astronomers calculate average density from mass and volume.",
+          "The estimated density of TRAPPIST-1 e is close to Earth's.",
+          "That density fits a rocky planet but cannot reveal exactly what lies inside it."
+        ],
+        "s3": [
+          "An orbital period is the time needed for one full trip around a star.",
+          "The orbital period of 51 Pegasi b is about 4.23 Earth days.",
+          "TRAPPIST-1 e circles its star in about 6.10 Earth days.",
+          "Around the same star, a planet in a smaller orbit has a shorter period.",
+          "A star's mass also affects how quickly a planet travels at a given distance.",
+          "Comparing periods alone does not tell you which planet receives more energy from its star."
+        ],
+        "s4": [
+          "An atmosphere is a layer of gases held around a planet by gravity.",
+          "During a crossing, some of the star's light can travel through the planet's atmosphere.",
+          "Transmission spectroscopy compares starlight at different wavelengths during and outside the crossing.",
+          "A gas absorbs light more strongly at certain wavelengths.",
+          "Astronomers compare the pattern of extra dimming with patterns expected from different gases.",
+          "Uneven brightness across the star's surface can leave a pattern that complicates this comparison."
+        ],
+        "s5": [
+          "The habitable zone is the range of distances where a rocky planet could have liquid surface water under suitable conditions.",
+          "The zone lies closer to stars that give off less energy each second.",
+          "Gases in a planet's atmosphere can change how much heat escapes to space.",
+          "Even a mild surface temperature does not show that a planet actually has water.",
+          "Kepler observations show that planets around one and a half to twice Earth's width are rarer than neighboring sizes.",
+          "Some planets may lose their light gases and shrink into smaller, mostly rocky worlds."
+        ]
+      },
+      "words": {
+        "exoplanet": "A planet outside our solar system.",
+        "radial velocity": "Speed measured along the line between the object and the observer.",
+        "radius": "The distance from a world's center to its outside edge.",
+        "density": "An amount of mass per unit of volume.",
+        "orbital period": "The time for one complete orbit.",
+        "transmission spectroscopy": "Using light filtered through a planet's gases to look for clues about those gases.",
+        "habitable zone": "The range around a star where a rocky world's surface could hold liquid water under suitable conditions."
+      },
+      "quiz": [
+        {
+          "q": "Which pattern in a star's light best supports the idea that a planet is tugging it?",
+          "choices": ["The wavelengths shift shorter and longer on a regular cycle", "The wavelengths shift steadily in only one direction", "The star brightens and fades without any shift in wavelength"],
+          "answer": 0,
+          "why": "A planet can pull its star into a repeating motion that changes the measured wavelengths."
+        },
+        {
+          "q": "Two planets have the same radius. Which one has the higher average density?",
+          "choices": ["The one with less mass", "The one with more mass", "Neither, because their radii match"],
+          "answer": 1,
+          "why": "At the same radius, the more massive planet packs more mass into the same volume."
+        },
+        {
+          "q": "Two planets around different stars have equally short years. Why might their surfaces feel very different?",
+          "choices": ["A short year always means cooler days on a larger planet", "Equal periods keep the planets the same distance from their stars", "Their stars may supply different amounts of energy"],
+          "answer": 2,
+          "why": "Period alone does not give the energy arriving at a planet."
+        },
+        {
+          "q": "A possible gas signal changes when different parts of the star are visible. What should scientists test first?",
+          "choices": ["Whether uneven starlight could make the signal", "Whether the planet is larger than first estimated", "Whether the atmosphere has thick clouds"],
+          "answer": 0,
+          "why": "Differences across the star can imitate a signal from the planet's gases."
+        },
+        {
+          "q": "Two rocky planets receive the same amount of starlight. Why might only one have liquid surface water?",
+          "choices": ["Equal light makes liquid water possible only on the planet with the longer year", "They may differ in heat retention or available water", "Only the planet with the larger radius can hold surface water"],
+          "answer": 1,
+          "why": "An atmosphere influences surface warmth, and a planet also needs water to begin with."
+        }
+      ],
+      "howWeKnow": [
+        "Repeating shifts in the light of 51 Pegasi provided evidence that a companion was tugging the star.",
+        "Archive measurements of the mass and radius of TRAPPIST-1 e give an average density about nine tenths of Earth's.",
+        "Kepler measured brightness dips across many stars, allowing astronomers to compare how common different planet sizes are."
+      ],
+      "openQuestion": "How much of the shortage of planets between roughly one and a half and twice Earth's width comes from planets losing gas after they form?",
+      "sources": [
+        {"title": "NASA: What Is an Exoplanet?", "url": "https://science.nasa.gov/exoplanets/planet-types/"},
+        {"title": "NASA: How We Find and Classify Exoplanets", "url": "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/"},
+        {"title": "NASA: The Habitable Zone", "url": "https://science.nasa.gov/exoplanets/habitable-zone/"},
+        {"title": "NASA Exoplanet Archive: Records for 51 Pegasi b and TRAPPIST-1 e", "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select%20pl_name,disc_year,pl_orbper,pl_rade,pl_bmasse,pl_trandep,pl_trandur%20from%20pscomppars%20where%20pl_name%20in%20(%2751%20Peg%20b%27,%27TRAPPIST-1%20e%27)&format=csv"},
+        {"title": "Rackham and de Wit: Toward Robust Corrections for Stellar Contamination in JWST Exoplanet Transmission Spectra", "url": "https://doi.org/10.3847/1538-3881/ad5833"}
+      ]
+    }
+  },
+  "finding-planets-by-starlight-dips": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A telescope can measure how much light we receive from a star.",
+          "Scientists take many measurements because a single reading cannot show a change.",
+          "A light curve is a graph of the star's measured brightness over time.",
+          "Reading from left to right shows when the light faded and when it recovered."
+        ],
+        "s2": [
+          "A transit happens when a planet passes between its star and our telescope.",
+          "The planet hides part of the star's bright face, so we receive less light.",
+          "A larger planet usually hides more light when crossing the same star.",
+          "If the planet passes above or below the star in our view, we see no transit."
+        ],
+        "s3": [
+          "The light rises again as the planet leaves the star's bright face.",
+          "The planet can block the star again once it has gone all the way around.",
+          "The orbital period is how long the planet takes to go around once.",
+          "Scientists can estimate that time by checking the space between dips that repeat."
+        ],
+        "s4": [
+          "Imagine similar dips on days one, five, and nine.",
+          "Each dip starts four days after the previous one.",
+          "If one planet causes every dip, the pattern predicts another dip on day thirteen.",
+          "Scientists can plan a new observation for that day to test their idea."
+        ],
+        "s5": [
+          "Sometimes two stars orbit each other and take turns blocking each other's light.",
+          "This pair is called an eclipsing binary, and its dips can also repeat.",
+          "Alternating deep and shallow dips can hint that different stars are taking turns.",
+          "A closer look can also reveal that the dip came from a nearby star."
+        ]
+      },
+      "words": {
+        "light curve": "A graph showing changes in measured brightness over time.",
+        "transit": "A planet's passage across its star from the observer's point of view.",
+        "orbital period": "The time for one trip around another object.",
+        "eclipsing binary": "Two stars circling each other that sometimes look lined up and block each other's light."
+      },
+      "quiz": [
+        {
+          "q": "What could explain why a known planet never makes a dip?",
+          "choices": ["It moves at the same speed on every trip", "Its path misses the star's face from our view", "It returns to the same spot after each trip"],
+          "answer": 1,
+          "why": "A planet must cross the star from our viewpoint to block its light."
+        },
+        {
+          "q": "Which crossing would usually produce a deeper dip on the same star?",
+          "choices": ["A smaller planet along the same path", "The same planet one orbit later", "A bigger planet along the same path"],
+          "answer": 2,
+          "why": "A bigger planet covers more of the star's bright face."
+        },
+        {
+          "q": "Similar dips occur on days two, six, and ten. When should observers look for the next one?",
+          "choices": ["Day fourteen", "Day twelve", "Day sixteen"],
+          "answer": 0,
+          "why": "Four days separate each pair of dips in this pattern."
+        },
+        {
+          "q": "Which pattern would make you check whether two stars take turns blocking each other?",
+          "choices": ["A dip that gets shallower as the crossing ends", "Dips that alternate between deep and shallow", "A steady stretch of light between dips"],
+          "answer": 1,
+          "why": "Covering a brighter star can remove more light than covering a dimmer one."
+        }
+      ],
+      "howWeKnow": [
+        "The Kepler telescope gathered repeated brightness measurements from the same stars.",
+        "Kepler's team checked dip shapes and where the lost light came from to catch lookalikes."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "NASA: What's a Transit?", "url": "https://science.nasa.gov/exoplanets/whats-a-transit/"},
+        {"title": "NASA: How We Find and Classify Exoplanets", "url": "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/"},
+        {"title": "Thompson and colleagues: Planetary Candidates Observed by Kepler. VIII. A Fully Automated Catalog With Measured Completeness and Reliability Based on Data Release 25", "url": "https://arxiv.org/html/1710.06758"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Photometry is the measurement of how much light reaches a telescope.",
+          "A light curve plots those brightness measurements in time order.",
+          "Astronomers can set the usual brightness outside a dip to 100 percent for comparison.",
+          "A transit occurs when an orbiting planet crosses its star from the observer's viewpoint.",
+          "In its main survey, Kepler watched about 150,000 stars in one patch of sky.",
+          "Staying pointed at one patch for years let Kepler look for dips that were far apart."
+        ],
+        "s2": [
+          "The transit depth is the fraction of the usual starlight lost at the bottom of the dip.",
+          "For a full crossing of an evenly bright star, transit depth equals the fraction of the star's face covered.",
+          "This simple model assumes no extra light from other sources.",
+          "A planet one tenth as wide as its star then covers one hundredth of the visible face.",
+          "That simple model predicts a dip of about one percent.",
+          "The NASA Exoplanet Archive lists a transit depth of about half a percent for TRAPPIST-1 e.",
+          "A dip of that depth leaves about 99.5 percent of the usual light reaching the telescope."
+        ],
+        "s3": [
+          "The orbital period is the time a planet takes to travel once around its star.",
+          "The gap between consecutive transits gives an estimate of that period.",
+          "TRAPPIST-1 e takes about 6.10 Earth days to orbit its star.",
+          "A gap in observations can hide one or more crossings.",
+          "If one crossing was missed between two observed dips, their separation would be twice the period.",
+          "Astronomers can test a proposed period by watching for a crossing at a predicted time."
+        ],
+        "s4": [
+          "The tilt of an orbit affects whether the planet appears to cross its star.",
+          "Seen face-on, an orbit carries the planet around the star's image without crossing it.",
+          "Seen nearly edge-on, an orbit can carry the planet across the star's image.",
+          "For a wider orbit, a smaller change in tilt is enough to make the planet miss the star's face.",
+          "Wide orbits also take longer to complete around the same star.",
+          "These effects make planets in wide orbits harder to find in a transit survey."
+        ],
+        "s5": [
+          "An eclipsing binary is a pair of stars that orbit each other and block each other's light from our view.",
+          "A faint pair can sit so close to a bright target in an image that their light is measured together.",
+          "The bright target's steady light can make the pair's eclipse look deceptively shallow.",
+          "Unequal dips on alternating crossings can suggest that stars of different brightness are taking turns being hidden.",
+          "Kepler's team compared images taken during and outside a dip to locate the missing light.",
+          "If the missing light comes from beside the target, the dip may belong to a nearby star."
+        ]
+      },
+      "words": {
+        "photometry": "Measuring the amount of light received from an object.",
+        "light curve": "A record of brightness plotted against time.",
+        "transit": "An orbiting planet crossing its star's face as seen by an observer.",
+        "transit depth": "The fraction of a star's usual measured light missing at the deepest point of a transit.",
+        "orbital period": "The time needed to complete one orbit.",
+        "eclipsing binary": "An orbiting pair of stars lined up so one can hide some of the other's light."
+      },
+      "quiz": [
+        {
+          "q": "How does the predicted dip change if a planet twice as wide passes fully in front of the same evenly bright star?",
+          "choices": ["It becomes about twice as deep", "It stays about the same depth", "It becomes about four times as deep"],
+          "answer": 2,
+          "why": "Doubling the width gives the planet four times the area to cover the star."
+        },
+        {
+          "q": "A survey sees matching dips on days four and sixteen but did not observe on day ten. What should it test?",
+          "choices": ["Whether the orbital period could be six days", "Whether the orbital period must be twelve days", "Whether the dips must have different causes"],
+          "answer": 0,
+          "why": "A planet with a six-day period could have crossed unnoticed halfway between the two dips."
+        },
+        {
+          "q": "Why might a short survey find more close-in planets than far-out planets around similar stars?",
+          "choices": ["Planets closer in always have deeper dips", "Close-in planets tend to cross more often", "Far-out planets cross more often but each dip is shorter"],
+          "answer": 1,
+          "why": "Shorter periods give the survey more chances to record repeat crossings."
+        },
+        {
+          "q": "What happens to an eclipsing pair's measured dip if more steady light from a neighbor enters the same measurement?",
+          "choices": ["The dip takes longer", "The dip becomes a larger fraction of the light", "The dip becomes a smaller fraction of the light"],
+          "answer": 2,
+          "why": "The same amount of light disappears from the pair, but it is measured against more total light."
+        },
+        {
+          "q": "What would most weaken the idea that a repeating dip comes from a planet crossing the target star?",
+          "choices": ["The missing light is centered on a nearby star", "The dip returns near its predicted time", "The target's usual brightness returns after the dip"],
+          "answer": 0,
+          "why": "The position of the lost light points to the nearby star rather than the target."
+        }
+      ],
+      "howWeKnow": [
+        "The NASA Exoplanet Archive reports a roughly half-percent drop in brightness when TRAPPIST-1 e crosses its star.",
+        "Kepler researchers tested their checks by adding simulated transit signals and seeing which ones the checks recovered."
+      ],
+      "openQuestion": "How common are Earth-sized planets on roughly year-long orbits around Sun-like stars, once we account for crossings that surveys miss?",
+      "sources": [
+        {"title": "NASA: What's a Transit?", "url": "https://science.nasa.gov/exoplanets/whats-a-transit/"},
+        {"title": "NASA: How We Find and Classify Exoplanets", "url": "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/"},
+        {"title": "NASA Exoplanet Archive: Records for 51 Pegasi b and TRAPPIST-1 e", "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select%20pl_name,disc_year,pl_orbper,pl_rade,pl_bmasse,pl_trandep,pl_trandur%20from%20pscomppars%20where%20pl_name%20in%20(%2751%20Peg%20b%27,%27TRAPPIST-1%20e%27)&format=csv"},
+        {"title": "NASA Exoplanet Archive: Planetary Systems and Composite Parameters Measurement Definitions", "url": "https://exoplanetarchive.ipac.caltech.edu/docs/API_PS_columns.html"},
+        {"title": "Thompson and colleagues: Planetary Candidates Observed by Kepler. VIII. A Fully Automated Catalog With Measured Completeness and Reliability Based on Data Release 25", "url": "https://arxiv.org/html/1710.06758"}
+      ]
+    }
+  }
+}

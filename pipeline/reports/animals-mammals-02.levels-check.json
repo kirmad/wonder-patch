@@ -1,0 +1,132 @@
+{
+  "digest": "66bd8f6eb00e0aa0b20716d86486ce24ae1e81ddfec2e8962b59b6bb4e558a52",
+  "entries": {
+    "american-bison": {
+      "checked": true,
+      "sources": [
+        {"title": "Bison - Yellowstone National Park", "url": "https://www.nps.gov/yell/learn/nature/bison.htm"},
+        {"title": "Wood Bison Species Profile - Alaska Department of Fish and Game", "url": "https://www.adfg.alaska.gov/index.cfm?adfg=woodbison.main"},
+        {"title": "Migrating bison engineer the green wave - abstract read through Europe PMC", "url": "https://europepmc.org/article/MED/31754040"},
+        {"title": "GBIF species match: Bison bison", "url": "https://api.gbif.org/v1/species/match?name=Bison%20bison"}
+      ],
+      "fixes": [
+        "Improved quiz distractors and made the seasonal grouping question explicitly distinguish group mergers from population growth.",
+        "Independently confirmed Yellowstone-specific diet, daily feeding time, migration distance and calf timing; retained the grazing experiment's limited geographic scope.",
+        "GBIF confirms Bison bison, Mammalia, Artiodactyla and Bovidae; the entry correctly includes both plains and wood bison."
+      ],
+      "uncertain": [
+        "The sources checked do not establish a universal maximum running speed; Yellowstone's account gives 35 miles per hour rather than Level 1's 40."
+      ],
+      "level1Differences": [
+        "Level 1 gives 40 miles per hour (64 kilometers per hour). The Yellowstone account gives 35 miles per hour (55 kilometers per hour). Use the cited estimate or independently substantiate the higher figure; this is a source disagreement, not proof of an absolute speed limit."
+      ]
+    },
+    "blue-wildebeest": {
+      "checked": true,
+      "sources": [
+        {"title": "Animal Diversity Web: Connochaetes taurinus", "url": "https://animaldiversity.org/accounts/Connochaetes_taurinus/"},
+        {"title": "African Wildlife Foundation: Wildebeest", "url": "https://www.awf.org/wildlife-conservation/wildebeest"},
+        {"title": "Opposing rainfall and plant nutritional gradients best explain the wildebeest migration in the Serengeti - abstract read through Europe PMC", "url": "https://europepmc.org/article/MED/19243258"},
+        {"title": "Predicted Impact of Barriers to Migration on the Serengeti Wildebeest Population", "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0016370"},
+        {"title": "Europe PMC research abstracts on zebra-wildebeest facilitation, including Interplay of competition and facilitation in grazing succession by migrant Serengeti herbivores", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28zebra%20AND%20wildebeest%20AND%20facilitation%29&format=json&resultType=core&pageSize=3"},
+        {"title": "GBIF species match: Connochaetes taurinus", "url": "https://api.gbif.org/v1/species/match?name=Connochaetes%20taurinus"}
+      ],
+      "fixes": [
+        "Replaced weak quiz distractors with relevant feeding observations, alternative movement explanations and comparisons of predictive evidence.",
+        "Verified the 118-270 kilogram range, rapid calf standing, seasonal ranges and occasional browsing against Animal Diversity Web.",
+        "Confirmed that the one-third population decline was a simulation of a complete migration barrier, not an observed loss. GBIF confirms Connochaetes taurinus, Mammalia, Artiodactyla and Bovidae."
+      ],
+      "uncertain": [
+        "The barrier study explores a specified model scenario; its numerical result cannot be applied automatically to every road or crossing design."
+      ],
+      "level1Differences": [
+        "Qualify the claim that most calves arrive within the same three weeks as a seasonal population pattern, especially for Serengeti herds, rather than a universal species-wide birth schedule. The checked African Wildlife Foundation account reports about 80 percent within two to three weeks.",
+        "Revise the simple zebra-first feeding explanation so it does not imply that zebra grazing is a necessary service for wildebeest. The 2024 Science study, read through Europe PMC, found competition pushing zebras ahead of wildebeest, with facilitation particularly benefiting trailing gazelles; an older Lake Manyara study also found no grazing facilitation among the species studied."
+      ]
+    },
+    "common-wombat": {
+      "checked": true,
+      "sources": [
+        {"title": "Australian Museum: Bare-nosed Wombat", "url": "https://australian.museum/learn/animals/mammals/common-wombat/"},
+        {"title": "Animal Diversity Web: Vombatus ursinus", "url": "https://animaldiversity.org/accounts/Vombatus_ursinus/"},
+        {"title": "Intestines of non-uniform stiffness mold the corners of wombat feces - abstract read through Europe PMC", "url": "https://europepmc.org/article/MED/33289747"},
+        {"title": "GBIF species match: Vombatus ursinus", "url": "https://api.gbif.org/v1/species/match?name=Vombatus%20ursinus"}
+      ],
+      "fixes": [
+        "Replaced a single six-month pouch estimate with the Australian Museum's approximately six-to-ten-month development range, explicitly attributed in Level 3.",
+        "Changed the Level 3 identification recall question into an evidence comparison and the joey question into an inference from observed nursing. Improved digging and tooth-growth distractors.",
+        "Verified hindgut fermentation and the intestinal study's last-17-percent location and fourfold stiffness difference. GBIF confirms Vombatus ursinus, Mammalia, Diprotodontia and Vombatidae."
+      ],
+      "uncertain": [
+        "Pouch-development summaries differ: Animal Diversity Web says about six months, while the Australian Museum gives six to ten months. Pouch departure and later independence are distinct stages.",
+        "The intestinal study supports a mechanism through dissections, tissue tests and modeling; it does not establish how diet and water intake affect every wild wombat."
+      ],
+      "level1Differences": [
+        "Level 1's approximately five months in the pouch is shorter than both checked references: about six months in Animal Diversity Web and six to ten months in the Australian Museum. Revise this estimate while keeping pouch departure separate from independence."
+      ]
+    },
+    "tasmanian-devil": {
+      "checked": true,
+      "sources": [
+        {"title": "Australian Museum: Tasmanian Devil", "url": "https://australian.museum/learn/animals/mammals/tasmanian-devil/"},
+        {"title": "Animal Diversity Web: Sarcophilus harrisii", "url": "https://animaldiversity.org/accounts/Sarcophilus_harrisii/"},
+        {"title": "High-quality fossil dates support a synchronous, Late Holocene extinction of devils and thylacines in mainland Australia - abstract read through Europe PMC", "url": "https://europepmc.org/article/MED/29343562"},
+        {"title": "Demonstration of immune responses against devil facial tumour disease in wild Tasmanian devils - abstract read through Europe PMC", "url": "https://europepmc.org/article/MED/28120799"},
+        {"title": "GBIF species match: Sarcophilus harrisii", "url": "https://api.gbif.org/v1/species/match?name=Sarcophilus%20harrisii"}
+      ],
+      "fixes": [
+        "Corrected the description of devil molars from generic grinding teeth to large back teeth that crush bone and tear tough food, matching Animal Diversity Web.",
+        "Added the independently read Animal Diversity Web source for anatomy and smell-guided feeding, and added a plain-language evidence sentence about blood testing in the cancer study.",
+        "Improved the warning-call quiz distractors. Confirmed the dated mainland-extinction estimate and cancer-cell transmission through biting; GBIF confirms Sarcophilus harrisii, Mammalia, Dasyuromorphia and Dasyuridae."
+      ],
+      "uncertain": [
+        "Pouch duration is approximate. Both checked species accounts give about four months, whereas Level 1 says about 100 days; this does not establish a precise universal departure day."
+      ],
+      "level1Differences": [
+        "Align Level 1's pouch-duration sentence and quiz explanation with a clearly cited approximate estimate: the Australian Museum and Animal Diversity Web both give about four months rather than about 100 days. Treat the difference as approximate developmental timing, not an exact deadline."
+      ]
+    },
+    "virginia-opossum": {
+      "checked": true,
+      "sources": [
+        {"title": "Missouri Department of Conservation: Virginia Opossum", "url": "https://mdc.mo.gov/discover-nature/field-guide/virginia-opossum"},
+        {"title": "Animal Diversity Web: Didelphis virginiana", "url": "https://animaldiversity.org/accounts/Didelphis_virginiana/"},
+        {"title": "Smithsonian's National Zoo: Virginia opossum", "url": "https://nationalzoo.si.edu/animals/virginia-opossum"},
+        {"title": "Seasonal source-sink dynamics at the edge of a species' range - abstract read through Europe PMC", "url": "https://europepmc.org/article/MED/19569372"},
+        {"title": "GBIF species match: Didelphis virginiana", "url": "https://api.gbif.org/v1/species/match?name=Didelphis%20virginiana"}
+      ],
+      "fixes": [
+        "Made Level 2's playing-possum response explicitly automatic, consistent with the Missouri account's fainting-like explanation and Level 3.",
+        "Replaced the uncorroborated intact-seed-passage example with independently verified seasonal fruit feeding and scavenging; updated the glossary and reasoning quiz accordingly.",
+        "Rewrote diet-evidence statements to describe the sources actually used rather than unspecified stomach-content analyses, and improved cold-weather and young-carrying distractors.",
+        "Confirmed the dental formula totals 50 teeth and retained the Massachusetts survival result as a local association, not proof of causation. GBIF confirms Didelphis virginiana, Mammalia, Didelphimorphia and Didelphidae."
+      ],
+      "uncertain": [
+        "The Massachusetts study does not separate the benefits of human-provided food from shelter or establish that the same survival pattern holds everywhere.",
+        "Seed dispersal was not disproved; the original viable-seed claim was removed because it was not independently established by the species references checked."
+      ],
+      "level1Differences": [
+        "Change 'pretend to be dead' and 'trick,' including the quiz wording, to describe an automatic defensive response. The Missouri Department of Conservation describes a fainting-like nervous response rather than a deliberately planned deception."
+      ]
+    },
+    "gray-wolf": {
+      "checked": true,
+      "sources": [
+        {"title": "Wolf - Yellowstone National Park", "url": "https://www.nps.gov/yell/learn/nature/wolf.htm"},
+        {"title": "Animal Diversity Web: Canis lupus", "url": "https://animaldiversity.org/accounts/Canis_lupus/"},
+        {"title": "Influence of Group Size on the Success of Wolves Hunting Bison", "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0112884"},
+        {"title": "GBIF species match: Canis lupus", "url": "https://api.gbif.org/v1/species/match?name=Canis%20lupus"}
+      ],
+      "fixes": [
+        "Replaced the unconfirmed Yellowstone-specific five-pup average with Animal Diversity Web's independently checked 60-63-day pregnancy range.",
+        "Made the Level 2 hunting question an application of cooperative hunting evidence and improved pup-care distractors.",
+        "Verified the hunting paper's different group-size effects for elk and bison and its ground-and-aircraft observation methods. Retained the distinction between first emergence and continued den use; GBIF confirms Canis lupus, Mammalia, Carnivora and Canidae."
+      ],
+      "uncertain": [
+        "Den-emergence summaries differ: Yellowstone says 10-14 days, while Animal Diversity Web reports first exits at 20-77 days. Level 1's approximately three weeks falls within the latter range, so no definite numerical correction is established.",
+        "The Yellowstone hunting results concern observed prey encounters and do not imply that adding wolves always improves success against every prey species."
+      ],
+      "level1Differences": []
+    }
+  }
+}

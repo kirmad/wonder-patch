@@ -1,0 +1,51 @@
+{
+  "the-supercontinent-pangaea": {
+    "checked": true,
+    "fixes": [
+      "Continents ride on slabs, with plates beneath them -> continents form parts of plates; updated the matching quiz explanation. Sources: https://en.wikipedia.org/wiki/Pangaea and https://en.wikipedia.org/wiki/Continental_drift, fetched through the English Wikipedia API, plus https://pubs.usgs.gov/gip/dynamic/historical.html. Compared the rough Africa-South America fit, joined landmass, matching fossils and rocks, Greek name meaning, and Atlantic opening with these sources. No exact formation or breakup date is asserted.",
+      "Coastal change without a dedicated reference -> added https://www.usgs.gov/science/science-explorer/coasts/coastal-change, whose fetched search excerpt explains shoreline shifts through erosion and deposition. Checked slow yearly motion and its cumulative effect against https://pubs.usgs.gov/gip/dynamic/understanding.html. Both glossary meanings, all three quiz answers, and the rough-outline activity agree with the evidence."
+    ],
+    "unsure": []
+  },
+  "reading-rock-layers": {
+    "checked": true,
+    "fixes": [
+      "The bottom layer formed first, followed by an upright-stack qualification -> put the stayed-in-place condition first and use an unchanged stack in both relevant quiz questions. Upright alone does not exclude other disturbances. Sources: https://en.wikipedia.org/wiki/Law_of_superposition, fetched through the English Wikipedia API, and https://www.nps.gov/articles/geologic-principles-superposition-and-original-horizontality.htm. Checked folding, possible inversion, oldest-bottom and youngest-top order, nearly flat original layers, canyon exposures, and the paper-stack model.",
+      "Sediment becoming rock without a specific formation reference -> added https://en.wikipedia.org/wiki/Sedimentary_rock after fetching its English Wikipedia API text. It supports deposited sand and mud becoming layered rock. Checked sediment and folds definitions, all three quiz answers, and the distinction between relative order and numeric age against these sources and https://www.nps.gov/articles/000/grcatime-timescale.htm."
+    ],
+    "unsure": []
+  },
+  "fossils-that-help-date-rocks": {
+    "checked": true,
+    "fixes": [
+      "Kinds lived for only a short time -> kinds existed for a short part of Earth's past, explicitly compared with Earth's whole history. Reworded the second quiz question and explanation to ask how long a kind existed, rather than suggesting an individual animal's lifespan. Source: https://en.wikipedia.org/wiki/Biostratigraphy, fetched through the English Wikipedia API; its index-fossil discussion requires broad geographic distribution and a short species range.",
+      "Index fossil glossary mentions age matching alone -> also specifies widely found fossils. Checked remains becoming fossils, correlation between distant layers, sand-versus-mud differences despite similar ages, the two matching-picture layers, all facts, and all three answer indices against the Biostratigraphy API text and https://www.nps.gov/articles/000/grcatime-timescale.htm. The matching fossil suggests similar timing rather than an exact age in years."
+    ],
+    "unsure": []
+  },
+  "rock-clocks": {
+    "checked": true,
+    "fixes": [
+      "Scientists know how fast each kind changes -> scientists know rates for large groups of these atoms. This avoids implying that an individual atom has a predictable change time. Different kinds change at different rates -> some kinds change faster than others, preserving the restriction to changing atoms. Source: https://en.wikipedia.org/wiki/Radiometric_dating, fetched through the English Wikipedia API, especially its decay and half-life discussion.",
+      "The clock tells when a mineral formed -> it helps show when a mineral formed or cooled. Added that later heating can reset the clock and scientists check for later changes; updated the matching quiz choice and explanation. Sources: the Radiometric dating API text, including closure temperature and alteration, and https://www.nps.gov/articles/000/grcatime-timescale.htm. These sources also support cooled-melt minerals, trapped atoms, remaining and changed amounts, laboratory measurements, tiny mineral grains, and ash layers constraining fossil-layer ages.",
+      "Estimate means a number close to the real one -> a careful number based on clues, not an exact answer. Grains record when a volcano erupted -> ash minerals can help estimate an eruption's age, avoiding a blanket identification of every grain's age with eruption time. Sources: https://en.wikipedia.org/wiki/Radiometric_dating and https://www.nps.gov/articles/000/grcatime-timescale.htm, which discusses analytical uncertainty and reworked ash.",
+      "Which hourglass side has more sand after a while, with no starting state -> specify sand initially on top and ask which part gains sand. This makes the paper-free imagination activity answerable without asking children to handle minerals. Checked the minerals and atoms glossary meanings and all three quiz answers against the API article; the hourglass is an analogy, not a claim that mineral decay follows an identical sand-flow rate."
+    ],
+    "unsure": []
+  },
+  "from-rock-to-fossil-display": {
+    "checked": true,
+    "fixes": [
+      "Existing preparation references -> added the directly readable museum account https://www.nhm.ac.uk/discover/fossil-preparation.html and https://en.wikipedia.org/wiki/Fossil, fetched through the English Wikipedia API. Also read the required https://en.wikipedia.org/wiki/Fossil_preparation through the API. Compared fossils hidden in rock, burial by sediment, slow skilled preparation, fragility, mounts, preparator responsibilities, and all three glossary definitions and quiz answers. The museum account documents preparation lasting months or years and metal frames supporting bones.",
+      "Supporting reference coverage -> checked laboratory windows against https://tarpits.org/experience-tar-pits/fossil-lab and https://visitdenver.com/blog/post/fossil-lab/; the Denver account also confirms months of rock removal and research collections rather than universal display. The direct AMNH page returned HTTP 403, so its retained-matrix and supporting-armature statements were compared with the fetched search-index excerpt of https://www.amnh.org/research/paleontology/vertebrate/collections-management/collections-use/preparation. The accessible Natural History Museum reference supplies an additional direct account rather than relying solely on that blocked page."
+    ],
+    "unsure": []
+  },
+  "drawing-the-deep-past": {
+    "checked": true,
+    "fixes": [
+      "Pose and color discussion leaves inference implicit -> added that artists make careful guesses when fossil clues are missing. Sources: https://en.wikipedia.org/wiki/Paleoart, fetched through the English Wikipedia API, and https://nhmu.utah.edu/articles/using-skin-impressions-and-feathers-bring-dinosaurs-life. Compared evidence-based reconstruction, bones and body shape, skin and feather impressions, scale patterns, constrained poses, unknown colors, occasional preserved color clues, living-bird comparisons, paintings and sculptures, and changing reconstructions with these sources. Also checked fossil impressions against https://en.wikipedia.org/wiki/Fossil through the API. Both glossary meanings, all three quiz answers, and the activity's distinction between scale evidence and guessed colors are supported."
+    ],
+    "unsure": []
+  }
+}

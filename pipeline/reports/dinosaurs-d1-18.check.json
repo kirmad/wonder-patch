@@ -1,0 +1,85 @@
+{
+  "asiatyrannus": {
+    "checked": true,
+    "fixes": [
+      "Growth evidence without an explicit adult-size caveat -> added that adult size remains unknown. The 3.5 to 4 meter estimate describes the immature specimen, not an adult; Wikipedia English API extract, https://en.wikipedia.org/wiki/Asiatyrannus, and the original study abstract fetched through Europe PMC, https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41598-024-66278-5&format=json&resultType=core."
+    ],
+    "unsure": [
+      "Whether Asiatyrannus is distinct from Tarbosaurus remains disputed. The original study and later reassessments differ about maturity and identity; the text correctly presents the alternative as a proposal. Checked against the Wikipedia API extract and the indexed 2026 reassessment at https://www.sciencedirect.com/science/article/pii/S0195667126001011; the later full paper was not available.",
+      "Exact prey and adult length are unknown. Skull completeness, deep snout, leg and tail remains, southern Chinese locality, late-Cretaceous age, specimen length, growth evidence, and all quiz answers agree with the fetched sources. Snout and skull meanings were checked at https://api.dictionaryapi.dev/api/v2/entries/en/snout and https://api.dictionaryapi.dev/api/v2/entries/en/skull."
+    ]
+  },
+  "aviatyrannis": {
+    "checked": true,
+    "fixes": [
+      "Aviatyrannis was small; one-meter estimate presented without an age caveat -> explained that the best-known fossil may be a youngster and labeled the size accordingly; Wikipedia English API extract, https://en.wikipedia.org/wiki/Aviatyrannis, reports the 2016 estimate and possible juvenile status."
+    ],
+    "unsure": [
+      "Tyrannosauroid versus ostrich-like dinosaur relationships remain unresolved. Directly checked the alternative in Hattori and colleagues' research abstract and full-text XML, https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10484975/fullTextXML; no definitive reassignment is asserted.",
+      "Full size, diet, and many body details remain uncertain. The 90-millimeter hip bone, pencil comparison, approximately one-meter length, approximately 155-million-year age, Late Jurassic timing, Guimarota coal mine near Leiria, two-legged inference, and quiz keys were checked against the Wikipedia API extract. Hip and estimate definitions were checked at https://api.dictionaryapi.dev/api/v2/entries/en/hip and https://api.dictionaryapi.dev/api/v2/entries/en/estimate."
+    ]
+  },
+  "bagaraatan": {
+    "checked": true,
+    "fixes": [
+      "Small-car comparison and 3 to 4 meter estimate without a specific warning -> explicitly identified the size estimate as uncertain because the fossil assemblage mixes dinosaurs; Wikipedia English API extract, https://en.wikipedia.org/wiki/Bagaraatan, and the indexed research abstract at https://www.research.ed.ac.uk/en/publications/reassessment-of-the-enigmatic-late-cretaceous-theropod-dinosaur-b/ describe the reassessed mixed material and juvenile tyrannosaur."
+    ],
+    "unsure": [
+      "The 3 to 4 meter figure remains a rough published estimate, not a secure measurement or adult size. The mixed assemblage and immature individual make whole-body reconstruction uncertain.",
+      "Exact relationships and prey remain unknown. Late-Cretaceous Mongolia, lower jaw, pelvic bones, toe bone, mixed material, probable juvenile status, meat-eating inference, and all quiz answers were checked against the fetched Wikipedia API text and the indexed reassessment abstract. The journal and university full-text pages were inaccessible. Juvenile and jaw meanings were checked at https://api.dictionaryapi.dev/api/v2/entries/en/juvenile and https://api.dictionaryapi.dev/api/v2/entries/en/jaw."
+    ]
+  },
+  "bistahieversor": {
+    "checked": true,
+    "fixes": [
+      "It smelled well -> its skull suggests a strong sense of smell, avoiding confusion with giving off a pleasant smell; added the directly fetched sensory-study citation, https://www.osti.gov/pages/biblio/1818103."
+    ],
+    "unsure": [
+      "Its closest tyrannosaur relationships differ between analyses; the cautious wording remains appropriate. Particular prey is not established by these sources.",
+      "The 8 to 9 meter estimates, bus comparison, approximately 75-million-year age, New Mexico locality, deep snout, opening above the eye, adult and juvenile remains, partial skeleton, and quiz keys agree with the Wikipedia English API extract, https://en.wikipedia.org/wiki/Bistahieversor. The OSTI research abstract independently confirms enlarged olfactory bulbs. Snout and skeleton meanings were checked at https://api.dictionaryapi.dev/api/v2/entries/en/snout and https://api.dictionaryapi.dev/api/v2/entries/en/skeleton, with anatomical context from https://my.clevelandclinic.org/health/body/21048-skeletal-system."
+    ]
+  },
+  "calamosaurus": {
+    "checked": true,
+    "fixes": [
+      "Vertebrae: the small bones in a neck or back -> bones joined along an animal's neck, back, and tail; removed an unnecessary size restriction and included the tail. Checked the backbone meaning at https://api.dictionaryapi.dev/api/v2/entries/en/vertebra and the dinosaur vertebral context in the fetched Wikipedia API articles, including https://en.wikipedia.org/wiki/Dryptosaurus.",
+      "Unreviewed Dinozavrikus secondary citation -> removed it rather than implying it was independently reviewed; retained the Wikipedia article actually fetched through its English API, https://en.wikipedia.org/wiki/Calamosaurus."
+    ],
+    "unsure": [
+      "The two neck bones cannot securely establish head shape, exact diet, adult size, or family placement. The Wikipedia API text reports competing tyrannosauroid and alvarezsauroid suggestions; no settled classification is claimed.",
+      "The two articulated neck vertebrae, approximately 40-millimeter lengths, large-paper-clip comparison, 3.5-meter estimate, canoe comparison, Early Cretaceous age, Isle of Wight locality, cautious two-legged inference, and all quiz answers were checked against the Wikipedia API extract."
+    ]
+  },
+  "dilong": {
+    "checked": true,
+    "fixes": [
+      "Summary and feather paragraph could imply a certain identification -> described the feathered fossil as linked to Dilong and included relatives in the summary; Wikipedia English API extract, https://en.wikipedia.org/wiki/Dilong_paradoxus, notes that a referred specimen may represent a related species.",
+      "Quiz asks how feathers helped Dilong -> asks how they helped their owner, with a matching explanation. This preserves the probable warmth function without treating the feathered specimen's identity as settled; https://en.wikipedia.org/wiki/Dilong_paradoxus and the original research abstract fetched through https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fnature02855&format=json&resultType=core."
+    ],
+    "unsure": [
+      "The feathered specimen may represent a close relative rather than Dilong itself. Feather distribution and a warming function are not directly measured; warmth remains explicitly tentative. Some analyses also disagree about its precise evolutionary placement.",
+      "Approximately 126 million years, Early Cretaceous timing, Liaoning in northeastern China, the immature 1.6-meter specimen, bathtub comparison, associated skeleton, threadlike feather traces near jaw and tail, lack of flight-capable feather shape, and all quiz keys were checked against the Wikipedia API text and original-study abstract. Feather and pattern meanings were checked at https://api.dictionaryapi.dev/api/v2/entries/en/feather and https://api.dictionaryapi.dev/api/v2/entries/en/pattern; fossil feather evidence supplies the non-bird dinosaur context."
+    ]
+  },
+  "dryptosaurus": {
+    "checked": true,
+    "fixes": [
+      "Its hands were large for a tyrannosaur relative -> its hands were large compared with those of Tyrannosaurus, making the comparison specific rather than implying all tyrannosaur relatives had smaller hands; Wikipedia English API extract, https://en.wikipedia.org/wiki/Dryptosaurus, and the indexed anatomy study, https://bioone.org/journals/american-museum-novitates/volume-2011/issue-3717/3717.2/The-Anatomy-of-Dryptosaurus-aquilunguis-Dinosauria--Theropoda-and-a/10.1206/3717.2.full."
+    ],
+    "unsure": [
+      "Whole-body length is estimated from incomplete remains; the 6 to 8 meter range accommodates the museum's 6.4 meters and the Wikipedia article's 7.5 meters. The exact hand reconstruction, capture behavior, and prey remain uncertain.",
+      "The approximately 176-millimeter claw bone supports the pencil comparison. Lower jaw, limbs, tail, incomplete hand, carnivory, New Jersey workers' discovery, approximately 67 to 66 million years, and quiz answers agree with the Wikipedia API extract and anatomy-study passages. The museum independently supports USA, carnivory, and size, https://www.nhm.ac.uk/discover/dino-directory/dryptosaurus.html; its broad 84 to 66 million-year entry was not substituted for the more specific fossil-formation age. Prey and limbs meanings were checked at https://api.dictionaryapi.dev/api/v2/entries/en/prey and https://api.dictionaryapi.dev/api/v2/entries/en/limb."
+    ]
+  },
+  "dynamoterror": {
+    "checked": true,
+    "fixes": [
+      "Two bones help us picture Dynamoterror -> skull pieces give clues, avoiding an impression of a complete reconstruction from fragments; Wikipedia English API extract, https://en.wikipedia.org/wiki/Dynamoterror, and original-study abstract fetched through https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.7717%2Fpeerj.5749&format=json&resultType=core.",
+      "Others say the pieces leave too much missing -> others say those pieces cannot show a separate kind, explaining the taxonomic objection rather than merely noting incompleteness; https://en.wikipedia.org/wiki/Dynamoterror describes Yun's challenge to the original diagnosis."
+    ],
+    "unsure": [
+      "Whether the original remains distinguish a separate kind is disputed. Nine meters is a comparison-based estimate, and approximately 78 million years is an approximate geological age, not an exact measurement.",
+      "New Mexico, Late Cretaceous timing, skull-roof frontals, rib fragments, two toe bones, bus-length estimate, probable meat diet, missing prey evidence, and all quiz keys agree with the fetched Wikipedia API text and original research abstract. Skull and ribs meanings were checked at https://api.dictionaryapi.dev/api/v2/entries/en/skull and https://api.dictionaryapi.dev/api/v2/entries/en/rib, with anatomical context from https://my.clevelandclinic.org/health/body/21048-skeletal-system."
+    ]
+  }
+}

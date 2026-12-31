@@ -1,0 +1,116 @@
+{
+  "digest": "b56d6dbea336c35b633b637875e35ecb30507e18781d909e656768ad3652820f",
+  "entries": {
+    "moving-plates": {
+      "checked": true,
+      "sources": [
+        {"title": "Understanding Plate Motions (U.S. Geological Survey)", "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html"},
+        {"title": "Plate tectonics (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Plate_tectonics"},
+        {"title": "Magma (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Magma"},
+        {"title": "Subduction (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Subduction"},
+        {"title": "Some Unanswered Questions (U.S. Geological Survey)", "url": "https://pubs.usgs.gov/gip/dynamic/unanswered.html"}
+      ],
+      "fixes": [
+        "Qualified the Mid-Atlantic spreading rate as an average and made the million-year extrapolation conditional; USGS gives about 2.5 centimeters yearly, equivalent to 25 kilometers per million years.",
+        "Defined crust and mantle before explaining lithosphere; added density, seafloor-age patterns, and earthquake-depth evidence so Level 3 supports its reasoning questions.",
+        "Replaced implausible quiz distractors while preserving correct, varied answer positions; added independently read sources for decompression melting and subduction."
+      ],
+      "uncertain": [
+        "Subduction initiation remains an active research question, as the independently read Subduction article explains."
+      ],
+      "level1Differences": []
+    },
+    "mountains": {
+      "checked": true,
+      "sources": [
+        {"title": "Collisional Mountain Ranges (National Park Service)", "url": "https://www.nps.gov/subjects/geology/plate-tectonics-collisional-mountain-ranges.htm"},
+        {"title": "Geology of Yosemite National Park (National Park Service)", "url": "https://www.nps.gov/yose/learn/nature/geology.htm"},
+        {"title": "Understanding Plate Motions (U.S. Geological Survey)", "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html"}
+      ],
+      "fixes": [
+        "Changed the Appalachian origin from one collision to multiple ancient collisions and clarified that related parts of the mountain belt now lie across the Atlantic, following NPS tectonic history.",
+        "Reworked quiz distractors and the elevation-versus-valley-height comparison without changing the supported answer keys."
+      ],
+      "uncertain": [
+        "Ancient Appalachian peak heights are reconstructed rather than directly measured; NPS describes their former heights as probable, supporting the unresolved-height question."
+      ],
+      "level1Differences": []
+    },
+    "valleys": {
+      "checked": true,
+      "sources": [
+        {"title": "Geology of Yosemite National Park (National Park Service)", "url": "https://www.nps.gov/yose/learn/nature/geology.htm"},
+        {"title": "Glaciers of Yosemite National Park (National Park Service)", "url": "https://www.nps.gov/yose/learn/nature/glaciers.htm"},
+        {"title": "Hydrology of Yosemite National Park (National Park Service)", "url": "https://www.nps.gov/yose/learn/nature/hydrology.htm"}
+      ],
+      "fixes": [
+        "Added lake-filling explanation to Level 2 so its sediment question is supported by the sections and NPS's account of sediment-filled glacial lakes.",
+        "Kept Maclure's 2012 speed explicitly historical and added NPS's 2022 measurement of about 1.9 centimeters daily, compared with about 2.5 in 2012.",
+        "Improved hanging-valley, glacier-speed, and rock-fracture distractors; retained the evidence-based distinction between valley shape and preserved glacial scratches."
+      ],
+      "uncertain": [
+        "Maclure measurements describe particular observation periods, not a constant present speed or an Ice Age speed. NPS documents repeated ancient glaciations without assigning a measured excavation depth to each."
+      ],
+      "level1Differences": []
+    },
+    "volcanoes": {
+      "checked": true,
+      "sources": [
+        {"title": "Hotspots: Mantle Thermal Plumes (U.S. Geological Survey)", "url": "https://pubs.usgs.gov/gip/dynamic/hotspots.html"},
+        {"title": "Volcanoes of Hawaii Volcanoes National Park (National Park Service)", "url": "https://www.nps.gov/havo/learn/nature/volcanoes.htm"},
+        {"title": "Mauna Loa (National Park Service)", "url": "https://www.nps.gov/havo/learn/nature/mauna-loa.htm"},
+        {"title": "Lava (National Park Service)", "url": "https://www.nps.gov/havo/learn/nature/lava.htm"},
+        {"title": "What Is the Difference Between Magma and Lava? (U.S. Geological Survey)", "url": "https://www.usgs.gov/faqs/what-difference-between-magma-and-lava"},
+        {"title": "Magma (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Magma"}
+      ],
+      "fixes": [
+        "Defined hotspot by persistent volcanic activity and presented a rising hot-rock column as the explanation for Hawaii rather than part of a universally certain definition; retained motion relative to the source.",
+        "Added solid crystals and dissolved gases to the Level 3 magma explanation, supported by the independently read Magma article.",
+        "Corrected the equal-volume lava question to compare covered area and average thickness; spreading farther alone does not establish a larger area.",
+        "Replaced a recall-only elevation question with a comparison of base-to-summit heights, improved distractors, and distinguished a profile's reported height from a described measurement method."
+      ],
+      "uncertain": [
+        "NPS explicitly says the Hawaiian hotspot's exact size is not fully understood; USGS also notes debate about deep, fixed hotspot models. The deep geometry remains an open question.",
+        "The retained Kauai and Hawaii Island figures are approximate ages of volcanic rocks, not exact dates when the islands first emerged."
+      ],
+      "level1Differences": []
+    },
+    "caves": {
+      "checked": true,
+      "sources": [
+        {"title": "Nature at Mammoth Cave (National Park Service)", "url": "https://www.nps.gov/maca/learn/nature/index.htm"},
+        {"title": "Solution Caves (National Park Service)", "url": "https://www.nps.gov/subjects/caves/solution-caves.htm"},
+        {"title": "Speleothems (National Park Service)", "url": "https://www.nps.gov/subjects/caves/speleothems.htm"},
+        {"title": "Jewel Cave National Monument (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Jewel_Cave_National_Monument"},
+        {"title": "Calcite (Wikipedia, read through MediaWiki API)", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Calcite"}
+      ],
+      "fixes": [
+        "Clarified that dissolved carbon dioxide reacts with water to form weak acid; revised dissolve to distinguish tiny dispersed particles from simply becoming a liquid.",
+        "Made the solution-cave definition describe material carried away in water and made the precipitation question refer to dissolved limestone rather than calcium alone.",
+        "Improved quiz distractors and added sources supporting calcite composition and the distinction between Jewel Cave's surveyed passages and its unknown full extent."
+      ],
+      "uncertain": [
+        "More than 200 miles is a conservative mapped-length lower bound, not Jewel Cave's full length. Airflow-based volume estimates do not establish the length of unexplored passages.",
+        "The rising-water description follows NPS's account of hypogene caves; it does not imply that every limestone cave shares that origin."
+      ],
+      "level1Differences": []
+    },
+    "canyons": {
+      "checked": true,
+      "sources": [
+        {"title": "Geology of Grand Canyon National Park (National Park Service)", "url": "https://www.nps.gov/grca/learn/nature/grca-geology.htm"},
+        {"title": "Grand Canyon Geologic Activity (National Park Service)", "url": "https://www.nps.gov/grca/learn/nature/geologicactivity.htm"},
+        {"title": "Geologic Formations of Grand Canyon National Park (National Park Service)", "url": "https://www.nps.gov/grca/learn/nature/geologicformations.htm"}
+      ],
+      "fixes": [
+        "Simplified strata to layers of rock rather than making different formation times part of the definition.",
+        "Clarified that dating rock does not directly date when the river exposed it; retained NPS's approximate five-to-six-million-year estimate for the connected canyon.",
+        "Replaced implausible distractors and specified sea-animal fossils instead of ambiguous shell fossils; added NPS's formations reference for marine settings and erosion-resistant cliffs."
+      ],
+      "uncertain": [
+        "NPS identifies the mechanisms and timing of Colorado Plateau uplift and the river's route development as continuing research questions; the open question retains that uncertainty."
+      ],
+      "level1Differences": []
+    }
+  }
+}

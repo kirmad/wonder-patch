@@ -1,0 +1,185 @@
+{
+  "heat-pumps": {
+    "name": "Cómo mueve el calor una bomba de calor",
+    "summary": "Una bomba de calor usa electricidad para mover calor.",
+    "sections": {
+      "s1": [
+        "Hasta el aire frío de afuera contiene algo de calor.",
+        "Una bomba de calor puede recoger ese calor del aire.",
+        "Lleva el calor adentro para calentar una casa."
+      ],
+      "s2": [
+        "Imagina una casa con una bomba de calor al lado.",
+        "Una flecha de calor apunta desde afuera hacia la casa.",
+        "Otra flecha muestra electricidad que llega a la bomba.",
+        "La bomba mueve calor existente en vez de producirlo todo."
+      ],
+      "s3": [
+        "Un fluido llamado refrigerante recorre un ciclo cerrado.",
+        "Para calentar, el refrigerante toma calor del aire exterior.",
+        "Un motor eléctrico mueve una pieza que comprime el gas.",
+        "El gas más caliente entrega calor al aire interior.",
+        "Su presión baja antes de recoger calor exterior otra vez."
+      ],
+      "s4": [
+        "Algunas bombas de calor cambian de dirección en días calurosos.",
+        "Ahora la flecha de calor apunta de adentro hacia afuera.",
+        "Sacar el calor ayuda a enfriar la casa."
+      ],
+      "s5": [
+        "Otras bombas de calor recogen calor del suelo.",
+        "Estas bombas pueden usar tubos enterrados bajo tierra."
+      ]
+    },
+    "facts": [
+      {"label": "Viaje de invierno", "value": "Para calentar, esta bomba lleva calor exterior a la casa."},
+      {"label": "Energía de entrada", "value": "La electricidad permite calentar y enfriar con bombas reversibles."}
+    ],
+    "words": {
+      "refrigerante": "Una sustancia que lleva calor por el ciclo",
+      "ciclo": "Un recorrido que regresa al punto de inicio"
+    },
+    "quiz": [
+      {"q": "¿Qué ayuda a la bomba a mover calor?", "choices": ["La lluvia", "La electricidad", "La luz solar"], "why": "La bomba usa electricidad para ayudar a mover calor."},
+      {"q": "¿Adónde va el calor cuando la casa se enfría?", "choices": ["Afuera", "Adentro de la casa", "A una batería"], "why": "La bomba lleva el calor fuera de la casa."},
+      {"q": "¿Qué lleva calor por el ciclo?", "choices": ["Un cable", "Una rueda", "Un fluido"], "why": "El refrigerante es un fluido que lleva calor."}
+    ],
+    "tryIt": "Dibuja flechas de calor para calentar y enfriar una casa. Agrega una flecha de electricidad hacia la bomba."
+  },
+  "fuel-cells": {
+    "name": "Las celdas de combustible funcionan mientras reciben combustible",
+    "summary": "Una celda usa la energía del combustible para producir electricidad.",
+    "sections": {
+      "s1": [
+        "Una celda de combustible y una batería dan electricidad.",
+        "Una batería común guarda dentro los materiales que necesita.",
+        "Una celda de combustible recibe combustible nuevo desde afuera."
+      ],
+      "s2": [
+        "Un tipo de celda de combustible funciona con hidrógeno gaseoso.",
+        "Un tanque puede enviar hidrógeno a la celda.",
+        "El aire lleva oxígeno a la celda desde afuera."
+      ],
+      "s3": [
+        "Dentro de esta celda, el hidrógeno libera diminutos electrones.",
+        "Estos electrones viajan por un cable fuera de la celda.",
+        "Su movimiento puede encender una luz en el camino.",
+        "Luego se unen al oxígeno y otras partes del hidrógeno, formando agua."
+      ],
+      "s4": [
+        "Una celda de combustible no crea energía de la nada.",
+        "El combustible lleva energía a la celda.",
+        "La celda necesita oxígeno y combustible para seguir funcionando.",
+        "Sin combustible, la celda deja de producir electricidad."
+      ],
+      "s5": [
+        "Algunos autobuses usan celdas de combustible para sus motores.",
+        "Los autobuses llevan tanques que suministran el combustible."
+      ]
+    },
+    "facts": [
+      {"label": "Suministro constante", "value": "Esta celda necesita recibir hidrógeno y oxígeno continuamente."},
+      {"label": "Lo que sale", "value": "Una celda de hidrógeno produce electricidad, agua y calor."}
+    ],
+    "words": {
+      "hidrógeno": "Un gas ligero que puede servir como combustible",
+      "oxígeno": "Un gas que forma parte del aire",
+      "electrones": "Partículas diminutas con carga eléctrica negativa"
+    },
+    "quiz": [
+      {"q": "¿Dónde guarda sus materiales una batería común?", "choices": ["En un tanque de combustible", "En el aire", "Dentro de la batería"], "why": "Una batería común guarda dentro lo que necesita."},
+      {"q": "¿Qué lleva oxígeno a la celda?", "choices": ["Un cable", "El aire", "Una luz"], "why": "El oxígeno del aire entra en la celda."},
+      {"q": "¿Qué pasa cuando se acaba el combustible de la celda?", "choices": ["La celda deja de producir electricidad", "La celda produce más electricidad", "La celda llena el tanque de combustible"], "why": "La celda necesita combustible y oxígeno para seguir funcionando."}
+    ],
+    "tryIt": "Dibuja flechas de combustible y aire entrando en una celda. A su lado, dibuja una batería con materiales dentro."
+  },
+  "flywheel-energy-storage": {
+    "name": "Guardar energía en una rueda que gira",
+    "summary": "Un volante de inercia guarda energía al girar.",
+    "sections": {
+      "s1": [
+        "Un volante de inercia es una rueda que guarda energía.",
+        "La rueda guarda esa energía mientras gira.",
+        "La misma rueda guarda más energía al girar más rápido."
+      ],
+      "s2": [
+        "La electricidad entra y hace funcionar un motor.",
+        "El motor hace que la rueda gire más rápido.",
+        "La rueda sigue girando cuando el motor deja de impulsarla."
+      ],
+      "s3": [
+        "Después, la rueda giratoria puede mover un generador.",
+        "El generador transforma parte de ese movimiento en electricidad.",
+        "La rueda gira más despacio mientras sale electricidad.",
+        "Parte de la energía se vuelve calor en vez de electricidad."
+      ],
+      "s4": [
+        "Una cubierta resistente rodea la rueda que gira rápidamente.",
+        "Mantente lejos de estas máquinas mientras están funcionando."
+      ],
+      "s5": [
+        "Un volante puede enviar electricidad rápidamente a las líneas eléctricas.",
+        "Puede guardar energía otra vez cuando recibe electricidad."
+      ]
+    },
+    "facts": [
+      {"label": "Energía de entrada", "value": "Un motor acelera la rueda para guardar energía."},
+      {"label": "Energía de salida", "value": "La rueda gira más despacio mientras devuelve energía."}
+    ],
+    "words": {
+      "volante de inercia": "Una rueda que guarda energía al girar",
+      "generador": "Una máquina que transforma movimiento en electricidad"
+    },
+    "quiz": [
+      {"q": "¿Qué acelera la rueda al principio?", "choices": ["Un motor", "La cubierta", "Una lámpara"], "why": "La electricidad entrante mueve el motor que gira la rueda."},
+      {"q": "¿Dónde guarda la rueda su energía?", "choices": ["En su cubierta", "En su color", "En su movimiento giratorio"], "why": "La rueda guarda energía mientras gira."},
+      {"q": "¿Qué hace la rueda mientras sale electricidad?", "choices": ["Gira más rápido", "Gira más despacio", "Gira hacia el otro lado"], "why": "La rueda entrega energía mientras gira más despacio."}
+    ],
+    "tryIt": "Dibuja flechas de electricidad entrando y saliendo de un volante. Muestra que la rueda gira más despacio al salir electricidad."
+  },
+  "pumped-storage-hydropower": {
+    "name": "Guardar energía al bombear agua cuesta arriba",
+    "summary": "El agua bombeada cuesta arriba guarda energía para después.",
+    "sections": {
+      "s1": [
+        "Imagina dos estanques unidos por un tubo.",
+        "Un estanque está más alto que el otro.",
+        "Cada estanque contiene agua y es un embalse."
+      ],
+      "s2": [
+        "Para guardar energía, la electricidad hace funcionar una bomba.",
+        "La bomba envía agua del estanque inferior cuesta arriba.",
+        "El agua espera en el estanque más alto."
+      ],
+      "s3": [
+        "Cuando se necesita electricidad, el agua baja de nuevo.",
+        "Al bajar, el agua hace girar una turbina.",
+        "La turbina mueve una máquina que produce electricidad.",
+        "El agua termina otra vez en el estanque inferior."
+      ],
+      "s4": [
+        "Subir el agua usa más electricidad de la que regresa.",
+        "Parte de la energía calienta los equipos y el agua."
+      ],
+      "s5": [
+        "Algunos días, las turbinas de viento producen electricidad extra.",
+        "Esa electricidad extra puede enviar agua cuesta arriba otra vez.",
+        "Después, el agua ayuda a dar electricidad cuando se necesita."
+      ]
+    },
+    "facts": [
+      {"label": "Cuesta arriba", "value": "La bomba usa electricidad para subir el agua."},
+      {"label": "Cuesta abajo", "value": "El agua que baja ayuda a producir electricidad cuando se necesita."}
+    ],
+    "words": {
+      "embalse": "Un lugar donde se reúne y guarda agua",
+      "turbina": "Una rueda con aspas que el agua puede girar"
+    },
+    "quiz": [
+      {"q": "¿Dónde espera el agua después de subir?", "choices": ["En el estanque inferior", "En el estanque superior", "En la turbina"], "why": "El agua espera en el estanque superior hasta necesitarla."},
+      {"q": "¿Qué gira cuando el agua baja?", "choices": ["El tubo", "El estanque superior", "La turbina"], "why": "El agua en movimiento empuja y hace girar la turbina."},
+      {"q": "¿Devuelve el sistema toda la electricidad que usa?", "choices": ["No, devuelve menos", "Sí, devuelve la misma cantidad", "No, devuelve más"], "why": "Parte de la energía calienta los equipos y el agua."}
+    ],
+    "tryIt": "Dibuja dos estanques y traza flechas cuesta arriba y abajo."
+  }
+}

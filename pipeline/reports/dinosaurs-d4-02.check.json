@@ -1,0 +1,81 @@
+{
+  "bustingorrytitan": {
+    "checked": true,
+    "fixes": [
+      "Leg bones and a tooth -> leg bones and a piece of tooth; the original description lists a tooth fragment, not a complete tooth. Source: https://app.pan.pl/archive/published/app68/app010862023.html",
+      "An implied body reconstruction -> an explicit reminder that the fossils do not form a whole skeleton. Source: https://app.pan.pl/archive/published/app68/app010862023.html",
+      "About a hundred million years ago -> near the start of the Late Cretaceous; the original description places the specimens in the upper Cenomanian. Source: https://app.pan.pl/archive/published/app68/app010862023.html"
+    ],
+    "unsure": [
+      "The fetched Wikipedia introduction calls the fossils Early Cretaceous, whereas the original description identifies the upper Cenomanian, Late Cretaceous. Followed the original description and omitted a numerical age.",
+      "Mass estimates depend on the reconstruction method. Kept the tentative size ranking and the warning about uncertain weight; did not present a precise mass. Sources: https://en.wikipedia.org/wiki/Bustingorrytitan and https://app.pan.pl/archive/published/app68/app010862023.html"
+    ]
+  },
+  "caieiria": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "cardiodon": {
+    "checked": true,
+    "fixes": [
+      "A tooth looking heart-shaped from the side -> a tooth with a heart-like shape, without specifying a viewing direction; updated the matching quiz explanation. Source: https://en.wikipedia.org/wiki/Cardiodon",
+      "The crown was wide and narrowed toward the tip; enamel had tiny wrinkles -> fresh wording describing a narrowing crown and wrinkles on its enamel. Source: https://en.wikipedia.org/wiki/Cardiodon",
+      "Enamel as the outer coat of a whole tooth -> the hard outer coat on the crown, distinguishing it from the root covering. Source: https://en.wikipedia.org/wiki/Tooth_enamel"
+    ],
+    "unsure": [
+      "The original tooth is lost, and its closest relatives remain uncertain. Retained both limitations rather than selecting a definite family. Source: https://en.wikipedia.org/wiki/Cardiodon"
+    ]
+  },
+  "cathartesaura": {
+    "checked": true,
+    "fixes": [
+      "Takes part of a turkey vulture's name -> simpler original wording explaining the vulture connection and local birds. Source: https://en.wikipedia.org/wiki/Cathartesaura",
+      "Roughly a hundred million years ago -> during the Cretaceous, avoiding an overly confident numerical age amid conflicting source dates. Sources: https://en.wikipedia.org/wiki/Cathartesaura and https://doi.org/10.22179/REVMACN.7.332",
+      "A hip-study repository link that returned only an application shell -> the accessible original description, which lists neck, tail, shoulder, hip and thigh material without a skull. Source: https://doi.org/10.22179/REVMACN.7.332"
+    ],
+    "unsure": [
+      "The Wikipedia introduction and description disagree about Early versus Late Cretaceous, and the original paper uses a different stage range. Retained only the shared Cretaceous assignment.",
+      "Air spaces are supported by the reported pneumatic neck chambers. Their role in lightening the bone remains explanatory inference, so the text and quiz retain likely. Source: https://en.wikipedia.org/wiki/Cathartesaura"
+    ]
+  },
+  "cedarosaurus": {
+    "checked": true,
+    "fixes": [
+      "Slim bones in the front legs generally -> fairly slim bones in the lower front legs, matching the radius and ulna evidence. Source: https://en.wikipedia.org/wiki/Cedarosaurus",
+      "A stomach-stone abstract link returning HTTP 403 -> removed the unreadable secondary link; retained the fetched Wikipedia article, which describes the study, its 115 stones, their clustered position, and the tentative food-processing explanation. Source: https://en.wikipedia.org/wiki/Cedarosaurus"
+    ],
+    "unsure": [
+      "The function of the swallowed stones is not established by their presence alone. Kept might and the explicit statement that scientists are unsure. Source: https://en.wikipedia.org/wiki/Cedarosaurus"
+    ]
+  },
+  "ceratocaudia": {
+    "checked": true,
+    "fixes": [
+      "A crest on an unspecified bone near its rump -> explicitly a crest on a tail bone. Sources: https://en.wikipedia.org/wiki/Ceratocaudia and https://api.figshare.com/v2/articles/33004587",
+      "Draw a tail with a bump -> draw a tail bone with a raised crest, avoiding an unsupported external horn or skin outline. Source: https://api.figshare.com/v2/articles/33004587"
+    ],
+    "unsure": [
+      "The original description gives a broad, partly uncertain Jurassic age range. Kept Jurassic without assigning exact endpoints. Source: https://api.figshare.com/v2/articles/33004587",
+      "The tail-defense idea comes from a hypothetical muscle reconstruction, not observed behavior. Retained may and the explicit uncertainty. Source: https://api.figshare.com/v2/articles/33004587"
+    ]
+  },
+  "cetiosauriscus": {
+    "checked": true,
+    "fixes": [
+      "Front legs about as long as back legs -> a description of the preserved back-leg and tail bones. The Wikipedia introduction and detailed limb description give conflicting proportions, so the equal-length claim is omitted. Source: https://en.wikipedia.org/wiki/Cetiosauriscus",
+      "Draw four legs the same length -> draw the dinosaur's back half, removing an activity that reinforced the disputed proportions. Source: https://en.wikipedia.org/wiki/Cetiosauriscus"
+    ],
+    "unsure": [
+      "Closest relatives remain disputed; the museum directory uses Diplodocoidea, while the Wikipedia article discusses analyses placing it outside that group. Retained uncertainty instead of a definite family. Sources: https://en.wikipedia.org/wiki/Cetiosauriscus and https://www.nhm.ac.uk/discover/dino-directory/cetiosauriscus.html",
+      "Conflicting limb proportions in the fetched article prevent a confident equal-leg-length statement. No specific limb ratio remains in the topic."
+    ]
+  },
+  "cetiosaurus": {
+    "checked": true,
+    "fixes": [
+      "The model fills gaps with copies of bones -> the model shows shapes where real bones are missing, distinguishing reconstructed shapes from preserved fossils. Source: https://en.wikipedia.org/wiki/Cetiosaurus"
+    ],
+    "unsure": []
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "digest": "70e6e197aba928ddc65b1df630e578765eb959af9d3d42a1da01b500a7eea745",
+  "entries": {
+    "aquilops": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A Ceratopsian Dinosaur from the Lower Cretaceous of Western North America, and the Biogeography of Neoceratopsia (PLOS ONE, original description)",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0112055"
+        },
+        {
+          "title": "Aquilops (Wikipedia, read through the MediaWiki extracts API)",
+          "url": "https://en.wikipedia.org/wiki/Aquilops"
+        }
+      ],
+      "fixes": [
+        "Described the pointed antorbital fossa as a hollow rather than an opening through bone, following the original paper's detailed anatomical description.",
+        "Defined shearing at its first appearance and linked the feeding inference to the slanted tooth wear described in the original paper.",
+        "Replaced a vague growth-evidence sentence with the relatively large eye sockets and smooth skull bones identified in the original description."
+      ],
+      "uncertain": [
+        "The original paper provisionally favored 109-104 million years; the encyclopedia reports later dating of the Himes Member to roughly 109-98 million years. This interval is not a precise date for the individual.",
+        "The approximately 60-centimeter length is extrapolated from a relative, not measured from a complete skeleton. Subadult status is an anatomical interpretation, and adult size remains unknown."
+      ],
+      "level1Differences": []
+    },
+    "arrhinoceratops": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Arrhinoceratops (Wikipedia, read through the MediaWiki extracts API)",
+          "url": "https://en.wikipedia.org/wiki/Arrhinoceratops"
+        },
+        {
+          "title": "New information on the rare horned dinosaur Arrhinoceratops brachyops (Canadian Journal of Earth Sciences, abstract via Crossref)",
+          "url": "https://api.crossref.org/works/10.1139/cjes-2014-0028"
+        }
+      ],
+      "fixes": [
+        "Replaced an unsupported interpretation of the predentary's slope as a feeding angle with its documented use as a distinguishing anatomical feature."
+      ],
+      "uncertain": [
+        "The research abstract supports placement in Chasmosaurinae but reports unresolved closer relationships because of missing and conflicting characters.",
+        "The approximately 750,000-year minimum range depends on attributing additional fragments to this species. The 4.5-meter body length remains an estimate rather than a complete-skeleton measurement."
+      ],
+      "level1Differences": [
+        "Revise Level 1's 'Without body bones' statement: the 2014 Mallon and colleagues abstract reports a second specimen with joined neck vertebrae and a partial left forelimb. Most of the body remains unknown, but body bones are not entirely absent; the first skull's missing lower jaw remains correctly described."
+      ]
+    },
+    "asiaceratops": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Asiaceratops (Wikipedia, read through the MediaWiki extracts API)",
+          "url": "https://en.wikipedia.org/wiki/Asiaceratops"
+        },
+        {
+          "title": "A new juvenile Yamaceratops (Dinosauria, Ceratopsia) from the Javkhlant Formation (Upper Cretaceous) of Mongolia (PeerJ, full text via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8992648/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Replaced the inaccessible NCBI page with the independently read Europe PMC full-text endpoint for the same PeerJ study."
+      ],
+      "uncertain": [
+        "The partial left maxilla from Uzbekistan anchors the type species, but its limited identifying features leave the name's validity uncertain. A tentatively referred skull base cannot resolve that uncertainty without a defensible association.",
+        "The PeerJ analyses place Asiaceratops differently as taxon sampling changes, supporting caution about its nearest relatives. Fossils assigned to another species in China and Mongolia do not establish the Uzbek species' geographic range."
+      ],
+      "level1Differences": []
+    },
+    "auroraceratops": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Auroraceratops (Wikipedia, read through the MediaWiki extracts API)",
+          "url": "https://en.wikipedia.org/wiki/Auroraceratops"
+        }
+      ],
+      "fixes": [
+        "Marked hip height explicitly as estimated and changed 'average mass' to 'body mass'; the independently read reference supports approximately 1.25 meters long, 44 centimeters at the hip, and 15.5 kilograms.",
+        "Used 'at least 80 individuals' because the independently read discovery history records 80 by the end of the 2010 field season.",
+        "Removed the unreadable Semantic Scholar citation and the unverified mass-formula details and syncervical discussion. Replaced that material with the reference's discussion of skull variation and possible burial distortion.",
+        "Updated the two dependent reasoning questions and replaced the unused syncervical glossary term with variation, explained at its first appearance."
+      ],
+      "uncertain": [
+        "The exact skull covering remains inferred rather than preserved; rough bone surfaces do not establish its shape or use.",
+        "Independent verification of this entry relied on the encyclopedia's research summary. The university page returned 403, publisher access was blocked, and the scholarly abstract was unavailable; those inaccessible pages are not cited as independently read.",
+        "A tally exceeding 80 individuals was not independently confirmed, but the available reference does not rule out later discoveries."
+      ],
+      "level1Differences": [
+        "Level 1 says 'more than 80' individuals. The independently read discovery history documents 80 by 2010, supporting 'at least 80' instead unless a later, independently checked tally supports the stronger wording. This is a corroboration gap, not proof that the higher count is false."
+      ]
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "hubble-space-telescope": {
+    "checked": true,
+    "fixes": [
+      "Hubble sees sharp details from high above Earth's air. -> Hubble sees sharp details above Earth's thick, moving air. Avoids implying that no thin atmosphere remains at Hubble's orbit; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Hubble_Space_Telescope and https://science.nasa.gov/mission/hubble/overview/about-hubble/",
+      "Hubble looks from above the moving air. -> Hubble looks from above the thick, moving air. Specifies the air that blurs ground-based observations; https://science.nasa.gov/mission/hubble/overview/hubbles-first-light/"
+    ],
+    "unsure": []
+  },
+  "james-webb-space-telescope": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "io-moon": {
+    "checked": true,
+    "fixes": [
+      "Sources listed only Wikipedia and NASA's general Io facts. -> Added NASA's Shamshu image caption, which directly identifies dark patches as lava flows and supports the image-reading section and third quiz answer; https://science.nasa.gov/photojournal/shamshu-mons-and-patera-io/"
+    ],
+    "unsure": []
+  },
+  "europa-moon": {
+    "checked": true,
+    "fixes": [
+      "Jupiter's changing field can make salty water act like a magnet. -> Jupiter's changing magnetic field can make electricity flow through salty water. That flow makes a magnetic field of its own. Explains the induced field rather than suggesting water becomes a permanent magnet; https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+      "That gives scientists a stronger clue than cracks alone. -> These magnetic clues strongly support an ocean beneath the ice. States what the measurements support without an unsupported ranking of clues; https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+      "Sources lacked NASA's detailed account of Galileo's magnetic measurements. -> Added Europa Facts; https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+    ],
+    "unsure": [
+      "Europa's ocean has strong supporting evidence but still awaits direct confirmation. Retained 'may' and 'could' wording and the explicit statement that life has not been found; https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+    ]
+  },
+  "titan-moon": {
+    "checked": true,
+    "fixes": [
+      "Titan's lakes look familiar but hold a different liquid. -> Titan's lakes resemble Earth's lakes but hold different liquids. Reflects the methane-and-ethane mixture rather than implying one pure liquid; https://science.nasa.gov/saturn/moons/titan/facts/ and https://science.nasa.gov/photojournal/titan-lakes/",
+      "Earth's lakes hold water, but Titan's surface lakes do not. -> Earth's lakes hold water, but Titan's lakes hold other liquids. Added: The lakes also contain another liquid called ethane. Preserves the methane-rich lake comparison while acknowledging ethane; https://science.nasa.gov/photojournal/titan-lakes/"
+    ],
+    "unsure": []
+  },
+  "enceladus-moon": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "comets": {
+    "checked": true,
+    "fixes": [
+      "One tail holds dust, and the other holds charged gas. -> A comet can have separate tails of dust and gas. The gas tail carries particles with tiny electric charges. Avoids implying every comet always has two tails and explains 'charged'; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Comet and https://science.nasa.gov/solar-system/comets/facts/",
+      "Halley's comet last came near the Sun in 1986. -> Halley's comet last passed closest to the Sun in 1986. Makes clear that 1986 dates its last closest solar approach; https://science.nasa.gov/solar-system/comets/1p-halley/",
+      "Sources lacked a direct reference for Halley's dated passage. -> Added NASA's 1P/Halley page, which dates its last closest solar approach to February 9, 1986; https://science.nasa.gov/solar-system/comets/1p-halley/"
+    ],
+    "unsure": []
+  },
+  "kuiper-belt": {
+    "checked": true,
+    "fixes": [
+      "A tug from a planet can change an icy object's path. Some end up near the Sun and grow comet tails. -> Beyond the main belt, some icy objects follow changing paths. Planet pulls can send these objects closer to the Sun. There, they can warm up and grow comet tails. Distinguishes the relatively stable main belt from the nearby scattered population that supplies many short-period comets; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Kuiper_belt and https://science.nasa.gov/solar-system/kuiper-belt/facts/",
+      "A round world that shares its path area with others. -> A nearly round world that circles the Sun. It is not a moon. Its gravity has not cleared other objects from its neighborhood. Adds the solar orbit and non-moon requirements and explains the orbital-neighborhood distinction; https://science.nasa.gov/dwarf-planets/",
+      "Sources lacked a definition reference for dwarf planet. -> Added NASA's Dwarf Planets page; https://science.nasa.gov/dwarf-planets/"
+    ],
+    "unsure": []
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "digest": "fb570f0ea540edc9c83ff7e7fa86ac25c1862c37e217036ddb8e9f6a6103ee52",
+  "entries": {
+    "red-giants": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Star Basics (NASA)",
+          "url": "https://science.nasa.gov/universe/stars/"
+        },
+        {
+          "title": "Red giant (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Red_giant"
+        },
+        {
+          "title": "Arcturus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Arcturus"
+        },
+        {
+          "title": "Red-giant branch (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Red-giant_branch"
+        }
+      ],
+      "fixes": [
+        "Split Level 3 envelope, radius, and fusion introductions into shorter explanations; defined nuclei as atomic centers. Wikipedia supports the shell-fusion mechanism and Arcturus's approximately 37-light-year distance and 25-solar-radius size.",
+        "Specified brightness across all wavelengths in the luminosity question, avoiding an inference from visible brightness alone. The Arcturus reference distinguishes visible output from total output, including infrared radiation.",
+        "Replaced the claim that real stars lack sharp rims with a statement about the drawing's limitations; the red-giant reference discusses diffuse giant atmospheres, not a universal rule for all stars.",
+        "Made observing advice conditional on Arcturus being above the horizon, clarified stellar-wind language, revised mass-loss distractors, and retained only independently read references."
+      ],
+      "uncertain": [
+        "The red-giant-branch reference gives estimated mass losses and connects them to later remnants; the amount lost by an individual star is not a universal fixed value. The open question retains this modeling uncertainty."
+      ],
+      "level1Differences": []
+    },
+    "white-dwarfs": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Star Basics (NASA)",
+          "url": "https://science.nasa.gov/universe/stars/"
+        },
+        {
+          "title": "White dwarf (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/White_dwarf"
+        },
+        {
+          "title": "Planetary nebula (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Planetary_nebula"
+        },
+        {
+          "title": "Gaia reveals how Sun-like stars turn solid after their demise (ESA)",
+          "url": "https://www.esa.int/Science_Exploration/Space_Science/Gaia/Gaia_reveals_how_Sun-like_stars_turn_solid_after_their_demise"
+        }
+      ],
+      "fixes": [
+        "Explained that the exposed hot core's light makes shed gas glow, matching the planetary-nebula reference rather than leaving the glow's cause unstated.",
+        "Clarified that electron degeneracy pressure can support a cooling white dwarf and explained atomic nuclei before discussing helium fusion products.",
+        "Replaced weak quiz distractors about stored neighboring starlight and light-travel distance with cooling and energy-transfer misconceptions; retained the source-supported answer keys.",
+        "Independently confirmed Sirius B's nearest-known status, approximately 8.6-light-year distance, roughly solar mass, and the 1844 prediction and 1862 observation. ESA confirms the 2019 study used more than 15,000 nearby candidates."
+      ],
+      "uncertain": [
+        "ESA describes crystallization delays that vary with white-dwarf properties and calls for improved models. The text does not assign one solidification age or cooling delay to every white dwarf."
+      ],
+      "level1Differences": []
+    },
+    "supernovae": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Star Basics (NASA)",
+          "url": "https://science.nasa.gov/universe/stars/"
+        },
+        {
+          "title": "Messier 1: The Crab Nebula (NASA)",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-1/"
+        },
+        {
+          "title": "Supernova (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Supernova"
+        },
+        {
+          "title": "Type Ia supernova (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Type_Ia_supernova"
+        },
+        {
+          "title": "SN 1987A (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/SN_1987A"
+        }
+      ],
+      "fixes": [
+        "Expanded Level 3 core collapse beyond a simple outward shock: the initial shock can stall, and neutrino energy can help revive it, as described in the supernova reference.",
+        "Explained nuclei, shock waves, neutrinos, and runaway fusion where first introduced; separated runaway feedback from its destructive consequence.",
+        "Revised weak explosion and iron-fusion distractors and explicitly rejected faster-than-light travel as the explanation for the early neutrino signal. The SN 1987A reference supports three detecting observatories and an approximately two-to-three-hour lead.",
+        "Retained qualified claims about white-dwarf triggers rather than a guaranteed outcome. Independently checked the 1054 daytime sighting, NASA's approximately six-light-year Crab remnant, and the distinction between collapsed-core and thermonuclear explosions."
+      ],
+      "uncertain": [
+        "The Type Ia reference describes competing progenitor routes and uncertain ignition details. Failure to detect a bright surviving companion excludes only detectable companions, not every non-merger model.",
+        "Neutrino-assisted shock revival is presented as a possible mechanism, not a complete or universal account of all massive-star explosions."
+      ],
+      "level1Differences": []
+    },
+    "neutron-stars": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Messier 1: The Crab Nebula (NASA)",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-1/"
+        },
+        {
+          "title": "Neutron star (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Neutron_star"
+        },
+        {
+          "title": "NASA's NICER Probes the Squeezability of Neutron Stars",
+          "url": "https://www.nasa.gov/universe/nasas-nicer-probes-the-squeezability-of-neutron-stars/"
+        },
+        {
+          "title": "NICER (NASA)",
+          "url": "https://science.nasa.gov/mission/nicer/"
+        }
+      ],
+      "fixes": [
+        "Defined neutrons by their lack of electric charge and qualified the inferred neutron-rich composition instead of treating the entire interior as directly known.",
+        "Added gravitational light bending to explain NICER's size inference, plus NASA's approximately 26-kilometer width estimate reported in 2019 for a pulsar with about 1.4 solar masses.",
+        "Changed NICER's observing description to past tense because NASA's current mission page reports that its X-ray telescope ended operations; existing measurements still test matter models.",
+        "Reworked geometry, density, and collapse distractors and replaced a repeated beam question with a reasoning question about limits of model exclusion. Radius-question alternatives now involve relevant astronomical measurements.",
+        "Independently checked the Crab pulsar's approximately 30-per-second signal, electron capture during collapse, the distinction between radius and diameter, and pressure support against gravity."
+      ],
+      "uncertain": [
+        "NASA emphasizes that inner-core composition remains unresolved and radius inference requires modeling. The approximately 20-kilometer example is an illustrative size, not a measurement of every neutron star or specifically the Crab pulsar."
+      ],
+      "level1Differences": []
+    }
+  }
+}

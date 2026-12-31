@@ -1,0 +1,230 @@
+{
+  "digest": "1a964e1a86c8ba58a5956df77161d2d5737d9bfd54e6a270d435407750ac93e6",
+  "entries": {
+    "energy-from-sunlight": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "U.S. Department of Energy: Solar Photovoltaic Cell Basics",
+          "url": "https://www.energy.gov/cmei/systems/solar-photovoltaic-cell-basics"
+        },
+        {
+          "title": "U.S. Department of Energy: Energy Storage Basics",
+          "url": "https://www.energy.gov/cmei/systems/energy-storage-basics"
+        },
+        {
+          "title": "U.S. Department of Energy: Perovskite Solar Cells",
+          "url": "https://www.energy.gov/cmei/systems/perovskite-solar-cells"
+        },
+        {
+          "title": "U.S. Department of Energy: Solar Photovoltaic Technology Basics",
+          "url": "https://www.energy.gov/cmei/systems/solar-photovoltaic-technology-basics"
+        },
+        {
+          "title": "U.S. Department of Energy: Solar Photovoltaic Performance and Efficiency Basics",
+          "url": "https://www.energy.gov/cmei/systems/solar-performance-and-efficiency"
+        },
+        {
+          "title": "U.S. Department of Energy: PV Cells 101: A Primer on the Solar Photovoltaic Cell",
+          "url": "https://www.energy.gov/eere/solar/articles/pv-cells-101-primer-solar-photovoltaic-cell"
+        },
+        {
+          "title": "Wikipedia: Solar Cell",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Solar_cell&format=json"
+        },
+        {
+          "title": "Wikipedia: Solar-powered Calculator",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Solar-powered_calculator&format=json"
+        }
+      ],
+      "fixes": [
+        "Replaced light sensitivity as the defining property of a semiconductor with intermediate electrical conductivity, and explained insulators on first use; DOE Cell Basics and its PV Cells 101 primer support this distinction.",
+        "Attributed the 25-year silicon-module power expectation and added comparable lighting and temperature conditions; DOE's performance guide explains both influences on output.",
+        "Changed a blank calculator display from proof of insufficient power to a tentative inference; the calculator reference supports light-dependent operation, not a unique diagnosis from its display.",
+        "Added independently read references for connected modules, indoor calculator limitations, charge separation, and performance comparisons."
+      ],
+      "uncertain": [
+        "DOE describes retaining over four-fifths of starting module power after 25 years as an expectation, not a guarantee for every installation.",
+        "DOE identifies perovskite durability and technology validation as ongoing research needs; the protective-material question remains open."
+      ],
+      "level1Differences": []
+    },
+    "energy-from-wind": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "U.S. Department of Energy: How Do Wind Turbines Work?",
+          "url": "https://www.energy.gov/cmei/systems/how-do-wind-turbines-work"
+        },
+        {
+          "title": "Bat Smart Curtailment: Efficacy and Operational Testing",
+          "url": "https://www.osti.gov/biblio/2212448"
+        },
+        {
+          "title": "OpenStax Physics: Mechanical Energy and Conservation of Energy",
+          "url": "https://openstax.org/books/physics/pages/9-2-mechanical-energy-and-conservation-of-energy"
+        }
+      ],
+      "fixes": [
+        "Clarified that the rotor's blades and hub rotate together and that lift acts at right angles to local airflow, consistent with DOE's turbine mechanism.",
+        "Added the bat report's actual finding: detection-based curtailment reduced lost energy without a clear detected difference in bat outcomes; distinguished its 2023 publication from its 2020-2021 field tests.",
+        "Made the direct-drive question explicitly remove a speed-increasing gearbox, and replaced weak distractors with relevant operating-speed and monitoring comparisons.",
+        "Added the independently read mechanical-energy reference supporting the wind-speed comparison."
+      ],
+      "uncertain": [
+        "The field report's lack of a statistically significant difference in bat outcomes does not establish equal protection everywhere; the revised text explicitly limits that inference."
+      ],
+      "level1Differences": []
+    },
+    "energy-from-moving-water": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "U.S. Department of Energy: How Hydropower Works",
+          "url": "https://www.energy.gov/cmei/water/how-hydropower-works"
+        },
+        {
+          "title": "U.S. Department of Energy: Types of Hydropower Plants",
+          "url": "https://www.energy.gov/cmei/water/types-hydropower-plants"
+        },
+        {
+          "title": "NOAA Fisheries: Anadromous Salmonid Passage Facility Design Manual",
+          "url": "https://cd1-www.fisheries.noaa.gov/resource/document/anadromous-salmonid-passage-facility-design-manual"
+        },
+        {
+          "title": "NOAA National Ocean Service: What Is a Fish Ladder?",
+          "url": "https://oceanservice.noaa.gov/facts/fish-ladder.html"
+        },
+        {
+          "title": "National Hydropower Fish Passage Database User's Guide and Methodology",
+          "url": "https://www.osti.gov/biblio/3014280"
+        },
+        {
+          "title": "OpenStax Physics: Mechanical Energy and Conservation of Energy",
+          "url": "https://openstax.org/books/physics/pages/9-2-mechanical-energy-and-conservation-of-energy"
+        }
+      ],
+      "fixes": [
+        "Added the electrical-device separation precaution to the Level 3 sink activity, keeping its safety guidance consistent with Level 2.",
+        "Replaced implausible pumped-storage distractors with energy-conservation misconceptions; DOE describes uphill pumping as storage, not a source of extra energy.",
+        "Added NOAA's directly readable fish-ladder explanation and the mechanical-energy reference supporting the 20-meter versus 10-meter comparison."
+      ],
+      "uncertain": [
+        "NOAA says ladder designs depend on species and river flow; the 2026 database guide inventories target species and infrastructure, not proof of passage success at every structure."
+      ],
+      "level1Differences": []
+    },
+    "light": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NASA Science: Visible Light",
+          "url": "https://science.nasa.gov/ems/09_visiblelight/"
+        },
+        {
+          "title": "NASA Science: Moon Phases",
+          "url": "https://science.nasa.gov/moon/moon-phases/"
+        },
+        {
+          "title": "OpenStax Physics: Reflection",
+          "url": "https://openstax.org/books/physics/pages/16-1-reflection"
+        },
+        {
+          "title": "NASA Science: Habitable Worlds Observatory",
+          "url": "https://science.nasa.gov/astrophysics/programs/habitable-worlds-observatory/"
+        },
+        {
+          "title": "National Park Service: Synchronous Fireflies",
+          "url": "https://www.nps.gov/grsm/learn/nature/fireflies.htm"
+        },
+        {
+          "title": "Wikipedia: Biosignature",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Biosignature&format=json"
+        }
+      ],
+      "fixes": [
+        "Aligned Level 2 howWeKnow with its actual reflected-light explanation, using OpenStax ray diagrams instead of an unrelated wavelength statement.",
+        "Improved the illumination reasoning question by comparing the cloth with a white card under both lamps, reducing confusion between overall brightness and selective reflection.",
+        "Replaced weak Level 3 distractors with wavelength, absorption-versus-emission, and oxygen-abundance misconceptions while retaining the correct keys.",
+        "Added the independently read biosignature reference, which explains how nonliving processes can produce atmospheric oxygen."
+      ],
+      "uncertain": [
+        "NASA's planned observatory will search atmospheric spectra for possible signs of life, but oxygen detection alone does not establish a biological origin; the biosignature reference explicitly discusses false positives."
+      ],
+      "level1Differences": []
+    },
+    "shadows": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax Physics: Reflection",
+          "url": "https://openstax.org/books/physics/pages/16-1-reflection"
+        },
+        {
+          "title": "Time and Date: Umbra, Penumbra, and Antumbra",
+          "url": "https://www.timeanddate.com/eclipse/shadows.html"
+        },
+        {
+          "title": "NASA Science: 2024 Total Solar Eclipse",
+          "url": "https://science.nasa.gov/eclipses/future-eclipses/eclipse-2024/"
+        },
+        {
+          "title": "NASA Science: Visible Light",
+          "url": "https://science.nasa.gov/ems/09_visiblelight/"
+        },
+        {
+          "title": "NASA Science: Sun Facts",
+          "url": "https://science.nasa.gov/sun/facts/"
+        },
+        {
+          "title": "NASA Goddard Space Flight Center: Parker Solar Probe",
+          "url": "https://science.gsfc.nasa.gov/670/projects/147/"
+        },
+        {
+          "title": "Magnetic Reconnection as the Driver of the Solar Wind",
+          "url": "https://ntrs.nasa.gov/citations/20230000071"
+        },
+        {
+          "title": "Exploratorium: Colored Shadows",
+          "url": "https://www.exploratorium.edu/snacks/colored-shadows"
+        }
+      ],
+      "fixes": [
+        "Added explicit directions to study NASA eclipse pictures and maps rather than look at the Sun, consistent with NASA's eclipse safety guidance.",
+        "Specified fixed lamp distance, blocker position, and screen geometry in the Level 3 shadow-edge predictions so the intended comparisons are unambiguous.",
+        "Replaced weak shadow-width distractors and added the museum reference independently supporting separate shadows from separate lamps."
+      ],
+      "uncertain": [
+        "NASA describes coronal heating as an unsolved problem; the reconnection paper presents observational evidence for one mechanism, not a settled division of heating between mechanisms everywhere."
+      ],
+      "level1Differences": []
+    },
+    "light-bounces": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax Physics: Reflection",
+          "url": "https://openstax.org/books/physics/pages/16-1-reflection"
+        },
+        {
+          "title": "European Southern Observatory: ELT Primary Mirror",
+          "url": "https://elt.eso.org/mirror/M1/"
+        },
+        {
+          "title": "NASA Science: Roman Coronagraph",
+          "url": "https://science.nasa.gov/mission/roman-space-telescope/coronagraph/"
+        }
+      ],
+      "fixes": [
+        "Clarified a virtual image as an apparent origin that reflected rays do not actually pass through, following OpenStax's backward-ray construction.",
+        "Changed flexible-mirror wording to telescope designs rather than implying the cited Roman system is already operating.",
+        "Clarified the diffuse-reflection answer and explanation: differently tilted patches spread rays while each patch still obeys the reflection law.",
+        "Replaced weak reflection distractors with surface-tilt and equal-angle misconceptions; retained the verified 39-meter, 798-segment ELT figures."
+      ],
+      "uncertain": [
+        "NASA describes Roman's flexible mirrors as a technology demonstration; the long-observation stability question remains an engineering research question rather than a claimed achieved performance."
+      ],
+      "level1Differences": []
+    }
+  }
+}

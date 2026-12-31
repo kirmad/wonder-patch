@@ -1,0 +1,744 @@
+{
+  "vibrations": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A flexible ruler bends when you press its free tip.",
+          "Let go, and the tip sweeps past its starting spot.",
+          "It bends the other way before swinging back again.",
+          "These repeated movements are called vibrations."
+        ],
+        "s2": [
+          "The bent ruler springs back because it tends to straighten.",
+          "Its motion carries it past the straight position.",
+          "The moving ruler gives some energy to the air as sound.",
+          "Damping is the fading of the motion as the ruler loses energy.",
+          "Each swing becomes smaller until the tip looks still."
+        ],
+        "s3": [
+          "A drumhead moves after you tap it.",
+          "The moving drumhead pushes and pulls on the air beside it.",
+          "A plucked guitar string also keeps moving after you let it go.",
+          "You can hear the sound even when your eyes cannot follow each movement."
+        ],
+        "s4": [
+          "Hold a flexible plastic ruler firmly against a desk with a little sticking out.",
+          "Gently press and release the free tip.",
+          "Watch the tip against a still background.",
+          "The amplitude is the farthest the tip moves from its resting spot during a wiggle.",
+          "Notice how the amplitude shrinks as the buzz fades."
+        ],
+        "s5": [
+          "A soft touch can stop a ringing drum sooner.",
+          "Your hand changes how freely the drumhead can move.",
+          "Some of the drumhead's energy passes into your hand.",
+          "Musicians can use a touch to end a note when they want."
+        ]
+      },
+      "words": {
+        "vibrations": "repeated back-and-forth movements",
+        "damping": "fading motion as a moving object loses energy",
+        "amplitude": "the size of a wiggle measured from its resting spot"
+      },
+      "quiz": [
+        {"q":"Why does the ruler pass its straight position?","choices":["It is already moving when it gets there","Its straight shape pushes it farther","The air gives it a new push each time"],"answer":0,"why":"The tip does not stop the moment it reaches the starting position."},
+        {"q":"What best shows that the ruler's vibration is losing energy?","choices":["Its resting position is unchanged","Its swings get smaller","Its swings keep taking about the same time"],"answer":1,"why":"With the same ruler and support, shrinking swings show that energy is leaving the vibration."},
+        {"q":"What would most likely shorten a drum's ring after one gentle tap?","choices":["Holding a finger near the drumhead without touching","Giving the drumhead another gentle tap","Resting a finger lightly on the drumhead"],"answer":2,"why":"Contact with a finger makes the drumhead's vibrations die away sooner."},
+        {"q":"Why might you hear a drumhead that looks still?","choices":["It can move too quickly for you to follow","It sends sound only after it stops","It moves only while your hand touches it"],"answer":0,"why":"Fast vibrations can move the air even when you cannot see each wiggle."}
+      ],
+      "howWeKnow": [
+        "OpenStax diagrams connect a string's movements with changing air pressure beside it.",
+        "Spring models show smaller swings when energy leaves the vibration."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"Vibration","url":"https://en.wikipedia.org/wiki/Vibration"},
+        {"title":"OpenStax Physics: Speed of Sound, Frequency, and Wavelength","url":"https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "The tip of a ruler hanging over a desk has an equilibrium position, where it rests if left alone.",
+          "Bending the ruler moves its tip away from equilibrium.",
+          "An oscillation is one complete back-and-forth cycle.",
+          "The amplitude is the greatest distance the moving tip reaches from equilibrium during a cycle.",
+          "Even when successive swings get smaller, you can still count the cycles."
+        ],
+        "s2": [
+          "A restoring force is a push or pull back toward the resting position.",
+          "A bent ruler exerts a restoring force as it straightens.",
+          "The tip is already moving when it reaches equilibrium.",
+          "That motion carries it into a bend on the opposite side.",
+          "Damping is the weakening of vibration as energy leaves the motion.",
+          "Some of the ruler's energy goes into sound waves."
+        ],
+        "s3": [
+          "Frequency is the number of cycles completed each second.",
+          "A frequency of 20 hertz means 20 cycles in one second.",
+          "A drumhead can move in several different patterns after a tap.",
+          "The moving drumhead produces small changes in air pressure.",
+          "Contact with a finger can make those patterns die away more quickly."
+        ],
+        "s4": [
+          "Use a gentle release to start the motion of a firmly held plastic ruler.",
+          "Record its tip from the side in slow motion if a camera is available.",
+          "Too few pictures per second can make fast motion appear misleadingly slow.",
+          "Use the still tip's position as the reference for measuring each peak.",
+          "Compare the times needed for the peaks to shrink to half their starting size.",
+          "Keep the overhang fixed if you are comparing how different supports affect damping."
+        ],
+        "s5": [
+          "A natural frequency is a rate at which an object tends to vibrate after a disturbance.",
+          "A light pluck can excite a natural frequency of a string without keeping the string moving forever.",
+          "An object's stiffness and the distribution of its mass help set its natural frequencies.",
+          "A car's suspension needs to move when a wheel goes over a bump.",
+          "A shock absorber damps this motion so the car does not keep bouncing."
+        ]
+      },
+      "words": {
+        "equilibrium position":"a resting position where the pushes and pulls balance",
+        "oscillation":"one complete back-and-forth cycle",
+        "amplitude":"greatest displacement from the resting position during a cycle",
+        "restoring force":"a push or pull back toward equilibrium",
+        "damping":"the reduction of vibration as energy leaves the motion",
+        "frequency":"number of cycles per second",
+        "natural frequency":"a rate at which an object tends to vibrate on its own"
+      },
+      "quiz": [
+        {"q":"Two ruler trials start with equal amplitudes, but one reaches half its amplitude sooner. What does that suggest?","choices":["Its resting position shifted","Its motion was more strongly damped","It was released from a greater bend"],"answer":1,"why":"With matching starting amplitudes, the quicker fading points to stronger damping."},
+        {"q":"A ruler completes 10 cycles in half a second. What rate does that imply?","choices":["5 hertz","10 hertz","20 hertz"],"answer":2,"why":"The measured rate is 10 cycles per half second, or 20 per second."},
+        {"q":"At equilibrium the ruler's tip is still moving upward. What should happen next?","choices":["It moves above equilibrium before turning","It stops because the restoring force is momentarily zero","It instantly reverses while still at equilibrium"],"answer":0,"why":"Motion does not vanish at equilibrium; the tip overshoots before the bend pulls it back."},
+        {"q":"Which observation best separates weaker motion from slower cycles?","choices":["The peaks move farther apart in time but stay equally high","The peaks get smaller without getting farther apart in time","The peaks stay equally high and equally spaced in time"],"answer":1,"why":"Peak height tracks amplitude, while time between successive peaks on the same side tracks cycle length."},
+        {"q":"A model car crosses the same bump with two damper settings. Which result suggests stronger damping after similar first bounces?","choices":["The body rests at a greater height afterward","Later bounces stay large but take longer","Later bounces shrink more with each cycle"],"answer":2,"why":"For the same model car, faster loss of bounce amplitude per cycle points to stronger damping."}
+      ],
+      "howWeKnow": [
+        "The spring model links natural frequency to mass and stiffness and predicts fading when resistance removes energy.",
+        "OpenStax diagrams connect a vibrating string's energy transfer with the pressure changes of a sound wave."
+      ],
+      "openQuestion":"How well can short laboratory tests predict how vibration-damping materials will perform after years of heat, cold, and repeated bending?",
+      "sources":[
+        {"title":"Vibration","url":"https://en.wikipedia.org/wiki/Vibration"},
+        {"title":"OpenStax Physics: Speed of Sound, Frequency, and Wavelength","url":"https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength"}
+      ]
+    }
+  },
+  "high-and-low-sounds": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Pitch tells how high or low a sound seems.",
+          "A whistle and a low hum often have very different pitches.",
+          "Either sound can be made softly.",
+          "To compare their pitches, listen for the notes rather than their loudness."
+        ],
+        "s2": [
+          "A vibrating string moves back and forth many times each second.",
+          "Frequency tells how many complete wiggles happen in one second.",
+          "A faster vibration usually makes a higher note.",
+          "A shorter piece of the same string vibrates faster if the pull stays the same."
+        ],
+        "s3": [
+          "Tension is the pull that holds a string tight.",
+          "A guitar's tuning peg changes the string's tension.",
+          "Pulling the same string tighter can raise its note without shortening it.",
+          "Pressing it against a fret raises its note a different way."
+        ],
+        "s4": [
+          "Ask a grown-up to play one guitar string gently.",
+          "Listen again while they press the same string against a fret.",
+          "The part that rings is now shorter.",
+          "Try humming the first note softly, then match the second note."
+        ],
+        "s5": [
+          "Some pairs of notes sound like higher and lower versions of each other.",
+          "The gap between such notes is an octave when one vibrates twice as fast.",
+          "On a guitar, pressing halfway along the open string's vibrating length makes that jump.",
+          "You can still play either note softly."
+        ]
+      },
+      "words": {
+        "pitch":"how high or low a sound seems",
+        "frequency":"the number of complete wiggles in one second",
+        "tension":"the pull in a tight string",
+        "octave":"the gap between notes whose vibration rates have a two-to-one match"
+      },
+      "quiz": [
+        {"q":"Which change usually raises the pitch of a guitar string?","choices":["Moving farther from the guitar","Making its vibrating section shorter","Plucking it more gently"],"answer":1,"why":"A shorter vibrating length repeats its motion faster at the same tension."},
+        {"q":"How can a tuning peg raise the note?","choices":["It makes the string's vibrating part longer","It loosens the string's pull","It pulls the string tighter"],"answer":2,"why":"Adding tension makes the same length of string vibrate faster."},
+        {"q":"What can stay the same if you keep one note but hum more softly?","choices":["Its pitch","Its loudness","How strongly the air vibrates"],"answer":0,"why":"Pitch is about how high the note sounds, not how strong it sounds."},
+        {"q":"What makes two notes an octave apart?","choices":["One is twice as loud","One vibrates twice as fast","One lasts twice as long"],"answer":1,"why":"The higher note has twice the vibration rate of the lower note."}
+      ],
+      "howWeKnow": [
+        "UNSW diagrams show which wave patterns fit strings held at both ends.",
+        "Listening studies distinguish the pitch people hear from the frequencies measured in a sound."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"UNSW Music Acoustics: Strings, Harmonics and Standing Waves","url":"https://www.phys.unsw.edu.au/jw/strings.html"},
+        {"title":"Pitch","url":"https://en.wikipedia.org/wiki/Pitch_(music)"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Pitch is the height of a note as a listener hears it.",
+          "Frequency is a measurement of how many cycles happen each second.",
+          "One cycle per second is one hertz.",
+          "For a simple tone, a higher frequency normally gives a higher pitch.",
+          "Changing how strongly a simple tone sounds does not require changing its frequency."
+        ],
+        "s2": [
+          "A standing wave is a vibration pattern that stays in place as waves travel back and forth.",
+          "On a string held at both ends, the simplest pattern has its largest motion in the middle.",
+          "The fundamental is the lowest frequency in the set of patterns a string can sustain.",
+          "Tension is the pulling force along the string.",
+          "If tension and string type stay the same, halving the vibrating length doubles the fundamental frequency."
+        ],
+        "s3": [
+          "A guitar fret sets a new end for the vibrating part of a string.",
+          "A player can tune an open string by turning its peg to change the tension.",
+          "On strings of equal length and tension, a string with more mass per centimeter has a lower fundamental.",
+          "An octave is the interval between notes whose frequencies have a two-to-one ratio.",
+          "A note at 440 hertz is an octave above one at 220 hertz."
+        ],
+        "s4": [
+          "Compare the same gently plucked string open and at the twelfth fret of a guitar.",
+          "Use a tuner that displays frequency, if one is available.",
+          "The second reading should be close to twice the first on a well-adjusted guitar.",
+          "Pluck the two notes with similar strength to make the pitch comparison easier.",
+          "Try a second string to see whether a different starting frequency gives a similar ratio."
+        ],
+        "s5": [
+          "Harmonics are frequency components at whole-number multiples of a fundamental.",
+          "A sound containing 400, 600, and 800 hertz repeats at a rate of 200 cycles per second.",
+          "A listener can hear a pitch near 200 hertz even when that frequency component is absent.",
+          "This effect shows why a list of frequencies is not the same as a report of what someone hears.",
+          "Researchers study how the ear and brain use the timing and frequency patterns in such sounds."
+        ]
+      },
+      "words":{
+        "pitch":"the apparent height of a note",
+        "frequency":"how many cycles occur per second",
+        "standing wave":"a vibration pattern that stays in place as waves overlap",
+        "fundamental":"the lowest frequency in a set of related vibration patterns",
+        "tension":"pulling force along an object such as a string",
+        "octave":"an interval with a two-to-one frequency ratio",
+        "harmonics":"components at whole-number multiples of a fundamental frequency"
+      },
+      "quiz":[
+        {"q":"A 220-hertz string is shortened to half its vibrating length without changing tension. What fundamental is predicted?","choices":["110 hertz","220 hertz","440 hertz"],"answer":2,"why":"With wave speed unchanged, half the length gives twice the fundamental frequency."},
+        {"q":"Two strings have equal lengths and tension, but one is heavier per centimeter. Which should sound lower?","choices":["The heavier string","The lighter string","Neither, because length alone decides"],"answer":0,"why":"Extra mass per centimeter slows waves on the string, lowering its fundamental."},
+        {"q":"Which comparison best tests whether a fret raised pitch by shortening the same string?","choices":["Two different strings played at different strengths","One string played open and then fretted without turning its peg","Two notes played together with no record of their lengths"],"answer":1,"why":"Keeping the string and tuning peg fixed makes the change in vibrating length the main difference."},
+        {"q":"Why might someone report a 200-hertz pitch from a sound made of 400, 600, and 800 hertz?","choices":["The strongest component must become 200 hertz","Quieter sounds always sound lower","The timing pattern repeats 200 times each second"],"answer":2,"why":"A listener can hear the pitch associated with the repetition even without a separate 200-hertz component."},
+        {"q":"Which pair makes the same musical interval as 220 and 440 hertz?","choices":["300 and 600 hertz","300 and 520 hertz","440 and 660 hertz"],"answer":0,"why":"The ratio, rather than the difference in hertz, makes an octave."}
+      ],
+      "howWeKnow":[
+        "UNSW derives string frequencies from length, tension, and mass per unit length using wave patterns between fixed ends.",
+        "Listening studies find that people can hear a pitch even when its matching frequency component is missing."
+      ],
+      "openQuestion":"How does the brain decide which pitch to hear when the timing and frequency clues in a complex sound disagree?",
+      "sources":[
+        {"title":"UNSW Music Acoustics: Strings, Harmonics and Standing Waves","url":"https://www.phys.unsw.edu.au/jw/strings.html"},
+        {"title":"Pitch","url":"https://en.wikipedia.org/wiki/Pitch_(music)"}
+      ]
+    }
+  },
+  "loud-and-soft-sounds": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A page turning is easy to miss beside a talking voice.",
+          "Loudness is how strong or soft a sound seems to a listener.",
+          "The same sound may seem softer when you step away.",
+          "A nearby sound can also make a softer one harder to notice."
+        ],
+        "s2": [
+          "A drum makes sound when its top moves back and forth.",
+          "Amplitude is the farthest the drumhead moves from its resting spot during a wiggle.",
+          "A firmer tap generally starts the drumhead moving with a larger amplitude.",
+          "A bigger movement usually makes stronger changes in the nearby air.",
+          "Your ears can hear these stronger changes as a louder sound."
+        ],
+        "s3": [
+          "Sound from a small source can spread in many directions.",
+          "The farther it goes, the more space it can spread across.",
+          "Less sound energy reaches each small patch farther away.",
+          "Walls can send sound back, so rooms do not always follow this simple pattern."
+        ],
+        "s4": [
+          "Ask a partner to read a line at an ordinary speaking level.",
+          "Listen again from a little farther away in the same quiet room.",
+          "Ask your partner to keep speaking the same way.",
+          "If a sound seems too loud, move away and tell a trusted adult."
+        ],
+        "s5": [
+          "A meter can give a sound level in decibels.",
+          "The decibel is a unit used to describe a sound's level.",
+          "The number on a meter is not a direct reading of what you feel.",
+          "Loud noise can harm hearing even if it does not hurt."
+        ]
+      },
+      "words":{
+        "loudness":"how strong or soft a sound seems",
+        "amplitude":"the greatest distance a moving part reaches from its resting position",
+        "decibel":"a unit used to describe sound level"
+      },
+      "quiz":[
+        {"q":"Why does a firmer tap often make a louder drum sound?","choices":["The drumhead makes wider swings","The drumhead stops moving sooner","The drumhead moves only in one direction"],"answer":0,"why":"Wider swings usually make bigger changes in the air."},
+        {"q":"What should stay the same when you compare a voice at two distances?","choices":["Your distance from the speaker","The way your partner speaks","Which spot you stand in"],"answer":1,"why":"If the voice itself changes, it is harder to tell what distance did."},
+        {"q":"Why can a voice be harder to hear farther away?","choices":["Its sound waves always vibrate more slowly","All its energy is absorbed before reaching you","Its sound energy spreads over more space"],"answer":2,"why":"Farther away, less of the spreading sound reaches the same small patch."},
+        {"q":"Which action can help if noise nearby is too loud?","choices":["Move farther from it","Wait until it hurts","Move closer briefly to check"],"answer":0,"why":"Putting more distance between you and the noise can reduce the sound that reaches you."}
+      ],
+      "howWeKnow":[
+        "OpenStax relates weaker sound to energy spreading over a larger area.",
+        "Hearing tests and listening histories connect noise exposure with hearing damage."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"OpenStax Physics: Sound Intensity and Sound Level","url":"https://openstax.org/books/physics/pages/14-2-sound-intensity-and-sound-level"},
+        {"title":"OpenStax Physics: Speed of Sound, Frequency, and Wavelength","url":"https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength"},
+        {"title":"NIDCD: Noise-Induced Hearing Loss","url":"https://www.nidcd.nih.gov/health/noise-induced-hearing-loss"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Loudness is a listener's sense of how strong a sound is.",
+          "Intensity measures how much sound power passes through a unit of area.",
+          "Sound intensity can be expressed in watts per square meter.",
+          "An intensity measurement alone does not tell you exactly how loud a sound will seem.",
+          "The ear does not respond equally to all frequencies."
+        ],
+        "s2": [
+          "Pressure amplitude is the greatest change in pressure from its usual value during a sound cycle.",
+          "A bigger swing of a drumhead can produce a greater pressure amplitude in the air.",
+          "Keeping a traveling wave's shape and material unchanged, its intensity grows with pressure amplitude squared.",
+          "Doubling that pressure amplitude therefore quadruples intensity in this model.",
+          "It does not follow that the sound seems four times as loud."
+        ],
+        "s3": [
+          "The inverse square rule says that doubling distance leaves one fourth of the intensity in a simple spreading model.",
+          "The model treats the source as a point sending sound equally in all directions.",
+          "Imagine the sound spread across the surface of a sphere centered on that source.",
+          "Doubling the sphere's radius makes its surface area four times larger.",
+          "Reflections from walls can make indoor measurements differ from this prediction."
+        ],
+        "s4": [
+          "A decibel is a unit for comparing quantities such as sound intensities on a scale based on multiplication.",
+          "A tenfold increase in sound intensity raises the intensity level by 10 decibels.",
+          "On paper, compare the predicted sound levels at one meter and two meters from a small source outdoors.",
+          "In the simple spreading model, the level at two meters is about 6 decibels lower.",
+          "You do not need to make loud sounds to compare the predictions."
+        ],
+        "s5": [
+          "Exposure means the contact a listener has with sound over time.",
+          "The chance of harm depends on both how strong the sound is and how long it lasts.",
+          "The United States hearing institute warns that long or repeated exposure at 85 A-weighted decibels or more can damage hearing.",
+          "A-weighting adjusts a meter's readings to give less weight to frequencies that the human ear is less sensitive to.",
+          "Pain is not a reliable warning that sound is strong enough to harm hearing."
+        ]
+      },
+      "words":{
+        "loudness":"how strong a sound seems to a listener",
+        "intensity":"sound power passing through a unit of area",
+        "pressure amplitude":"the largest pressure change from the usual value in a wave cycle",
+        "inverse square rule":"the rule that intensity falls with the square of distance in an ideal spreading model",
+        "decibel":"a unit on a scale where ten times the sound intensity means ten more decibels",
+        "exposure":"contact with sound over time"
+      },
+      "quiz":[
+        {"q":"A traveling wave doubles its pressure amplitude with its shape unchanged in the same air. How does its intensity change?","choices":["It doubles","It quadruples","It rises eightfold"],"answer":1,"why":"For this wave with its shape unchanged, intensity depends on pressure amplitude multiplied by itself."},
+        {"q":"In the point-source model, you move from one meter to three meters away. How much intensity remains?","choices":["One third","One sixth","One ninth"],"answer":2,"why":"At triple the distance, the same spreading sound crosses nine times the area."},
+        {"q":"Two sounds have equal measured intensities but very different frequencies. What can the readings tell you about their loudness?","choices":["Their loudness could differ","They must sound equally loud","The lower note must sound louder"],"answer":0,"why":"Hearing sensitivity varies with frequency, so equal intensities do not guarantee equal loudness."},
+        {"q":"A meter shows a 20-decibel increase in intensity level. What is the intensity ratio?","choices":["Tenfold","Hundredfold","Twentyfold"],"answer":1,"why":"Each 10-decibel step multiplies intensity by ten, so two steps multiply it by one hundred."},
+        {"q":"The same noise lasts much longer on one day than another. Why does that matter?","choices":["Ears always adapt, making longer exposure safer","An unchanged sound level means duration cannot matter","The extra exposure can increase the risk to hearing"],"answer":2,"why":"At the same noise level, duration can change the risk even when the sound itself does not change."}
+      ],
+      "howWeKnow":[
+        "OpenStax's wave model relates intensity to squared pressure amplitude, while its decibel equation compares intensity ratios.",
+        "Hearing tests paired with exposure histories provide evidence connecting noise with lasting hearing changes."
+      ],
+      "openQuestion":"How do inherited differences affect the risk of lasting hearing damage among people with similar long-term noise exposure?",
+      "sources":[
+        {"title":"OpenStax Physics: Sound Intensity and Sound Level","url":"https://openstax.org/books/physics/pages/14-2-sound-intensity-and-sound-level"},
+        {"title":"OpenStax Physics: Speed of Sound, Frequency, and Wavelength","url":"https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength"},
+        {"title":"NIDCD: Noise-Induced Hearing Loss","url":"https://www.nidcd.nih.gov/health/noise-induced-hearing-loss"},
+        {"title":"NIDCD: Age-Related Hearing Loss","url":"https://www.nidcd.nih.gov/health/hearing-loss-older-adults"}
+      ]
+    }
+  },
+  "echoes": {
+    "2": {
+      "sections":{
+        "s1":[
+          "A single clap can sound like two claps near a distant bare wall.",
+          "The first sound takes a short path from your hands to your ears.",
+          "The second takes a longer path to the wall and back.",
+          "An echo is the sound you hear again after it comes back."
+        ],
+        "s2":[
+          "Reflection happens when a surface sends some sound back.",
+          "A broad, hard wall can give a strong reflection.",
+          "A reflection from a farther wall generally takes longer to reach you.",
+          "A weak return may be hard to hear even after a long wait."
+        ],
+        "s3":[
+          "In an empty hall, sound can bounce off the ceiling and several walls.",
+          "Those returns travel along different paths.",
+          "If they arrive close together, they are hard to hear as separate sounds.",
+          "Reverberation is the tail of sound made by these overlapping returns."
+        ],
+        "s4":[
+          "Compare one gentle clap in a bare room with one in a furnished room.",
+          "Listen to how long each clap seems to last.",
+          "Rugs and curtains can absorb some sound instead of sending it back.",
+          "Room size also matters, so furniture may not explain the whole difference."
+        ],
+        "s5":[
+          "An echo can give a clue to how far away a surface is.",
+          "The longer the wait, the farther the sound has traveled.",
+          "Remember that the trip includes both the way there and the way back.",
+          "A very close wall can return a clap too quickly to sound like another clap."
+        ]
+      },
+      "words":{
+        "echo":"a reflected sound that you hear again",
+        "reflection":"the return of some sound from a surface",
+        "reverberation":"the lingering sound from many overlapping returns",
+        "absorb":"take in some sound energy instead of reflecting it"
+      },
+      "quiz":[
+        {"q":"Two hard walls reflect your clap. Which usually sends its echo back later?","choices":["The closer wall","The farther wall","They must return at the same time"],"answer":1,"why":"The sound travels farther out and back when the wall is farther away."},
+        {"q":"What might explain a clap seeming to trail off in a bare hall?","choices":["One reflection returns at a single later moment","The sound source keeps clapping after your hands stop","Many reflected sounds arrive close together"],"answer":2,"why":"You hear overlapping returns as a tail instead of a string of separate claps."},
+        {"q":"What may happen after thick curtains are added to a bare room?","choices":["The lingering sound can shorten","The reflected sound always gets stronger","Every clap becomes two clear claps"],"answer":0,"why":"Curtains absorb some sound, leaving less energy to bounce around."},
+        {"q":"Which path accounts for the wait before a wall echo?","choices":["Only the trip from the clap to the wall","The trip to the wall and back to you","Only the short trip from your hands to your ears"],"answer":1,"why":"You hear the echo only after sound returns from the wall."}
+      ],
+      "howWeKnow":[
+        "Travel-time calculations link an echo's delay to the distance sound travels out and back.",
+        "Room measurements show sound fading as repeated reflections lose energy."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"Echo","url":"https://en.wikipedia.org/wiki/Echo"},
+        {"title":"Reverberation","url":"https://en.wikipedia.org/wiki/Reverberation"}
+      ]
+    },
+    "3":{
+      "sections":{
+        "s1":[
+          "Direct sound reaches a listener without first bouncing off anything.",
+          "Reflection is the process by which a boundary sends part of a wave back.",
+          "An echo is a return you can distinguish from the original sound.",
+          "To stand out, the return needs enough strength compared with the original sound.",
+          "It also needs enough delay for the listener to separate the two sounds."
+        ],
+        "s2":[
+          "Sound in room-temperature air moves at roughly 340 meters per second.",
+          "For a clap beside the listener, a flat wall 34 meters away gives a return path about 68 meters long.",
+          "The round trip takes about 0.20 seconds.",
+          "If the air stays at the same temperature, doubling the wall distance doubles that travel time.",
+          "A nearer wall can produce a return that blends with the clap."
+        ],
+        "s3":[
+          "Reverberation is the lingering sound made when many reflections overlap.",
+          "Absorption happens when part of a sound wave's energy is taken up rather than sent back.",
+          "Some of the energy taken up by soft materials becomes heat.",
+          "Carpets and curtains can reduce the energy of repeated reflections in a room.",
+          "A room can retain some frequencies longer than others."
+        ],
+        "s4":[
+          "Record a gentle clap in a quiet room if you have a recorder.",
+          "The first spike in the recording shows the direct sound if it is separated clearly from the reflections.",
+          "A clear later spike can be evidence for a distinct reflection.",
+          "A dense tail of smaller peaks points to overlapping returns.",
+          "Keep the recording positions fixed if you are comparing the room before and after adding a rug."
+        ],
+        "s5":[
+          "Reverberation time measures how long sound pressure level takes to fall 60 decibels after a test source stops.",
+          "A shorter reverberation time can keep spoken syllables from blending together.",
+          "Some musical performances benefit from a longer tail that helps notes blend.",
+          "The best amount of lingering sound depends on the use of the room.",
+          "One number for reverberation time cannot describe every early reflection that reaches a seat."
+        ]
+      },
+      "words":{
+        "direct sound":"sound that arrives without bouncing first",
+        "reflection":"the return of part of a wave from a boundary",
+        "echo":"a reflected sound heard separately from the original",
+        "reverberation":"a tail of sound formed by overlapping returns",
+        "absorption":"the transfer of some sound energy into material instead of back into the room",
+        "reverberation time":"the time for a room's sound level to fall by 60 decibels after a source stops"
+      },
+      "quiz":[
+        {"q":"A clap returns from a wall in 0.10 seconds. How far away is the wall if sound travels at 340 meters per second?","choices":["About 34 meters","About 68 meters","About 17 meters"],"answer":2,"why":"Sound travels about 34 meters during that time, and half of that is the outward trip."},
+        {"q":"Which recording most strongly supports hearing one separate echo?","choices":["An initial spike and a clear later spike after a gap","A dense tail beginning immediately after the clap","One broad peak with no visible break"],"answer":0,"why":"A clear delay allows the later return to be distinguished from the direct sound."},
+        {"q":"A furnished room has a much shorter sound tail than it did when empty. Which explanation fits best?","choices":["The furniture increased the speed of sound","The furniture reduced the reflected energy","The original clap stopped producing direct sound"],"answer":1,"why":"More absorption leaves less sound energy to survive each round of reflections."},
+        {"q":"Two seats have the same measured reverberation time. Why might someone hear a distinct echo at only one seat?","choices":["Equal decay times require equal delays for every reflection","Reverberation time measures only the direct sound's arrival","A strong delayed return can follow a different path to each seat"],"answer":2,"why":"A decay time does not specify when individual reflections reach a particular location."},
+        {"q":"A hall's echoes blur spoken words. Which change is most likely to help?","choices":["Reduce overlapping returns with absorbing surfaces","Add more bare walls near the audience","Make the speaker's pauses shorter"],"answer":0,"why":"A shorter tail leaves less of one syllable lingering when the next arrives."}
+      ],
+      "howWeKnow":[
+        "The echo travel-time model uses both outward and return distances, giving the factor of two in wall-distance calculations.",
+        "Measured sound decays let researchers compare reverberation across rooms and across frequency bands."
+      ],
+      "openQuestion":"Which adjustable room surfaces could make speech clearer for listeners with different hearing needs without spoiling the blend of live music?",
+      "sources":[
+        {"title":"Echo","url":"https://en.wikipedia.org/wiki/Echo"},
+        {"title":"Reverberation","url":"https://en.wikipedia.org/wiki/Reverberation"}
+      ]
+    }
+  },
+  "how-instruments-make-sound": {
+    "2":{
+      "sections":{
+        "s1":[
+          "A plucked string and a struck bell start moving in different ways.",
+          "To vibrate is to move back and forth repeatedly.",
+          "The moving parts pass some of their energy into the air.",
+          "The sound can reach you even if you cannot see the vibrating part."
+        ],
+        "s2":[
+          "When you pluck a string, you pull it aside and let it go.",
+          "The released string springs back and keeps moving past its resting spot.",
+          "Blowing across a flute opening sets a column of air inside it moving.",
+          "A strike sets the solid metal of a bell moving instead."
+        ],
+        "s3":[
+          "Players pluck the strings of a Japanese instrument called the koto.",
+          "Each movable bridge supports a string and helps set its vibrating length.",
+          "The quena is an Andean flute played by blowing across a notch.",
+          "Ewe musicians can tap the two iron bells of a gankogui with a stick.",
+          "The paired bells give the player a choice of two pitches."
+        ],
+        "s4":[
+          "Listen to a recording of a flute note and a plucked string note.",
+          "Notice how a plucked note fades while the player keeps the vibrating string's length unchanged.",
+          "The flute player can keep a note going by continuing to blow.",
+          "Try telling which note takes a fresh breath and which takes a fresh pluck."
+        ],
+        "s5":[
+          "Two different instruments can play the same note without sounding alike.",
+          "The sound quality that helps you tell them apart is called timbre.",
+          "Instruments can mix the main note with different amounts of higher sounds.",
+          "The way the sound begins and fades is another clue to the instrument."
+        ]
+      },
+      "words":{
+        "vibrate":"move back and forth many times",
+        "pluck":"pull a string aside and let it go",
+        "bridge":"a support that helps set the length of string that vibrates",
+        "timbre":"the sound quality that helps distinguish voices or instruments"
+      },
+      "quiz":[
+        {"q":"What vibrates inside a flute to help make its note?","choices":["A stretched string","An iron bell","A column of air"],"answer":2,"why":"Blowing across the opening sets the air inside the flute vibrating."},
+        {"q":"What does moving a koto bridge let a player change?","choices":["How much of the string is free to vibrate","How many finger holes are open","How wide the instrument's body is"],"answer":0,"why":"The bridge supports the string at a different point, changing the length that can ring."},
+        {"q":"How can a flute player keep a note going?","choices":["Stop blowing once the air begins vibrating","Keep blowing across the opening","Cover every hole without supplying more breath"],"answer":1,"why":"The moving breath keeps supplying energy to the vibrating air inside."},
+        {"q":"Two instruments play the same note at the same loudness. What could still sound different?","choices":["Their pitches must differ","Their loudness must differ","Their timbres can differ"],"answer":2,"why":"Differences in higher sounds and in how a note starts or fades help give instruments different sound qualities."}
+      ],
+      "howWeKnow":[
+        "UNSW's flute model tracks energy from a player's breath into vibrating air.",
+        "Instrument descriptions link movable bridges, a flute's notch, and struck bells with how players make sound."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"UNSW Music Acoustics: Strings, Harmonics and Standing Waves","url":"https://www.phys.unsw.edu.au/jw/strings.html"},
+        {"title":"UNSW Music Acoustics: Flute Acoustics","url":"https://www.phys.unsw.edu.au/jw/fluteacoustics.html"},
+        {"title":"Koto","url":"https://en.wikipedia.org/wiki/Koto_(instrument)"},
+        {"title":"Quena","url":"https://en.wikipedia.org/wiki/Quena"},
+        {"title":"Ewe Drumming","url":"https://en.wikipedia.org/wiki/Ewe_drumming"},
+        {"title":"Timbre","url":"https://en.wikipedia.org/wiki/Timbre"}
+      ]
+    },
+    "3":{
+      "sections":{
+        "s1":[
+          "A musician gives a string energy by pulling it sideways before releasing it.",
+          "The energy for a flute note comes from a steady stream of the player's breath.",
+          "A bell receives a short burst of energy from a strike.",
+          "A mode is one pattern in which an object or a column of air can vibrate.",
+          "One pluck or strike can start several modes at once."
+        ],
+        "s2":[
+          "A bridge is a support that holds the string at one end of its vibrating length.",
+          "A string's vibrating length helps set the frequencies of its modes.",
+          "In a flute, the air jet swings back and forth at the edge of an opening.",
+          "This swinging jet keeps feeding energy into vibrations in the tube.",
+          "An open hole along the tube can shorten the effective length of the vibrating air column."
+        ],
+        "s3":[
+          "A common form of the Japanese koto has 13 strings.",
+          "Players tune its strings by adjusting their separate movable bridges.",
+          "The quena is an Andean flute with a notch that the player blows across.",
+          "The gankogui used in Ewe music pairs two iron bells with different pitches.",
+          "A player can alternate the two pitches to mark parts of a repeating rhythm."
+        ],
+        "s4":[
+          "A spectrum shows how strong the individual frequency components of a sound are.",
+          "Harmonics are components at whole-number multiples of a sound's repetition rate.",
+          "For a sound repeating 200 times each second, harmonics can occur at 200, 400, and 600 hertz.",
+          "Compare recordings of a flute and a plucked string playing the same note at similar levels.",
+          "Look for differences in the strength of higher harmonics if a spectrum display is available.",
+          "Use the same recording setup so that differences in the microphone do not affect the comparison."
+        ],
+        "s5":[
+          "Timbre is the quality that distinguishes sounds even when their pitch and loudness match.",
+          "The mix of more than one harmonic can affect timbre.",
+          "The attack is the beginning of a note as its sound builds or starts suddenly.",
+          "The shape of the attack can help a listener recognize a pluck or a breath.",
+          "Timbre can also change during one note as different frequency components fade at different rates."
+        ]
+      },
+      "words":{
+        "mode":"one way an object or air column can vibrate",
+        "bridge":"a support at the end of a string's vibrating length",
+        "spectrum":"a view of the strengths of the frequencies in a sound",
+        "harmonics":"frequency components at whole-number multiples of a sound's repetition rate",
+        "timbre":"sound quality apart from pitch and loudness",
+        "attack":"the way a note begins"
+      },
+      "quiz":[
+        {"q":"What is a likely effect of moving a koto bridge so that a string's vibrating length is shorter at the same tension?","choices":["The note becomes higher","The note becomes lower","Only the attack changes"],"answer":0,"why":"A shorter vibrating length allows patterns that repeat faster at the same tension."},
+        {"q":"Why can a flutist hold a note longer than a single pluck usually lasts?","choices":["Air vibrations lose no energy while strings do","Breath keeps supplying energy","A tube's length alone determines how long its note lasts"],"answer":1,"why":"With a stream of breath, the flute keeps receiving energy to replace what it loses."},
+        {"q":"Two notes have the same pitch but sound different. Which comparison would help explain why?","choices":["Count how often the lowest pattern repeats","Check whether the written note names match","Compare the strengths of their higher harmonics"],"answer":2,"why":"High and low components can combine in different proportions even when the main pitch matches."},
+        {"q":"A recording editor removes the opening instant of a plucked note. What might a listener lose?","choices":["A clue to how the note was started","Every harmonic above the lowest one","The original note's pitch for the entire recording"],"answer":0,"why":"The attack contains clues about how the instrument began vibrating."},
+        {"q":"If an open hole shortens the effective air column of a flute, what should generally happen to the note?","choices":["Its pitch should drop","Its pitch should rise","Its pitch should stay fixed while the sound grows louder"],"answer":1,"why":"In a shorter air column the simplest vibration pattern can repeat more rapidly."}
+      ],
+      "howWeKnow":[
+        "UNSW's models connect string length and air-column length with the vibration patterns instruments can support.",
+        "The timbre reference links perceived sound quality with measured frequency mixtures and the timing of a note's beginning.",
+        "Descriptions of the koto, quena, and gankogui connect their construction with players' plucking, blowing, and striking."
+      ],
+      "openQuestion":"How well can a computer model predict the timbre an individual flutist will produce from small changes in breath and lip position?",
+      "sources":[
+        {"title":"UNSW Music Acoustics: Strings, Harmonics and Standing Waves","url":"https://www.phys.unsw.edu.au/jw/strings.html"},
+        {"title":"UNSW Music Acoustics: Flute Acoustics","url":"https://www.phys.unsw.edu.au/jw/fluteacoustics.html"},
+        {"title":"UNSW Music Acoustics: Flutes and Clarinets","url":"https://www.phys.unsw.edu.au/jw/flutes.v.clarinets.html"},
+        {"title":"Koto","url":"https://en.wikipedia.org/wiki/Koto_(instrument)"},
+        {"title":"Quena","url":"https://en.wikipedia.org/wiki/Quena"},
+        {"title":"Ewe Drumming","url":"https://en.wikipedia.org/wiki/Ewe_drumming"},
+        {"title":"Timbre","url":"https://en.wikipedia.org/wiki/Timbre"}
+      ]
+    }
+  },
+  "sound-under-water": {
+    "2":{
+      "sections":{
+        "s1":[
+          "A whale's call makes changes in pressure in the water around it.",
+          "Pressure measures the push on each equal-sized patch of a surface.",
+          "One patch of water pushes on the next patch.",
+          "A sound wave can travel on even though the water mostly moves back and forth."
+        ],
+        "s2":[
+          "Sound can move through water without needing any air.",
+          "Water is harder to squeeze than air is.",
+          "This helps pressure changes pass along faster through water.",
+          "In one second, a sound wave usually goes much farther in seawater than in air."
+        ],
+        "s3":[
+          "Whales can send calls across water where other whales may hear them.",
+          "A hydrophone is a tool that listens in water.",
+          "It senses tiny pressure changes as sounds arrive.",
+          "A recording can keep track of calls even when no whale is visible."
+        ],
+        "s4":[
+          "Draw a whale and a hydrophone with water between them.",
+          "Draw several curved lines spreading away from the calling whale.",
+          "Each line marks a place where water pressure is slightly higher at that moment.",
+          "Keep the whale in place because the call moves away without carrying the whale along."
+        ],
+        "s5":[
+          "Ocean water can have different temperatures at different depths.",
+          "Sound traveling at different speeds through those layers can bend.",
+          "A sound channel is a layer toward which paths of sound bend back.",
+          "Some low sounds can travel a long way along such a layer."
+        ]
+      },
+      "words":{
+        "pressure":"how much push there is on a patch of surface",
+        "sound wave":"a traveling change in pressure in a material such as water",
+        "hydrophone":"a microphone made to listen in water",
+        "sound channel":"an ocean layer that guides sound over long distances"
+      },
+      "quiz":[
+        {"q":"What moves across the water when a whale calls?","choices":["A steady current from the whale to the listener","A pressure change","The same patch of water all the way"],"answer":1,"why":"Each patch of water passes the push to its neighbors."},
+        {"q":"Which tool would best record a call from below the surface?","choices":["A microphone held above the surface","A camera pointed down into the water","A hydrophone"],"answer":2,"why":"A hydrophone senses changes in pressure where the underwater sound reaches it."},
+        {"q":"Why might a distant whale call be heard along a sound channel?","choices":["Sound paths bend back toward its layer","The layer adds fresh energy to the call","The layer stops sound from spreading sideways"],"answer":0,"why":"Bending can keep some of the sound traveling along the layer rather than spreading away."},
+        {"q":"What happens in the same time if one sound wave travels in seawater and another in air?","choices":["They must reach the same distance","The wave in seawater usually goes farther","The wave in air usually goes farther"],"answer":1,"why":"Sound typically moves faster in seawater than in air."}
+      ],
+      "howWeKnow":[
+        "Measured sound speeds listed by OpenStax are much greater in seawater than in air.",
+        "NOAA describes distant whale calls reaching underwater microphones placed within a sound channel."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"NOAA Ocean Service: How Far Does Sound Travel in the Ocean?","url":"https://oceanservice.noaa.gov/facts/sound.html"},
+        {"title":"OpenStax Physics: Speed of Sound, Frequency, and Wavelength","url":"https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength"}
+      ]
+    },
+    "3":{
+      "sections":{
+        "s1":[
+          "A compression is a region where water is slightly squeezed and pressure is higher.",
+          "A passing sound wave carries alternating rises and falls in pressure through the water.",
+          "The water itself mostly moves back and forth around its starting position.",
+          "Sound typically travels about 1,500 meters per second in seawater.",
+          "In room-temperature air it travels about 340 meters per second."
+        ],
+        "s2":[
+          "Compressibility describes how readily a material can be squeezed into a smaller space.",
+          "Seawater is much less compressible than air.",
+          "In water, a small squeeze therefore produces a relatively large push on nearby water.",
+          "Density, or mass in a given volume, also affects how fast a sound wave moves.",
+          "In seawater, sound speed varies with temperature, pressure, and salt content."
+        ],
+        "s3":[
+          "A hydrophone is a microphone that detects fluctuating water pressure.",
+          "An underwater recording can show when sounds reach the instrument.",
+          "Two hydrophones at different positions may pick up the same call at different times.",
+          "The one that records it first received it along a path with a shorter travel time.",
+          "A single recording of a faint call cannot tell you whether its source was quiet or distant."
+        ],
+        "s4":[
+          "Sketch a straight path of 3 kilometers from a calling whale to a hydrophone.",
+          "Treat the sound speed as a constant 1,500 meters per second for this model.",
+          "Divide the distance in meters by the speed to predict a travel time of about two seconds.",
+          "Mark the sound's departure and arrival on a timeline.",
+          "That estimate can change if the real path bends or the sound speed varies along it."
+        ],
+        "s5":[
+          "Refraction is the bending of a wave's path when its speed changes from place to place.",
+          "In some oceans, sound slows with depth at first as the water gets colder.",
+          "Deeper down, rising pressure can make sound speed increase again.",
+          "Sound paths can bend back toward the depth where sound is slowest.",
+          "A sound channel is the region that guides sound in this way over long distances.",
+          "A hydrophone in the channel can sometimes pick up distant low sounds."
+        ]
+      },
+      "words":{
+        "compression":"a region of raised pressure where material is squeezed together",
+        "compressibility":"how easily pressure reduces a material's volume",
+        "density":"mass of material in a given volume",
+        "hydrophone":"an instrument that detects pressure changes from underwater sounds",
+        "refraction":"bending of a wave path because its speed changes across space",
+        "sound channel":"a region that guides sound near a depth where it travels more slowly"
+      },
+      "quiz":[
+        {"q":"Under the constant-speed seawater model, how long would sound take to travel 6 kilometers?","choices":["Two seconds","Three seconds","Four seconds"],"answer":2,"why":"At 1,500 meters per second, sound takes four seconds to cover 6,000 meters."},
+        {"q":"Why does a whale call carry without a patch of water moving all the way to the listener?","choices":["Water passes pressure changes from place to place","A steady current carries each sound to the listener","Only water next to the whale moves at all"],"answer":0,"why":"The pressure pattern travels while individual bits of water mostly move back and forth."},
+        {"q":"Two hydrophones record the same call at different times. What can you infer from the earlier recording alone?","choices":["It must be at a shallower depth","The sound took less time to reach that recorder","The whale must be closer to it by straight-line distance"],"answer":1,"why":"Arrival time depends on the path and sound speed, not just a straight-line distance."},
+        {"q":"Why can a deep sound channel help carry a distant call?","choices":["It prevents sound energy from spreading in any direction","It continually adds energy to the passing sound","It bends some sound paths back toward a slow layer"],"answer":2,"why":"The paths can stay near the layer instead of spreading across the full depth."},
+        {"q":"Why is one faint recording not enough to conclude a whale is very far away?","choices":["The whale might simply have called softly","Every whale call starts at the same strength","Only distance can weaken a recorded call"],"answer":0,"why":"A weak signal at the receiver can come from a weak source as well as from a distant one."}
+      ],
+      "howWeKnow":[
+        "NOAA connects distant calls recorded at suitable depths with sound paths guided by temperature and pressure changes.",
+        "Underwater propagation models have been tested against measurements of how much sound weakens between source and receiver."
+      ],
+      "openQuestion":"How will changes in ocean temperature profiles alter the distances over which different whale populations can hear one another?",
+      "sources":[
+        {"title":"NOAA Ocean Service: How Far Does Sound Travel in the Ocean?","url":"https://oceanservice.noaa.gov/facts/sound.html"},
+        {"title":"Underwater Acoustics","url":"https://en.wikipedia.org/wiki/Underwater_acoustics"},
+        {"title":"OpenStax Physics: Speed of Sound, Frequency, and Wavelength","url":"https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength"}
+      ]
+    }
+  }
+}

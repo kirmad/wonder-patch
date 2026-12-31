@@ -1,0 +1,59 @@
+{
+  "energy": {
+    "checked": true,
+    "fixes": [
+      "You see light from the flashlight, not its stored energy -> light carries energy from the battery, while the energy stored inside the battery is not visible. Distinguished light energy from stored chemical energy rather than implying light is not energy. Sources: https://en.wikipedia.org/wiki/Energy ; https://www.eia.gov/energyexplained/what-is-energy/forms-of-energy.php",
+      "The lamp gives off light and a little warmth / quiz choice A little warmth -> light and warmth / Warmth. Removed an unsupported limit on heating, which depends on the lamp. Independently fetched the Flashlight API text and added its citation for flashlight components, switches, and heat. Sources: https://en.wikipedia.org/wiki/Flashlight ; https://openstax.org/books/physics/pages/19-1-ohms-law"
+    ],
+    "unsure": []
+  },
+  "energy-of-motion": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "stored-energy": {
+    "checked": true,
+    "fixes": [
+      "At the bottom, the same car has less stored energy; lifting restores its stored energy -> explicitly identified stored energy from height in the comparison, lifting sentence, height fact, and quiz. Revised the summary to connect lifting with later downhill motion. The change concerns gravitational potential energy, not every form of energy in the car. Sources: https://en.wikipedia.org/wiki/Potential_energy ; https://openstax.org/books/physics/pages/9-2-mechanical-energy-and-conservation-of-energy",
+      "Potential energy: Stored energy that can come from height -> Stored energy from height or a stretched spring. Included an elastic example so the meaning is not confined to the ramp's gravitational example. Sources: https://en.wikipedia.org/wiki/Potential_energy ; https://www.eia.gov/energyexplained/what-is-energy/forms-of-energy.php"
+    ],
+    "unsure": []
+  },
+  "moving-heat": {
+    "checked": true,
+    "fixes": [
+      "The mug does not feel as warm -> the mug loses some of its warmth. Added Leave warm mugs alone and use a cool spoon before the activity. Kept the supported cooling observation without suggesting that children touch the warm mug. Sources: https://en.wikipedia.org/wiki/Heat_transfer ; https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer"
+    ],
+    "unsure": []
+  },
+  "keeping-heat-in-or-out": {
+    "checked": true,
+    "fixes": [
+      "One cube sits under a towel and another sits out -> matching cubes sit in matching cups together in a warm room, with only one cup wrapped. Matched the explanation, prediction, and quiz to the existing cup experiment so direct towel contact does not introduce a different comparison. Sources: https://en.wikipedia.org/wiki/Thermal_insulation ; https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer",
+      "A thick lunch bag slows heat coming in; both slow heat, not make cold -> specified cold food and slowing heat transfer. This makes the temperature condition explicit and avoids presenting cold as a substance. Sources: https://en.wikipedia.org/wiki/Thermal_insulation ; https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer",
+      "Ice melts as it takes in energy -> Melting ice takes in energy from warmer things. Avoided implying that every energy input immediately melts ice, since ice below its melting temperature can warm first. Independently fetched the Melting API text and added its citation. Source: https://en.wikipedia.org/wiki/Melting"
+    ],
+    "unsure": []
+  },
+  "energy-from-sunlight": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "energy-from-wind": {
+    "checked": true,
+    "fixes": [
+      "Turbine: A machine with blades that turn -> A machine with blades turned by moving air or water. Distinguished a turbine driven by a flowing substance from any machine with rotating blades, and matched the water topic's meaning. Sources: https://www.eia.gov/energyexplained/wind/electricity-generation-from-wind.php ; https://www.eia.gov/energyexplained/hydropower/",
+      "Windmill grinding stones had no direct supporting citation -> added the independently fetched Windmill article, whose machinery section describes wind-driven millstones. Retained the supported wording and flour quiz answer. Sources: https://en.wikipedia.org/wiki/Windmill ; https://www.eia.gov/energyexplained/wind/history-of-wind-power.php"
+    ],
+    "unsure": []
+  },
+  "energy-from-moving-water": {
+    "checked": true,
+    "fixes": [
+      "Turbine: A machine with blades that moving water can turn -> A machine with blades turned by moving air or water. Kept the shared term consistent across the wind and water topics without implying turbines only use water. Sources: https://www.eia.gov/energyexplained/hydropower/ ; https://www.eia.gov/energyexplained/wind/electricity-generation-from-wind.php"
+    ],
+    "unsure": []
+  }
+}

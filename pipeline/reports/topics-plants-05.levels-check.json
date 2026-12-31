@@ -1,0 +1,49 @@
+{
+  "digest": "2570ae7c6d6c560b67476a5ed4de31a79e402119d18534aeb78c56e27b99f322",
+  "entries": {
+    "gardens": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Gardening (plain-text MediaWiki API extract)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Gardening&format=json"
+        },
+        {
+          "title": "Royal Horticultural Society: Growing plants in containers",
+          "url": "https://www.rhs.org.uk/container-gardening/growing-plants-in-containers"
+        },
+        {
+          "title": "University of Minnesota Extension: Starting seeds indoors",
+          "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/starting-seeds-indoors"
+        },
+        {
+          "title": "Oregon State University Extension: Environmental factors affecting plant growth",
+          "url": "https://extension.oregonstate.edu/catalog/em-9903-environmental-factors-affecting-plant-growth"
+        },
+        {
+          "title": "Royal Horticultural Society: Bees in your garden",
+          "url": "https://www.rhs.org.uk/wildlife/garden-bees"
+        },
+        {
+          "title": "Baldock and colleagues: A systems approach reveals urban pollinator hotspots and conservation opportunities (accepted manuscript, University of Reading)",
+          "url": "https://centaur.reading.ac.uk/82034/1/Baldock_NEE_validated_ms.pdf"
+        }
+      ],
+      "fixes": [
+        "Qualified Level 2 nectar wording and its glossary definition with 'some flowers'; the RHS describes nectar as mainly produced by flowers, not a feature guaranteed in every flower.",
+        "Clarified Level 3 study scope as four British urban areas: Baldock and colleagues included Bristol, Leeds, Edinburgh, and Reading, described in Methods as a large town.",
+        "Clarified that each study site's 100-meter sampling route could be divided among gardens; Methods pooled ten gardens with 10 meters sampled in each.",
+        "Distinguished the 2019 publication from fieldwork in 2012 and 2013, with three visits per site, following the manuscript's sampling methods.",
+        "Retained the verified garden land-area range of 24-36 percent and the finding that gardens held over half the estimated flower visitors; the manuscript reports 54-83 percent, not a complete insect census.",
+        "Made the limits on applying the study to other places and seasons explicit; sampling occurred between April and September in the four study areas.",
+        "Replaced the heat-wave open question with a question about nesting places and local planting choices, grounded in the manuscript's unresolved discussion of nesting availability and local context.",
+        "Replaced the inaccessible NCBI BioC citation in both levels with the University of Reading manuscript independently read for this check.",
+        "Checked glossary usage, first-use Level 3 explanations, reading-level depth, and quiz keys against the sources; the existing varied answer positions and reasoning questions needed no changes."
+      ],
+      "uncertain": [
+        "The most helpful planting choices across different nesting conditions and cities remain unresolved here: Baldock and colleagues identify nesting availability and local context as additional influences, rather than testing every combination."
+      ],
+      "level1Differences": []
+    }
+  }
+}

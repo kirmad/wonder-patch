@@ -1,0 +1,112 @@
+{
+  "digest": "f99c625f5a8cba2ebec0d9a49547de407d2fe97e9f8401718438fcf899d93691",
+  "entries": {
+    "omeisaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Omeisaurus - Natural History Museum, London",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/omeisaurus.html"
+        },
+        {
+          "title": "Omeisaurus - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Omeisaurus"
+        },
+        {
+          "title": "Discovery of Omeisaurus in the Middle Jurassic Shaximiao Formation of Yunyang, Chongqing, China - Tan and colleagues, 2019",
+          "url": "https://www.ivpp.ac.cn/cbw/gjzdwxb/xbwzxz/201811/P020190409544409246521.pdf"
+        }
+      ],
+      "fixes": [
+        "Replaced the unnecessary named-species example with the neck-bone occurrence directly documented in Chongqing by Tan and colleagues (2019). Their 720-millimeter measurement excludes the incomplete rounded joint end, matching the retained 72-centimeter statement.",
+        "Revised the Level 2 feeding distractors to test limits of neck reach rather than unrelated abilities."
+      ],
+      "uncertain": [
+        "The museum's approximately 20-meter length is an estimate, not a measurement applying to every species. The Wikipedia reference also notes disputed assignment of O. maoianus.",
+        "Neck reach supports possible feeding advantages but does not establish habitual feeding height; both levels retain that distinction."
+      ],
+      "level1Differences": [
+        "Expand the Sichuan-only Where fact to include Chongqing. Tan and colleagues (2019) document an Omeisaurus neck vertebra from Yunyang, Chongqing; the existing Sichuan occurrence remains valid."
+      ]
+    },
+    "patagotitan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Patagotitan - Natural History Museum, London",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/patagotitan.html"
+        },
+        {
+          "title": "Patagotitan - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Patagotitan"
+        },
+        {
+          "title": "A universal scaling relationship between body mass and proximal limb bone dimensions in quadrupedal terrestrial tetrapods - Campione and Evans, 2012 (abstract read through Europe PMC)",
+          "url": "https://doi.org/10.1186/1741-7007-10-60"
+        }
+      ],
+      "fixes": [
+        "Replaced the original-study full-text citation, which could not be independently accessed, with read references. Added the Campione and Evans abstract supporting the relationship between weight-bearing limb circumference and body mass.",
+        "Explained titanosaur in plain words at its first Level 3 appearance.",
+        "Improved the mass-estimation and composite-skeleton questions so their alternatives concern measurement models, fossil association, and skeletal completeness."
+      ],
+      "uncertain": [
+        "Retained about 31 meters as one reconstruction estimate: the Wikipedia reference reports it, while the museum gives 37.5 meters. Neither supports a certain largest-dinosaur ranking.",
+        "The museum confirms a 2.38-meter femur, at least six animals, and three burial events. Separate burial events do not establish that all six traveled together."
+      ],
+      "level1Differences": []
+    },
+    "shunosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Shunosaurus - Natural History Museum, London",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/shunosaurus.html"
+        },
+        {
+          "title": "Shunosaurus - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Shunosaurus"
+        }
+      ],
+      "fixes": [
+        "Defined maximum depositional age at its first appearance rather than one sentence later. Included the approximately two-million-year uncertainty attached to the roughly 159-million-year limit summarized in the reference.",
+        "Kept the dating claim scoped to sampled rocks and their relationship to the Zigong fossil beds, rather than treating a maximum age as an exact burial date.",
+        "Added reported occurrences beyond Sichuan in both levels, consistent with the reference's Chongqing material and named Yunnan species.",
+        "Explained sauropod in the Level 2 introduction, simplified the type-specimen definition, and replaced unrelated quiz distractors with plausible fossil-evidence comparisons."
+      ],
+      "uncertain": [
+        "The museum uses a Middle Jurassic age, while the Wikipedia reference summarizes a younger zircon-based maximum depositional age. The original dating paper was not independently accessible, so it is not listed as a read source.",
+        "Low browsing and defensive use of the tail club remain anatomical interpretations rather than directly observed behavior."
+      ],
+      "level1Differences": [
+        "Broaden the Sichuan-only Where fact. The independently read Shunosaurus reference records S. lii material from Yunyang, Chongqing, and the named species S. jiangyiensis from Yunnan; its Sichuan record is not the whole reported genus range."
+      ]
+    },
+    "anchiornis": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Anchiornis - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Anchiornis"
+        },
+        {
+          "title": "Molecular composition and ultrastructure of Jurassic paravian feathers - Scientific Reports, 2015 (full text through Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4550916/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Explicitly tied the approximately 34-centimeter estimate to one small specimen, consistent with the reference rather than implying a genus-wide adult size.",
+        "Added the 2015 paper's warning that the differently colored fossils may represent different species. Replaced the preservation-only emphasis with age, individual variation, and taxonomic uncertainty.",
+        "Removed the Yale citation that could not be independently read and linked the independently read 2015 full text in both levels.",
+        "Made the color-variation question require confirmed species identity and comparable preservation and methods. Improved flight and chemical-evidence questions and explained additional requirements for flight at Level 2."
+      ],
+      "uncertain": [
+        "The extent of flight or aerial control remains unresolved; four feathered limbs do not alone demonstrate sustained powered flight.",
+        "The 2015 paper chemically supports eumelanin in one specimen but questions the identity and interpretation of the earlier reddish-crest specimen. Neither result establishes one universal Anchiornis color pattern, and a raised crest may itself be affected by preservation."
+      ],
+      "level1Differences": [
+        "Add a taxonomic caveat to the feather-color comparison in s5. The 2015 Scientific Reports paper questions whether the earlier reddish-crest specimen belongs to Anchiornis huxleyi, so the contrast need not represent color variation within one species."
+      ]
+    }
+  }
+}

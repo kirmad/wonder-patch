@@ -1,0 +1,107 @@
+{
+  "digest": "b3af2d96d16fa0de2c96919b3c9fbb475642804c0e46e09c067def6cd160b77a",
+  "entries": {
+    "dzharaonyx": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "The oldest record of Alvarezsauridae in the Northern Hemisphere (PLOS ONE, 2017)",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0186254"
+        },
+        {
+          "title": "Dzharaonyx (Wikipedia, independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Dzharaonyx"
+        }
+      ],
+      "fixes": [
+        "Separated the carpometacarpus explanation from the broad palm-bone feature, keeping one new anatomical idea per Level 3 sentence.",
+        "Made the carpometacarpus glossary definition consistent with the revised text without overstating which wrist bones are demonstrably incorporated; the 2017 paper describes possible carpal incorporation.",
+        "Revised Level 3 quiz distractors and changed the fossil-count question into a prediction about sampling. The 2017 paper reports seven alvarezsaurid bones among roughly 3,500 dinosaur specimens and emphasizes screen-washing."
+      ],
+      "uncertain": [
+        "Insect-nest opening remains a functional hypothesis, not a demonstrated diet; the independently read Wikipedia account reports no known skull.",
+        "The scattered bones are assigned to one species provisionally, rather than established as one individual. The Wikipedia account reports no evidence for multiple local alvarezsaurid species.",
+        "Level 1's approximately 1.75-kilogram value is presented as an estimate and agrees with the independently read Wikipedia account; it is not a directly measured living mass."
+      ],
+      "level1Differences": []
+    },
+    "kol": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A large alvarezsaurid from the late Cretaceous of Mongolia (AMNH, original study metadata and abstract)",
+          "url": "https://digitallibrary.amnh.org/server/api/core/items/351218eb-6678-4a0d-b282-2215840ed84e"
+        },
+        {
+          "title": "Kol ghuva (Wikipedia, independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Kol%20ghuva"
+        },
+        {
+          "title": "Arctometatarsal foot structure (Wikipedia, MediaWiki extract)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Arctometatarsus"
+        }
+      ],
+      "fixes": [
+        "Added an independently read reference for the proposed force-sharing mechanism of the pinched foot; retained conditional wording rather than claiming a measured speed.",
+        "Explained alvarezsaurids at first mention in Level 3 while preserving Kol's unresolved family placement.",
+        "Replaced guessing language with estimating body proportions and revised selected quiz distractors; the museum abstract confirms a single well-preserved right foot and a middle metatarsal that does not reach the ankle."
+      ],
+      "uncertain": [
+        "The approximately 1.8-2.4-meter length range is an estimate reported by Wikipedia, not a full skeleton measurement.",
+        "The museum's 2009 abstract assigns Kol to Alvarezsauridae, whereas the independently read Wikipedia account summarizes later placements near Avimimus outside that family. The levels appropriately retain this disagreement."
+      ],
+      "level1Differences": [
+        "Level 1's categorical short-armed-feathered-dinosaurs group should visibly qualify Kol's membership as disputed or use a broader unresolved coelurosaur grouping. Only a foot is known according to the original AMNH abstract, and the independently read Wikipedia account reports later classifications outside Alvarezsauridae. The existing Level 1 narrative already acknowledges the disagreement; the group label should not imply securely known short arms or feathers."
+      ]
+    },
+    "manipulonyx": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Forelimb structure and function in a new Late Cretaceous parvicursorine theropod dinosaur from Mongolia (original publication abstract, 2025)",
+          "url": "https://www.zin.ru/journals/trudyzin/eng/publication.html?id=612"
+        },
+        {
+          "title": "Manipulonyx (Wikipedia, independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Manipulonyx"
+        }
+      ],
+      "fixes": [
+        "Clarified that the unusually preserved wrist bones belong to the forelimb, removing an ambiguous pronoun that could refer to the rest of the skeleton.",
+        "Changed the glossary entry to functionally monodactyl and defined the complete expression plainly, distinguishing reliance on one large finger from actually having only one finger."
+      ],
+      "uncertain": [
+        "The original 2025 abstract explicitly presents egg eating as a hypothesis based on forelimb anatomy. Both levels correctly distinguish possible egg bracing and shell puncturing from observed feeding.",
+        "Level 1's approximately 50-centimeter length and pillow comparison could not be independently substantiated in the read original abstract or Wikipedia article. The cited Science News page returned HTTP 403. This is an unverified estimate, not a demonstrated factual error; obtain a readable measurement source before relying on that comparison."
+      ],
+      "level1Differences": []
+    },
+    "nemegtonykus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A new alvarezsaurid dinosaur from the Nemegt Formation of Mongolia (full text, NCBI BioC)",
+          "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6820876/unicode"
+        },
+        {
+          "title": "Original Nemegtonykus study abstract (Crossref)",
+          "url": "https://api.crossref.org/works/10.1038/s41598-019-52021-y"
+        },
+        {
+          "title": "Nemegtonykus (Wikipedia, independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Nemegtonykus"
+        }
+      ],
+      "fixes": [
+        "Added the original study's approximately 3.4-kilogram estimate for the main individual and explained its thigh-bone circumference basis in separate Level 3 sentences.",
+        "Replaced the abstract-only source in both levels with the independently read original full text, which supports the anatomical details, partial foot-bone fusion, and unresolved family-tree branching."
+      ],
+      "uncertain": [
+        "The original study estimates approximately 3.4 kilograms for the holotype, not a species-wide fixed mass; Level 1 already labels its matching value as an estimate.",
+        "Long lower legs support a running interpretation but do not establish maximum speed; both levels retain that distinction.",
+        "The original study leaves relationships among several parvicursorines unresolved. It also distinguishes a Mononykus-like third specimen from the two specimens assigned to Nemegtonykus."
+      ],
+      "level1Differences": []
+    }
+  }
+}

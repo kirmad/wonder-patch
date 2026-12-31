@@ -1,0 +1,112 @@
+{
+  "digest": "3a8a9fd3dfd5197498a4ab901f4351fad50ae59091100390de9d85ac5a361911",
+  "entries": {
+    "alloys": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Alloy",
+          "url": "https://en.wikipedia.org/wiki/Alloy"
+        },
+        {
+          "title": "Impurity-Tolerance Design and Strengthening-Toughening Strategies in Recycled Aluminium Alloys",
+          "url": "https://www.mdpi.com/2073-4352/16/10/667"
+        }
+      ],
+      "fixes": [
+        "Changed the Level 3 brass-model question from identifying atom positions to explaining how lattice distortion can affect hardness, consistent with the alloy reference.",
+        "Replaced weak distractors in the Level 3 cooling, aging, and hardness questions with relevant alternatives; changed subjective hardness wording to measured hardness. The alloy reference supports the heating-history and age-hardening explanations."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "rusting": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e: Corrosion",
+          "url": "https://openstax.org/books/chemistry-2e/pages/17-6-corrosion"
+        },
+        {
+          "title": "Wikipedia: Rust",
+          "url": "https://en.wikipedia.org/wiki/Rust"
+        },
+        {
+          "title": "Wikipedia: Galvanization",
+          "url": "https://en.wikipedia.org/wiki/Galvanization"
+        }
+      ],
+      "fixes": [
+        "Made the need for iron, oxygen, and water explicit in Level 2. Included hydrogen among the elements in common rust compounds in Level 3, consistent with the sources' hydrated oxides and hydroxides.",
+        "Replaced the Level 3 droplet-location explanation, its quiz item, and the incorrectly attributed droplet diagram with OpenStax's documented comparison of protective copper patina and flaky iron rust.",
+        "Reworked quiz distractors around realistic observations, coating behavior, and measurement confounders. Clarified that metal loss compares starting and final clean metal masses rather than rust mass, which includes material acquired during corrosion."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "crystals": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Crystal",
+          "url": "https://en.wikipedia.org/wiki/Crystal"
+        },
+        {
+          "title": "OpenStax Chemistry 2e: The Solid State of Matter",
+          "url": "https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter"
+        },
+        {
+          "title": "Nobel Prize in Chemistry 2011: Press Release",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2011/press-release/"
+        },
+        {
+          "title": "Wikipedia: X-ray Crystallography",
+          "url": "https://en.wikipedia.org/wiki/X-ray_crystallography"
+        }
+      ],
+      "fixes": [
+        "Specified that sodium and chloride ions alternate along cubic unit-cell edges instead of implying alternation along every possible crystallographic row. The salt structure in the references supports this narrower statement.",
+        "Explained halite as table salt's mineral form at its first Level 3 appearance. Replaced the ion-position recall question with reasoning about opposite-charge attraction, and improved growth and diffraction distractors.",
+        "Replaced the inaccessible diffraction-paper citation with the independently read X-ray crystallography reference, which explains how diffraction angles reveal internal structure and plane spacing."
+      ],
+      "uncertain": [],
+      "level1Differences": [
+        "Level 1's summary and sections s2 and s5 describe periodic repetition as necessary for every crystal. Qualify this as applying to ordinary or most crystals, and acknowledge ordered, nonperiodic quasicrystals. Wikipedia's Crystal exception and the Nobel Committee's account of Shechtman's 1982 discovery directly support this revision; Level 1 was not edited."
+      ]
+    },
+    "amorphous-solids": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Amorphous Solid",
+          "url": "https://en.wikipedia.org/wiki/Amorphous_solid"
+        },
+        {
+          "title": "Wikipedia: Glass Transition",
+          "url": "https://en.wikipedia.org/wiki/Glass_transition"
+        },
+        {
+          "title": "OpenStax Chemistry 2e: The Solid State of Matter",
+          "url": "https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter"
+        },
+        {
+          "title": "Wikipedia: Glass",
+          "url": "https://en.wikipedia.org/wiki/Glass"
+        },
+        {
+          "title": "Viscous Flow of Medieval Cathedral Glass: Published Abstract via Crossref",
+          "url": "https://api.crossref.org/works/10.1111/jace.15092"
+        }
+      ],
+      "fixes": [
+        "Qualified the Level 2 flow statement as a study-based conclusion. Independently verified the Westminster glass composition, room-temperature scope, and calculated maximum of about one nanometer over a billion years from the published abstract.",
+        "Linked the cathedral-glass citation directly to the abstract actually read through Crossref after the ceramic-society page returned HTTP 403. Added the independently read Glass reference for uneven historical manufacture.",
+        "Replaced implausible quiz distractors with observations and relevant misconceptions about solid behavior, particle arrangements, hot-glass shaping, and historical panes, consistent with the glass and solid-state references."
+      ],
+      "uncertain": [
+        "The billion-year flow figure is a model-based maximum for the studied composition and flow geometry, not a direct observation over that duration or a universal rate for every glass. Verification used the published abstract, not the full technical paper; the open question retains the genuinely unresolved microscopic explanation of glass formation."
+      ],
+      "level1Differences": []
+    }
+  }
+}

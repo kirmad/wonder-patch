@@ -1,0 +1,140 @@
+{
+  "digest": "e2888bce96c6771250efc9f14450fbb19af5378b43d9dbc6ec5f2d4795b00a94",
+  "entries": {
+    "air-resistance": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NASA Glenn Research Center: Drag Equation",
+          "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/"
+        },
+        {
+          "title": "Drag (physics)",
+          "url": "https://en.wikipedia.org/wiki/Drag_(physics)"
+        },
+        {
+          "title": "Parachute",
+          "url": "https://en.wikipedia.org/wiki/Parachute"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "energy": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "U.S. Department of Energy: DOE Explains...Batteries",
+          "url": "https://www.energy.gov/science/doe-explainsbatteries"
+        },
+        {
+          "title": "Energy",
+          "url": "https://en.wikipedia.org/wiki/Energy"
+        },
+        {
+          "title": "Electrical network",
+          "url": "https://en.wikipedia.org/wiki/Electrical_network"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "energy-of-motion": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Kinetic energy",
+          "url": "https://en.wikipedia.org/wiki/Kinetic_energy"
+        },
+        {
+          "title": "Flywheel energy storage",
+          "url": "https://en.wikipedia.org/wiki/Flywheel_energy_storage"
+        }
+      ],
+      "fixes": [
+        "Grounded howWeKnow in collision observations and historical falling-weight tests described in Kinetic energy, rather than describing formula substitution as evidence."
+      ],
+      "uncertain": [],
+      "level1Differences": [
+        "Scope clarification: add 'relative to the floor' to the still-ball statements, fact, and quiz explanation. Kinetic energy depends on the observer's reference frame, as explained in Kinetic energy; the existing classroom prediction remains correct in the floor's frame."
+      ]
+    },
+    "stored-energy": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Potential energy",
+          "url": "https://en.wikipedia.org/wiki/Potential_energy"
+        },
+        {
+          "title": "U.S. Department of Energy: Pumped Storage Hydropower",
+          "url": "https://www.energy.gov/cmei/water/pumped-storage-hydropower"
+        }
+      ],
+      "fixes": [
+        "Corrected the work explanation and glossary to require the force component along movement; Potential energy defines work using the force-displacement dot product.",
+        "Made the fourfold spring-energy prediction conditional on an ideal linear force-compression relationship, not merely a spring's normal working range; Potential energy gives this rule specifically for a linear spring.",
+        "Defined joule before the numerical example and specified the book's 1 kilogram mass in the quiz, making the approximately 20 joule answer self-contained."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "moving-heat": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Heat transfer",
+          "url": "https://en.wikipedia.org/wiki/Heat_transfer"
+        },
+        {
+          "title": "Newton's law of cooling",
+          "url": "https://en.wikipedia.org/wiki/Newton%27s_law_of_cooling"
+        },
+        {
+          "title": "Urban canyon",
+          "url": "https://en.wikipedia.org/wiki/Urban_canyon"
+        },
+        {
+          "title": "Evaporative cooler",
+          "url": "https://en.wikipedia.org/wiki/Evaporative_cooler"
+        }
+      ],
+      "fixes": [
+        "Described warmer-to-cooler flow as spontaneous heat transfer rather than making it depend on whether any machine is operating, following Heat transfer.",
+        "Rephrased the sunlight quiz around wave transport without a solid connection or moving air, removing the misleading suggestion that arriving light does not touch the floor.",
+        "Identified wind-tunnel and field evidence in howWeKnow, as described in Urban canyon.",
+        "Added a plain-language evaporation explanation and its below-air-temperature cooling exception, supported by Evaporative cooler, while retaining the fixed-conditions limits on the simple cooling model."
+      ],
+      "uncertain": [],
+      "level1Differences": [
+        "Qualify s5's room-temperature endpoint as applying to a dry mug in steady surroundings without another energy source. Heat transfer describes equilibrium, but Evaporative cooler explains how ongoing evaporation can cool a wet object below the surrounding air temperature; a wet mug or evaporating drink is not covered by the unconditional endpoint."
+      ]
+    },
+    "keeping-heat-in-or-out": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Thermal insulation",
+          "url": "https://en.wikipedia.org/wiki/Thermal_insulation"
+        },
+        {
+          "title": "Aerogel",
+          "url": "https://en.wikipedia.org/wiki/Aerogel"
+        },
+        {
+          "title": "Latent heat",
+          "url": "https://en.wikipedia.org/wiki/Latent_heat"
+        }
+      ],
+      "fixes": [
+        "Separated still air's poor conduction from small pockets suppressing convection; Thermal insulation describes both mechanisms.",
+        "Clarified side-by-side placement and complete dry wrapping, and required equal starting ice temperatures and room-temperature matching cups for the Level 3 comparison.",
+        "Qualified the approximately 0 degrees Celsius melting statement to pure ice at ordinary air pressure, consistent with the standard-pressure phase-change scope in Latent heat."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    }
+  }
+}

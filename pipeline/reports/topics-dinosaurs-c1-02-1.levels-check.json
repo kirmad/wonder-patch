@@ -1,0 +1,123 @@
+{
+  "digest": "81470cbfc6b80997b60a2957d5883fcce9c48331bb2c4d990aaffe750d132c9c",
+  "entries": {
+    "microraptor": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Microraptor (Wikipedia, read through MediaWiki extracts)",
+          "url": "https://en.wikipedia.org/wiki/Microraptor"
+        },
+        {
+          "title": "Aerodynamic performance of the feathered dinosaur Microraptor and the evolution of feathered flight (abstract read through Europe PMC)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24048346/"
+        },
+        {
+          "title": "Microraptor with Ingested Lizard Suggests Non-specialized Digestive Function (abstract read through Europe PMC)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31303494/"
+        },
+        {
+          "title": "Piscivory in the feathered dinosaur Microraptor (abstract read through Europe PMC)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23888864/"
+        },
+        {
+          "title": "Forelimb feathering, soft tissues, and skeleton of the flying dromaeosaurid Microraptor (abstract read through Europe PMC)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40597592/"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "The aerodynamic study supports effective gliding under modeled conditions, not a particular takeoff method or usual leg posture. The 2025 forewing study reports powered-flight potential without establishing how often Microraptor flapped.",
+        "Wikipedia assigns the 77-centimeter length and 88-94-centimeter wingspan to one specimen; the levels correctly avoid presenting those measurements as genus-wide limits."
+      ],
+      "level1Differences": []
+    },
+    "brachiosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Brachiosaurus (Wikipedia, read through MediaWiki extracts)",
+          "url": "https://en.wikipedia.org/wiki/Brachiosaurus"
+        },
+        {
+          "title": "Brachiosaurus (Natural History Museum)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/brachiosaurus.html"
+        }
+      ],
+      "fixes": [
+        "Changed 'at least 26' skeletal differences to the 26 reported in Wikipedia's account of Taylor's 2009 comparison.",
+        "Removed the Taylor paper from both level source lists because its publisher page was inaccessible and Crossref supplied no abstract; retained the independently read museum and Wikipedia references."
+      ],
+      "uncertain": [
+        "The Colorado holotype lacks neck bones, so its neck length and movement remain reconstructed rather than directly measured. Both references distinguish Brachiosaurus from the African Giraffatitan.",
+        "Wikipedia dates the holotype's layer to about 154-153 million years ago, while the museum lists a broader 152-145-million-year genus range. Retained the explicitly specimen-scoped age rather than treating the two differently scoped estimates as interchangeable.",
+        "The 26-character comparison and 204-centimeter preserved humerus length were verified in Wikipedia, not in the inaccessible original paper."
+      ],
+      "level1Differences": []
+    },
+    "diplodocus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Diplodocus (Wikipedia, read through MediaWiki extracts)",
+          "url": "https://en.wikipedia.org/wiki/Diplodocus"
+        },
+        {
+          "title": "Diplodocus (Natural History Museum)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/diplodocus.html"
+        },
+        {
+          "title": "Cranial biomechanics of Diplodocus: testing hypotheses of feeding behaviour in an extinct megaherbivore (abstract read through Europe PMC)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22790834/"
+        },
+        {
+          "title": "A specimen-level phylogenetic analysis and taxonomic revision of Diplodocidae (abstract read through Europe PMC)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25870766/"
+        }
+      ],
+      "fixes": [
+        "Made both levels explicitly retain Level 1's skull-identification uncertainty. Wikipedia reports that no skull is confidently attributable to Diplodocus, so feeding models are now described as using a historically assigned skull.",
+        "Replaced technical 'strain' with 'stress' in Level 3 to match the feeding study's measured quantity, adding a plain first-use explanation and glossary definition.",
+        "Rephrased Level 2's model result without confusing technical stress and strain, and linked its evidence statement to the historically assigned skull.",
+        "Replaced a question with implausible absolute distractors with a reasoning question comparing direct dietary evidence against quarry location and rock age.",
+        "Added the independently read 2015 taxonomic study to Level 2's source list."
+      ],
+      "uncertain": [
+        "The 2012 abstract supports branch stripping and precision biting over bark stripping, but a mechanically plausible feeding action is not a preserved meal. Uncertain skull assignment further limits genus-specific conclusions.",
+        "The 2015 abstract independently confirms 477 skeletal characters and reassignment of Diplodocus hayi to Galeamopus. Its full text was inaccessible, so the detailed skull-assignment account was checked through Wikipedia.",
+        "Usual neck posture and the balance between upward and sideways feeding reach remain unresolved; the museum and Wikipedia discuss competing reconstructions."
+      ],
+      "level1Differences": []
+    },
+    "apatosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Apatosaurus (Wikipedia, read through MediaWiki extracts)",
+          "url": "https://en.wikipedia.org/wiki/Apatosaurus"
+        },
+        {
+          "title": "Multibody analysis and soft tissue strength refute supersonic dinosaur tail (abstract read through Europe PMC)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36482175/"
+        },
+        {
+          "title": "A specimen-level phylogenetic analysis and taxonomic revision of Diplodocidae (abstract read through Europe PMC)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25870766/"
+        }
+      ],
+      "fixes": [
+        "Clarified that pockets extending from the breathing system's air sacs entered bones, rather than describing the air sacs themselves as bone cavities.",
+        "Added the modeled mechanisms limiting tail speed: friction and air resistance. Added the independent soft-tissue-strength objection to supersonic motion, as reported in the 2022 abstract.",
+        "Retained the approximate 30-meters-per-second result as an apatosaurine model result, not a direct measurement of a living Apatosaurus."
+      ],
+      "uncertain": [
+        "The 2022 study tests a modeled apatosaurine tail and tissue limits; it does not establish the everyday function of Apatosaurus tails.",
+        "Wikipedia supports the 1909 nearby skull and the articulated skull-and-neck specimen described in 2011. The historical details were checked in that reference rather than the original 2011 description.",
+        "The 21-23-meter estimate is appropriately attached to a well-studied Apatosaurus louisae specimen in both levels; larger specimens and different reconstruction methods prevent treating it as a firm adult-size limit."
+      ],
+      "level1Differences": [
+        "Revise facts.Length from 'Adults often reached about 21 to 23 meters' to a specimen-scoped statement. Wikipedia's Description says most estimates use CM 3018, the Apatosaurus louisae holotype, and discusses larger specimens; that evidence does not establish how often adults fell within this range. Levels 2 and 3 already use the narrower, supported scope."
+      ]
+    }
+  }
+}

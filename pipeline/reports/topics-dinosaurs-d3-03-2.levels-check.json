@@ -1,0 +1,103 @@
+{
+  "digest": "498d5e707d734c489367cb2ac223f3c0c8d37ba40a0cdc68e8388cd5ddddfc8d",
+  "entries": {
+    "bashunosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Bashunosaurus: specimen inventory, naming, and classification",
+          "url": "https://en.wikipedia.org/wiki/Bashunosaurus"
+        },
+        {
+          "title": "Dai and colleagues (2022): New macronarian from the Middle Jurassic of Chongqing, China",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9627447/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Replaced the unsupported middle-back split claim with the shallow split on the first back bone explicitly reported by Dai and colleagues (2022). That paper describes the middle-back tip as prominently convex, not explicitly forked.",
+        "Clarified why dates from sediment grains do not give the skeleton's exact age; the 2022 study distinguishes regional age estimates and maximum depositional ages.",
+        "Reworked a quiz's distractors and cited the full-text API actually read. Confirmed the six neck and eight back bones against the specimen inventory."
+      ],
+      "uncertain": [
+        "The Lower Shaximiao Formation's precise age remains disputed in the 2022 study; Middle Jurassic is retained as the usual assignment, not an exact fossil date.",
+        "Dai and colleagues caution that the proposed macronarian placement requires renewed anatomical and family-tree analysis."
+      ],
+      "level1Differences": [
+        "Check or revise s1's claim that middle back bones had two tips. Dai and colleagues (2022) explicitly compare shallow splits on the first back bone and describe a convex middle-back tip; they do not establish the stated middle-back split contrast. Levels 2 and 3 now use the directly supported first-back-bone feature.",
+        "Qualify s4 and the When fact: the Middle Jurassic assignment is conventional, but Dai and colleagues (2022) discuss conflicting age estimates for the Lower Shaximiao Formation."
+      ]
+    },
+    "baurutitan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Kellner, Campos, and Trotta (2005): original Baurutitan description, publication abstract",
+          "url": "https://revistas.ufrj.br/index.php/amn/article/view/48841"
+        },
+        {
+          "title": "New specimens of Baurutitan britoi and a taxonomic reassessment of the Serra da Galga titanosaur fauna",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9673870/fullTextXML"
+        },
+        {
+          "title": "Baurutitan: age, classification, and disputed synonymy",
+          "url": "https://en.wikipedia.org/wiki/Baurutitan"
+        }
+      ],
+      "fixes": [
+        "Specified that the original named specimens overlap only in the last sacral bone, which the reassessment finds unsuitable for meaningful comparison.",
+        "Made explicit that not every researcher accepts the proposed Trigonosaurus synonymy, consistent with the independently read Baurutitan reference.",
+        "Improved the tail-motion quiz's distractors. Confirmed 18 tail bones plus one sacral bone, the first-tail projection, and changing bumps against the original abstract; checked river deposits and Maastrichtian assignment against the reassessment."
+      ],
+      "uncertain": [
+        "The reassessment proposes combining Trigonosaurus with Baurutitan, but the Baurutitan reference records subsequent disagreement; the text does not treat the proposal as settled.",
+        "The Maastrichtian's roughly 72-66-million-year span describes the geological interval, not a measured lifespan or exact age for this specimen.",
+        "Feeding behavior and the tail's exact movement limits cannot be established from the original tail alone."
+      ],
+      "level1Differences": []
+    },
+    "bellusaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Moore and colleagues (2018): Cranial anatomy of Bellusaurus sui and sauropod cranial ontogeny",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5985764/fullTextXML"
+        },
+        {
+          "title": "Bellusaurus: juvenile length estimates and fossil record",
+          "url": "https://en.wikipedia.org/wiki/Bellusaurus"
+        }
+      ],
+      "fixes": [
+        "Added a plain-language sauropod introduction to Level 3 and improved one reasoning question's distractor.",
+        "Confirmed at least 24 animals from repeated left shoulder blades, five sampled long bones, and two growth-mark observations in the skull study.",
+        "Checked the 25-kilometer correlation with Wucaiwan and its dated layers; preserved the distinction between estimated quarry age and animal age. Updated the study links to the API actually read."
+      ],
+      "uncertain": [
+        "Adult size and adult skull features remain unknown because all established specimens are juveniles; the Level 1 length of about five meters agrees with the reference's juvenile estimate of 4.8 meters.",
+        "The skull study interprets the growth evidence as suggesting death within two years of hatching, not an exact age for every bone.",
+        "The concentrated bones alone do not establish a living herd; the text does not claim that water transport was demonstrated at this quarry."
+      ],
+      "level1Differences": []
+    },
+    "bicharracosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Bicharracosaurus dionidei: original description, rib histology, and macronarian relationships",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13092234/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Explained brachiosaurids by reference to Brachiosaurus and replaced an implausible dating-quiz distractor.",
+        "Verified seven preserved neck bones, ten back bones, five fused hip-region bones, nine tail bones, two sampled ribs, discovery in 2001, and the site's location in the original description.",
+        "Confirmed that triangular neck openings connect internally with larger cavities and that closely spaced outer growth marks support maturity. Updated both study links to the independently read full-text API."
+      ],
+      "uncertain": [
+        "The description dates the formation's base to about 157.4 million years ago; the higher fossil-bearing layer has not thereby received that exact date.",
+        "Macronarian placement is supported overall, but placement specifically within brachiosaurids differs among analyses.",
+        "Adult size is inferred from rib tissue and skeletal fusion together; the source cautions that fusion patterns alone are ambiguous."
+      ],
+      "level1Differences": []
+    }
+  }
+}

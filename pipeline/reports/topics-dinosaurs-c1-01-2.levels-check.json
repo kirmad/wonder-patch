@@ -1,0 +1,109 @@
+{
+  "digest": "ce0ad0d5b9f77a4b967b5d98d4dd6587d3f75677e27a05714e62871b55775053",
+  "entries": {
+    "stegosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Stegosaurus (Natural History Museum)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/stegosaurus.html"
+        },
+        {
+          "title": "Stegosaurus (Wikipedia; read through MediaWiki extracts)",
+          "url": "https://en.wikipedia.org/wiki/Stegosaurus"
+        }
+      ],
+      "fixes": [
+        "Qualified the Level 3 alternating-plate evidence as coming from well-preserved Stegosaurus stenops; Wikipedia notes that articulated plates are less well known in other species.",
+        "Reworked weak quiz alternatives and explanations to distinguish observed plate attachments, possible signaling, geographic evidence, and uncertain heat regulation."
+      ],
+      "uncertain": [
+        "Plate functions remain unresolved. The museum describes recognition, deterrence, and temperature-control proposals; possible vessel grooves do not establish the main function.",
+        "The museum gives 152-145 million years, while Wikipedia gives a broader 155-145 million years. The Level 3 text explicitly attributes its narrower dates to the museum; Level 1's broader estimate is not necessarily an error."
+      ],
+      "level1Differences": []
+    },
+    "velociraptor": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Velociraptor (Wikipedia; read through MediaWiki extracts)",
+          "url": "https://en.wikipedia.org/wiki/Velociraptor"
+        },
+        {
+          "title": "Feather quill knobs in the dinosaur Velociraptor (Turner, Makovicky and Norell, 2007; abstract through Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:17885130&resultType=core&format=json"
+        }
+      ],
+      "fixes": [
+        "Kept tooth marks and shed teeth as the evidence for the Chinese scavenging interpretation, while adding a caution about assignment to Velociraptor.",
+        "Replaced weak quiz alternatives with comparisons between evidence for feather presence and feather function, physical contact and regional coexistence, and fossil reidentification and actual geographic absence."
+      ],
+      "uncertain": [
+        "The 2007 research abstract directly supports arm feathers in flightless Velociraptor mongoliensis, not their colors or specific functions.",
+        "Wikipedia describes disputed placement of Chinese material assigned to V. osmolskae. The Chinese feeding evidence therefore retains its original attribution rather than being presented as taxonomically certain.",
+        "The paired fossil records contact in one encounter, not hunting frequency; the precise rapid-burial process remains uncertain."
+      ],
+      "level1Differences": [
+        "Qualify s4's unreserved claim that Velociraptor fossils come from Mongolia and China. Wikipedia reports that the Chinese material assigned to V. osmolskae may fall outside Velociraptor; Mongolia is secure, while the Chinese assignment needs a caveat."
+      ]
+    },
+    "deinonychus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Deinonychus (Natural History Museum)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/deinonychus.html"
+        },
+        {
+          "title": "Deinonychus (Wikipedia; read through MediaWiki extracts)",
+          "url": "https://en.wikipedia.org/wiki/Deinonychus"
+        }
+      ],
+      "fixes": [
+        "Aligned the Level 2 adult length with the approximately 3.4-meter estimate used in Level 1, Level 3, and the museum reference.",
+        "Improved quiz alternatives about balance, feather evidence, feeding associations, living-animal comparisons, and isotope evidence without treating any as proof of coordinated hunting.",
+        "Clarified that a hypothetical foot fossil preserving scales would not settle feather covering on the arms."
+      ],
+      "uncertain": [
+        "Pinning prey remains a functional interpretation based on foot anatomy and comparisons with living birds, not an observed behavior.",
+        "The roughly 12-centimeter complete claw is Ostrom's reconstruction including a missing outer sheath, not a direct measurement of a preserved complete claw.",
+        "Wikipedia's account of carbon isotope differences supports dietary change with growth, not exclusion of every form of cooperation.",
+        "The museum's 115-108-million-year range is narrower than Wikipedia's reported genus range. Both Level 1 and Level 3 explicitly limit the museum dates to well-known fossils rather than claiming a complete first-to-last occurrence range."
+      ],
+      "level1Differences": []
+    },
+    "utahraptor": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Utahraptor (Wikipedia; read through MediaWiki extracts)",
+          "url": "https://en.wikipedia.org/wiki/Utahraptor"
+        },
+        {
+          "title": "UGS Paleontologists Collect Dinosaur Megablock (Don DeBlieux, Utah Geological Survey; article read through the survey's WordPress API)",
+          "url": "https://geology.utah.gov/map-pub/survey-notes/collect-dinosaur-megablock/"
+        },
+        {
+          "title": "Geochemists at the University of Kansas Determine Age of the Dinosaur Utahraptor (Kansas Geological Survey, 2023)",
+          "url": "https://www.kgs.ku.edu/General/News/2023/utahraptor.html"
+        }
+      ],
+      "fixes": [
+        "Corrected serration from a notch to a projecting toothlike point, consistent with serrated tooth edges and Level 1's description of tiny points.",
+        "Replaced the informal raptor-family label with the explicit family relationship to Velociraptor.",
+        "Kept the strong-grip interpretation cautious: tendon attachment anatomy supports an inference but does not measure gripping force.",
+        "Improved quiz alternatives about safe block removal, transport evidence, separate trapping events, inferred feathers, reconstructed size, and zircon dates."
+      ],
+      "uncertain": [
+        "Published total-length estimates vary because fossils are incomplete. About six meters is one reconstruction; the roughly 57-centimeter femur and 22-centimeter curved claw bone are measurements of particular fossils, not universal adult dimensions.",
+        "The Utah Geological Survey infers a quicksand-like trap from sediment geometry and modern comparisons. The mixed bones alone do not establish simultaneous arrival or coordinated hunting.",
+        "Feathers are inferred from relatives; the sources do not report direct Utahraptor feather traces.",
+        "The 2015 quarry article uses an older 125-million-year age. The 2023 Kansas Geological Survey account supersedes that estimate with at least 135 million years and describes both zircon dating and carbon-isotope correlation."
+      ],
+      "level1Differences": [
+        "Review the scope of the Level 1 When fact, which presents 139-135 million years as Utahraptor's lifespan. The Kansas Geological Survey dates Stikes Quarry to at least 135 million years and places the approximately 139.7-million-year sample in older, lower Yellow Cat strata; those formation dates alone do not establish the genus's full occurrence range. Prefer a quarry-specific age or explicitly qualify the broader range."
+      ]
+    }
+  }
+}

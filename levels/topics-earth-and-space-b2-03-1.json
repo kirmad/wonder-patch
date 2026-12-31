@@ -1,0 +1,497 @@
+{
+  "climate-zones": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Start near the equator, the imaginary line around Earth's middle.",
+          "Sunlight usually strikes the ground more directly there than near the poles.",
+          "Near the poles, sunlight spreads over more ground, so it warms each patch less.",
+          "Look for warm climate zones near the middle and cold ones near the ends."
+        ],
+        "s2": [
+          "Climate describes what weather is usually like in a place over many years.",
+          "A climate zone groups places that have similar long-term weather patterns.",
+          "Scientists compare temperatures and precipitation, the water that falls as rain or snow.",
+          "A year's worth of rain tells only part of the story.",
+          "When the rain falls helps separate places with wet summers from those with wet winters."
+        ],
+        "s3": [
+          "One dry summer does not turn a rainy place into a desert.",
+          "Scientists look for changes that last across many years.",
+          "A place may stay warm but start having much drier summers.",
+          "If that pattern lasts, the place may fit a different group on a newer map."
+        ],
+        "s4": [
+          "Read the map key before deciding what any color means.",
+          "Find a color for places that are warm and rainy all year.",
+          "Find a color for dry places, then trace where those places appear.",
+          "Two spots with the same color can still have different weather on the same day."
+        ],
+        "s5": [
+          "Latitude tells how far north or south a place is from the equator.",
+          "Two places at the same latitude can belong to different climate zones.",
+          "A high mountain is usually colder than nearby low ground.",
+          "So a single climb can take you into a cooler climate without traveling toward a pole."
+        ]
+      },
+      "words": {
+        "equator": "The imaginary line halfway between the poles.",
+        "climate zone": "A group of places with similar patterns of weather over many years.",
+        "precipitation": "Water that falls from the sky, such as rain or snow.",
+        "latitude": "A measure of how far north or south a place is from the equator."
+      },
+      "quiz": [
+        {"q": "Two towns get the same total rain, but one has much drier summers. Why might their map colors differ?", "choices": ["The rain falls in different seasons.", "Their yearly rain totals must differ.", "Their temperatures must match."], "answer": 0, "why": "Climate groups can depend on when rain falls, not just how much falls."},
+        {"q": "Which record would best show that a place's climate had grown drier?", "choices": ["One unusually dry afternoon", "One dry summer from each of two towns", "Many years of falling rain totals at that place"], "answer": 2, "why": "A long record helps separate a lasting shift from short dry spells."},
+        {"q": "Where would you usually expect cooler air at the same latitude?", "choices": ["In the nearby lowland", "High on a mountain", "Both places must be equally cool"], "answer": 1, "why": "At the same latitude, high ground is usually cooler than nearby low ground."},
+        {"q": "What does a matching color on the same climate map suggest about two towns?", "choices": ["They fit the same climate group.", "They got the same rain yesterday.", "They have the same elevation."], "answer": 0, "why": "The color marks a long-term pattern rather than a day's weather or a height."}
+      ],
+      "howWeKnow": [
+        "Researchers used long records of temperature and precipitation to make maps for different time periods.",
+        "The map key shows which places the researchers grouped together."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Köppen climate classification (Wikipedia, full article API)", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=K%C3%B6ppen_climate_classification&format=json"},
+        {"title": "High-resolution Köppen–Geiger maps for 1901–2099 (study abstract, Europe PMC)", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMC10593765&resultType=core&format=json"},
+        {"title": "Climate and Earth's Energy Budget (NASA Earth Observatory)", "url": "https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/"},
+        {"title": "Climate Change: Global Temperature (NOAA Climate.gov)", "url": "https://www.climate.gov/news-features/understanding-climate/climate-change-global-temperature"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Latitude measures how far north or south a place lies from the equator.",
+          "At high latitudes, sunlight usually arrives at a shallower angle than near the equator.",
+          "The shallower angle spreads that energy over a larger area.",
+          "That helps explain why polar regions are colder than tropical regions.",
+          "Elevation, or height above sea level, can make a mountain cool even in the tropics."
+        ],
+        "s2": [
+          "Climate classification means grouping places by their weather patterns over many years.",
+          "The Köppen system has five main groups, including tropical and polar climates.",
+          "It uses temperature and precipitation, which is water falling as rain, snow, or other forms.",
+          "Tropical climates average at least 18 degrees Celsius in every month.",
+          "A tropical rainforest climate also receives at least 60 millimeters of precipitation in every month.",
+          "A yearly total can hide a season when very little rain falls.",
+          "Patterns across months help distinguish a tropical rainforest climate from tropical climates with a dry season."
+        ],
+        "s3": [
+          "A threshold is a cutoff used to decide when a place fits a different group.",
+          "A small lasting shift can change the label of a place already near a cutoff.",
+          "A large shift within one group can leave its label unchanged.",
+          "One study compared maps for 1901 to 1930 and 1991 to 2020.",
+          "It estimated that about five percent of global land outside Antarctica changed main groups between those periods."
+        ],
+        "s4": [
+          "Check the time period in a map's title before comparing it with another map.",
+          "Use the legend, the key that explains what the colors or symbols mean.",
+          "The code Af marks places with a tropical rainforest climate.",
+          "That code describes the climate, not whether trees still cover the land.",
+          "Compare the same location on two maps made with the same rules to check for a change in group."
+        ],
+        "s5": [
+          "A climate projection is an estimate of future climate under stated assumptions.",
+          "Researchers made different future maps using different amounts of greenhouse gas emissions.",
+          "Their higher-emissions case projected more land switching main groups than their lower-emissions case.",
+          "Neither case tells us exactly which future will happen.",
+          "Even a detailed map may miss changes across a slope smaller than one map cell."
+        ]
+      },
+      "words": {
+        "latitude": "Distance north or south of the equator, measured in degrees.",
+        "elevation": "Height above sea level.",
+        "climate classification": "A system for grouping places with similar long-term weather patterns.",
+        "precipitation": "Water that falls from the sky in liquid or frozen form.",
+        "threshold": "A cutoff used to separate groups.",
+        "legend": "A guide to a map's colors and symbols.",
+        "climate projection": "An estimate of future climate based on assumptions about what happens next."
+      },
+      "quiz": [
+        {"q": "Two places warm by the same amount. Which is more likely to switch groups if other conditions stay the same?", "choices": ["The place farther from a temperature cutoff", "The place just below a temperature cutoff", "Both must switch together"], "answer": 1, "why": "An equal amount of warming is more likely to move a place across a nearby cutoff."},
+        {"q": "How could two tropical places with equal yearly rainfall get different climate codes?", "choices": ["One may have a dry season while the other gets rain throughout the year.", "One unusually dry day is enough to change a climate code.", "Only the wettest month's rainfall determines the code."], "answer": 0, "why": "The timing of rainfall helps distinguish climates with similar yearly totals."},
+        {"q": "Which comparison best tests whether a town's climate group changed over time?", "choices": ["Its wettest month against another town's driest month", "Its climate code against a map of today's trees", "Its codes on two maps for different periods made with the same rules"], "answer": 2, "why": "Holding the rules and location steady makes the two time periods comparable."},
+        {"q": "Why might a tropical mountaintop and its nearby valley have different codes?", "choices": ["Higher ground is usually cooler than lower ground.", "The mountaintop gets sunlight at a much lower angle because it is higher.", "Any two spots at the same latitude must match."], "answer": 0, "why": "Elevation can change temperature even where latitude barely changes."},
+        {"q": "Two maps use the same rules but disagree about a town's climate at the end of this century. What might explain the difference?", "choices": ["The town had an unusually cold day this year.", "The maps assume different future emissions.", "The town's current forest cover is the same on both maps."], "answer": 1, "why": "Different assumptions can produce different projections even for the same town."}
+      ],
+      "howWeKnow": [
+        "The mapping team grouped places using monthly temperature and precipitation patterns built from observations for each historical period.",
+        "Comparing historical maps revealed estimated shifts, while separate model runs showed how future results depend on emissions."
+      ],
+      "openQuestion": "Where on tropical mountains will the boundaries between climate zones shift by the end of this century?",
+      "sources": [
+        {"title": "Köppen climate classification (Wikipedia, full article API)", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=K%C3%B6ppen_climate_classification&format=json"},
+        {"title": "High-resolution Köppen–Geiger maps for 1901–2099 (study abstract, Europe PMC)", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMC10593765&resultType=core&format=json"},
+        {"title": "Climate and Earth's Energy Budget (NASA Earth Observatory)", "url": "https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/"},
+        {"title": "Climate Change: Global Temperature (NOAA Climate.gov)", "url": "https://www.climate.gov/news-features/understanding-climate/climate-change-global-temperature"}
+      ]
+    }
+  },
+  "greenhouse-effect": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Start with sunlight on a patch of ground.",
+          "Some sunlight bounces away from clouds before reaching the ground.",
+          "Land and water absorb some sunlight, which means they take in its energy.",
+          "The surface warms as it takes in that energy."
+        ],
+        "s2": [
+          "Warm ground gives off energy as infrared, a kind of light we cannot see.",
+          "Some infrared travels right through the air and reaches space.",
+          "A greenhouse gas takes in some of the infrared that passes through the air.",
+          "Carbon dioxide and water vapor are two greenhouse gases."
+        ],
+        "s3": [
+          "Greenhouse gases also give off infrared in many directions.",
+          "Some of that energy travels back down and warms the surface.",
+          "When more greenhouse gases build up, Earth initially loses energy to space more slowly.",
+          "The surface warms and gives off more infrared."
+        ],
+        "s4": [
+          "On a diagram, follow a sunlight arrow from space to the ground.",
+          "Draw an infrared arrow starting at the warm ground rather than at the Sun.",
+          "Show energy leaving the air in more than one direction.",
+          "Leave arrows reaching space, because the greenhouse effect does not stop all energy from escaping."
+        ],
+        "s5": [
+          "The natural greenhouse effect helps keep Earth warm enough for life as we know it.",
+          "Even after sunset, warm ground keeps giving off infrared.",
+          "The air can still send some infrared back down at night.",
+          "The returning infrared does not stop the ground from cooling overnight."
+        ]
+      },
+      "words": {
+        "absorb": "To take in something, such as light energy.",
+        "infrared": "A kind of invisible light that warm objects give off.",
+        "greenhouse gas": "A gas that takes in and gives off some infrared energy."
+      },
+      "quiz": [
+        {"q": "Which arrow should start at the warm ground?", "choices": ["Incoming sunlight", "Infrared given off by the surface", "Sunlight about to reach a cloud"], "answer": 1, "why": "The warm surface gives off infrared even though sunlight helped warm it."},
+        {"q": "What can happen after greenhouse gases take in infrared?", "choices": ["They give off infrared in different directions.", "They send energy back only as sunlight.", "They stop all infrared from reaching space."], "answer": 0, "why": "The air gives off infrared both toward the surface and away from it."},
+        {"q": "What happens at first if greenhouse gases increase while incoming sunlight stays the same?", "choices": ["Earth loses energy to space faster.", "Earth loses energy to space at the same rate.", "Earth loses energy to space more slowly."], "answer": 2, "why": "Extra greenhouse gases change how quickly infrared energy gets out to space."},
+        {"q": "Why can the ground still give off infrared after sunset?", "choices": ["Infrared requires direct sunlight.", "The ground is still warm.", "All the returning energy has stopped."], "answer": 1, "why": "A warm surface does not need sunlight shining on it to give off infrared."}
+      ],
+      "howWeKnow": [
+        "Satellite instruments measure sunlight bouncing back to space and infrared energy leaving Earth.",
+        "The measurements show that Earth sends energy to space as both reflected sunlight and infrared."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "The Causes of Climate Change (NASA)", "url": "https://science.nasa.gov/climate-change/causes/"},
+        {"title": "Climate and Earth's Energy Budget (NASA Earth Observatory)", "url": "https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Energy budget means the accounting of energy that Earth gains and loses.",
+          "Sunlight supplies most of the energy entering that budget.",
+          "Reflection sends about 30 percent of incoming solar energy back to space.",
+          "Absorption happens when matter takes in light energy rather than bouncing it away.",
+          "Sunlight absorbed by the land and ocean helps warm the surface."
+        ],
+        "s2": [
+          "The warm surface releases thermal infrared, invisible light given off by warm matter.",
+          "A wavelength is the distance from one wave crest to the next.",
+          "Earth gives off most of its energy at longer wavelengths than the Sun does.",
+          "Carbon dioxide absorbs strongly at some infrared wavelengths.",
+          "Other wavelengths can pass through the gas more easily."
+        ],
+        "s3": [
+          "When air absorbs infrared, it gains energy.",
+          "Air also emits infrared, sending energy away as invisible light.",
+          "Some of that energy goes downward and warms the surface.",
+          "Adding greenhouse gas makes some outgoing infrared escape from higher, usually colder air.",
+          "Colder air emits less infrared to space at those wavelengths.",
+          "Earth then warms until outgoing energy again matches absorbed sunlight, if other influences stay steady."
+        ],
+        "s4": [
+          "In an energy diagram, distinguish arrows carrying energy toward Earth from arrows carrying it away.",
+          "Some diagrams use arrow width instead of length to represent the amount of energy flowing.",
+          "Keep reflected sunlight separate from infrared emitted by Earth's surface and atmosphere.",
+          "Satellites measure both kinds of energy leaving Earth.",
+          "Comparing those measurements with incoming sunlight helps track whether Earth is gaining or losing energy."
+        ],
+        "s5": [
+          "Clouds can change both sides of the energy budget.",
+          "By bouncing sunlight away, thick clouds at low heights often reduce surface heating.",
+          "Sunlight passes more readily through many thin clouds high in the atmosphere.",
+          "Those high clouds can reduce the amount of infrared energy Earth loses to space.",
+          "The net effect of clouds depends on which kinds form and where they occur."
+        ]
+      },
+      "words": {
+        "energy budget": "The accounting of energy entering and leaving a system.",
+        "absorption": "Taking in energy, such as energy carried by light.",
+        "thermal infrared": "Invisible light that matter gives off because of its temperature.",
+        "wavelength": "The distance between matching points on neighboring waves.",
+        "emits": "Gives off energy, such as light."
+      },
+      "quiz": [
+        {"q": "If Earth reflected more sunlight without an immediate change in outgoing infrared, what would happen first?", "choices": ["Earth would take in more energy.", "Earth would take in the same energy because sunlight arriving stayed steady.", "Earth would take in less energy."], "answer": 2, "why": "Reflected sunlight returns to space without adding energy to Earth."},
+        {"q": "Why would added carbon dioxide change outgoing infrared more at some wavelengths than others?", "choices": ["Carbon dioxide absorbs some wavelengths more strongly.", "Added carbon dioxide reflects incoming sunlight equally at every wavelength.", "Warm ground gives off infrared at only one wavelength."], "answer": 0, "why": "The strength of absorption depends on the wavelength."},
+        {"q": "If more outgoing infrared comes from colder air, what initially happens at the affected wavelengths?", "choices": ["Energy loss to space increases.", "Energy loss to space decreases.", "Energy loss stays fixed because the gas can still emit."], "answer": 1, "why": "Colder emitting air sends less infrared energy to space at those wavelengths."},
+        {"q": "Under which cloud would you usually expect sunlight to warm the surface more?", "choices": ["A high, thin cloud", "A low, thick cloud", "Both let through the same amount of sunlight."], "answer": 0, "why": "High, thin clouds generally reflect less incoming sunlight than low, thick clouds."},
+        {"q": "Which measurements would best show whether Earth gained energy overall?", "choices": ["Ground temperatures alone", "Cloud height alone", "Incoming sunlight, reflected sunlight, and outgoing infrared"], "answer": 2, "why": "Those measurements account for energy coming in and the two main paths by which it leaves."}
+      ],
+      "howWeKnow": [
+        "NASA's energy budget uses satellite measurements of reflected sunlight and outgoing infrared to estimate energy flows.",
+        "Satellite maps show differences in reflected sunlight and outgoing infrared across clouds, oceans, and land."
+      ],
+      "openQuestion": "As Earth warms, how will changes in low ocean clouds affect the amount of sunlight reflected back to space?",
+      "sources": [
+        {"title": "The Causes of Climate Change (NASA)", "url": "https://science.nasa.gov/climate-change/causes/"},
+        {"title": "Climate and Earth's Energy Budget (NASA Earth Observatory)", "url": "https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/"},
+        {"title": "Clouds and Radiation (NASA Earth Observatory)", "url": "https://earthobservatory.nasa.gov/features/Clouds"}
+      ]
+    }
+  },
+  "climate-change": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Start with a thermometer, which measures how warm or cold something is.",
+          "A reading from your town tells you about one spot at one time.",
+          "Scientists gather readings from land and ocean to see what happens across Earth.",
+          "Comparing many years helps them see past warm or cold spells."
+        ],
+        "s2": [
+          "Weather can change between breakfast and bedtime.",
+          "Climate describes the weather patterns a place usually has over many years.",
+          "Scientists find a warming trend when they compare Earth's temperatures across many decades.",
+          "A trend shows the overall direction even when some years go the other way."
+        ],
+        "s3": [
+          "Coal, oil, and natural gas are fuels that release carbon dioxide when burned.",
+          "Carbon dioxide is a greenhouse gas that slows Earth's loss of heat to space.",
+          "Burning these fuels has added more of the gas to the air.",
+          "That buildup is the main reason Earth's surface has warmed in recent decades."
+        ],
+        "s4": [
+          "Look at a graph of Earth's average surface temperature over time.",
+          "Read the years along the bottom before comparing early and late parts.",
+          "The graph may dip for a year even during an overall rise.",
+          "Compare groups of years rather than choosing just the warmest or coldest dot."
+        ],
+        "s5": [
+          "A warmer world can still have frosty mornings and snowstorms.",
+          "Local weather depends on which air moves through a place that day.",
+          "The ocean has also warmed, giving scientists another clue besides surface air records.",
+          "The signs are clearer when records from many places tell a similar story."
+        ]
+      },
+      "words": {
+        "thermometer": "A tool that measures temperature.",
+        "climate": "The usual pattern of weather over many years.",
+        "trend": "The overall direction of a change over time.",
+        "carbon dioxide": "A gas added to the air when fuels such as coal burn."
+      },
+      "quiz": [
+        {"q": "Which record would best help you decide if Earth's surface is warming?", "choices": ["One town's hottest afternoon", "One year's readings from one beach", "Many years of readings from land and ocean"], "answer": 2, "why": "Many years and places reveal changes that one local record can miss."},
+        {"q": "Why can burning more coal add to warming?", "choices": ["It makes sunlight stronger.", "It releases more of a gas that slows heat loss to space.", "It removes most carbon dioxide from the air."], "answer": 1, "why": "Burning coal adds carbon dioxide, which reduces the rate of heat loss to space."},
+        {"q": "What should you do if a warming graph has a dip midway through?", "choices": ["Compare temperatures across groups of years.", "Treat the dip as the whole trend.", "Ignore all years that are cooler than the one before."], "answer": 0, "why": "A short dip can happen during a lasting rise, so compare longer stretches."},
+        {"q": "A town has a snowy week while the global average rises. How can both happen?", "choices": ["One week's snow makes the global average fall.", "Local weather can be cold while Earth's long-term average rises.", "A rising global average means the snow record must be wrong."], "answer": 1, "why": "Short changes in one place do not cancel a long-term global pattern."}
+      ],
+      "howWeKnow": [
+        "NOAA combines temperature records from land and ocean to compare different years.",
+        "NASA also uses ocean measurements to track warming below the surface."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Climate Change: Global Temperature (NOAA Climate.gov)", "url": "https://www.climate.gov/news-features/understanding-climate/climate-change-global-temperature"},
+        {"title": "The Causes of Climate Change (NASA)", "url": "https://science.nasa.gov/climate-change/causes/"},
+        {"title": "Evidence of Climate Change (NASA)", "url": "https://science.nasa.gov/climate-change/evidence/"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "To track Earth's surface temperature, researchers combine records collected over land and across the ocean.",
+          "A baseline is a reference average from a chosen period.",
+          "A temperature anomaly tells how much warmer or cooler a measurement is than its baseline.",
+          "Using local baselines lets scientists compare changes at places that start out at very different temperatures.",
+          "Independent groups calculate global changes using different methods and find similar long-term warming."
+        ],
+        "s2": [
+          "Climate change is a lasting shift in typical weather patterns.",
+          "NOAA found that Earth's surface averaged 1.46 degrees Celsius warmer in 2024 than during 1850 to 1900.",
+          "That difference compares one year's global average with an earlier period.",
+          "It does not say that every place warmed by the same amount.",
+          "Comparing decades rather than individual years shows that the rise is not just a single warm year."
+        ],
+        "s3": [
+          "Fossil fuels are energy sources such as coal, oil, and natural gas formed from ancient living matter.",
+          "Burning them transfers carbon from fuel into the air as carbon dioxide.",
+          "Emissions are releases of substances such as carbon dioxide into the air.",
+          "Some of the added carbon dioxide remains in the atmosphere because land and ocean do not absorb it all.",
+          "The extra carbon dioxide initially reduces the rate at which heat escapes to space.",
+          "Models using changes in the Sun alone do not reproduce the observed long-term warming."
+        ],
+        "s4": [
+          "Check which baseline a graph uses before reading the height of its bars.",
+          "Switching to a warmer baseline lowers the plotted anomalies without changing the underlying temperatures.",
+          "A positive anomaly marks a year above the chosen baseline.",
+          "A positive bar can be shorter than the previous year's bar.",
+          "The next year can be cooler without erasing a rising pattern across decades."
+        ],
+        "s5": [
+          "An ice core is a long cylinder drilled from ice that built up over time.",
+          "Tiny air bubbles in ice cores preserve samples of old air.",
+          "Scientists compare those samples with measurements of today's air.",
+          "NOAA found about 423 carbon dioxide molecules per million air molecules in the global average for 2024.",
+          "That is higher than the roughly 280 per million found for the time before widespread industrial fuel burning.",
+          "Future warming depends in part on how much more carbon dioxide people release."
+        ]
+      },
+      "words": {
+        "baseline": "A reference average used for comparison.",
+        "temperature anomaly": "The difference between a measured temperature and its reference average.",
+        "climate change": "A lasting shift in usual weather conditions or patterns.",
+        "fossil fuels": "Fuels such as coal, oil, and natural gas that formed from ancient living matter.",
+        "emissions": "Releases of substances into the air.",
+        "ice core": "A cylinder drilled from layers of ice for study."
+      },
+      "quiz": [
+        {"q": "A graph is redrawn using a warmer baseline. What happens if the original measurements stay the same?", "choices": ["The plotted anomalies move lower.", "The earliest measured temperatures rise.", "The long-term slope reverses."], "answer": 0, "why": "Subtracting a warmer reference lowers the anomalies without changing the measurements or the direction of the trend."},
+        {"q": "Which evidence would most directly test whether changes in the Sun alone explain recent warming?", "choices": ["The hottest day in a single town", "The age of one ice core", "A comparison of observed temperatures with a model driven only by changes in the Sun"], "answer": 2, "why": "It checks whether the proposed cause on its own produces the observed pattern."},
+        {"q": "If the air's carbon dioxide keeps rising, what does that tell us about changes in its amount?", "choices": ["As much is disappearing from the air as is entering it.", "More is entering the air than is being removed.", "More is being removed than is entering."], "answer": 1, "why": "The amount grows when additions exceed removals."},
+        {"q": "Why compare air from ice bubbles with modern air measurements?", "choices": ["To see how much carbon dioxide was present before direct measurements began", "To work out the temperature of each modern day", "To check whether ice can absorb all modern emissions"], "answer": 0, "why": "The bubbles provide older air samples that extend the record back beyond modern instruments."},
+        {"q": "A year's global average is lower than the previous year's. What would best test whether warming has ended?", "choices": ["Compare the two years with one nearby station.", "Look only at the lower year's place on the graph.", "Compare several decades of global measurements."], "answer": 2, "why": "The long record separates a lasting change in direction from year-to-year swings."}
+      ],
+      "howWeKnow": [
+        "NOAA compares land and ocean measurements against reference averages, and independent groups find a similar long-term rise.",
+        "Measurements of air trapped in old ice bubbles extend the carbon dioxide record beyond modern air samples.",
+        "NASA describes how researchers test possible causes by comparing model results with the temperatures actually observed."
+      ],
+      "openQuestion": "How much will Earth's surface warm by 2100 under the emissions path people actually follow?",
+      "sources": [
+        {"title": "Climate Change: Global Temperature (NOAA Climate.gov)", "url": "https://www.climate.gov/news-features/understanding-climate/climate-change-global-temperature"},
+        {"title": "Assessing the Global Climate in 2024 (NOAA NCEI)", "url": "https://www.ncei.noaa.gov/news/global-climate-202413"},
+        {"title": "Climate Change: Atmospheric Carbon Dioxide (NOAA Climate.gov)", "url": "https://www.climate.gov/news-features/understanding-climate/climate-change-atmospheric-carbon-dioxide"},
+        {"title": "The Causes of Climate Change (NASA)", "url": "https://science.nasa.gov/climate-change/causes/"}
+      ]
+    }
+  },
+  "soil": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Look where a plant stem meets the ground.",
+          "Roots spread below the surface where soil can hold water after rain.",
+          "Many roots also need oxygen, a gas that reaches them through gaps in the soil.",
+          "A plant may struggle if its roots sit in soggy ground for too long."
+        ],
+        "s2": [
+          "Soil contains mineral grains, which are small pieces of the materials found in rocks.",
+          "Old roots and leaves add organic matter, material that comes from living things.",
+          "Pores are gaps between soil grains and clumps.",
+          "The pores make room for air and water without either having to enter solid grains."
+        ],
+        "s3": [
+          "During rain, water seeps into pores and takes up space that held air.",
+          "After the rain, water can drain downward through connected gaps.",
+          "Air can return to some gaps as water leaves.",
+          "Smaller gaps can hold water even after the biggest ones have drained."
+        ],
+        "s4": [
+          "In a close-up soil drawing, look for grains of different sizes.",
+          "Trace a path through connected pores and imagine water following it.",
+          "Mark some narrow gaps blue to show where water may remain after rain.",
+          "Leave some wider gaps uncolored to show places where air can return."
+        ],
+        "s5": [
+          "Soil is home to living things too small to see without help.",
+          "Some of these living things use bits of dead leaves for food.",
+          "As the leaves break down, they release nutrients that plants can use.",
+          "Earthworms can make tunnels that give air and water paths through soil."
+        ]
+      },
+      "words": {
+        "mineral grains": "Tiny pieces of the natural materials that make up rocks.",
+        "organic matter": "Soil material that comes from living things, such as bits of roots.",
+        "pores": "Spaces between soil grains or clumps."
+      },
+      "quiz": [
+        {"q": "Why might roots struggle in soil that stays soaked for days?", "choices": ["Water fills many spaces that normally hold air.", "Roots cannot absorb water until soil dries completely.", "Water drains away before the roots can absorb any."], "answer": 0, "why": "Roots can get less oxygen when water fills the soil's gaps."},
+        {"q": "Where might water remain after the biggest gaps have drained?", "choices": ["Only as puddles on the surface", "Only in the widest tunnels", "In some of the smaller gaps"], "answer": 2, "why": "Small gaps can hold water even after water drains from larger ones."},
+        {"q": "What will most likely happen to old leaves mixed into soil over time?", "choices": ["They will turn directly into mineral grains.", "Living things will help break them down.", "They will stay unchanged after being buried."], "answer": 1, "why": "Some soil organisms feed on material from dead leaves."},
+        {"q": "What can an earthworm tunnel change about soil?", "choices": ["It can give air and water another path.", "It can keep rainwater above the roots.", "It can seal nearby pores against air."], "answer": 0, "why": "A tunnel makes a larger passage within the soil."}
+      ],
+      "howWeKnow": [
+        "FAO describes comparing dry sand and clay using equal amounts of water.",
+        "Water enters the sand faster, showing that soil texture can affect water entry."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Chapter 2: Soil and Water (FAO)", "url": "https://www.fao.org/4/r4082e/r4082e03.htm"},
+        {"title": "Soil organic matter in cropping systems (University of Minnesota Extension)", "url": "https://extension.umn.edu/soil-management-and-health/soil-organic-matter-cropping-systems"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "The root zone is the part of the soil where a plant's roots grow.",
+          "Water that drains below the root zone may no longer be available to that plant.",
+          "Many roots need oxygen to use the energy stored in sugars.",
+          "Connected air spaces let oxygen move through soil toward roots.",
+          "When water fills these passages for a long time, many plants struggle to get enough oxygen."
+        ],
+        "s2": [
+          "Soil texture describes the mix of different sizes of mineral particles.",
+          "Sand grains are larger than silt particles.",
+          "Clay particles are smaller than silt particles.",
+          "Pores are gaps within or between clumps of particles.",
+          "Organic matter is material made by or left behind by living things.",
+          "Bits of dead roots are one source of this material."
+        ],
+        "s3": [
+          "Infiltration means water entering the soil from above.",
+          "Water enters more readily where connected openings give it a path downward.",
+          "Gravity pulls water downward through openings that drain readily.",
+          "Small pores can hold water against gravity after larger ones drain.",
+          "Some of that water clings too tightly for roots to take up."
+        ],
+        "s4": [
+          "An infiltration rate tells how quickly water enters a patch of soil.",
+          "If 10 millimeters of water enters in two hours, the average rate is five millimeters per hour.",
+          "Compare equal amounts of water when looking at how different soil samples take it in.",
+          "In the FAO comparison, water entered dry sand faster than it entered dry clay.",
+          "Packing a soil more tightly can also slow water entry, even without changing its texture."
+        ],
+        "s5": [
+          "Decomposition is the breakdown of dead material into simpler substances.",
+          "Microbes, living things too small to see unaided, carry out much of this work.",
+          "Their work can release nutrients that plant roots can take up.",
+          "Some material left by microbes binds to clay particles, where it can resist further breakdown.",
+          "That helps explain why parts of soil organic matter can last far longer than a fallen leaf."
+        ]
+      },
+      "words": {
+        "root zone": "The part of the soil reached by a plant's roots.",
+        "soil texture": "The balance of sand, silt, and clay particles in soil.",
+        "pores": "Spaces within or between groups of soil particles.",
+        "organic matter": "Soil material made by or left behind by living things.",
+        "infiltration": "Water soaking into soil from the surface.",
+        "decomposition": "The breakdown of dead material into simpler substances.",
+        "microbes": "Living things too small to see without magnification."
+      },
+      "quiz": [
+        {"q": "Two samples have the same texture, but one is packed more tightly. What would you expect?", "choices": ["Both must take in water at the same rate.", "The packed sample will usually take in water more slowly.", "The packed sample will take in water faster because it contains more grains per cup."], "answer": 1, "why": "Packing can narrow or close connected spaces that water would otherwise travel through."},
+        {"q": "In which soil would roots of many plants be more likely to lack oxygen?", "choices": ["Soil whose pores stay full of water", "Soil with moist grains and connected air passages", "Soil with large pores that drain quickly"], "answer": 0, "why": "Water-filled pores restrict the paths that bring oxygen from the air to roots."},
+        {"q": "Why might the soil with the most water not supply the most water to roots?", "choices": ["Any water below the surface is out of reach.", "Roots take up water only from the widest pores.", "Some water may be held too tightly in small pores."], "answer": 2, "why": "Total water includes water that roots cannot draw away from the soil."},
+        {"q": "Two similar remains from microbes lie in soil. Which condition could slow their breakdown?", "choices": ["Binding to clay particles", "Being exposed to decomposers", "Remaining loose between grains"], "answer": 0, "why": "Association with clay can protect some organic material from further breakdown."},
+        {"q": "Which comparison would best test whether texture affects water entry?", "choices": ["Compare tightly packed clay with loose sand using different amounts of water.", "Apply equal water to equally dry samples that differ in texture, keeping packing as similar as possible.", "Compare one dry sample before and after changing its packing."], "answer": 1, "why": "Keeping moisture, packing, and water supply similar makes the texture difference easier to interpret."}
+      ],
+      "howWeKnow": [
+        "FAO illustrates faster water entry into sand than clay when both samples start dry and receive equal amounts of water.",
+        "University of Minnesota Extension describes stable carbon about 1,500 years old in the top eight inches of one Minnesota soil."
+      ],
+      "openQuestion": "How long will organic matter bound to clay persist in different soils as those soils warm?",
+      "sources": [
+        {"title": "Chapter 2: Soil and Water (FAO)", "url": "https://www.fao.org/4/r4082e/r4082e03.htm"},
+        {"title": "Soil organic matter in cropping systems (University of Minnesota Extension)", "url": "https://extension.umn.edu/soil-management-and-health/soil-organic-matter-cropping-systems"}
+      ]
+    }
+  }
+}

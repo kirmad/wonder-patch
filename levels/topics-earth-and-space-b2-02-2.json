@@ -1,0 +1,497 @@
+{
+  "troposphere": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Step outside and you are already inside the troposphere.",
+          "It starts at Earth's surface, whether you stand by the sea or on a hill.",
+          "The air around you is part of this lowest layer.",
+          "Sunshine warms the ground, and the ground can warm the air touching it."
+        ],
+        "s2": [
+          "Most of Earth's air is packed into this lowest layer.",
+          "Air pressure is the push of air against a surface.",
+          "There is less air above you as you climb, so air pressure drops.",
+          "The layer also holds most of the atmosphere's water vapor, or water in gas form."
+        ],
+        "s3": [
+          "A rising blob of air spreads out as the pressure around it drops.",
+          "The air cools as it spreads.",
+          "If moist air cools enough, some of its water vapor turns into tiny drops.",
+          "A cloud becomes visible when enough drops gather in the same patch of sky.",
+          "Clouds can also contain tiny ice crystals."
+        ],
+        "s4": [
+          "The tropopause is the boundary at the top of the troposphere.",
+          "A balloon can carry a thermometer upward to help scientists find this boundary.",
+          "Scientists look for where the usual cooling with height slows sharply or stops.",
+          "Balloon readings from two places need not put the boundary at the same height."
+        ],
+        "s5": [
+          "Most weather stays below this boundary, where moist air can rise and make clouds.",
+          "The air just above the boundary often warms with height instead of cooling.",
+          "This change makes it harder for rising air to keep climbing.",
+          "Strong thunderstorms can push small parts of their clouds past the boundary anyway."
+        ]
+      },
+      "words": {
+        "troposphere": "The lowest layer of Earth's air.",
+        "air pressure": "How much push air puts on a surface.",
+        "water vapor": "Water in the form of a gas.",
+        "tropopause": "The upper boundary of the troposphere."
+      },
+      "quiz": [
+        {"q": "What happens to air pressure as you climb through the troposphere?", "choices": ["It drops.", "It rises.", "It stays the same."], "answer": 0, "why": "There is less air above you at a greater height."},
+        {"q": "What can happen when rising moist air cools enough?", "choices": ["Water droplets turn back into vapor.", "Some water vapor becomes droplets.", "The air warms as it expands."], "answer": 1, "why": "Cooling can turn some invisible water vapor into liquid droplets."},
+        {"q": "Which balloon reading helps locate the top of this layer?", "choices": ["A change in wind direction alone", "A steady drop in air pressure alone", "A sharp slowdown in cooling with height"], "answer": 2, "why": "The boundary is identified using how temperature changes with height."},
+        {"q": "What can a particularly tall thunderstorm do?", "choices": ["Push part of its cloud above the tropopause", "Stop rising exactly at the tropopause every time", "Spread only sideways as it nears the tropopause"], "answer": 0, "why": "Strong upward motion can carry part of a storm cloud past the boundary."}
+      ],
+      "howWeKnow": [
+        "Weather balloons send back temperature and pressure readings as they rise.",
+        "Readings at different heights show where air cools quickly and where that cooling slows."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "UCAR Center for Science Education: Troposphere", "url": "https://scied.ucar.edu/learning-zone/atmosphere/troposphere"},
+        {"title": "UCAR Center for Science Education: How Clouds Form", "url": "https://scied.ucar.edu/learning-zone/clouds/how-clouds-form"},
+        {"title": "National Weather Service: Radiosonde Observation", "url": "https://www.weather.gov/upperair/factsheet"},
+        {"title": "Convective Impact on the Global Lower Stratospheric Water Vapor Budget (abstract)", "url": "https://api.crossref.org/works/10.1029/2022JD037135"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "The troposphere is the atmospheric layer directly against Earth's land and oceans.",
+          "Altitude means height above a reference level, usually sea level.",
+          "The top of this layer is often around 10 kilometers above sea level.",
+          "The boundary is generally higher in the tropics than near the poles.",
+          "A single altitude is therefore not enough to identify the layer everywhere."
+        ],
+        "s2": [
+          "Air pressure is the push that air exerts per unit of surface area.",
+          "Gravity keeps much of the atmosphere's mass close to Earth.",
+          "Roughly three quarters of that mass is in the troposphere.",
+          "Water vapor, the gas form of water, is also concentrated in this layer.",
+          "Evaporation from oceans and other wet surfaces supplies much of that vapor."
+        ],
+        "s3": [
+          "Sun-warmed ground can heat the air just above it.",
+          "A warmed pocket of air can rise when it is less dense than its surroundings.",
+          "As pressure around the pocket drops, the rising air expands and cools.",
+          "Condensation is the change from gas to liquid that can occur when moist air cools enough.",
+          "Tiny droplets formed this way can collect in large enough numbers to make a visible cloud.",
+          "Some clouds also contain tiny ice crystals."
+        ],
+        "s4": [
+          "A radiosonde is a small instrument package carried upward by a weather balloon.",
+          "It sends measurements such as temperature and pressure back to a ground station.",
+          "The measurements can be plotted to show temperature at each altitude.",
+          "The tropopause is the boundary where the usual cooling with height markedly weakens.",
+          "Two balloon flights can detect different boundary heights even when they use the same instruments."
+        ],
+        "s5": [
+          "The air above the tropopause is generally harder to mix vertically.",
+          "A rising pocket that becomes colder than its surroundings tends to sink back.",
+          "A strong current of rising air in a thunderstorm can still carry a cloud top across the boundary.",
+          "A brief crossing does not mean the whole storm has moved into the layer above.",
+          "Storms that reach the boundary can influence how much water gets into that typically dry layer.",
+          "One study estimated that storms punching through the boundary had only a small effect on global lower-stratospheric water vapor."
+        ]
+      },
+      "words": {
+        "altitude": "Height measured from a reference level, often sea level.",
+        "air pressure": "The push exerted by air per unit of area.",
+        "water vapor": "Water molecules in gas form.",
+        "condensation": "The change of a gas into a liquid.",
+        "radiosonde": "A balloon-borne instrument package that radios back atmospheric readings.",
+        "tropopause": "The transition at the top of the troposphere where cooling with height weakens."
+      },
+      "quiz": [
+        {"q": "Two balloons detect different tropopause heights with matching instruments; what is a reasonable explanation?", "choices": ["Only instrument differences can explain different heights.", "The boundary height can vary by location.", "The boundary must follow nearby mountain heights."], "answer": 1, "why": "The transition varies geographically and is typically higher in the tropics."},
+        {"q": "Two cloud-free air pockets start at equal temperature and pressure, but one contains more water vapor; which needs less cooling for condensation?", "choices": ["The drier pocket", "Both need exactly the same cooling.", "The moister pocket"], "answer": 2, "why": "At equal starting temperature and pressure, the moister pocket is closer to conditions where vapor condenses."},
+        {"q": "A balloon's thermometer barely changes above a long stretch of steady cooling; what should scientists investigate?", "choices": ["Whether it reached the tropopause", "Whether ordinary cooling is continuing unchanged", "Whether pressure alone identifies the boundary"], "answer": 0, "why": "A pronounced change in cooling with height is a clue to the transition."},
+        {"q": "An image shows a small storm dome above the boundary but most cloud below it; which explanation fits?", "choices": ["Most of the storm has settled into the layer above.", "A strong rising current briefly pushed part of the cloud through.", "The boundary prevents every part of a storm from crossing."], "answer": 1, "why": "An unusually strong current can lift the top without moving the whole storm across."},
+        {"q": "If rising air cools without reaching conditions for condensation, what would you expect?", "choices": ["Droplets to appear whenever the air expands", "Cloud droplets to appear as soon as pressure drops", "No new cloud droplets from that cooling alone"], "answer": 2, "why": "Cooling must bring moist air to the point where vapor begins to condense."}
+      ],
+      "howWeKnow": [
+        "National Weather Service balloon flights link thermometer readings to positions measured during ascent.",
+        "Comparing readings by height reveals a transition that a thermometer on the ground cannot locate.",
+        "Researchers used satellite observations of storm tops in computer models to estimate how storms affect stratospheric moisture."
+      ],
+      "openQuestion": "How much water will clusters of unusually tall thunderstorms carry across the tropical tropopause in a warmer climate?",
+      "sources": [
+        {"title": "UCAR Center for Science Education: Troposphere", "url": "https://scied.ucar.edu/learning-zone/atmosphere/troposphere"},
+        {"title": "UCAR Center for Science Education: How Clouds Form", "url": "https://scied.ucar.edu/learning-zone/clouds/how-clouds-form"},
+        {"title": "U.S. EPA: Basic Ozone Layer Science", "url": "https://www.epa.gov/ozone-layer-protection/basic-ozone-layer-science"},
+        {"title": "National Weather Service: Radiosonde Observation", "url": "https://www.weather.gov/upperair/factsheet"},
+        {"title": "Convective Impact on the Global Lower Stratospheric Water Vapor Budget (abstract)", "url": "https://api.crossref.org/works/10.1029/2022JD037135"}
+      ]
+    }
+  },
+  "stratosphere": {
+    "2": {
+      "sections": {
+        "s1": [
+          "On a diagram of Earth's air, start in the layer where most weather happens.",
+          "The stratosphere is the next layer above it.",
+          "The dividing line is not always the same height above sea level.",
+          "Some weather balloons climb high enough to cross that line."
+        ],
+        "s2": [
+          "The bottom of the stratosphere is usually very cold.",
+          "Within this layer, higher air is generally warmer than lower air.",
+          "The air grows thinner as you go higher, even where it grows warmer.",
+          "So a warmer reading does not tell you how much air is there."
+        ],
+        "s3": [
+          "Ozone is a gas made of tiny groups of three oxygen atoms.",
+          "It takes in ultraviolet light, an invisible part of sunlight.",
+          "Some of the energy taken in by ozone warms the nearby air.",
+          "This heating helps explain why the temperature pattern differs from the layer below."
+        ],
+        "s4": [
+          "A balloon can send back temperature readings as it rises.",
+          "Place each reading on a graph at the height where the balloon recorded it.",
+          "Look for the change from cooling below to a mostly warming pattern above.",
+          "The change is a better clue than guessing that one particular temperature marks the boundary."
+        ],
+        "s5": [
+          "Air in the stratosphere contains little water vapor, the gas form of water.",
+          "With little water to make droplets or ice, clouds there are uncommon.",
+          "In very cold winters near the poles, some clouds still form high in this layer.",
+          "Seeing one of those clouds does not mean the layer is usually moist."
+        ]
+      },
+      "words": {
+        "stratosphere": "The layer of air just above the layer that holds most weather.",
+        "ozone": "A gas made of groups of three oxygen atoms.",
+        "ultraviolet light": "An invisible part of sunlight.",
+        "water vapor": "Water that is mixed into air as a gas."
+      },
+      "quiz": [
+        {"q": "Which temperature pattern points to the stratosphere?", "choices": ["Usually colder at greater heights", "Usually warmer at greater heights", "Always the same at every height"], "answer": 1, "why": "Ozone's absorption of sunlight helps produce warming with height in this layer."},
+        {"q": "What gives the stratosphere some of its heat?", "choices": ["Cloud droplets forming there each day", "Direct contact with warm ground", "Ozone taking in energy from sunlight"], "answer": 2, "why": "Some of the energy ozone absorbs ends up warming the air."},
+        {"q": "Why are clouds uncommon there?", "choices": ["There is little water vapor.", "Its air is too warm for any ice.", "Air pressure there prevents droplets from forming."], "answer": 0, "why": "The dry air supplies little water for making cloud droplets or ice particles."},
+        {"q": "When are unusual stratospheric clouds near the poles most likely to form?", "choices": ["During the warmest part of summer", "During an extremely cold winter", "Equally often in every season"], "answer": 1, "why": "These clouds need exceptionally cold air, which occurs during polar winters."}
+      ],
+      "howWeKnow": [
+        "Balloon instruments measure temperature while also tracking their height.",
+        "A plot of these measurements shows where the air starts getting warmer instead of colder."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "UCAR Center for Science Education: Stratosphere", "url": "https://scied.ucar.edu/learning-zone/atmosphere/stratosphere"},
+        {"title": "National Weather Service: Radiosonde Observation", "url": "https://www.weather.gov/upperair/factsheet"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "The stratosphere is the atmospheric layer between the troposphere below and the mesosphere above.",
+          "The tropopause is the boundary between the troposphere and stratosphere.",
+          "At middle latitudes, this boundary is often around 10 kilometers above sea level.",
+          "The stratosphere ends roughly 50 kilometers above sea level.",
+          "The height of its lower boundary varies with location."
+        ],
+        "s2": [
+          "A temperature inversion is a stretch of air where temperature increases with height rather than decreasing.",
+          "Much of the stratosphere has this pattern.",
+          "A pocket of air lifted into warmer surroundings tends to be denser than those surroundings.",
+          "The denser pocket tends to sink back, which makes vertical mixing harder.",
+          "This resistance to mixing does not mean that the air is motionless."
+        ],
+        "s3": [
+          "Ozone is a gas whose molecules each contain three oxygen atoms.",
+          "It absorbs ultraviolet radiation, a kind of invisible energy carried by sunlight.",
+          "Some of the absorbed energy ends up as heat in the surrounding air.",
+          "This heating helps maintain the upward rise in temperature.",
+          "Temperature can rise with height even as the air continues to thin."
+        ],
+        "s4": [
+          "A temperature profile is a graph showing how temperature changes with height.",
+          "A weather balloon can gather measurements for a profile as it climbs.",
+          "Some National Weather Service balloon flights reach above 35 kilometers.",
+          "That is high enough to sample much of the stratosphere without sampling all of it.",
+          "A profile from one flight describes the air along that path at that time."
+        ],
+        "s5": [
+          "The stratosphere is usually too dry for clouds to be common.",
+          "Polar stratospheric clouds are unusual clouds that form in extremely cold winter air near the poles.",
+          "They can occur around 15 to 25 kilometers above sea level.",
+          "These clouds require temperatures below about minus 78 degrees Celsius.",
+          "Some contain tiny ice crystals.",
+          "Chemical reactions on cloud particles can help set up ozone loss when sunlight returns."
+        ]
+      },
+      "words": {
+        "tropopause": "The boundary between the lowest atmospheric layer and the one above it.",
+        "temperature inversion": "A stretch of air that gets warmer with height.",
+        "ozone": "A gas whose molecules consist of three oxygen atoms each.",
+        "ultraviolet radiation": "Invisible light with shorter wavelengths than visible light.",
+        "temperature profile": "A graph of temperatures at different heights.",
+        "polar stratospheric clouds": "Clouds that form high above polar regions in exceptionally cold winter air."
+      },
+      "quiz": [
+        {"q": "Why would a lifted air pocket tend to sink back in an inversion?", "choices": ["It stays warmer than the surrounding air as it rises.", "It becomes less dense than the surrounding air.", "It can become denser than the warmer air around it."], "answer": 2, "why": "When a lifted pocket is denser than its surroundings, it tends to sink."},
+        {"q": "If stratospheric ozone absorbed less sunlight, what would happen to that source of heat?", "choices": ["It would supply less heat.", "It would supply more heat.", "It would supply the same heat despite absorbing less energy."], "answer": 0, "why": "Less absorbed energy means less heating by that particular process."},
+        {"q": "What can a balloon profile ending at 35 kilometers tell you about the temperature at 48 kilometers?", "choices": ["It measures it because both heights are in one layer.", "It does not directly measure it.", "Its highest reading can stand in for every height above."], "answer": 1, "why": "The instrument did not reach 48 kilometers, so another observation is needed there."},
+        {"q": "If a polar winter were unusually warm in the stratosphere, what would you predict for clouds that need extreme cold?", "choices": ["They would become more likely to form.", "Their formation would be unaffected by the warmth.", "They would generally be less likely to form."], "answer": 2, "why": "Warmer air is less likely to reach the low temperatures those clouds need."},
+        {"q": "A profile shows warming with height while pressure drops; must one sensor be wrong?", "choices": ["No, both patterns can occur together.", "Yes, temperature must fall whenever pressure falls.", "Yes, pressure must rise whenever temperature rises with height."], "answer": 0, "why": "Ozone heating can shape the temperature profile while the amount of air overhead still decreases."}
+      ],
+      "howWeKnow": [
+        "Weather balloon instruments send temperature and position readings during ascent, letting scientists plot measurements against altitude.",
+        "These profiles allow scientists to compare the direction of temperature change below and above the boundary."
+      ],
+      "openQuestion": "How will changes in Antarctic winter winds and temperatures affect where polar stratospheric clouds form in coming decades?",
+      "sources": [
+        {"title": "UCAR Center for Science Education: Stratosphere", "url": "https://scied.ucar.edu/learning-zone/atmosphere/stratosphere"},
+        {"title": "U.S. EPA: Basic Ozone Layer Science", "url": "https://www.epa.gov/ozone-layer-protection/basic-ozone-layer-science"},
+        {"title": "National Weather Service: Radiosonde Observation", "url": "https://www.weather.gov/upperair/factsheet"},
+        {"title": "WMO: Scientific Assessment of Ozone Depletion, 2022 Executive Summary", "url": "https://csl.noaa.gov/assessments/ozone/2022/executivesummary/"}
+      ]
+    }
+  },
+  "ozone-layer": {
+    "2": {
+      "sections": {
+        "s1": [
+          "The ozone layer sits above most weather in a layer of air called the stratosphere.",
+          "Ozone is a gas mixed with the other gases there.",
+          "There is no solid lid or sharp edge to touch.",
+          "Scientists watch how much ozone is spread through this part of the sky."
+        ],
+        "s2": [
+          "Sunlight carries ultraviolet light, which is invisible to our eyes.",
+          "One kind, called UVB, can cause sunburn.",
+          "High above us, ozone takes in much of the energy from UVB.",
+          "Some UVB still reaches the ground even when the ozone layer is healthy."
+        ],
+        "s3": [
+          "Some gases people made long ago can stay in the air for many years.",
+          "When these gases reach high altitudes, sunlight can break them apart.",
+          "Pieces released from those gases can break down ozone.",
+          "When there is less ozone, more UVB can reach the ground under otherwise similar conditions."
+        ],
+        "s4": [
+          "Draw Earth with a wide band of air above it.",
+          "Show several UVB rays heading toward the ground.",
+          "Stop most of those rays in the band to represent ozone taking in their energy.",
+          "Let some rays reach Earth so the drawing does not suggest complete protection."
+        ],
+        "s5": [
+          "Air pollution is something in the air that can harm living things.",
+          "Ozone near the ground is one kind of air pollution.",
+          "Sunlight can help other pollutants react and make ozone down here.",
+          "Ozone can help screen sunlight high up and still be harmful to breathe near the ground."
+        ]
+      },
+      "words": {
+        "ozone": "A gas made of groups of three oxygen atoms.",
+        "ultraviolet light": "Light our eyes cannot see that comes from the Sun.",
+        "UVB": "One part of ultraviolet light that can cause sunburn.",
+        "air pollution": "Gases or particles in the air that can cause harm."
+      },
+      "quiz": [
+        {"q": "Which drawing best represents the ozone layer?", "choices": ["A thin, solid shell around Earth", "A band of ordinary cloud droplets", "A broad stretch of air containing ozone"], "answer": 2, "why": "Ozone is a gas mixed with air rather than a solid barrier."},
+        {"q": "If there is less ozone high above a place, what can happen there under otherwise similar conditions?", "choices": ["More UVB can reach the ground.", "Less UVB can reach the ground.", "The same amount must reach the ground."], "answer": 0, "why": "Less ozone means less of that UVB is absorbed on its way down."},
+        {"q": "How can some old human-made gases lead to ozone loss?", "choices": ["They carry ozone downward like falling rain.", "They release pieces that break down ozone.", "They stop sunlight from reaching ozone."], "answer": 1, "why": "Sunlight can break the gases apart and free pieces that react with ozone."},
+        {"q": "Why can the same gas be helpful high up and harmful near the ground?", "choices": ["Ozone protects lungs wherever it is found.", "Ozone near the ground has a different number of oxygen atoms.", "Its location changes how living things are exposed to it."], "answer": 2, "why": "Ozone overhead filters sunlight, while ozone near the ground can be breathed in."}
+      ],
+      "howWeKnow": [
+        "NASA's Aura satellite carried instruments that measured ozone in different parts of the atmosphere.",
+        "Scientists compare repeated measurements to see whether ozone amounts are changing."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "U.S. EPA: Basic Ozone Layer Science", "url": "https://www.epa.gov/ozone-layer-protection/basic-ozone-layer-science"},
+        {"title": "U.S. EPA: Ground-level Ozone Basics", "url": "https://www.epa.gov/ground-level-ozone-pollution/ground-level-ozone-basics"},
+        {"title": "NASA Aura: Spacecraft and Instruments", "url": "https://science.nasa.gov/mission/aura/spacecraft-and-instruments/"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Ozone is a gas made of molecules that contain three oxygen atoms each.",
+          "Most atmospheric ozone is found in the stratosphere, the layer above most weather.",
+          "The region called the ozone layer extends roughly 15 to 40 kilometers above Earth's surface.",
+          "Ozone is spread through this region instead of being packed into a thin sheet.",
+          "A satellite can collect observations of ozone without passing through that layer."
+        ],
+        "s2": [
+          "Ultraviolet radiation is invisible light with shorter wavelengths than visible light.",
+          "UVB is the band of ultraviolet light that ozone mostly absorbs but does not entirely block.",
+          "UVC is a band with shorter wavelengths than UVB.",
+          "Ozone and ordinary oxygen together block solar UVC from reaching Earth's surface.",
+          "The different fates of UVB and UVC show why one number cannot describe how much ultraviolet light gets through."
+        ],
+        "s3": [
+          "Chlorofluorocarbons are long-lived human-made gases that were once widely used in equipment such as refrigerators.",
+          "Ultraviolet light can break these gases apart in the stratosphere.",
+          "This process releases chlorine that can take part in reactions that destroy ozone.",
+          "An international agreement called the Montreal Protocol limited production of many gases that destroy ozone.",
+          "Upper-stratospheric ozone is recovering, but progress differs by region and altitude."
+        ],
+        "s4": [
+          "Column ozone is the total ozone in a stack of air above a location.",
+          "Scientists can make maps of column ozone from satellite observations.",
+          "On such a map, the Antarctic ozone hole is an area of unusually low column ozone.",
+          "A low reading does not mean the column contains no ozone.",
+          "Comparing maps from several years helps distinguish a long-term shift from one unusual season."
+        ],
+        "s5": [
+          "The same ozone molecule can have different effects in different places.",
+          "High above Earth, ozone reduces the UVB reaching organisms at the surface.",
+          "Near the ground, ozone can form when sunlight helps other pollutants react.",
+          "Breathing ozone can irritate people's airways.",
+          "A report on the ozone layer does not tell you how much ozone people are breathing nearby."
+        ]
+      },
+      "words": {
+        "ozone": "A gas whose molecules each have three oxygen atoms.",
+        "ultraviolet radiation": "Light beyond the violet end of visible light, invisible to humans.",
+        "UVB": "The ultraviolet band mostly absorbed by ozone, with some reaching the surface.",
+        "UVC": "The shortest-wavelength band of ultraviolet radiation from the Sun.",
+        "chlorofluorocarbons": "Long-lived manufactured gases containing chlorine, fluorine, and carbon.",
+        "column ozone": "The total amount of ozone through the atmosphere above a location."
+      },
+      "quiz": [
+        {"q": "If less ozone were overhead but everything else stayed the same, what would likely happen at ground level?", "choices": ["More UVB would get through.", "Less UVB would get through.", "UVB would stay unchanged because only visible light is affected."], "answer": 0, "why": "With less ozone overhead, less UVB is absorbed along the way."},
+        {"q": "Why would one large Antarctic ozone hole not by itself rule out long-term recovery?", "choices": ["Its size in one year determines the whole long-term trend.", "The size can swing from year to year even during recovery.", "Recovery should make every year's hole smaller than the previous year's."], "answer": 1, "why": "A single season can stand out without overturning a trend measured across many years."},
+        {"q": "Two locations have equal column ozone; what could still differ?", "choices": ["Their total amounts of ozone in the measured columns", "The number of oxygen atoms in each ozone molecule", "How the ozone is distributed by height"], "answer": 2, "why": "A column total adds the ozone together and does not show where within the column it sits."},
+        {"q": "Why might recovery remain slow for years after production of a long-lived ozone-damaging gas drops?", "choices": ["Gas already released can remain in the atmosphere.", "Production cuts remove previously released gas immediately.", "The atmosphere replaces all its ozone on a fixed yearly schedule."], "answer": 0, "why": "Reducing production does not immediately remove the gas that was already released."},
+        {"q": "A town has high ozone near the ground; what can you infer about its protection from UVB overhead?", "choices": ["Its stratospheric ozone must also be high.", "That surface reading alone does not tell you its UVB protection.", "Its stratospheric ozone must be low."], "answer": 1, "why": "Ozone measured where people breathe is not a measurement of ozone high overhead."}
+      ],
+      "howWeKnow": [
+        "NASA's Aura mission measured ozone at different heights, helping distinguish changes aloft from changes near the ground.",
+        "The international assessment compares observations over many years and reports uncertainty where evidence for recovery is limited."
+      ],
+      "openQuestion": "How much will changes in atmospheric circulation alter the pace of ozone recovery in the lower stratosphere outside Antarctica?",
+      "sources": [
+        {"title": "U.S. EPA: Basic Ozone Layer Science", "url": "https://www.epa.gov/ozone-layer-protection/basic-ozone-layer-science"},
+        {"title": "U.S. EPA: Ground-level Ozone Basics", "url": "https://www.epa.gov/ground-level-ozone-pollution/ground-level-ozone-basics"},
+        {"title": "NASA Aura: Spacecraft and Instruments", "url": "https://science.nasa.gov/mission/aura/spacecraft-and-instruments/"},
+        {"title": "WMO: Scientific Assessment of Ozone Depletion, 2022 Executive Summary", "url": "https://csl.noaa.gov/assessments/ozone/2022/executivesummary/"}
+      ]
+    }
+  },
+  "climate-over-time": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Weather tells you what the air and sky are doing over a short time.",
+          "Climate describes weather patterns that show up across many years.",
+          "To see a winter pattern, compare many winters at the same place.",
+          "A cold day gives you one piece of the picture, not the whole picture."
+        ],
+        "s2": [
+          "An average combines many measurements into a single number.",
+          "A climate normal can show the average temperature for a month across thirty years.",
+          "The average does not mean that every day or every year matches it.",
+          "A record of the warmest and coldest readings tells you something the average leaves out."
+        ],
+        "s3": [
+          "Precipitation is water that falls from clouds, such as rain or snow.",
+          "Even a month with little rain on average can have a soaking wet day.",
+          "To look for a shift, compare records for the same month across different stretches of years.",
+          "One wet day is not enough to show that a place's climate has changed."
+        ],
+        "s4": [
+          "Compare January and July in the airport records for Miami and Seattle.",
+          "At Miami's airport, July averages more precipitation than January.",
+          "At Seattle's airport, January averages more precipitation than July.",
+          "The two places have different seasonal patterns, even when you compare the same months."
+        ],
+        "s5": [
+          "Two places can have similar yearly totals but get their rain in different seasons.",
+          "A month-by-month graph keeps those differences visible.",
+          "The graphs can help you choose when to plan an outdoor trip.",
+          "Check the weather forecast when the trip is near because climate cannot promise a dry day."
+        ]
+      },
+      "words": {
+        "climate": "The patterns in a place's weather over many years.",
+        "average": "A number found by adding values and dividing by how many there are.",
+        "climate normal": "A reference number based on weather records from a set period.",
+        "precipitation": "Water that falls from clouds as rain, snow, or other forms."
+      },
+      "quiz": [
+        {"q": "Which evidence best describes what July is usually like at a place?", "choices": ["Last Tuesday's forecast", "July measurements from many years", "A single July storm report"], "answer": 1, "why": "Many years of July records show patterns that one day cannot establish."},
+        {"q": "Which airport averages more precipitation in July than in January?", "choices": ["Both airport stations", "Seattle's airport only", "Miami's airport only"], "answer": 2, "why": "The airport figures show the reverse pattern at Seattle."},
+        {"q": "Which graph would help compare when two places have their wetter months?", "choices": ["A chart of average precipitation for each month", "A chart with only one yearly total per place", "A chart of today's temperature at each place"], "answer": 0, "why": "Separate values for each month show how the seasonal patterns differ."},
+        {"q": "What does low average July rainfall mean for a picnic on one July afternoon?", "choices": ["The average tells you the chance of rain that afternoon.", "Rain is still possible, so check the forecast.", "The average tells you how long a shower will last."], "answer": 1, "why": "The long-term pattern is useful for planning, but a forecast is better for a specific day."}
+      ],
+      "howWeKnow": [
+        "NOAA used weather station records from 1991 through 2020 to calculate these climate normals.",
+        "We compared January and July at the same two airport stations using that shared period."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "NOAA National Centers for Environmental Information: U.S. Climate Normals", "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"},
+        {"title": "NOAA: 1991–2020 Monthly Normals for Miami and Seattle-Tacoma International Airports", "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00012839,USW00024233&dataTypes=MLY-TAVG-NORMAL,MLY-PRCP-NORMAL&format=csv&units=standard&includeStationName=true"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Weather describes conditions over a short stretch of time.",
+          "Climate describes recurring weather patterns and how much conditions vary across many years.",
+          "Variability means the changes that occur from one observation or period to another.",
+          "Examining one season across many years reveals more of that season's variability.",
+          "A single unusual winter can still occur within a steady long-term pattern."
+        ],
+        "s2": [
+          "A climate normal is a reference value calculated from weather records for a specified period.",
+          "NOAA's standard United States normals use thirty years of observations.",
+          "The airport comparison here uses the 1991 through 2020 period for both stations.",
+          "A monthly normal summarizes the same month across multiple years.",
+          "An average alone does not show how many observations were unusually high or low."
+        ],
+        "s3": [
+          "A trend is a sustained direction of change over time.",
+          "To look for a temperature trend, scientists can examine January readings across many years.",
+          "Comparing the same month prevents the seasonal cycle from being mistaken for a trend.",
+          "A station move can change what a thermometer records without changing the wider climate.",
+          "Scientists can check nearby records to see whether the apparent shift is shared."
+        ],
+        "s4": [
+          "Precipitation is water falling from clouds, including rain and snow.",
+          "The station tables report melted snow and other frozen precipitation as the equivalent depth of liquid water.",
+          "Miami International Airport averages about 1.8 inches in January and 7.4 inches in July.",
+          "Seattle-Tacoma International Airport averages about 5.8 inches in January and 0.6 inches in July.",
+          "The figures describe the airport stations rather than every spot in either city."
+        ],
+        "s5": [
+          "An annual total can hide the season when most precipitation falls.",
+          "Monthly normals show that July is wetter than January at Miami's airport but not at Seattle's.",
+          "Monthly normals are not predictions of conditions on particular days.",
+          "An average monthly precipitation total cannot show whether rain usually arrives in bursts or is spread across many days.",
+          "Daily records can help answer that question by showing how often measurable rain actually fell."
+        ]
+      },
+      "words": {
+        "climate": "A description of weather patterns and variation over many years.",
+        "variability": "How much conditions differ from one time or observation to another.",
+        "climate normal": "A reference statistic for weather conditions over a specified period.",
+        "trend": "A direction of change that persists over time.",
+        "precipitation": "Water that falls from clouds, including rain and snow."
+      },
+      "quiz": [
+        {"q": "A station shows a sudden temperature jump in the year it moves; what would best test a regional explanation?", "choices": ["Look only at the year it moved.", "Compare that station's January with its July.", "Check for a similar jump at nearby stations that did not move."], "answer": 2, "why": "An independent regional match helps separate broader change from an effect of the move."},
+        {"q": "Two places have the same yearly precipitation total; what would show whether their wetter seasons match?", "choices": ["Compare their monthly normals for the same reference period.", "Compare their yearly totals again.", "Compare their highest temperatures on one day."], "answer": 0, "why": "Matching annual totals can hide different distributions across the months."},
+        {"q": "What evidence could distinguish frequent light rain from rare heavy rain when two average July totals match?", "choices": ["Annual precipitation totals for both places", "Daily precipitation records for many Julys", "The average annual temperature at each station"], "answer": 1, "why": "Daily amounts show how often it rained and how much fell on wet days."},
+        {"q": "A single July at Seattle-Tacoma is wetter than that year's January; what can you conclude?", "choices": ["The thirty-year normals must be wrong.", "July has permanently become the wetter month.", "One year can reverse the usual pattern without showing a long-term shift."], "answer": 2, "why": "The normals compare many years, so an individual year can depart from them."},
+        {"q": "Why compare January with January over many years when looking for a temperature trend?", "choices": ["It reduces confusion between long-term change and the seasonal cycle.", "It makes every January identical.", "It guarantees there are no station errors."], "answer": 0, "why": "Comparing like months avoids mistaking regular changes from winter to summer for a trend."}
+      ],
+      "howWeKnow": [
+        "The NOAA normals tables use the same thirty-year period and measurement units for both airport stations.",
+        "The January and July rows show opposite seasonal contrasts in average precipitation at those two stations."
+      ],
+      "openQuestion": "How will the balance between brief downpours and longer wet spells around the two airports change by mid-century?",
+      "sources": [
+        {"title": "NOAA National Centers for Environmental Information: U.S. Climate Normals", "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"},
+        {"title": "NOAA: 1991–2020 Monthly Normals for Miami and Seattle-Tacoma International Airports", "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00012839,USW00024233&dataTypes=MLY-TAVG-NORMAL,MLY-PRCP-NORMAL&format=csv&units=standard&includeStationName=true"},
+        {"title": "National Weather Service: Liquid Equivalent Precipitation Measurements", "url": "https://www.weather.gov/gyx/cocorahs_precip_tutorial.html"}
+      ]
+    }
+  }
+}

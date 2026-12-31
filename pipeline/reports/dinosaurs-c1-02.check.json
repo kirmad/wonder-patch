@@ -1,0 +1,102 @@
+{
+  "microraptor": {
+    "checked": true,
+    "fixes": [
+      "Microraptor had wings on its legs as well as its arms. -> Microraptor carried long feathers on both arms and legs. Rewrote wording that closely matched the museum introduction; https://www.nhm.ac.uk/discover/dino-directory/microraptor.html",
+      "It likely used all four wings to glide. -> Its four wings probably helped it glide through the air. It may also have flown by flapping its wings. Included evidence for powered flight without presenting flight behavior as certain; https://en.wikipedia.org/wiki/Microraptor and https://www.nhm.ac.uk/discover/dino-directory/microraptor.html"
+    ],
+    "unsure": [
+      "The exact leg position during flight remains disputed. The text retains this uncertainty; https://en.wikipedia.org/wiki/Microraptor",
+      "The 80-centimeter length is approximate, not a size shared by every specimen. Wikipedia supports the broad 125-120-million-year range, while the museum gives about 120 million years; https://en.wikipedia.org/wiki/Microraptor and https://www.nhm.ac.uk/discover/dino-directory/microraptor.html"
+    ]
+  },
+  "brachiosaurus": {
+    "checked": true,
+    "fixes": [
+      "The first known bones came from Colorado in the United States. -> Scientists found its main fossil skeleton in Colorado, United States. Avoided an absolute discovery-priority claim because older finds were referred to Brachiosaurus later; https://en.wikipedia.org/wiki/Brachiosaurus",
+      "The first bones found are about 154 million years old. -> Its main fossil skeleton is about 154 million years old. Kept the rounded age tied to the name-bearing skeleton, dated about 154-153 million years old; https://en.wikipedia.org/wiki/Brachiosaurus",
+      "Where did the first known bones come from? -> Where did scientists find its main fossil skeleton? Kept Colorado as the correct answer and aligned the question with the revised text; https://en.wikipedia.org/wiki/Brachiosaurus"
+    ],
+    "unsure": [
+      "No complete skeleton is known. Its exact neck length and whole-body proportions require reconstruction; 22 meters is an estimate, and the two-bus comparison is approximate; https://en.wikipedia.org/wiki/Brachiosaurus and https://www.nhm.ac.uk/discover/dino-directory/brachiosaurus.html",
+      "High feeding and eating tree-fern leaves are interpretations rather than preserved meals. The text already marks both as tentative; https://en.wikipedia.org/wiki/Brachiosaurus and https://www.nhm.ac.uk/discover/dino-directory/brachiosaurus.html"
+    ]
+  },
+  "diplodocus": {
+    "checked": true,
+    "fixes": [
+      "One well-known skeleton stretches farther than two large school buses. -> It probably measured more than two school buses in length. Distinguished reconstructed animal length from a complete, directly measurable fossil skeleton; https://en.wikipedia.org/wiki/Diplodocus",
+      "Scientists can measure nearly complete skeletons of Diplodocus. -> Some fossil skeletons keep many of their bones. Avoided suggesting that near-complete fossils preserve every part needed for an exact length; https://en.wikipedia.org/wiki/Diplodocus",
+      "One well-known skeleton measures about 26 meters long. -> Scientists estimate one fossil animal reached about 26 meters. Wikipedia identifies 26 meters as the estimated length of CM 84; https://en.wikipedia.org/wiki/Diplodocus"
+    ],
+    "unsure": [
+      "Usual neck posture and the secure assignment of skulls remain uncertain. The article and skull quiz preserve those limits; https://en.wikipedia.org/wiki/Diplodocus",
+      "The approximate 152-149-million-year range describes most specimens, not a precisely established lifespan for the whole genus. Wikipedia gives most specimens as about 151.88-149.1 million years old; https://en.wikipedia.org/wiki/Diplodocus",
+      "A tail making up about half the length is a rounded reconstruction; Wikipedia gives approximately 55 percent. Reaching plants without moving the feet is a proposed feeding advantage, not directly observed behavior; https://en.wikipedia.org/wiki/Diplodocus and https://www.nhm.ac.uk/discover/dino-directory/diplodocus.html"
+    ]
+  },
+  "apatosaurus": {
+    "checked": true,
+    "fixes": [
+      "Its neck bones were heavier than those of Diplodocus. -> Its neck bones were thicker than those of Diplodocus. Described the observed robust construction rather than implying measured bone weights; https://en.wikipedia.org/wiki/Apatosaurus",
+      "Its tail might have helped keep hunters away. -> Its long tail became very thin near the end. Replaced an uncertain defensive interpretation with supported anatomy, while retaining the sentence explaining that tail use is unknown; https://en.wikipedia.org/wiki/Apatosaurus",
+      "strip: pull off a layer or covering -> pull something away from a surface. Matched the glossary more directly to removing leaves; https://api.dictionaryapi.dev/api/v2/entries/en/strip",
+      "hollow: empty inside -> having an empty space inside. Clarified that cavities do not make an entire bone empty; https://api.dictionaryapi.dev/api/v2/entries/en/hollow and https://en.wikipedia.org/wiki/Apatosaurus"
+    ],
+    "unsure": [
+      "Tail function remains uncertain; defensive, signaling, and touch-related uses have been proposed. The revised text does not select one as established; https://en.wikipedia.org/wiki/Apatosaurus",
+      "The 21-23-meter length and five-car comparison describe typical adult estimates, not every individual. Fossil evidence supports air spaces and one claw on each front foot; https://en.wikipedia.org/wiki/Apatosaurus"
+    ]
+  },
+  "brontosaurus": {
+    "checked": true,
+    "fixes": [
+      "They still disagree on whether these dinosaurs need separate names. -> Many scientists now use separate names for them. Scientists still debate whether these dinosaurs need separate names. Removed an unclear pronoun and acknowledged the supported modern use of Brontosaurus alongside continuing disagreement; https://www.nhm.ac.uk/discover/brontosaurus-reinstating-a-prehistoric-icon.html and https://news.yale.edu/2015/04/13/return-brontosaurus-qa-peabodys-jacques-gauthier",
+      "It lived roughly 156 to 147 million years ago. -> It lived about 150 million years ago. Removed endpoints describing the entire Morrison Formation rather than securely documenting this dinosaur's full time range; https://en.wikipedia.org/wiki/Brontosaurus and https://news.yale.edu/2015/04/13/return-brontosaurus-qa-peabodys-jacques-gauthier",
+      "Brachiosaurus museum source -> Brontosaurus and its name museum source. Replaced an off-topic citation with directly relevant evidence for anatomy, naming, and disagreement; https://www.nhm.ac.uk/discover/brontosaurus-reinstating-a-prehistoric-icon.html"
+    ],
+    "unsure": [
+      "The boundary between Brontosaurus and Apatosaurus remains debated, although many researchers accept separate genera; https://www.nhm.ac.uk/discover/brontosaurus-reinstating-a-prehistoric-icon.html",
+      "Feeding close to the ground is a hypothesis, so the text retains may. The 23-meter adult length and two-bus comparison are approximate; https://en.wikipedia.org/wiki/Brontosaurus"
+    ]
+  },
+  "argentinosaurus": {
+    "checked": true,
+    "fixes": [
+      "New tests place its fossil rocks in the Early Cretaceous. -> New rock tests suggest an Early Cretaceous age. Presented a recent geological revision cautiously rather than treating the dinosaur itself as directly dated; https://bicyt.conicet.gov.ar/fichas/produccion/13239992",
+      "A layer in those rocks is about 106 million years old. -> One rock layer is around 107 million years old. Rounded the research abstract's 106.8-million-year Huincul ash-bed date correctly; https://bicyt.conicet.gov.ar/fichas/produccion/13239992",
+      "estimate: find an amount that is close -> work out a rough size or amount. Defined the act of estimating without promising closeness to an unknown true value; https://api.dictionaryapi.dev/api/v2/entries/en/estimate",
+      "Bones from relatives help fill in the missing parts. -> Related dinosaurs give clues about its missing body parts. Clarified that comparison informs reconstruction rather than supplying actual missing fossils; https://en.wikipedia.org/wiki/Argentinosaurus",
+      "SciLove abstract link -> CONICET research abstract link. Replaced an aggregator with the Argentine research institution's author-supplied abstract for the 2026 Gondwana Research paper, DOI 10.1016/j.gr.2026.06.020; https://bicyt.conicet.gov.ar/fichas/produccion/13239992"
+    ],
+    "unsure": [
+      "The 2026 research abstract dates a Huincul ash bed to 106.8 +/- 2.2 million years and supports an Early Cretaceous revision. The museum directory still lists Late Cretaceous and 90 million years. The revised text follows the newer research cautiously; neither the abstract nor the wording establishes an exact age for the individual dinosaur fossil; https://bicyt.conicet.gov.ar/fichas/produccion/13239992 and https://www.nhm.ac.uk/discover/dino-directory/argentinosaurus.html",
+      "Very incomplete remains leave body length, neck shape, and exact food uncertain. The 30-35-meter length and three-bus comparison remain estimates based on relatives, not measurements of a complete skeleton; https://en.wikipedia.org/wiki/Argentinosaurus"
+    ]
+  },
+  "ankylosaurus": {
+    "checked": true,
+    "fixes": [
+      "A heavy club sat at the end of its tail. -> Its tail ended in a heavy lump of bone. Rephrased the anatomy in original, concrete language; https://en.wikipedia.org/wiki/Ankylosaurus",
+      "The tail club might have helped scare off hunters. -> The tail club may have helped protect it from hunters. Avoided implying that a specific intimidation behavior is known; https://en.wikipedia.org/wiki/Ankylosaurus and https://www.nhm.ac.uk/discover/dino-directory/ankylosaurus.html",
+      "It lived about 70 to 66 million years ago. -> It lived about 68 to 66 million years ago. Used the museum's narrower range rather than the broader Wikipedia introduction; https://www.nhm.ac.uk/discover/dino-directory/ankylosaurus.html"
+    ],
+    "unsure": [
+      "The exact arrangement of body armor remains unknown because plates separated from the skeletons. The text and armor quiz retain this limitation; https://www.nhm.ac.uk/discover/dino-directory/ankylosaurus.html",
+      "The tail club may have served defense or interactions with other Ankylosaurus. No particular behavior is directly established; https://en.wikipedia.org/wiki/Ankylosaurus",
+      "Published age summaries differ: Wikipedia gives about 70-66 million years, while the museum gives 68-66 million years. Body lengths of 6-8 meters are estimates from incomplete specimens; https://en.wikipedia.org/wiki/Ankylosaurus and https://www.nhm.ac.uk/discover/dino-directory/ankylosaurus.html"
+    ]
+  },
+  "spinosaurus": {
+    "checked": true,
+    "fixes": [
+      "Its pointed teeth could grip slippery fish. -> Its pointed teeth helped it hold fish. Used simpler, original wording for the fish-holding tooth function; https://news.uchicago.edu/story/hell-heron-dinosaur-discovered-central-sahara",
+      "Pointed teeth could hold on to slippery fish. -> Its teeth helped keep fish inside its mouth. Reworded the quiz explanation consistently while retaining fish as the correct answer; https://news.uchicago.edu/story/hell-heron-dinosaur-discovered-central-sahara"
+    ],
+    "unsure": [
+      "How much it swam and whether it pursued fish underwater remain disputed. The article correctly contrasts wading and underwater-hunting interpretations; https://en.wikipedia.org/wiki/Spinosaurus and https://news.uchicago.edu/story/hell-heron-dinosaur-discovered-central-sahara",
+      "Sail shape and function are reconstructed rather than directly preserved. The text says likely for the sail and explicitly leaves its use unknown; https://en.wikipedia.org/wiki/Spinosaurus",
+      "The 14-meter length is an estimate, not a complete skeleton measurement. The 100-94-million-year range is supported by the current article. Niger is supported by the 2026 Spinosaurus mirabilis discovery, alongside established Egyptian and Moroccan finds; https://en.wikipedia.org/wiki/Spinosaurus and https://news.uchicago.edu/story/hell-heron-dinosaur-discovered-central-sahara"
+    ]
+  }
+}

@@ -1,0 +1,735 @@
+{
+  "map-scale": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Imagine a map of your school grounds.",
+          "Find two places the map shows, such as the gate and the gym.",
+          "Look near the edge of the map for a scale bar.",
+          "The number beside the bar tells you how far its length reaches outside."
+        ],
+        "s2": [
+          "A map's scale links lengths on paper to lengths on the ground.",
+          "Suppose one centimeter on the school map stands for ten meters outside.",
+          "Then a line twice that long stands for twenty meters.",
+          "That same rule works anywhere on a map drawn to one steady scale."
+        ],
+        "s3": [
+          "Put a strip of paper across the gap between the gate and gym.",
+          "Mark where the strip crosses each place.",
+          "Move the strip to the scale bar without changing your marks.",
+          "If the gap spans three ten-meter bars, the places are about thirty meters apart."
+        ],
+        "s4": [
+          "The straight distance measures the gap without any turns.",
+          "Your walking route is the path you actually follow.",
+          "A fence might make that route longer than the straight distance.",
+          "Measuring along the path gives a better idea of how far you will walk."
+        ],
+        "s5": [
+          "Imagine making a larger copy of the entire school map.",
+          "The spaces between places grow on the page.",
+          "The scale bar grows by the same amount if the whole copy grows evenly.",
+          "The bar still works because the ground distance it names has not changed."
+        ]
+      },
+      "words": {
+        "scale": "the link between a map length and the real length it shows",
+        "scale bar": "a marked line showing what its length means on the ground",
+        "straight distance": "the length of a direct line between two places",
+        "route": "a path used to get from one place to another"
+      },
+      "quiz": [
+        {"q": "One centimeter stands for ten meters. What do four centimeters stand for?", "choices": ["Four meters", "Forty meters", "Fourteen meters"], "answer": 1, "why": "Each of the four centimeters stands for another ten meters."},
+        {"q": "Which line should you measure to find how far you will walk around a fence?", "choices": ["The line along the walking path", "The line straight to your goal", "The line showing the fence"], "answer": 0, "why": "The path includes the turns you will make."},
+        {"q": "What happens to the scale bar on a map copied at twice its original size?", "choices": ["It names twice the ground distance.", "It stays the same length on paper.", "It still names the same ground distance."], "answer": 2, "why": "The bar and the rest of the drawing grow together, but the ground does not."},
+        {"q": "Which two lengths can you safely compare to judge which real gap is longer?", "choices": ["Lines with the same color on different maps", "Lines on the same school map drawn to one steady scale", "Lines the same printed length on maps with different scales"], "answer": 1, "why": "On a map with one scale, the longer line stands for the longer real gap."}
+      ],
+      "howWeKnow": [
+        "The Geological Survey fact sheet explains why local maps shrink ground distances by one proportion.",
+        "Wikipedia shows labeled scale bars that link lengths on a page to distances outside."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "U.S. Geological Survey: Map Scales", "url": "https://pubs.usgs.gov/fs/2002/0015/"},
+        {"title": "Wikipedia: Linear scale (scale bars)", "url": "https://en.wikipedia.org/wiki/Bar_scale"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Map scale compares a length on a map with the ground distance it represents.",
+          "A representative fraction is a way of writing that comparison using the same unit on both sides.",
+          "At 1:5,000, one centimeter on the map represents 5,000 centimeters on the ground.",
+          "Since 100 centimeters make a meter, that ground distance is 50 meters.",
+          "On that local map, a gap of three centimeters represents about 150 meters."
+        ],
+        "s2": [
+          "A large-scale map draws the same ground feature larger than a small-scale map does.",
+          "The fraction 1:5,000 is larger than 1:50,000 because each whole is divided into fewer parts.",
+          "A 100-meter field measures two centimeters at 1:5,000.",
+          "At 1:50,000, the field measures just two millimeters.",
+          "A close-up map leaves more room to show details such as gates or footpaths."
+        ],
+        "s3": [
+          "A scale bar is a marked ruler printed as part of the map.",
+          "When you double the entire map evenly, the bar also doubles in length.",
+          "The distance named on the bar still matches the same part of the ground.",
+          "On the larger copy, one centimeter now covers only half as much ground as before.",
+          "That is why the original printed fraction no longer describes the copy."
+        ],
+        "s4": [
+          "On a park map, a direct line gives a starting estimate of the separation between places.",
+          "A winding trail may cover more ground than that line.",
+          "You can approximate the trail by tracing it with several short, straight segments.",
+          "Adding the lengths of those segments gives a better estimate than measuring one line across every bend.",
+          "More segments can help capture bends that the first trace missed."
+        ],
+        "s5": [
+          "A projection is a way of putting Earth's curved surface onto a flat map.",
+          "Scale can change from place to place on a flat world map.",
+          "A single printed fraction may therefore give a poor distance estimate for some parts of the world map.",
+          "Scale tends to vary less within the small area shown on a local map.",
+          "Before comparing two lines, check whether both lie in an area where the map's scale stays nearly constant."
+        ]
+      },
+      "words": {
+        "representative fraction": "a map-to-ground ratio written with matching units",
+        "large-scale map": "a map on which a given ground feature is drawn relatively large",
+        "scale bar": "a marked line used to convert map lengths into ground distances",
+        "projection": "a method for drawing Earth's curved surface on a flat map"
+      },
+      "quiz": [
+        {"q": "Which map better shows two gates only ten meters apart, if both maps include the gates?", "choices": ["The 1:50,000 map", "Both maps separate the gates by the same amount.", "The 1:5,000 map"], "answer": 2, "why": "The larger fraction gives the same ground gap more space on the page."},
+        {"q": "A 1:5,000 map is copied at twice its original length and width. What is the new fraction?", "choices": ["1:2,500", "1:5,000", "1:10,000"], "answer": 0, "why": "A centimeter on the copy represents half the ground distance it represented before."},
+        {"q": "What usually happens when you replace a long line across a trail bend with shorter segments that follow it?", "choices": ["The measured route gets shorter.", "The estimate includes more of the bend.", "The direct gap between the endpoints increases."], "answer": 1, "why": "The added segments trace the curve more closely without moving either endpoint."},
+        {"q": "Two lines on a flat world map are equally long but lie far apart. What should you check before comparing ground lengths?", "choices": ["Whether both lines touch named places", "Whether they use the same ink width", "Whether the map scale is comparable at both locations"], "answer": 2, "why": "Equal lengths on paper need not represent equal ground distances when scale varies across the map."},
+        {"q": "On a local map at 1:5,000, one route is two centimeters longer than another. How much farther is it on the ground?", "choices": ["About 100 meters", "About 50 meters", "About 1,000 meters"], "answer": 0, "why": "Each extra centimeter represents about 50 meters."}
+      ],
+      "howWeKnow": [
+        "The Geological Survey fact sheet explains why choosing a scale affects the space available to place features.",
+        "Wikipedia's projection article explains why scale can vary with both location and direction.",
+        "We checked the classroom-style examples by converting centimeters to meters after multiplying by the scale denominator."
+      ],
+      "openQuestion": "How much trail detail do maps need to give reliable walking-distance estimates without becoming too crowded to read?",
+      "sources": [
+        {"title": "U.S. Geological Survey: Map Scales", "url": "https://pubs.usgs.gov/fs/2002/0015/"},
+        {"title": "Wikipedia: Linear scale (scale bars)", "url": "https://en.wikipedia.org/wiki/Bar_scale"},
+        {"title": "Wikipedia: Map projection", "url": "https://en.wikipedia.org/wiki/Map_projection"}
+      ]
+    }
+  },
+  "map-keys-and-symbols": {
+    "2": {
+      "sections": {
+        "s1": [
+          "On a park map, find a small sign you do not recognize.",
+          "That sign is a symbol, which stands for something on the ground.",
+          "Look for the legend, a guide that explains the map's signs.",
+          "Match the shape and color of your sign to an example in the legend."
+        ],
+        "s2": [
+          "A tiny triangle might mark the location of a campsite.",
+          "A dashed line might follow a walking trail across the park.",
+          "A shaded patch can show the land covered by a meadow.",
+          "These signs help you tell a single spot from a path or a whole area."
+        ],
+        "s3": [
+          "Suppose a path changes from a solid line to a dashed line.",
+          "Check the legend before deciding what the change means.",
+          "The marks might separate paved paths from paths with dirt surfaces.",
+          "On a different map, the marks might separate walking trails from bike trails instead."
+        ],
+        "s4": [
+          "To show visitors where to refill bottles, a mapmaker might choose a droplet sign.",
+          "A short label can help readers tell a refill station from a lake.",
+          "A bold outline can also help a small sign stand out against dark trees.",
+          "Clear signs save visitors from stopping to puzzle over every mark."
+        ],
+        "s5": [
+          "Sketch a playground and invent signs for the slide and benches.",
+          "Draw a pattern across the whole play area instead of marking it with one dot.",
+          "Add a key that explains every sign you invented.",
+          "Ask a friend to use the key to point out a place to sit."
+        ]
+      },
+      "words": {
+        "symbol": "a mark that stands for a feature or an idea",
+        "legend": "the part of a map that explains what the marks mean",
+        "label": "words that identify something on a map",
+        "pattern": "a design made of marks that repeat"
+      },
+      "quiz": [
+        {"q": "What would best show exactly where a trail goes?", "choices": ["A line following the trail", "A dot at the trailhead", "A patch covering the park"], "answer": 0, "why": "A line can follow the bends from one end of the trail to the other."},
+        {"q": "Two maps use a triangle. How can you tell whether it means the same thing on both?", "choices": ["Compare paper sizes.", "Count the triangles.", "Check both legends."], "answer": 2, "why": "Different mapmakers may choose the same mark for different features."},
+        {"q": "Which symbol would best show where a meadow begins and ends?", "choices": ["A flower sign in the middle", "A shaded patch filling the meadow", "A line through the middle"], "answer": 1, "why": "The edges of the patch can follow the edges of the meadow."},
+        {"q": "What change would help readers tell two kinds of paths apart without relying on color?", "choices": ["Use dots for one and dashes for the other.", "Make both lines the same shade.", "Print both paths on a bigger sheet."], "answer": 0, "why": "The repeated marks provide a second way to tell the paths apart."}
+      ],
+      "howWeKnow": [
+        "Wikipedia compares symbols that mark a location, follow a line, or fill a region.",
+        "Its examples show how color and pattern can tell one kind of feature from another."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Map symbol", "url": "https://en.wikipedia.org/wiki/Map_symbol"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A legend is the part of a map that connects marks to their meanings.",
+          "Some marks resemble a feature, like a tent drawing for a campsite.",
+          "An invented mark without a familiar meaning depends more heavily on the legend.",
+          "A sample in the legend should look like the corresponding mark in the map itself.",
+          "Matching samples let readers check their guesses instead of relying on memory."
+        ],
+        "s2": [
+          "A point symbol is a mark that locates a feature without showing its full outline.",
+          "On a regional map, a dot can locate a town whose streets are too small to draw.",
+          "A line symbol is a mark that traces a route or another long, narrow feature.",
+          "An area symbol is a fill or pattern that shows how far a feature extends across the map.",
+          "A regional map and a street map can use different types of marks for the same town."
+        ],
+        "s3": [
+          "A visual variable is a feature of a mark that a mapmaker can change, such as size or shape.",
+          "French mapmaker Jacques Bertin described seven main visual variables in a book published in 1967.",
+          "Different shapes can separate categories such as campsites and picnic sites.",
+          "Different sizes can show more or less of something, such as the relative populations of towns.",
+          "A legend tells readers whether a difference in a mark carries information."
+        ],
+        "s4": [
+          "Visual hierarchy is the order in which a map's design draws your eye to its features.",
+          "A trail map might use bold lines for its main paths.",
+          "Quiet background colors can keep nearby roads from competing for attention.",
+          "Some readers may have trouble telling two colors apart.",
+          "Different line patterns let those readers distinguish the paths without depending on color alone."
+        ],
+        "s5": [
+          "Draw two versions of a park map using the same paths and picnic sites.",
+          "In one version, distinguish the paths using color alone.",
+          "In the other, add different line patterns to the same colors.",
+          "Ask several readers to use the matching legend and trace a named path.",
+          "Check whether mistaken turns happen less often with the added patterns.",
+          "A small test can reveal confusing marks without proving that one design works for every reader."
+        ]
+      },
+      "words": {
+        "legend": "the guide that explains the marks chosen for a map",
+        "point symbol": "a mark locating a feature without drawing its true size or shape",
+        "line symbol": "a mark that traces a path, edge, or other long feature",
+        "area symbol": "a color or pattern spread over the region it represents",
+        "visual variable": "a changeable aspect of a mark, such as its shape or size",
+        "visual hierarchy": "the order in which the design makes features stand out"
+      },
+      "quiz": [
+        {"q": "Why might a town be a dot on a regional map but an outlined patch on a local map?", "choices": ["A local map changes the actual town limits.", "A regional map has less space to show the town's shape.", "A dot shows population more precisely than an outline."], "answer": 1, "why": "Regional maps cover more ground, so the town may be too small to outline clearly."},
+        {"q": "What would best distinguish two equally important types of facility without suggesting one is larger?", "choices": ["Two sizes of the same circle", "Two widths of the same line", "Two different shapes of similar size"], "answer": 2, "why": "Shape can distinguish categories without the larger mark suggesting a larger amount."},
+        {"q": "What change would draw attention to trails without deleting useful background roads?", "choices": ["Make the trail lines bolder and the road lines lighter.", "Draw each road and trail equally bold.", "Make the road lines bolder than the trails."], "answer": 0, "why": "Stronger contrast makes the trails stand out while the roads remain visible."},
+        {"q": "Which trial best tests whether line patterns help readers who cannot distinguish the two trail colors?", "choices": ["Compare two maps with different trails and legends.", "Keep the trails and colors fixed and add patterns to just one version.", "Add patterns and enlarge the text in only one version."], "answer": 1, "why": "Changing only the patterns helps isolate their effect."},
+        {"q": "A symbol looks familiar but the legend gives it a different meaning. Which evidence should guide you?", "choices": ["The meaning of the same mark on an older map", "The feature the mark most resembles", "The entry in this map's legend"], "answer": 2, "why": "The matching legend is evidence of what the mapmaker intended on this particular map."}
+      ],
+      "howWeKnow": [
+        "Wikipedia's map symbol article describes how feature dimensions can differ from the marks that represent them.",
+        "Its account of Bertin's work connects choices such as shape and size with the kinds of information they can show."
+      ],
+      "openQuestion": "Which combinations of line pattern and color work best for readers with different kinds of color vision on crowded trail maps?",
+      "sources": [
+        {"title": "Wikipedia: Map symbol", "url": "https://en.wikipedia.org/wiki/Map_symbol"}
+      ]
+    }
+  },
+  "comparing-island-sizes": {
+    "2": {
+      "sections": {
+        "s1": [
+          "On a globe, look for Greenland near the Arctic.",
+          "Borneo sits near the equator, the imaginary line around Earth's middle.",
+          "Madagascar lies off the east coast of Africa.",
+          "For this size comparison, count continents such as Australia in a separate group."
+        ],
+        "s2": [
+          "An island's area tells you how much space the island covers.",
+          "An outline traces the edge of that space.",
+          "A long, skinny outline can hold less land than a shorter, wider outline.",
+          "Among our three islands, Greenland has the most area and Madagascar has the least."
+        ],
+        "s3": [
+          "A close-up can make a small island fill the page.",
+          "A world map can make a bigger island fit into a hand.",
+          "A flat world map can also stretch some places more than others.",
+          "For example, one common kind of world map makes Greenland look too big compared with Borneo."
+        ],
+        "s4": [
+          "Mapmakers can choose an equal-area map to keep the island sizes fair.",
+          "It keeps the right size relationships even when an island's shape looks very different.",
+          "Compare the islands on one equal-area map instead of mixing drawings from different maps.",
+          "If you use separate equal-area maps, make sure the drawings use matching scales."
+        ],
+        "s5": [
+          "Lay a grid of equal squares over islands on the same equal-area map.",
+          "Count the squares filled by each island.",
+          "Join partly filled squares in your head to estimate the land near the shore.",
+          "The island filling more squares has more area, even if it looks shorter."
+        ]
+      },
+      "words": {
+        "equator": "the imaginary line halfway between Earth's poles",
+        "area": "the amount of surface a shape or place covers",
+        "outline": "a line marking the edge of a shape",
+        "equal-area map": "a map that keeps places the right sizes compared with one another",
+        "grid": "a set of crossing lines that makes boxes for comparing or finding places"
+      },
+      "quiz": [
+        {"q": "Which comparison gives a fairer picture of how much space two islands cover?", "choices": ["Their widest points on different maps", "Their outlines on the same equal-area map", "The heights of close-up pictures cropped to fit the same frame"], "answer": 1, "why": "The equal-area map keeps the two islands' areas in the right proportion."},
+        {"q": "A longer island fills fewer grid squares than a shorter island on the same equal-area map. Which covers more land?", "choices": ["The shorter island", "The longer island", "They must cover the same area."], "answer": 0, "why": "The count of filled squares measures area more directly than length alone."},
+        {"q": "Why might Madagascar look bigger on a close-up than Greenland looks on a world map?", "choices": ["Madagascar lies closer to Africa.", "Both maps must have stretched Greenland.", "The close-up gives real distances more room on the page."], "answer": 2, "why": "Changing scale changes the drawing, not the island."},
+        {"q": "Why count partly filled squares near the shore?", "choices": ["To make each island look rounder", "To include land that does not fill a whole square", "To change the map's scale along the coast"], "answer": 1, "why": "Several pieces of squares can add up to a noticeable amount of land."}
+      ],
+      "howWeKnow": [
+        "Wikipedia's island table compares the three islands using the same area unit.",
+        "Its map projection article explains why some flat maps stretch high-latitude areas more than others."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: List of islands by area", "url": "https://en.wikipedia.org/wiki/List_of_islands_by_area"},
+        {"title": "Wikipedia: Map projection", "url": "https://en.wikipedia.org/wiki/Map_projection"},
+        {"title": "Wikipedia: Greenland", "url": "https://en.wikipedia.org/wiki/Greenland"},
+        {"title": "Wikipedia: Borneo", "url": "https://en.wikipedia.org/wiki/Borneo"},
+        {"title": "Wikipedia: Madagascar", "url": "https://en.wikipedia.org/wiki/Madagascar"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "The comparison treats mainland Australia as a continental landmass rather than ranking it with the islands.",
+          "Greenland ranks first among the islands in the published table.",
+          "Land area is the amount of Earth's surface covered by land.",
+          "The area of a main island need not include nearby islands that belong to the same country.",
+          "Check what is included before comparing a country's area with an island's area."
+        ],
+        "s2": [
+          "A square kilometer is the area of a square one kilometer on each side.",
+          "The island table gives Borneo an area of about 723,000 square kilometers.",
+          "The same table gives Madagascar's main island about 593,000 square kilometers.",
+          "By those estimates, Borneo covers about 130,000 more square kilometers than Madagascar's main island.",
+          "The rounded difference is useful for comparison without suggesting that the estimates are exact.",
+          "Other references report different areas, so these rounded figures should not be treated as exact."
+        ],
+        "s3": [
+          "A map projection is a method for drawing parts of Earth's curved surface on a flat sheet.",
+          "Latitude measures how far north or south a place is from the equator in degrees.",
+          "The Mercator projection makes areas look increasingly large at higher latitudes.",
+          "That makes Greenland appear too large in relation to Borneo, which lies much closer to the equator.",
+          "That extra apparent area comes from the map design, not from extra land."
+        ],
+        "s4": [
+          "An equal-area projection keeps any two regions in the right proportion by area.",
+          "It can stretch an outline in one direction while squeezing it in another.",
+          "On the same equal-area map, two islands with equal land areas fill equal space.",
+          "The space the islands fill on separate printouts can still differ if the printouts use different scales.",
+          "Compare them on one equal-area map or make sure the separate maps use the same scale."
+        ],
+        "s5": [
+          "A grid estimate uses equal squares to measure the space within an outline.",
+          "On one equal-area map, count whole land squares first.",
+          "Estimate the fraction of each coastal square filled with land.",
+          "A finer grid can reduce the guesswork at the edges if the map actually shows the shoreline in enough detail.",
+          "A fine grid cannot recover small bays that the original map leaves out."
+        ]
+      },
+      "words": {
+        "land area": "the amount of Earth covered by a particular piece of land",
+        "square kilometer": "the area of a square measuring one kilometer along each side",
+        "map projection": "a method for putting Earth's curved surface on a flat map",
+        "latitude": "a place's angle north or south of the equator",
+        "equal-area projection": "a way of flattening Earth that keeps area comparisons proportional",
+        "grid estimate": "an approximate area found by counting whole and partial squares"
+      },
+      "quiz": [
+        {"q": "What should happen to Greenland's apparent area relative to Borneo's when you switch from Mercator to an equal-area projection?", "choices": ["It should become even larger relative to Borneo.", "It should stay in the same proportion.", "It should become smaller relative to Borneo."], "answer": 2, "why": "The equal-area projection removes the extra area Mercator gives high-latitude places."},
+        {"q": "Two sources give different areas for Madagascar. What is the most useful check to make first?", "choices": ["Check whether both count only the main island.", "Check which source prints a larger map.", "Check whether the outlines face the same direction."], "answer": 0, "why": "A figure for the whole country may include islands that a main-island figure leaves out."},
+        {"q": "When would a finer counting grid do least to improve an area estimate?", "choices": ["When many shoreline squares are just partly filled", "When the map itself leaves out important bends in the coast", "When both outlines are traced on the same equal-area map"], "answer": 1, "why": "Smaller squares cannot restore details missing from the shoreline drawing."},
+        {"q": "One island cutout is twice as wide and twice as tall after printing. How does its paper area change?", "choices": ["It stays the same.", "It doubles.", "It becomes four times as large."], "answer": 2, "why": "Doubling in each of two directions multiplies the area by two twice."},
+        {"q": "What does the same table suggest if you add a hypothetical 100,000 square kilometers to Madagascar's main island?", "choices": ["It would still be smaller than Borneo.", "It would match Borneo.", "It would exceed Borneo."], "answer": 0, "why": "The reported gap is about 130,000 square kilometers, larger than the hypothetical addition."}
+      ],
+      "howWeKnow": [
+        "The island table lists continental landmasses separately and gives both Borneo and Madagascar's main island in square kilometers.",
+        "The map projection article explains why Mercator exaggerates high-latitude areas and how equal-area projections preserve area ratios.",
+        "Borneo's separate article gives different estimates, so we keep this calculation tied to the named table."
+      ],
+      "openQuestion": "How much will the measured land areas of low-lying islands change by 2100 as sea level and shorelines shift?",
+      "sources": [
+        {"title": "Wikipedia: List of islands by area", "url": "https://en.wikipedia.org/wiki/List_of_islands_by_area"},
+        {"title": "Wikipedia: Map projection", "url": "https://en.wikipedia.org/wiki/Map_projection"},
+        {"title": "Wikipedia: Borneo", "url": "https://en.wikipedia.org/wiki/Borneo"},
+        {"title": "NOAA: Sea Level Rise", "url": "https://oceanservice.noaa.gov/hazards/sealevelrise/"}
+      ]
+    }
+  },
+  "firefighters": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A fire station is a base where firefighters keep trucks and equipment ready.",
+          "A crew is a group of firefighters who work together.",
+          "Emergency calls can send crews to buildings, roads, or other places.",
+          "The kind of call helps the crew know what equipment to bring."
+        ],
+        "s2": [
+          "Firefighters put out fires, but some calls do not involve flames.",
+          "A rescue means helping someone get out of danger.",
+          "Some crews help people who cannot get out of their cars after a crash.",
+          "Training helps each firefighter know how to help while the others do their jobs."
+        ],
+        "s3": [
+          "Firefighters help people prevent fires and prepare for emergencies.",
+          "A smoke alarm warns people when it detects smoke.",
+          "Some alarms flash or vibrate for people who may not hear a warning sound.",
+          "More than one kind of signal helps more people notice that they need to leave."
+        ],
+        "s4": [
+          "Make an escape plan with a trusted grown-up.",
+          "A plan gives everyone a way out and a place to meet outside.",
+          "Knowing another way out helps if the first way is blocked.",
+          "At the meeting spot, families can see who is with them."
+        ],
+        "s5": [
+          "A drill lets people practice what to do before there is an emergency.",
+          "Firefighters use drills to practice working together.",
+          "At home, practice getting to your meeting spot with your grown-up.",
+          "In a real fire, stay outside and let firefighters handle the rescue."
+        ]
+      },
+      "words": {
+        "crew": "people assigned to work together",
+        "rescue": "help that brings someone out of danger",
+        "smoke alarm": "a device that gives a warning when it detects smoke",
+        "escape plan": "a plan for leaving safely and meeting outside",
+        "drill": "practice for what to do in an emergency"
+      },
+      "quiz": [
+        {"q": "Which call might firefighters answer even when there is no fire?", "choices": ["A driver is trapped after a crash.", "A driver needs a routine engine repair.", "A driver wants to renew a driving license."], "answer": 0, "why": "Rescuing someone trapped after a crash can be part of a firefighter's job."},
+        {"q": "Which extra warning might help someone who cannot hear a standard smoke alarm?", "choices": ["A larger label on the alarm", "A second alarm with the same quiet sound", "A bright flash from the alarm"], "answer": 2, "why": "A flashing alarm can be seen even if its sound is not heard."},
+        {"q": "Why agree on a meeting spot before practicing?", "choices": ["Everyone can leave through the same door.", "People know where to look for each other outside.", "The alarm will point to the meeting spot."], "answer": 1, "why": "People may leave by different exits, but the meeting spot brings them together."},
+        {"q": "Why learn another way out during a drill?", "choices": ["The first way might be blocked.", "The first way will always be slower.", "Each person must use a different way."], "answer": 0, "why": "A backup way gives people another option if they cannot use the first."}
+      ],
+      "howWeKnow": [
+        "O*NET describes firefighter tasks such as crash rescue, safety education, and drills.",
+        "Federal fire safety guides explain alarm options and show how families can practice leaving safely."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "O*NET OnLine: Firefighters", "url": "https://www.onetonline.org/link/summary/33-2011.00"},
+        {"title": "U.S. Fire Administration: Home Fire Escape Plans", "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/home-fire-escape-plans/"},
+        {"title": "U.S. Fire Administration: Smoke Alarms", "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A fire station gives a crew a place to keep vehicles and equipment ready for calls.",
+          "Emergency response is the work of bringing help quickly when people or places are in danger.",
+          "The same department may respond to a building fire and a road crash.",
+          "A crew coming to a crash may need to help someone who cannot get out of a vehicle.",
+          "The task a crew prepares for depends on what is known about the emergency."
+        ],
+        "s2": [
+          "Protective equipment is the clothing and gear firefighters use to shield themselves from dangers at work.",
+          "Clothing that resists fire helps protect firefighters from heat.",
+          "A breathing apparatus is equipment that gives firefighters air to breathe instead of the smoky air around them.",
+          "Equipment checks help crews find problems before they need the gear.",
+          "Drills give firefighters practice coordinating tasks while wearing their gear."
+        ],
+        "s3": [
+          "Fire prevention means reducing the chance that a fire starts.",
+          "Some firefighters inspect buildings to look for conditions that could make a fire more likely.",
+          "Educating the public also helps people prepare for a fire that cannot be prevented.",
+          "Interconnected alarms are linked alarms that all sound when one detects smoke.",
+          "That link can warn someone in a bedroom about smoke detected on another level."
+        ],
+        "s4": [
+          "Federal fire safety guidance warns that people may have less than two minutes to escape after a home alarm sounds.",
+          "The time available is not the same in every fire.",
+          "An escape plan identifies ways out before people need to act.",
+          "A second way out gives a household an option if its first route is blocked.",
+          "Meeting in one planned spot outside makes it easier to tell responders who is not there."
+        ],
+        "s5": [
+          "A practice drill lets a household check whether its plan works for everyone.",
+          "A person who cannot hear the alarm may need a flashing or vibrating warning.",
+          "A planned exit needs to work for the people who will use it.",
+          "A drill may reveal that a family member needs help getting to the meeting spot.",
+          "Adults can revise the plan before the next drill to address what they learned."
+        ]
+      },
+      "words": {
+        "emergency response": "organized help sent when a situation puts people or places in danger",
+        "protective equipment": "gear worn or carried to reduce harm",
+        "breathing apparatus": "equipment that supplies air for a person to breathe",
+        "fire prevention": "work that lowers the chance of a fire starting",
+        "interconnected alarms": "linked alarms that warn together when one detects smoke"
+      },
+      "quiz": [
+        {"q": "What is the main benefit of linking an upstairs alarm to one downstairs?", "choices": ["It makes smoke reach the upstairs detector sooner.", "One detector can trigger a warning on both levels.", "The upstairs unit measures how fast smoke is moving."], "answer": 1, "why": "The downstairs unit can send a signal that starts the upstairs warning."},
+        {"q": "A household drill shows that one person cannot use the planned route. What does that evidence suggest?", "choices": ["They should start the next drill later.", "They should keep the route and move only the meeting spot.", "They should revise the route or arrange help that fits the person's needs."], "answer": 2, "why": "The plan needs to work for everyone, not just for those who could follow the first route."},
+        {"q": "Which activity mainly reduces the chance of a fire starting rather than helping people respond to one?", "choices": ["Finding and correcting a fire hazard during an inspection", "Checking that a linked alarm sounds on both levels", "Practicing how to reach the outdoor meeting spot"], "answer": 0, "why": "Correcting a hazard can keep a fire from starting, while alarms and drills help people respond."},
+        {"q": "Why do equipment checks complement drills rather than replace them?", "choices": ["Checks identify building hazards, while drills repair gear.", "Checks find gear problems, while drills build teamwork.", "Checks build teamwork, while drills replace worn equipment."], "answer": 1, "why": "Working gear and knowing how to work together solve different problems."},
+        {"q": "How should a family use the warning that there may be less than two minutes to leave?", "choices": ["Treat two minutes as the same deadline in every home.", "Time a drill and assume a real escape will take exactly as long.", "Plan and practice ahead because there may be very little time."], "answer": 2, "why": "The warning describes a possible short escape window, not a guaranteed countdown."}
+      ],
+      "howWeKnow": [
+        "The O*NET occupational profile distinguishes rescue and prevention tasks and describes drills and protective gear.",
+        "Federal home escape guidance gives a possible escape window, not a fixed time for every fire.",
+        "Its alarm guidance explains linked warnings and describes signals for people with hearing loss."
+      ],
+      "openQuestion": "Which kinds of home escape practice help families with different mobility and sensory needs remember their plans months later?",
+      "sources": [
+        {"title": "O*NET OnLine: Firefighters", "url": "https://www.onetonline.org/link/summary/33-2011.00"},
+        {"title": "U.S. Fire Administration: Home Fire Escape Plans", "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/home-fire-escape-plans/"},
+        {"title": "U.S. Fire Administration: Smoke Alarms", "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/"}
+      ]
+    }
+  },
+  "librarians": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A librarian at a school library can help students find things for class.",
+          "People in a neighborhood can use a public library.",
+          "A collection is the set of things a library gathers for people to use.",
+          "The collection can include books, films, and recordings."
+        ],
+        "s2": [
+          "A catalog is a list you can search to find what the library has.",
+          "The catalog can help you check whether the library has a certain book.",
+          "If you know the writer's name, you can try searching for that.",
+          "If you only know the topic, a librarian can suggest words to search."
+        ],
+        "s3": [
+          "When you borrow a book, you take it for a while and then return it.",
+          "Library workers keep track of which copies have gone home with readers.",
+          "A catalog can show whether a copy is ready to borrow.",
+          "Returning one copy lets another reader use it next."
+        ],
+        "s4": [
+          "A library program is a planned activity for visitors.",
+          "At story time, a librarian might share a book with a whole group.",
+          "Some librarians teach people how to look for information on a computer.",
+          "Different activities help visitors read, learn, or practice a skill together."
+        ],
+        "s5": [
+          "Think of a question that one book title might not answer.",
+          "Try asking a librarian where you could look.",
+          "You might compare a book about your topic with an article.",
+          "A librarian can help you narrow your search if the results are too broad."
+        ]
+      },
+      "words": {
+        "collection": "things a library gathers and keeps for people to use",
+        "catalog": "a searchable guide to items a library makes available",
+        "borrow": "take something for a short time and return it",
+        "library program": "an event or activity organized by a library"
+      },
+      "quiz": [
+        {"q": "How would you start looking for books about tide pools if you know no titles?", "choices": ["Search for the topic in the catalog.", "Search the catalog for the library's name.", "Check only the books waiting to be returned."], "answer": 0, "why": "A topic search helps find books without knowing their titles in advance."},
+        {"q": "Why keep a record when each copy goes home with a reader?", "choices": ["To list books that are still on order", "To tell whether a copy is currently checked out", "To group all books by their topics"], "answer": 1, "why": "The checkout record shows which copy a reader has borrowed."},
+        {"q": "Which program best helps neighbors practice searching for information online?", "choices": ["A story time about friendship", "A book club focused on one novel", "A lesson on using a searchable database"], "answer": 2, "why": "The database lesson gives people practice using a tool to find information."},
+        {"q": "Why might a librarian show you an article as well as a book?", "choices": ["The article might cover a part of your question the book leaves out.", "The article always replaces the need to read a book.", "The two sources must contain exactly the same information."], "answer": 0, "why": "Different sources can answer different parts of a question."}
+      ],
+      "howWeKnow": [
+        "O*NET lists different kinds of materials librarians organize, including books, recordings, and films.",
+        "Its task list describes helping visitors search and planning activities such as storytelling."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "O*NET OnLine: Librarians and Media Collections Specialists", "url": "https://www.onetonline.org/link/summary/25-4022.00"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "School librarians may select resources that support lessons students are studying.",
+          "Public librarians help people with a wider range of community interests.",
+          "A collection is the group of materials a library makes available.",
+          "Choosing new items means checking what the collection already covers.",
+          "The 2026 O*NET profile describes librarians reviewing materials before deciding what to add."
+        ],
+        "s2": [
+          "Cataloging is the work of making searchable records for library items.",
+          "Metadata are details about an item, such as its title or creator.",
+          "A subject heading is a standard topic label added to records about the same idea.",
+          "Shared labels can bring books about the same topic together even when their titles use different words.",
+          "A record can also help readers tell a printed book from an audio version."
+        ],
+        "s3": [
+          "Circulation is the movement of items out on loan and back into the library.",
+          "Checkout records show which copies are not available on the shelf.",
+          "Suppose eight people want a book but the library owns only two copies.",
+          "Even when both copies go out immediately, six people still have to wait.",
+          "A long waiting list can help librarians decide whether another copy would be useful."
+        ],
+        "s4": [
+          "Reference service is help finding information or choosing sources for a question.",
+          "A librarian may ask what the visitor already knows before suggesting a search.",
+          "A broad search may return too many results to read.",
+          "Adding a detail like a place name can make the search more specific.",
+          "For a question about a recent event, checking when a source appeared helps judge whether it covers the event."
+        ],
+        "s5": [
+          "Librarians can work with community groups to plan activities that meet local needs.",
+          "A library might test two schedules for a computer search class.",
+          "Attendance counts reveal how many people actually came at each time.",
+          "A short survey can ask why some people could not attend either session.",
+          "Attendance and answers together can guide scheduling better than either source alone."
+        ]
+      },
+      "words": {
+        "collection": "materials the library gathers and makes available",
+        "cataloging": "creating records people can search to find library materials",
+        "metadata": "details that describe an item, such as its title or format",
+        "subject heading": "a standard label grouping records about the same topic",
+        "circulation": "the lending and return of library items",
+        "reference service": "help finding and using information sources"
+      },
+      "quiz": [
+        {"q": "Why can a subject heading find two books even if their titles use different words for the same topic?", "choices": ["The shared heading connects both records to the topic.", "The catalog edits the titles to use identical words.", "The catalog groups every book by the same author."], "answer": 0, "why": "The standard topic label makes both records searchable together."},
+        {"q": "Eight people request a title and the library has two copies. What happens if it adds two immediately available copies?", "choices": ["Six readers still wait after checkout.", "Four readers still wait after checkout.", "All eight readers can borrow a copy at once."], "answer": 1, "why": "Four available copies can serve four of the eight readers at once."},
+        {"q": "Which library source is most likely to cover a local event that happened last week?", "choices": ["A history book printed ten years ago", "A directory listing local addresses", "A local news article published after the event"], "answer": 2, "why": "The article is both local and recent enough to report on the event itself."},
+        {"q": "Why ask people who missed both classes about scheduling instead of just counting those who came?", "choices": ["The answers can reveal barriers that attendance counts miss.", "The answers show that everyone prefers the less popular session.", "The answers replace the need to find out who came."], "answer": 0, "why": "Attendance shows who turned up but not what kept other people away."},
+        {"q": "A catalog has many titles about oceans, but a reader wants a local tide guide. Which change best narrows the search?", "choices": ["Search only for the word ocean.", "Combine tides with the name of the local coast.", "Search for the oldest book available."], "answer": 1, "why": "Adding a place and a specific topic helps find results relevant to both."}
+      ],
+      "howWeKnow": [
+        "O*NET describes cataloging by topic and tracking circulation as separate parts of library work.",
+        "Its occupational profile also describes working with communities to decide what programs and services to offer.",
+        "The Library of Congress explains how standard subject headings connect records about the same topic."
+      ],
+      "openQuestion": "Which combinations of class times and outreach reach adults who want library computer lessons but have not been able to attend?",
+      "sources": [
+        {"title": "O*NET OnLine: Librarians and Media Collections Specialists", "url": "https://www.onetonline.org/link/summary/25-4022.00"},
+        {"title": "Library of Congress: Understanding MARC Bibliographic, Parts I-VI", "url": "https://www.loc.gov/marc/umb/um01to06.html"}
+      ]
+    }
+  },
+  "nurses": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Nurses care for people in places such as hospitals, clinics, and schools.",
+          "A patient is someone getting health care.",
+          "At school, a nurse may check how a student feels before talking with a caregiver.",
+          "At a hospital, several nurses may help the same patient at different times."
+        ],
+        "s2": [
+          "A symptom is something a person feels that may tell how they are doing.",
+          "A nurse might ask when a headache began.",
+          "The answer gives the nurse a starting point for checking whether anything changes.",
+          "The nurse can also measure things like temperature."
+        ],
+        "s3": [
+          "A health record keeps notes about a patient's health and care.",
+          "Nurses can write down measurements and when they took them.",
+          "Comparing two notes helps a nurse see whether a measurement changed over time.",
+          "A written note can help the next nurse see what happened earlier."
+        ],
+        "s4": [
+          "A care plan helps a team decide what to do and what to check again.",
+          "Nurses share changes with other people on the care team.",
+          "That helps the team decide whether the plan needs to change.",
+          "Nurses can also explain the next steps to patients and families."
+        ],
+        "s5": [
+          "If you feel unwell, let a trusted grown-up know.",
+          "At a visit, you can tell a nurse how you feel in your own words.",
+          "You can ask what will happen next if you are unsure.",
+          "Asking questions helps the nurse know what still needs explaining."
+        ]
+      },
+      "words": {
+        "patient": "someone receiving health care",
+        "symptom": "a change a person notices in how they feel",
+        "health record": "notes that keep track of a person's health and care",
+        "care plan": "the steps a team plans for helping a patient"
+      },
+      "quiz": [
+        {"q": "What helps a nurse tell whether a measurement changed during the day?", "choices": ["One measurement without its time", "Two measurements with the times they were taken", "One measurement written down twice"], "answer": 1, "why": "Two measurements taken at different times let the nurse compare earlier and later."},
+        {"q": "Which detail helps a nurse find out when a headache began?", "choices": ["Whether it started before or after lunch", "Whether the pain felt mild or strong", "Whether bright light made it worse"], "answer": 0, "why": "Using lunch as a time marker helps the nurse understand when it started."},
+        {"q": "Why might a nurse write down what happened before leaving for the day?", "choices": ["To give each nurse the same working hours", "To keep the patient from having to ask any questions", "To help the next nurse know what happened earlier"], "answer": 2, "why": "The next nurse can use the notes to get up to date."},
+        {"q": "What can you do if you do not understand what will happen next at a visit?", "choices": ["Assume every visit follows the same steps.", "Ask the nurse to explain the next step.", "Wait and copy what another patient does."], "answer": 1, "why": "Asking lets the nurse explain the next step for your own visit."}
+      ],
+      "howWeKnow": [
+        "O*NET describes registered nurses recording observations, watching for changes, and planning care with others.",
+        "A patient safety guide explains why workers share updates when someone else takes over care."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "O*NET OnLine: Registered Nurses", "url": "https://www.onetonline.org/link/summary/29-1141.00"},
+        {"title": "AHRQ Patient Safety Network: Handoffs", "url": "https://psnet.ahrq.gov/primer/handoffs"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A registered nurse is a nurse who holds official permission to practice in that role.",
+          "Registered nurses can work in schools as well as hospitals.",
+          "The setting changes the kinds of care a nurse provides most often.",
+          "A school nurse might give first aid for a playground injury.",
+          "A hospital nurse may check the same patient several times during a work shift."
+        ],
+        "s2": [
+          "Assessment means gathering information to understand what a patient needs.",
+          "A patient can describe changes the nurse cannot see, such as feeling dizzy.",
+          "Vital signs are measurements of basic body functions, such as temperature and pulse.",
+          "Notes with times let nurses compare measurements from different parts of the day.",
+          "A series of measurements is more useful than a single reading for showing whether a change has continued."
+        ],
+        "s3": [
+          "A care plan is a shared set of steps for meeting a patient's needs.",
+          "Nurses record their observations so that other team members can refer to them.",
+          "A handoff is an update given when another team member takes over responsibility for care.",
+          "A handoff can name a task that the next worker still needs to do.",
+          "The person taking over can ask questions before the first worker leaves."
+        ],
+        "s4": [
+          "Patients and families may notice changes that a team has not yet seen.",
+          "Nurses can use that information when discussing the plan with other workers.",
+          "A family might ask when someone will check on the patient again.",
+          "Plain language makes it easier for families to understand what the team plans to do.",
+          "When family members can join a handoff, they may have another chance to ask questions."
+        ],
+        "s5": [
+          "A 2014 study in nine hospitals tested a program for improving handoffs between doctors in training.",
+          "The program included a common format for updates.",
+          "The recorded rate fell from 24.5 to 18.8 medical errors per 100 patient admissions.",
+          "Researchers observed a 23 percent lower rate of medical errors after the program began.",
+          "That comparison did not isolate which part of the program mattered most.",
+          "It also did not measure an exact effect for nurses working in other settings."
+        ]
+      },
+      "words": {
+        "registered nurse": "a nurse who has official permission to practice as a registered nurse",
+        "assessment": "collecting and reviewing information to understand a patient's needs",
+        "vital signs": "measures of basic body functions, such as pulse and temperature",
+        "care plan": "steps a care team uses to meet a patient's needs",
+        "handoff": "an update as responsibility for care passes to someone else"
+      },
+      "quiz": [
+        {"q": "Which evidence would best show whether a patient's temperature had been rising through a shift?", "choices": ["A temperature reading without its time", "Only the last temperature taken", "Several temperature readings with their times"], "answer": 2, "why": "Readings in time order show a direction of change that one reading cannot show."},
+        {"q": "Why mention an unfinished task during a handoff?", "choices": ["The next worker can tell what still needs to happen.", "The unfinished task will no longer be part of the plan.", "The next worker will know exactly why every earlier task was done."], "answer": 0, "why": "Naming pending work makes it less likely that both people assume the other finished it."},
+        {"q": "What could a nurse learn by asking the patient about dizziness as well as measuring vital signs?", "choices": ["The exact cause from the description alone", "A change the patient felt that the measurements may not show", "Whether the patient's earlier measurements were recorded accurately"], "answer": 1, "why": "A patient's experience adds information that a pulse or temperature reading may not capture."},
+        {"q": "Why not predict the same 23 percent reduction for a school nurse using a handoff checklist?", "choices": ["An exact percentage becomes reliable only when more than nine hospitals are studied.", "School nurses would need the same number of patients as the hospitals.", "The study tested a wider program with doctors in training in hospitals."], "answer": 2, "why": "The result does not tell us what one program component would do in a different setting."},
+        {"q": "Which comparison would best test whether a new handoff format helps nurses pass along pending tasks?", "choices": ["Track how often pending tasks are omitted with the old and new formats in similar shifts.", "Compare the time spent completing the two forms.", "Compare missed tasks in two departments with different workloads."], "answer": 0, "why": "Counting missed tasks under similar conditions measures the kind of improvement the format is meant to support."}
+      ],
+      "howWeKnow": [
+        "O*NET lists recordkeeping and monitoring for changes among registered nurses' tasks.",
+        "The AHRQ patient safety review describes transfers of responsibility and handoffs that involve families.",
+        "The 2014 study compared rates before and after a program that included training as well as a standard format."
+      ],
+      "openQuestion": "Which parts of a handoff help patients and families catch missing information during a busy shift change?",
+      "sources": [
+        {"title": "O*NET OnLine: Registered Nurses", "url": "https://www.onetonline.org/link/summary/29-1141.00"},
+        {"title": "AHRQ Patient Safety Network: Handoffs", "url": "https://psnet.ahrq.gov/primer/handoffs"},
+        {"title": "Starmer et al.: Changes in medical errors after implementation of a handoff program (Europe PMC)", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A25372088&resultType=core&format=json"},
+        {"title": "MedlinePlus Medical Encyclopedia: Vital signs", "url": "https://medlineplus.gov/ency/article/002341.htm"}
+      ]
+    }
+  }
+}

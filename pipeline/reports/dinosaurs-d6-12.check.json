@@ -1,0 +1,84 @@
+{
+  "diclonius": {
+    "checked": true,
+    "fixes": [
+      "One tooth gave Diclonius its name -> one tooth is the key fossil, with other teeth historically assigned to the name; updated the summary and first quiz explanation. Wikipedia distinguishes the single type tooth AMNH 3972 from the other referred teeth: https://en.wikipedia.org/wiki/Diclonius",
+      "Plant-grinding statement without a museum source -> added the Natural History Museum's account of grinding teeth and plant food in the related duck-bill Edmontosaurus: https://www.nhm.ac.uk/discover/dino-directory/edmontosaurus.html"
+    ],
+    "unsure": [
+      "The tooth cannot establish a distinct dinosaur kind. Compared the complete Wikipedia API extract with indexed excerpts of Coombs's study, which describe the missing root and damaged enamel. The JSTOR page itself did not load, so those anatomical details were checked against its indexed scholarly text: https://www.jstor.org/stable/1305403",
+      "Exact food plants and whole-body appearance remain unknown. No precise numerical age was added; the fetched Wikipedia text supports Late Cretaceous Montana."
+    ]
+  },
+  "glishades": {
+    "checked": true,
+    "fixes": [
+      "Two pieces of a beak -> two upper jaw pieces, making clear that these are bony fossil fragments rather than a preserved beak covering. The Wikipedia API extract and indexed text of Campione and colleagues describe paired partial premaxillae: https://en.wikipedia.org/wiki/Glishades ; https://doi.org/10.1007/s12549-012-0097-1"
+    ],
+    "unsure": [
+      "The original non-hadrosaurid interpretation conflicts with the later juvenile saurolophine interpretation. Retained the qualified young-duck-bill wording and the explanation that the holes do not establish a separate kind. The full publisher article was unavailable; its indexed abstract and the fetched Wikipedia account support this uncertainty.",
+      "About 74 million years is a rounded age, not an exact date; the proposed source beds span about 74.5 to 74 million years. The fragments cannot identify its food plants."
+    ]
+  },
+  "loncosaurus": {
+    "checked": true,
+    "fixes": [
+      "No known jaw shows how it bit its food -> the thighbone does not show how it bit its food, limiting the claim to the actual surviving evidence. The fetched Wikipedia API text describes a proximal femur and a tooth removed from the type: https://en.wikipedia.org/wiki/Loncosaurus"
+    ],
+    "unsure": [
+      "Its exact relationships remain unsettled. The fetched history records alternative identifications and later placement among ornithopods or iguanodonts; the entry appropriately keeps the Iguanodon relationship and plant diet conditional.",
+      "The small piece cannot demonstrate a distinct kind. Retained broad Late Cretaceous dating rather than the unverified numerical lead. Santa Cruz, southern Argentina, and the hip-end thighbone agree with the fetched source; the thighbone glossary agrees with https://en.wikipedia.org/wiki/Femur ."
+    ]
+  },
+  "microhadrosaurus": {
+    "checked": true,
+    "fixes": [
+      "Plant-grinding statement supported only by Wikipedia -> added the Natural History Museum's account of a related duck-bill's grinding teeth and plant food: https://www.nhm.ac.uk/discover/dino-directory/edmontosaurus.html"
+    ],
+    "unsure": [
+      "The fetched Wikipedia API text confirms a juvenile lower jaw, 18 columns of stacked teeth, Guangdong in China, unknown adult size, and a doubtful name: https://en.wikipedia.org/wiki/Microhadrosaurus . These support all three quiz answers. Exact food plants and a distinct identity cannot be established.",
+      "The source allows Campanian or Maastrichtian dating, so retained Late Cretaceous rather than adopting the job's narrower numerical age lead."
+    ]
+  },
+  "pteropelyx": {
+    "checked": true,
+    "fixes": [
+      "Skull means bones giving the head its shape -> head bones that help protect the brain, a clearer anatomical meaning checked against the Wikipedia API text: https://en.wikipedia.org/wiki/Skull",
+      "Unreadable JSTOR first-description link -> readable archival text of the same article. Independently checked Cow Island, Montana, the missing skull and teeth, and the preserved hip and leg material against Cope's description: https://archive.org/stream/jstor-2451543/2451543_djvu.txt"
+    ],
+    "unsure": [
+      "The fetched Wikipedia API account supports Late Cretaceous Judith River fossils and a possible Corythosaurus identity, not a proven match: https://en.wikipedia.org/wiki/Pteropelyx . Retained that distinction in the chapter and quiz.",
+      "The bones do not establish its head shape, exact food plants, or a separate kind. The skeleton glossary was compared with https://en.wikipedia.org/wiki/Skeleton ."
+    ]
+  },
+  "magnosaurus": {
+    "checked": true,
+    "fixes": [
+      "Jaw pieces still holding broken teeth -> preserved parts of the lower jaw; also removed broken teeth from the fact box. The accessible scholarly abstract verifies the dentary and its diagnostic openings but not the broken-tooth detail: https://ora.ox.ac.uk/objects/pubs:385484",
+      "Unfetched numerical timescale citation -> the fetched Bajocian API text, which gives about 170.9 to 168.2 million years ago and supports the rounded 170-million-year wording: https://en.wikipedia.org/wiki/Bajocian"
+    ],
+    "unsure": [
+      "The diagnostic long, slanting jaw openings were independently confirmed in Benson's Oxford repository abstract. The fetched Magnosaurus API text confirms Dorset, partial hip and leg remains, bipedal carnivory, and the historical Megalosaurus assignment: https://en.wikipedia.org/wiki/Magnosaurus",
+      "The Magnosaurus article repeats an older 175-million-year estimate. Used its Lower Bajocian identification with the fetched modern Bajocian dates instead. Exact prey and most body details remain unknown."
+    ]
+  },
+  "antrodemus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Compared every section, fact, and quiz answer with the freshly fetched Wikipedia API text: https://en.wikipedia.org/wiki/Antrodemus . It confirms half a tail vertebra, Middle Park in Colorado, a probable Morrison Formation origin, Gilmore's Allosaurus identification, and later rejection of Antrodemus as adequately diagnostic.",
+      "The exact rock layer remains unknown; Late Jurassic and meat eating therefore remain qualified. No precise numerical date, tail length, or definite species identity is claimed. Vertebra and layer glossary meanings were checked against https://en.wikipedia.org/wiki/Vertebra and https://en.wikipedia.org/wiki/Stratum ."
+    ]
+  },
+  "jubbulpuria": {
+    "checked": true,
+    "fixes": [
+      "Two pieces from near a tail tip -> parts of two tail bones throughout the summary, introduction, fact box, quiz explanation, and drawing activity. The fetched Wikipedia text calls them distal, but indexed primary text documents preserved processes and only a relative position within the tail; the tail-tip claim is not secure: https://en.wikipedia.org/wiki/Jubbulpuria ; https://doi.org/10.1080/02724634.2023.2288088",
+      "Likely a small hunter, with unknown hunted animals -> likely relatives were small meat eaters, with this animal's diet unknown. This separates comparative inference from direct evidence of hunting: https://en.wikipedia.org/wiki/Jubbulpuria ; https://doi.org/10.1080/02724634.2023.2288088"
+    ],
+    "unsure": [
+      "The fetched Wikipedia API text and indexed primary review agree on the two key tail vertebrae, Jabalpur, the Late Cretaceous Lameta Formation, and the proposed Laevisuchus connection. Publisher pages were inaccessible; the primary comparison used indexed excerpts hosted under the BioOne version of the review.",
+      "The review says these bones very likely belong to Laevisuchus and does not establish that both came from one individual. Retained the cautious study-link wording and made no exact size, tail-position, or numerical age claim. Other material was historically referred to the name, so the two bones are described as the main clues rather than the only fossils."
+    ]
+  }
+}

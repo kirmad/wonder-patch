@@ -1,0 +1,116 @@
+{
+  "digest": "ad99ce3f64eeea26dc46816cda8667af5a8ead5b2421243124677095eebb3985",
+  "entries": {
+    "oceans": {
+      "checked": true,
+      "sources": [
+        {"title":"How Many Oceans Are There? (NOAA)","url":"https://oceanservice.noaa.gov/facts/howmanyoceans.html"},
+        {"title":"What Is the Largest Ocean Basin on Earth? (NOAA)","url":"https://oceanservice.noaa.gov/facts/biggestocean.html"},
+        {"title":"What Is a Current? (NOAA)","url":"https://oceanservice.noaa.gov/facts/current.html"},
+        {"title":"Thermohaline Circulation (NOAA)","url":"https://oceanservice.noaa.gov/education/tutorial_currents/05conveyor1.html"},
+        {"title":"What Is Sonar? (NOAA)","url":"https://oceanservice.noaa.gov/facts/sonar.html"},
+        {"title":"How Much of the Ocean Has Been Explored? (NOAA)","url":"https://oceanservice.noaa.gov/facts/exploration.html"},
+        {"title":"How Far Does Light Travel in the Ocean? (NOAA Ocean Exploration)","url":"https://oceanexplorer.noaa.gov/ocean-fact/light/"}
+      ],
+      "fixes": [
+        "Changed the general sonar definition from echoes to sound: NOAA distinguishes echo-producing active sonar from listening-only passive sonar.",
+        "Made Level 2's evidence sentence describe timed echoes and replaced implausible warm-current distractors with heat-transfer misconceptions.",
+        "Replaced the general ocean citation with independently read NOAA references covering connected basins, Pacific size, density-driven flow, mapping and sonar."
+      ],
+      "uncertain": [
+        "NOAA's 28.7 percent high-resolution mapping figure applies to April 2026; it is not the percentage visually explored or a permanent total."
+      ],
+      "level1Differences": []
+    },
+    "water-underground": {
+      "checked": true,
+      "sources": [
+        {"title":"Groundwater (Wikipedia)","url":"https://en.wikipedia.org/wiki/Groundwater"},
+        {"title":"Groundwater: What Is Groundwater? (USGS)","url":"https://www.usgs.gov/water-science-school/science/groundwater-what-groundwater"},
+        {"title":"Groundwater Age (USGS)","url":"https://www.usgs.gov/mission-areas/water-resources/science/groundwater-age"},
+        {"title":"Groundwater Wells (USGS)","url":"https://www.usgs.gov/water-science-school/science/groundwater-wells"}
+      ],
+      "fixes": [
+        "Presented 30 centimeters per day as a possible flow rate rather than a universal threshold for fast groundwater; USGS gives highly variable rates.",
+        "Specified an unpumped shallow well for water-table observations and added USGS Groundwater Wells, which explains pumping-induced water-level changes."
+      ],
+      "uncertain": [
+        "USGS explains that a well sample can mix several groundwater ages; tracer-based estimates should not imply one exact entry date."
+      ],
+      "level1Differences": []
+    },
+    "waterfalls": {
+      "checked": true,
+      "sources": [
+        {"title":"Waterfall (Wikipedia)","url":"https://en.wikipedia.org/wiki/Waterfall"},
+        {"title":"Waterfalls (National Park Service)","url":"https://www.nps.gov/yose/planyourvisit/waterfalls.htm"},
+        {"title":"Water Safety at Yosemite (National Park Service)","url":"https://www.nps.gov/yose/planyourvisit/watersafety.htm"}
+      ],
+      "fixes": [
+        "Removed the unverified National Geographic Education citation from both levels; independently read Wikipedia formation evidence and NPS observations support the retained content.",
+        "Checked the three rounded Yosemite drops against NPS's 1,430, 675 and 320 feet, and checked April-June runoff and trail-safety guidance."
+      ],
+      "uncertain": [
+        "Undercutting is described as one possible retreat mechanism, not the origin of every waterfall; NPS attributes Yosemite's major cliffs to glacial reshaping."
+      ],
+      "level1Differences": []
+    },
+    "tides": {
+      "checked": true,
+      "sources": [
+        {"title":"Gravity, Inertia, and the Two Bulges (NOAA)","url":"https://oceanservice.noaa.gov/education/tutorial_tides/tides03_gravity.html"},
+        {"title":"Tidal Variations (NOAA)","url":"https://oceanservice.noaa.gov/education/tutorial_tides/tides06_variations.html"},
+        {"title":"Tidal Cycles (NOAA)","url":"https://oceanservice.noaa.gov/education/tutorial_tides/tides07_cycles.html"},
+        {"title":"What Is a Tide Gauge? (NOAA)","url":"https://oceanservice.noaa.gov/facts/tide-gauge.html"},
+        {"title":"What Is High Tide Flooding? (NOAA)","url":"https://oceanservice.noaa.gov/facts/high-tide-flooding.html"}
+      ],
+      "fixes": [
+        "Replaced the unverified Wikipedia citation with independently read NOAA evidence for the Moon's unequal pull and the simplified two-bulge model.",
+        "Checked spring/neap phase relationships, regional daily patterns, six-minute gauge sampling and flooding explanations against NOAA."
+      ],
+      "uncertain": [
+        "Future street-level flooding frequency remains location-dependent; NOAA identifies relative sea-level rise, winds and other local influences."
+      ],
+      "level1Differences": []
+    },
+    "watersheds": {
+      "checked": true,
+      "sources": [
+        {"title":"Drainage Basin (Wikipedia)","url":"https://en.wikipedia.org/wiki/Drainage_basin"},
+        {"title":"Watersheds and Drainage Basins (USGS)","url":"https://www.usgs.gov/water-science-school/science/watersheds-and-drainage-basins"},
+        {"title":"Runoff: Surface and Overland Water Runoff (USGS)","url":"https://www.usgs.gov/water-science-school/science/runoff-surface-and-overland-water-runoff"},
+        {"title":"Streamgaging Basics (USGS)","url":"https://www.usgs.gov/mission-areas/water-resources/science/streamgaging-basics"}
+      ],
+      "fixes": [
+        "Replaced Level 2's backward-flow distractor with plausible errors about which land belongs to a river-mouth watershed.",
+        "Replaced the groundwater-boundary aside with the independently verified mechanism of infiltrating rain reaching streams underground.",
+        "Added USGS runoff evidence for paving, vegetation, storage and storm responses; verified typical 15-minute sampling and site-specific height-discharge relationships."
+      ],
+      "uncertain": [
+        "USGS lists rainfall, soil moisture, vegetation and basin storage as runoff controls; no universal vegetation-restoration reduction is asserted."
+      ],
+      "level1Differences": []
+    },
+    "the-sun": {
+      "checked": true,
+      "sources": [
+        {"title":"Sun (Wikipedia)","url":"https://en.wikipedia.org/wiki/Sun"},
+        {"title":"Sun Facts (NASA)","url":"https://science.nasa.gov/sun/facts/"},
+        {"title":"Sunspots (NASA)","url":"https://science.nasa.gov/sun/sunspots/"},
+        {"title":"Parker Solar Probe (NASA)","url":"https://science.nasa.gov/mission/parker-solar-probe/"},
+        {"title":"Photosynthesis (Wikipedia)","url":"https://en.wikipedia.org/wiki/Photosynthesis"},
+        {"title":"Eclipse Safety (NASA)","url":"https://science.nasa.gov/eclipses/safety/"}
+      ],
+      "fixes": [
+        "Specified a distant-star reference for rotation, rounded the article's 25.6 and 33.5 days to 26 and 34, and distinguished the longer Earth-viewed period.",
+        "Split atomic-center terminology, fusion and outward energy transfer into separate sentences; aligned the formation age with Wikipedia's approximately 4.6 billion years.",
+        "Added independently read photosynthesis and NASA safety sources while retaining photograph-only solar observation guidance."
+      ],
+      "uncertain": [
+        "Rotation periods depend on latitude and observing frame, so the rounded values are not a rigid-body period.",
+        "NASA's Parker mission description identifies coronal heating as an open research problem; the relative heating contributions remain a research question."
+      ],
+      "level1Differences": []
+    }
+  }
+}

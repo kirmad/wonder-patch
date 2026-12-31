@@ -1,0 +1,110 @@
+{
+  "digest": "78b433651f7fab841128f95b38a59ee66d1530fa7b7188bd8b5755669de7c15e",
+  "entries": {
+    "amargasaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Amargasaurus",
+          "url": "https://en.wikipedia.org/wiki/Amargasaurus"
+        },
+        {
+          "title": "Amargasaurus spine microstructure study, abstract (Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1111/joa.13659&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Added the independently read Cerda and colleagues research abstract to both levels. It supports the ligament interpretation from microscopic attachment fibers and the cautious sail hypothesis.",
+        "Verified sauropod classification, estimated length, neck and spine measurements, 22 connected neck-and-back vertebrae, discovery dates, and the partial skull against the Wikipedia reference."
+      ],
+      "uncertain": [
+        "The 2022 spine study supports connecting ligaments and a possible sail, not a directly preserved skin covering or a demonstrated display behavior; both levels retain conditional wording."
+      ],
+      "level1Differences": []
+    },
+    "barosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Barosaurus",
+          "url": "https://en.wikipedia.org/wiki/Barosaurus"
+        },
+        {
+          "title": "Barosaurus lentus (U.S. National Park Service)",
+          "url": "https://www.nps.gov/places/barosaurus-lentus.htm"
+        }
+      ],
+      "fixes": [
+        "Removed the exact initial tail-bone count from both chapters and the dependent quiz question because the Wikipedia introduction says four while its discovery section says six.",
+        "Qualified the Level 2 skull statement and quiz answer: no skull is confidently identified as Barosaurus. Wikipedia discusses a tentative juvenile assignment, while NPS confirms that exhibit heads rely on other sauropods.",
+        "Improved reasoning-question distractors, replaced unexplained type-specimen terminology in howWeKnow, and added the independently read NPS reference to both levels.",
+        "Verified estimated adult length, relative neck and tail proportions, fossil locations, Jurassic age, and the reconstructed neck-vertebra count."
+      ],
+      "uncertain": [
+        "The independently read Wikipedia account contradicts itself about the initial tail-bone count; neither edited level depends on that number.",
+        "Habitual feeding height and exact neck movement remain debated. The absence of a confidently identified skull does not exclude tentative assignments."
+      ],
+      "level1Differences": []
+    },
+    "camarasaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Camarasaurus lentus (U.S. National Park Service)",
+          "url": "https://www.nps.gov/places/camarasaurus-lentus.htm"
+        },
+        {
+          "title": "Camarasaurus",
+          "url": "https://en.wikipedia.org/wiki/Camarasaurus"
+        },
+        {
+          "title": "Evolution of High Tooth Replacement Rates in Sauropod Dinosaurs (PLOS ONE)",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0069235"
+        }
+      ],
+      "fixes": [
+        "Defined a tooth crown by its enamel covering rather than whether it is exposed above the gum, and explained enamel at first use.",
+        "Explained juveniles when the word first appears.",
+        "Expanded the tooth-growth evidence: daily line interpretation rests on comparisons with living animals, and replacement interval differs from complete tooth formation time.",
+        "Verified the study's maximum of three replacement teeth and approximate 62-day versus 35-day intervals, keeping those measurements scoped to the studied specimens.",
+        "Confirmed the Level 1 skin-impression claim against Wikipedia and the young skeleton's preserved ear bones against NPS; neither requires a Level 1 correction."
+      ],
+      "uncertain": [
+        "The tooth study interprets the counted increments as daily growth marks; replacement estimates are not a universal schedule for every individual.",
+        "Broad teeth support feeding interpretations but do not identify preferred plant species or establish whether diets changed with growth."
+      ],
+      "level1Differences": []
+    },
+    "diamantinasaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "What Judy ate: unveiling a sauropod dinosaur's last meal for the first time (Curtin University)",
+          "url": "https://www.curtin.edu.au/news/media-release/what-judy-ate-unveiling-a-sauropod-dinosaurs-last-meal-for-the-first-time/"
+        },
+        {
+          "title": "A nearly complete skull of Diamantinasaurus matildae (Royal Society Open Science, full text via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10090887/fullTextXML"
+        },
+        {
+          "title": "Diamantinasaurus",
+          "url": "https://en.wikipedia.org/wiki/Diamantinasaurus"
+        }
+      ],
+      "fixes": [
+        "Replaced a generic Level 3 body sentence with the skull study's approximately 50-centimeter reconstructed skull length.",
+        "Explained seed ferns in plain words and separated them from the flowering-plant evidence.",
+        "Pointed both skull citations to the full text independently read through Europe PMC after the PMC HTML pages supplied no usable article text.",
+        "Verified Judy's subadult status, approximately 12-meter length, 2017 excavation, plant fragments, chemical evidence, and limited chewing against Curtin; verified replacement teeth and skull comparisons against the 2023 study.",
+        "Confirmed the Level 1 mostly six-sided scale claim against Wikipedia. Retained the secure sauropod classification without imposing a disputed narrower phylogenetic position."
+      ],
+      "uncertain": [
+        "Curtin reports Judy as approximately 95 million years old, whereas Wikipedia gives approximately 94 million years for the genus; these rounded estimates should not imply exact ages.",
+        "Plant fragments suggest feeding at different heights but do not reveal the height of individual bites or demonstrate adult feeding preferences."
+      ],
+      "level1Differences": [
+        "Level 1 gives about 94 million years, while the Judy-focused chapters use Curtin's approximately 95-million-year estimate. For consistency, consider about 94 to 95 million years in Level 1, or distinguish the genus estimate from Judy's reported age; this is a rounded dating difference, not a demonstrated factual error."
+      ]
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "fair-tests": {
+    "checked": true,
+    "fixes": [
+      "Spinners differ only in wing length -> identify wing length as the deliberately changed feature and explicitly hold wing width, body shape, and folds steady; avoids suggesting that changing wing length cannot affect other properties. Sources: https://en.wikipedia.org/wiki/Control_variable ; https://www.nasa.gov/wp-content/uploads/2020/07/out-for-a-spin.pdf",
+      "Wikipedia-only source list -> add NASA's independently read paper-helicopter experiment, supporting spinning falls, blade-size comparisons, and equal release heights. Source: https://www.nasa.gov/wp-content/uploads/2020/07/out-for-a-spin.pdf"
+    ],
+    "unsure": []
+  },
+  "comparison-groups": {
+    "checked": true,
+    "fixes": [
+      "Same hours of daylight -> matching amounts of daylight, with both groups kept at the same temperature; lamp heat and unequal daylight can otherwise confuse the comparison. Sources: https://en.wikipedia.org/wiki/Treatment_and_control_groups ; https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/lighting-for-indoor-plants",
+      "Unspecified lamp setup -> a grown-up sets up a cool plant lamp. Source: https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/lighting-for-indoor-plants",
+      "Starting height without units -> starting height in centimeters, making the growth comparison measurable in a shared unit. Sources: https://en.wikipedia.org/wiki/Unit_of_measurement ; https://www.nist.gov/pml/owm/si-units-length",
+      "Height comparison without a health caveat -> explain that taller plants are not always healthier; insufficient light can produce long, thin stems. Source: https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/lighting-for-indoor-plants",
+      "Control group defined generally as receiving no change -> define this example's control plants specifically; other control groups can receive standard or alternative treatments. Source: https://en.wikipedia.org/wiki/Treatment_and_control_groups"
+    ],
+    "unsure": []
+  },
+  "repeated-measurements": {
+    "checked": true,
+    "fixes": [
+      "Same ruler, edge, and reader without timing or location -> repeat right away in the same place, matching repeatability conditions. Source: https://en.wikipedia.org/wiki/Repeatability",
+      "Readings described as close -> state that two match and one differs, without implying an unstated acceptable measurement tolerance. Source: https://en.wikipedia.org/wiki/Repeatability",
+      "Which number does not match the two twenties, with both 21 and 30 offered -> ask which reading differs within the stated list and replace the unlisted 30 option; only 21 is correct for 20, 21, 20. Source for repeated-reading interpretation: https://en.wikipedia.org/wiki/Repeatability",
+      "A ruler starts past zero -> explain starting the measurement at one instead of zero, and align the quiz option and explanation; a ruler's physical margin is not itself a measurement error. Source for persistent offsets despite repeated agreement: https://en.wikipedia.org/wiki/Measurement_uncertainty"
+    ],
+    "unsure": []
+  },
+  "measurement-units": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "measurement-uncertainty": {
+    "checked": true,
+    "fixes": [
+      "The first ruler places the end halfway between 6 and 7, but the second puts it beyond 6.5 -> say the first reading looks halfway, preserving its approximate nature, and explicitly realign the same strip at zero for the finer reading. Sources: https://en.wikipedia.org/wiki/Measurement_uncertainty ; https://www.nist.gov/pml/owm/si-units-length",
+      "Uncertainty discussion focuses on ruler marks -> explain that the ruler and the way it is read both matter. Sources: https://en.wikipedia.org/wiki/Measurement_uncertainty ; https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-4-type-b-evaluation-standard-uncertainty",
+      "An estimate is a close answer -> define it as an answer based on nearby marks or other clues, without guaranteeing closeness to the true value. Source: https://en.wikipedia.org/wiki/Measurement_uncertainty",
+      "More digits do not make it better -> extra digits alone do not make a reading better; retain the instruction to report only supported digits. Sources: https://en.wikipedia.org/wiki/Measurement_uncertainty ; https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-7-reporting-uncertainty"
+    ],
+    "unsure": []
+  },
+  "data-tables": {
+    "checked": true,
+    "fixes": [
+      "Each column has a label and each row holds one day's notes -> scope these statements to our example table, since other tables have different structures and uses. Source: https://en.wikipedia.org/wiki/Table_(format)",
+      "A blank box means you did not record anything -> say that no entry is written in that box, avoiding a claim about the rest of the observations; retain the distinction between an empty entry and a recorded zero. Source for cells as individual information locations: https://en.wikipedia.org/wiki/Table_(format)"
+    ],
+    "unsure": []
+  },
+  "science-graphs": {
+    "checked": true,
+    "fixes": [
+      "Picture three thermometer readings -> explicitly introduce imagined readings, distinguishing the 12, 18, and 16 degree example from a sourced weather record. Source for time-series plotting: https://en.wikipedia.org/wiki/Line_chart",
+      "Drawing instructions specify axis marks only -> add Time and Temperature (degrees Celsius) labels so the drawing identifies both quantities and the temperature unit. Sources: https://en.wikipedia.org/wiki/Line_chart ; https://en.wikipedia.org/wiki/Unit_of_measurement",
+      "The line cannot show an unrecorded reading -> say that a line between dots does not mean we measured there; the segment can suggest an estimate without being an observation. Source: https://en.wikipedia.org/wiki/Line_chart"
+    ],
+    "unsure": []
+  },
+  "scientific-evidence": {
+    "checked": true,
+    "fixes": [
+      "Water dripping from a crack would support the leak idea -> water coming through a crack supports it, clarifying the observation and using simple present tense. Source for comparing explanations using observations: https://en.wikipedia.org/wiki/Empirical_evidence",
+      "Cold-cup observation without a humidity qualification -> explain that drops may not form in very dry air; condensation depends on moisture and cooling, not just the presence of a cold cup. Source: https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle",
+      "Evidence glossary uses a generic what you notice or measure description -> explicitly identify observations and measurements that help check an idea; simplify the second quiz explanation while keeping its answer unchanged. Source: https://en.wikipedia.org/wiki/Empirical_evidence",
+      "Wikipedia-only source list -> add USGS support for water vapor forming liquid drops on the outside of a cold drink container. Source: https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle"
+    ],
+    "unsure": []
+  }
+}

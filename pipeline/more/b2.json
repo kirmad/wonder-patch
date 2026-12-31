@@ -1,0 +1,1578 @@
+{
+ "subjects": [
+  {
+   "id": "science",
+   "name": "Science",
+   "blurb": "Ask what things are made of and why they move, glow, or make noise.",
+   "color": "#276C83",
+   "chapters": [
+    {
+     "key": "s1",
+     "label": "Look closely",
+     "labelEs": "Mira de cerca"
+    },
+    {
+     "key": "s2",
+     "label": "How it works",
+     "labelEs": "Cómo funciona"
+    },
+    {
+     "key": "s3",
+     "label": "Where we see it",
+     "labelEs": "Dónde se ve"
+    },
+    {
+     "key": "s4",
+     "label": "Try or spot it",
+     "labelEs": "Prueba u observa"
+    },
+    {
+     "key": "s5",
+     "label": "Surprise!",
+     "labelEs": "¡Sorpresa!"
+    }
+   ],
+   "groups": [
+    {
+     "id": "science-biology",
+     "name": "Biology",
+     "topics": [
+      {
+       "id": "cells",
+       "name": "Cells: Tiny Units of Life",
+       "wiki": "Cell (biology)",
+       "note": "Use drawings of cheek and onion cells to introduce cells; a cell is a living unit, not a tiny complete animal."
+      },
+      {
+       "id": "cell-membranes",
+       "name": "Cell Membranes",
+       "wiki": "Cell membrane",
+       "note": "Picture a flexible boundary that controls what crosses; it is not the same as a rigid cell wall."
+      },
+      {
+       "id": "cell-nuclei",
+       "name": "The Cell Nucleus",
+       "wiki": "Cell nucleus",
+       "note": "Show where many cells keep most of their DNA; do not imply every cell has a nucleus."
+      },
+      {
+       "id": "chloroplasts",
+       "name": "Chloroplasts",
+       "wiki": "Chloroplast",
+       "note": "Zoom in on the structures that house chlorophyll in many green plant cells; not every cell in a plant has them."
+      },
+      {
+       "id": "mitochondria",
+       "name": "Mitochondria",
+       "wiki": "Mitochondria",
+       "note": "Follow usable energy from food inside a cell; mitochondria change energy into a usable form rather than creating it."
+      },
+      {
+       "id": "cell-division",
+       "name": "How Cells Make More Cells",
+       "wiki": "Cell division",
+       "note": "Use a picture sequence of cells dividing for growth or repair; not every kind of cell still divides."
+      },
+      {
+       "id": "dna",
+       "name": "DNA: A Cell's Instruction Library",
+       "wiki": "DNA",
+       "note": "Use a four-letter code analogy; DNA is a molecule, not a set of conscious instructions a cell reads like a person."
+      },
+      {
+       "id": "chromosomes",
+       "name": "Chromosomes",
+       "wiki": "Chromosome",
+       "note": "Compare neatly packed lengths of DNA with loose thread; a chromosome does not always look like the X in diagrams."
+      },
+      {
+       "id": "genes",
+       "name": "Genes and Their Jobs",
+       "wiki": "Gene",
+       "note": "Link parts of DNA to jobs in cells; avoid the idea that every trait has one gene or that all DNA belongs to genes."
+      },
+      {
+       "id": "inherited-traits",
+       "name": "How Traits Are Inherited",
+       "wiki": "Heredity",
+       "note": "Use similarities and differences in related plants; distinguish inherited traits from things learned or changed by surroundings."
+      },
+      {
+       "id": "different-gene-versions",
+       "name": "Different Versions of a Gene",
+       "wiki": "Allele",
+       "note": "Use pea flower color to model versions of one gene; dominant does not mean stronger, better, or more common."
+      },
+      {
+       "id": "growing-from-one-cell",
+       "name": "Growing from One Cell",
+       "wiki": "Embryo",
+       "note": "Trace early development in a pictured animal; the starting cell is not a miniature animal with all its parts."
+      },
+      {
+       "id": "science-names-for-species",
+       "name": "Two-Part Science Names",
+       "wiki": "Binomial nomenclature",
+       "note": "Decode a genus name plus a second word; common nicknames and the second word alone do not give the full scientific name."
+      },
+      {
+       "id": "living-branches",
+       "name": "The Big Branches of Life",
+       "wiki": "Three-domain system",
+       "note": "Show a common three-domain arrangement as a branching idea; do not sort all life into plants and animals."
+      },
+      {
+       "id": "what-is-a-species",
+       "name": "What Is a Species?",
+       "wiki": "Species",
+       "note": "Group familiar organisms with several clues; looking alike alone is not enough, and no one rule fits all life."
+      },
+      {
+       "id": "reading-family-trees-of-life",
+       "name": "Reading the Tree of Life",
+       "wiki": "Phylogenetic tree",
+       "note": "Read branch points as shared ancestors; tips on the right or top are not better or more evolved."
+      },
+      {
+       "id": "animals-with-backbones",
+       "name": "Animals with Backbones",
+       "wiki": "Vertebrate",
+       "note": "Compare backbones across familiar groups; a fish with a skeleton made of cartilage can still be a vertebrate."
+      },
+      {
+       "id": "invertebrates",
+       "name": "Animals without Backbones",
+       "wiki": "Invertebrate",
+       "note": "Compare a worm, a snail, and an insect; lack of a backbone does not make them one close family."
+      },
+      {
+       "id": "bacteria",
+       "name": "Bacteria in the Living World",
+       "wiki": "Bacteria",
+       "note": "Introduce bacteria as cells without nuclei and note helpful roles in nature; not all bacteria cause illness."
+      },
+      {
+       "id": "archaea",
+       "name": "Archaea: Another Kind of Tiny Cell",
+       "wiki": "Archaea",
+       "note": "Compare two kinds of cells without nuclei; archaea are not bacteria and do not only live in extreme places."
+      },
+      {
+       "id": "pond-protists",
+       "name": "Tiny Pond Protists",
+       "wiki": "Protist",
+       "note": "Look at pictures of amoebas and other pond protists; protists are not one close family and not all are single-celled."
+      },
+      {
+       "id": "fungi",
+       "name": "Fungi: More Than Mushrooms",
+       "wiki": "Fungus",
+       "note": "Compare feeding by absorption with plants making sugars; a mushroom is only a part of some fungi."
+      },
+      {
+       "id": "fungal-threads",
+       "name": "The Threads of a Fungus",
+       "wiki": "Mycelium",
+       "note": "Show the network that can spread beneath a mushroom; fungal threads are not plant roots."
+      },
+      {
+       "id": "yeast",
+       "name": "Yeast: A One-Celled Fungus",
+       "wiki": "Yeast",
+       "note": "Connect baker's yeast bubbles with living cells; fungi do not all grow as mushrooms or threads."
+      },
+      {
+       "id": "lichens",
+       "name": "Lichens on Bark and Rock",
+       "wiki": "Lichen",
+       "note": "Spot the partnership between a fungus and a photosynthetic partner; a lichen is not a moss."
+      },
+      {
+       "id": "living-and-nonliving-together",
+       "name": "What Makes an Ecosystem?",
+       "wiki": "Ecosystem",
+       "note": "Build a pond map with living things, water, light, and mud; an ecosystem is not merely a list of species."
+      },
+      {
+       "id": "habitats-and-needs",
+       "name": "Habitats: Homes That Meet Needs",
+       "wiki": "Habitat",
+       "note": "Match an organism to shelter and resources; a habitat is not just the spot where it sleeps."
+      },
+      {
+       "id": "niches",
+       "name": "A Living Thing's Place in an Ecosystem",
+       "wiki": "Ecological niche",
+       "note": "Contrast a bee's use of food and time with its address; a niche is more than where it lives."
+      },
+      {
+       "id": "biomes",
+       "name": "Earth's Big Living Regions",
+       "wiki": "Biome",
+       "note": "Compare broad regions using climate and living things; boundaries between biomes are not sharp lines."
+      },
+      {
+       "id": "freshwater-wetlands",
+       "name": "Freshwater Wetland Habitats",
+       "wiki": "Wetland",
+       "note": "Compare marsh and swamp pictures with changing water levels; a wetland need not be covered with water all year."
+      },
+      {
+       "id": "food-chains",
+       "name": "Following a Food Chain",
+       "wiki": "Food chain",
+       "note": "Follow energy from a plant to a caterpillar to a bird; explain what direction the arrows point and why."
+      },
+      {
+       "id": "food-webs",
+       "name": "Following a Food Web",
+       "wiki": "Food web",
+       "note": "Link several meal paths; most animals are not tied to one food or one chain."
+      },
+      {
+       "id": "decomposers",
+       "name": "Nature's Decomposers",
+       "wiki": "Decomposer",
+       "note": "Follow fallen leaves as fungi and bacteria break them down; nutrients cycle, but energy does not cycle the same way."
+      },
+      {
+       "id": "mutualism",
+       "name": "When Both Partners Benefit",
+       "wiki": "Mutualism (biology)",
+       "note": "Use a cleaner fish and its client as an example; do not imply the animals make a human-style agreement."
+      },
+      {
+       "id": "competition-for-resources",
+       "name": "Sharing Limited Resources",
+       "wiki": "Competition (biology)",
+       "note": "Use shaded seedlings competing for light; competition need not involve a fight."
+      },
+      {
+       "id": "biodiversity",
+       "name": "Many Kinds of Life in One Place",
+       "wiki": "Biodiversity",
+       "note": "Compare a varied schoolyard with a uniform patch; variety includes differences within species as well as among them."
+      },
+      {
+       "id": "adaptations",
+       "name": "Adaptations That Fit a Place",
+       "wiki": "Adaptation",
+       "note": "Compare traits that help survival or reproduction in particular places; individuals cannot choose inherited adaptations."
+      },
+      {
+       "id": "natural-selection",
+       "name": "How Natural Selection Works",
+       "wiki": "Natural selection",
+       "note": "Follow variation and offspring across generations; selection is not a plan and success depends on surroundings."
+      },
+      {
+       "id": "evolution-over-generations",
+       "name": "Evolution Across Generations",
+       "wiki": "Evolution",
+       "note": "Use changing trait frequencies across generations; individuals grow or learn, but populations evolve."
+      },
+      {
+       "id": "speciation",
+       "name": "How New Species Arise",
+       "wiki": "Speciation",
+       "note": "Sketch separated populations changing over many generations; a single difference does not instantly make a new species."
+      },
+      {
+       "id": "convergent-evolution",
+       "name": "Similar Shapes, Different Family Trees",
+       "wiki": "Convergent evolution",
+       "note": "Compare streamlined swimmers from different branches; similar shapes need not come from a recent shared ancestor."
+      },
+      {
+       "id": "camouflage",
+       "name": "Camouflage: Blending In",
+       "wiki": "Camouflage",
+       "note": "Compare how visible a pictured animal is against two backgrounds; camouflage does not make it invisible."
+      },
+      {
+       "id": "animal-life-cycles",
+       "name": "From Offspring to the Next Generation",
+       "wiki": "Biological life cycle",
+       "note": "Compare stages in fish and mammals; different animals do not all follow the same route or timetable."
+      },
+      {
+       "id": "complete-metamorphosis",
+       "name": "From Caterpillar to Butterfly",
+       "wiki": "Holometabolism",
+       "note": "Distinguish egg, larva, pupa, and adult; the pupa is a living, changing stage."
+      },
+      {
+       "id": "incomplete-metamorphosis",
+       "name": "From Nymph to Adult",
+       "wiki": "Hemimetabolism",
+       "note": "Follow a dragonfly from egg through nymph to adult; this route has no pupal stage and is not missing a necessary step."
+      }
+     ]
+    },
+    {
+     "id": "science-chemistry",
+     "name": "Chemistry",
+     "topics": [
+      {
+       "id": "atoms",
+       "name": "Atoms: Building Blocks of Matter",
+       "wiki": "Atom",
+       "note": "Zoom from a familiar object to atoms; do not show them as tiny pieces with the object's color or texture."
+      },
+      {
+       "id": "protons-neutrons-and-electrons",
+       "name": "Inside an Atom",
+       "wiki": "Subatomic particle",
+       "note": "Compare charges and locations in a simple model; electrons do not follow neat planet-like paths."
+      },
+      {
+       "id": "chemical-elements",
+       "name": "Chemical Elements",
+       "wiki": "Chemical element",
+       "note": "Sort atoms by proton count; an element and a material made from combinations of elements are different things."
+      },
+      {
+       "id": "periodic-table",
+       "name": "The Periodic Table",
+       "wiki": "Periodic table",
+       "note": "Find element symbols and a pattern in a column; the table is ordered by proton count, not alphabetical order."
+      },
+      {
+       "id": "isotopes",
+       "name": "Same Element, Different Mass",
+       "wiki": "Isotope",
+       "note": "Use a counting model with equal protons and different neutrons; isotopes are not different elements or always radioactive."
+      },
+      {
+       "id": "molecules",
+       "name": "Molecules: Atoms Joined Together",
+       "wiki": "Molecule",
+       "note": "Build simple models of oxygen and water molecules; a molecule can contain one kind of atom or more than one."
+      },
+      {
+       "id": "chemical-compounds",
+       "name": "Compounds: Elements Chemically Joined",
+       "wiki": "Chemical compound",
+       "note": "Compare water with a mix of sand and salt; some compounds form repeating structures rather than separate molecules."
+      },
+      {
+       "id": "chemical-bonds",
+       "name": "What Holds Atoms Together?",
+       "wiki": "Chemical bond",
+       "note": "Use simple particle diagrams for shared electrons and attraction between ions; bonds are not physical sticks."
+      },
+      {
+       "id": "ions",
+       "name": "Ions: Particles with a Charge",
+       "wiki": "Ion",
+       "note": "Use a before-and-after drawing of electron gain or loss; ions can be positive or negative, and the nucleus is unchanged here."
+      },
+      {
+       "id": "chemical-reactions",
+       "name": "How Reactions Make New Substances",
+       "wiki": "Chemical reaction",
+       "note": "Rearrange model atoms to show a new substance; a change in shape or state alone is not a reaction."
+      },
+      {
+       "id": "conservation-of-mass",
+       "name": "Where Did the Mass Go?",
+       "wiki": "Conservation of mass",
+       "note": "Follow all the products in a closed-system diagram; escaping gas can make an open container appear to lose mass."
+      },
+      {
+       "id": "reaction-rates",
+       "name": "Why Some Reactions Go Faster",
+       "wiki": "Reaction rate",
+       "note": "Compare pictured results at different temperatures; faster change does not necessarily mean more final product."
+      },
+      {
+       "id": "catalysts",
+       "name": "Catalysts and Faster Reactions",
+       "wiki": "Catalysis",
+       "note": "Use a simplified diagram with an easier route; catalysts can take part along the way but are regenerated overall."
+      },
+      {
+       "id": "acids",
+       "name": "Acids in Everyday Life",
+       "wiki": "Acid",
+       "note": "Use familiar foods as examples and contrast concentration with strength; never use tasting to identify an unknown substance."
+      },
+      {
+       "id": "bases",
+       "name": "Bases in Everyday Life",
+       "wiki": "Base (chemistry)",
+       "note": "Use baking soda in a picture example; not all bases are alike or safe to touch."
+      },
+      {
+       "id": "ph-scale",
+       "name": "Reading the pH Scale",
+       "wiki": "PH",
+       "note": "Place common examples on a pH chart; a one-step change is not just one unit more acid, and clear liquids can have different pH values."
+      },
+      {
+       "id": "acid-base-indicators",
+       "name": "Colors That Give pH Clues",
+       "wiki": "PH indicator",
+       "note": "Compare illustrated cabbage indicator colors; a color clue does not identify every substance in the cup."
+      },
+      {
+       "id": "acid-base-neutralization",
+       "name": "When Acids and Bases React",
+       "wiki": "Neutralization (chemistry)",
+       "note": "Track an acid-base pair in a simple diagram; mixing any amounts does not always leave a neutral liquid."
+      },
+      {
+       "id": "metals",
+       "name": "What Makes a Metal?",
+       "wiki": "Metal",
+       "note": "Compare useful properties across metals; shiny appearance is not a reliable test, and most familiar metals do not stick to a magnet."
+      },
+      {
+       "id": "alloys",
+       "name": "Alloys: Mixing Metals for a Job",
+       "wiki": "Alloy",
+       "note": "Compare bronze and brass with their starting ingredients; an alloy can include elements that are not metals."
+      },
+      {
+       "id": "rusting",
+       "name": "Why Iron Rusts",
+       "wiki": "Rust",
+       "note": "Compare photos of iron kept dry and left damp; rust is a change in iron, not a name for every metal's corrosion."
+      },
+      {
+       "id": "crystals",
+       "name": "Crystals and Their Repeating Patterns",
+       "wiki": "Crystal",
+       "note": "Connect a repeating particle pattern with a crystal shape; crystals are not always clear or gemlike."
+      },
+      {
+       "id": "amorphous-solids",
+       "name": "Glass without a Crystal Pattern",
+       "wiki": "Amorphous solid",
+       "note": "Compare the particle patterns of ordinary glass and a crystal; ordinary window glass is a solid, not a slowly flowing liquid."
+      },
+      {
+       "id": "boiling",
+       "name": "Bubbles in Boiling Water",
+       "wiki": "Boiling",
+       "note": "Use a drawing to contrast vapor bubbles throughout boiling water with water leaving its surface; heating in class stays adult-led."
+      },
+      {
+       "id": "condensation",
+       "name": "How Water Drops Form on a Cold Cup",
+       "wiki": "Condensation",
+       "note": "Follow water vapor from the air to droplets on the outside; the liquid did not soak through the glass."
+      },
+      {
+       "id": "sublimation",
+       "name": "When a Solid Becomes a Gas",
+       "wiki": "Sublimation",
+       "note": "Use pictured dry ice as an example; the visible white mist is not carbon dioxide gas itself, and handling is not a child activity."
+      },
+      {
+       "id": "plasma-state",
+       "name": "Plasma: A State with Charged Particles",
+       "wiki": "Plasma (physics)",
+       "note": "Use glowing signs and stars as pictured examples; distinguish this state of matter from plasma in blood."
+      },
+      {
+       "id": "carbon-dioxide-in-drinks",
+       "name": "Why Fizzy Drinks Bubble",
+       "wiki": "Carbonation",
+       "note": "Follow dissolved carbon dioxide after a lid opens; opening the bottle lets existing gas escape rather than making it."
+      },
+      {
+       "id": "emulsions",
+       "name": "Helping Oil and Water Stay Mixed",
+       "wiki": "Emulsion",
+       "note": "Picture droplets in a familiar dressing; emulsified droplets do not become the same thing as dissolved particles."
+      },
+      {
+       "id": "soap-and-grease",
+       "name": "How Soap Helps Lift Grease",
+       "wiki": "Soap",
+       "note": "Show molecules interacting with both water and grease; keep the focus on how soap works rather than the steps of handwashing."
+      }
+     ]
+    },
+    {
+     "id": "science-physics",
+     "name": "Physics",
+     "topics": [
+      {
+       "id": "measuring-speed",
+       "name": "How Fast Is It Moving?",
+       "wiki": "Speed",
+       "note": "Compare equal distances covered in different times; speed says how fast, not which way."
+      },
+      {
+       "id": "velocity-and-direction",
+       "name": "Motion with a Direction",
+       "wiki": "Velocity",
+       "note": "Compare two runners going equally fast in opposite directions; equal speeds do not mean equal velocities."
+      },
+      {
+       "id": "acceleration",
+       "name": "How Motion Changes",
+       "wiki": "Acceleration",
+       "note": "Use a bike speeding up, slowing down, or turning; acceleration does not just mean getting faster."
+      },
+      {
+       "id": "frames-of-reference",
+       "name": "Moving Compared with What?",
+       "wiki": "Frame of reference",
+       "note": "Compare a passenger's view with a sidewalk observer's view; an object's motion can look different to both."
+      },
+      {
+       "id": "mass-and-weight",
+       "name": "Mass and Weight on the Moon",
+       "wiki": "Weight",
+       "note": "Compare a bag's mass and its gravitational weight on Earth and the Moon; less weight does not mean less material."
+      },
+      {
+       "id": "free-fall-orbits",
+       "name": "Falling Around Earth",
+       "wiki": "Orbit",
+       "note": "Trace a satellite's curved path; orbiting does not mean being beyond Earth's gravity."
+      },
+      {
+       "id": "magnetic-fields",
+       "name": "Mapping a Magnetic Field",
+       "wiki": "Magnetic field",
+       "note": "Use drawings of compasses pointing around a magnet; field lines are a picture tool, not real threads."
+      },
+      {
+       "id": "electromagnets",
+       "name": "Magnets You Can Switch On",
+       "wiki": "Electromagnet",
+       "note": "Trace how electric current creates a magnetic field in a coil diagram; keep hands-on work to supervised low-voltage equipment."
+      },
+      {
+       "id": "pressure-and-area",
+       "name": "Same Push, Different Pressure",
+       "wiki": "Pressure",
+       "note": "Compare broad snowshoes with narrow shoe soles; spreading a force over more area lowers pressure without changing the force."
+      },
+      {
+       "id": "pressure-underwater",
+       "name": "Pressure Deeper Underwater",
+       "wiki": "Hydrostatic pressure",
+       "note": "Compare drawings at different depths in still water; a deeper spot does not have higher pressure just because the pool is wider."
+      },
+      {
+       "id": "archimedes-principle",
+       "name": "Weighing the Water an Object Moves Aside",
+       "wiki": "Archimedes' principle",
+       "note": "Show that the upward push equals the weight of displaced fluid; avoid repeating the foil boat or saying displacement matters only for floaters."
+      },
+      {
+       "id": "surface-tension",
+       "name": "The Springy Surface of Water",
+       "wiki": "Surface tension",
+       "note": "Use pictures of droplets and water striders; the surface behaves a little like a skin but is not a separate sheet."
+      },
+      {
+       "id": "wave-patterns",
+       "name": "Waves as Traveling Disturbances",
+       "wiki": "Wave",
+       "note": "Track a floating marker while a ripple passes; the pattern can travel much farther than the marker."
+      },
+      {
+       "id": "wavelength",
+       "name": "Measuring the Space Between Wave Peaks",
+       "wiki": "Wavelength",
+       "note": "Measure crest to crest on a wave picture; wave height is a different measurement."
+      },
+      {
+       "id": "wave-interference",
+       "name": "When Waves Meet",
+       "wiki": "Wave interference",
+       "note": "Overlay two water-ripple drawings; cancellation in one spot does not mean the waves vanish everywhere."
+      },
+      {
+       "id": "wave-diffraction",
+       "name": "Waves Spreading Around Edges",
+       "wiki": "Diffraction",
+       "note": "Use a gap in a pictured ripple tank; distinguish spreading at an edge from bending as a wave enters a different material."
+      },
+      {
+       "id": "doppler-effect",
+       "name": "Why a Passing Siren Changes Pitch",
+       "wiki": "Doppler effect",
+       "note": "Compare the sound in front of and behind a moving source; pitch change is not the same as a change in loudness."
+      },
+      {
+       "id": "electromagnetic-spectrum",
+       "name": "Light Beyond What Eyes Can See",
+       "wiki": "Electromagnetic spectrum",
+       "note": "Place visible light next to infrared and ultraviolet on a spectrum; invisible does not mean absent or automatically dangerous."
+      },
+      {
+       "id": "conduction-of-heat",
+       "name": "Heat Moving Through a Solid",
+       "wiki": "Thermal conduction",
+       "note": "Compare pictured spoon handles of different materials; the metal feeling cooler does not prove that it started at a lower temperature."
+      },
+      {
+       "id": "convection",
+       "name": "Heat Carried by Moving Fluids",
+       "wiki": "Convection",
+       "note": "Trace a circulating flow with arrows; it is warmer fluid that can rise, not heat that always moves up."
+      },
+      {
+       "id": "thermal-radiation",
+       "name": "Heat That Can Cross Empty Space",
+       "wiki": "Thermal radiation",
+       "note": "Follow energy from sunlight across space; unlike conduction and convection, radiation does not need material to travel through."
+      },
+      {
+       "id": "thermal-expansion",
+       "name": "Why Warm Materials Can Take Up More Room",
+       "wiki": "Thermal expansion",
+       "note": "Look for expansion gaps in bridges; the particles do not each grow bigger when warmed."
+      },
+      {
+       "id": "electric-charge",
+       "name": "Positive and Negative Electric Charge",
+       "wiki": "Electric charge",
+       "note": "Compare attraction and repulsion in particle diagrams; an ordinary neutral object still contains charges."
+      },
+      {
+       "id": "electric-current",
+       "name": "Electric Current: Charge on the Move",
+       "wiki": "Electric current",
+       "note": "Use a flow model to distinguish charge passing a point from energy delivered to a device; charge is not used up by a lamp."
+      },
+      {
+       "id": "voltage",
+       "name": "Voltage: An Energy Difference for Charge",
+       "wiki": "Voltage",
+       "note": "Compare paths in a simple diagram; voltage is a difference between two points, not the amount of current flowing."
+      },
+      {
+       "id": "electrical-resistance",
+       "name": "What Slows Electric Current?",
+       "wiki": "Electrical resistance and conductance",
+       "note": "Compare materials in pictured paths with the same voltage; resistance is not something only insulators have."
+      },
+      {
+       "id": "series-circuits",
+       "name": "One Path Through a Circuit",
+       "wiki": "Series and parallel circuits",
+       "note": "Trace current through one loop and contrast it with branching paths; one-path lamps do not use up the charge before it reaches the next lamp."
+      },
+      {
+       "id": "transformers",
+       "name": "Changing Voltage with a Transformer",
+       "wiki": "Transformer",
+       "note": "Sketch two coils that share a changing magnetic field; it does not need a wire connection between coils or work on steady direct current alone."
+      },
+      {
+       "id": "convex-lenses",
+       "name": "Lenses That Bring Light Together",
+       "wiki": "Lens",
+       "note": "Trace a magnifier's rays and distinguish real images from a magnified view; magnification depends on where the object sits."
+      },
+      {
+       "id": "lens-focal-length",
+       "name": "How Far Away Is a Lens's Focus?",
+       "wiki": "Focal length",
+       "note": "Compare the focal lengths of two convex lenses, then trace a concave lens's diverging rays back to an apparent focus; focal length is not the width of the lens."
+      },
+      {
+       "id": "relativity-and-time",
+       "name": "Can Two Clocks Tick at Different Rates?",
+       "wiki": "Time dilation",
+       "note": "Compare clocks on differently moving journeys; time differences are measurable and are not just delays in seeing a signal."
+      },
+      {
+       "id": "curved-spacetime",
+       "name": "Gravity and Curved Spacetime",
+       "wiki": "General relativity",
+       "note": "Picture different paths near a massive object; a rubber-sheet sketch is a limited analogy, not space sagging into ordinary space."
+      },
+      {
+       "id": "photons",
+       "name": "Photons: Packets of Light Energy",
+       "wiki": "Photon",
+       "note": "Use light interacting with matter as the example; photons are not tiny glowing balls on definite tracks."
+      },
+      {
+       "id": "wave-particle-duality",
+       "name": "When Tiny Things Make Wave Patterns",
+       "wiki": "Wave–particle duality",
+       "note": "Compare a set of single detections with the pattern they build; neither an ordinary ball nor an ordinary water wave is a perfect model."
+      },
+      {
+       "id": "quantum-energy-levels",
+       "name": "Energy Steps Inside an Atom",
+       "wiki": "Atomic electron transition",
+       "note": "Use a ladder of allowed energies and connect jumps with spectral colors; the ladder is not a picture of physical shelves in an atom."
+      }
+     ]
+    },
+    {
+     "id": "science-scientific-thinking",
+     "name": "Scientific Thinking",
+     "topics": [
+      {
+       "id": "investigable-questions",
+       "name": "Questions We Can Investigate",
+       "wiki": "Research question",
+       "note": "Turn a broad playground question into one answerable by observation; a question is not already an explanation."
+      },
+      {
+       "id": "testable-hypotheses",
+       "name": "An Idea We Can Test",
+       "wiki": "Hypothesis",
+       "note": "Pair an explanation with a predicted result; a hypothesis is not just any guess or an already proven fact."
+      },
+      {
+       "id": "fair-tests",
+       "name": "Making a Test Fair",
+       "wiki": "Control variable",
+       "note": "Compare paper spinners while changing one feature and holding others steady; fairness here is about isolating a cause, not making results equal."
+      },
+      {
+       "id": "comparison-groups",
+       "name": "Why a Test Needs Something to Compare",
+       "wiki": "Treatment and control groups",
+       "note": "Picture two sets of identical planters with a clear comparison; the control still gets basic care."
+      },
+      {
+       "id": "repeated-measurements",
+       "name": "Measuring More Than Once",
+       "wiki": "Repeatability",
+       "note": "Compare several measured lengths; one neat-looking result does not tell how consistent the method was."
+      },
+      {
+       "id": "measurement-units",
+       "name": "Numbers Need Units",
+       "wiki": "Unit of measurement",
+       "note": "Record the same length in centimeters and meters; a larger number does not necessarily mean a larger object."
+      },
+      {
+       "id": "measurement-uncertainty",
+       "name": "How Sure Is a Measurement?",
+       "wiki": "Measurement uncertainty",
+       "note": "Read between marks on two rulers and record a sensible estimate; extra decimal places do not automatically make a measurement better."
+      },
+      {
+       "id": "data-tables",
+       "name": "Making a Table of Observations",
+       "wiki": "Table (format)",
+       "note": "Record dates, units, and observations in labeled columns; a blank entry is not the same as zero."
+      },
+      {
+       "id": "science-graphs",
+       "name": "Showing Change with a Line Graph",
+       "wiki": "Line chart",
+       "note": "Plot several temperatures over a day and read both axes; the line between observations does not prove every intermediate value was measured."
+      },
+      {
+       "id": "scientific-evidence",
+       "name": "Using Evidence to Support an Idea",
+       "wiki": "Empirical evidence",
+       "note": "Match observations to competing explanations; a result can support an idea without settling it forever."
+      },
+      {
+       "id": "models-in-science",
+       "name": "Models Help Us Think",
+       "wiki": "Scientific modelling",
+       "note": "Compare a ball model and a diagram for showing different things; a model deliberately leaves details out and is not the real object."
+      },
+      {
+       "id": "learning-from-unexpected-results",
+       "name": "Learning from Unexpected Results",
+       "wiki": "Reproducibility",
+       "note": "Compare an unusual result with checks by another group; do not erase a surprise or assume every disagreement is a mistake."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "earth-and-space",
+   "name": "Earth and Space",
+   "blurb": "Follow rain, rocks, and sunlight from our home planet out into space.",
+   "color": "#205D87",
+   "chapters": [
+    {
+     "key": "s1",
+     "label": "Find it",
+     "labelEs": "Encuéntralo"
+    },
+    {
+     "key": "s2",
+     "label": "What it is",
+     "labelEs": "Qué es"
+    },
+    {
+     "key": "s3",
+     "label": "How it changes",
+     "labelEs": "Cómo cambia"
+    },
+    {
+     "key": "s4",
+     "label": "Look for it",
+     "labelEs": "Búscalo"
+    },
+    {
+     "key": "s5",
+     "label": "Surprise!",
+     "labelEs": "¡Sorpresa!"
+    }
+   ],
+   "groups": [
+    {
+     "id": "earth-and-space-earth-science",
+     "name": "Earth Science",
+     "topics": [
+      {
+       "id": "earths-inner-layers",
+       "name": "Inside Earth",
+       "wiki": "Internal structure of Earth",
+       "note": "Use a cutaway to compare crust, mantle, and core; the mantle is mostly solid rock, not a global ocean of magma."
+      },
+      {
+       "id": "seafloor-spreading",
+       "name": "Where New Seafloor Forms",
+       "wiki": "Seafloor spreading",
+       "note": "Follow symmetric magnetic stripes away from an ocean ridge; new crust forms at the ridge, but Earth is not growing larger."
+      },
+      {
+       "id": "subduction",
+       "name": "When One Plate Slides Beneath Another",
+       "wiki": "Subduction",
+       "note": "Trace an old slab descending in a cutaway; the whole slab does not instantly melt when it goes down."
+      },
+      {
+       "id": "transform-boundaries",
+       "name": "Where Plates Slide Past Each Other",
+       "wiki": "Transform fault",
+       "note": "Use two blocks to show sideways motion; the rocks can stick and release rather than slide smoothly all the time."
+      },
+      {
+       "id": "earthquakes",
+       "name": "Why the Ground Shakes",
+       "wiki": "Earthquake",
+       "note": "Use pictured rocks that stick and slip; earthquakes do not require a volcano and are not usually giant open cracks."
+      },
+      {
+       "id": "seismic-waves",
+       "name": "Earthquake Waves as Clues",
+       "wiki": "Seismic wave",
+       "note": "Compare wave paths through Earth; different kinds of waves respond differently to solids and liquids."
+      },
+      {
+       "id": "measuring-earthquakes",
+       "name": "How Big Was That Earthquake?",
+       "wiki": "Seismic magnitude scales",
+       "note": "Compare the size of an earthquake with how strongly two places felt it; magnitude and local shaking are not the same."
+      },
+      {
+       "id": "tsunamis",
+       "name": "Tsunamis: Waves from Displaced Water",
+       "wiki": "Tsunami",
+       "note": "Trace how seafloor movement can push water and how waves can change near shore; tsunamis are not tides."
+      },
+      {
+       "id": "shield-volcanoes",
+       "name": "Why Shield Volcanoes Spread Wide",
+       "wiki": "Shield volcano",
+       "note": "Compare broad profiles and often runny lava in photos; a volcano does not have to look like a steep cone."
+      },
+      {
+       "id": "stratovolcanoes",
+       "name": "A Volcano Built in Layers",
+       "wiki": "Stratovolcano",
+       "note": "Read older and newer deposits in a cutaway; steep cones can be built by repeated eruptions, not one event."
+      },
+      {
+       "id": "volcanic-ash",
+       "name": "What Is Volcanic Ash?",
+       "wiki": "Volcanic ash",
+       "note": "Compare tiny rock and glass fragments with fireplace ash in pictures; volcanic ash is not mostly burnt wood or smoke."
+      },
+      {
+       "id": "atmosphere-layers",
+       "name": "Earth's Layers of Air",
+       "wiki": "Atmosphere of Earth",
+       "note": "Sketch the atmosphere thinning with height; the named layers do not have solid boundaries."
+      },
+      {
+       "id": "troposphere",
+       "name": "The Lowest Layer of Air",
+       "wiki": "Troposphere",
+       "note": "Place most clouds and weather in the lowest layer; its top is not the same height everywhere."
+      },
+      {
+       "id": "stratosphere",
+       "name": "The Air Above Most Weather",
+       "wiki": "Stratosphere",
+       "note": "Use a temperature profile to show this layer generally warming with height; air does not always get colder the higher you go."
+      },
+      {
+       "id": "ozone-layer",
+       "name": "How Ozone Filters Sunlight",
+       "wiki": "Ozone layer",
+       "note": "Trace ultraviolet light through the upper atmosphere; helpful ozone high up is not the same issue as ozone pollution near the ground."
+      },
+      {
+       "id": "climate-over-time",
+       "name": "What a Place's Climate Describes",
+       "wiki": "Climate",
+       "note": "Read long-term monthly temperature and rainfall charts for two places; climate describes typical ranges and patterns, not just a single average."
+      },
+      {
+       "id": "climate-zones",
+       "name": "Comparing Earth's Climate Zones",
+       "wiki": "Köppen climate classification",
+       "note": "Match simple temperature and rainfall patterns to a map; latitude alone does not determine a climate zone."
+      },
+      {
+       "id": "greenhouse-effect",
+       "name": "Why Earth Holds Some Warmth",
+       "wiki": "Greenhouse effect",
+       "note": "Trace incoming sunlight and outgoing infrared energy; the atmosphere does not work exactly like a glass greenhouse."
+      },
+      {
+       "id": "climate-change",
+       "name": "How Earth's Climate Is Changing",
+       "wiki": "Climate change",
+       "note": "Compare long-term records and explain the role of added greenhouse gases; one storm or cold day cannot show the overall trend by itself."
+      },
+      {
+       "id": "soil",
+       "name": "Soil: More Than Crushed Rock",
+       "wiki": "Soil",
+       "note": "Identify minerals, organic material, air, and water in a diagram; soil is not just small bits of rock."
+      },
+      {
+       "id": "soil-horizons",
+       "name": "Reading Layers in Soil",
+       "wiki": "Soil horizon",
+       "note": "Compare pictured soil profiles and organic-rich top layers; not every place has the same sequence or thicknesses."
+      },
+      {
+       "id": "soil-texture",
+       "name": "Sand, Silt, and Clay in Soil",
+       "wiki": "Soil texture",
+       "note": "Compare particle sizes to explain why soils feel different; soil texture is not the same as the color of the soil."
+      },
+      {
+       "id": "ocean-currents",
+       "name": "Rivers of Moving Seawater",
+       "wiki": "Ocean current",
+       "note": "Follow broad surface and deep flows on diagrams; currents are not the same as rhythmic rises and falls of tides."
+      },
+      {
+       "id": "ocean-upwelling",
+       "name": "When Deep Ocean Water Rises",
+       "wiki": "Upwelling",
+       "note": "Trace surface water moving aside and deep water bringing nutrients upward; this is not a tide or a wave crest."
+      },
+      {
+       "id": "ocean-salinity",
+       "name": "Why Seawater Is Not Equally Salty Everywhere",
+       "wiki": "Salinity",
+       "note": "Compare places with evaporation, rain, and freshwater inflow; oceans do not have one fixed saltiness everywhere."
+      }
+     ]
+    },
+    {
+     "id": "earth-and-space-space",
+     "name": "Space",
+     "topics": [
+      {
+       "id": "nebulae",
+       "name": "Nebulae: Clouds Between the Stars",
+       "wiki": "Nebula",
+       "note": "Compare a star-forming cloud and a cloud left by a dying star; not all nebulae have the same origin."
+      },
+      {
+       "id": "protostars",
+       "name": "How a Star Begins to Form",
+       "wiki": "Protostar",
+       "note": "Trace material falling inward and collecting; a bright young object need not yet be steadily fusing hydrogen in its core."
+      },
+      {
+       "id": "main-sequence-stars",
+       "name": "A Star's Longest Chapter",
+       "wiki": "Main sequence",
+       "note": "Follow a star powered by hydrogen fusion in its core; fusion is not ordinary burning with oxygen."
+      },
+      {
+       "id": "red-giants",
+       "name": "When a Star Swells into a Red Giant",
+       "wiki": "Red giant",
+       "note": "Show one later stage of a Sun-like star; redder color can mean a cooler surface even when the star shines more brightly overall."
+      },
+      {
+       "id": "white-dwarfs",
+       "name": "White Dwarfs: Small, Hot Star Remnants",
+       "wiki": "White dwarf",
+       "note": "Trace a Sun-like star leaving behind a dense core; a white dwarf is not a new small star still powered by ordinary core fusion."
+      },
+      {
+       "id": "supernovae",
+       "name": "Supernovae: When Stars Explode",
+       "wiki": "Supernova",
+       "note": "Contrast a massive star's core collapse with an explosion involving a white dwarf; most stars do not finish this way."
+      },
+      {
+       "id": "neutron-stars",
+       "name": "Neutron Stars: A Lot of Mass in a Small Place",
+       "wiki": "Neutron star",
+       "note": "Compare the size of a neutron star with a city in a drawing; small size does not mean low mass."
+      },
+      {
+       "id": "black-holes",
+       "name": "Black Holes and Their Boundaries",
+       "wiki": "Black hole",
+       "note": "Use an event horizon diagram and clues from nearby objects; black holes do not act like vacuum cleaners across space."
+      },
+      {
+       "id": "accretion-disks",
+       "name": "Spinning Disks Around Space Objects",
+       "wiki": "Accretion disk",
+       "note": "Follow material in a disk around a young star or black hole; light from a black hole's surroundings is not coming from inside its horizon."
+      },
+      {
+       "id": "binary-stars",
+       "name": "Two Stars Sharing an Orbit",
+       "wiki": "Binary star",
+       "note": "Draw both stars going around a shared center of mass; two dots near each other in the sky are not necessarily a pair."
+      },
+      {
+       "id": "open-star-clusters",
+       "name": "Groups of Stars Born Together",
+       "wiki": "Open cluster",
+       "note": "Compare the Pleiades with an unrelated star pattern; an open cluster is not a galaxy or just a shape people imagined."
+      },
+      {
+       "id": "spiral-galaxies",
+       "name": "What Makes a Spiral Galaxy?",
+       "wiki": "Spiral galaxy",
+       "note": "Spot a flat disk, arms, and a central region; spiral arms are not solid blades spinning together."
+      },
+      {
+       "id": "elliptical-galaxies",
+       "name": "Galaxies Without Spiral Arms",
+       "wiki": "Elliptical galaxy",
+       "note": "Compare rounded and stretched examples; a smooth appearance does not mean the galaxy has few stars."
+      },
+      {
+       "id": "galaxy-mergers",
+       "name": "When Galaxies Meet",
+       "wiki": "Galaxy merger",
+       "note": "Use simulations to see gravity reshape two galaxies; most individual stars miss one another because the spaces between them are so large."
+      },
+      {
+       "id": "reading-starlight",
+       "name": "What Starlight Can Tell Us",
+       "wiki": "Astronomical spectroscopy",
+       "note": "Read a simplified spectrum with matching line patterns; a star's visible color alone does not identify all its ingredients."
+      },
+      {
+       "id": "hubble-space-telescope",
+       "name": "Hubble's View from Above the Air",
+       "wiki": "Hubble Space Telescope",
+       "note": "Show a picture sharpened by observing above turbulent air; Hubble orbits Earth rather than traveling out to its targets."
+      },
+      {
+       "id": "james-webb-space-telescope",
+       "name": "Webb's Infrared View",
+       "wiki": "James Webb Space Telescope",
+       "note": "Compare infrared and visible images of dusty space; the colors in an infrared picture can be assigned to show data our eyes cannot see directly."
+      },
+      {
+       "id": "io-moon",
+       "name": "Io: A Moon with Active Volcanoes",
+       "wiki": "Io (moon)",
+       "note": "Connect Io's changing tidal squeeze to internal heat; its volcanoes are not powered by Earth-style plate movement."
+      },
+      {
+       "id": "europa-moon",
+       "name": "Europa: Clues Beneath the Ice",
+       "wiki": "Europa (moon)",
+       "note": "Compare surface cracks and magnetic clues for a hidden ocean; possible liquid water does not mean life has been found."
+      },
+      {
+       "id": "titan-moon",
+       "name": "Titan: A Moon with Lakes and an Atmosphere",
+       "wiki": "Titan (moon)",
+       "note": "Compare Titan's methane-rich lakes with Earth's water lakes; similar shapes do not mean the lakes contain the same liquid."
+      },
+      {
+       "id": "enceladus-moon",
+       "name": "Enceladus: Jets from an Icy Moon",
+       "wiki": "Enceladus",
+       "note": "Trace icy plumes from cracks near the south pole; these jets are not smoke from fire."
+      },
+      {
+       "id": "comets",
+       "name": "Comets and Their Tails",
+       "wiki": "Comet",
+       "note": "Follow an icy object as it nears the Sun; a tail points generally away from the Sun rather than always trailing behind the comet's motion."
+      },
+      {
+       "id": "kuiper-belt",
+       "name": "The Icy Belt Beyond Neptune",
+       "wiki": "Kuiper belt",
+       "note": "Locate Pluto and other icy bodies past Neptune; the belt is not a solid ring you could stand on."
+      },
+      {
+       "id": "exoplanets",
+       "name": "Planets Beyond Our Solar System",
+       "wiki": "Exoplanet",
+       "note": "Compare different planets found around other stars; being planet-sized or in a promising orbit does not establish that a planet is Earth-like."
+      },
+      {
+       "id": "finding-planets-by-starlight-dips",
+       "name": "Finding Planets by Dips in Starlight",
+       "wiki": "Methods of detecting exoplanets",
+       "note": "Read a brightness graph for recurring dips; a single dip is not enough to establish that a planet caused it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plants",
+   "name": "Plants",
+   "blurb": "Get to know the green neighbors that sprout, climb, flower, and feed us.",
+   "color": "#3F6A3A",
+   "chapters": [
+    {
+     "key": "s1",
+     "label": "Meet it",
+     "labelEs": "Conócelo"
+    },
+    {
+     "key": "s2",
+     "label": "Parts",
+     "labelEs": "Partes"
+    },
+    {
+     "key": "s3",
+     "label": "How it grows",
+     "labelEs": "Cómo crece"
+    },
+    {
+     "key": "s4",
+     "label": "Where it lives",
+     "labelEs": "Dónde vive"
+    },
+    {
+     "key": "s5",
+     "label": "Surprise!",
+     "labelEs": "¡Sorpresa!"
+    }
+   ],
+   "groups": [
+    {
+     "id": "plants-plant-kinds",
+     "name": "Kinds of Plants",
+     "topics": [
+      {
+       "id": "flowering-plants",
+       "name": "Flowering Plants: From Grasses to Garden Flowers",
+       "wiki": "Flowering plant",
+       "note": "Compare showy flowers with grass flowers; a flowering plant need not have colorful petals."
+      },
+      {
+       "id": "conifers",
+       "name": "Conifers: Plants That Usually Make Cones",
+       "wiki": "Conifer",
+       "note": "Compare needle and scale leaves and pictured seed cones; not all conifers keep their leaves year-round."
+      },
+      {
+       "id": "grasses",
+       "name": "Grasses Beyond the Lawn",
+       "wiki": "Poaceae",
+       "note": "Compare lawn grass, wheat, and bamboo flower structures; not every narrow-leaved plant is a grass."
+      },
+      {
+       "id": "legumes",
+       "name": "Legumes: Plants in the Pea Family",
+       "wiki": "Fabaceae",
+       "note": "Compare pods and root partnerships in familiar legumes; not every pod-shaped fruit belongs to the pea family."
+      },
+      {
+       "id": "orchids",
+       "name": "Orchids and Their Many Flower Shapes",
+       "wiki": "Orchid",
+       "note": "Compare orchid flowers and places they grow; an orchid growing on a tree is not necessarily taking food from it."
+      },
+      {
+       "id": "succulent-plants",
+       "name": "Succulents Store Water in Their Tissues",
+       "wiki": "Succulent plant",
+       "note": "Compare thick water-storing leaves and stems across unrelated plants; not every succulent is a cactus."
+      },
+      {
+       "id": "water-plants",
+       "name": "Plants That Live in Water",
+       "wiki": "Aquatic plant",
+       "note": "Compare floating, submerged, and partly above-water leaves; a plant living in water is not necessarily algae."
+      },
+      {
+       "id": "climbing-plants",
+       "name": "How Vines Climb",
+       "wiki": "Vine",
+       "note": "Compare twining stems, tendrils, and clinging roots; climbing plants do not all use the same part and need not steal food."
+      },
+      {
+       "id": "carnivorous-plants",
+       "name": "Why Some Plants Trap Insects",
+       "wiki": "Carnivorous plant",
+       "note": "Explain that prey supplies nutrients and sunlight still powers sugar-making; trapping insects is not how these plants get most of their energy."
+      }
+     ]
+    },
+    {
+     "id": "plants-plant-profiles",
+     "name": "Familiar Plants and Trees",
+     "topics": [
+      {
+       "id": "common-sunflower",
+       "name": "Common Sunflower",
+       "wiki": "Common sunflower",
+       "note": "Look for the many small flowers in one sunflower head; mature heads do not generally turn with the Sun all day."
+      },
+      {
+       "id": "common-dandelion",
+       "name": "Common Dandelion",
+       "wiki": "Taraxacum officinale",
+       "note": "Compare the flower head and the seed-carrying puff; each yellow head is made of many little flowers."
+      },
+      {
+       "id": "garden-pea",
+       "name": "Garden Pea",
+       "wiki": "Pea",
+       "note": "Follow tendrils, flowers, and pods on the same plant; the edible round peas are seeds, not tiny fruits."
+      },
+      {
+       "id": "common-bean",
+       "name": "Common Bean",
+       "wiki": "Phaseolus vulgaris",
+       "note": "Compare bush beans and climbing beans; green beans and some dry beans can be varieties of one species."
+      },
+      {
+       "id": "tomato-plant",
+       "name": "Tomato Plant",
+       "wiki": "Tomato",
+       "note": "Follow the flower's base swelling into a fruit; fruit in botany and vegetable in cooking can describe the same tomato."
+      },
+      {
+       "id": "potato-plant",
+       "name": "Potato Plant",
+       "wiki": "Potato",
+       "note": "Trace potatoes growing on underground stems; a potato tuber is not a root, and its eyes are buds."
+      },
+      {
+       "id": "carrot-plant",
+       "name": "Carrot Plant",
+       "wiki": "Carrot",
+       "note": "Follow the thick taproot and later flower stalk; familiar orange carrots are not the only color."
+      },
+      {
+       "id": "garden-strawberry",
+       "name": "Garden Strawberry",
+       "wiki": "Strawberry",
+       "note": "Look closely at the dots on the outside; the dots are small fruits containing seeds, not bare seeds stuck on a berry."
+      },
+      {
+       "id": "watermelon-plant",
+       "name": "Watermelon Plant",
+       "wiki": "Watermelon",
+       "note": "Trace a ground-running vine from flower to fruit; seedless melons can still have soft seed coats and need suitable pollination for fruit set."
+      },
+      {
+       "id": "maize-plant",
+       "name": "Maize: The Corn Plant",
+       "wiki": "Maize",
+       "note": "Trace pollen from the tassel to the silks; each silk typically leads to an ovule that can become a kernel."
+      },
+      {
+       "id": "rice-plant",
+       "name": "Rice Plant",
+       "wiki": "Rice",
+       "note": "Compare paddies and dry-ground rice growing; flooding is one growing method, not a requirement for every kind of rice."
+      },
+      {
+       "id": "moso-bamboo",
+       "name": "Moso Bamboo",
+       "wiki": "Phyllostachys edulis",
+       "note": "Look at joints and new shoots in a tall grove; a sturdy, tree-sized bamboo is still a grass."
+      },
+      {
+       "id": "english-lavender",
+       "name": "English Lavender",
+       "wiki": "Lavandula angustifolia",
+       "note": "Look for clusters of small flowers visited by insects; the common name does not mean the species originated in England."
+      },
+      {
+       "id": "florists-tulip",
+       "name": "Florist's Tulip",
+       "wiki": "Tulipa gesneriana",
+       "note": "Use a cutaway drawing to show the bulb as a short shoot with storage leaves; it is not a seed."
+      },
+      {
+       "id": "venus-flytrap",
+       "name": "Venus Flytrap",
+       "wiki": "Venus flytrap",
+       "note": "Trace how repeated touches of trigger hairs can close a leaf; use pictures rather than setting off a living trap."
+      },
+      {
+       "id": "white-water-lily",
+       "name": "White Water Lily",
+       "wiki": "Nymphaea alba",
+       "note": "Trace long stalks from sediment to floating leaves; the plant is not normally floating loose like duckweed."
+      },
+      {
+       "id": "aloe-vera",
+       "name": "Aloe Vera",
+       "wiki": "Aloe vera",
+       "note": "Look at thick leaves and compare them with cactus stems; fleshy leaves do not make aloe a cactus or a home medical remedy."
+      },
+      {
+       "id": "english-ivy",
+       "name": "English Ivy",
+       "wiki": "Hedera helix",
+       "note": "Compare climbing juvenile growth and flowering adult growth; clinging rootlets attach to a surface rather than feeding from host trees."
+      },
+      {
+       "id": "apple-tree",
+       "name": "Apple Tree",
+       "wiki": "Apple",
+       "note": "Compare seeds and branches grafted onto rootstock; a seed from a named apple variety usually does not reproduce that same variety."
+      },
+      {
+       "id": "sugar-maple",
+       "name": "Sugar Maple",
+       "wiki": "Acer saccharum",
+       "note": "Look at paired winged fruits and trace sap as the source of maple syrup; sap is not already thick syrup inside the tree."
+      },
+      {
+       "id": "english-oak",
+       "name": "English Oak",
+       "wiki": "Quercus robur",
+       "note": "Recognize lobed leaves and acorns on little stalks; an acorn is a fruit containing a seed, not an oak flower."
+      },
+      {
+       "id": "coast-redwood",
+       "name": "Coast Redwood",
+       "wiki": "Sequoia sempervirens",
+       "note": "Compare a great height with tiny seed cones and look at its foggy habitat; coast redwood is a different species from giant sequoia."
+      },
+      {
+       "id": "scots-pine",
+       "name": "Scots Pine",
+       "wiki": "Pinus sylvestris",
+       "note": "Identify needles in pairs and look for pollen and seed cones; an evergreen tree still sheds old needles."
+      },
+      {
+       "id": "coconut-palm",
+       "name": "Coconut Palm",
+       "wiki": "Coconut",
+       "note": "Trace the fibrous fruit coat and floating dispersal; a coconut is a fibrous drupe rather than a true botanical nut."
+      },
+      {
+       "id": "ginkgo-tree",
+       "name": "Ginkgo Tree",
+       "wiki": "Ginkgo biloba",
+       "note": "Notice fan-shaped leaves and a branch of seed plants without close living relatives; the fleshy seed covering is not a fruit."
+      },
+      {
+       "id": "african-baobab",
+       "name": "African Baobab",
+       "wiki": "Adansonia digitata",
+       "note": "Look at the broad trunk, seasonal leaves, and hanging fruits; a leafless baobab in a dry season is not necessarily dead."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "technology",
+   "name": "Technology",
+   "blurb": "Explore tools people make to solve problems, from turning gears to sharing information.",
+   "color": "#4F608C",
+   "chapters": [
+    {
+     "key": "s1",
+     "label": "Meet the tool",
+     "labelEs": "Conoce la herramienta"
+    },
+    {
+     "key": "s2",
+     "label": "The job",
+     "labelEs": "Su función"
+    },
+    {
+     "key": "s3",
+     "label": "How it works",
+     "labelEs": "Cómo funciona"
+    },
+    {
+     "key": "s4",
+     "label": "Use it wisely",
+     "labelEs": "Úsala con cuidado"
+    },
+    {
+     "key": "s5",
+     "label": "What’s next",
+     "labelEs": "Qué sigue"
+    }
+   ],
+   "groups": [
+    {
+     "id": "technology-coding-ideas",
+     "name": "Coding Ideas",
+     "topics": [
+      {
+       "id": "variables-in-code",
+       "name": "Remembering Values with Variables",
+       "wiki": "Variable (high-level programming language)",
+       "note": "Use a named score in a simple game model; the name can stay the same as the value changes."
+      },
+      {
+       "id": "coding-decisions",
+       "name": "When Code Makes a Choice",
+       "wiki": "Conditional (computer programming)",
+       "note": "Draw a choice for whether a game character has a key; a condition is a rule, not the computer guessing what the player wants."
+      },
+      {
+       "id": "coding-loops",
+       "name": "Loops: Doing Something Again",
+       "wiki": "Loop (statement)",
+       "note": "Use a drawing program that repeats a movement; explain that a loop needs a stopping rule unless it is intended to run continuously."
+      },
+      {
+       "id": "functions-in-code",
+       "name": "Giving a Set of Instructions a Name",
+       "wiki": "Function (computer programming)",
+       "note": "Build a reusable draw-a-shape example with an input; defining a function does not run it until it is called."
+      },
+      {
+       "id": "arrays-and-lists",
+       "name": "Keeping an Ordered List in Code",
+       "wiki": "Array (data structure)",
+       "note": "Use a list of game items and positions; the first position's number is a convention, not always one."
+      },
+      {
+       "id": "debugging-code",
+       "name": "Finding and Fixing a Bug",
+       "wiki": "Debugging",
+       "note": "Trace a character taking a wrong turn and test one explanation; a bug is not necessarily a typing or syntax mistake."
+      }
+     ]
+    },
+    {
+     "id": "technology-robotics",
+     "name": "Robotics",
+     "topics": [
+      {
+       "id": "robot-actuators",
+       "name": "Parts That Make Robots Move",
+       "wiki": "Actuator",
+       "note": "Trace a command to a moving part in a robot diagram; a sensor detects something, while an actuator acts on it."
+      },
+      {
+       "id": "robot-end-effectors",
+       "name": "Grippers and Other Robot Tools",
+       "wiki": "Robot end effector",
+       "note": "Compare a suction cup and a soft gripper for different objects; robots do not have to copy the shape of a hand."
+      },
+      {
+       "id": "feedback-in-machines",
+       "name": "Machines That Check What Happened",
+       "wiki": "Feedback",
+       "note": "Compare a robot correcting its path with one repeating fixed turns; feedback uses a new measurement, not just a repeated instruction."
+      },
+      {
+       "id": "factory-robots",
+       "name": "Robots on a Factory Line",
+       "wiki": "Industrial robot",
+       "note": "Follow a robot moving parts between two stations on a factory line; doing a task precisely does not mean it can do every task or work safely beside people without precautions."
+      },
+      {
+       "id": "robotic-prostheses",
+       "name": "Prosthetic Limbs That Respond to Signals",
+       "wiki": "Prosthesis",
+       "note": "Use a diagram to show muscle signals operating a powered hand; different people prefer different tools, and a prosthesis need not be powered."
+      }
+     ]
+    },
+    {
+     "id": "technology-engineered-materials",
+     "name": "Engineered Materials",
+     "topics": [
+      {
+       "id": "polymers",
+       "name": "Polymers: Materials Made of Long Chains",
+       "wiki": "Polymer",
+       "note": "Compare flexible and stiff chain arrangements; polymers also occur in nature and are not all disposable plastics."
+      },
+      {
+       "id": "composite-materials",
+       "name": "Combining Materials for a Job",
+       "wiki": "Composite material",
+       "note": "Compare fibers and surrounding material in a bike frame cutaway; the parts remain distinct rather than becoming one new chemical element."
+      },
+      {
+       "id": "elastomers",
+       "name": "Rubbery Materials That Recover Their Shape",
+       "wiki": "Elastomer",
+       "note": "Compare rubbery material with a stiff material of the same shape; the focus is material selection, not the operation of a spring."
+      },
+      {
+       "id": "shape-memory-alloys",
+       "name": "Metal That Returns to a Chosen Shape",
+       "wiki": "Shape-memory alloy",
+       "note": "Use a picture sequence of a wire recovering a trained shape as it warms; ordinary bent metal does not behave this way."
+      },
+      {
+       "id": "smart-windows",
+       "name": "Windows That Can Change Their Tint",
+       "wiki": "Smart glass",
+       "note": "Compare a switchable pane in clear and shaded settings; not all smart windows do this the same way or generate electricity."
+      }
+     ]
+    },
+    {
+     "id": "technology-energy-systems",
+     "name": "Energy Technology",
+     "topics": [
+      {
+       "id": "heat-pumps",
+       "name": "How a Heat Pump Moves Warmth",
+       "wiki": "Heat pump",
+       "note": "Trace energy into and out of a home in a diagram; the device uses electricity to move heat rather than simply making all the heat itself."
+      },
+      {
+       "id": "fuel-cells",
+       "name": "Fuel Cells Keep Working as Fuel Arrives",
+       "wiki": "Fuel cell",
+       "note": "Compare a fuel cell supplied from outside with a battery holding its own reactants; fuel cells are not a source of free energy."
+      },
+      {
+       "id": "flywheel-energy-storage",
+       "name": "Storing Energy in a Spinning Wheel",
+       "wiki": "Flywheel energy storage",
+       "note": "Track electricity going in, a spinning wheel holding energy, and electricity coming out; the wheel slows as useful energy is withdrawn."
+      },
+      {
+       "id": "pumped-storage-hydropower",
+       "name": "Saving Energy by Pumping Water Uphill",
+       "wiki": "Pumped-storage hydroelectricity",
+       "note": "Trace the charge and discharge trips between reservoirs; pumped storage uses more electricity than it later returns."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+  "digest": "37d9621345ee1257e68a84aaa4ab5c67aab140827779db90444f849f32bc627f",
+  "entries": {
+    "praying-mantis": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Mantis",
+          "url": "https://en.wikipedia.org/wiki/Mantis"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Mantodea classification",
+          "url": "https://api.gbif.org/v1/species/match?name=Mantodea&rank=order"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Groups within Mantodea",
+          "url": "https://api.gbif.org/v1/species/788/children?limit=100"
+        },
+        {
+          "title": "A Novel Form of Stereo Vision in the Praying Mantis: abstract indexed by OpenAlex",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.cub.2018.01.012"
+        }
+      ],
+      "fixes": [
+        "Made the broad mantis scope explicit in Level 2. GBIF confirms Mantodea in Insecta and lists multiple families, supporting the retained family value multiple.",
+        "Rephrased the species-dependent five-to-ten-molt growth example in original, shorter wording; Wikipedia supports the range.",
+        "Replaced implausible winter quiz distractors while retaining the source-supported egg-protection answer."
+      ],
+      "uncertain": [
+        "The cited vision abstract supports distance judgments from changing images, but does not establish windblown-leaf effects across mantis species."
+      ],
+      "level1Differences": [
+        "The European mantis reference is narrower than the text about many kinds of mantises. Use an order-wide reference or clearly label European mantis facts as examples; Wikipedia and GBIF support the Mantodea scope.",
+        "Qualify spring hatching as a temperate-climate pattern, rather than a rule for every mantis. Wikipedia distinguishes seasonal reproduction in temperate regions from reproduction throughout the year in tropical regions."
+      ]
+    },
+    "firefly": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Firefly",
+          "url": "https://en.wikipedia.org/wiki/Firefly"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Lampyridae",
+          "url": "https://api.gbif.org/v1/species/match?name=Lampyridae&rank=family"
+        },
+        {
+          "title": "Xerces Society: Fireflies",
+          "url": "https://www.xerces.org/endangered-species/fireflies"
+        },
+        {
+          "title": "Behavioral responses of bioluminescent fireflies to artificial light at night",
+          "url": "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2022.946640/full"
+        }
+      ],
+      "fixes": [
+        "Expanded both adult-diet accounts to include insect-eating adults alongside nectar or pollen feeders and nonfeeding adults, as documented in Wikipedia.",
+        "Added a plain-language explanation of ATP's energy-supplying role, supported by the light-production account.",
+        "Identified six glowing evenings as a median and defined that statistic. Kept the comparison limited to female European glowworms in one field study and explained its interpretation as reduced mating success, following the 2022 review."
+      ],
+      "uncertain": [
+        "The review reports different responses under different lighting and experimental conditions; the glowworm field-study result is not a prediction for every firefly.",
+        "Population recovery over multiple generations remains an open investigation here; Xerces notes scarce long-term monitoring and substantial data gaps."
+      ],
+      "level1Differences": [
+        "The family-wide carnivore diet label conflicts with nectar-feeding, pollen-feeding, and nonfeeding adults. Wikipedia supports describing diets by life stage and species instead.",
+        "Qualify soil egg-laying and terrestrial larval shelter as common patterns rather than universal rules. Wikipedia describes Aquatica leii laying eggs on emergent aquatic plants, with young entering water after hatching.",
+        "Clarify that the larval stage can last months or years rather than implying development finishes within one season. Wikipedia reports two or more years for some species."
+      ]
+    },
+    "tarantula": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Tarantula",
+          "url": "https://en.wikipedia.org/wiki/Tarantula"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Theraphosidae",
+          "url": "https://api.gbif.org/v1/species/match?name=Theraphosidae&rank=family"
+        },
+        {
+          "title": "Smithsonian's National Zoo: Goliath bird-eating tarantula",
+          "url": "https://nationalzoo.si.edu/animals/goliath-bird-eating-tarantula"
+        },
+        {
+          "title": "Wikipedia: Brachypelma hamorii",
+          "url": "https://en.wikipedia.org/wiki/Brachypelma_hamorii"
+        }
+      ],
+      "fixes": [
+        "Made the family-wide scope explicit in Level 2 instead of implying the red-kneed species alone. GBIF confirms Theraphosidae in Arachnida and Araneae.",
+        "Explained spiderlings at first mention in Level 2, consistent with the Smithsonian development account.",
+        "Replaced implausible silk and molting quiz distractors while preserving the supported answers about burrow reinforcement and growth."
+      ],
+      "uncertain": [
+        "The references do not establish how soil moisture changes prey-detection distance across burrowing species; that remains the investigation question.",
+        "The Smithsonian's approximately 28-centimeter leg span and five or six first-year molts describe the Goliath bird-eating tarantula, not every member of Theraphosidae."
+      ],
+      "level1Differences": [
+        "The Brachypelma hamorii reference covers a terrestrial Mexican species, while Level 1 describes tarantulas across habitats and continents. Use a family-wide reference and retain B. hamorii only as an explicitly labeled example; Wikipedia's species and family accounts and GBIF support this distinction."
+      ]
+    }
+  }
+}

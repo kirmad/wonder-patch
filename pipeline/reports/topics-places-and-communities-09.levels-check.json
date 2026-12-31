@@ -1,0 +1,69 @@
+{
+  "digest": "8253ccd1d12464df9229e1e07ed36d604f971b3b8b8086a0f04def9cd06b91ba",
+  "entries": {
+    "democracy": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "United Nations: Democracy",
+          "url": "https://www.un.org/en/global-issues/democracy"
+        },
+        {
+          "title": "Swiss federal information portal: The referendum",
+          "url": "https://www.ch.ch/en/votes-and-elections/referendum/"
+        },
+        {
+          "title": "International IDEA: Voter Turnout Database",
+          "url": "https://www.idea.int/data-tools/data/voter-turnout-database"
+        },
+        {
+          "title": "MIT Election Data and Science Lab: Voter Turnout",
+          "url": "https://electionlab.mit.edu/research/voter-turnout"
+        }
+      ],
+      "fixes": [
+        "Clarified the national optional referendum mechanism: the Swiss government requires 50,000 valid signatures to be collected, verified, and submitted within 100 days after publication, not merely gathered by that deadline.",
+        "Defined optional referendum in context and retained the distinction between signing a request and voting on the law. The Swiss source confirms the 1874 introduction date and the majority-vote rule for this procedure.",
+        "Made turnout's first explanation explicitly describe a share with a stated comparison group, consistent with International IDEA and MIT. Added MIT as evidence for measurement limits, participation costs, and cautious interpretation of turnout changes.",
+        "Replaced the secret-ballot quiz's implausible distractors with different voting-support mechanisms; the UN supports the correct answer about private voting. Rechecked both levels' answer keys, including 50,100 minus 200 equaling 49,900 valid signatures."
+      ],
+      "uncertain": [
+        "The effect of easier voting access on turnout is not a universal settled quantity. MIT reports mixed reform findings and causal uncertainty; the comparison example and open question remain conditional."
+      ],
+      "level1Differences": []
+    },
+    "constitutions": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "National Archives: The Constitution of the United States",
+          "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+        },
+        {
+          "title": "National Archives: The Bill of Rights",
+          "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript"
+        },
+        {
+          "title": "Wikipedia: Constitution of the United Kingdom",
+          "url": "https://en.wikipedia.org/wiki/Constitution_of_the_United_Kingdom"
+        },
+        {
+          "title": "Wikipedia: Convention (political norm)",
+          "url": "https://en.wikipedia.org/wiki/Convention_(political_norm)"
+        }
+      ],
+      "fixes": [
+        "Clarified that both chambers must approve the same bill and that a bill can sometimes become law without a presidential signature, as Article I, Section 7 provides.",
+        "Removed the implication that every veto returns a bill to Congress. Limited the override explanation and quiz to returned vetoes, with two thirds voting in each chamber and a majority present under Article I, Sections 5 and 7.",
+        "Replaced vague agreement from most states with Article V's three-quarters ratification requirement. Added that Congress selects the ratification method and that at least 38 of 50 states must approve.",
+        "Clarified that First Amendment protections limit government power. The National Archives text also confirms peaceful assembly protections and the first ten amendments' ratification in 1791.",
+        "Replaced the inaccessible UCL reference with independently read MediaWiki extracts on the UK constitution and constitutional conventions. Updated evidence notes to match those sources, which distinguish laws, court decisions, and non-legally-enforced conventions.",
+        "Simplified the separation-of-powers explanation and rechecked glossary introductions, cross-level consistency, and all quiz answer keys."
+      ],
+      "uncertain": [
+        "The consequences of collecting the UK's main constitutional rules into one document remain hypothetical. The sources establish current arrangements, not a certain effect on accountability."
+      ],
+      "level1Differences": []
+    }
+  }
+}

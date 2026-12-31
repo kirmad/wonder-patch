@@ -1,0 +1,100 @@
+{
+  "mierasaurus": {
+    "checked": true,
+    "fixes": [
+      "About 11 meters in the main text, but 11.5 meters in the facts -> about 11.5 meters in both places. The fetched Open Paleo record explicitly gives this estimate: https://open-paleo.org/genus/mierasaurus/ .",
+      "Compared the remaining anatomy, heart-shaped rear teeth, different front teeth, plant-eating interpretation, Utah locality, Early Cretaceous age, Turiasaurus relationship, preserved skull and hindlimb, mud interpretation, glossary meanings, comparison, and all quiz answers against the English Wikipedia API extract and the original description: https://pmc.ncbi.nlm.nih.gov/articles/PMC5662694/ . No further factual corrections were needed."
+    ],
+    "unsure": [
+      "The original description discusses conflicting rock-age evidence, so Early Cretaceous remains preferable to a precise numerical range.",
+      "The length is an estimate, the bus comparison is approximate, and the particular plants eaten remain unknown."
+    ]
+  },
+  "nigersaurus": {
+    "checked": true,
+    "fixes": [
+      "One skeleton measured about nine meters when pieced together -> scientists combined several partial skeletons into a nine-meter model. The study explicitly describes combining and scaling partial skeletons: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0001230 .",
+      "About 115 to 105 million years ago -> Early Cretaceous, over 100 million years ago. The fetched English Wikipedia API text gives conflicting numerical ranges in its introduction and paleoenvironment section; the original study supports Early Cretaceous.",
+      "Compared the short neck, broad mouth, more than 500 teeth including replacements, tooth wear, inferred low feeding and ferns, Niger locality, fragile skull, scan-assisted reconstruction, glossary meanings, approximate car comparison, and every quiz answer with the English Wikipedia API extract and the fetched original study. These claims were supported."
+    ],
+    "unsure": [
+      "The exact numerical age is inconsistent across the fetched Wikipedia article, so the child-facing text avoids a narrow range.",
+      "Habitual head position remains disputed; low feeding and specific food plants remain interpretations, not direct observations."
+    ]
+  },
+  "opisthocoelicaudia": {
+    "checked": true,
+    "fixes": [
+      "Hollow tail-bone ends and a definition mixing concavity with empty interiors -> cupped ends, defined as curving inward like a bowl. The English Wikipedia API extract describes rear-facing concave joint surfaces, not empty bones: https://en.wikipedia.org/wiki/Opisthocoelicaudia . The activity now illustrates that same shape.",
+      "Skeleton without its head or neck -> skeleton missing its skull and most neck bones. Updated the corresponding quiz question and explanation. The fetched article notes a later interpretation that the preserved vertebral column includes the first neck vertebra.",
+      "Compared the name meaning, tail-joint orientation, four-legged build, plant-eating inference, possible rearing, Gobi locality, Late Cretaceous age, length estimate and approximate bus comparison, tooth marks and their interpretation, skull uncertainty, glossary meaning, and every quiz answer with the English Wikipedia API extract."
+    ],
+    "unsure": [
+      "Rearing on the hind legs is a hypothesis, and the skull is not known.",
+      "Length estimates differ, and the relationship to Nemegtosaurus remains debated.",
+      "The original-description PDF could not be retrieved; the factual comparison used the fetched English Wikipedia text, including its discussion of later studies."
+    ]
+  },
+  "rapetosaurus": {
+    "checked": true,
+    "fixes": [
+      "One mark showed when the baby hatched -> one mark helped scientists spot when the baby hatched. This avoids implying a known calendar date; the study abstract reports hatching lines in the bones: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:27102482&format=json&resultType=core .",
+      "Compared the four-legged plant-eating build, neck and tail, 15-meter adult estimate, approximate car comparison, eight-meter juvenile, substantial juvenile skeleton, Madagascar locality, 70-to-66-million-year age, baby bone evidence, growth marks, rapid growth, early mobility inference, glossary meanings, and all quiz answers against the English Wikipedia API extract and the fetched Europe PMC abstract for doi:10.1126/science.aaf1509."
+    ],
+    "unsure": [
+      "Adult lengths vary between estimates; the text explicitly presents 15 meters as one estimate.",
+      "Baby mobility is inferred from bone development, and the amount of parental care is not directly known."
+    ]
+  },
+  "saltasaurus": {
+    "checked": true,
+    "fixes": [
+      "It was about as long as a big school bus -> one estimate gives that comparison, and smaller estimates also exist. The museum gives 12 meters, while the English Wikipedia API text reports substantially smaller estimates too: https://www.nhm.ac.uk/discover/dino-directory/saltasaurus.html and https://en.wikipedia.org/wiki/Saltasaurus .",
+      "Compared the skin bones, different armor sizes, short limbs, plant diet, possible protective role, uncertain armor arrangement, Late Cretaceous age, Argentina and Salta geography, name origin, importance of the armor discovery, armor in relatives, glossary meanings, and every quiz answer with the fetched museum page and English Wikipedia API extract. No other corrections were needed."
+    ],
+    "unsure": [
+      "Body length varies substantially among published estimates.",
+      "The precise arrangement and functions of the skin bones are not fully established."
+    ]
+  },
+  "sarmientosaurus": {
+    "checked": true,
+    "fixes": [
+      "Downward nose position presented without a methodological caveat -> added that scientists debate how reliably ear anatomy shows head position. Replaced the head-position quiz with a question about balance. The English Wikipedia API extract notes this dispute: https://en.wikipedia.org/wiki/Sarmientosaurus .",
+      "Inner ear defined only through balance -> the inside part of an ear for hearing and balance. Both functions are discussed in the fetched museum account: https://carnegiemnh.org/press/scientists-unveil-sarmientosaurus-a-new-titanosaurian-dinosaur-from-argentina/ .",
+      "Compared the long-necked group, large eye sockets, inner-ear evidence, cautious low-feeding interpretation, unknown food plants, approximately 95-million-year age, Patagonia and southern Argentina locality, skull and partial neck, missing remainder, scans, glossary meanings, and all quiz answers with the English Wikipedia API extract and fetched Carnegie account. The approximately 12-meter estimate is also supported by the fetched Smithsonian report: https://www.smithsonianmag.com/smart-news/newly-discovered-dinosaur-species-had-great-eyesight-and-droopy-head-180958933/ ."
+    ],
+    "unsure": [
+      "Head posture and low feeding remain interpretations, and ear orientation alone cannot establish exact posture.",
+      "The full-body length is estimated from incomplete remains; the bus comparison is approximate."
+    ]
+  },
+  "turiasaurus": {
+    "checked": true,
+    "fixes": [
+      "Lived in Spain -> from what is now Spain in the summary, distinguishing the ancient locality from a modern country.",
+      "Upper front leg bone almost two meters long -> about 1.8 meters, including the quiz explanation. The original paper abstract reports a 1,790-millimeter humerus, retrieved through Crossref: https://api.crossref.org/works/10.1126/science.1132885 .",
+      "Compared the European giant description, 25-to-30-meter estimate, approximate bus and adult-height comparisons, plant diet and cautious neck-use statements, Jurassic age, Riodeva locality, relationship and relative age of Mierasaurus, preserved skull pieces, ribs, teeth and articulated forelimb, glossary meanings, and every quiz answer with the English Wikipedia API extracts for Turiasaurus and Mierasaurus, the fetched original abstract, the Mierasaurus study, and https://open-paleo.org/genus/turiasaurus/ ."
+    ],
+    "unsure": [
+      "Total length estimates vary widely; 25 to 30 meters remains explicitly one set of estimates.",
+      "The usual head height is not established, and the text avoids a precise numerical fossil age."
+    ]
+  },
+  "abdarainurus": {
+    "checked": true,
+    "fixes": [
+      "Ridges inside bones and hollow backs, including a quiz built on that technical wording -> directly documented fossil inventory: nine tail backbone pieces plus bones from beneath the tail. The English Wikipedia API extract identifies eight anterior vertebrae, one middle vertebra and several chevrons: https://en.wikipedia.org/wiki/Abdarainurus .",
+      "Unnumbered front-tail bones and one middle bone -> eight pieces near the start and one farther along. The replacement quiz checks that verified count rather than an inadequately supported internal feature.",
+      "Ridges glossary entry -> fossils, with a simple definition covering remains and traces. The related section uses the word fossils.",
+      "Quiz distractor about ridges -> a known fossil-locality distractor, with the question asking what remains unknown.",
+      "Notes on the age of the fossil site -> Reference notes on Abdarainurus, matching the actual scope of the fetched page: https://open-paleo.org/reference/averianov2020a/ .",
+      "Compared the sauropod identification, inferred long neck and plant diet, lack of known teeth, Mongolian locality, Late Cretaceous age with uncertain precision, sparse tail-only record, unestablished full size, glossary meanings, and every revised quiz answer with the fetched English Wikipedia API text and reference notes."
+    ],
+    "unsure": [
+      "The sparse remains do not establish full body size or exact food plants; the text avoids inventing a size comparison.",
+      "The rock age and precise evolutionary placement remain uncertain.",
+      "Publisher access to the original study failed; the report does not claim comparison with its unavailable full text."
+    ]
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "digest": "03e4fa7f1c35799c92f9825e32bd8e30f7be36d4736c79a44df108237baee3b8",
+  "entries": {
+    "fennec-fox": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Smithsonian National Zoo: Fennec fox",
+          "url": "https://nationalzoo.si.edu/animals/fennec-fox"
+        },
+        {
+          "title": "Animal Diversity Web: Vulpes zerda",
+          "url": "https://animaldiversity.org/accounts/Vulpes_zerda/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Vulpes zerda",
+          "url": "https://api.gbif.org/v1/species/match?name=Vulpes%20zerda"
+        }
+      ],
+      "fixes": [
+        "Replaced the unread, third-party-hosted IUCN PDF with independently read Smithsonian and university references. Replaced its stable-dune claim with ADW's account of roots supporting den walls.",
+        "Used a conservative North Africa and Sinai distribution statement rather than retaining unsupported western range endpoints.",
+        "Reworked the Level 2 den question so all three choices describe plausible problems. Confirmed answer keys, glossary usage, developmental measurements and GBIF classification."
+      ],
+      "uncertain": [
+        "Developmental timing varies between references: Smithsonian gives eye opening at 8-11 days and nursing for about 10 weeks; ADW describes broader variation. Retained approximate eye-opening language.",
+        "The reviewed sources do not quantify seasonal water contributions from insects versus plants; the Level 3 question does not presume a measured answer."
+      ],
+      "level1Differences": [
+        "Recheck 'one to four pups': Smithsonian gives two to five per litter, while ADW records one to six. Use a qualified typical range rather than excluding larger litters.",
+        "Recheck the four-month parental-care endpoint: ADW describes full independence at roughly six months. Smithsonian's roughly 10-week nursing period also supports a more precise alternative to 'about two months' of milk."
+      ]
+    },
+    "dromedary-camel": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Camelus dromedarius",
+          "url": "https://animaldiversity.org/accounts/Camelus_dromedarius/"
+        },
+        {
+          "title": "Merck Veterinary Manual: Approximate Gestation Periods",
+          "url": "https://www.merckvetmanual.com/reproductive-system/reproductive-system-introduction/the-reproductive-system-in-animals"
+        },
+        {
+          "title": "San Diego Zoo Wildlife Alliance Library: Camel Reproduction and Development",
+          "url": "https://ielc.libguides.com/sdzg/factsheets/extantcamels/reproduction"
+        },
+        {
+          "title": "Ancient and modern DNA reveal dynamics of domestication and cross-continental dispersal of the dromedary: Europe PMC abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1073/pnas.1519508113&format=json&resultType=core"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Camelus dromedarius",
+          "url": "https://api.gbif.org/v1/species/match?name=Camelus%20dromedarius"
+        }
+      ],
+      "fixes": [
+        "Changed pregnancy from about 15 months to about 13 months. Level 3 explicitly attributes the approximate 365-400-day camel range to veterinary tables; the zoo library independently gives 12-14 months.",
+        "Added the veterinary and zoo-library references, aligned the evidence description, and corrected the 2016 paper's title.",
+        "Replaced a misleading hump-storage distractor in the cud question. Confirmed 1.8-2-meter adult male shoulder measurements, the 1,083 living-animal study sample, southeastern Arabian ancestry, and GBIF classification."
+      ],
+      "uncertain": [
+        "ADW is internally inconsistent: its prose says 15 months, but its numerical pregnancy range is 370-440 days. Other reviewed references give shorter typical ranges; pregnancy is presented approximately.",
+        "The reviewed evidence does not establish Level 1's 2.4-meter shoulder-height maximum or 114-liter single-drink quantity. ADW describes males around 1.8-2 meters and drinking 100 liters in 10 minutes; these are not equivalent maximum measurements.",
+        "The 2016 study's indexed abstract supports the retained sample size and ancestry finding, not an exact first domestication site. The full-text API failed; no additional full-text claims were inferred."
+      ],
+      "level1Differences": [
+        "Revise the 15-month pregnancy estimate to about 13 months, with variation acknowledged. Merck lists about 365-400 days for camels and the San Diego Zoo Wildlife Alliance Library gives 12-14 months."
+      ]
+    },
+    "platypus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian Museum: Platypus",
+          "url": "https://australian.museum/learn/animals/mammals/platypus/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Ornithorhynchus anatinus",
+          "url": "https://api.gbif.org/v1/species/match?name=Ornithorhynchus%20anatinus"
+        },
+        {
+          "title": "Europe PMC abstract search: mammalian biofluorescence, including platypuses",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3Aplatypus%20AND%20TITLE_ABS%3Abiofluorescence&format=json&resultType=core"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "The museum describes approximately ten days of incubation as possible rather than firmly established; retained the existing 'may' qualification.",
+        "The museum explicitly identifies post-emergence juvenile survival as poorly known, supporting the unresolved Level 3 question. Its page also notes uncertainty about exactly how bill sensing is used; the lessons describe supported sensory capabilities, not a fully established integration mechanism."
+      ],
+      "level1Differences": []
+    },
+    "short-beaked-echidna": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian Museum: Short-beaked echidna",
+          "url": "https://australian.museum/learn/animals/mammals/short-beaked-echidna/"
+        },
+        {
+          "title": "Animal Diversity Web: Tachyglossus aculeatus",
+          "url": "https://animaldiversity.org/accounts/Tachyglossus_aculeatus/"
+        },
+        {
+          "title": "Postural, pilo-erective and evaporative thermal windows of the short-beaked echidna: Europe PMC abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1098/rsbl.2022.0495&format=json&resultType=core"
+        },
+        {
+          "title": "Can spines tell a story? Investigation of echidna spines as a novel sample type for hormone analysis in monotremes: Europe PMC abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016/j.ygcen.2022.114053&format=json&resultType=core"
+        },
+        {
+          "title": "Smithsonian Magazine: Double Puggles at the San Diego Zoo Safari Park",
+          "url": "https://www.smithsonianmag.com/smart-news/double-puggles-see-the-adorable-twin-echidnas-born-at-the-san-diego-zoo-safari-park-180989165/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Tachyglossus aculeatus",
+          "url": "https://api.gbif.org/v1/species/match?name=Tachyglossus%20aculeatus"
+        }
+      ],
+      "fixes": [
+        "Added the 2023 publication date to the heat-imaging evidence and replaced an implausible freezing distractor with a heat-transfer misconception.",
+        "Added the independently read ADW range account and used it instead of the hormone paper for Level 2 distribution support. Corrected the research-source titles.",
+        "Confirmed New Guinea occurrence, keratin-containing spines, roughly ten-day hatching, continuing milk after pouch departure, the thermal-study findings and GBIF classification."
+      ],
+      "uncertain": [
+        "ADW contains apparent unit and lifespan transcription errors, including a 0.3-kilogram hatchling; those quantities were not adopted. The museum and Smithsonian independently support the retained developmental sequence.",
+        "Nursery timing and care differ geographically, as ADW explains. The lessons do not assign one pouch-departure age to every population.",
+        "Thermal-study claims were checked against its indexed abstract after the full-text API failed and the alternate host served a browser challenge. No study-specific sample sizes or experimental details were added.",
+        "The reviewed studies do not establish the comparative importance of snout cooling in humid New Guinea versus dry Australia; this remains an explicitly open comparison."
+      ],
+      "level1Differences": [
+        "Revise the grape-size hatchling comparison and its quiz answer together: Smithsonian distinguishes the grape-size egg from the smaller, jellybean-size newly hatched puggle.",
+        "Qualify 'Echidnas hibernate in the Australian winter': ADW describes timing that varies with subspecies, location, sex and reproductive condition, rather than one winter schedule for every echidna."
+      ]
+    },
+    "dog": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Domestic dog",
+          "url": "https://animaldiversity.org/accounts/Canis_lupus_familiaris/"
+        },
+        {
+          "title": "The genomic signature of dog domestication reveals adaptation to a starch-rich diet: Europe PMC abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/nature11837&format=json&resultType=core"
+        },
+        {
+          "title": "Origins and genetic legacy of prehistoric dogs: Europe PMC abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126/science.aba9572&format=json&resultType=core"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Canis lupus familiaris",
+          "url": "https://api.gbif.org/v1/species/match?name=Canis%20lupus%20familiaris"
+        }
+      ],
+      "fixes": [
+        "Made the taxonomic convention explicit: GBIF accepts Canis lupus familiaris as a wolf subspecies, and the entry includes all domestic dog breeds rather than wild canids.",
+        "Improved the selective-breeding distractors. Confirmed approximate nine-week pregnancy, the 2013 functional evidence for starch digestion, and the 2020 study's 27 ancient genomes and at least five lineages by 11,000 years ago."
+      ],
+      "uncertain": [
+        "Level 1's approximately 450 breeds is not substantiated by the references reviewed here. Give a registry and date before retaining that precise count, or use a nonspecific description.",
+        "The research abstracts support the ancestry and digestion statements but do not settle the earliest domestication location or identify the exact founding wolf population; retained the unresolved question."
+      ],
+      "level1Differences": []
+    },
+    "cat": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Felis catus",
+          "url": "https://animaldiversity.org/accounts/Felis_catus/"
+        },
+        {
+          "title": "Cats use hollow papillae to wick saliva into fur: Europe PMC abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1073/pnas.1809544115&format=json&resultType=core"
+        },
+        {
+          "title": "Pseudogenization of a sweet-receptor gene accounts for cats' indifference toward sugar: Europe PMC abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1371/journal.pgen.0010003&format=json&resultType=core"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Felis catus",
+          "url": "https://api.gbif.org/v1/species/match?name=Felis%20catus"
+        }
+      ],
+      "fixes": [
+        "Corrected the general carnivore definition to eating mostly other animals; kept cats' particular nutritional needs separate.",
+        "Replaced the overbroad definition equating feral cats with all cats without owners. The section and glossary now use free-ranging for outdoor movement, which can include owned or unowned cats.",
+        "Improved the tongue-hook distractors and supplied the sweet-receptor study's actual title.",
+        "Confirmed the 2018 saliva-transfer mechanism, the 2005 missing sweet-receptor protein, approximate 60-67-day pregnancy and 7-8-week weaning, reflective-eye mechanism and GBIF classification."
+      ],
+      "uncertain": [
+        "Level 1's 'often about three kittens' is not established by the reviewed evidence: ADW explicitly does not supply a species-wide average litter size. Verify a veterinary source before treating three as typical.",
+        "The sweet-receptor paper establishes the absence of the usual functional receptor, not an inability to perceive every property of food containing sugar.",
+        "The cited references do not settle how human food changes hunting locations across different settlements; the Level 3 question is framed as an unresolved, context-dependent comparison."
+      ],
+      "level1Differences": []
+    }
+  }
+}

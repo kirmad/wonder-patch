@@ -1,0 +1,733 @@
+{
+  "goods-and-services": {
+    "2": {
+      "sections": {
+        "s1": [
+          "At a hardware store, you can buy a paintbrush to keep.",
+          "At home, you might pay someone to paint a room.",
+          "The brush is a good, and the painting work is a service.",
+          "Both help you finish the room, but in different ways."
+        ],
+        "s2": [
+          "Many goods, like a hammer, can be used again.",
+          "Other goods, like a sandwich, are used up quickly.",
+          "A service can leave a change you can see, such as a shorter pair of trousers.",
+          "The sewing is still a service because you paid someone to do the work."
+        ],
+        "s3": [
+          "Production means making things or providing services.",
+          "A bakery needs ingredients, tools, and workers to produce bread.",
+          "A delivery service needs someone to take the bread where it needs to go.",
+          "That work can save the buyer a trip to the bakery."
+        ],
+        "s4": [
+          "A customer is someone who buys goods or services.",
+          "A customer at a shoe shop might buy new laces.",
+          "The same shop might also fix a broken buckle.",
+          "Offering repairs gives people a way to keep shoes they already own."
+        ],
+        "s5": [
+          "A receipt records what you paid for.",
+          "A repair receipt might list a new buckle separately from the work.",
+          "The buckle is the part you get to keep.",
+          "The work is what puts that part in place."
+        ]
+      },
+      "words": {
+        "production": "making goods or providing services",
+        "customer": "someone who buys something or pays for work",
+        "receipt": "a record of what was paid for",
+        "service": "work someone provides for others"
+      },
+      "quiz": [
+        {"q":"Which part of buying eyeglasses is a service?","choices":["The frames","The fitting","The case"],"answer":1,"why":"Fitting the glasses is work someone does for you."},
+        {"q":"A bakery charges for delivery. What changes if you pick up the bread yourself?","choices":["You buy the bread but avoid the delivery charge.","You pay for delivery but get the bread free.","You still owe the same delivery charge."],"answer":0,"why":"You still buy the bread, but you do not buy the bakery's delivery service."},
+        {"q":"Why might a shoe shop offer repairs as well as new shoes?","choices":["To replace an old pair instead of fixing it","To charge for parts but never for work","To help people keep shoes they already have"],"answer":2,"why":"A repair can make an older pair useful again."},
+        {"q":"Which receipt entry describes work rather than a part?","choices":["New buckle","Attaching the buckle","Replacement laces"],"answer":1,"why":"Attaching the buckle is a task, not an object."}
+      ],
+      "howWeKnow": [
+        "Economics references describe goods people use and services such as repairs.",
+        "The Bureau of Economic Analysis measures production of both goods and services."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"Goods — Wikipedia","url":"https://en.wikipedia.org/wiki/Goods"},
+        {"title":"Service (economics) — Wikipedia","url":"https://en.wikipedia.org/wiki/Service_(economics)"},
+        {"title":"Gross Domestic Product — U.S. Bureau of Economic Analysis","url":"https://www.bea.gov/resources/learning-center/what-to-know-gdp"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A bookshop can sell you a notebook.",
+          "A print shop can bind pages you bring in yourself.",
+          "The notebook is a good because you receive an item.",
+          "Binding is a service because you receive someone else's work.",
+          "A single purchase can include an item and the work done on it."
+        ],
+        "s2": [
+          "Labor means the human effort that goes into making something or doing a job.",
+          "A mechanic uses labor to figure out why a bicycle squeaks.",
+          "A new bearing might be needed to fix the bicycle.",
+          "The bearing is a good even after it becomes part of the bicycle.",
+          "The repair is a service even if its result lasts for years."
+        ],
+        "s3": [
+          "An intermediate good is a product used up or built into something else during production.",
+          "Flour used by a bakery to make bread is an intermediate good.",
+          "A final good is for use, rather than being used up or built into another product during production.",
+          "A loaf bought for dinner is a final good.",
+          "The same bag of flour could be a final good if a household bought it for cooking.",
+          "A bakery's long-lasting oven can also be a final good."
+        ],
+        "s4": [
+          "Gross domestic product, or GDP, measures the value of final goods and services produced within a country over a period.",
+          "A quarter covers three months of production.",
+          "The bread's sale price already reflects the value of the flour used to make it.",
+          "Double counting means including the same value more than once.",
+          "Adding the full price of the bakery's flour to the loaf's price would double count the flour."
+        ],
+        "s5": [
+          "Market production is making goods or providing services for sale.",
+          "A swimming lesson sold by a private pool is an example.",
+          "GDP also includes some services not sold to the people using them.",
+          "A public school lesson can count even if students pay nothing when they attend.",
+          "GDP measures production rather than telling us how well any one student learned."
+        ]
+      },
+      "words": {
+        "labor": "human effort used to make things or provide services",
+        "intermediate good": "a product used to make another good or service",
+        "final good": "a product for consumption or lasting use, not one used up or built into another product during production",
+        "gross domestic product": "the value of final goods and services produced within a country over a period",
+        "double counting": "including the same value more than once",
+        "market production": "making goods or providing services for sale"
+      },
+      "quiz": [
+        {"q":"Why might identical flour count differently when a bakery buys one bag and a household buys another?","choices":["Its classification depends only on the amount in the bag.","The bakery uses it up in production, while the household buys it for its own use.","Anything a business buys must be an intermediate good."],"answer":1,"why":"The flour's use determines its role; lasting business equipment, unlike ingredients, can be a final good."},
+        {"q":"A shop adds the price of its zipper to the price of the finished jacket when totaling final goods. What goes wrong?","choices":["Part of the jacket's value gets counted twice.","The jacket's labor no longer counts.","The zipper's value gets left out."],"answer":0,"why":"The zipper's value is already included in the finished jacket's price."},
+        {"q":"A garage bills for brake pads and installation. Which explanation best describes the bill?","choices":["It lists two goods because the result can be seen.","It lists two services because a mechanic handled both.","It lists a good and a service because it covers parts and work."],"answer":2,"why":"The pads are items, and installing them is work done for the customer."},
+        {"q":"What would be missed by counting only services that users pay for directly?","choices":["Some public services, such as public school lessons","All repair work done at garages","Every service provided by a business"],"answer":0,"why":"Some publicly provided services count as production even though users are not charged at the point of use."},
+        {"q":"Two quarters have equal GDP. Which conclusion needs more evidence?","choices":["The periods being compared are equally long.","Both quarters had the same mix of goods and services.","The two totals measure production over three months each."],"answer":1,"why":"Different combinations of goods and services can add up to the same total."}
+      ],
+      "howWeKnow": [
+        "The Bureau of Economic Analysis defines GDP using final goods and services and explains its quarterly estimates.",
+        "Economics references distinguish materials used up in production from lasting equipment and describe publicly funded services."
+      ],
+      "openQuestion": "How much of the value people get from free online services is missed by current measures of production?",
+      "sources": [
+        {"title":"Goods — Wikipedia","url":"https://en.wikipedia.org/wiki/Goods"},
+        {"title":"Service (economics) — Wikipedia","url":"https://en.wikipedia.org/wiki/Service_(economics)"},
+        {"title":"Gross Domestic Product — U.S. Bureau of Economic Analysis","url":"https://www.bea.gov/resources/learning-center/what-to-know-gdp"},
+        {"title":"Gross domestic product — Wikipedia","url":"https://en.wikipedia.org/wiki/Gross_domestic_product"}
+      ]
+    }
+  },
+  "public-libraries": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A public library gives neighbors a place to read without buying books.",
+          "Some libraries have several locations called branches.",
+          "A branch closer to home can make returning books easier.",
+          "Check the hours before you go because branches may have different schedules."
+        ],
+        "s2": [
+          "A library collection is the set of things it keeps for people to use.",
+          "A collection can include books, music, and movies.",
+          "Many libraries also have computers for visitors.",
+          "A computer there can help someone who cannot go online at home."
+        ],
+        "s3": [
+          "A library card connects a book you take home to your account.",
+          "The due date shows when your turn with the book ends.",
+          "If nobody is waiting, the library may let you renew it.",
+          "When you renew a book, you get more time to finish it."
+        ],
+        "s4": [
+          "A librarian can suggest a different book if your first choice is gone.",
+          "You can also place a hold to ask for a turn later.",
+          "The library can tell you when a copy is ready.",
+          "Picking it up promptly helps keep the line moving."
+        ],
+        "s5": [
+          "Some library items have shorter loans than others.",
+          "Boston Public Library lists three weeks for most printed books.",
+          "Its regular DVD loan is two weeks.",
+          "Check each due date before assuming everything in your bag goes back together."
+        ]
+      },
+      "words": {
+        "branch": "one location in a library system",
+        "collection": "things a library gathers for people to use",
+        "due date": "the day an item should be returned",
+        "renew": "extend the time you can keep a borrowed item",
+        "hold": "a request to get an item when it is available"
+      },
+      "quiz": [
+        {"q":"What can you do if every copy of a book is out and you want a turn later?","choices":["Renew it","Place a hold","Change its due date"],"answer":1,"why":"A hold requests a copy when one becomes available."},
+        {"q":"Why can library computers be useful even to visitors who take no books home?","choices":["They offer internet access without requiring a book loan.","They let visitors keep borrowed digital books permanently.","They guarantee that online information is correct."],"answer":0,"why":"Computer access is a library service separate from borrowing books."},
+        {"q":"At Boston Public Library, which regular loan ends sooner if you borrow both items today?","choices":["A printed book","They end together","A DVD"],"answer":2,"why":"The regular DVD loan lasts two weeks, compared with three weeks for a standard book loan."},
+        {"q":"Why might a library refuse to renew a book that has no other copies available?","choices":["Someone is waiting to borrow it.","The reader has not finished it yet.","The reader asks before the due date."],"answer":0,"why":"Extending the loan would make the next reader wait longer."}
+      ],
+      "howWeKnow": [
+        "Boston Public Library's borrowing guide lists different loan lengths for different items.",
+        "Its Borrower Services page confirms free visits and temporary computer access through guest passes."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"Borrowing FAQ — Boston Public Library","url":"https://www.bpl.org/faq/borrowing/"},
+        {"title":"Borrower Services — Boston Public Library","url":"https://www.bpl.org/services-central-library/borrower-services/"},
+        {"title":"Public library — Wikipedia","url":"https://en.wikipedia.org/wiki/Public_library"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A library system can serve a city through more than one building.",
+          "A branch is one location in that system.",
+          "A neighborhood branch can shorten a reader's trip.",
+          "Boston Public Library lets readers choose a pickup location for items they request.",
+          "Its Central Library also welcomes visitors without a library card."
+        ],
+        "s2": [
+          "Public funding is money that governments use to support services people share.",
+          "Many public libraries receive public funding so visitors don't have to pay to enter.",
+          "A digital divide is a gap between people who can use online tools and people who cannot.",
+          "Shared computers help visitors who lack internet access at home.",
+          "Boston Public Library offers temporary computer access through guest passes."
+        ],
+        "s3": [
+          "A loan period is the time a borrower may keep an item before returning it.",
+          "Boston Public Library's regular loan period for print books is 21 days.",
+          "Its regular DVD loan period is 14 days.",
+          "A renewal extends a loan without requiring the borrower to check out the item again in person.",
+          "Boston's system automatically extends eligible loans up to two times."
+        ],
+        "s4": [
+          "A hold is a request for a library item that staff can set aside for pickup.",
+          "The library notifies the reader once a copy is ready.",
+          "At Boston Public Library, an outstanding hold can block renewal when no other copy is available.",
+          "That rule prevents an extension from keeping the next reader waiting even longer.",
+          "A second copy can satisfy a hold without taking the first copy away from its current reader."
+        ],
+        "s5": [
+          "A library can compare waiting times across titles.",
+          "Frequent waits for one title can suggest that the library needs more copies.",
+          "Slow returns can also lengthen waits.",
+          "Staff could compare the number of requests with the number of copies ready to lend.",
+          "Those records can help distinguish a popular title from a copy that is simply overdue."
+        ]
+      },
+      "words": {
+        "branch": "one location in a library system",
+        "public funding": "government money used to support shared services",
+        "digital divide": "a gap in people's access to or ability to use online tools",
+        "loan period": "the time allowed for borrowing an item before it is due",
+        "renewal": "an extension of the time someone can keep a borrowed item",
+        "hold": "a request to have a library item set aside for pickup"
+      },
+      "quiz": [
+        {"q":"In Boston, what would adding a spare copy most directly change for two readers who want the same title?","choices":["Both readers would have to use the book at the library.","The waiting reader could get a copy sooner.","The current reader would lose the rest of their loan period."],"answer":1,"why":"A second copy can go to the next borrower without waiting for the first copy to return."},
+        {"q":"Why isn't a count of library loans enough to measure use of the whole library?","choices":["It excludes visits that involve computer use but no borrowing.","It cannot tell whether any items were borrowed.","It counts every visitor as a borrower."],"answer":0,"why":"Some people use library services without taking anything home."},
+        {"q":"Which evidence best supports buying more copies rather than just checking for one overdue copy?","choices":["The title appears near the front of the catalog.","One copy is overdue and there are no holds.","A long hold queue persists even when all copies come back on time."],"answer":2,"why":"A lasting queue despite timely returns points to demand beyond what the current copies can meet."},
+        {"q":"Two regular Boston loans start on the same day and neither renews. What difference should a reader expect?","choices":["The DVD is due seven days before the print book.","The book is due seven days before the DVD.","Both are due after 21 days."],"answer":0,"why":"A 14-day loan ends one week before a 21-day loan that starts on the same day."},
+        {"q":"A library opens a pickup spot closer to a neighborhood. What evidence would best show it made pickups easier there?","choices":["The main branch adds longer book loans.","Readers in that neighborhood report shorter trips to collect their requests.","The library records more titles in its collection."],"answer":1,"why":"Shorter pickup trips directly measure the barrier the new location is meant to reduce."}
+      ],
+      "howWeKnow": [
+        "Boston Public Library publishes separate borrowing periods for print books and DVDs, along with its rules for holds and renewals.",
+        "Its Borrower Services page documents computer access for guests, which borrowing totals alone would not show."
+      ],
+      "openQuestion": "Which combination of library hours, equipment, and staff support most reduces internet access gaps in different neighborhoods?",
+      "sources": [
+        {"title":"Borrowing FAQ — Boston Public Library","url":"https://www.bpl.org/faq/borrowing/"},
+        {"title":"Borrower Services — Boston Public Library","url":"https://www.bpl.org/services-central-library/borrower-services/"},
+        {"title":"Public library — Wikipedia","url":"https://en.wikipedia.org/wiki/Public_library"}
+      ]
+    }
+  },
+  "local-government": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A local government looks after some public needs close to home.",
+          "A city might take care of a playground.",
+          "Another local government might help supply water to several towns.",
+          "Knowing who does which job helps you reach the right office."
+        ],
+        "s2": [
+          "A budget is a plan for money coming in and going out.",
+          "A city might need money for several park repairs at once.",
+          "Workers may fix a broken gate before repainting a bench.",
+          "Making a plan helps the city decide what it can pay for."
+        ],
+        "s3": [
+          "A council is a group that makes decisions for a community.",
+          "In some cities, it chooses which projects to pay for.",
+          "City workers can then arrange the repairs.",
+          "A vote and the work that follows it are different parts of the job."
+        ],
+        "s4": [
+          "A special district can be a local government set up for a particular job.",
+          "A water district may serve people in more than one town.",
+          "Its workers may handle pipe repairs for the area it serves.",
+          "The nearest town office may not be the one that fixes the pipe."
+        ],
+        "s5": [
+          "Imagine two playgrounds on opposite sides of a town line.",
+          "They might look alike but have different crews.",
+          "A sign might show which group takes care of each playground.",
+          "If it does not, look for a map or ask the local office."
+        ]
+      },
+      "words": {
+        "budget": "a plan for how to get and spend money",
+        "council": "a group that makes decisions for a community",
+        "special district": "a local government created for a particular public job"
+      },
+      "quiz": [
+        {"q":"Why use a budget before starting several park repairs?","choices":["To show that every requested repair is already finished","To plan what the city can afford","To replace the need for a repair schedule"],"answer":1,"why":"A budget helps match planned work to available money."},
+        {"q":"Who should you contact first about a pipe that belongs to a water district?","choices":["The water district","The nearest town's parks department","A neighboring town's council"],"answer":0,"why":"The group responsible for the pipe is the best starting point."},
+        {"q":"A council approves a repair. What normally needs to happen next?","choices":["Residents must each approve the same repair.","The council must do the repair itself.","Someone has to arrange or do the repair."],"answer":2,"why":"The council decision allows work to go ahead but does not complete it."},
+        {"q":"What is the strongest clue about who cares for a playground?","choices":["A map showing the town around it","A sign naming the department that runs it","The name of the closest town hall"],"answer":1,"why":"A sign naming the operator is more direct evidence than nearby boundaries or buildings."}
+      ],
+      "howWeKnow": [
+        "The Census Bureau lists several kinds of local governments, including water districts.",
+        "A local government association describes how councils and staff can share the work."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"About the Census of Governments — U.S. Census Bureau","url":"https://www.census.gov/programs-surveys/cog/about.html"},
+        {"title":"Council-Manager Form of Government Resources — ICMA","url":"https://icma.org/page/council-manager-form-government-resources"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A municipality is a local government for a place such as a city or town.",
+          "A municipality may look after public places such as parks.",
+          "Jurisdiction is the area or set of matters over which a government has authority.",
+          "A service area can differ from the outline of the city on a map.",
+          "One address can therefore fall under more than one local government for different services."
+        ],
+        "s2": [
+          "A special district is a local government set up to handle a particular public job.",
+          "The United States Census Bureau lists water districts as one example.",
+          "Water pipes can serve households on both sides of a town boundary.",
+          "A shared district can plan around the water network rather than around each town separately.",
+          "A large service area can give residents farther to travel to an in-person meeting."
+        ],
+        "s3": [
+          "A budget is a plan for where money will come from and how it will be used.",
+          "An elected council can decide which repairs belong in that plan.",
+          "A city manager is an administrator hired by the governing body to run everyday operations in some cities.",
+          "In that system the manager can prepare a proposed budget for the council.",
+          "After funding is approved, staff can plan when to do the work."
+        ],
+        "s4": [
+          "A new shared service can raise different questions in the neighborhoods it serves.",
+          "Someone who wants a park improvement can first find which government runs the park.",
+          "The group's meeting schedule can show when it will discuss its spending plan.",
+          "Speaking before the vote can give decision makers information they did not have.",
+          "Afterward, the adopted budget can show whether money was approved."
+        ],
+        "s5": [
+          "The Census Bureau has conducted the Census of Governments every five years since 1957.",
+          "The census records how local governments are organized.",
+          "Its finance data also describe how those governments raise and spend money.",
+          "A count of local governments alone cannot tell us which system delivers a service better.",
+          "Service measures such as how long repairs take can help answer that question."
+        ]
+      },
+      "words": {
+        "municipality": "a local government for a city, town, or similar place",
+        "jurisdiction": "the area or matters a government has authority over",
+        "special district": "a local government responsible for a particular public job",
+        "budget": "a plan for receiving and spending money",
+        "city manager": "an administrator hired by a governing body to run daily city operations"
+      },
+      "quiz": [
+        {"q":"Two towns share one water network. Why might a district that covers both towns be useful?","choices":["It transfers every town service to the water district.","It can plan water service for the whole connected system.","It guarantees lower costs without comparing any expenses."],"answer":1,"why":"Water infrastructure can cross town boundaries, so planning the whole network can help coordinate work."},
+        {"q":"Which evidence best tests whether a change in park management made repairs faster?","choices":["Repair times before and after the change at comparable parks","The total number of parks now managed by each government","The new manager's proposed schedule for future inspections"],"answer":0,"why":"Comparing actual repair times shows whether the speed of repairs changed rather than whether plans or responsibilities changed."},
+        {"q":"A council approves repair funding but the benches are still broken. What best explains when work might happen?","choices":["The date of the council's funding vote alone","The total amount in the parks budget alone","The work schedule staff put together"],"answer":2,"why":"Funding approval allows the job to proceed, but an operations schedule shows when staff plan to carry it out."},
+        {"q":"A park is inside a town, but another government owns it. Where should residents check for its repair funding?","choices":["The budget of the government that runs the park","Any budget from the same county","Only the budget of the town surrounding the park"],"answer":0,"why":"The government that operates the park is the relevant one, even if another government covers the same address."},
+        {"q":"A new district says it improved water reliability. Which evidence best tests that claim?","choices":["How many districts operate in neighboring areas","How often and how long households lost water before and after the change","How many water workers are listed in the district directory"],"answer":1,"why":"Outage records measure changes in the problems households actually experience."}
+      ],
+      "howWeKnow": [
+        "The Census Bureau describes which governments it counts, which finances it records, and how often it collects the information.",
+        "The local government association identifies which responsibilities belong to an appointed manager in the council-manager model."
+      ],
+      "openQuestion": "Under what conditions do shared service districts improve reliability without making it harder for residents to influence decisions?",
+      "sources": [
+        {"title":"About the Census of Governments — U.S. Census Bureau","url":"https://www.census.gov/programs-surveys/cog/about.html"},
+        {"title":"Council-Manager Form of Government Resources — ICMA","url":"https://icma.org/page/council-manager-form-government-resources"}
+      ]
+    }
+  },
+  "elections": {
+    "2": {
+      "sections": {
+        "s1": [
+          "An election gives voters a way to choose who will do a job.",
+          "A candidate is someone trying to be chosen.",
+          "Imagine three candidates for a class garden leader.",
+          "The class agrees on how to choose before anyone votes."
+        ],
+        "s2": [
+          "A ballot is where a voter records a choice.",
+          "The class could use folded slips with the candidates' names.",
+          "Clear instructions help everyone understand how to mark their slip.",
+          "A private vote lets each person choose without showing the class."
+        ],
+        "s3": [
+          "A tally is a count of how many votes each candidate gets.",
+          "The class might pick the person with the most votes.",
+          "Suppose Ana gets six votes, Ben gets five, and Cam gets four.",
+          "Ana wins under that rule even though nine classmates voted for someone else."
+        ],
+        "s4": [
+          "Real elections can use a different rule from the one in the garden example.",
+          "In some elections, voters rank choices from first to last.",
+          "A second choice can matter if a first choice is out of the race.",
+          "Election workers use the rules for that race to count the ballots."
+        ],
+        "s5": [
+          "A majority means more than half.",
+          "With fifteen votes, a candidate needs at least eight for a majority.",
+          "Ana's six votes are the largest tally but not a majority.",
+          "Knowing the counting rule helps you explain whether those six votes are enough."
+        ]
+      },
+      "words": {
+        "candidate": "a person trying to be chosen in an election",
+        "ballot": "a paper or other form used to record choices",
+        "tally": "a count of votes for each choice",
+        "majority": "more than half"
+      },
+      "quiz": [
+        {"q":"Why should a class agree on its counting rule before anyone votes?","choices":["So the same rule can be applied to everyone's votes","So every candidate receives the same number of votes","So nobody needs instructions for the ballot"],"answer":0,"why":"Agreeing on a rule first makes it clear how all votes will be treated."},
+        {"q":"If candidates get six, five, and four votes, who wins under a most-votes rule?","choices":["The candidate with five","The candidate with six","Nobody, because nobody has eight"],"answer":1,"why":"Six is higher than either other tally, even though it is not more than half of all votes."},
+        {"q":"If 15 votes are counted, what is the smallest majority?","choices":["Seven","Six","Eight"],"answer":2,"why":"Eight is the first whole number greater than half of 15."},
+        {"q":"When might a marked second choice matter under a ranked counting rule?","choices":["When the voter's first choice is removed from the count","As soon as a ballot has a second choice marked","Only when the first two candidates have equal tallies"],"answer":0,"why":"Some rules move a ballot to the next choice still in the race."}
+      ],
+      "howWeKnow": [
+        "Australia's election commission compares a highest-vote count with a rule requiring more than half.",
+        "The ranked voting reference shows how a later choice can count after a candidate drops out."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"Preferential Voting — Australian Electoral Commission","url":"https://www.aec.gov.au/learn/preferential-voting.htm"},
+        {"title":"Instant-runoff voting — Wikipedia","url":"https://en.wikipedia.org/wiki/Instant-runoff_voting"},
+        {"title":"Secret ballot — Wikipedia","url":"https://en.wikipedia.org/wiki/Secret_ballot"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A ballot records the choices a voter makes in an election.",
+          "Some ballots ask voters to choose just one person.",
+          "Other ballots ask voters to put candidates in order.",
+          "The marks on the ballot are the starting evidence for a count.",
+          "Counting rules explain how those marks will be used to decide a winner."
+        ],
+        "s2": [
+          "A plurality means receiving more votes than any other candidate.",
+          "A majority means receiving more than half of the votes being counted.",
+          "Imagine three candidates with 42, 35, and 23 votes out of 100.",
+          "The candidate with 42 votes has a plurality.",
+          "None has a majority because none has more than 50 votes."
+        ],
+        "s3": [
+          "Preferential voting lets voters rank candidates in order of choice.",
+          "In elections for Australia's House of Representatives, a winner needs more than half of the valid votes.",
+          "A round is one step in the count in which each remaining candidate has a tally.",
+          "If nobody has a majority, the candidate with the fewest votes is removed from the count.",
+          "Ballots for that candidate then count for the next choice still in the race."
+        ],
+        "s4": [
+          "Imagine the same three tallies of 42, 35, and 23 on ranked ballots.",
+          "Suppose all 23 ballots for the last candidate rank the second candidate next.",
+          "Those ballots raise that candidate's tally to 58 after the last candidate is removed.",
+          "This candidate now has more than half of the 100 votes.",
+          "The outcome differs from a contest decided by the first-choice totals alone."
+        ],
+        "s5": [
+          "The first count can show which candidate led on first choices.",
+          "It cannot tell you where the last candidate's ballots would go next.",
+          "Before predicting a different result, look for the later rankings.",
+          "A round-by-round report shows how tallies changed as the count continued.",
+          "A comparison using the same ballots does not show how people would vote under different rules."
+        ]
+      },
+      "words": {
+        "ballot": "a form that records a voter's choices",
+        "plurality": "more votes than any other candidate, whether or not that is more than half",
+        "majority": "more than half of the votes being counted",
+        "preferential voting": "a method that lets voters put candidates in order of preference",
+        "round": "one stage in a count that can have several stages"
+      },
+      "quiz": [
+        {"q":"With 42, 35, and 23 first choices, why might the candidate with 42 not win a preferential count?","choices":["The first-place candidate must always leave after round one.","Later rankings can give another candidate more than half.","All first choices are erased after the first round."],"answer":1,"why":"Votes from an eliminated candidate may move to a challenger and give that challenger a majority."},
+        {"q":"If 55 of 100 valid ballots list the same person first, what should happen under the Australian House rule?","choices":["That person already has enough votes to win.","Another candidate can still win after transfers.","A second election is needed because 55 is below two-thirds."],"answer":0,"why":"Fifty-five is more than half, so transfers are not needed to decide who wins."},
+        {"q":"Which evidence would best explain a candidate's rise from second place to a winning tally?","choices":["The order of names printed on the ballot","The total number of ballots printed","The tally changes when votes from an eliminated candidate were transferred"],"answer":2,"why":"The tally changes show where the votes that changed the outcome went."},
+        {"q":"If all 23 ballots for the last-place candidate instead rank the first-place candidate next, what changes in the example?","choices":["The first-place candidate rises to 65 and wins.","The second-place candidate still rises to 58.","Neither candidate can reach a majority."],"answer":0,"why":"Moving all 23 votes to the candidate with 42 gives that candidate 65 out of 100."},
+        {"q":"Why doesn't recalculating a ranked result using first choices alone prove what a real one-choice election would do?","choices":["Every voter would necessarily keep the same first choice.","Voters might choose differently if they could mark only one candidate.","A leading first-choice tally always guarantees a majority."],"answer":1,"why":"Changing the rule can change voters' decisions as well as the way votes are counted."}
+      ],
+      "howWeKnow": [
+        "Australia's election commission explains the majority requirement for its House elections and contrasts it with a highest-vote system.",
+        "The instant-runoff reference explains transfers between rounds, which we used to build the hypothetical comparison."
+      ],
+      "openQuestion": "Which ballot instructions best help first-time voters express their rankings as intended in contests with many candidates?",
+      "sources": [
+        {"title":"Preferential Voting — Australian Electoral Commission","url":"https://www.aec.gov.au/learn/preferential-voting.htm"},
+        {"title":"Instant-runoff voting — Wikipedia","url":"https://en.wikipedia.org/wiki/Instant-runoff_voting"}
+      ]
+    }
+  },
+  "mayors": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A mayor is a leader in some towns and cities.",
+          "You might see a mayor welcome visitors or open a community event.",
+          "In another town, the mayor might spend more time overseeing town work.",
+          "The title tells you less than you might think about the job."
+        ],
+        "s2": [
+          "A ceremony is a special event, such as opening a new library.",
+          "A mayor might welcome neighbors there on behalf of the town.",
+          "Giving the welcome does not mean the mayor chose where to build the library.",
+          "Different people can celebrate a project and make decisions about it."
+        ],
+        "s3": [
+          "A council is a group that makes decisions for a town or city.",
+          "The mayor sometimes leads its meetings.",
+          "In some places, a city manager supervises workers instead of the mayor.",
+          "That lets the council make decisions while the manager handles daily work."
+        ],
+        "s4": [
+          "Some voters choose their mayor directly on an election ballot.",
+          "In another town, voters choose the council.",
+          "The council may then choose who will be mayor.",
+          "Both towns can have mayors even though they choose them differently."
+        ],
+        "s5": [
+          "Suppose you want to know who plans repairs to the town hall.",
+          "A photograph of the mayor at town hall does not answer that question.",
+          "The town's written rules may say who directs the work.",
+          "Read those rules rather than guessing from a title."
+        ]
+      },
+      "words": {
+        "ceremony": "a special event marking an occasion",
+        "council": "a group that makes decisions for a community",
+        "city manager": "a person hired to oversee a city's daily work",
+        "mayor": "a leader in some towns and cities"
+      },
+      "quiz": [
+        {"q":"A mayor opens a library at a public event. What does that show?","choices":["The mayor decided the library's budget.","The mayor represented the town at the event.","The mayor supervises every library worker."],"answer":1,"why":"Greeting the public shows a representative role but does not tell us who made decisions about the library."},
+        {"q":"Who may oversee daily repairs in a town with a city manager?","choices":["The manager","A mayor whose only role is ceremonial","Residents through a separate vote on each repair"],"answer":0,"why":"Overseeing daily work is part of the manager's job in that system."},
+        {"q":"If voters elect the council and the council chooses the mayor, who makes the final choice?","choices":["The whole town by a separate vote","The city workers","The council"],"answer":2,"why":"Voters choose the council, but council members decide who becomes mayor."},
+        {"q":"How can you best check whether a mayor can direct town workers?","choices":["Count how often the mayor appears in photos.","Read the town's rules about the job.","Find out how many people attended a ceremony."],"answer":1,"why":"Written rules can identify who is responsible for overseeing the staff."}
+      ],
+      "howWeKnow": [
+        "A reference on mayors describes how different communities select mayors and give them different jobs.",
+        "A local government association explains how an appointed manager can oversee daily work."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"Mayor — Wikipedia","url":"https://en.wikipedia.org/wiki/Mayor"},
+        {"title":"Council-Manager Form of Government Resources — ICMA","url":"https://icma.org/page/council-manager-form-government-resources"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A mayor can have different powers in different local governments.",
+          "A city charter is a governing document that sets out how a city's government is organized.",
+          "A charter can say whether a mayor can appoint the heads of city departments.",
+          "State or national laws can also shape local powers.",
+          "Comparing job titles alone therefore does not show how two cities are run."
+        ],
+        "s2": [
+          "A ceremonial role involves representing a community at public occasions.",
+          "A mayor might speak for the city at a remembrance event.",
+          "Executive authority is the power to direct how government decisions are put into practice.",
+          "A mayor with executive authority may oversee city departments.",
+          "A public speech by itself does not show whether its speaker holds that authority."
+        ],
+        "s3": [
+          "In a council-manager system, the elected council sets policy and hires a manager to carry it out.",
+          "The manager usually oversees daily operations.",
+          "A manager may also prepare a draft spending plan for council review.",
+          "Staunton, Virginia, created a city manager position in 1908.",
+          "That early position helped shape the council-manager system used later in other communities."
+        ],
+        "s4": [
+          "Direct election means voters choose the officeholder themselves.",
+          "In other systems, the council can choose the mayor.",
+          "Voters in those systems can influence the selection through their choice of council members.",
+          "The method of choosing a mayor does not by itself determine the mayor's powers.",
+          "A separately elected mayor can still serve in a city that hires a manager to run operations."
+        ],
+        "s5": [
+          "Suppose a storm damages a neighborhood park.",
+          "One city's mayor might direct the departments that organize repairs.",
+          "In another city, a manager might give those directions.",
+          "The charter and related laws can identify who has that authority.",
+          "Official records of decisions can then show who actually used it."
+        ]
+      },
+      "words": {
+        "city charter": "a document that describes the structure and powers of a city's government",
+        "ceremonial role": "a job representing a community at official events",
+        "executive authority": "the power to direct the work of carrying out government decisions",
+        "council-manager system": "a government structure in which a council hires a manager to oversee operations",
+        "direct election": "an election in which voters choose the person who will hold an office"
+      },
+      "quiz": [
+        {"q":"Two mayors both open a new playground. Which evidence best shows whether both oversee park staff?","choices":["The number of people attending the ceremonies","The governing rules that assign supervision in each city","The ages of the two playgrounds"],"answer":1,"why":"A ceremony shows who represented the city, while governing rules describe who has authority over staff."},
+        {"q":"A council-manager city wants a department to carry out a newly approved policy. Who would usually organize that work?","choices":["The manager","The voters directly","The council member whose district is closest"],"answer":0,"why":"In that structure, the council sets policy and the manager oversees its implementation."},
+        {"q":"Two cities directly elect mayors, but one also hires a manager. What should you avoid assuming?","choices":["Written governing rules can help explain their different structures.","An elected mayor can work alongside an appointed manager.","The two mayors have the same daily responsibilities."],"answer":2,"why":"The method of election does not tell you how each city divides daily work."},
+        {"q":"Why can't Staunton's 1908 manager position show who directs repairs in another city today?","choices":["An early example does not establish another city's present rules.","An appointed manager can direct work only in the city where the role began.","A system's age alone determines how later cities divide authority."],"answer":0,"why":"The historical example helps explain the system's development, but present authority depends on each city's governing rules."},
+        {"q":"A charter allows a mayor to appoint department heads. What else would show that the mayor made a particular appointment?","choices":["A list of earlier mayors","An official record of the appointment","A description of the department's general duties"],"answer":1,"why":"The charter establishes who can act; a record of the decision shows who did act."}
+      ],
+      "howWeKnow": [
+        "The mayor reference compares duties and selection across different governments rather than treating the title as one fixed job.",
+        "ICMA describes the manager's duties and traces an early example to Staunton's creation of a manager position in 1908."
+      ],
+      "openQuestion": "How does dividing authority between mayors and managers affect residents' ability to tell who is responsible for particular decisions?",
+      "sources": [
+        {"title":"Mayor — Wikipedia","url":"https://en.wikipedia.org/wiki/Mayor"},
+        {"title":"Council-Manager Form of Government Resources — ICMA","url":"https://icma.org/page/council-manager-form-government-resources"},
+        {"title":"Taking Stock of the Council-Manager Form at 100 — ICMA","url":"https://icma.org/documents/taking-stock-council-manager-form-100"}
+      ]
+    }
+  },
+  "laws": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A family might ask everyone to leave muddy boots at the door.",
+          "That rule comes from the family, not from the government.",
+          "A law is a rule recognized by a government.",
+          "Who made a rule helps explain who can change it."
+        ],
+        "s2": [
+          "A speed limit tells drivers the highest speed the rule allows.",
+          "Driving more slowly can give drivers more time to notice someone crossing.",
+          "Roads may have different limits because they serve different places.",
+          "A limit applies to drivers there whether or not they live nearby."
+        ],
+        "s3": [
+          "A bill is an idea for a law written down for lawmakers to consider.",
+          "In the United States Congress, a small group usually studies a bill first.",
+          "The group may suggest changes before the full chamber considers it.",
+          "A proposal is not yet a law just because lawmakers discuss it."
+        ],
+        "s4": [
+          "For decades, people organized to change voting rules in the United States.",
+          "An amendment is a formal change to a document such as the Constitution.",
+          "In 1920, the Nineteenth Amendment barred denying citizens a vote because of their sex.",
+          "Discriminatory state rules still kept many women of color from voting."
+        ],
+        "s5": [
+          "A family can move the boot rack after talking it over.",
+          "Changing a public law takes the steps required by that government.",
+          "A group of neighbors can explain why they think a law should change.",
+          "Lawmakers can then consider the group's reasons before deciding what to do."
+        ]
+      },
+      "words": {
+        "law": "a rule recognized by a government",
+        "speed limit": "the fastest speed the rules allow on a road",
+        "bill": "a written proposal for a law",
+        "amendment": "a formal change to a document or proposal"
+      },
+      "quiz": [
+        {"q":"Why can't a family's decision change the legal speed limit outside its house?","choices":["The road rule comes from a public authority, not the family.","The family would have to put up a new sign first.","The family would need every household on the street to agree."],"answer":0,"why":"Neighbors can request a change, but their agreement does not by itself change a public rule."},
+        {"q":"A group in Congress is studying a bill. What can you tell from that alone?","choices":["The courts have applied it.","A proposed law is being considered.","It already applies to everyone."],"answer":1,"why":"Studying a proposal does not make it law."},
+        {"q":"Why didn't the 1920 voting change remove every barrier to voting?","choices":["It applied only to national rather than state elections.","It was only a proposal and never became part of the Constitution.","It barred denial based on sex, but discriminatory voting rules still remained."],"answer":2,"why":"The amendment changed one legal protection without removing every obstacle people faced."},
+        {"q":"Why might a government set a slower speed limit near a busy crossing?","choices":["Drivers may have more time to notice people crossing.","A lower limit removes the need to watch for people.","The posted limit tells drivers the speed they must always travel."],"answer":0,"why":"Slower travel can give drivers more time to notice and react."}
+      ],
+      "howWeKnow": [
+        "The House explains how lawmakers study a bill before voting.",
+        "The National Archives shows the voting amendment and describes barriers that remained after 1920.",
+        "The Highway Code explains why drivers may need to go slower than the posted limit."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"The Legislative Process — U.S. House of Representatives","url":"https://www.house.gov/the-house-explained/the-legislative-process"},
+        {"title":"19th Amendment to the U.S. Constitution — National Archives","url":"https://www.archives.gov/milestone-documents/19th-amendment"},
+        {"title":"The Highway Code: General Rules for Drivers and Riders — GOV.UK","url":"https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"},
+        {"title":"Law — Wikipedia","url":"https://en.wikipedia.org/wiki/Law"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A family can agree to keep boots on a mat.",
+          "That agreement does not give the family authority to set traffic rules for the whole street.",
+          "Jurisdiction is the area or set of matters a public body has authority over.",
+          "A rule might apply to drivers on a particular road but not to drivers on a neighboring road.",
+          "Reading a rule's scope helps you tell who must follow it."
+        ],
+        "s2": [
+          "A speed limit sets the highest speed allowed on a road under the rule.",
+          "At a lower speed, a driver travels less distance before reacting to something ahead.",
+          "Drivers still need to slow down when road conditions make the posted limit unsafe.",
+          "Enforcement means taking steps to make sure people follow a rule.",
+          "Posting a limit tells drivers the rule, but the sign alone cannot make them obey it."
+        ],
+        "s3": [
+          "A bill is a written proposal that lawmakers consider turning into law.",
+          "In the United States Congress, a smaller group called a committee usually studies a bill first.",
+          "If the House and Senate approve different versions, they have to agree on the same wording.",
+          "A veto is a president's formal rejection of a bill passed by Congress.",
+          "If the president signs an approved bill, it becomes law."
+        ],
+        "s4": [
+          "A constitutional amendment is a formal change to the Constitution, the country's basic governing document.",
+          "Ratification is the formal approval needed to make that change part of the Constitution.",
+          "The Nineteenth Amendment reached the required support from three-fourths of the states in August 1920.",
+          "It prohibited governments from denying citizens the vote because of sex.",
+          "Discriminatory state rules continued to keep many women of color from voting."
+        ],
+        "s5": [
+          "An official text shows what a law requires.",
+          "It can also show which people or places the rule covers.",
+          "It does not tell us by itself how the rule is applied in everyday life.",
+          "Historical accounts can show whether people still faced barriers after a legal change.",
+          "Comparing those accounts with the text helps distinguish a legal protection from people's experience of it."
+        ]
+      },
+      "words": {
+        "jurisdiction": "the area or matters a public body has power over",
+        "enforcement": "steps taken to make sure people follow a rule",
+        "bill": "a written proposal for a law",
+        "veto": "a president's formal rejection of a bill passed by Congress",
+        "constitutional amendment": "a formal change to a country's basic governing document",
+        "ratification": "formal approval of a proposed constitutional change"
+      },
+      "quiz": [
+        {"q":"The U.S. House and Senate approve different versions of a bill. Why can't one version simply be treated as their final agreement?","choices":["The chamber that votes last can choose the final wording alone.","The chambers must approve the same wording before sending the bill to the president.","The president chooses between the versions without another congressional vote."],"answer":1,"why":"A bill sent to the president must reflect agreement by both chambers on the same text."},
+        {"q":"Why can a driver travel less distance before reacting when going slower?","choices":["The same reaction time covers less road at a lower speed.","A lower speed always shortens the driver's reaction time.","The road becomes shorter when the limit is lowered."],"answer":0,"why":"At a lower speed, the vehicle moves a shorter distance in the same amount of time."},
+        {"q":"Which evidence best tests whether the Nineteenth Amendment removed all voting barriers?","choices":["Only the amendment's ratification date","Only the number of states that approved the amendment","Voting records and accounts of people turned away after ratification"],"answer":2,"why":"Evidence of people's experiences can reveal barriers that the text and ratification date cannot."},
+        {"q":"A city law covers only streets inside the city. What should you check before expecting it to apply on a nearby road?","choices":["Whether that road is inside the city boundary","Whether the road has the same surface","Whether people on the road have heard of the law"],"answer":0,"why":"The rule's stated area determines whether that city law applies to the road."},
+        {"q":"A news story says lawmakers introduced a bill to change a park rule. What should a visitor check before changing their plans?","choices":["Whether the bill's supporters held a public meeting","Whether the bill became law and the new rule is in effect","Whether the bill has the same title as the current rule"],"answer":1,"why":"A proposal does not replace a rule that is already in effect."}
+      ],
+      "howWeKnow": [
+        "The House's process guide describes review in Congress and the president's role after the chambers agree.",
+        "The National Archives supplies the amendment's text and dates, then explains discriminatory barriers that persisted after ratification.",
+        "The Highway Code separates the posted maximum from the speed that conditions make safe."
+      ],
+      "openQuestion": "Which kinds of public guidance do the most to help people understand how a new law applies to them?",
+      "sources": [
+        {"title":"The Legislative Process — U.S. House of Representatives","url":"https://www.house.gov/the-house-explained/the-legislative-process"},
+        {"title":"19th Amendment to the U.S. Constitution — National Archives","url":"https://www.archives.gov/milestone-documents/19th-amendment"},
+        {"title":"The Highway Code: General Rules for Drivers and Riders — GOV.UK","url":"https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"},
+        {"title":"Law — Wikipedia","url":"https://en.wikipedia.org/wiki/Law"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "digest": "7d1fdaeea432e8894eaafe67f51978bb3220ac231413df01c600372e3a574a3f",
+  "entries": {
+    "light-bends": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax Physics: Refraction",
+          "url": "https://openstax.org/books/physics/pages/16-2-refraction"
+        },
+        {
+          "title": "OpenStax Physics: Lenses",
+          "url": "https://openstax.org/books/physics/pages/16-3-lenses"
+        },
+        {
+          "title": "Wikipedia: Refraction",
+          "url": "https://en.wikipedia.org/wiki/Refraction"
+        },
+        {
+          "title": "European Southern Observatory: Adaptive Optics",
+          "url": "https://www.eso.org/public/teles-instr/technology/adaptive_optics/"
+        }
+      ],
+      "fixes": [
+        "Clarified refractive index as a speed ratio and scoped the approximate 1.33 value to visible light in fresh water at 20 degrees Celsius, consistent with OpenStax.",
+        "Added ESO's reference-star measurements and shape-changing mirror correction to the atmospheric-refraction section, connecting its evidence and open question to the lesson.",
+        "Replaced an implausible pool-depth distractor with optical misconceptions while retaining the verified refraction answer."
+      ],
+      "uncertain": [
+        "The three-quarters apparent-depth estimate is a near-normal viewing approximation, not a rule for every viewing angle; Wikipedia's Refraction discussion explicitly limits the ratio."
+      ],
+      "level1Differences": []
+    },
+    "rainbows": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "National Weather Service: How Do Rainbows Form?",
+          "url": "https://www.weather.gov/fgz/Rainbow"
+        },
+        {
+          "title": "Wikipedia: Rainbow",
+          "url": "https://en.wikipedia.org/wiki/Rainbow"
+        }
+      ],
+      "fixes": [
+        "Defined the antisolar point as a direction rather than implying it must be in the visible sky; for a Sun above the horizon, this direction is below it.",
+        "Reworded the full-circle explanation to describe light from suitably placed droplets, not a physical ring of illuminated droplets, following Wikipedia's observer-dependent geometry.",
+        "Removed unexplained refractive-index terminology from the dispersion reasoning question without changing its correct answer.",
+        "Verified the approximately 42-degree primary radius, roughly 50-degree secondary radius, reversed secondary colors, and 12-degree crest calculation against the Weather Service explanation."
+      ],
+      "uncertain": [
+        "Wikipedia describes mixed drop sizes and flattening as an explanation for twinned rainbows and reports a photograph reproduced by ray tracing; the lesson appropriately presents this as a possible mechanism, not a guaranteed outcome for any shower."
+      ],
+      "level1Differences": []
+    },
+    "see-through-or-not": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "University of Akron: Can You See the Light?",
+          "url": "https://www.uakron.edu/polymer/agpa-k12outreach/lesson-plans/can-you-see-the-light"
+        },
+        {
+          "title": "Wikipedia: Transparency and Translucency",
+          "url": "https://en.wikipedia.org/wiki/Transparency_and_translucency"
+        },
+        {
+          "title": "Three-Dimensional Imaging Through Scattering Media Based on Confocal Diffuse Tomography",
+          "url": "https://www.nature.com/articles/s41467-020-18346-3"
+        }
+      ],
+      "fixes": [
+        "Changed the blue-filter example to white paper appearing blue, avoiding the suggestion that dark printed letters must acquire the filter's color; selective transmission is supported by Akron and Wikipedia.",
+        "Added the actual 2.54-centimeter foam thickness from the 2020 imaging paper as a meaningful experimental measurement.",
+        "Made the evidence limit explicit: reconstructing objects behind a laboratory diffuser does not by itself establish performance in changing outdoor fog.",
+        "Verified that the two 70-percent sheets are a hypothetical comparison, not a reported measurement, and that equal transmission need not mean equal scattering."
+      ],
+      "uncertain": [
+        "The 2020 imaging model assumes a scattering layer of uniform thickness and composition; the paper discusses additional modeling needed for nonuniform media. Its laboratory result does not settle the outdoor-fog question."
+      ],
+      "level1Differences": []
+    },
+    "colors-in-light": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NASA Science: Visible Light",
+          "url": "https://science.nasa.gov/ems/09_visiblelight/"
+        },
+        {
+          "title": "OpenStax Physics: Refraction",
+          "url": "https://openstax.org/books/physics/pages/16-2-refraction"
+        },
+        {
+          "title": "Wikipedia: Visible Spectrum",
+          "url": "https://en.wikipedia.org/wiki/Visible_spectrum"
+        },
+        {
+          "title": "National Weather Service: How Do Rainbows Form?",
+          "url": "https://www.weather.gov/fgz/Rainbow"
+        },
+        {
+          "title": "NASA Science: Mars Reconnaissance Orbiter Science Instruments",
+          "url": "https://science.nasa.gov/mission/mars-reconnaissance-orbiter/science-instruments/"
+        }
+      ],
+      "fixes": [
+        "Moved the plain definition of nanometer before its first use and separated the approximate visible range from its variable limits.",
+        "Scoped the smooth range of intermediate wavelengths to sunlight rather than implying every white light source has a continuous spectrum.",
+        "Separated the spectrometer's wavelength coverage from the explanation of infrared light to keep one new idea per sentence.",
+        "Described CRISM's approximately 18-meter map sampling without implying it necessarily resolves every mineral feature of that size; NASA gives this finest mapping scale.",
+        "Verified absorption-line identification and the absence of pink as a single spectral color using NASA and Wikipedia."
+      ],
+      "uncertain": [
+        "NASA uses a typical 380-700-nanometer range, while Wikipedia gives a broader approximate upper limit and explains that boundaries vary. The lesson now explicitly avoids fixed universal cutoffs."
+      ],
+      "level1Differences": []
+    },
+    "seeing-color": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "National Eye Institute: How the Eyes Work",
+          "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work"
+        },
+        {
+          "title": "National Eye Institute: Color Blindness",
+          "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/color-blindness"
+        },
+        {
+          "title": "Wikipedia: Color Vision",
+          "url": "https://en.wikipedia.org/wiki/Color_vision"
+        },
+        {
+          "title": "Aston and Hurlbert (2017): What #theDress Reveals About the Role of Illumination Priors in Color Perception and Color Constancy",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5812438/"
+        }
+      ],
+      "fixes": [
+        "Added an explicit warning that the dress study's relationship between perceived illumination and color does not prove a causal effect of daily lighting habits.",
+        "Replaced the blocked journal link with the independently read full-text PubMed Central archive.",
+        "Clarified why rods alone cannot support ordinary color discrimination and made the Level 2 evidence statement more specific to measured light responses.",
+        "Improved single-cone quiz distractors while preserving the reasoning that different wavelengths can give the same response in one cone."
+      ],
+      "uncertain": [
+        "Aston and Hurlbert found relationships between illumination and dress-color matches, but their chronotype correlations did not reach conventional 5-percent significance. Daily exposure was not established as the cause; its contribution remains an appropriately cautious research question."
+      ],
+      "level1Differences": []
+    },
+    "sound": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax Physics: Speed of Sound, Frequency, and Wavelength",
+          "url": "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength"
+        },
+        {
+          "title": "NIDCD: Taking Care of Your Voice",
+          "url": "https://www.nidcd.nih.gov/health/taking-care-your-voice"
+        },
+        {
+          "title": "NOAA Ocean Service: How Far Does Sound Travel in the Ocean?",
+          "url": "https://oceanservice.noaa.gov/facts/sound.html"
+        },
+        {
+          "title": "NOAA Fisheries: Ocean Noise",
+          "url": "https://www.fisheries.noaa.gov/national/science-data/ocean-noise"
+        }
+      ],
+      "fixes": [
+        "Reworded local air motion as motion caused by sound, removing the claim that molecules only move back and forth and thus avoiding exclusion of their thermal motion.",
+        "Defined pressure amplitude as the largest departure from usual pressure and explained the speed effect of greater resistance to compression at fixed density, consistent with OpenStax.",
+        "Linked the Level 2 pitch definition to vibration rate and replaced implausible humming distractors using the verified vocal-fold mechanism.",
+        "Changed the masking experiment to test a recording detector explicitly. Mixing fixed calls with different noise backgrounds cannot establish what living whales hear or how often they call.",
+        "Verified the approximate 331-meter-per-second air and 1480-meter-per-second fresh-water values at their stated temperatures, and NOAA's sound-channel and hydrophone explanations."
+      ],
+      "uncertain": [
+        "NOAA supports variable sound propagation and noise-related communication effects, not one universal whale hearing distance. The seasonal shipping-route question remains specific to changing ocean conditions and animals' hearing."
+      ],
+      "level1Differences": []
+    }
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "digest": "6bb11fc37701bf7e12cc5446c2754976bffb14fde7394391748362f4e69f71ad",
+  "entries": {
+    "what-is-matter": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e: Phases and Classification of Matter",
+          "url": "https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter"
+        },
+        {
+          "title": "OpenStax Chemistry 2e: Measurements",
+          "url": "https://openstax.org/books/chemistry-2e/pages/1-4-measurements"
+        },
+        {
+          "title": "Wikipedia: Matter",
+          "url": "https://en.wikipedia.org/wiki/Matter"
+        },
+        {
+          "title": "NASA Science: Dark Matter",
+          "url": "https://science.nasa.gov/dark-matter/"
+        }
+      ],
+      "fixes": [
+        "Separated atom and molecule definitions from statements about everyday matter and ice structure, following OpenStax's distinction between these ideas.",
+        "Added OpenStax Measurements for the mass-to-volume definition of density and its application in the density comparison question.",
+        "Replaced implausible dark-matter distractors with competing claims about what orbital evidence identifies; NASA supports the unchanged answer."
+      ],
+      "uncertain": [
+        "NASA supports gravitational evidence for dark matter, including Rubin's 1970s observations, but does not identify its constituents; the open question remains unresolved."
+      ],
+      "level1Differences": []
+    },
+    "solids": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e: Phases and Classification of Matter",
+          "url": "https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter"
+        },
+        {
+          "title": "OpenStax College Physics 2e: Elasticity, Stress, and Strain",
+          "url": "https://openstax.org/books/college-physics-2e/pages/5-3-elasticity-stress-and-strain"
+        },
+        {
+          "title": "OpenStax Chemistry 2e: The Solid State of Matter",
+          "url": "https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter"
+        },
+        {
+          "title": "OpenStax Chemistry 2e: Measurements",
+          "url": "https://openstax.org/books/chemistry-2e/pages/1-4-measurements"
+        },
+        {
+          "title": "Wikipedia: Solid",
+          "url": "https://en.wikipedia.org/wiki/Solid"
+        },
+        {
+          "title": "Berthier and Reichman: Modern Computational Studies of the Glass Transition",
+          "url": "https://arxiv.org/html/2208.02206v2"
+        }
+      ],
+      "fixes": [
+        "Specified small stretches under a gentle pull in the nylon-string comparison, matching OpenStax's small-deformation scope for elastic recovery."
+      ],
+      "uncertain": [
+        "Berthier and Reichman's review treats glass structure, vibrations, and thermal behavior as active research; the open question is not presented as a solved mechanism."
+      ],
+      "level1Differences": []
+    },
+    "liquids": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e: Phases and Classification of Matter",
+          "url": "https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter"
+        },
+        {
+          "title": "OpenStax Chemistry 2e: Properties of Liquids",
+          "url": "https://openstax.org/books/chemistry-2e/pages/10-2-properties-of-liquids"
+        },
+        {
+          "title": "OpenStax College Physics 2e: Cohesion and Adhesion in Liquids",
+          "url": "https://openstax.org/books/college-physics-2e/pages/11-8-cohesion-and-adhesion-in-liquids-surface-tension-and-capillary-action"
+        },
+        {
+          "title": "Pabst and Hassanali: Reinterpreting Ultrafast Experiments on Supercooled Water: Glass Transition Versus Liquid-Liquid Criticality",
+          "url": "https://arxiv.org/html/2609.26442"
+        }
+      ],
+      "fixes": [
+        "Replaced the vague claim about faster molecular motion with the preprint's proposed activation of rotational and translational motion during rapid heating.",
+        "Explained heat capacity, density, and preprints in the research section, and made howWeKnow identify the heat-capacity signal actually modeled.",
+        "Added the independently read OpenStax wetting reference for water on glass and wax.",
+        "Replaced weak quiz distractors with misconceptions about viscosity, density, adhesion, and competing models while preserving the verified answer keys."
+      ],
+      "uncertain": [
+        "Pabst and Hassanali offer a competing interpretation of rapid-heating evidence, not proof either for or against two liquid forms of water; the text explicitly retains that uncertainty."
+      ],
+      "level1Differences": []
+    },
+    "gases": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e: Phases and Classification of Matter",
+          "url": "https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter"
+        },
+        {
+          "title": "OpenStax Chemistry 2e: The Kinetic-Molecular Theory",
+          "url": "https://openstax.org/books/chemistry-2e/pages/9-5-the-kinetic-molecular-theory"
+        },
+        {
+          "title": "OpenStax Chemistry 2e: Relating Pressure, Volume, Amount, and Temperature: The Ideal Gas Law",
+          "url": "https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law"
+        },
+        {
+          "title": "OpenStax Chemistry 2e: The Dissolution Process",
+          "url": "https://openstax.org/books/chemistry-2e/pages/11-1-the-dissolution-process"
+        },
+        {
+          "title": "Lee and Sprenger: Clear-Air Turbulence Derived from In Situ Aircraft Observation: A Weather Feature-Based Typology Using ERA5 Reanalysis",
+          "url": "https://wcd.copernicus.org/articles/6/1583/2025/"
+        }
+      ],
+      "fixes": [
+        "Added negligible particle volume to the ideal-gas model and separated its assumptions into short sentences, as described by OpenStax's kinetic-molecular theory.",
+        "Explained Boyle's law at first use with a halved-volume, doubled-pressure comparison instead of unexplained inverse-proportionality language.",
+        "Specified the Northern Hemisphere scope of the 2019-2022 aircraft observations, matching Lee and Sprenger's study.",
+        "Replaced implausible distractors with particle-model and experimental-control misconceptions; the verified answer keys are unchanged."
+      ],
+      "uncertain": [
+        "Lee and Sprenger report weather associations from aircraft observations concentrated along major Northern Hemisphere routes; these do not establish a universally reliable turbulence forecast."
+      ],
+      "level1Differences": []
+    },
+    "mixtures": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e: Phases and Classification of Matter",
+          "url": "https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter"
+        },
+        {
+          "title": "OpenStax Chemistry 2e: The Dissolution Process",
+          "url": "https://openstax.org/books/chemistry-2e/pages/11-1-the-dissolution-process"
+        },
+        {
+          "title": "USGS: Evaporation and the Water Cycle",
+          "url": "https://www.usgs.gov/water-science-school/science/evaporation-and-water-cycle"
+        },
+        {
+          "title": "NASA Science: Modeling the Sky: How Scientists Use Equations to Understand Earth's Clouds",
+          "url": "https://science.nasa.gov/earth/earth-atmosphere/modeling-the-sky-how-scientists-use-equations-to-understand-earths-clouds/"
+        }
+      ],
+      "fixes": [
+        "Clarified that a solution mixes materials as tiny particles, not merely an even-looking collection of visible pieces, following OpenStax's molecular-scale distinction.",
+        "Added independently read dissolution and evaporation references to support the Level 2 explanation.",
+        "Replaced implausible oil-and-vinegar and cloud-study distractors with misconceptions about dissolving, droplets, and weather controls; the answer keys remain unchanged."
+      ],
+      "uncertain": [
+        "NASA's account supports weather-dependent aerosol effects on marine clouds, not one universal change in cloud reflectivity; the open question keeps that dependence explicit."
+      ],
+      "level1Differences": []
+    },
+    "dissolving": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e: The Dissolution Process",
+          "url": "https://openstax.org/books/chemistry-2e/pages/11-1-the-dissolution-process"
+        },
+        {
+          "title": "OpenStax Chemistry 2e: Solubility",
+          "url": "https://openstax.org/books/chemistry-2e/pages/11-3-solubility"
+        },
+        {
+          "title": "O'Neill and Colleagues: Crumbling Crystals: On the Dissolution Mechanism of NaCl in Water",
+          "url": "https://arxiv.org/html/2211.04345v1"
+        }
+      ],
+      "fixes": [
+        "Replaced weak stirring and fizzy-drink distractors with misconceptions about saturation, chemical identity, and temperature controls, consistent with OpenStax; the verified answer keys are unchanged."
+      ],
+      "uncertain": [
+        "O'Neill and colleagues' simulations support ion-by-ion loss followed by nanocrystal breakup; their results do not establish how every larger real grain or crystal shape dissolves."
+      ],
+      "level1Differences": []
+    }
+  }
+}

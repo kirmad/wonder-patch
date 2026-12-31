@@ -1,0 +1,113 @@
+{
+  "digest": "49ca354953604e7c7977a18d070c9bce50ad84534bb6e33f31b075cf074f6d8c",
+  "entries": {
+    "soil-horizons": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Soil horizon (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Soil_horizon"
+        },
+        {
+          "title": "Soil and Water (FAO)",
+          "url": "https://www.fao.org/4/r4082e/r4082e03.htm"
+        },
+        {
+          "title": "Soil Texture (Soil Judging in Iowa, Iowa State University)",
+          "url": "https://iastate.pressbooks.pub/isudp-2026-254/chapter/soil-texture/"
+        }
+      ],
+      "fixes": [
+        "Clarified the Level 2 section and glossary definition of horizons as layers changed during soil formation, matching Wikipedia's distinction between horizons and unaltered deposited layers."
+      ],
+      "uncertain": [],
+      "level1Differences": [
+        "Clarify s2 and the horizons glossary: a contrasting soil stripe is not automatically a horizon; soil-forming processes must account for at least one distinguishing feature. Wikipedia explicitly separates horizons from layers without soil development, and Iowa State describes sediment overlying a buried A horizon. Level 1 was left unchanged."
+      ]
+    },
+    "soil-texture": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Soil Texture (Soil Judging in Iowa, Iowa State University)",
+          "url": "https://iastate.pressbooks.pub/isudp-2026-254/chapter/soil-texture/"
+        },
+        {
+          "title": "Soil and Water (FAO)",
+          "url": "https://www.fao.org/4/r4082e/r4082e03.htm"
+        },
+        {
+          "title": "Soil texture (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Soil_texture"
+        }
+      ],
+      "fixes": [
+        "Specified dry mass in the Level 3 texture definition and glossary, consistent with the dry-soil denominator in the laboratory calculations described by Wikipedia.",
+        "Replaced the unexplained quiz term dispersed with a plain description of separating soil clumps in water.",
+        "Replaced the bag-label distractor with a misconception about connected pore spaces; FAO distinguishes texture from structure and relates connected openings to water entry."
+      ],
+      "uncertain": [
+        "The FAO teaching page's grain-size table conflicts with Iowa State's USDA limits. Retained the explicitly USDA-based limits verified against Iowa State: sand 0.05 to 2 millimeters, silt 0.002 to 0.05 millimeters, and clay below 0.002 millimeters; FAO supports only the cited qualitative comparisons."
+      ],
+      "level1Differences": []
+    },
+    "ocean-currents": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "What is a current? (NOAA)",
+          "url": "https://oceanservice.noaa.gov/facts/current.html"
+        },
+        {
+          "title": "How fast is the Gulf Stream? (NOAA)",
+          "url": "https://oceanservice.noaa.gov/facts/gulfstreamspeed.html"
+        },
+        {
+          "title": "Thermohaline Circulation (NOAA)",
+          "url": "https://oceanservice.noaa.gov/education/tutorial_currents/05conveyor1.html"
+        }
+      ],
+      "fixes": [
+        "Clarified the Level 2 sinking explanation and answer key by comparing surface water with water underneath, rather than unspecified nearby water; NOAA relates sinking to density differences.",
+        "Replaced the near-restatement about reduced heat transport with a Level 3 freshwater-dilution prediction using the temperature, salinity, and density mechanism described by NOAA.",
+        "Reworked the Level 3 net-travel comparison with equally fast steady and reversing currents, removing implausible distractors while preserving direction-based reasoning.",
+        "Narrowed the Level 3 evidence wording to NOAA's explicitly described predictable tidal-flow changes instead of attributing documented reversals to that page."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "ocean-upwelling": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "What is upwelling? (NOAA)",
+          "url": "https://oceanservice.noaa.gov/facts/upwelling.html"
+        },
+        {
+          "title": "Upwelling (NOAA National Ocean Service Education)",
+          "url": "https://oceanservice.noaa.gov/education/tutorial_currents/03coastal4.html"
+        },
+        {
+          "title": "The Ekman Spiral (NOAA National Ocean Service Education)",
+          "url": "https://oceanservice.noaa.gov/education/tutorial_currents/04currents4.html"
+        },
+        {
+          "title": "Chlorophyll (NASA Earth Observatory)",
+          "url": "https://science.nasa.gov/earth/earth-observatory/global-maps/chlorophyll/"
+        },
+        {
+          "title": "Upwelling (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Upwelling"
+        }
+      ],
+      "fixes": [
+        "Added the Southern Hemisphere's leftward transport to distinguish the two hemispheres, consistent with NOAA's rotation explanation and Wikipedia's transport mechanism.",
+        "Explained chlorophyll with plain coloring-material wording at first appearance and in the glossary, retaining NASA's light-capture mechanism.",
+        "Replaced implausible equatorial-upwelling distractors with surface convergence and wave mixing, contrasting them with the surface divergence described by Wikipedia.",
+        "Shortened the unresolved wind-timing and food-supply question to fit the Level 3 word limit without claiming a particular future outcome."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    }
+  }
+}

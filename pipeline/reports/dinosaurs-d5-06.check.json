@@ -1,0 +1,82 @@
+{
+  "abydosaurus": {
+    "checked": true,
+    "fixes": [
+      "Several neck bones lay beside one skull -> Four neck bones stayed joined to one skull; the holotype preserves the first four neck vertebrae with its skull and jaws. Source: English Wikipedia API, Abydosaurus, Discovery, https://en.wikipedia.org/wiki/Abydosaurus."
+    ],
+    "unsure": [
+      "Adult size and the particular plants eaten remain unknown. The National Park Service confirms juvenile specimens, multiple skulls, plant eating, and unknown adult size: https://www.nps.gov/dino/learn/news/new-dinosaur.htm. Its rounded 105-million-year age and Wikipedia's approximately 104-million-year dating support only an approximate age."
+    ]
+  },
+  "agustinia": {
+    "checked": true,
+    "fixes": [
+      "Known dinosaur armor -> armor bones of other long-necked dinosaurs, in both the chapter and quiz explanation; the histological comparison concerns sauropod armor, not every dinosaur's armor. Source: Bellardini and Cerda, published abstract, https://db.cngb.org/data_resources/literature/27942797.",
+      "Hard to pin down -> finding its closest relatives is difficult; removes an idiom while retaining the limits imposed by fragmentary remains. Sources: English Wikipedia API, https://en.wikipedia.org/wiki/Agustinia; 2022 redescription record, https://open-paleo.org/reference/bellardini2022b/.",
+      "Spine defined only along the back -> linked bones running from the neck toward the tail; the fossil inventory includes back, hip, and tail vertebrae. Sources: English Wikipedia API, https://en.wikipedia.org/wiki/Agustinia and https://en.wikipedia.org/wiki/Spinal_column.",
+      "Sources omitted the histology reference -> added the fetched published abstract supporting the armor discussion."
+    ],
+    "unsure": [
+      "Recent analyses support a rebbachisaurid identity, but the incomplete skeleton limits precise relationships. No claim of definite armor, exact diet, or complete body shape is made."
+    ]
+  },
+  "amanzia": {
+    "checked": true,
+    "fixes": [
+      "Bones shared a rock layer with a tooth -> bones came from a quarry with a tooth; avoids asserting a more precise association than the fetched accounts establish. Sources: English Wikipedia API, https://en.wikipedia.org/wiki/Amanzia; Schwarz and colleagues' original study, abstract retrieved through web search, https://link.springer.com/article/10.1186/s00015-020-00355-5."
+    ],
+    "unsure": [
+      "Wikipedia gives inconsistent numerical ages, approximately 152 versus 157 million years. The original study identifies the Kimmeridgian, Late Jurassic; the child-facing text appropriately retains only Late Jurassic.",
+      "The associated meat-eating dinosaur's exact identity is uncertain. At least four sauropod individuals, quarry location, neck and tail material, and the historical tooth confusion were checked against the fetched Wikipedia text and original-study abstract."
+    ]
+  },
+  "amargatitanis": {
+    "checked": true,
+    "fixes": [
+      "Roughly 129 to 123 million years ago -> Early Cretaceous; avoids presenting an older numerical stage calibration as a tightly established fossil age. Sources: English Wikipedia API, https://en.wikipedia.org/wiki/Amargatitanis; Windholz and Cerda's study title and abstract identify the Lower Cretaceous La Amarga Formation, https://www.sciencedirect.com/science/article/pii/S0195667121002135.",
+      "Sources omitted the growth study -> added Windholz and Cerda's 2021 study supporting the opening growth-mark explanation and adult-size inference."
+    ],
+    "unsure": [
+      "Precise family placement remains unsettled: Wikipedia describes both dicraeosaurid interpretations and a weakly supported 2025 rebbachisaurid result. The text correctly avoids choosing between them.",
+      "Nineteen growth marks, the mature individual, the broad upper thigh bone, and two tail vertebrae were verified in the independently fetched Wikipedia article. The growth study's retrieved abstract corroborates adult-size maturity; its full text was inaccessible. Exact feeding height and preferred plants remain unknown."
+    ]
+  },
+  "analong": {
+    "checked": true,
+    "fixes": [
+      "Skeleton defined as all bones that hold up a body -> bones that form a body's frame; distinguishes the whole bony framework from only weight-supporting bones. Source: English Wikipedia API, Skeleton, https://en.wikipedia.org/wiki/Skeleton."
+    ],
+    "unsure": [
+      "Preferred plants and exact feeding posture cannot be established from the described remains. The eleven articulated neck bones, absent skull, complete left forelimb, village shelter, Yunnan location, Middle Jurassic age, and reassignment based on skeletal differences were verified against the fetched English Wikipedia API article, https://en.wikipedia.org/wiki/Analong. The linked publisher page returned HTTP 403."
+    ]
+  },
+  "choconsaurus": {
+    "checked": true,
+    "fixes": [
+      "Patagonia, a region of Argentina -> Argentina's part of Patagonia; Patagonia spans Argentina and Chile. The fossil locality is Villa El Chocon, Neuquen, Argentina. Sources: English Wikipedia API, https://en.wikipedia.org/wiki/Patagonia and https://en.wikipedia.org/wiki/Choconsaurus; Simon and colleagues' original-study abstract retrieved through web search, https://bioone.org/journals/ameghiniana/volume-55/issue-1/AMGH.01.08.2017.3051/A-New-Titanosaur-Sauropod-from-the-Upper-Cretaceous-of-Patagonia/10.5710/AMGH.01.08.2017.3051.short."
+    ],
+    "unsure": [
+      "The fetched Wikipedia article incorrectly conflicts with the original study by calling the fossil age Early Cretaceous/Albian. The original study explicitly identifies the upper Cenomanian, Upper Cretaceous; retained the draft's Late Cretaceous wording rather than importing Wikipedia's conflicting age.",
+      "No skull is described. The nearly complete back-vertebra series, town-based name, diagnostic bone ridges, and basal titanosaur placement were corroborated by the original-study abstract and indexed text. Tooth details are not invented."
+    ]
+  },
+  "cienciargentina": {
+    "checked": true,
+    "fixes": [
+      "Three skeletons came from one place -> bones from three dinosaurs, with only a few bones from two; the smaller specimen has two listed bones and the larger has three. Updated the fossil fact and first quiz to avoid suggesting three extensive skeletons. Source: English Wikipedia API, https://en.wikipedia.org/wiki/Cienciargentina.",
+      "Plural skeletons glossary entry -> singular skeleton with a body-frame definition, matching the retained chapter wording. Source: English Wikipedia API, https://en.wikipedia.org/wiki/Skeleton."
+    ],
+    "unsure": [
+      "Wikipedia calls the Huincul Formation Early Cretaceous/Albian, contradicting the original study. The fetched CONICET record explicitly states Late Cretaceous and upper Cenomanian-Turonian, supporting the retained age: https://bicyt.conicet.gov.ar/fichas/produccion/12820527.",
+      "The 2025 naming date, elongated low tail vertebrae, and Argentine-science naming explanation were checked against the fetched Wikipedia article and CONICET record. Wikipedia also supports the shared Choconsaurus locality, size-based sorting, and both hind limbs in the main specimen. These remains do not establish group living or particular foods."
+    ]
+  },
+  "comahuesaurus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "A flood is a possible burial explanation, not a confirmed event; the existing text and quiz already preserve this qualification. Thirty-seven tail vertebrae, at least three individuals, the robust upper forelimb, back and hip elements, Early Cretaceous age, Comahue location, and reassignment after additional material were all compared against the fetched English Wikipedia API article, https://en.wikipedia.org/wiki/Comahuesaurus.",
+      "The linked museum source returned a PDF, but readable text was unavailable, so no additional confirmation from its full text is claimed. Exact feeding reach and preferred plants remain unknown."
+    ]
+  }
+}

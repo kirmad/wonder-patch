@@ -1,0 +1,70 @@
+{
+  "light": {
+    "checked": true,
+    "fixes": [
+      "Sort them into two groups: makes light or bounces light. -> Group them by whether they make their own visible light. Added: Things that make light can bounce light too. The original categories wrongly suggested that emitting and reflecting light were mutually exclusive. Source: https://openstax.org/books/physics/pages/16-1-reflection",
+      "Name one thing that makes light and one that bounces it. -> Name something that makes light and something that only bounces it. Kept the practice consistent with the clarified grouping. Sources: https://en.wikipedia.org/wiki/Light (English API introduction read); https://openstax.org/books/physics/pages/16-1-reflection"
+    ],
+    "unsure": []
+  },
+  "shadows": {
+    "checked": true,
+    "fixes": [
+      "Move your hand closer to the flashlight. -> Keep the flashlight still as your hand moves closer. Moving your hand closer to the flashlight makes its shadow bigger. -> With the flashlight still, a nearer hand makes a bigger shadow. Made the fixed-source setup explicit for the size claim and quiz. Source: https://en.wikipedia.org/wiki/Shadow (English API introduction and full-article geometry paragraphs read)",
+      "Keep the toy still and move the light sideways. -> Retained this step and added: Keep its beam on the toy as you move. This preserves illumination while comparing shadow positions. Sources: https://en.wikipedia.org/wiki/Shadow (English API text); https://www.exploratorium.edu/snacks/colored-shadows"
+    ],
+    "unsure": []
+  },
+  "light-bounces": {
+    "checked": true,
+    "fixes": [
+      "Light goes from the toy to the mirror first. -> Light bounces from toy to mirror, then into your eyes. Completed the reflected light path and removed an ambiguous first step that omitted illumination of the toy. Sources: https://en.wikipedia.org/wiki/Reflection_(physics) (English API introduction read); https://openstax.org/books/physics/pages/16-1-reflection"
+    ],
+    "unsure": []
+  },
+  "light-bends": {
+    "checked": true,
+    "fixes": [
+      "A coin under water can look closer than it is. -> A coin under water can look nearer the surface. Specified apparent depth rather than an unspecified distance. Source: https://en.wikipedia.org/wiki/Refraction (English API introduction and apparent-depth paragraphs read)",
+      "Look down at the straw from a little to one side. -> Look down from one side, not straight above. Simplified the observation instruction while retaining an angled view. Sources: https://en.wikipedia.org/wiki/Refraction (English API text); https://openstax.org/books/physics/pages/16-2-refraction",
+      "It keeps going straight if it comes straight up. -> At a flat water surface, straight upward light stays straight. Made the surface orientation explicit for the no-bending case. Source: https://en.wikipedia.org/wiki/Refraction (English API paragraph on perpendicular incidence read)",
+      "A bend in light's path between things like water and air -> Light changing direction between materials, like water and air. Used a more precise glossary explanation. Sources: https://en.wikipedia.org/wiki/Refraction (English API introduction); https://openstax.org/books/physics/pages/16-2-refraction"
+    ],
+    "unsure": []
+  },
+  "rainbows": {
+    "checked": true,
+    "fixes": [
+      "Where do you look for a rainbow? -> Where do you look for a sunlit sky rainbow? In the sky away from the Sun -> With the Sun behind you. Rainbows appear in the sky opposite the Sun. -> For sky rainbows, sunlight comes from behind you. Scoped the question to the outdoor phenomenon instead of implying every rainbow appears above the observer. Sources: https://en.wikipedia.org/wiki/Rainbow (English API introduction read); https://www.weather.gov/fgz/Rainbow",
+      "Look away from the Sun for an arc of color. -> Retained this instruction and added: Never look straight at the Sun. Added a directly fetched safety source. Source: https://science.nasa.gov/eclipses/safety/"
+    ],
+    "unsure": []
+  },
+  "see-through-or-not": {
+    "checked": true,
+    "fixes": [
+      "Cardboard is opaque and blocks light from passing through. -> Thick cardboard is opaque and blocks visible light from passing through. Specified the sample and relevant light range; updated the activity, fact and quiz choices consistently. Sources: https://en.wikipedia.org/wiki/Transparency_and_translucency (English API introduction and material paragraphs read); https://www.uakron.edu/polymer/agpa-k12outreach/lesson-plans/can-you-see-the-light",
+      "Does not let light pass through -> Blocks the light that your eyes can see. Kept the opacity definition within the visible-light scope of the activity. Source: https://en.wikipedia.org/wiki/Transparency_and_translucency (English API text)",
+      "Wikipedia-only source list -> Added the independently fetched University of Akron material-comparison lesson for transparent, translucent and opaque samples. Source: https://www.uakron.edu/polymer/agpa-k12outreach/lesson-plans/can-you-see-the-light"
+    ],
+    "unsure": []
+  },
+  "colors-in-light": {
+    "checked": true,
+    "fixes": [
+      "Aim a narrow beam of white flashlight light through it. -> A grown-up prepares a card with a thin slit. Shine a white flashlight through the slit and prism. Explained how to make the narrow beam needed to separate the colors clearly; added the fetched demonstration source. Source: https://physicslabs.colorado.edu/demos/optics/color/dispersion/action-of-a-prism/",
+      "You will not spot pink in the prism's band. -> Pink is missing from this spread of separate colors. We can see pink when different colors reach us together. -> Our eyes see pink from some mixtures of light. Updated the quiz explanation to: Pink needs a mix, not just one light color. Removed future tense and avoided suggesting that every light mixture appears pink. Source: https://en.wikipedia.org/wiki/Visible_spectrum (English API introduction read)",
+      "The band of colors a prism can spread out -> The full range of light colors our eyes detect. Defined visible spectrum by vision rather than by a particular device. Sources: https://en.wikipedia.org/wiki/Visible_spectrum (English API introduction); https://science.nasa.gov/ems/09_visiblelight/",
+      "A purple color at one end of the band -> The color at the spectrum's end beyond blue. Located violet without confusing it with mixed-light purples. Sources: https://en.wikipedia.org/wiki/Visible_spectrum (English API introduction); https://science.nasa.gov/ems/09_visiblelight/"
+    ],
+    "unsure": []
+  },
+  "seeing-color": {
+    "checked": true,
+    "fixes": [
+      "Cones work better when there is more light. -> Cones need enough light to help us see colors. Cones work better when they get more light. -> Cones need more light to help us see colors. Explained the dim-light limitation without implying that ever-brighter light is better. Sources: https://en.wikipedia.org/wiki/Color_vision (English API introduction and low-light/cone paragraphs read); https://www.exploratorium.edu/snacks/colored-shadows",
+      "Existing source list -> Added directly fetched National Eye Institute eye-to-brain explanation and W3C guidance supporting shapes and labels as additional cues. Sources: https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work; https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html"
+    ],
+    "unsure": []
+  }
+}

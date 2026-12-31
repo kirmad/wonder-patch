@@ -1,0 +1,114 @@
+{
+  "digest": "b8b5d5699d64374d9370d8af432dd43e583be7ee01a87b3becad987f6679949d",
+  "entries": {
+    "condorraptor": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Rauhut (2005): Osteology and relationships of a new theropod dinosaur from the Middle Jurassic of Patagonia, publisher abstract",
+          "url": "https://palass.org/publications/palaeontology-journal/archive/48/1/article_pp87-110"
+        },
+        {
+          "title": "Open Paleo: Condorraptor specimen, diagnosis, geological reassessment, and references",
+          "url": "https://open-paleo.org/genus/condorraptor/"
+        },
+        {
+          "title": "Wikipedia Condorraptor article, independently read through the MediaWiki extract API",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Condorraptor&format=json"
+        }
+      ],
+      "fixes": [
+        "Removed the unsupported approximately 179-million-year site date. Rauhut's original abstract used Callovian; Open Paleo's account of Cuneo and colleagues (2013) favors early Middle Jurassic beds while allowing older strata near basalt horizons.",
+        "Explicitly identified Condorraptor as a theropod and retained the distinction between its name-bearing shinbone and associated material.",
+        "Replaced off-topic quiz distractors with competing interpretations of fossil identification, association, and geological dating; removed the unused Wikipedia citation from both lesson source lists."
+      ],
+      "uncertain": [
+        "The sources disagree over the fossil-bearing interval: the independently read Wikipedia extract says Early Jurassic, whereas Open Paleo's geological discussion favors early Middle Jurassic with qualifications. The lessons avoid a precise numerical age.",
+        "The stepped metatarsal and other associated bones may belong to the shinbone individual, but that association remains a condition on their identifying value. The possible skull assignment in Level 1 is appropriately tentative, as described in the Wikipedia extract.",
+        "The approximately 4.5-meter length and probable diet are reconstructions or comparisons, not measurements of a complete skeleton or direct evidence of particular prey."
+      ],
+      "level1Differences": [
+        "Qualify the summary and s1 statement assigning the stepped foot bone to Condorraptor: the MediaWiki specimen account treats the additional skeleton as associated material that may belong to the shinbone individual, while Rauhut's abstract identifies the step on that referred metatarsal. Suggested scope: a foot bone tentatively linked to Condorraptor has the identifying step."
+      ]
+    },
+    "dahalokely": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Farke and Sertich (2013): An Abelisauroid Theropod Dinosaur from the Turonian of Madagascar",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0062047"
+        }
+      ],
+      "fixes": [
+        "Corrected the dating explanation: microscopic fossils constrain the underlying unit, but an ammonite constrains the overlying unit. The paper brackets the locality at approximately 93.52 to 89.77 million years ago, consistent with the rounded 94-to-90-million-year lesson range.",
+        "Clarified that fusion occurred between parts within individual vertebrae, rather than implying neighboring back bones fused together; the authors interpret the joins as near-adult size without full skeletal maturity.",
+        "Explained that the approximately 3.5-meter reconstruction assumes shorter-necked proportions; the authors obtain 4.2 to 5.6 meters using noasaurid proportions.",
+        "Improved classification-question distractors while preserving the original study's weak support for noasaurid placement."
+      ],
+      "uncertain": [
+        "The original analysis securely identifies the broad abelisauroid relationship but only weakly favors noasaurids over alternative placements within that group.",
+        "Total length depends on reconstructed proportions, skeletal fusion does not give an exact age, and the missing skull prevents identifying particular foods.",
+        "The paper treats continued connection between India and Madagascar at this time as likely; the lessons retain that qualification."
+      ],
+      "level1Differences": []
+    },
+    "datanglong": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Datanglong discovery, skeletal sequence, measurements, and research history",
+          "url": "https://en.wikipedia.org/wiki/Datanglong"
+        },
+        {
+          "title": "Open Paleo: Datanglong diagnosis, specimen inventory, and disputed classification",
+          "url": "https://open-paleo.org/genus/datanglong/"
+        },
+        {
+          "title": "Kellermann, Cuesta, and Rauhut (2025): Re-evaluation of the Bahariya Formation carcharodontosaurid and implications for allosauroid phylogeny",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0311096"
+        }
+      ],
+      "fixes": [
+        "Qualified the proposed air spaces in the ilium. Kellermann and colleagues note that internal pneumatic spaces were not documented in detail and that organism-caused erosion can resemble pneumatic openings.",
+        "Explained pneumaticity as air-sac extensions into bones while distinguishing the last dorsal vertebra from the sacral vertebrae, which lack comparable evidence.",
+        "Added the independently read 2025 study to Level 2 sources, retained conflicting carcharodontosaurid and megaraptoran hypotheses, and made the air-space comparison quiz explicitly hypothetical.",
+        "Improved quiz distractors and explicitly identified theropod membership. Checked the five sacral vertebrae, first two tail vertebrae, approximately 0.7-meter preserved span, and reconstructed 8-to-9-meter length against the specimen accounts."
+      ],
+      "uncertain": [
+        "The hip openings require direct specimen review before their pneumatic origin or correspondence with other dinosaurs' structures can be established.",
+        "The 2025 study recovers a carcharodontosaurid placement but reports approximately 95 percent missing character data and only two additional analytical steps to place Datanglong among megaraptorans.",
+        "The full length is reconstructed from fragmentary material. Sources differ in narrower Early Cretaceous assignments, so the lessons retain the broader interval."
+      ],
+      "level1Differences": [
+        "Revise s2's statement that hip spaces likely held air to identify them as possible air-space openings needing confirmation. Kellermann and colleagues (2025), in their Datanglong discussion, question the undocumented internal spaces and note erosion as an alternative explanation."
+      ]
+    },
+    "deltadromeus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Ibrahim and colleagues (2020): Geology and paleontology of the Upper Cretaceous Kem Kem Group of eastern Morocco",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7188693/"
+        },
+        {
+          "title": "Wikipedia: Deltadromeus specimen inventory, limb measurements, and contested Egyptian referrals",
+          "url": "https://en.wikipedia.org/wiki/Deltadromeus"
+        }
+      ],
+      "fixes": [
+        "Explicitly identified Deltadromeus as a theropod without imposing an unresolved narrower classification.",
+        "Replaced a functional claim that its body did not require thick legs with the directly observable comparison that its leg bones were thinner.",
+        "Added the meaningful comparison that the proposed Egyptian femur is about 1.65 times the Moroccan femur's length, explicitly distinguishing a length ratio from a mass increase. The accounts give approximately 122 and 74 centimeters respectively.",
+        "Improved quiz distractors while retaining the distinction between running adaptations and an unknowable exact top speed."
+      ],
+      "uncertain": [
+        "The Egyptian referral remains disputed, so its larger femur cannot securely establish Deltadromeus's maximum size. Ibrahim and colleagues support the referral, whereas the independently read specimen overview records objections.",
+        "No securely associated skull establishes diet, and competing studies disagree about narrower theropod relationships.",
+        "The approximately 100-to-95-million-year figure is a broad geological assignment, not a direct date for an individual skeleton. Ibrahim and colleagues locate the specimen in the upper third of the Gara Sbaa Formation."
+      ],
+      "level1Differences": [
+        "Remove 'Only' from s2's opening sentence about the tail and back legs: the next sentence and the specimen inventories also identify arms and ribs. Both the Wikipedia inventory and Ibrahim and colleagues' skeletal account document additional postcranial parts."
+      ]
+    }
+  }
+}

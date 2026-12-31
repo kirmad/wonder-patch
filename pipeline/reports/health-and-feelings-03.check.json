@@ -1,0 +1,69 @@
+{
+  "washing-hands": {
+    "checked": true,
+    "fixes": [
+      "Wet your hands with clean water before adding soap. -> Wet your hands with clean running water before adding soap. The rinse step now also specifies running water, and the instructions include cleaning under fingernails. The fetched CDC instructions support these details; https://www.cdc.gov/clean-hands/about/index.html.",
+      "Scrub for at least twenty seconds, then rinse. -> Keep scrubbing for twenty seconds or longer. Ask them to help you count while you scrub. -> Ask them to time twenty seconds while you scrub. Timing avoids suggesting that counting twenty numbers always lasts twenty seconds; https://www.cdc.gov/clean-hands/about/index.html.",
+      "The remaining procedure wording -> independently phrased instructions for soaping the hand surfaces and rinsing. Compared every claim, both facts, both glossary meanings, and all three quiz answers and explanations with the Hand washing API text and CDC page. These support ordinary soap, germ removal and reduced spread, warm or cool water, drying, and washing before eating and after toilet use or nose blowing; https://en.wikipedia.org/wiki/Hand_washing and https://www.cdc.gov/clean-hands/about/index.html."
+    ],
+    "unsure": []
+  },
+  "brushing-teeth": {
+    "checked": true,
+    "fixes": [
+      "Morning and bedtime are good times to brush. -> Brush each morning and at bedtime for two minutes. This supplies the general brushing duration rather than leaving the routine incomplete; the Tooth brushing API text and ADA recommend two minutes twice daily, while AAP supports morning and bedtime brushing; https://en.wikipedia.org/wiki/Tooth_brushing, https://www.mouthhealthy.org/all-topics-a-z/flossing and https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Brushing-Up-on-Oral-Health-Never-Too-Early-to-Start.aspx.",
+      "A sticky layer on teeth -> A sticky layer of germs on teeth. The plaque definition now identifies its bacterial nature rather than including any sticky food coating; https://www.mouthhealthy.org/all-topics-a-z/flossing.",
+      "General dental sources only -> added the individually fetched ADA: Brushing Your Teeth page for soft bristles, gentle motion, and outer, inner, and chewing surfaces; https://www.mouthhealthy.org/all-topics-a-z/brushing-your-teeth. Compared all other claims, facts, glossary meanings, and three quiz answers and explanations with this page, the Tooth brushing API text, ADA flossing guidance, and AAP. Fluoride's protective role, cavities as holes, caregiver help, and spaces missed by brushing are supported."
+    ],
+    "unsure": []
+  },
+  "cleaning-between-teeth": {
+    "checked": true,
+    "fixes": [
+      "A sticky layer on teeth -> A sticky layer of germs on teeth. This makes the plaque definition more informative and distinguishes plaque from food alone; https://www.mouthhealthy.org/all-topics-a-z/flossing."
+    ],
+    "unsure": [
+      "The Dental floss API text notes limited evidence for some longer-term clinical benefits of flossing. The topic makes no numerical or guaranteed disease-prevention claim. Compared every sentence, both facts, both glossary meanings, and all three quiz answers and explanations with that text and the independently fetched ADA page. Both support thin floss removing food and plaque from spaces a brush misses. ADA specifically supports adults handling flossing for young children, gentle use, and seeking dental help for persistent pain; https://en.wikipedia.org/wiki/Dental_floss and https://www.mouthhealthy.org/all-topics-a-z/flossing."
+    ]
+  },
+  "bathing-and-washing": {
+    "checked": true,
+    "fixes": [
+      "Water checking and privacy without explicit bath supervision -> added They stay beside you throughout your bath. You can ask for space to wash in private. -> Your helper can respect your privacy while staying beside you. This preserves privacy without suggesting young children bathe alone. Added the fetched AAP bathroom-safety reference, which supports continuous adult supervision and checking water warmth; https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Bathroom-Safety.aspx.",
+      "Bathing and frequency sources alone -> also cited AAP bathroom safety. Compared every remaining claim, both facts, all three glossary meanings, and all quiz answers and explanations with the Bathing API text and AAD guidance. The text supports baths, showers, cloth washing, help with washing, cultural variation, and religious uses. AAD supports washing after dirt or sweat and differing bathing needs. Its frequency advice starts at age six, so no numerical schedule was applied to the full four-to-eight audience; https://en.wikipedia.org/wiki/Bathing and https://www.aad.org/public/everyday-care/skin-care-basics/care/child-bathing."
+    ],
+    "unsure": []
+  },
+  "nose-and-tissue-care": {
+    "checked": true,
+    "fixes": [
+      "General nose-care and hygiene sources only -> added Wikipedia: Nasolacrimal duct, independently read through the API. It explains tears draining into the nose and directly supports the crying fact; https://en.wikipedia.org/wiki/Nasolacrimal_duct. No child-facing factual change was needed. Compared all claims, both facts, both glossary meanings, and all three quiz answers and explanations with the Nose blowing API text, tear-duct API text, and fetched CDC hygiene and handwashing pages. They support mucus, gentle tissue handling, disposal, handwashing, and reduced germ spread; https://en.wikipedia.org/wiki/Nose_blowing, https://www.cdc.gov/respiratory-viruses/prevention/hygiene.html and https://www.cdc.gov/clean-hands/about/index.html."
+    ],
+    "unsure": []
+  },
+  "gear-that-helps-protect": {
+    "checked": true,
+    "fixes": [
+      "Helmet and general PPE references only -> added CPSC: Skate Safely - Always Wear Safety Gear, whose retrieved publication text recommends knee pads and other gear for inline skating; https://www.cpsc.gov/s3fs-public/5014.pdf. Also corrected the CDC source title to Safety Guidelines: Helmets; https://www.cdc.gov/heads-up/safety/index.html.",
+      "No child-facing factual corrections were needed -> retained the limited, non-guaranteed protection claims after comparing every sentence, both facts, both glossary meanings, and all three quiz answers and explanations with the Personal protective equipment API text, CDC helmet guidance, and CPSC publication. PPE text supports helmets, pads, goggles, and protection from impacts and flying particles. CDC supports fit, adult selection, head protection, and the fact that helmets cannot prevent every injury; https://en.wikipedia.org/wiki/Personal_protective_equipment and https://www.cdc.gov/heads-up/safety/index.html."
+    ],
+    "unsure": []
+  },
+  "sun-protection": {
+    "checked": true,
+    "fixes": [
+      "Sunscreen helps block some of those rays. -> Sunscreen helps keep some UV rays from harming skin. This describes the protection without suggesting a purely physical blocking mechanism; the Sunscreen API text describes absorption, with some scattering and reflection; https://en.wikipedia.org/wiki/Sunscreen.",
+      "Wikipedia and CDC sources only -> added the fetched NHS: Sunscreen and sun safety page. Its all-skin-tones advice directly supports protection for every skin color; https://www.nhs.uk/live-well/seasonal-health/sunscreen-and-sun-safety/. Compared every other claim, both facts, both glossary meanings, and all three quiz answers and explanations with the API text and fetched CDC and NHS guidance. They support invisible UV, cloud penetration, shade, clothing, all-around hat brims, sunscreen on exposed skin, and repeated application with adult help. No skin-color-change test or sunscreen-only protection is suggested; https://www.cdc.gov/skin-cancer/sun-safety/index.html."
+    ],
+    "unsure": []
+  },
+  "vaccines": {
+    "checked": true,
+    "fixes": [
+      "After that practice, your body remembers what to look for. -> Your body can remember the germ after that practice. Your body remembers the germ and can act faster. -> Your body can remember germs and act faster. These retain immune memory without implying an identical guaranteed response for every person; https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination.",
+      "Something that helps your body learn to spot germs -> Medicine that helps your body learn to recognize germs. This names the kind of product rather than leaving the definition as Something; https://en.wikipedia.org/wiki/Vaccination and https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination.",
+      "No other factual corrections were needed -> retained the claims after comparing every sentence, both facts, both glossary meanings, and all three quiz answers and explanations with the Vaccination API text, fetched WHO vaccination Q&A, and CDC handwashing guidance. These support immune-system training and memory, faster responses, reduced serious illness, injections and mouth or nose delivery, different vaccine targets, complementary handwashing, and directing personal questions to caregivers and health workers; https://en.wikipedia.org/wiki/Vaccination, https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination and https://www.cdc.gov/clean-hands/about/index.html."
+    ],
+    "unsure": []
+  }
+}

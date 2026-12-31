@@ -1,0 +1,213 @@
+{
+  "digest": "7e8e44d58117a3b1c9907508eb7a7556859a5e65c7fa4b659d423b106e5c7d3a",
+  "entries": {
+    "nurse-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Nurse Shark",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/nurse-shark/"
+        },
+        {
+          "title": "Florida Museum: Shark FAQ, breathing while resting",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/sharks/faq/"
+        },
+        {
+          "title": "Revista Mexicana de Biodiversidad: Ginglymostoma unami species description, abstract",
+          "url": "https://doi.org/10.7550/rmb.46192"
+        },
+        {
+          "title": "WoRMS: Ginglymostoma cirratum, accepted record read through AphiaRecordsByNames",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105846"
+        }
+      ],
+      "fixes": [
+        "Added the independently read museum FAQ supporting stationary breathing and the function of spiracles.",
+        "Removed the unverified museum qualifier from the specimen-comparison evidence sentence; the species-description abstract supports anatomical comparisons.",
+        "Replaced a weak suction-feeding distractor and made the open question concern the unquantified survival effects of nursery-habitat loss."
+      ],
+      "uncertain": [],
+      "level1Differences": [
+        "The life section implies that birth follows internal hatching by another six months. The Florida Museum gives approximately five to six months for gestation overall, not an additional six months after hatching; revise that sequence."
+      ]
+    },
+    "zebra-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Zebra shark, biology and cited research",
+          "url": "https://en.wikipedia.org/wiki/Zebra_shark"
+        },
+        {
+          "title": "Marine Ecology Progress Series: Abundance and demography of a seasonal aggregation of zebra sharks, abstract",
+          "url": "https://doi.org/10.3354/meps07581"
+        },
+        {
+          "title": "OpenAlex: The Sandy Zebra Shark, 2019 study abstract",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1643/CG-18-115"
+        },
+        {
+          "title": "WoRMS: Stegostoma tigrinum, accepted record read through AphiaRecordsByNames",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=313100"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible pattern-change and DNA distractors while retaining the source-supported answer keys.",
+        "Removed museum citations whose text was not successfully inspected; retained the read biological account and research abstracts.",
+        "Verified the unchanged research quantities against the original abstract: 327 identified individuals, 570 photographs, persistent markings for up to 810 days, and a maximum daily count of 34."
+      ],
+      "uncertain": [
+        "The biological account describes the purpose of the seasonal adult gatherings as unresolved; attendance and repeated visits alone do not demonstrate mating."
+      ],
+      "level1Differences": [
+        "Qualify the stripe-to-spot description as the usual pattern, not a rule for every individual. The 2019 genetic and morphological study documents a sandy color morph without the usual conspicuous adult pattern.",
+        "Clarify the scale of the Queensland gathering claim. Dudgeon and colleagues estimated 458 seasonal users annually, with a 95% confidence interval of 298 to 618, but counted at most 34 on one day at the study site; hundreds should not imply a directly counted simultaneous group there."
+      ]
+    },
+    "tawny-nurse-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Tawny Nurse Shark",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/tawny-nurse-shark/"
+        },
+        {
+          "title": "Wikipedia: Tawny nurse shark, ecology and reproduction",
+          "url": "https://en.wikipedia.org/wiki/Tawny_nurse_shark"
+        },
+        {
+          "title": "WoRMS: Nebrius ferrugineus, accepted record read through AphiaRecordsByNames",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220030"
+        }
+      ],
+      "fixes": [
+        "Qualified prenatal egg feeding to match the museum's cautious wording and removed the implication that the check relied on direct observations of unborn pups swallowing eggs.",
+        "Improved suction-mechanism distractors and replaced the newborn-size question with an evidence-handling question that does not assume a cause for conflicting measurements."
+      ],
+      "uncertain": [
+        "The museum reports newborn lengths around 40 to 60 centimeters and litters up to eight, while the other account gives 40 to 80 centimeters and tentatively suggests one or two pups from embryo size. Retained a range and explicitly avoided presenting a typical litter size.",
+        "The museum describes oophagy as an apparent reproductive mechanism; the revised higher levels distinguish that interpretation from direct behavioral evidence."
+      ],
+      "level1Differences": []
+    },
+    "short-tail-nurse-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Short-tail nurse shark, distribution and aquarium observations",
+          "url": "https://en.wikipedia.org/wiki/Short-tail_nurse_shark"
+        },
+        {
+          "title": "Oceanografic: Short-tail nurse shark egg-laying observations",
+          "url": "https://www.oceanografic.org/en/especie/short-tail-nurse-shark/"
+        },
+        {
+          "title": "OpenAlex: Publication record for the Mozambique range-extension report",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1007/s12526-020-01137-w"
+        },
+        {
+          "title": "IUCN Red List: Pseudoginglymostoma brevicaudatum, assessed 2018 and published 2019",
+          "url": "https://www.iucnredlist.org/species/44617/124435749"
+        },
+        {
+          "title": "WoRMS: Pseudoginglymostoma brevicaudatum, accepted record read through AphiaRecordsByNames",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220031"
+        }
+      ],
+      "fixes": [
+        "Added the aquarium's own egg-deposition account and clarified that captive records do not locate wild egg-laying sites.",
+        "Added the distinction between an interest score and actual ingestion, and explained krill in plain words.",
+        "Replaced the challenged range-paper landing page with the inspected publication record. The title and independently read biological account both support Mozambique occurrence.",
+        "Used the IUCN assessment for extinction risk rather than the aquarium page's outdated Vulnerable label; the assessment states Critically Endangered."
+      ],
+      "uncertain": [
+        "The food-handling account concerns only two captive sharks and cannot establish the wild diet. Its 2024 university-study details were available through the independently read secondary account, but the university portal did not expose the original thesis text.",
+        "The aquarium account directly documents egg deposition but was still awaiting hatching; it does not establish incubation duration or hatching success.",
+        "The range paper's full text was blocked by a client challenge; the checked evidence for Mozambique consists of its publication metadata and the biological account, not an inspected specimen description."
+      ],
+      "level1Differences": [
+        "The statement about surviving many hours out of water was not corroborated by the inspected aquarium or IUCN sources. Remove it or supply a reliable species-specific reference with conditions and welfare context.",
+        "The 165-day incubation and more-than-33-year Amsterdam longevity claims need independently accessible original records. The inspected aquarium account reports egg deposition without a hatching duration and does not substantiate either number."
+      ]
+    },
+    "pacific-nurse-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Revista Mexicana de Biodiversidad: Ginglymostoma unami species description, abstract",
+          "url": "https://doi.org/10.7550/rmb.46192"
+        },
+        {
+          "title": "Marine Ecology Progress Series: Pacific nurse sharks and seasonal upwelling in Santa Elena Bay, abstract",
+          "url": "https://doi.org/10.3354/meps14733"
+        },
+        {
+          "title": "OpenAlex: Long-distance dispersal of the endangered Pacific nurse shark, study abstract",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1071/MF23162"
+        },
+        {
+          "title": "Wikipedia: Pacific nurse shark, comparative biology and research",
+          "url": "https://en.wikipedia.org/wiki/Pacific_nurse_shark"
+        },
+        {
+          "title": "IUCN Red List: Ginglymostoma unami, assessed 2019 and published 2021",
+          "url": "https://www.iucnredlist.org/species/144151831/144151864"
+        },
+        {
+          "title": "WoRMS: Ginglymostoma unami, accepted record read through AphiaRecordsByNames",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1006832"
+        }
+      ],
+      "fixes": [
+        "Made the reproductive comparison specifically with the Atlantic nurse shark rather than unspecified relatives, and separated that inference from species-specific observations.",
+        "Corrected the Endangered definition to very high extinction risk and separated status from the bycatch mechanism.",
+        "Replaced weak suction and telemetry distractors while preserving the reasoning-based correct answers.",
+        "Verified the retained tracking claims against research abstracts: 28 sharks monitored over four years, and one male traveling more than 390 kilometers within 46 days."
+      ],
+      "uncertain": [
+        "The reviewed sources leave species-specific diet and breeding details less secure than the anatomical and tracking evidence; the higher levels retain that distinction.",
+        "The Santa Elena Bay study supports an inferred thermal refuge from associations with temperature and wind, not experimental proof that body contact warms the sharks or explains every gathering.",
+        "One long-distance track demonstrates capability, not a population-wide frequency or regular migration route."
+      ],
+      "level1Differences": [
+        "Qualify the detailed prey menu and internal-hatching account as drawing partly on related nurse sharks rather than equally well-established observations of this recently separated species. The comparative biological account stresses limited Pacific-specific breeding knowledge.",
+        "Present upwelling-related huddling as an observed association with a proposed temperature-related explanation. The tracking study describes warmer-bay use as likely thermal refuge, not a demonstrated cause of all group formation."
+      ]
+    },
+    "epaulette-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian Museum: Epaulette Shark, Hemiscyllium ocellatum",
+          "url": "https://australian.museum/learn/animals/fishes/epaulette-shark-hemiscyllium-ocellatum/"
+        },
+        {
+          "title": "Wikipedia: Epaulette shark, diet, locomotion and broader reported range",
+          "url": "https://en.wikipedia.org/wiki/Epaulette_shark"
+        },
+        {
+          "title": "Europe PMC: The role of adenosine in the anoxic survival of the epaulette shark, 2002 abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:11818236%20AND%20SRC:MED&format=json&resultType=core"
+        },
+        {
+          "title": "WoRMS: Hemiscyllium ocellatum, accepted record read through AphiaRecordsByNames",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281037"
+        }
+      ],
+      "fixes": [
+        "Explained endemic on first use and explicitly attributed the restricted Great Barrier Reef range to the Australian Museum while acknowledging the broader account.",
+        "Replaced the blocked PubMed landing-page citation with the actual abstract read through Europe PMC.",
+        "Made the oxygen-recovery question test why recovery measurements matter, rather than merely recalling the result, and improved egg and diet-study distractors.",
+        "Focused the open question on cumulative effects of repeated warm, low-oxygen nights on feeding in wild sharks rather than a basic temperature effect."
+      ],
+      "uncertain": [
+        "The Australian Museum treats Hemiscyllium ocellatum as endemic to the Great Barrier Reef, whereas the secondary account includes New Guinea and a broader Australian range. Records beyond the museum's range require careful taxonomic checking; the entry has not been broadened to all walking-shark species.",
+        "The laboratory abstract supports reversible loss of responsiveness and an energy-conservation interpretation under near-anoxia, not unrestricted tolerance in every temperature or field setting."
+      ],
+      "level1Differences": [
+        "Revise or explicitly qualify the northern Australia and New Guinea range. The Australian Museum's species account restricts Hemiscyllium ocellatum to the Great Barrier Reef and identifies its northernmost documented record; the broader secondary range conflicts with that treatment.",
+        "Qualify the hour-without-oxygen claim as a condition-dependent laboratory finding, not normal activity or a general out-of-water survival limit. The inspected physiological abstract reports loss of the righting response under near-anoxia followed by recovery when oxygen returns."
+      ]
+    }
+  }
+}

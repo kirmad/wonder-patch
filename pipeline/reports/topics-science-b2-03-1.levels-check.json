@@ -1,0 +1,188 @@
+{
+  "digest": "6f530cb5c0f59a5b43ad9633829fd3207337097bdafdf8de878da9aa4b7b4336",
+  "entries": {
+    "animals-with-backbones": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Cleveland Clinic: Spine",
+          "url": "https://my.clevelandclinic.org/health/body/10040-spine-structure-and-function"
+        },
+        {
+          "title": "San Diego Zoo Wildlife Alliance: Giraffe",
+          "url": "https://animals.sandiegozoo.org/animals/giraffe"
+        },
+        {
+          "title": "Florida Museum: Shark Biology",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/sharks/shark-biology/"
+        },
+        {
+          "title": "OpenStax Biology 2e: Fishes",
+          "url": "https://openstax.org/books/biology-2e/pages/29-2-fishes"
+        },
+        {
+          "title": "Wikipedia: Vertebrate",
+          "url": "https://en.wikipedia.org/wiki/Vertebrate"
+        },
+        {
+          "title": "Identification of vertebra-like elements and their possible differentiation from sclerotomes in the hagfish (2011 abstract via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/ncomms1355&format=json&resultType=core"
+        },
+        {
+          "title": "Hagfish from the Cretaceous Tethys Sea and a reconciliation of the morphological-molecular conflict in early vertebrate phylogeny (2019 abstract via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.1814794116&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Changed the introductory taxonomic wording from animal family to animal group; vertebrates span many families.",
+        "Qualified intervertebral discs as cushions between most neighboring vertebrae, consistent with Cleveland Clinic's distinction between movable and fused spinal regions.",
+        "Scoped the hagfish evidence and unresolved question to structures identified in some hagfish; Ota and colleagues studied the inshore hagfish Eptatretus burgeri.",
+        "Replaced the anatomy citation with an independently read Cleveland Clinic reference and added San Diego Zoo support for the human-giraffe neck comparison.",
+        "Improved weak quiz distractors while preserving correct answer positions."
+      ],
+      "uncertain": [
+        "The 2011 anatomical study and 2019 fossil study support reduced vertebral structures and hagfish membership among vertebrates, but do not establish when the reduction occurred.",
+        "The OpenStax fishes page retains a conflicting morphology-based discussion of excluding hagfish; the lesson follows the 2011 developmental evidence and 2019 phylogenetic study rather than that outdated interpretation."
+      ],
+      "level1Differences": [
+        "Qualify s5's statement that hagfish have tiny backbone parts and revise the glossary definition that requires a backbone or demonstrated tiny parts. The 2011 study demonstrates vertebra-like cartilage in Eptatretus burgeri, not every hagfish species. A suitable revision would say that some hagfish have tiny backbone-like parts while defining vertebrates to include their hagfish relatives. Retain hagfish within vertebrates, supported independently by the 2019 fossil and phylogenetic study."
+      ]
+    },
+    "invertebrates": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Invertebrate",
+          "url": "https://en.wikipedia.org/wiki/Invertebrate"
+        },
+        {
+          "title": "OpenStax Biology 2e: Types of Skeletal Systems",
+          "url": "https://openstax.org/books/biology-2e/pages/38-1-types-of-skeletal-systems"
+        },
+        {
+          "title": "OpenStax Biology 2e: Mollusks and Annelids",
+          "url": "https://openstax.org/books/biology-2e/pages/28-4-superphylum-lophotrochozoa-mollusks-and-annelids"
+        },
+        {
+          "title": "OpenStax Biology 2e: Arthropods",
+          "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
+        },
+        {
+          "title": "OpenStax Biology 2e: Phylum Porifera",
+          "url": "https://openstax.org/books/biology-2e/pages/28-1-phylum-porifera"
+        },
+        {
+          "title": "Discrete movements of foot epithelium during adhesive locomotion of a land snail (2012 abstract via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.3409/fb60_1-2.99-106&format=json&resultType=core"
+        },
+        {
+          "title": "Ancient gene linkages support ctenophores as sister to other animals (2023 abstract via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41586-023-05936-6&format=json&resultType=core"
+        },
+        {
+          "title": "Sponges, ctenophores, and the statistical significance of syntenies (2025 abstract via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1093/molbev/msaf321&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Made Level 2's classification conclusion explicit: invertebrates occur across many animal branches rather than constituting one close family.",
+        "Improved distractors about hydrostatic support, snail locomotion, and observation methods using the skeletal-system explanation and snail study.",
+        "Specified food delivery per minute in the sponge prediction so weaker water flow is compared over equal times, consistent with choanocyte-driven feeding."
+      ],
+      "uncertain": [
+        "Verified the approximately 80 percent attached-foot figure in the 2012 snail abstract; it describes that study's observations, not a universal value for every snail or surface.",
+        "The 2023 gene-linkage study favors comb jellies branching first, whereas the 2025 statistical critique questions the strength of that inference. Retained the competing hypotheses and unresolved question."
+      ],
+      "level1Differences": []
+    },
+    "bacteria": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Bacteria",
+          "url": "https://en.wikipedia.org/wiki/Bacteria"
+        },
+        {
+          "title": "OpenStax Biology 2e: Structure of Prokaryotes",
+          "url": "https://openstax.org/books/biology-2e/pages/22-2-structure-of-prokaryotes-bacteria-and-archaea"
+        },
+        {
+          "title": "OpenStax Biology 2e: Prokaryotic Cell Division",
+          "url": "https://openstax.org/books/biology-2e/pages/10-5-prokaryotic-cell-division"
+        },
+        {
+          "title": "OpenStax Biology 2e: Beneficial Prokaryotes",
+          "url": "https://openstax.org/books/biology-2e/pages/22-5-beneficial-prokaryotes"
+        },
+        {
+          "title": "OpenStax Microbiology: Fermentation",
+          "url": "https://openstax.org/books/microbiology/pages/8-4-fermentation"
+        },
+        {
+          "title": "Bacterial population-level trade-offs between drought tolerance and resource acquisition traits impact decomposition (2024 abstract via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1093/ismejo/wrae224&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Described typical micrometer-scale size along a cell's longest side rather than implying the same typical diameter for all shapes; the bacteria reference reports typical length.",
+        "Clarified that most bacteria have cell walls and kept the single DNA loop as a common arrangement, consistent with the structural reference.",
+        "Made the DNA-allocation answer precise: without a copied main loop, at least one daughter cell lacks a complete set of instructions.",
+        "Replaced implausible quiz distractors with misconceptions about DNA, material recycling, nitrogen supply, and yogurt thickening; preserved correct answer positions.",
+        "Replaced the size citation with the independently read bacteria reference and kept the drought-recovery question focused on leaf-decomposing bacterial communities rather than introducing forest soils."
+      ],
+      "uncertain": [
+        "Verified the drought study's 18-month duration. Its gene-copy comparisons indicate possible functional capabilities, not proof that every detected gene was active.",
+        "The cited drought study does not establish a general recovery time after repeated droughts; the lesson leaves that as an open research question."
+      ],
+      "level1Differences": []
+    },
+    "archaea": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e: Structure of Prokaryotes",
+          "url": "https://openstax.org/books/biology-2e/pages/22-2-structure-of-prokaryotes-bacteria-and-archaea"
+        },
+        {
+          "title": "OpenStax Biology 2e: Prokaryotic Diversity",
+          "url": "https://openstax.org/books/biology-2e/pages/22-1-prokaryotic-diversity"
+        },
+        {
+          "title": "Wikipedia: Archaea",
+          "url": "https://en.wikipedia.org/wiki/Archaea"
+        },
+        {
+          "title": "Phylogenetic structure of the prokaryotic domain: the primary kingdoms (1977 abstract via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.74.11.5088&format=json&resultType=core"
+        },
+        {
+          "title": "Archaea in coastal marine environments (1992 abstract via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.89.12.5685&format=json&resultType=core"
+        },
+        {
+          "title": "Morphological and Structural Aspects of the Extremely Halophilic Archaeon Haloquadratum walsbyi",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0018653"
+        },
+        {
+          "title": "Wikipedia: Ether",
+          "url": "https://en.wikipedia.org/wiki/Ether"
+        },
+        {
+          "title": "Wikipedia: Ester",
+          "url": "https://en.wikipedia.org/wiki/Ester"
+        }
+      ],
+      "fixes": [
+        "Clarified the typical ether-versus-ester membrane connection, including the additional oxygen at the ester attachment; checked the structural reference and chemical definitions.",
+        "Corrected the square-archaeon paper's title in both levels' source lists.",
+        "Improved distractors concerning cell shape, membrane models, habitats, and evidence for a survival advantage; retained varied correct answer positions.",
+        "Replaced the final Level 3 shape-counting question with an evidence-based conclusion from round cells, consistent with archaeal and bacterial shape overlap."
+      ],
+      "uncertain": [
+        "Verified the 1977 ribosomal-RNA evidence, the 1992 coastal-water finding, and the 16-to-20-nanometer surface periodicity. The latter measures repeating surface features, not cell thickness.",
+        "Surface measurements do not by themselves establish a survival advantage for flat square cells; the lesson appropriately asks about that advantage rather than asserting one."
+      ],
+      "level1Differences": []
+    }
+  }
+}

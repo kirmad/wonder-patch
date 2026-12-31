@@ -1,0 +1,103 @@
+{
+  "digest": "d145ef28fd31c84c3b967d9d93b689252013eafd0591c52e1e206590c4c5ef15",
+  "entries": {
+    "austrosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "New look at an old dinosaur: the rediscovery of the lost Austrosaurus site (Swinburne University of Technology)",
+          "url": "https://www.swinburne.edu.au/news/2017/07/new-look-at-an-old-dinosaur-the-rediscovery-of-the-lost-austrosaurus-site/"
+        },
+        {
+          "title": "Austrosaurus anatomy, size estimates and classification (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Austrosaurus"
+        }
+      ],
+      "fixes": [
+        "Changed Level 3's reference to two excavations into excavation periods: Swinburne reports three digs in 2014-2015 in addition to the original collection."
+      ],
+      "uncertain": [
+        "Swinburne dates the bones to about 104-102 million years ago but stresses their incompleteness; exact body length and close relationships with later Australian sauropods remain uncertain.",
+        "The chambered vertebrae support an inference of air-filled spaces; the original soft tissues are not preserved. Marine burial does not demonstrate marine habits."
+      ],
+      "level1Differences": []
+    },
+    "bajadasaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A new long-spined dinosaur from Patagonia sheds light on sauropod defense system (Scientific Reports, full text via NCBI)",
+          "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6362061/unicode"
+        },
+        {
+          "title": "Bajadasaurus discovery, anatomy and later interpretations (Wikipedia, read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Bajadasaurus"
+        },
+        {
+          "title": "Osteohistology of the hyperelongate hemispinous processes of Amargasaurus cazaui: implications for soft tissue reconstruction and functional significance (2022, abstract via Crossref)",
+          "url": "https://api.crossref.org/works/10.1111/joa.13659"
+        }
+      ],
+      "fixes": [
+        "Added the 2022 reassessment to both levels rather than presenting only the original defense and horn-covering hypotheses. Bone tissues in Amargasaurus and another dicraeosaurid did not support hornlike sheaths and suggested connecting ligaments and a possible sail.",
+        "Explicitly distinguished evidence from relatives from direct evidence about Bajadasaurus. Added an immediately explained ligaments glossary term and a third Level 3 evidence sentence.",
+        "Replaced the inaccessible Nature webpage citation with the original paper's independently read NCBI full-text API and added the independently read later-study abstract."
+      ],
+      "uncertain": [
+        "The original description supports a 58-centimeter paired spine on a vertebra tentatively placed fifth in the neck; missing vertebrae prevent reconstruction of the complete spine pattern.",
+        "No spine covering is preserved on Bajadasaurus. The 2022 tissue evidence concerns relatives, so a sail, separate sheaths and defensive use must not be presented as settled Bajadasaurus anatomy or behavior."
+      ],
+      "level1Differences": []
+    },
+    "dicraeosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Dicraeosaurus (Natural History Museum, London)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/dicraeosaurus.html"
+        },
+        {
+          "title": "Dicraeosaurus anatomy, discovery and classification (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Dicraeosaurus"
+        },
+        {
+          "title": "A new long-spined dinosaur from Patagonia sheds light on sauropod defense system: comparative discussion of Dicraeosaurus (Scientific Reports, full text via NCBI)",
+          "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6362061/unicode"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "Size references disagree: the museum lists 20 meters, whereas the independently read Wikipedia description gives 14-15 meters. Retained explicitly qualified estimates, not an exact adult length.",
+        "Short neck vertebrae support relatively limited reach, but actual feeding height, plant preferences and dietary overlap are inferred rather than directly recorded. Retained that distinction.",
+        "Used the museum for classification and name meaning, not its 150-135-million-year range, which extends beyond the Jurassic despite the page's Late Jurassic label."
+      ],
+      "level1Differences": []
+    },
+    "futalognkosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Futalognkosaurus anatomy, specimens and changing size estimates (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Futalognkosaurus"
+        },
+        {
+          "title": "A new Cretaceous terrestrial ecosystem from Gondwana with the description of a new sauropod dinosaur (2007, abstract via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1590%2Fs0001-37652007000300013&format=json&resultType=core"
+        },
+        {
+          "title": "Unraveling sauropod diversity in the Portezuelo Formation of Patagonia through a comprehensive analysis of new and existing material (2024, full text via NCBI)",
+          "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC11234639/unicode"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "Published total lengths differ substantially, including the original 32-34 meters and later estimates near 24 meters; missing skeletal portions require reconstruction.",
+        "The 2007 abstract records abundant flowering-plant leaves and a fossil-rich layer 0.5 meter thick, not direct stomach contents or proof of simultaneous deaths.",
+        "The 2024 paper constrains the formation to upper Turonian-lower Coniacian; this is a geological interval, not an exact date for the dinosaur."
+      ],
+      "level1Differences": [
+        "Refine the Level 1 When fact, currently roughly 94-86 million years ago. That broad range covers much more time than the upper Turonian-lower Coniacian assignment used for the Portezuelo Formation in the independently read 2024 study (PMC11234639). Prefer late Turonian-early Coniacian rather than implying the broad endpoints date the fossil itself; Level 3 already uses the narrower interval. Level 1 was not edited."
+      ]
+    }
+  }
+}

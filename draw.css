@@ -1,0 +1,155 @@
+.dr-studio {
+  --dr-purple: #8051a2;
+  --dr-paper: #fff;
+  min-width: 0;
+  max-width: 880px;
+  margin-inline: auto;
+  color: var(--ink, #3b2549);
+}
+.dr-screen { display: grid; gap: 16px; }
+.dr-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  padding: clamp(12px, 3vw, 24px);
+  background: var(--tint, #ece3f3);
+  border-radius: 18px;
+}
+.dr-heading > div { flex: 1 1 14rem; min-width: 0; }
+.dr-heading h2 { font-size: clamp(1.45rem, 4vw, 2.2rem); }
+.dr-heading p { margin: 6px 0 0; color: var(--soft, #67566f); }
+.dr-icon {
+  width: 40px;
+  height: 40px;
+  flex: none;
+  fill: none;
+  stroke: var(--ink, #3b2549);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.dr-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.dr-studio button,
+.dr-studio select,
+.dr-regions summary {
+  min-height: 56px;
+  min-width: 56px;
+  max-width: 100%;
+  padding: 7px 14px;
+  font: bold 1rem/1.25 "Trebuchet MS", "Segoe UI", sans-serif;
+  color: inherit;
+  background: var(--card, #fff);
+  border: 2px solid var(--ink, #3b2549);
+  border-radius: 12px;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.dr-studio button:disabled { border-style: dashed; color: var(--soft, #67566f); cursor: default; }
+.dr-controls button[aria-pressed=true],
+.dr-studio button[data-dr-action=next],
+.dr-studio button[data-dr-action=dot]:not(:disabled) { background: var(--sun, #ffd569); }
+.dr-controls button[aria-pressed=true] { box-shadow: inset 0 0 0 2px var(--ink, #3b2549); }
+.dr-tray {
+  display: grid;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 16px;
+  background: var(--tint, #ece3f3);
+}
+.dr-palette { display: flex; flex-wrap: wrap; gap: 5px; }
+.dr-studio .dr-swatch {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  padding: 5px;
+  background: var(--card, #fff);
+  border-color: transparent;
+}
+.dr-swatch span {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  background: var(--dr-swatch);
+  border: 2px solid var(--ink, #3b2549);
+  border-radius: 50%;
+}
+.dr-studio .dr-swatch[aria-pressed=true] { border-color: var(--ink, #3b2549); }
+.dr-swatch[aria-pressed=true] span::after {
+  content: "✓";
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  background: var(--card, #fff);
+  border-radius: 50%;
+  color: var(--ink, #3b2549);
+}
+.dr-work { display: grid; justify-content: center; grid-template-columns: minmax(0, 560px); gap: 14px; }
+.dr-with-model { grid-template-columns: minmax(0, 175px) minmax(0, 560px); align-items: start; }
+.dr-with-steps { grid-template-columns: minmax(0, 280px) minmax(0, 560px); align-items: start; }
+.dr-paper, .dr-reference {
+  min-width: 0;
+  margin: 0;
+  border: 2px solid var(--line, #e3d8e6);
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--dr-paper);
+}
+.dr-paper { position: relative; aspect-ratio: 1; }
+.dr-paper canvas { display: block; position: absolute; inset: 0; width: 100%; height: 100%; }
+.dr-pad { touch-action: none; user-select: none; -webkit-user-select: none; cursor: crosshair; }
+.dr-reference canvas { display: block; width: 100%; aspect-ratio: 1; }
+.dr-reference figcaption {
+  margin: 0;
+  padding: 6px;
+  font-size: .85rem;
+  text-align: center;
+  background: var(--tint, #ece3f3);
+}
+.dr-regions { min-width: 0; }
+.dr-regions summary { width: fit-content; padding-block: 16px; }
+.dr-regions p { margin: 8px 0; font-size: .95rem; }
+.dr-status { min-height: 1.5em; margin: 0; font-weight: bold; color: var(--good, #1d7048); }
+.dr-actions { padding-top: 12px; border-top: 2px solid var(--line, #e3d8e6); }
+.dr-letters { align-items: end; }
+.dr-letters label { display: grid; gap: 4px; font-size: .95rem; }
+.dr-worksheet { display: none; }
+@media (max-width: 560px) {
+  .dr-heading { gap: 8px; }
+  .dr-heading > div { flex-basis: 12rem; }
+  .dr-heading .dr-icon { width: 30px; height: 30px; }
+  .dr-work { gap: 6px; }
+  .dr-with-model { grid-template-columns: minmax(0, 1fr) minmax(0, 2.8fr); }
+  .dr-with-steps { grid-template-columns: minmax(0, 1fr); }
+  .dr-with-steps .dr-reference { width: min(100%, 156px); justify-self: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dr-studio, .dr-studio * { animation: none !important; transition: none !important; }
+}
+@media print {
+  body:has(.dr-worksheet:not([hidden])) :not(:has(.dr-worksheet), .dr-worksheet, .dr-worksheet *) { display: none !important; }
+  html:has(.dr-worksheet:not([hidden])),
+  body:has(.dr-worksheet:not([hidden])),
+  body :has(.dr-worksheet:not([hidden])) {
+    display: block;
+    width: auto;
+    max-width: none;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    color: #000;
+    background: #fff;
+  }
+  .dr-worksheet:not([hidden]) { display: block; break-inside: avoid; }
+  .dr-worksheet h2 { margin: 0; font-size: 22pt; }
+  .dr-worksheet p { font-size: 11pt; margin: 6pt 0; }
+  .dr-print-art { display: grid; justify-items: center; grid-template-columns: minmax(0, 1fr); }
+  .dr-print-art figure { margin: 0; text-align: center; min-width: 0; }
+  .dr-print-art img { display: block; width: 100%; max-width: 6.5in; margin-inline: auto; }
+  .dr-print-art figcaption { color: #000; font-size: 10pt; }
+  .dr-print-copy { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: .15in; }
+  .dr-print-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .1in; }
+}

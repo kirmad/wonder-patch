@@ -1,0 +1,885 @@
+{
+ "subjects": [
+  {
+   "id": "dinosaurs",
+   "name": "Dinosaurs",
+   "blurb": "Meet dinosaurs family by family, and see the clues they left behind.",
+   "color": "#6B6A2B",
+   "chapters": [
+    {
+     "key": "s1",
+     "label": "Meet it",
+     "labelEs": "Conócelo"
+    },
+    {
+     "key": "s2",
+     "label": "Its body",
+     "labelEs": "Su cuerpo"
+    },
+    {
+     "key": "s3",
+     "label": "How it lived",
+     "labelEs": "Cómo vivía"
+    },
+    {
+     "key": "s4",
+     "label": "When and where",
+     "labelEs": "Cuándo y dónde"
+    },
+    {
+     "key": "s5",
+     "label": "How we know",
+     "labelEs": "Cómo lo sabemos"
+    }
+   ],
+   "groups": [
+    {
+     "id": "dinosaurs-early-long-necks",
+     "name": "Early Long-Necks",
+     "topics": [
+      {
+       "id": "aardonyx",
+       "name": "Aardonyx",
+       "wiki": "Aardonyx",
+       "note": "Leads to verify, not to copy: Jurassic, about 201.3 to 190.8 million years ago; found in South Africa; Sauropodiformes; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "adeopapposaurus",
+       "name": "Adeopapposaurus",
+       "wiki": "Adeopapposaurus",
+       "note": "Leads to verify, not to copy: Jurassic, about 200.0 to 183.0 million years ago; found in Argentina, United States; Massospondylidae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "anchisaurus",
+       "name": "Anchisaurus",
+       "wiki": "Anchisaurus",
+       "note": "Leads to verify, not to copy: Jurassic, about 200.0 to 195.0 million years ago; found in United States; Massopoda; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "lufengosaurus",
+       "name": "Lufengosaurus",
+       "wiki": "Lufengosaurus",
+       "note": "Leads to verify, not to copy: Jurassic, about 195.0 to 190.0 million years ago; found in China; Massospondylidae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "massospondylus",
+       "name": "Massospondylus",
+       "wiki": "Massospondylus",
+       "note": "Leads to verify, not to copy: Triassic–Jurassic, about 237 to 174.7 million years ago; found in South Africa; Massospondylidae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "mussaurus",
+       "name": "Mussaurus",
+       "wiki": "Mussaurus",
+       "note": "Leads to verify, not to copy: Jurassic, about 199.5 to 192.9 million years ago; found in Argentina; Sauropodiformes; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "riojasaurus",
+       "name": "Riojasaurus",
+       "wiki": "Riojasaurus",
+       "note": "Leads to verify, not to copy: Triassic, about 225.0 to 213.0 million years ago; found in Argentina; Riojasauridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      }
+     ]
+    },
+    {
+     "id": "dinosaurs-horned-dinosaurs",
+     "name": "Horned Dinosaurs",
+     "topics": [
+      {
+       "id": "achelousaurus",
+       "name": "Achelousaurus",
+       "wiki": "Achelousaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 77.0 to 74.8 million years ago; found in United States; Pachyrhinosaurini; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "centrosaurus",
+       "name": "Centrosaurus",
+       "wiki": "Centrosaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 76.5 to 75.5 million years ago; found in Canada; Centrosaurini; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "chasmosaurus",
+       "name": "Chasmosaurus",
+       "wiki": "Chasmosaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 77.0 to 74.0 million years ago; found in Canada, United States; Chasmosaurinae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "diabloceratops",
+       "name": "Diabloceratops",
+       "wiki": "Diabloceratops",
+       "note": "Leads to verify, not to copy: Cretaceous, about 81.4 to 81.0 million years ago; found in United States; Centrosaurinae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "einiosaurus",
+       "name": "Einiosaurus",
+       "wiki": "Einiosaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 74.5 to 74.0 million years ago; found in United States; Pachyrhinosaurini; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "kosmoceratops",
+       "name": "Kosmoceratops",
+       "wiki": "Kosmoceratops",
+       "note": "Leads to verify, not to copy: Cretaceous, about 76.0 to 75.9 million years ago; found in United States; Chasmosaurinae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "nasutoceratops",
+       "name": "Nasutoceratops",
+       "wiki": "Nasutoceratops",
+       "note": "Leads to verify, not to copy: Cretaceous, about 75.9 to 75.5 million years ago; found in United States; Nasutoceratopsini; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "pachyrhinosaurus",
+       "name": "Pachyrhinosaurus",
+       "wiki": "Pachyrhinosaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 73.5 to 71.0 million years ago; found in Canada, United States; Pachyrhinosaurini; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "styracosaurus",
+       "name": "Styracosaurus",
+       "wiki": "Styracosaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 75.5 to 74.5 million years ago; found in Canada; Centrosaurini; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      }
+     ]
+    },
+    {
+     "id": "dinosaurs-other-big-meat-eaters",
+     "name": "Other Big Meat-Eaters",
+     "topics": [
+      {
+       "id": "acrocanthosaurus",
+       "name": "Acrocanthosaurus",
+       "wiki": "Acrocanthosaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 125.0 to 99.6 million years ago; found in United States; Carcharodontosauridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "baryonyx",
+       "name": "Baryonyx",
+       "wiki": "Baryonyx",
+       "note": "Leads to verify, not to copy: Cretaceous, about 130.0 to 125.0 million years ago; found in United Kingdom; Baryonychinae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "carcharodontosaurus",
+       "name": "Carcharodontosaurus",
+       "wiki": "Carcharodontosaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 100.0 to 94.0 million years ago; found in Algeria, Egypt; Carcharodontosauridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "ceratosaurus",
+       "name": "Ceratosaurus",
+       "wiki": "Ceratosaurus",
+       "note": "Leads to verify, not to copy: Jurassic, about 157.9 to 143.1 million years ago; found in United States; Ceratosauria; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "majungasaurus",
+       "name": "Majungasaurus",
+       "wiki": "Majungasaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 70.0 to 66.0 million years ago; found in Madagascar; Majungasaurini; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "mapusaurus",
+       "name": "Mapusaurus",
+       "wiki": "Mapusaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 106.2 to 106.2 million years ago; found in Argentina; Carcharodontosauridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "meraxes",
+       "name": "Meraxes",
+       "wiki": "Meraxes",
+       "note": "Leads to verify, not to copy: Cretaceous, about 106.2 to 106.2 million years ago; found in Argentina; Giganotosaurini; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "suchomimus",
+       "name": "Suchomimus",
+       "wiki": "Suchomimus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 112.0 to 112.0 million years ago; found in Niger; Ceratosuchopsini; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      }
+     ]
+    },
+    {
+     "id": "dinosaurs-dome-heads",
+     "name": "Dome-Heads",
+     "topics": [
+      {
+       "id": "acrotholus",
+       "name": "Acrotholus",
+       "wiki": "Acrotholus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 84.0 to 83.5 million years ago; found in Canada; Pachycephalosaurinae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "homalocephale",
+       "name": "Homalocephale",
+       "wiki": "Homalocephale",
+       "note": "Leads to verify, not to copy: Cretaceous, about 72.2 to 66 million years ago; found in Mongolia; Pachycephalosauria; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "prenocephale",
+       "name": "Prenocephale",
+       "wiki": "Prenocephale",
+       "note": "Leads to verify, not to copy: Cretaceous, about 83.6 to 66 million years ago; found in Mongolia; Pachycephalosauria; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "stegoceras",
+       "name": "Stegoceras",
+       "wiki": "Stegoceras",
+       "note": "Leads to verify, not to copy: Cretaceous, about 77.5 to 74.0 million years ago; found in Canada; Pachycephalosauria; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      }
+     ]
+    },
+    {
+     "id": "dinosaurs-other-plant-eating-dinosaurs",
+     "name": "Other Plant-Eating Dinosaurs",
+     "topics": [
+      {
+       "id": "agilisaurus",
+       "name": "Agilisaurus",
+       "wiki": "Agilisaurus",
+       "note": "Leads to verify, not to copy: Jurassic, about 168.0 to 164.0 million years ago; found in China; Genasauria; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "heterodontosaurus",
+       "name": "Heterodontosaurus",
+       "wiki": "Heterodontosaurus",
+       "note": "Leads to verify, not to copy: Jurassic, about 200.0 to 190.0 million years ago; found in South Africa; Heterodontosaurinae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "hypsilophodon",
+       "name": "Hypsilophodon",
+       "wiki": "Hypsilophodon",
+       "note": "Leads to verify, not to copy: Cretaceous, about 130.0 to 125.0 million years ago; found in United Kingdom; Hypsilophodontidae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "jeholosaurus",
+       "name": "Jeholosaurus",
+       "wiki": "Jeholosaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 125.75 to 125.68 million years ago; found in China; Thescelosauridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "kulindadromeus",
+       "name": "Kulindadromeus",
+       "wiki": "Kulindadromeus",
+       "note": "Leads to verify, not to copy: Jurassic, about 168.3 to 166.1 million years ago; found in Russia; Genasauria; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "lesothosaurus",
+       "name": "Lesothosaurus",
+       "wiki": "Lesothosaurus",
+       "note": "Leads to verify, not to copy: Jurassic, about 199.6 to 190.0 million years ago; found in Lesotho, South Africa; Ornithischia; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "oryctodromeus",
+       "name": "Oryctodromeus",
+       "wiki": "Oryctodromeus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 105.0 to 96.0 million years ago; found in United States; Orodrominae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "thescelosaurus",
+       "name": "Thescelosaurus",
+       "wiki": "Thescelosaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 69.42 to 66.04 million years ago; found in Canada, United States; Thescelosaurinae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      }
+     ]
+    },
+    {
+     "id": "dinosaurs-tyrannosaurs",
+     "name": "Tyrannosaurs",
+     "topics": [
+      {
+       "id": "albertosaurus",
+       "name": "Albertosaurus",
+       "wiki": "Albertosaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 73.0 to 68.0 million years ago; found in Canada, United States; Albertosaurinae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "alioramus",
+       "name": "Alioramus",
+       "wiki": "Alioramus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 72.2 to 66 million years ago; found in Mongolia; Alioramini; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "daspletosaurus",
+       "name": "Daspletosaurus",
+       "wiki": "Daspletosaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 79.0 to 74.4 million years ago; found in Canada, United States; Daspletosaurini; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "gorgosaurus",
+       "name": "Gorgosaurus",
+       "wiki": "Gorgosaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 76.5 to 73.0 million years ago; found in Canada, United States; Albertosaurinae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "guanlong",
+       "name": "Guanlong",
+       "wiki": "Guanlong",
+       "note": "Leads to verify, not to copy: Jurassic, about 160.0 to 160.0 million years ago; found in China; Proceratosauridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "proceratosaurus",
+       "name": "Proceratosaurus",
+       "wiki": "Proceratosaurus",
+       "note": "Leads to verify, not to copy: Jurassic, about 166.0 to 166.0 million years ago; found in United Kingdom; Proceratosauridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "qianzhousaurus",
+       "name": "Qianzhousaurus",
+       "wiki": "Qianzhousaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 67.0 to 66.0 million years ago; found in China; Alioramini; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "tarbosaurus",
+       "name": "Tarbosaurus",
+       "wiki": "Tarbosaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 89.8 to 66 million years ago; found in China, Mongolia; Tyrannosaurini; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      }
+     ]
+    },
+    {
+     "id": "dinosaurs-long-necked-giants",
+     "name": "Long-Necked Giants",
+     "topics": [
+      {
+       "id": "amargasaurus",
+       "name": "Amargasaurus",
+       "wiki": "Amargasaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 130.0 to 120.0 million years ago; found in Argentina; Dicraeosaurinae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "barosaurus",
+       "name": "Barosaurus",
+       "wiki": "Barosaurus",
+       "note": "Leads to verify, not to copy: Jurassic, about 152.0 to 150.0 million years ago; found in United States; Diplodocinae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "camarasaurus",
+       "name": "Camarasaurus",
+       "wiki": "Camarasaurus",
+       "note": "Leads to verify, not to copy: Jurassic–Cretaceous, about 155.0 to 143.0 million years ago; found in United States; Camarasauridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "diamantinasaurus",
+       "name": "Diamantinasaurus",
+       "wiki": "Diamantinasaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 95.0 to 92.9 million years ago; found in Australia; Somphospondyli; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "dreadnoughtus",
+       "name": "Dreadnoughtus",
+       "wiki": "Dreadnoughtus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 76.0 to 70.0 million years ago; found in Argentina; Titanosauria; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "europasaurus",
+       "name": "Europasaurus",
+       "wiki": "Europasaurus",
+       "note": "Leads to verify, not to copy: Jurassic, about 154.0 to 151.0 million years ago; found in Germany; Macronaria; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "giraffatitan",
+       "name": "Giraffatitan",
+       "wiki": "Giraffatitan",
+       "note": "Leads to verify, not to copy: Jurassic, about 150.0 to 145.0 million years ago; found in Tanzania; Brachiosauridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "mamenchisaurus",
+       "name": "Mamenchisaurus",
+       "wiki": "Mamenchisaurus",
+       "note": "Leads to verify, not to copy: Jurassic–Cretaceous, about 161.0 to 114.4 million years ago; found in China; Mamenchisauridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "omeisaurus",
+       "name": "Omeisaurus",
+       "wiki": "Omeisaurus",
+       "note": "Leads to verify, not to copy: Jurassic, about 168.2 to 154.8 million years ago; found in China; Mamenchisauridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "patagotitan",
+       "name": "Patagotitan",
+       "wiki": "Patagotitan",
+       "note": "Leads to verify, not to copy: Cretaceous, about 110.78 to 101.62 million years ago; found in Argentina; Titanosauria; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "shunosaurus",
+       "name": "Shunosaurus",
+       "wiki": "Shunosaurus",
+       "note": "Leads to verify, not to copy: Jurassic, about 161.0 to 157.0 million years ago; found in China; Eusauropoda; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      }
+     ]
+    },
+    {
+     "id": "dinosaurs-raptors-and-feathered-cousins",
+     "name": "Raptors and Feathered Cousins",
+     "topics": [
+      {
+       "id": "anchiornis",
+       "name": "Anchiornis",
+       "wiki": "Anchiornis",
+       "note": "Leads to verify, not to copy: Jurassic, about 160.89 to 160.25 million years ago; found in China; Paraves; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "dromaeosaurus",
+       "name": "Dromaeosaurus",
+       "wiki": "Dromaeosaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 83.6 to 68.0 million years ago; found in Canada, United States; Dromaeosaurinae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "mahakala",
+       "name": "Mahakala",
+       "wiki": "Mahakala omnogovae",
+       "note": "Leads to verify, not to copy: Cretaceous, about 75.0 to 75.0 million years ago; found in Mongolia; Halszkaraptorinae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "saurornithoides",
+       "name": "Saurornithoides",
+       "wiki": "Saurornithoides",
+       "note": "Leads to verify, not to copy: Cretaceous, about 75.0 to 75.0 million years ago; found in China, Mongolia; Troodontidae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "saurornitholestes",
+       "name": "Saurornitholestes",
+       "wiki": "Saurornitholestes",
+       "note": "Leads to verify, not to copy: Cretaceous, about 83.6 to 66.0 million years ago; found in Canada, United States; Saurornitholestinae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "sinornithosaurus",
+       "name": "Sinornithosaurus",
+       "wiki": "Sinornithosaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 125.46 to 124.12 million years ago; found in China; Microraptorinae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "troodon",
+       "name": "Troodon",
+       "wiki": "Troodon",
+       "note": "Leads to verify, not to copy: Cretaceous, about 77.5 to 76.5 million years ago; found in United States; Troodontinae; name is disputed; fossils are scrappy. Many scientists doubt this name can be used for a clear set of fossils; explain that simply and fairly. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "zhenyuanlong",
+       "name": "Zhenyuanlong",
+       "wiki": "Zhenyuanlong",
+       "note": "Leads to verify, not to copy: Cretaceous, about 125.0 to 125.0 million years ago; found in China; Dromaeosauridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      }
+     ]
+    },
+    {
+     "id": "dinosaurs-beaked-feathered-dinosaurs",
+     "name": "Beaked Feathered Dinosaurs",
+     "topics": [
+      {
+       "id": "anzu",
+       "name": "Anzu",
+       "wiki": "Anzu wyliei",
+       "note": "Leads to verify, not to copy: Cretaceous, about 67.2 to 66.0 million years ago; found in United States; Caenagnathinae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "caudipteryx",
+       "name": "Caudipteryx",
+       "wiki": "Caudipteryx",
+       "note": "Leads to verify, not to copy: Cretaceous, about 124.6 to 124.6 million years ago; found in China; Oviraptorosauria; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "citipati",
+       "name": "Citipati",
+       "wiki": "Citipati",
+       "note": "Leads to verify, not to copy: Cretaceous, about 75.0 to 71.0 million years ago; found in Mongolia; Citipatinae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "conchoraptor",
+       "name": "Conchoraptor",
+       "wiki": "Conchoraptor",
+       "note": "Leads to verify, not to copy: Cretaceous, about 83.6 to 72.2 million years ago; found in Mongolia; Heyuanninae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "gigantoraptor",
+       "name": "Gigantoraptor",
+       "wiki": "Gigantoraptor",
+       "note": "Leads to verify, not to copy: Cretaceous, about 95.0 to 80.0 million years ago; found in China; Caenagnathidae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "heyuannia",
+       "name": "Heyuannia",
+       "wiki": "Heyuannia",
+       "note": "Leads to verify, not to copy: Cretaceous, about 70.0 to 66.0 million years ago; found in China, Mongolia; Heyuanninae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "khaan",
+       "name": "Khaan",
+       "wiki": "Khaan",
+       "note": "Leads to verify, not to copy: Cretaceous, about 75.0 to 71.0 million years ago; found in Mongolia; Heyuanninae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      }
+     ]
+    },
+    {
+     "id": "dinosaurs-long-clawed-dinosaurs",
+     "name": "Long-Clawed Dinosaurs",
+     "topics": [
+      {
+       "id": "beipiaosaurus",
+       "name": "Beipiaosaurus",
+       "wiki": "Beipiaosaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 125.75 to 124.12 million years ago; found in China; Therizinosauroidea; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "erlikosaurus",
+       "name": "Erlikosaurus",
+       "wiki": "Erlikosaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 96.0 to 89.0 million years ago; found in Mongolia; Therizinosauria; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "falcarius",
+       "name": "Falcarius",
+       "wiki": "Falcarius",
+       "note": "Leads to verify, not to copy: Cretaceous, about 139.0 to 134.6 million years ago; found in United States; Therizinosauria; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "jianchangosaurus",
+       "name": "Jianchangosaurus",
+       "wiki": "Jianchangosaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 126.0 to 126.0 million years ago; found in China; Therizinosauria; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "nothronychus",
+       "name": "Nothronychus",
+       "wiki": "Nothronychus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 90.9 to 88.6 million years ago; found in United States; Therizinosauridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "segnosaurus",
+       "name": "Segnosaurus",
+       "wiki": "Segnosaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 90.0 to 90.0 million years ago; found in Mongolia; Therizinosauridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      }
+     ]
+    },
+    {
+     "id": "dinosaurs-ostrich-like-dinosaurs",
+     "name": "Ostrich-Like Dinosaurs",
+     "topics": [
+      {
+       "id": "beishanlong",
+       "name": "Beishanlong",
+       "wiki": "Beishanlong",
+       "note": "Leads to verify, not to copy: Cretaceous, about 123.0 to 113.0 million years ago; found in China; Ornithomimosauria; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "deinocheirus",
+       "name": "Deinocheirus",
+       "wiki": "Deinocheirus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 100.5 to 66 million years ago; found in Mongolia; Deinocheiridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "garudimimus",
+       "name": "Garudimimus",
+       "wiki": "Garudimimus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 96.0 to 89.0 million years ago; found in Mongolia; Deinocheiridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "harpymimus",
+       "name": "Harpymimus",
+       "wiki": "Harpymimus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 107.0 to 100.0 million years ago; found in Mongolia; Deinocheiridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "ornithomimus",
+       "name": "Ornithomimus",
+       "wiki": "Ornithomimus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 76.5 to 66.0 million years ago; found in Canada, United States; Ornithomimidae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "shenzhousaurus",
+       "name": "Shenzhousaurus",
+       "wiki": "Shenzhousaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 126.0 to 126.0 million years ago; found in China; Ornithomimosauria; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "struthiomimus",
+       "name": "Struthiomimus",
+       "wiki": "Struthiomimus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 77.0 to 66.0 million years ago; found in Canada, United States; Ornithomimidae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      }
+     ]
+    },
+    {
+     "id": "dinosaurs-armored-dinosaurs",
+     "name": "Armored Dinosaurs",
+     "topics": [
+      {
+       "id": "borealopelta",
+       "name": "Borealopelta",
+       "wiki": "Borealopelta",
+       "note": "Leads to verify, not to copy: Cretaceous, about 112.0 to 106.0 million years ago; found in Canada; Nodosauridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "edmontonia",
+       "name": "Edmontonia",
+       "wiki": "Edmontonia",
+       "note": "Leads to verify, not to copy: Cretaceous, about 76.5 to 69.0 million years ago; found in Canada; Nodosauridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "euoplocephalus",
+       "name": "Euoplocephalus",
+       "wiki": "Euoplocephalus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 76.4 to 75.6 million years ago; found in Canada; Euoplocephalini; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "gastonia",
+       "name": "Gastonia",
+       "wiki": "Gastonia (dinosaur)",
+       "note": "Leads to verify, not to copy: Cretaceous, about 139.0 to 125.77 million years ago; found in United States; Nodosauridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "panoplosaurus",
+       "name": "Panoplosaurus",
+       "wiki": "Panoplosaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 76.0 to 75.0 million years ago; found in Canada; Nodosauridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "pinacosaurus",
+       "name": "Pinacosaurus",
+       "wiki": "Pinacosaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 75.0 to 71.0 million years ago; found in China, Mongolia; Ankylosaurinae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "saichania",
+       "name": "Saichania",
+       "wiki": "Saichania",
+       "note": "Leads to verify, not to copy: Cretaceous, about 100.5 to 72.2 million years ago; found in China, Mongolia; Ankylosaurinae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "stegouros",
+       "name": "Stegouros",
+       "wiki": "Stegouros",
+       "note": "Leads to verify, not to copy: Cretaceous, about 74.9 to 71.7 million years ago; found in Chile; Ankylosauria; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "tarchia",
+       "name": "Tarchia",
+       "wiki": "Tarchia",
+       "note": "Leads to verify, not to copy: Cretaceous, about 83.6 to 66 million years ago; found in Mongolia; Ankylosaurinae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      }
+     ]
+    },
+    {
+     "id": "dinosaurs-first-dinosaurs",
+     "name": "First Dinosaurs",
+     "topics": [
+      {
+       "id": "buriolestes",
+       "name": "Buriolestes",
+       "wiki": "Buriolestes",
+       "note": "Leads to verify, not to copy: Triassic, about 233.0 to 233.0 million years ago; found in Brazil; Eusaurischia; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "gnathovorax",
+       "name": "Gnathovorax",
+       "wiki": "Gnathovorax",
+       "note": "Leads to verify, not to copy: Triassic, about 233.23 to 233.23 million years ago; found in Brazil; Herrerasauridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "herrerasaurus",
+       "name": "Herrerasaurus",
+       "wiki": "Herrerasaurus",
+       "note": "Leads to verify, not to copy: Triassic, about 231.4 to 228.91 million years ago; found in Argentina; Herrerasauridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "mbiresaurus",
+       "name": "Mbiresaurus",
+       "wiki": "Mbiresaurus",
+       "note": "Leads to verify, not to copy: Triassic, about 231.4 to 228.0 million years ago; found in Zimbabwe; Eusaurischia; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "sanjuansaurus",
+       "name": "Sanjuansaurus",
+       "wiki": "Sanjuansaurus",
+       "note": "Leads to verify, not to copy: Triassic, about 231.4 to 231.4 million years ago; found in Argentina; Herrerasauridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "staurikosaurus",
+       "name": "Staurikosaurus",
+       "wiki": "Staurikosaurus",
+       "note": "Leads to verify, not to copy: Triassic, about 233.23 to 228.0 million years ago; found in Brazil; Herrerasauridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "tawa",
+       "name": "Tawa",
+       "wiki": "Tawa hallae",
+       "note": "Leads to verify, not to copy: Triassic, about 215.0 to 215.0 million years ago; found in United States; Tawa; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      }
+     ]
+    },
+    {
+     "id": "dinosaurs-duck-bills-and-relatives",
+     "name": "Duck-Bills and Relatives",
+     "topics": [
+      {
+       "id": "camptosaurus",
+       "name": "Camptosaurus",
+       "wiki": "Camptosaurus",
+       "note": "Leads to verify, not to copy: Jurassic, about 156.3 to 146.8 million years ago; found in Spain, United States; Ankylopollexia; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "corythosaurus",
+       "name": "Corythosaurus",
+       "wiki": "Corythosaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 77.0 to 75.7 million years ago; found in Canada; Corythosaurini; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "dryosaurus",
+       "name": "Dryosaurus",
+       "wiki": "Dryosaurus",
+       "note": "Leads to verify, not to copy: Jurassic, about 155.0 to 145.0 million years ago; found in United States; Dryosauridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "mantellisaurus",
+       "name": "Mantellisaurus",
+       "wiki": "Mantellisaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 130.0 to 120.0 million years ago; found in Belgium, Germany, Spain, United Kingdom; Iguanodontia; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "muttaburrasaurus",
+       "name": "Muttaburrasaurus",
+       "wiki": "Muttaburrasaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 106.3 to 93.9 million years ago; found in Australia; Iguanodontia; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "ouranosaurus",
+       "name": "Ouranosaurus",
+       "wiki": "Ouranosaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 121.4 to 66 million years ago; found in Cameroon, Niger; Ankylopollexia; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "rhabdodon",
+       "name": "Rhabdodon",
+       "wiki": "Rhabdodon",
+       "note": "Leads to verify, not to copy: Cretaceous, about 72.0 to 66.0 million years ago; found in France, Romania, Spain; Rhabdodontidae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "tenontosaurus",
+       "name": "Tenontosaurus",
+       "wiki": "Tenontosaurus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 115.0 to 108.0 million years ago; found in United States; Tenontosauridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "zalmoxes",
+       "name": "Zalmoxes",
+       "wiki": "Zalmoxes",
+       "note": "Leads to verify, not to copy: Cretaceous, about 70.0 to 66.0 million years ago; found in Romania; Rhabdodontomorpha; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      }
+     ]
+    },
+    {
+     "id": "dinosaurs-other-theropods",
+     "name": "Other Theropods",
+     "topics": [
+      {
+       "id": "cryolophosaurus",
+       "name": "Cryolophosaurus",
+       "wiki": "Cryolophosaurus",
+       "note": "Leads to verify, not to copy: Jurassic, about 194.6 to 182.0 million years ago; found in Antarctica; Tetanurae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "juravenator",
+       "name": "Juravenator",
+       "wiki": "Juravenator",
+       "note": "Leads to verify, not to copy: Jurassic, about 151.5 to 151.5 million years ago; found in Germany; Compsognathidae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "ornitholestes",
+       "name": "Ornitholestes",
+       "wiki": "Ornitholestes",
+       "note": "Leads to verify, not to copy: Jurassic, about 154.0 to 154.0 million years ago; found in United States; Orionides; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "scipionyx",
+       "name": "Scipionyx",
+       "wiki": "Scipionyx",
+       "note": "Leads to verify, not to copy: Cretaceous, about 113.0 to 113.0 million years ago; found in Italy; Compsognathidae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "sinosauropteryx",
+       "name": "Sinosauropteryx",
+       "wiki": "Sinosauropteryx",
+       "note": "Leads to verify, not to copy: Cretaceous, about 125.46 to 124.12 million years ago; found in China; Sinosauropterygidae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      }
+     ]
+    },
+    {
+     "id": "dinosaurs-plated-dinosaurs",
+     "name": "Plated Dinosaurs",
+     "topics": [
+      {
+       "id": "dacentrurus",
+       "name": "Dacentrurus",
+       "wiki": "Dacentrurus",
+       "note": "Leads to verify, not to copy: Jurassic–Cretaceous, about 154.0 to 140.0 million years ago; found in United Kingdom; Dacentrurinae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "gigantspinosaurus",
+       "name": "Gigantspinosaurus",
+       "wiki": "Gigantspinosaurus",
+       "note": "Leads to verify, not to copy: Jurassic, about 163.5 to 157.3 million years ago; found in China; Huayangosauridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "hesperosaurus",
+       "name": "Hesperosaurus",
+       "wiki": "Hesperosaurus",
+       "note": "Leads to verify, not to copy: Jurassic, about 156.0 to 156.0 million years ago; found in United States; Stegosaurinae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "huayangosaurus",
+       "name": "Huayangosaurus",
+       "wiki": "Huayangosaurus",
+       "note": "Leads to verify, not to copy: Jurassic, about 170.3 to 163.5 million years ago; found in China; Huayangosauridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "kentrosaurus",
+       "name": "Kentrosaurus",
+       "wiki": "Kentrosaurus",
+       "note": "Leads to verify, not to copy: Jurassic, about 152.0 to 152.0 million years ago; found in Tanzania; Dacentrurinae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "tuojiangosaurus",
+       "name": "Tuojiangosaurus",
+       "wiki": "Tuojiangosaurus",
+       "note": "Leads to verify, not to copy: Jurassic, about 163.5 to 157.3 million years ago; found in China; Stegosauridae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      }
+     ]
+    },
+    {
+     "id": "dinosaurs-short-armed-feathered-dinosaurs",
+     "name": "Short-Armed Feathered Dinosaurs",
+     "topics": [
+      {
+       "id": "haplocheirus",
+       "name": "Haplocheirus",
+       "wiki": "Haplocheirus",
+       "note": "Leads to verify, not to copy: Jurassic, about 161.5 to 154.8 million years ago; found in China; Alvarezsauroidea; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "jaculinykus",
+       "name": "Jaculinykus",
+       "wiki": "Jaculinykus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 83.6 to 72.2 million years ago; found in Mongolia; Parvicursorinae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "linhenykus",
+       "name": "Linhenykus",
+       "wiki": "Linhenykus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 75.0 to 71.0 million years ago; found in China; Parvicursorinae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "mononykus",
+       "name": "Mononykus",
+       "wiki": "Mononykus",
+       "note": "Leads to verify, not to copy: Cretaceous, about 83.6 to 66 million years ago; found in Mongolia; Parvicursorinae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      },
+      {
+       "id": "shuvuuia",
+       "name": "Shuvuuia",
+       "wiki": "Shuvuuia",
+       "note": "Leads to verify, not to copy: Cretaceous, about 75.0 to 75.0 million years ago; found in Mongolia; Parvicursorinae; name is valid; fossils are good. Say what fossils show, what is a careful guess, and what is unknown. Give a size with a familiar comparison. Picture: a real fossil or skeleton, or a scientific reconstruction; use kind \"drawing\" for any reconstruction. No film, toy or game designs."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

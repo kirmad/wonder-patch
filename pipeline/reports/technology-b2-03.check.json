@@ -1,0 +1,46 @@
+{
+  "heat-pumps": {
+    "checked": true,
+    "fixes": [
+      "The electricity helps move heat that is already there. -> It moves existing heat instead of making all heat directly. Made the distinction from direct electric heating explicit without suggesting that electrical work supplies none of the delivered heat; Wikipedia Heat pump, introduction and Operation, fetched through the English Wikipedia API: https://en.wikipedia.org/wiki/Heat_pump",
+      "Outside, the refrigerant takes in heat from the air. / An electric motor runs a part that squeezes it. / That makes it hotter, so it gives heat indoors. -> Explicit heating-mode description, compression of gas, indoor heat release, and pressure reduction before outdoor heat collection. Avoided suggesting that the compressor squeezes liquid and completed the repeating cycle; https://en.wikipedia.org/wiki/Heat_pump",
+      "Heat moves from outdoor air into the home. / Electricity runs the pump in both directions. -> Qualified the air-source example as heating and specified reversible pumps for heating and cooling. The ground-source paragraph no longer makes the facts look universal; https://en.wikipedia.org/wiki/Heat_pump",
+      "Draw a home with heat arrows and a power arrow. -> Draw heat arrows for warming and cooling a home. Add an arrow showing electricity going to the pump. Made both heat-flow directions and the separate electricity input explicit; https://en.wikipedia.org/wiki/Heat_pump",
+      "Wikipedia-only source list -> Added the independently fetched DOE Geothermal Heat Pumps page for electricity-driven heat transfer and buried ground loops: https://www.energy.gov/hgeo/geothermal/geothermal-heat-pumps. Compared the remaining outdoor-air, ground-source, refrigerant, loop, and cooling claims and all three quiz answers against these sources. No historical dates or numerical performance claims appear in the topic."
+    ],
+    "unsure": []
+  },
+  "fuel-cells": {
+    "checked": true,
+    "fixes": [
+      "Inside the cell, hydrogen splits into tiny pieces. / Tiny bits called electrons travel through a wire. / The split pieces meet again with oxygen to form water. -> Hydrogen releases electrons, which travel through an external wire and later join oxygen and hydrogen's other parts to form water. Clarified chemical separation and the external electrical path; Wikipedia Fuel cell, introduction and proton-exchange membrane explanation, fetched through the English Wikipedia API: https://en.wikipedia.org/wiki/Fuel_cell and independently fetched DOE Fuel Cells: https://www.energy.gov/cmei/fuels/fuel-cells",
+      "A fuel cell does not give free energy. -> A fuel cell cannot make energy from nothing. Replaced an ambiguous statement about price with the intended energy-conservation meaning; https://www.energy.gov/cmei/fuels/fuel-cells",
+      "When fuel stops arriving, the cell stops making electricity. -> When fuel runs out, the cell stops making electricity. Added that oxygen and fuel are both necessary, qualified the hydrogen fact as this cell's example, and changed quiz three and its explanation consistently. Stopping an external supply need not immediately exhaust fuel already within the cell; https://en.wikipedia.org/wiki/Fuel_cell and https://www.energy.gov/cmei/fuels/fuel-cells",
+      "Tiny pieces of matter that carry electric charge -> Tiny particles that each carry a negative electric charge. Made the electron glossary meaning more specific; Wikipedia Electron, introductory text independently fetched through the English Wikipedia API: https://en.wikipedia.org/wiki/Electron",
+      "Draw a tank with an arrow to a fuel cell. -> Draw fuel and air arrows entering a fuel cell. Beside it, draw a battery holding its materials inside. Made both reactant supplies and the typical-battery comparison visible; https://en.wikipedia.org/wiki/Fuel_cell and https://www.energy.gov/cmei/fuels/fuel-cells",
+      "Two-source list -> Added DOE Fuel Cell Electric Vehicles and Wikipedia Electron. Independently checked the hydrogen tank, electric motor, and vehicle examples against https://afdc.energy.gov/vehicles/fuel-cell and the bus application against the API-fetched Fuel cell article. Compared the retained typical-battery qualification, hydrogen and oxygen glossary meanings, electricity-water-heat products, light example, and all quiz choices, answers, and explanations with these sources. No historical dates or numerical performance claims appear in the topic."
+    ],
+    "unsure": []
+  },
+  "flywheel-energy-storage": {
+    "checked": true,
+    "fixes": [
+      "A flywheel saves energy by spinning very fast. -> A flywheel stores energy in its spinning motion. Avoided treating very high speed as universal: heavy grid-scale rotors can turn more slowly; Wikipedia Flywheel energy storage, introduction, fetched through the English Wikipedia API: https://en.wikipedia.org/wiki/Flywheel_energy_storage",
+      "Electricity-out description without losses -> Added Some energy becomes heat instead of returning as electricity. Avoided suggesting perfect recovery; the API-fetched article's efficiency and friction discussions establish energy losses: https://en.wikipedia.org/wiki/Flywheel_energy_storage",
+      "People keep clear of the wheel while it spins. -> Stay clear of these machines while they run. Replaced an unverifiable claim about everyone's behavior with a gentle safety instruction, retaining the strong-case explanation without frightening failure details; the article's containment discussion: https://en.wikipedia.org/wiki/Flywheel_energy_storage",
+      "Draw arrows showing electricity going in and coming back out. -> Draw electricity arrows going into and out of a flywheel. Show the wheel slowing as electricity comes out. Made the energy store and discharge slowdown explicit; https://en.wikipedia.org/wiki/Flywheel_energy_storage",
+      "General flywheel explanation -> Retained after independently comparing motor-driven charging, continued spinning, generator output, increased energy at higher speed for the same wheel, case, grid response, glossary meanings, both facts, and all quiz choices, answers, and explanations with the API-fetched article. Also read its grid-storage passages to verify fast response and repeated charging: https://en.wikipedia.org/wiki/Flywheel_energy_storage. No historical dates or numerical performance claims appear in the topic."
+    ],
+    "unsure": []
+  },
+  "pumped-storage-hydropower": {
+    "checked": true,
+    "fixes": [
+      "Water pumped uphill can help save energy for later. -> Water pumped uphill stores energy for later use. Distinguished energy storage from reducing total energy consumption; Wikipedia Pumped-storage hydroelectricity, introduction and Basic principle, fetched through the English Wikipedia API: https://en.wikipedia.org/wiki/Pumped-storage_hydroelectricity",
+      "Falling water helps make electricity for a later time. -> Water flowing downhill helps make electricity when people need it. Corrected the timing: elevated water stores energy beforehand, and the downhill trip generates electricity when needed; independently fetched DOE Pumped Storage Hydropower: https://www.energy.gov/cmei/water/pumped-storage-hydropower",
+      "A part that spins when water pushes it -> A wheel with blades that moving water can spin. Made the turbine meaning more concrete for the water-driven example. Added the independently fetched DOE How Hydropower Works page, which explicitly describes water spinning turbine blades and the turbine turning a generator, including in pumped storage systems: https://www.energy.gov/cmei/water/how-hydropower-works",
+      "Two-pool cycle and losses -> Retained after independently comparing the different reservoir heights, connecting water path, electric pumping uphill, waiting in the upper reservoir, downhill turbine and generator, return to the lower reservoir, wind-generated charging, reservoir meaning, activity, and all quiz choices, answers, and explanations with the API-fetched article and DOE page. Verified that the storage cycle returns less electrical energy than pumping consumes. Natural inflows can add separate energy, but the stated comparison concerns the pumped-water cycle, not an entire mixed hydro plant: https://en.wikipedia.org/wiki/Pumped-storage_hydroelectricity and https://www.energy.gov/cmei/water/pumped-storage-hydropower. No historical dates or numerical performance claims appear in the topic."
+    ],
+    "unsure": []
+  }
+}

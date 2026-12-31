@@ -1,0 +1,194 @@
+{
+  "digest": "1cb8c8f5e837856196f0f0df3c9b4296dbc564d8b6da72cb5bacd64866d56b95",
+  "entries": {
+    "golden-eagle": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "National Audubon Society: Golden Eagle",
+          "url": "https://www.audubon.org/field-guide/bird/golden-eagle"
+        },
+        {
+          "title": "Wikipedia: Golden eagle",
+          "url": "https://en.wikipedia.org/wiki/Golden_eagle"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Aquila chrysaetos",
+          "url": "https://api.gbif.org/v1/species/match?name=Aquila%20chrysaetos"
+        }
+      ],
+      "fixes": [
+        "Corrected immature to describe the nonadult feather stage rather than necessarily an undersized bird; Audubon distinguishes immature tail and wing markings.",
+        "Made scavenging explicitly mean eating animals already dead, consistent with Audubon's carrion observations.",
+        "Replaced weak nest-growth and tandem-hunting distractors while retaining the source-supported answer keys.",
+        "Attributed the Denali movement figures to Wikipedia's review, not implicitly to Audubon; its 818-4,815 kilometer range supports the rounded 800-4,800 kilometer statement.",
+        "Independently confirmed Aquila chrysaetos, Aves, Accipitriformes, and Accipitridae in GBIF."
+      ],
+      "uncertain": [
+        "The Denali distances describe recorded birds from particular hatching sites, not every golden eagle population; the lesson and reasoning question preserve that limitation."
+      ],
+      "level1Differences": [
+        "Revise first flight at about three months: Audubon gives roughly 60-70 days after hatching, closer to nine or ten weeks. Distinguish first flight from later independence."
+      ]
+    },
+    "peregrine-falcon": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "National Audubon Society: Peregrine Falcon",
+          "url": "https://www.audubon.org/field-guide/bird/peregrine-falcon"
+        },
+        {
+          "title": "Wikipedia: Peregrine falcon",
+          "url": "https://en.wikipedia.org/wiki/Peregrine_falcon"
+        },
+        {
+          "title": "Vrettos, Reynolds, and Amar: Malar stripe size and prominence in peregrine falcons vary positively with solar radiation (2021), abstract via Europe PMC",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3APMC8169203&resultType=core&format=json"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Falco peregrinus",
+          "url": "https://api.gbif.org/v1/species/match?name=Falco%20peregrinus"
+        }
+      ],
+      "fixes": [
+        "Added eggshell thinning as a mechanism connecting pesticide exposure to reduced hatching success, supported by Wikipedia's species review.",
+        "Replaced implausible male-care distractors with realistic nesting behaviors and made the question specifically ask about feeding the incubating female.",
+        "Revised the level-flight prediction distractors to test whether a stoop is necessary; Audubon explicitly records level-flight pursuit.",
+        "Independently confirmed Falco peregrinus, Aves, Falconiformes, and Falconidae in GBIF."
+      ],
+      "uncertain": [
+        "Read the 2021 study's abstract through Europe PMC after the full-text XML endpoint failed. The abstract reports a photographic correlation with annual solar radiation, not a direct test of visual performance; the lesson and open question maintain that distinction."
+      ],
+      "level1Differences": []
+    },
+    "osprey": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "National Audubon Society: Osprey",
+          "url": "https://www.audubon.org/field-guide/bird/osprey"
+        },
+        {
+          "title": "University of Michigan Museum of Zoology, Animal Diversity Web: Pandion haliaetus",
+          "url": "https://animaldiversity.org/accounts/Pandion_haliaetus/"
+        },
+        {
+          "title": "Wikipedia: Osprey",
+          "url": "https://en.wikipedia.org/wiki/Osprey"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Pandion haliaetus",
+          "url": "https://api.gbif.org/v1/species/match?name=Pandion%20haliaetus"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Pandion cristatus",
+          "url": "https://api.gbif.org/v1/species/match?name=Pandion%20cristatus"
+        }
+      ],
+      "fixes": [
+        "Clarified nasal valves as flaps closing the nostrils against water, supported by the museum account's anatomical description.",
+        "Independently confirmed that GBIF accepts both Pandion haliaetus and Pandion cristatus in Aves, Accipitriformes, and Pandionidae.",
+        "Retained multiple as the scientific-name field because the Level 1 worldwide osprey scope includes Australasian birds under the split classification; both levels explain that boundary rather than silently narrowing the page.",
+        "Checked the rough foot surfaces, reversible toe, feet-first fishing, exposed nest sites, and rounded 10-30 centimeter typical fish lengths against the museum account and Audubon."
+      ],
+      "uncertain": [
+        "Species boundaries differ among osprey treatments: GBIF accepts Pandion cristatus separately, while Wikipedia's account discusses cristatus as a subspecies. The shared higher classification is not in dispute here."
+      ],
+      "level1Differences": [
+        "Qualify first flight at eight to ten weeks rather than presenting it as the sole expected timing: Audubon's reported average is 50-55 days, about seven to eight weeks. Separate a reported average from a broader age range."
+      ]
+    },
+    "snowy-owl": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "National Audubon Society: Snowy Owl",
+          "url": "https://www.audubon.org/field-guide/bird/snowy-owl"
+        },
+        {
+          "title": "Wikipedia: Snowy owl",
+          "url": "https://en.wikipedia.org/wiki/Snowy_owl"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Bubo scandiacus",
+          "url": "https://api.gbif.org/v1/species/match?name=Bubo%20scandiacus"
+        }
+      ],
+      "fixes": [
+        "Split the lemming introduction into a plain definition and a separate statement about dietary importance, keeping one new idea per sentence.",
+        "Replaced weak chick-care and sex-identification distractors with relevant alternatives supported or ruled out by the accounts.",
+        "Corrected the staggered-hatching question's ambiguous same-size-at-hatching distractor to test hatch timing instead.",
+        "Independently confirmed Bubo scandiacus, Aves, Strigiformes, and Strigidae in GBIF.",
+        "Verified the rounded 1,250 kilometer search distance against the review's nine radio-tagged females and 1,251 kilometer mean, while preserving the sample limitation."
+      ],
+      "uncertain": [
+        "The Bylot Island measurement was checked in Wikipedia's research review, not the original tracking paper; it must not be generalized to all snowy owls.",
+        "Successful breeding can contribute to southward irruptions, but movements vary and are not reliably explained by a single food-shortage rule."
+      ],
+      "level1Differences": [
+        "Clarify that chicks leaving at about three weeks leave on foot, not in flight. Audubon gives departure at two to three weeks and capable flight at about seven weeks.",
+        "Revise the ground-nest quiz explanation so treelessness is habitat context rather than a complete causal explanation. Audubon specifically describes the choice of raised sites with broad visibility."
+      ]
+    },
+    "great-horned-owl": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "National Audubon Society: Great Horned Owl",
+          "url": "https://www.audubon.org/field-guide/bird/great-horned-owl"
+        },
+        {
+          "title": "Wikipedia: Great horned owl",
+          "url": "https://en.wikipedia.org/wiki/Great_horned_owl"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Bubo virginianus",
+          "url": "https://api.gbif.org/v1/species/match?name=Bubo%20virginianus"
+        }
+      ],
+      "fixes": [
+        "Explicitly attributed the pellet-diet synthesis and Winnipeg comparison to Wikipedia's review instead of leaving their source ambiguous.",
+        "Changed the evidence summary from laying dates to nesting dates, matching the wording of the Winnipeg comparison.",
+        "Verified the feather-edge noise mechanism, local rodent-diet comparisons, and five-to-six-week Winnipeg nesting contrast in the species review.",
+        "Independently confirmed Bubo virginianus, Aves, Strigiformes, and Strigidae in GBIF; retained the page's North American scope."
+      ],
+      "uncertain": [
+        "The Winnipeg comparison is observational and was checked through a secondary review. It does not isolate city warmth from food, nest availability, or other site differences; the lesson presents warmth as a possible explanation."
+      ],
+      "level1Differences": []
+    },
+    "red-tailed-hawk": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "National Audubon Society: Red-tailed Hawk",
+          "url": "https://www.audubon.org/field-guide/bird/red-tailed-hawk"
+        },
+        {
+          "title": "National Audubon Society: 10 Fun Facts About the Red-tailed Hawk",
+          "url": "https://www.audubon.org/magazine/10-fun-facts-about-red-tailed-hawk"
+        },
+        {
+          "title": "Wikipedia: Red-tailed hawk",
+          "url": "https://en.wikipedia.org/wiki/Red-tailed_hawk"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Buteo jamaicensis",
+          "url": "https://api.gbif.org/v1/species/match?name=Buteo%20jamaicensis"
+        }
+      ],
+      "fixes": [
+        "Replaced partial migrant defined as a species with partial migration defined as a movement pattern, aligning the term and its explanation.",
+        "Improved young-bird, chick-feeding, soundtrack, and lookout distractors while retaining varied correct-answer positions.",
+        "Added the independently read Audubon facts article to both levels for the two-to-three-second adult call and its use over eagle footage.",
+        "Corrected the evidence summary to attribute the call-duration and movie claims to that separate article.",
+        "Independently confirmed Buteo jamaicensis, Aves, Accipitriformes, and Accipitridae in GBIF."
+      ],
+      "uncertain": [],
+      "level1Differences": [
+        "Qualify grown-up hawks having a brick-red tail as common rather than universal. Audubon's guide describes adult Harlan's hawks with whitish, dark-marbled tails, and its facts article explicitly notes adult exceptions."
+      ]
+    }
+  }
+}

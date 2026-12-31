@@ -1,0 +1,94 @@
+{
+  "digest": "3345c8baa804fa75941e7150a452650bb5526137ce6c297e1b7537e16e516474",
+  "entries": {
+    "igai": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Igai (Wikipedia; article text read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Igai"
+        },
+        {
+          "title": "A New Dinosaur: Interview with Eric Gorscak (Living on Earth)",
+          "url": "https://loe.org/shows/segments.html?programID=23-P13-00045&segmentID=5"
+        }
+      ],
+      "fixes": [
+        "Removed the claim that both diagnostic metatarsal grooves lie near the toe-facing ends: the independently read Wikipedia description establishes grooves on the first two metatarsals but does not establish that shared position.",
+        "Clarified that air sacs connect to the breathing system and replaced implausible family-tree quiz distractors; the Wikipedia anatomy and Gorscak interview support the remaining distinctions."
+      ],
+      "uncertain": [
+        "The partial skeleton supports only an estimated total length; its closest relatives remain disputed between alternative placements summarized in Wikipedia.",
+        "The original description was inaccessible with HTTP 403; anatomical checks used the readable Wikipedia article, supplemented by the describing scientist's interview."
+      ],
+      "level1Differences": []
+    },
+    "isanosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Isanosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Isanosaurus"
+        },
+        {
+          "title": "Licht and colleagues: A revised early Jurassic to Albian chronology for dinosaur evolution in tropical Asia",
+          "url": "https://link.springer.com/article/10.1038/s43247-026-04096-5"
+        }
+      ],
+      "fixes": [
+        "Clarified the distinction between dating mineral grains and directly dating a bone, and explained why uranium and lead provide age evidence; the independently read Licht abstract identifies detrital zircon U-Pb dating.",
+        "Replaced weak age and tail-length distractors with evidence-based comparisons and corrected the study title in both source lists."
+      ],
+      "uncertain": [
+        "The primary study's abstract supports a roughly 190-million-year Early Jurassic age for the formation, not a direct measurement of this individual's age.",
+        "Wikipedia documents competing placements inside and outside Sauropoda; unfused vertebral parts also mean the known individual's dimensions do not establish adult size."
+      ],
+      "level1Differences": []
+    },
+    "isisaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Isisaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Isisaurus"
+        }
+      ],
+      "fixes": [
+        "Replaced the short, upward-directed neck reconstruction with documented preserved and missing skeletal parts because Wikipedia flags the posture claim as needing a citation.",
+        "Changed the feeding explanation to a conditional advantage of neck length rather than relying on that posture reconstruction, and improved the braincase-identification distractors."
+      ],
+      "uncertain": [
+        "The Pakistani braincase is referred material, not part of the skull-less holotype; retained cautious wording rather than presenting a direct skull match.",
+        "Coprolites may reveal plant food without securely identifying the dinosaur that produced them; retained that distinction instead of asserting a species-specific menu.",
+        "The University of Michigan reassessment PDF returned HTTP 403 and is not listed as an independently read source."
+      ],
+      "level1Differences": []
+    },
+    "jainosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Jainosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Jainosaurus"
+        },
+        {
+          "title": "Wilson, Barrett and Carrano: An associated partial skeleton of Jainosaurus cf. septentrionalis from Chhota Simla",
+          "url": "https://palass.org/publications/palaeontology-journal/archive/54/5/article_pp981-998"
+        }
+      ],
+      "fixes": [
+        "Retained the documented broad plates at the braincase base without asserting that the corresponding Isisaurus structures were narrower, a comparison not established by the sources independently read.",
+        "Replaced the hypothetical confirmation question with an unresolved question about geographic range; Wikipedia treats the Pakistani material as tentatively assigned.",
+        "Improved the Pakistani-fossil quiz distractors and made both study titles identify the associated Chhota Simla skeleton described in the independently read Palaeontological Association abstract."
+      ],
+      "uncertain": [
+        "The 1.33-meter humerus is incomplete and its association with the named skull remains tentative; the six-centimeter measurement describes the skull-neck joint, not whole-skull width.",
+        "The Chhota Simla assignment remains qualified as cf. septentrionalis in the primary study; similar Pakistani limb bones do not by themselves establish the full geographic range."
+      ],
+      "level1Differences": [
+        "Refine Level 1 s1, the Braincase shape fact, and quiz 1: the broad, plate-like structures are at the braincase base, not evidence that the entire braincase was uniformly wide and flat. The independently read anatomical description at https://en.wikipedia.org/wiki/Jainosaurus identifies these structures as the basal tubera.",
+        "Qualify the Level 1 s1 comparison with Isisaurus: the contrasting braincase is attributed to that genus, not preserved in its type skeleton. The independently read descriptions at https://en.wikipedia.org/wiki/Jainosaurus and https://en.wikipedia.org/wiki/Isisaurus explain the referral and the missing holotype skull."
+      ]
+    }
+  }
+}

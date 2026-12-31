@@ -1,0 +1,209 @@
+{
+  "digest": "5eb88c438790c3b6009c5098e86981818be8be5b74f0826d4cebfa7ab7768017",
+  "entries": {
+    "jumping-spider": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian Museum: Jumping spiders",
+          "url": "https://australian.museum/learn/animals/spiders/jumping-spiders/"
+        },
+        {
+          "title": "Australian Museum: How spiders see the world",
+          "url": "https://australian.museum/learn/animals/spiders/how-spiders-see-the-world/"
+        },
+        {
+          "title": "Wikipedia: Jumping spider, article extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Jumping%20spider"
+        },
+        {
+          "title": "Animal Diversity Web: Phidippus audax",
+          "url": "https://animaldiversity.org/accounts/Phidippus_audax/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Salticidae",
+          "url": "https://api.gbif.org/v1/species/match?name=Salticidae"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible quiz distractors with misconceptions about eye roles, stalking, silk, and sampling; retained varied answer positions.",
+        "Reworded Level 2 evidence statements to describe the museum's retreat account and reported eye-covering experiments, without claiming inspection of photographs.",
+        "Added the museum's eye-mechanism account to both levels. GBIF confirms the existing family-wide Salticidae scope and all classification fields."
+      ],
+      "uncertain": [
+        "The 38-body-length leap is a secondary-source report of one Colonus puerperus individual, not a population estimate; Level 3 retains that limitation.",
+        "Level 1's approximately ten-day Phidippus audax hatching interval was not substantiated by the university account read here. That account supports guarded silk shelters but gives no egg-incubation interval; the precise timing remains unverified."
+      ],
+      "level1Differences": [
+        "Qualify Level 1's 38-body-length statement as a recorded leap by one individual, rather than a characteristic performance of a whole kind. The Jumping spider article explicitly describes an individual measurement."
+      ]
+    },
+    "wolf-spider": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian Museum: Wolf spiders",
+          "url": "https://australian.museum/learn/animals/spiders/wolf-spiders/"
+        },
+        {
+          "title": "Australian Museum: How spiders see the world",
+          "url": "https://australian.museum/learn/animals/spiders/how-spiders-see-the-world/"
+        },
+        {
+          "title": "Missouri Department of Conservation: Wolf spiders",
+          "url": "https://mdc.mo.gov/discover-nature/field-guide/wolf-spiders"
+        },
+        {
+          "title": "Europe PMC abstracts: Schizocosa courtship, including Uetz and colleagues' 2024 leaf-moisture study",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3ASchizocosa%20AND%20TITLE_ABS%3Asubstrate%20AND%20TITLE_ABS%3Acourtship&resultType=core&format=json&pageSize=3"
+        },
+        {
+          "title": "Animal Diversity Web: Lycosidae classification",
+          "url": "https://animaldiversity.org/accounts/Lycosidae/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Lycosidae",
+          "url": "https://api.gbif.org/v1/species/match?name=Lycosidae"
+        }
+      ],
+      "fixes": [
+        "Replaced the uncorroborated family maximum with a clearly regional measurement: Missouri's guide lists local bodies up to one inch, approximately 25 millimeters, excluding legs.",
+        "Used the wildlife guide's fishing-spider comparison for egg-sac carriage and updated its quiz answer explanation.",
+        "Added dated experimental evidence that wet leaves weaken Schizocosa ocreata courtship vibrations and that males increase visual signaling.",
+        "Replaced the partly answered damp-leaf open question with a question about changing wet-night frequency across wild populations. Uetz and colleagues already tested moisture effects in one species.",
+        "Replaced photograph-inspection claims with evidence from written accounts and actual research abstracts; improved distractors and supplied independently read eye and natural-history references.",
+        "Preserved Lycosidae as a whole family; GBIF and the university classification independently confirm class, order, and family."
+      ],
+      "uncertain": [
+        "The new open question concerns future effects across wild populations; the cited one-species moisture experiment does not establish those outcomes.",
+        "The regional 25-millimeter figure is not a family-wide maximum and does not contradict Level 1's larger global size figure."
+      ],
+      "level1Differences": []
+    },
+    "black-widow": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Latrodectus mactans",
+          "url": "https://animaldiversity.org/accounts/Latrodectus_mactans/"
+        },
+        {
+          "title": "Wikipedia: Latrodectus mactans, article extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Latrodectus%20mactans"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Latrodectus mactans",
+          "url": "https://api.gbif.org/v1/species/match?name=Latrodectus%20mactans"
+        }
+      ],
+      "fixes": [
+        "Restored Mexico to both habitat chapters so the southeastern-US discussion does not obscure the broader range already present in Level 1 and the species account.",
+        "Improved distractors about shelter, web vibrations, prey wrapping, markings, and hind-foot bristles while preserving correct answer positions.",
+        "Confirmed the southern-black-widow scope against Level 1, body-length units against the article, feeding and courtship mechanisms against the university account, and all taxonomy fields against GBIF."
+      ],
+      "uncertain": [
+        "The sources disagree about egg-development bounds: Animal Diversity Web lists 8 to 30 days, whereas Wikipedia gives a usual 20 to 30 days. Level 3 presents the latter as one account's estimate, not a fixed deadline.",
+        "Animal Diversity Web gives a much broader geographic description than the species-specific Wikipedia account. The lesson uses the supported southeastern-US and Mexico range rather than adopting the university account's entire continental list.",
+        "The city-versus-woodland question is an open research comparison, not a claim that warmer nights have a demonstrated effect on this species."
+      ],
+      "level1Differences": []
+    },
+    "emperor-scorpion": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Pandinus imperator",
+          "url": "https://animaldiversity.org/accounts/Pandinus_imperator/"
+        },
+        {
+          "title": "Wikipedia: Emperor scorpion, article extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Emperor%20scorpion"
+        },
+        {
+          "title": "Europe PMC abstracts: Scorpion fluorescence, including Gaffin and Barker's 2014 ultraviolet-response study",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3Ascorpion%20AND%20TITLE_ABS%3Afluorescence%20AND%20TITLE_ABS%3Afunction&resultType=core&format=json&pageSize=3"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Pandinus imperator",
+          "url": "https://api.gbif.org/v1/species/match?name=Pandinus%20imperator"
+        }
+      ],
+      "fixes": [
+        "Explained fluorescence using absorbed light and a changed color rather than leaving wavelength unexplained.",
+        "Replaced implausible distractors about mounds, sensory detection, newborn care, fluorescence, lifespan inference, and sampling.",
+        "Confirmed eight walking legs rather than repeating the university account's erroneous four-leg wording; the Wikipedia anatomy description explicitly gives four pairs.",
+        "Independently confirmed the existing species name, Arachnida, Scorpiones, and Scorpionidae with GBIF."
+      ],
+      "uncertain": [
+        "The 10-to-12-young estimate is attributed to Animal Diversity Web, not presented as a fixed litter size for every female.",
+        "Animal Diversity Web explicitly describes five to eight years in captivity; it does not supply a measured typical wild lifespan.",
+        "The 2014 ultraviolet-response experiment concerns Paruroctonus utahensis, not Pandinus imperator. It motivates, but does not answer, the emperor-specific open question."
+      ],
+      "level1Differences": [
+        "Qualify Level 1's unscoped six-to-eight-year lifespan as a captive-care figure rather than typical wild survival. Animal Diversity Web explicitly reports five to eight years in captivity; Level 3 preserves this distinction."
+      ]
+    },
+    "garden-centipede": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "British Myriapod and Isopod Group: Lithobius forficatus",
+          "url": "https://www.bmig.org.uk/species/lithobius-forficatus"
+        },
+        {
+          "title": "Wikipedia: Lithobius forficatus, article extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Lithobius%20forficatus"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Lithobius forficatus",
+          "url": "https://api.gbif.org/v1/species/match?name=Lithobius%20forficatus"
+        }
+      ],
+      "fixes": [
+        "Separated the first definition of walking segment from the one-pair-of-legs statement so each sentence introduces one idea.",
+        "Completed the Level 2 venom definition by explaining that the injected substance is harmful.",
+        "Improved distractors about feeding structures, added legs, identification, and survey undercounts.",
+        "Checked 18-to-30-millimeter body length, seven hatchling leg pairs, and fifteen adult pairs against the species account. Preserved the specialist group's warning that color and tergite projections alone do not ensure identification.",
+        "Confirmed the Level 1 species scope and the existing Chilopoda, Lithobiomorpha, and Lithobiidae classification with GBIF."
+      ],
+      "uncertain": [
+        "Brown color and rapid escape are not sufficient for a reliable species identification. The specialist group requires additional diagnostic features; this limitation remains explicit in both levels."
+      ],
+      "level1Differences": []
+    },
+    "giant-african-millipede": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Oregon Zoo: Giant African millipede",
+          "url": "https://www.oregonzoo.org/animals/giant-african-millipede"
+        },
+        {
+          "title": "Wikipedia: Archispirostreptus gigas, article extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Archispirostreptus%20gigas"
+        },
+        {
+          "title": "Marek and colleagues: The first true millipede, 2021 abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41598-021-02447-0&resultType=core&format=json&pageSize=3"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Archispirostreptus gigas",
+          "url": "https://api.gbif.org/v1/species/match?name=Archispirostreptus%20gigas"
+        }
+      ],
+      "fixes": [
+        "Added a brief observation-only safety reminder because the species account describes an irritating defensive liquid harmful to eyes.",
+        "Improved distractors about decomposition, protective coiling, food and shelter loss, and growth-related leg counts.",
+        "Checked the cross-species comparison against the 2021 primary abstract: Eumillipes persephone had 1,306 legs and a 95.7-millimeter body. Kept that distinct from the African species and the zoo's approximately 30-centimeter length.",
+        "Confirmed the existing species scope and Diplopoda, Spirostreptida, and Spirostreptidae classification independently through GBIF."
+      ],
+      "uncertain": [
+        "Oregon Zoo's general statement that millipedes never have 1,000 legs is outdated and contradicted by the 2021 primary paper. That statement and the zoo's universal leg-count bounds were not adopted.",
+        "The species article warns that similar millipedes are often misidentified. Detailed species-specific growth and field claims therefore warrant caution.",
+        "Level 1's legless-hatchling quiz and approximately one-month incubation are supported here only by Wikipedia's description of an initial legless protonymph followed by legged young; the zoo account gives neither a leg count nor that interval. A specialist developmental reference is still needed before treating those precise details as firmly established.",
+        "The wet-versus-dry-season leaf-processing question remains unquantified in the sources read; no processing rate was invented."
+      ],
+      "level1Differences": []
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "digest": "42f12c7cf38703365a6c24e082696ba88a38db27ae4b841ce40543434bd626cb",
+  "entries": {
+    "angelfish": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "USGS: Emperor angelfish species profile",
+          "url": "https://nas.er.usgs.gov/queries/FactSheet.aspx?speciesID=2294"
+        },
+        {
+          "title": "FishBase: Emperor angelfish",
+          "url": "https://www.fishbase.se/summary/Pomacanthus-imperator.html"
+        },
+        {
+          "title": "Wikipedia: Emperor angelfish",
+          "url": "https://en.wikipedia.org/wiki/Emperor_angelfish"
+        },
+        {
+          "title": "Wikipedia: Marine angelfish anatomy and reproduction",
+          "url": "https://en.wikipedia.org/wiki/Marine_angelfish"
+        },
+        {
+          "title": "WoRMS: Pomacanthus imperator classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Pomacanthus%20imperator?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Resolved conflicting length conventions by explicitly reporting FishBase's 40-centimeter standard length and explaining how it differs from total length.",
+        "Replaced the unverified dated museum-photograph example with the independently read USGS report of color transition at about 8 to 12 centimeters total length; revised the associated evidence statements and reasoning question.",
+        "Removed the tooth-shape detail not established by the sources read, strengthened quiz distractors, and replaced the unread museum citation with verified references."
+      ],
+      "uncertain": [
+        "WoRMS accepts Pomacanthus imperator in Teleostei, Chaetodontiformes, Pomacanthidae; Wikipedia uses a different order and class hierarchy. The science block follows WoRMS.",
+        "Maximum-length statements are not consistent across references: FishBase labels 40 centimeters as standard length, Wikipedia labels it total length, and the USGS profile includes differing length statements. The revised level attributes its chosen measure rather than treating these values as equivalent."
+      ],
+      "level1Differences": [
+        "Clarify the measurement convention in Level 1's 40-centimeter size statement. FishBase's 40 centimeters excludes the tail fin, whereas Wikipedia's 40-centimeter statement includes it; the references do not support silently treating these as the same measurement."
+      ]
+    },
+    "parrotfish": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Parrotfish",
+          "url": "https://en.wikipedia.org/wiki/Parrotfish"
+        },
+        {
+          "title": "Grutter and colleagues: Fish mucous cocoons",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3061186/"
+        },
+        {
+          "title": "Europe PMC: Fish mucous cocoons abstract and bibliographic record",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=EXT_ID%3A21084337"
+        },
+        {
+          "title": "WoRMS: Scarinae classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Scarinae?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Corrected the interpretation of the 2.5-percent energy estimate: researchers measured energy stored in Chlorurus sordidus cocoons and compared it with estimated food-energy intake in another species, Scarus vetula. This was not a direct measurement of the experimental fish's complete production cost or daily energy budget.",
+        "Explained the cross-species approximation, revised howWeKnow to describe the actual measurements, and cited the independently read full research article.",
+        "Clarified the ectoparasite definition and replaced implausible quiz distractors while preserving the limits of the parasite experiment."
+      ],
+      "uncertain": [
+        "The cocoon experiment tested one parrotfish species against gnathiid parasites; neither protection against large predators nor equal benefits across all parrotfish follows from it.",
+        "Taxonomic family rank differs among references. WoRMS accepts Scarinae within Labridae, order Labriformes, class Teleostei; the science block retains that hierarchy and multiple-species scope."
+      ],
+      "level1Differences": [
+        "Qualify the group-wide herbivore label and algae-only grazing definition. The independently read Parrotfish review describes diets including sponges, other small animals, microorganisms, and living coral in some species.",
+        "Replace the vague claim that grazing keeps reefs clean with a specific, qualified effect. The review describes reduced algal overgrowth but also removal of living coral by some species."
+      ]
+    },
+    "lionfish": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Ocean Service: What is a lionfish?",
+          "url": "https://oceanservice.noaa.gov/facts/lionfish-facts.html"
+        },
+        {
+          "title": "Albins and Lyons: Invasive red lionfish blow directed jets of water at prey fish",
+          "url": "https://www.int-res.com/abstracts/meps/v448/p1-5/"
+        },
+        {
+          "title": "Wikipedia: Red lionfish",
+          "url": "https://en.wikipedia.org/wiki/Red_lionfish"
+        },
+        {
+          "title": "WoRMS: Pterois volitans classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Pterois%20volitans?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Replaced biologically implausible distractors with competing explanations about hunting, egg dispersal, shelter, and survey coverage.",
+        "Reframed the Level 2 shipwreck question around reef-like shelter so the answer is more specific than a general question about where lionfish might occur."
+      ],
+      "uncertain": [
+        "NOAA's 2015 observation at 768 feet, about 234 meters, concerns invasive lionfish collectively, including Pterois volitans and Pterois miles. The level correctly retains that broader wording for the sighting.",
+        "The independently read water-jet abstract reports prey turning and proposes improved headfirst capture; it does not quantify a universal increase in hunting success. Conditional wording and the unanswered question are retained.",
+        "WoRMS accepts Pterois volitans in Teleostei, Perciformes, Scorpaenidae. NOAA presents a different order and class hierarchy; the science block follows WoRMS."
+      ],
+      "level1Differences": []
+    },
+    "moorish-idol": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "FishBase: Moorish idol",
+          "url": "https://www.fishbase.se/summary/Zanclus-cornutus.html"
+        },
+        {
+          "title": "Wikipedia: Moorish idol",
+          "url": "https://en.wikipedia.org/wiki/Moorish_idol"
+        },
+        {
+          "title": "WoRMS: Zanclus cornutus classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Zanclus%20cornutus?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible distractors concerning food, dispersal, habitat, and population connectivity with relevant alternatives; retained the verified biological content."
+      ],
+      "uncertain": [
+        "The roughly 70-percent sponge result is retained as a single gut-content study summarized by Wikipedia, not a universal diet fraction or a newly examined primary dataset.",
+        "FishBase reports 7.5 centimeters at the transition from postlarva to juvenile without stating the length convention in that passage. The level does not relabel it standard or total length.",
+        "WoRMS independently confirms Zanclus cornutus, Teleostei, Acanthuriformes, and Zanclidae; the species-specific scope matches Level 1."
+      ],
+      "level1Differences": []
+    },
+    "triggerfish": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "FishBase: Clown triggerfish",
+          "url": "https://www.fishbase.se/summary/Balistoides-conspicillum.html"
+        },
+        {
+          "title": "Wikipedia: Clown triggerfish",
+          "url": "https://en.wikipedia.org/wiki/Clown_triggerfish"
+        },
+        {
+          "title": "Wikipedia: Triggerfish anatomy and reproduction",
+          "url": "https://en.wikipedia.org/wiki/Triggerfish"
+        },
+        {
+          "title": "WoRMS: Balistidae classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Balistidae?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Separated FishBase's clown-triggerfish spawning-site observations from nest guarding documented in other triggerfish species, avoiding an unsupported assumption of identical parental roles.",
+        "Added the independently read family reference for the two-spine locking mechanism and reproductive comparisons.",
+        "Improved distractors about hard prey, nesting, and species-specific depth ranges without changing answer positions."
+      ],
+      "uncertain": [
+        "The species account in FishBase establishes sand-and-rubble spawning sites but does not establish exact male and female guarding roles for clown triggerfish. Those roles are left unspecified.",
+        "Level 1 mixes clown-triggerfish examples with family-wide statements. Both levels identify the example explicitly, and the science block correctly remains multiple, Teleostei, Tetraodontiformes, Balistidae, following WoRMS."
+      ],
+      "level1Differences": []
+    },
+    "mandarinfish": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Synchiropus splendidus",
+          "url": "https://animaldiversity.org/accounts/Synchiropus_splendidus/"
+        },
+        {
+          "title": "Wikipedia: Synchiropus splendidus",
+          "url": "https://en.wikipedia.org/wiki/Synchiropus_splendidus"
+        },
+        {
+          "title": "FishBase: Mandarinfish",
+          "url": "https://www.fishbase.se/summary/Synchiropus-splendidus.html"
+        },
+        {
+          "title": "WoRMS: Synchiropus splendidus classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Synchiropus%20splendidus?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible quiz alternatives about coral shelter and drifting eggs with relevant dietary, reproductive, and current-related alternatives."
+      ],
+      "uncertain": [
+        "WoRMS accepts Synchiropus splendidus in Teleostei, Callionymiformes, Callionymidae; Wikipedia places the family in Syngnathiformes. The science block consistently follows WoRMS.",
+        "Animal Diversity Web gives a 6-centimeter maximum, whereas FishBase reports 7 centimeters total length. FishBase supports Level 1's approximate 7-centimeter size; this difference does not establish a Level 1 error.",
+        "The roughly 12-hour hatching time and 0.7-to-0.8-millimeter egg diameters are attributed reports from Animal Diversity Web, not universal developmental limits."
+      ],
+      "level1Differences": []
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "digest": "562056ea5a5b76ad1f09d3bf2ba58749fa3c701e2dc5bd5b908e8b6bfe92efac",
+  "entries": {
+    "buses": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "TriMet: Riding the Bus",
+          "url": "https://trimet.org/howtoride/bus.htm"
+        },
+        {
+          "title": "TriMet: Frequent Service",
+          "url": "https://trimet.org/schedules/frequentservice.htm"
+        },
+        {
+          "title": "Wikipedia: Bus",
+          "url": "https://en.wikipedia.org/wiki/Bus"
+        },
+        {
+          "title": "Wikipedia: Articulated bus",
+          "url": "https://en.wikipedia.org/wiki/Articulated_bus"
+        }
+      ],
+      "fixes": [
+        "Replaced irrelevant quiz distractors with misconceptions about stop requests and boarding access, consistent with TriMet's rider guide.",
+        "Confirmed TriMet's published headways of 15 minutes or less most of the day and retained their operator-specific scope.",
+        "Confirmed the pivoting joint and increased capacity of articulated buses against the articulated-bus reference."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "trains": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Train",
+          "url": "https://en.wikipedia.org/wiki/Train"
+        },
+        {
+          "title": "Wikipedia: Standard-gauge railway",
+          "url": "https://en.wikipedia.org/wiki/Standard-gauge_railway"
+        },
+        {
+          "title": "Wikipedia: Light rail",
+          "url": "https://en.wikipedia.org/wiki/Light_rail"
+        },
+        {
+          "title": "TriMet: Riding MAX Light Rail",
+          "url": "https://trimet.org/howtoride/max.htm"
+        }
+      ],
+      "fixes": [
+        "Changed the Level 3 stop-display recall question into reasoning about why MAX supplies both spoken and written announcements, as documented by TriMet.",
+        "Replaced implausible quiz distractors with misconceptions about rail guidance, gauge compatibility, boarding, and energy use.",
+        "Revised the evidence summary to identify the references supporting wheel mechanics, the nominal 1,435-millimeter gauge, and MAX announcements."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "bicycles": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Bicycle",
+          "url": "https://en.wikipedia.org/wiki/Bicycle"
+        },
+        {
+          "title": "The Highway Code: Rules for cyclists",
+          "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-cyclists-59-to-82"
+        }
+      ],
+      "fixes": [
+        "Scoped the hand-lever description to bicycles with hand brakes; the bicycle reference also describes pedal-operated brakes.",
+        "Limited the tooth-count calculation to a chain-driven bicycle without hub gears and specified that the chain must be driving the wheel, not coasting.",
+        "Aligned the ratio-observation question with those assumptions and verified the 40-to-20 example by division.",
+        "Replaced the named Rover history sentence with the approximately 1885 chain-driven layout supported directly by the bicycle reference.",
+        "Improved distractors about gearing, friction brakes, and shared paths using the bicycle reference and Highway Code rules 62 and 63."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "ferries": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Ferry",
+          "url": "https://en.wikipedia.org/wiki/Ferry"
+        },
+        {
+          "title": "Washington State Ferries: First-time riders",
+          "url": "https://wsdot.wa.gov/travel/washington-state-ferries/rider-information/first-time-riders"
+        },
+        {
+          "title": "U.S. Coast Guard: Life Jacket Wear / Wearing your Life Jacket",
+          "url": "https://www.uscgboating.org/recreational-boaters/life-jacket-wear-wearing-your-life-jacket.php"
+        },
+        {
+          "title": "O*NET OnLine: Captains, Mates, and Pilots of Water Vessels",
+          "url": "https://www.onetonline.org/link/summary/53-5021.00"
+        }
+      ],
+      "fixes": [
+        "Added Washington State Ferries' earlier arrival requirement for reserved vehicles: at least 30 minutes, depending on route.",
+        "Clarified that the 20-minute tollbooth-line advice is not a universal minimum and differs from being aboard five minutes early.",
+        "Reworked questions to compare boarding stages, weigh the travel-time trade-off of an extra stop, and avoid generalizing reservation availability between routes.",
+        "Independently confirmed the unchanged Level 1 captain and life-jacket statements using O*NET and Coast Guard guidance."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "airports": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Airport",
+          "url": "https://en.wikipedia.org/wiki/Airport"
+        },
+        {
+          "title": "Wikipedia: Boarding pass",
+          "url": "https://en.wikipedia.org/wiki/Boarding_pass"
+        },
+        {
+          "title": "Port of Seattle: SEA Airport Basics",
+          "url": "https://www.portseattle.org/page/sea-airport-basics"
+        },
+        {
+          "title": "Federal Aviation Administration: Airport Diagrams",
+          "url": "https://www.faa.gov/airports/runway_safety/diagrams/"
+        },
+        {
+          "title": "Federal Aviation Administration: Pilot/Controller Glossary, T",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html"
+        },
+        {
+          "title": "O*NET OnLine: Flight Attendants",
+          "url": "https://www.onetonline.org/link/summary/53-2031.00"
+        }
+      ],
+      "fixes": [
+        "Replaced inaccessible TSA-specific child-screening details with the distinction between security screening and boarding-pass checks supported by the airport and boarding-pass references.",
+        "Removed the early undefined use of screening so the glossary term is explained at its first occurrence.",
+        "Used the Port of Seattle's primary runway list instead of the secondary airport table; 8,500 and 11,901 feet convert to approximately 2,591 and 3,627 meters.",
+        "Removed unread TSA and taxiway-page citations and aligned both evidence summaries with sources actually read.",
+        "Replaced recall-style Level 3 questions with reasoning about rerouting, ambiguous destinations, and the different purposes of screening and boarding.",
+        "Improved Level 2 distractors and independently confirmed the unchanged Level 1 seating-assistance statement with O*NET."
+      ],
+      "uncertain": [
+        "TSA's child-screening page returned HTTP 403; age-specific U.S. screening procedures were not independently confirmed and are omitted from the revised lessons."
+      ],
+      "level1Differences": []
+    },
+    "crossing-the-street": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "The Highway Code: Rules for pedestrians",
+          "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-pedestrians-1-to-35"
+        },
+        {
+          "title": "Wikipedia: Pedestrian crossing",
+          "url": "https://en.wikipedia.org/wiki/Pedestrian_crossing"
+        }
+      ],
+      "fixes": [
+        "Replaced irrelevant quiz distractors with misconceptions about sight lines, signals, tactile warnings, and turning traffic.",
+        "Scoped the head-start quiz answer to visibility before certain vehicles receive green, rather than implying all turning vehicles must wait.",
+        "Confirmed the three-to-seven-second leading pedestrian interval in the pedestrian-crossing article and retained the need to check traffic with an adult.",
+        "Confirmed tactile-paving, refuge-island, and turning-traffic explanations against Highway Code rules 7, 8, 10, 20, 21, and 30."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    }
+  }
+}

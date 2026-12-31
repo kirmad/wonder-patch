@@ -1,0 +1,99 @@
+{
+  "digest": "a77d1931252c44ac5cee3b2c5670c955dac09e79acfca4793bfe9a9073d76ff4",
+  "entries": {
+    "gasosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Gasosaurus (Wikipedia; independently read through MediaWiki extracts)",
+          "url": "https://en.wikipedia.org/wiki/Gasosaurus"
+        },
+        {
+          "title": "Gasosaurus (Natural History Museum)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/gasosaurus.html"
+        }
+      ],
+      "fixes": [
+        "Completed the first explanation of tetanurans by identifying birds as members of that branch; the museum taxonomy and encyclopedia support this classification.",
+        "Replaced weak quiz distractors with alternatives about fossil preparation, anatomical evidence, growth, damage, mapping and dating; retained varied answer positions and checked every key."
+      ],
+      "uncertain": [
+        "The encyclopedia describes competing placements within Tetanurae and damage to informative bones; neither the text nor the open question claims a settled closest relative.",
+        "The museum's four-meter length and 170-160-million-year interval remain attributed estimates, not direct measurements of a complete skeleton."
+      ],
+      "level1Differences": []
+    },
+    "genyodectes": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Genyodectes (Wikipedia; independently read through MediaWiki extracts)",
+          "url": "https://en.wikipedia.org/wiki/Genyodectes"
+        }
+      ],
+      "fixes": [
+        "Made the theropod classification explicit at Level 2 and introduced ceratosaur with a plain explanation and glossary entry at Level 3, consistent with the encyclopedia's account of Rauhut's reassessment.",
+        "Split the tooth-to-jaw measurement into two original explanatory sentences, separating the comparison method from its result.",
+        "Improved quiz distractors about feeding evidence, identification and growth without changing the supported four-versus-three front-tooth comparison."
+      ],
+      "uncertain": [
+        "The likely Cerro Castano source beds were inferred from historical records and preservation; retained that uncertainty rather than assigning an exact fossil age.",
+        "The incomplete snout does not establish a total body length, a horn, particular prey or an exact position among ceratosaur relatives."
+      ],
+      "level1Differences": []
+    },
+    "guemesia": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "New armless abelisaurid dinosaur species discovered in Argentina (Natural History Museum)",
+          "url": "https://www.nhm.ac.uk/discover/news/2022/february/new-armless-abelisaur-dinosaur-species-discovered-argentina.html"
+        }
+      ],
+      "fixes": [
+        "Named the abelisaurid group at Level 2 and completed its Level 3 introduction with the short-arm comparison supported by the museum report.",
+        "Clarified that possible blood vessels, rather than the holes themselves, would carry blood toward the skin; retained cooling as a hypothesis.",
+        "Reworked weak quiz alternatives into competing anatomical, growth and heat-loss explanations; checked all answer keys."
+      ],
+      "uncertain": [
+        "The museum reports conflicting evidence about maturity; the small braincase does not establish that the individual was juvenile.",
+        "The museum presents forehead cooling as a proposed function, not an observed process; no arm bones are known for this dinosaur."
+      ],
+      "level1Differences": []
+    },
+    "huinculsaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Huinculsaurus (Wikipedia; independently read through MediaWiki extracts)",
+          "url": "https://en.wikipedia.org/wiki/Huinculsaurus"
+        },
+        {
+          "title": "Huinculsaurus anatomy, diagnosis and competing classifications (Open Paleo)",
+          "url": "https://open-paleo.org/genus/huinculsaurus/"
+        },
+        {
+          "title": "Albian zircon U-Pb crystallization ages from tuff beds in the Candeleros and Huincul formations, Neuquen Basin, Argentina (Maniel et al., 2026; Crossref metadata)",
+          "url": "https://api.crossref.org/works/10.1016/j.gr.2026.06.020"
+        },
+        {
+          "title": "Huincul Formation (Wikipedia; independently read through MediaWiki extracts)",
+          "url": "https://en.wikipedia.org/wiki/Huincul_Formation"
+        }
+      ],
+      "fixes": [
+        "Added explicit theropod classification at Level 2 and a plain introduction and glossary entry for abelisauroids at Level 3; Open Paleo supports the broad placement while documenting disagreement about narrower relationships.",
+        "Removed the unverified approximately 107-million-year ash-bed date, retained the newer study's broader Early Cretaceous result, and replaced the unreadable abstract citation with independently read Crossref metadata and the formation reference.",
+        "Replaced weak classification quiz distractors and added an evidence-weighing question comparing distinctive shared anatomy with similar ages or body sizes."
+      ],
+      "uncertain": [
+        "Open Paleo retains a Late Cretaceous age, while the current encyclopedia accounts use Early Cretaceous and the November 2026 study title reports Albian zircon U-Pb ages. These references differ in dating treatment.",
+        "The study's title and publication metadata were independently readable, but accessible scholarly APIs did not supply its abstract or numerical dates. No exact revised age is claimed for the Huinculsaurus fossil bed.",
+        "Five partial vertebrae support the growth and joint-shape discussion but leave diet and precise relationships uncertain; later analyses do not consistently recover the original Elaphrosaurus relationship."
+      ],
+      "level1Differences": [
+        "Review s4 and the When fact: both state an unqualified early Late Cretaceous age. The current Huinculsaurus and Huincul Formation encyclopedia accounts instead use Early Cretaceous, and the independently read title of Maniel et al. (2026), DOI 10.1016/j.gr.2026.06.020, reports Albian ages from Huincul ash beds. Revise Level 1 to acknowledge the newer dating and uncertainty about its application to the exact fossil horizon, rather than asserting either an exact revised fossil age or the older age as settled. Level 1 was not edited."
+      ]
+    }
+  }
+}

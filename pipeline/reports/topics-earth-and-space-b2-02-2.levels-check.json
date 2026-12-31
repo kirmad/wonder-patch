@@ -1,0 +1,126 @@
+{
+  "digest": "f66ec860ec39ce2e076422ff5511730b4d582bd659118cde554a9f45178806e9",
+  "entries": {
+    "troposphere": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "UCAR Center for Science Education: The Troposphere",
+          "url": "https://scied.ucar.edu/learning-zone/atmosphere/troposphere"
+        },
+        {
+          "title": "UCAR Center for Science Education: Clouds and How They Form",
+          "url": "https://scied.ucar.edu/learning-zone/clouds/how-clouds-form"
+        },
+        {
+          "title": "UCAR Center for Science Education: The Stratosphere",
+          "url": "https://scied.ucar.edu/learning-zone/atmosphere/stratosphere"
+        },
+        {
+          "title": "National Weather Service: Radiosonde Observation",
+          "url": "https://www.weather.gov/upperair/factsheet"
+        },
+        {
+          "title": "Convective Impact on the Global Lower Stratospheric Water Vapor Budget: research abstract",
+          "url": "https://api.crossref.org/works/10.1029/2022JD037135"
+        }
+      ],
+      "fixes": [
+        "Added cloud ice crystals at both levels, consistent with UCAR's cloud explanation and the matching Level 1 entry.",
+        "Replaced implausible quiz distractors with misconceptions about pressure, cooling, boundary height, and storm crossings; preserved varied correct positions.",
+        "Specified equal starting temperature and pressure for the Level 3 moisture comparison, so the condensation answer follows from UCAR's mechanism."
+      ],
+      "uncertain": [
+        "The 2023 research abstract describes the global moisture contribution from deep storms as an active research question. Retained the small overshooting-storm contribution as one study's result, not a universal conclusion; future tropical storm transport remains an open question."
+      ],
+      "level1Differences": []
+    },
+    "stratosphere": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "UCAR Center for Science Education: The Stratosphere",
+          "url": "https://scied.ucar.edu/learning-zone/atmosphere/stratosphere"
+        },
+        {
+          "title": "U.S. EPA: Basic Ozone Layer Science",
+          "url": "https://www.epa.gov/ozone-layer-protection/basic-ozone-layer-science"
+        },
+        {
+          "title": "National Weather Service: Radiosonde Observation",
+          "url": "https://www.weather.gov/upperair/factsheet"
+        },
+        {
+          "title": "WMO: Scientific Assessment of Ozone Depletion, 2022 Executive Summary",
+          "url": "https://csl.noaa.gov/assessments/ozone/2022/executivesummary/"
+        }
+      ],
+      "fixes": [
+        "Scoped the approximate 10-kilometer lower boundary to middle latitudes, following UCAR; retained geographical variation and the approximately 50-kilometer upper boundary.",
+        "Separated the approximate polar-cloud cold threshold from the statement that some clouds contain ice. The wording no longer presents minus 78 degrees Celsius as an ice-specific formation threshold; WMO discusses differing particle compositions and formation mechanisms.",
+        "Explained ozone's three-oxygen-atom structure in Level 2 sections, consistent with EPA and the glossary.",
+        "Replaced implausible quiz distractors with relevant misconceptions about heating, density, cloud formation, and measurement coverage; retained NWS support for balloon flights exceeding 35 kilometers."
+      ],
+      "uncertain": [
+        "Future polar cloud patterns are not fixed by today's profiles. WMO discusses temperature, circulation, and particle formation influences; the regional forecast remains an open question rather than a claimed outcome."
+      ],
+      "level1Differences": []
+    },
+    "ozone-layer": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "U.S. EPA: Basic Ozone Layer Science",
+          "url": "https://www.epa.gov/ozone-layer-protection/basic-ozone-layer-science"
+        },
+        {
+          "title": "U.S. EPA: Ground-level Ozone Basics",
+          "url": "https://www.epa.gov/ground-level-ozone-pollution/ground-level-ozone-basics"
+        },
+        {
+          "title": "NASA Aura: Spacecraft and Instruments",
+          "url": "https://science.nasa.gov/mission/aura/spacecraft-and-instruments/"
+        },
+        {
+          "title": "WMO: Scientific Assessment of Ozone Depletion, 2022 Executive Summary",
+          "url": "https://csl.noaa.gov/assessments/ozone/2022/executivesummary/"
+        }
+      ],
+      "fixes": [
+        "Replaced the general Aura citation with NASA's instrument description, which directly supports ozone profiles, satellite absorption observations, and separating tropospheric from stratospheric ozone.",
+        "Replaced implausible quiz distractors with misconceptions about UVB absorption, ozone chemistry, column totals, and recovery trends; checked answers against EPA, NASA, and WMO.",
+        "Clarified that the long-lived-gas question concerns slow recovery after production falls, rather than asking why recovery continues at all."
+      ],
+      "uncertain": [
+        "WMO's 2022 assessment finds stronger recovery evidence in the upper stratosphere and Antarctica than elsewhere. Lower-stratospheric observations and models do not fully agree, supporting the retained circulation-and-recovery open question."
+      ],
+      "level1Differences": []
+    },
+    "climate-over-time": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA National Centers for Environmental Information: U.S. Climate Normals",
+          "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+        },
+        {
+          "title": "NOAA: 1991-2020 Monthly Normals for Miami and Seattle-Tacoma International Airports",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00012839,USW00024233&dataTypes=MLY-TAVG-NORMAL,MLY-PRCP-NORMAL&format=csv&units=standard&includeStationName=true"
+        },
+        {
+          "title": "National Weather Service: Liquid Equivalent Precipitation Measurements",
+          "url": "https://www.weather.gov/gyx/cocorahs_precip_tutorial.html"
+        }
+      ],
+      "fixes": [
+        "Specified average monthly precipitation totals in the Level 3 rainfall-distribution statement and quiz. NOAA normals also include other statistics, so the broader term monthly normal was insufficiently precise.",
+        "Independently confirmed January and July precipitation normals: Miami 1.83 and 7.36 inches; Seattle-Tacoma 5.78 and 0.60 inches. The existing rounded figures and seasonal answer keys are correct.",
+        "Confirmed the Level 1 temperature comparison for all twelve months using the same two airport stations and 1991-2020 reference period; no Level 1 revision is needed."
+      ],
+      "uncertain": [
+        "These station normals do not establish mid-century rainfall intensity or wet-spell duration. Retained that future comparison as an open question and preserved the distinction between airport observations, citywide conditions, and daily forecasts."
+      ],
+      "level1Differences": []
+    }
+  }
+}

@@ -1,0 +1,765 @@
+{
+  "radio-signals": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A radio wave can travel through empty space, but ordinary sound needs something like air.",
+          "Your voice does not ride through the sky as sound.",
+          "Instead, a station makes a signal that carries a pattern from your voice.",
+          "A speaker can turn that pattern back into sound."
+        ],
+        "s2": [
+          "A broadcast sends the same program out for many radios to pick up.",
+          "The station does not have to send the report separately to every kitchen.",
+          "Two stations can send different programs at the same time.",
+          "Your radio can choose between them by tuning to different waves."
+        ],
+        "s3": [
+          "An antenna is a part that can send or pick up radio waves.",
+          "At the station, changing electrical signals make its antenna send waves outward.",
+          "At home, the waves produce a tiny electrical signal in another antenna.",
+          "A receiver selects the station and gets sound information from its signal.",
+          "That information makes the speaker vibrate in a pattern you can hear."
+        ],
+        "s4": [
+          "If a station sounds fuzzy, try moving the radio to another spot.",
+          "Changing its position can change the signal picked up by its antenna.",
+          "Turning up the volume makes the sound louder, but it may still be fuzzy.",
+          "Try the same station in both spots so you can compare fairly."
+        ],
+        "s5": [
+          "Spacecraft can send pictures as information instead of as printed pages.",
+          "A radio signal can bring that information all the way to Earth.",
+          "NASA uses very large antennas to pick up faint signals from far away.",
+          "Computers on Earth can put the received information together into pictures."
+        ]
+      },
+      "words": {
+        "signal": "A pattern that carries information",
+        "broadcast": "A program sent out for many people to receive",
+        "antenna": "A part that sends or catches radio waves",
+        "receiver": "A device that picks out a signal and reads its information"
+      },
+      "quiz": [
+        {"q": "What actually makes the sound of a weather report in your room?", "choices": ["The station's antenna", "Your radio's speaker", "Your radio's tuning dial"], "answer": 1, "why": "The speaker vibrates to make sound in the room."},
+        {"q": "How can two people in different houses hear the same broadcast?", "choices": ["Both radios can pick up the station's waves", "One radio must pass the sound to the other", "The station must send a separate report to each radio"], "answer": 0, "why": "One broadcast can reach many receivers."},
+        {"q": "Which action can change what a radio antenna picks up?", "choices": ["Turning the speaker down", "Changing the display brightness", "Moving the radio to another spot"], "answer": 2, "why": "Changing position can change how well the antenna receives the station."},
+        {"q": "What crosses space when a spacecraft sends a picture by radio?", "choices": ["Light from a printed picture", "A wave carrying picture information", "Sound from the spacecraft's speaker"], "answer": 1, "why": "The receiver gets information that can be turned into an image."}
+      ],
+      "howWeKnow": [
+        "NASA explains how a radio speaker turns a received signal into sound.",
+        "NASA's Deep Space Network describes antennas that have received images from spacecraft."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "NASA Science: Radio Waves", "url": "https://science.nasa.gov/ems/05_radiowaves/"},
+        {"title": "NASA Science: Anatomy of an Electromagnetic Wave", "url": "https://science.nasa.gov/ems/02_anatomy/"},
+        {"title": "Wikipedia: Antenna (radio)", "url": "https://en.wikipedia.org/wiki/Antenna_(radio)"},
+        {"title": "NASA: Deep Space Network", "url": "https://www.nasa.gov/communicating-with-missions/dsn/"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A radio wave is an electromagnetic wave, a traveling change in electric and magnetic fields.",
+          "Unlike sound, this kind of wave can cross a vacuum.",
+          "Frequency tells how many wave cycles pass a point each second.",
+          "A megahertz equals a million cycles per second.",
+          "In many countries, broadcast FM stations use frequencies between 88 and 108 megahertz."
+        ],
+        "s2": [
+          "A carrier is a wave used to transport information.",
+          "Modulation means changing a feature of that wave to represent a message.",
+          "In AM radio, the changing feature is amplitude, the size of the wave's swings.",
+          "In FM radio, the carrier's frequency shifts slightly with the sound.",
+          "A silent stretch in a program does not require the station to stop sending its carrier."
+        ],
+        "s3": [
+          "A transmitter is the equipment that creates the electrical signal to send.",
+          "That signal drives moving electric charges in the station's antenna.",
+          "As those charges oscillate back and forth, they produce radio waves that spread away from the antenna.",
+          "An arriving wave produces a small electrical signal in a receiving antenna.",
+          "Tuning selects a narrow band of frequencies around the desired station.",
+          "The radio recovers the sound pattern from changes in the selected signal."
+        ],
+        "s4": [
+          "Interference is unwanted radio energy that makes a useful signal harder to receive.",
+          "Stations on the same frequency can be hard to separate where their coverage overlaps.",
+          "Turning up the volume after reception does not separate overlapping signals.",
+          "To compare reception at two positions, keep the station and volume unchanged.",
+          "A report from one room does not show how well the station reaches the entire town."
+        ],
+        "s5": [
+          "Radio carries scientific measurements as well as programs for listeners.",
+          "NASA's Deep Space Network receives spacecraft signals with large dishes.",
+          "Each of its three sites has a dish 70 meters across.",
+          "The sites are spread around Earth so another can take over as a spacecraft drops below one site's horizon.",
+          "That handoff helps Earth keep listening as the planet turns."
+        ]
+      },
+      "words": {
+        "electromagnetic wave": "A traveling pattern of electric and magnetic fields",
+        "frequency": "The number of wave cycles passing a point per second",
+        "carrier": "A wave used to carry a message",
+        "modulation": "Changing a wave to put information on it",
+        "amplitude": "The size of a wave's swing from its middle value",
+        "transmitter": "Equipment that prepares a radio signal and drives a sending antenna",
+        "interference": "Unwanted energy that gets in the way of reception"
+      },
+      "quiz": [
+        {"q": "A source sends sound and radio waves toward a vacuum. Which could cross the vacuum itself?", "choices": ["Sound but not radio", "Both sound and radio", "Radio but not ordinary sound"], "answer": 2, "why": "Radio waves do not need matter to travel."},
+        {"q": "Which wave behavior points to FM rather than AM?", "choices": ["The rate of the cycles varies with the audio", "The size of the swings varies with the audio", "The cycles and swings both stay unchanged"], "answer": 0, "why": "FM puts the audio pattern in changes of frequency."},
+        {"q": "Why might two stations be hard to separate even when both are strong?", "choices": ["Their programs have different speakers", "Their signals overlap at the same frequency", "Their reports last different lengths of time"], "answer": 1, "why": "Tuning by frequency cannot easily distinguish two signals occupying the same band."},
+        {"q": "Which test best shows whether location affects reception?", "choices": ["Try a different station in each room", "Turn the volume up in the second room", "Move the same radio without changing its settings"], "answer": 2, "why": "Keeping the settings fixed makes location the main change."},
+        {"q": "Why are far-apart listening sites more useful than three dishes side by side for a long session?", "choices": ["A spacecraft can remain visible at another site as Earth turns", "Separating the sites lets each dish receive signals below its horizon", "Separating the sites makes every signal stronger at each dish"], "answer": 0, "why": "The sites face different parts of the sky as Earth rotates."}
+      ],
+      "howWeKnow": [
+        "NASA describes how Hertz detected waves at a separate antenna in experiments in the late 1880s.",
+        "Broadcasting references distinguish two ways of changing a carrier for sound.",
+        "NASA lists the sizes and locations of its dishes, which shows how its spacecraft listening network is arranged."
+      ],
+      "openQuestion": "How could future missions share crowded radio bands without losing faint signals from spacecraft farther away?",
+      "sources": [
+        {"title": "NASA Science: Radio Waves", "url": "https://science.nasa.gov/ems/05_radiowaves/"},
+        {"title": "NASA Science: Anatomy of an Electromagnetic Wave", "url": "https://science.nasa.gov/ems/02_anatomy/"},
+        {"title": "Wikipedia: Antenna (radio)", "url": "https://en.wikipedia.org/wiki/Antenna_(radio)"},
+        {"title": "Wikipedia: Radio broadcasting", "url": "https://en.wikipedia.org/wiki/Radio_broadcasting"},
+        {"title": "NASA: Deep Space Network", "url": "https://www.nasa.gov/communicating-with-missions/dsn/"}
+      ]
+    }
+  },
+  "satellites-that-pass-messages": {
+    "2": {
+      "sections": {
+        "s1": [
+          "An orbit is the path a satellite follows around Earth.",
+          "A communications satellite carries equipment for passing along messages.",
+          "It acts as a relay, a helper between the sender and receiver.",
+          "From high above Earth, it can reach places far apart."
+        ],
+        "s2": [
+          "A team can send a weather report to a satellite using radio waves.",
+          "The satellite can send it back toward a region with many receiving dishes.",
+          "Each dish in reach can pick up its own copy of the signal.",
+          "That lets stations in different towns get the same report."
+        ],
+        "s3": [
+          "The path from a ground antenna to a satellite is the uplink.",
+          "On the satellite, equipment receives the signal and can make it stronger.",
+          "The downlink carries the message from space back to Earth.",
+          "A curved dish can gather the waves and guide them toward a receiver."
+        ],
+        "s4": [
+          "A dish needs a clear view in the direction of the satellite.",
+          "A wall in the way can weaken the signal reaching the dish.",
+          "A message sent across the ocean does not always take a path through space.",
+          "Cables on the seafloor can also carry information between places on land."
+        ],
+        "s5": [
+          "Some places are hard to connect by cable.",
+          "A satellite link can give those places another way to reach the internet.",
+          "A satellite closer to Earth can move across the sky as seen from the ground.",
+          "Another satellite may take over when the first one moves out of reach."
+        ]
+      },
+      "words": {
+        "orbit": "A path an object follows around another in space",
+        "relay": "A helper that receives a message and sends it onward",
+        "uplink": "A signal path from the ground to a satellite",
+        "downlink": "A signal path from a satellite to the ground"
+      },
+      "quiz": [
+        {"q": "Which part of a weather report's journey is the uplink?", "choices": ["The trip from a station to the satellite", "The trip from the satellite to a town", "The trip from a dish to a television"], "answer": 0, "why": "The uplink takes the signal up from Earth."},
+        {"q": "Why can several towns receive the same satellite report?", "choices": ["Their dishes exchange it in a chain", "Each dish sends its own weather report", "Their dishes can all be in reach of the downlink"], "answer": 2, "why": "Many receivers can pick up one transmission."},
+        {"q": "Which route can cross an ocean without using space?", "choices": ["A link through an orbiting relay", "A cable laid across the seabed", "A downlink aimed at land"], "answer": 1, "why": "A seabed cable carries signals between locations on land."},
+        {"q": "What can keep a link going when a low satellite moves out of reach?", "choices": ["Passing the connection to another satellite", "Keeping the dish aimed where the first satellite was", "Waiting for the first satellite to come back"], "answer": 0, "why": "Another satellite can carry the signal when it comes into view."}
+      ],
+      "howWeKnow": [
+        "The communications satellite reference traces a radio message through a relay in space.",
+        "The cable protection committee identifies undersea cables as part of the internet's worldwide network."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Communications satellite", "url": "https://en.wikipedia.org/wiki/Communications_satellite"},
+        {"title": "International Cable Protection Committee: Learn About Submarine Cables", "url": "https://www.iscpc.org/information/learn-about-submarine-cables/"},
+        {"title": "Wikipedia: Antenna (radio)", "url": "https://en.wikipedia.org/wiki/Antenna_(radio)"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A communications satellite forwards information between places that can reach it by radio.",
+          "A geostationary orbit is a path above the equator that keeps the satellite over one spot on Earth.",
+          "The satellite circles in the same direction Earth turns.",
+          "One trip takes about 23 hours and 56 minutes, matching one turn of Earth relative to distant stars.",
+          "A ground dish can stay pointed at one spot in the sky to reach that satellite."
+        ],
+        "s2": [
+          "A satellite's footprint is the area on Earth reached by one of its signals.",
+          "Stations across that area can receive a single television broadcast.",
+          "An internet connection also needs a way to carry requests back from the user.",
+          "A user terminal can send those requests by radio to the satellite.",
+          "A cable under the ocean can carry traffic between shores without a trip through space."
+        ],
+        "s3": [
+          "An uplink is the radio path from Earth up to a satellite.",
+          "A transponder is equipment aboard the satellite that handles signals for relay.",
+          "A common design shifts the incoming signal to a different frequency.",
+          "Using separate frequencies helps keep the outgoing signal from drowning out the incoming one.",
+          "The equipment strengthens the signal for the downlink, the radio path back to Earth."
+        ],
+        "s4": [
+          "Latency is the time a message takes to reach its destination.",
+          "A geostationary satellite orbits roughly 35,800 kilometers above Earth's equator.",
+          "At light speed, the shortest ground-satellite-ground path takes about 0.24 seconds.",
+          "Processing can add further delay.",
+          "A reply through the satellite adds another trip.",
+          "That pause matters more in a conversation than in a broadcast that nobody needs to answer."
+        ],
+        "s5": [
+          "A constellation is a group of satellites working together.",
+          "Satellites in lower orbits can shorten the space path for a message.",
+          "Each low satellite moves through a ground user's view instead of hanging in one direction.",
+          "For continuous service, the connection must pass to another satellite as the first one moves out of reach.",
+          "Engineers weigh the benefit of shorter travel times against the challenge of keeping those changes smooth."
+        ]
+      },
+      "words": {
+        "geostationary orbit": "An orbit that keeps a satellite over one location on the equator",
+        "footprint": "The ground area reached by a satellite signal",
+        "uplink": "The radio path from Earth to a satellite",
+        "transponder": "Satellite equipment that receives and retransmits a signal",
+        "downlink": "The radio path from a satellite to Earth",
+        "latency": "The delay between sending and receiving a message",
+        "constellation": "A group of satellites organized to work together"
+      },
+      "quiz": [
+        {"q": "Which relay is a better match for a ground dish fixed on one spot?", "choices": ["A low satellite crossing the sky", "A geostationary satellite visible from the dish", "A satellite in any orbit passing overhead once"], "answer": 1, "why": "The geostationary satellite stays in one direction relative to the dish."},
+        {"q": "What would make a one-way weather broadcast insufficient for an internet search?", "choices": ["It sends too many copies of the search request", "It can reach more than one terminal", "It gives the user no path for sending a request"], "answer": 2, "why": "The search needs traffic in both directions."},
+        {"q": "Why use different frequencies for the uplink and downlink?", "choices": ["To reduce overlap between incoming and outgoing signals", "To avoid needing to strengthen the received signal", "To let a fixed dish follow a satellite moving across the sky"], "answer": 0, "why": "Separating the two signals helps the satellite hear the uplink while it transmits."},
+        {"q": "When would relay delay be most noticeable?", "choices": ["Watching a recorded program", "Taking turns speaking in a live call", "Reading an already downloaded forecast"], "answer": 1, "why": "People on a live call listen and respond over successive trips."},
+        {"q": "What new problem comes with replacing a high, fixed-looking relay with a low-orbit group?", "choices": ["Radio waves take longer to cross each shorter space path", "Continuous coverage must rely on fewer visible satellites", "The connection must follow satellites as they come and go"], "answer": 2, "why": "The lower satellites move across the user's sky."}
+      ],
+      "howWeKnow": [
+        "ESA gives the geostationary orbit period, which explains why a ground dish can keep the same aim.",
+        "The published orbital height lets us estimate the travel time for two legs at light speed.",
+        "Descriptions of ground antennas and satellite groups show why low-orbit links need handoffs."
+      ],
+      "openQuestion": "How can future satellite networks keep handoffs reliable for busy regions without making receivers too costly for remote communities?",
+      "sources": [
+        {"title": "European Space Agency: Geostationary orbit", "url": "https://www.esa.int/media/geostationary-orbit"},
+        {"title": "Wikipedia: Communications satellite", "url": "https://en.wikipedia.org/wiki/Communications_satellite"},
+        {"title": "International Cable Protection Committee: Learn About Submarine Cables", "url": "https://www.iscpc.org/information/learn-about-submarine-cables/"},
+        {"title": "Wikipedia: Transponder (satellite communications)", "url": "https://en.wikipedia.org/wiki/Transponder_(satellite_communications)"}
+      ]
+    }
+  },
+  "finding-a-location-by-satellite": {
+    "2": {
+      "sections": {
+        "s1": [
+          "GPS is one system that uses signals from space to find places on Earth.",
+          "A receiver in a phone listens to those signals.",
+          "The phone works out a location from the signals it hears.",
+          "A map app can put a dot at that estimated spot."
+        ],
+        "s2": [
+          "Finding your spot and showing a map are two different jobs.",
+          "A GPS receiver can work out a location without mobile internet.",
+          "An app might still need internet to get a map you have not saved.",
+          "A map saved ahead of time can help you see where you are offline."
+        ],
+        "s3": [
+          "Each satellite sends information about where it is and when it sent the signal.",
+          "The receiver uses the signal's travel time to estimate distance.",
+          "One distance tells how far away a satellite is, but not which way to go.",
+          "Distances to several satellites narrow down the possible places.",
+          "A GPS receiver usually needs signals from at least four satellites to find its position."
+        ],
+        "s4": [
+          "The map dot is an estimate, not a promise that you are on that spot.",
+          "A tall building can block some of the signals a receiver needs.",
+          "Use nearby signs or landmarks to double-check where you are.",
+          "Ask a trusted adult before letting an app share your location."
+        ],
+        "s5": [
+          "Radio signals can bounce off buildings before reaching your phone.",
+          "A bounced signal travels farther than a signal that comes straight to the receiver.",
+          "The extra travel can make the receiver think the satellite is farther away.",
+          "Better receivers can help sort out signals that have bounced."
+        ]
+      },
+      "words": {
+        "GPS": "A satellite system that helps receivers find where they are",
+        "receiver": "The part that picks up the signals",
+        "location": "The place where something is",
+        "estimate": "A value worked out from clues that may not be exact"
+      },
+      "quiz": [
+        {"q": "Why might a phone know its location but show no background map?", "choices": ["It needs an extra satellite signal to draw nearby roads", "It must send its location back to a satellite first", "The app needs map information it has not downloaded"], "answer": 2, "why": "GPS gives a location, but map pictures come from another source."},
+        {"q": "Why does the receiver use several satellites instead of one?", "choices": ["Several distance clues narrow down the possible spots", "One satellite sends its signal too quickly to use", "Each satellite can reach only one receiver"], "answer": 0, "why": "Being a certain distance from one satellite still leaves many possible locations."},
+        {"q": "Where is a phone more likely to receive signals straight from many satellites?", "choices": ["In a room without windows", "In an open field", "Between two tall buildings"], "answer": 1, "why": "An open view of the sky leaves fewer things in the way."},
+        {"q": "What might happen if the phone uses a signal that bounced off a wall?", "choices": ["It estimates the satellite is closer than it is", "It finds no extra distance because the signal's starting point is unchanged", "It estimates the satellite is farther away than it is"], "answer": 2, "why": "The detour makes the signal take longer to arrive."}
+      ],
+      "howWeKnow": [
+        "NASA explains how several distance clues from satellites work together.",
+        "GPS.gov compares typical phone accuracy under open sky with accuracy near buildings and trees."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "NASA Space Place: How Does GPS Work?", "url": "https://spaceplace.nasa.gov/gps/en/"},
+        {"title": "GPS.gov: GPS Accuracy", "url": "https://www.gps.gov/gps-accuracy"},
+        {"title": "European Space Agency Navipedia: GNSS Basic Observables", "url": "https://gssc.esa.int/navipedia/index.php/GNSS_Basic_Observables"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "The Global Positioning System, or GPS, helps devices estimate their location using satellite signals.",
+          "GPS satellites broadcast information about their own positions and when they send their signals.",
+          "A receiver is a device that listens for those clues.",
+          "The phone does not need to send a reply to GPS satellites.",
+          "Galileo is a separate system that also broadcasts navigation signals around the world.",
+          "Some receivers can use signals from more than one system."
+        ],
+        "s2": [
+          "A position fix is the receiver's estimate of where it is at a particular moment.",
+          "A fix can describe a spot using latitude, longitude, and height.",
+          "A map app uses stored or downloaded map information to draw nearby features.",
+          "An incorrect trail line can mislead you even when the fix is good.",
+          "Comparing the dot with a recognizable landmark helps you check what the app shows."
+        ],
+        "s3": [
+          "The receiver compares a signal's sending time with its arrival time.",
+          "It turns the apparent travel time into a distance using the speed of light.",
+          "That first distance is called a pseudorange because it can include clock error.",
+          "Clock bias is the difference between the receiver's clock and the system's time.",
+          "A basic solution uses four satellites to estimate three position coordinates and the receiver's clock bias.",
+          "Signals from more satellites can provide extra clues."
+        ],
+        "s4": [
+          "Multipath means a signal reaches a receiver along more than one route, often after bouncing.",
+          "A reflection off a building can arrive later than a direct signal.",
+          "Using the longer route can pull the estimated position away from the true one.",
+          "GPS.gov gives 4.9 meters as a typical open-sky accuracy radius for GPS-enabled smartphones.",
+          "That example does not guarantee the same accuracy on a street lined with tall buildings."
+        ],
+        "s5": [
+          "A dual-frequency receiver measures navigation signals at two radio frequencies, or numbers of wave cycles per second.",
+          "Electrically charged particles in the upper atmosphere delay these timing signals by different amounts.",
+          "Comparing the measurements can help the receiver correct for that delay.",
+          "This correction does not restore a signal that a building has blocked.",
+          "Better positioning in cities therefore requires more than correcting for the atmosphere."
+        ]
+      },
+      "words": {
+        "GPS": "A satellite navigation system that broadcasts timing and location information",
+        "receiver": "A device that picks up signals",
+        "position fix": "An estimate of location at a given time",
+        "pseudorange": "A distance estimate made from signal timing before all errors are removed",
+        "clock bias": "The difference between the receiver's clock and system time",
+        "multipath": "Arrival of a signal by several routes, often including reflections",
+        "dual-frequency receiver": "A device that can use signals at two different frequencies"
+      },
+      "quiz": [
+        {"q": "What should you suspect if a phone shows the correct side of a bridge but the map leaves the bridge out?", "choices": ["The map information may be missing a feature", "The receiver must have lost its clock", "The satellite system must have stopped broadcasting"], "answer": 0, "why": "An accurate position fix does not guarantee the map itself is complete."},
+        {"q": "If the receiver's clock runs ahead, what can happen before a clock correction?", "choices": ["The satellite moves farther away", "The signal starts traveling faster", "The receiver can read the travel time as too long"], "answer": 2, "why": "A late-looking arrival time makes the apparent trip longer."},
+        {"q": "Why does a basic GPS fix normally need a fourth satellite observation?", "choices": ["The fourth signal supplies the map details missing from three signals", "The receiver has a clock offset to estimate as well as position", "Every fix must measure the same position twice before using timing"], "answer": 1, "why": "The clock offset is an extra unknown alongside the three position coordinates."},
+        {"q": "Why should an open-field accuracy figure not be treated as a guarantee on a downtown street?", "choices": ["A displayed street map removes all errors in satellite measurements", "Receiving four signals guarantees identical accuracy in every setting", "Buildings can block or reflect the radio signals"], "answer": 2, "why": "The path between a satellite and the receiver can be different in a built-up area."},
+        {"q": "When would comparing two frequencies help most directly?", "choices": ["When the atmosphere delays the frequencies by different amounts", "When a phone has no visible satellite signals", "When a map shows the wrong name on a street"], "answer": 0, "why": "The different delays give the receiver a clue about the effect of the atmosphere."}
+      ],
+      "howWeKnow": [
+        "ESA's measurement model shows how timing errors and reflections can change apparent distances.",
+        "ESA's positioning equations identify three location coordinates and a receiver clock offset as four unknowns.",
+        "GPS.gov separates typical open-sky phone performance from the effects of obstructions, receiver design, and other local conditions."
+      ],
+      "openQuestion": "How can phones reliably tell direct satellite signals from reflections in unfamiliar streets without depending on detailed building maps?",
+      "sources": [
+        {"title": "Wikipedia: Satellite navigation", "url": "https://en.wikipedia.org/wiki/Satellite_navigation"},
+        {"title": "NASA Space Place: How Does GPS Work?", "url": "https://spaceplace.nasa.gov/gps/en/"},
+        {"title": "GPS.gov: GPS Accuracy", "url": "https://www.gps.gov/gps-accuracy"},
+        {"title": "European Space Agency Navipedia: GNSS Basic Observables", "url": "https://gssc.esa.int/navipedia/index.php/GNSS_Basic_Observables"},
+        {"title": "European Space Agency Navipedia: Code Based Positioning (SPS)", "url": "https://gssc.esa.int/navipedia/index.php/Code_Based_Positioning_(SPS)"}
+      ]
+    }
+  },
+  "robots": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A robot is a machine that can carry out actions by following instructions.",
+          "A robot made to look at rocks might roll on wheels.",
+          "A robot that moves objects might stay in place and reach with an arm.",
+          "Its shape depends on the work it needs to do."
+        ],
+        "s2": [
+          "A rover is a vehicle made to travel over rough ground.",
+          "Perseverance is a rover that explores Mars with six wheels.",
+          "Its cameras let people on Earth see places they cannot visit in person.",
+          "A tool on its arm lets the rover examine rocks up close."
+        ],
+        "s3": [
+          "A sensor is a part that notices something, such as a nearby object.",
+          "A small robot can use a controller to follow a rule about that reading.",
+          "The rule might say to stop if the object is close enough.",
+          "A motor turns a wheel when the controller tells it to move."
+        ],
+        "s4": [
+          "A stopped robot can start moving when its next instruction arrives.",
+          "Stay clear of moving parts and ask an adult before using a robot.",
+          "With an adult, test a small classroom robot using a soft object in its path.",
+          "Keep hands out of the path while you watch where it stops."
+        ],
+        "s5": [
+          "A robot can stop too late even when its sensor sees an object.",
+          "Changing the rule can give the wheels more time to stop.",
+          "Engineers also change robot parts after seeing how they wear.",
+          "NASA built tougher wheels for Perseverance after sharp rocks wore down an earlier rover's wheels."
+        ]
+      },
+      "words": {
+        "rover": "A vehicle designed to move over rough ground",
+        "sensor": "A part that detects or measures a condition",
+        "controller": "The part that uses instructions to direct the robot",
+        "motor": "A part that uses energy to make something move"
+      },
+      "quiz": [
+        {"q": "Which robot shape fits a job that involves picking up objects from one place?", "choices": ["A fixed arm that can reach the objects", "A wheeled base with no way to hold them", "A fixed camera with no moving parts"], "answer": 0, "why": "The arm can reach and move objects without the whole robot traveling."},
+        {"q": "What connects a sensor's reading to a decision to stop?", "choices": ["The wheel's maximum turning speed", "The rule followed by the controller", "The object's distance without any programmed rule"], "answer": 1, "why": "The controller uses the rule to choose what the motors should do."},
+        {"q": "What is safest to assume about a robot arm that has paused?", "choices": ["It will stay still until someone touches it", "It cannot move again without being switched off first", "A new instruction could make it move"], "answer": 2, "why": "Being still now does not tell you what the arm will do next."},
+        {"q": "Which change best addresses damage from sharp rocks on a rover's wheels?", "choices": ["Use wheels designed to stand up to the wear", "Send pictures from a different camera", "Add a longer arm for taking samples"], "answer": 0, "why": "Tougher wheels target the part that the rocks are wearing down."}
+      ],
+      "howWeKnow": [
+        "NASA shows what Perseverance's cameras, arm, and wheels do.",
+        "NASA's wheel notes explain how earlier damage helped guide the later design."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Robot", "url": "https://en.wikipedia.org/wiki/Robot"},
+        {"title": "NASA Science: Perseverance Rover Components", "url": "https://science.nasa.gov/mission/mars-2020-perseverance/rover-components/"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A robot is a physical machine that can carry out actions under programmed control.",
+          "An actuator is a part that makes something move when it receives a command.",
+          "An electric motor that drives a wheel is one kind of actuator.",
+          "A controller is the part that turns instructions and measurements into commands.",
+          "Some robots receive commands from people rather than choosing every action by themselves."
+        ],
+        "s2": [
+          "Perseverance is a NASA rover, a vehicle built to travel over rough ground.",
+          "Each of its six wheels has its own drive motor.",
+          "Four of its wheels also have motors for steering.",
+          "That steering arrangement lets the rover turn all the way around in place.",
+          "A camera on its arm can inspect a small area of rock closely."
+        ],
+        "s3": [
+          "Feedback is information about what happened after a machine acted.",
+          "A feedback loop repeats the cycle of measuring, deciding, and acting.",
+          "Imagine a robot that checks its distance from a wall while it rolls.",
+          "Its controller can slow the motors as that distance shrinks.",
+          "New readings can show whether the robot is still getting closer.",
+          "Without new measurements, the controller would have less evidence that its action worked."
+        ],
+        "s4": [
+          "A safety margin is extra room between normal operation and a limit where something might go wrong.",
+          "Perseverance is designed to withstand a tilt of 45 degrees without tipping.",
+          "Its drivers avoid terrain that would tilt it more than 30 degrees.",
+          "That gap leaves room for uncertain ground conditions.",
+          "A small classroom robot can also use a margin by starting to slow down well before an obstacle."
+        ],
+        "s5": [
+          "Wear is damage that builds up as a part is used.",
+          "Sharp Martian rocks damaged wheels on the Curiosity rover over time.",
+          "NASA made the aluminum on Perseverance's wheels thicker to improve durability.",
+          "A tougher wheel is a different solution from programming the rover to avoid rough routes.",
+          "Choosing between changes requires evidence about both the terrain and the machine."
+        ]
+      },
+      "words": {
+        "actuator": "A part that turns a command into movement",
+        "controller": "The part that uses instructions and readings to direct the machine",
+        "rover": "A vehicle built to travel over rough ground",
+        "feedback": "Information about the result of an action",
+        "feedback loop": "A repeating cycle in which new measurements guide the next action",
+        "safety margin": "Extra room left before a risky limit",
+        "wear": "Damage that builds up with use"
+      },
+      "quiz": [
+        {"q": "A robot detects a wall and issues a turn command, but its steering motor cannot move. Which part has failed?", "choices": ["The part that senses the wall", "The part that decides to turn", "The part that carries out the movement"], "answer": 2, "why": "The steering motor is an actuator, so it must turn a command into motion."},
+        {"q": "When is turning in place especially useful for a rover?", "choices": ["When it needs to face the opposite way in a tight space", "When it needs to inspect a rock without changing direction", "When it needs to follow a long, straight track"], "answer": 0, "why": "It can change direction without driving around in a wide circle."},
+        {"q": "What advantage does a robot get by checking its distance again after slowing down?", "choices": ["It can stop running the distance check", "It can act on evidence about whether it is still approaching", "It can assume its speed changed exactly as commanded"], "answer": 1, "why": "Feedback lets the next decision reflect what actually happened."},
+        {"q": "Why avoid a 35-degree tilt if the rover is designed to withstand 45 degrees?", "choices": ["Every tilt above the 30-degree operating limit must cause a tip", "The 45-degree design limit guarantees safety on all kinds of ground", "Keeping below the design limit leaves room for uncertainty"], "answer": 2, "why": "The lower operating limit is a safety margin, not the point where the rover must tip."},
+        {"q": "Which evidence most directly supports making a rover's wheels more durable?", "choices": ["Damage accumulated on earlier wheels during rocky drives", "An earlier camera took pictures in low light", "An earlier rover sent more messages than expected"], "answer": 0, "why": "Previously observed wheel damage connects the design change to a real problem."}
+      ],
+      "howWeKnow": [
+        "NASA's component specifications describe the wheel motors and distinguish the tilt design limit from the drivers' operating limit.",
+        "NASA traces Perseverance's wheel changes to damage observed on Curiosity, rather than to appearance alone."
+      ],
+      "openQuestion": "How can a rover recognize when unfamiliar ground is likely to damage its wheels before it drives across it?",
+      "sources": [
+        {"title": "Wikipedia: Robot", "url": "https://en.wikipedia.org/wiki/Robot"},
+        {"title": "NASA Science: Perseverance Rover Components", "url": "https://science.nasa.gov/mission/mars-2020-perseverance/rover-components/"}
+      ]
+    }
+  },
+  "sensors": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A sensor helps a machine measure something in or around it.",
+          "A light sensor responds to the light that reaches it.",
+          "A temperature sensor responds to how warm or cool it is.",
+          "A brightness reading alone does not tell a machine the room's temperature."
+        ],
+        "s2": [
+          "An automatic night-light needs a way to tell when the room gets dark.",
+          "Its sensor gives a reading, which is the value it reports.",
+          "The light switches on when that number drops below a chosen value.",
+          "Choosing a higher value can make it switch on earlier as the room dims."
+        ],
+        "s3": [
+          "A sensor can turn a change around it into a change in an electrical signal.",
+          "A small computer can turn that signal into a number.",
+          "The number can serve as input, or information the computer uses.",
+          "The computer can check it again and again to notice when conditions change."
+        ],
+        "s4": [
+          "A book can shade a sensor even if the rest of the room is bright.",
+          "The sensor may be right about its own spot but not represent the whole room.",
+          "Try moving the book while keeping the room lights the same.",
+          "If the reading rises, the book may have been blocking light at the sensor."
+        ],
+        "s5": [
+          "Some devices use more than one sensor to answer different questions.",
+          "One sensor can check whether sunlight reaches a windowsill.",
+          "Another can check how warm that spot is.",
+          "Watching both readings can help you tell a bright, cool morning from a bright, warm afternoon."
+        ]
+      },
+      "words": {
+        "sensor": "A part that detects or measures a condition",
+        "reading": "A value reported by a measuring device",
+        "signal": "A change that carries information",
+        "input": "Information a computer receives and uses"
+      },
+      "quiz": [
+        {"q": "Which sensor would help you compare a sunny shelf with a shady shelf for brightness?", "choices": ["A temperature sensor", "A light sensor", "A motion sensor"], "answer": 1, "why": "Brightness depends on the light reaching each shelf."},
+        {"q": "How could you make a night-light turn on while the room is still a little brighter?", "choices": ["Raise the number below which it turns on", "Lower the number below which it turns on", "Turn off the sensor after its first reading"], "answer": 0, "why": "With a higher setting, the falling reading crosses the limit earlier."},
+        {"q": "A sensor reports less light after you move a book beside it. What best checks the cause?", "choices": ["Dim every light and leave the book in place", "Plug the sensor in somewhere else", "Move the book away without changing the room lights"], "answer": 2, "why": "Changing only the book's position helps reveal whether its shadow mattered."},
+        {"q": "Why put a light sensor and a temperature sensor in the same spot?", "choices": ["To use brightness as the temperature without checking it", "To measure brightness and warmth separately at that spot", "To make both sensors report temperature on the same scale"], "answer": 1, "why": "The sensors report different conditions in the same place."}
+      ],
+      "howWeKnow": [
+        "The Micro:bit Educational Foundation shows which parts report light and temperature.",
+        "Its night-light project tests the rule by shading the part that senses light."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Micro:bit Educational Foundation: Sensors", "url": "https://microbit.org/get-started/features/sensors/"},
+        {"title": "Micro:bit Educational Foundation: Nightlight", "url": "https://microbit.org/projects/make-it-code-it/nightlight/"},
+        {"title": "Wikipedia: Sensor", "url": "https://en.wikipedia.org/wiki/Sensor"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A sensor measures a condition by responding to a physical change.",
+          "The output is the signal or number that comes from that response.",
+          "Light reaching a sensor may change an electrical signal inside it.",
+          "The micro:bit is a small programmable board.",
+          "Its display lights can also detect incoming light.",
+          "This lets one part act as both a light source and a sensor."
+        ],
+        "s2": [
+          "A threshold is a value that marks the boundary between two actions.",
+          "The micro:bit reports light on a scale from 0 to 255.",
+          "Those numbers are readings on the device's scale, not standard units of light.",
+          "Its night-light project turns on the display when the reading is below 100.",
+          "A reading of exactly 100 leaves the display off in that program.",
+          "Raising the threshold makes more of the possible readings count as dark."
+        ],
+        "s3": [
+          "Sensitivity describes how much a sensor's output responds to a change in what it measures.",
+          "One light sensor might change its output more than another under the same increase in light.",
+          "Resolution is the smallest change a sensor can distinguish.",
+          "A small change in light may leave the reported number unchanged.",
+          "An unchanged number is not proof that the light stayed exactly the same."
+        ],
+        "s4": [
+          "Calibration compares an instrument's readings with trusted reference values.",
+          "The comparison can reveal corrections needed to interpret later readings.",
+          "To check two temperature sensors against each other, place them in the same conditions.",
+          "The micro:bit's temperature sensor is inside its processor, the chip that carries out instructions.",
+          "The chip's temperature can differ from the air temperature.",
+          "A separate thermometer nearby can help you check how well the board estimates the air temperature."
+        ],
+        "s5": [
+          "Drift is a gradual change in readings even when the measured condition stays the same.",
+          "An old sensor may give different readings than it did when new under the same conditions.",
+          "A later check against a reference can help uncover that change.",
+          "Taking more readings alone does not correct a steady error.",
+          "A long-running project needs a way to tell changes in its surroundings from changes in the sensor."
+        ]
+      },
+      "words": {
+        "output": "The signal or value a sensor produces",
+        "threshold": "A cutoff value that separates two actions",
+        "sensitivity": "How strongly a sensor responds to a change in what it measures",
+        "resolution": "The smallest change a sensor can distinguish",
+        "calibration": "Comparing readings with reference values to find measurement errors",
+        "drift": "A gradual change in readings unrelated to a real change in the condition"
+      },
+      "quiz": [
+        {"q": "If the light cutoff rises from 100 to 120, what happens at a steady reading of 110?", "choices": ["The display stays off", "The display now turns on", "The reading must fall below 100"], "answer": 1, "why": "A reading of 110 is below the new threshold but not the old one."},
+        {"q": "Two sensors report their readings on different scales. What is the best way to compare how they respond to light?", "choices": ["Pick whichever reports the largest number", "Compare them in different rooms", "Expose both to the same set of reference light levels"], "answer": 2, "why": "Shared reference levels show how each sensor's readings relate to the same conditions."},
+        {"q": "A sensor reports the same number after a very small increase in light. Which explanation fits?", "choices": ["The change may be smaller than the sensor can distinguish", "The sensor must be measuring temperature", "A light sensor must change by ten points every time"], "answer": 0, "why": "Real changes can be too small for the resolution of a sensor."},
+        {"q": "The board reads warmer than a nearby air thermometer. What should you check before blaming the thermometer?", "choices": ["Whether the light threshold needs to be higher", "Whether the processor itself is warmer than the room air", "Whether the two displays use the same brightness"], "answer": 1, "why": "The board measures temperature inside the processor, which may differ from the air."},
+        {"q": "A sensor gives a higher reading for the same reference value after months of use. What does that support?", "choices": ["The sensor can now distinguish smaller changes", "Taking extra readings will necessarily remove the difference", "The sensor's readings may have drifted"], "answer": 2, "why": "The reference held steady, so a change in the sensor is a plausible cause."}
+      ],
+      "howWeKnow": [
+        "The foundation's board documentation identifies which part supplies the temperature reading and why it only approximates air temperature.",
+        "Its night-light example provides both the scale and the cutoff, so we can predict the display's behavior.",
+        "The sensor reference distinguishes gradual drift from limits on detecting small changes."
+      ],
+      "openQuestion": "How could low-cost sensors left outdoors for years detect their own drift when no reference instrument is nearby?",
+      "sources": [
+        {"title": "Micro:bit Educational Foundation: Sensors", "url": "https://microbit.org/get-started/features/sensors/"},
+        {"title": "Micro:bit Educational Foundation: Nightlight", "url": "https://microbit.org/projects/make-it-code-it/nightlight/"},
+        {"title": "Wikipedia: Sensor", "url": "https://en.wikipedia.org/wiki/Sensor"},
+        {"title": "Wikipedia: Calibration", "url": "https://en.wikipedia.org/wiki/Calibration"}
+      ]
+    }
+  },
+  "step-by-step-instructions": {
+    "2": {
+      "sections": {
+        "s1": [
+          "An algorithm is a set of steps clear enough to follow to finish a job.",
+          "Imagine giving someone directions for sorting blocks while you are not there.",
+          "Each step needs to say what they should do.",
+          "Two people can get the same groups even if they pick blocks in different orders."
+        ],
+        "s2": [
+          "The blocks you start with are the input.",
+          "A rule can group the blocks by color even if their shapes differ.",
+          "The sorted groups at the end are the output.",
+          "Sorting by shape instead could give different groups from the same blocks."
+        ],
+        "s3": [
+          "Start by checking whether any blocks are still in the pile.",
+          "If there is a block left, take one and check its color.",
+          "Use a clear rule to choose the right color group.",
+          "A loop tells you to go back and check the pile again.",
+          "The pile gets smaller each time because you move one block out of it."
+        ],
+        "s4": [
+          "Try the steps with an empty pile as well as a mixed pile.",
+          "Checking the pile first lets you stop without reaching for a block that is not there.",
+          "Then test what happens if two blocks have the same color.",
+          "Check that each block arrives in a group and that none is counted twice."
+        ],
+        "s5": [
+          "Suppose your rules have places for red and blue but none for yellow.",
+          "A person following those rules has no clear place for a yellow block.",
+          "You could add a group for colors that do not match either rule.",
+          "Test the new plan with both familiar and unfamiliar colors."
+        ]
+      },
+      "words": {
+        "algorithm": "Clear steps that can be followed to finish a task",
+        "input": "What you start with before following the steps",
+        "output": "What the steps produce",
+        "loop": "Instructions that send you back to repeat a step or group of steps"
+      },
+      "quiz": [
+        {"q": "What can change the groups even if you start with the same blocks?", "choices": ["Sorting by shape instead of color", "Picking the red blocks in a different order", "Counting the blocks before sorting by color as usual"], "answer": 0, "why": "Changing the rule changes what the sorter looks for."},
+        {"q": "What tells the block-sorting loop to stop?", "choices": ["Two blocks match", "The starting pile is empty", "The blue group gets its first block"], "answer": 1, "why": "An empty starting pile means there is nothing left for that loop to move."},
+        {"q": "Why test with an empty starting pile?", "choices": ["To see if colors are grouped in the right order", "To find out which block is largest", "To check that the steps can stop before trying to pick a block"], "answer": 2, "why": "The test checks that the steps can handle having nothing to move."},
+        {"q": "How could you make sure a green block has somewhere to go without naming every possible color?", "choices": ["Add an 'other colors' group", "Repeat the red rule twice", "Check how many blue blocks there are"], "answer": 0, "why": "A catch-all group gives an unmatched block a destination."}
+      ],
+      "howWeKnow": [
+        "NIST defines an algorithm by what its steps can do, not by the objects involved.",
+        "The algorithm reference explains how conditions can send instructions along different paths."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "NIST Dictionary of Algorithms and Data Structures: algorithm", "url": "https://xlinux.nist.gov/dads/HTML/algorithm.html"},
+        {"title": "Wikipedia: Algorithm", "url": "https://en.wikipedia.org/wiki/Algorithm"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "An algorithm is a precise procedure for solving a kind of problem.",
+          "The input is the information or objects the procedure starts with.",
+          "The output is the result the procedure produces.",
+          "The same procedure can run on many different sets of blocks.",
+          "A clear description tells the sorter which sets of blocks the rules are meant to handle."
+        ],
+        "s2": [
+          "A key is the feature used to decide where an item belongs.",
+          "Color can be the key even when the blocks also differ in size or shape.",
+          "Grouping by color does not put those colors into any particular order.",
+          "If the result must put red before blue, the procedure needs a rule for that order.",
+          "Changing the output requirement can make a previously suitable algorithm unsuitable."
+        ],
+        "s3": [
+          "A condition is a test with a yes-or-no result.",
+          "Checking whether the starting pile is empty is one condition.",
+          "A loop is a set of steps that repeats.",
+          "This loop moves one block during each repeat while the pile is not empty.",
+          "With 30 blocks to start, it makes 30 moves.",
+          "Termination means the procedure comes to an end rather than running forever.",
+          "Because every repeat removes one block, a finite starting pile eventually becomes empty."
+        ],
+        "s4": [
+          "An edge case is an unusual or boundary input that may reveal a mistake.",
+          "An empty pile tests whether the sorter checks before reaching for a block.",
+          "A pile with an unexpected color tests what happens when no color rule matches.",
+          "Every moved block should end up in exactly one output group.",
+          "Those tests can expose errors, but passing them alone does not prove the procedure works for every allowed input."
+        ],
+        "s5": [
+          "Counting sort counts how often each key occurs before deciding where items belong.",
+          "These totals reserve a separate stretch of output positions for each key.",
+          "With 12 red blocks placed before blue, the first blue block belongs in position 13.",
+          "The method needs extra storage for counts covering the possible keys.",
+          "Few possible keys keep that storage small even when there are many items.",
+          "A large key range can waste storage when most possible keys never appear.",
+          "Computer searches have also discovered faster sorting instructions for short lists.",
+          "Extending such searches to longer instruction sequences remains a research challenge."
+        ]
+      },
+      "words": {
+        "algorithm": "An exact procedure for solving a kind of problem",
+        "input": "The information or objects given to a procedure",
+        "output": "The result a procedure produces",
+        "key": "The feature used to place an item in a group or order",
+        "condition": "A test that can be true or false",
+        "termination": "The completion of a procedure that does not keep running",
+        "edge case": "An unusual or boundary input that may expose a mistake"
+      },
+      "quiz": [
+        {"q": "If a sorter returns color groups in any order, does it meet a requirement that red come before blue?", "choices": ["Yes, if all groups contain the same number of blocks", "No, it needs a rule that controls the order of the groups", "Yes, placing blocks in separate groups always orders their colors"], "answer": 1, "why": "Grouping and ordering are different requirements."},
+        {"q": "What can go wrong if the loop puts a block back into the starting pile every time?", "choices": ["The loop may run without ever emptying the pile", "The loop must end one move early", "The rule changes from color to shape"], "answer": 0, "why": "The number of unsorted blocks would no longer shrink on each repeat."},
+        {"q": "Which test best reveals a sorter that tries to take a block before checking the pile?", "choices": ["A pile of two blocks of one color", "A pile of several different colors", "A pile with no blocks"], "answer": 2, "why": "The first attempted move fails when there is nothing to pick up."},
+        {"q": "Which set is the strongest fit for using one counter per possible key?", "choices": ["Twelve items with thousands of possible codes", "Thousands of items with three possible colors", "A hundred items whose keys could be any whole number"], "answer": 1, "why": "Three counters use little space even when there are many items."},
+        {"q": "A pile has only red and blue blocks. If 12 red blocks go first, where does the first blue block go?", "choices": ["In slot 13, right after all the red blocks", "In slot 12, the last place needed for red", "In slot 1, regardless of the counts"], "answer": 0, "why": "The red count tells you how many slots the blue group must come after."}
+      ],
+      "howWeKnow": [
+        "NIST describes an algorithm as steps that can be carried out, so vague directions alone do not qualify.",
+        "NIST's counting sort description shows how an initial count can determine placement in a later pass.",
+        "DeepMind tested computer-discovered sorting routines and reports limits as instruction sequences grow."
+      ],
+      "openQuestion": "How can computers discover faster sorting methods with longer instruction sequences without making the search too costly?",
+      "sources": [
+        {"title": "NIST Dictionary of Algorithms and Data Structures: algorithm", "url": "https://xlinux.nist.gov/dads/HTML/algorithm.html"},
+        {"title": "NIST Dictionary of Algorithms and Data Structures: counting sort", "url": "https://xlinux.nist.gov/dads/HTML/countingsort.html"},
+        {"title": "Google DeepMind: AlphaDev discovers faster sorting algorithms", "url": "https://deepmind.google/blog/alphadev-discovers-faster-sorting-algorithms/"},
+        {"title": "Wikipedia: Algorithm", "url": "https://en.wikipedia.org/wiki/Algorithm"}
+      ]
+    }
+  }
+}

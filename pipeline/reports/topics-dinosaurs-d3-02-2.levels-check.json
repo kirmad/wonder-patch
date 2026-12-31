@@ -1,0 +1,100 @@
+{
+  "digest": "2ce6bc66cfa8f07923e36f32e58ea941e91d8b9733dbdf9ff30a032ee9ade18f",
+  "entries": {
+    "atsinganosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "2018 Atsinganosaurus description and histology: HAL research abstract",
+          "url": "https://hal.science/hal-02100236v1"
+        },
+        {
+          "title": "Atsinganosaurus: discovery, material, and classification",
+          "url": "https://en.wikipedia.org/wiki/Atsinganosaurus"
+        },
+        {
+          "title": "Garrigatitan: discovery alongside Atsinganosaurus",
+          "url": "https://en.wikipedia.org/wiki/Garrigatitan"
+        }
+      ],
+      "fixes": [
+        "The HAL abstract confirms a titanosaur, upper Campanian rocks at Velaux, at least three individuals, a partial braincase, and the diagnostic hollow bordered by ridges on the ilium.",
+        "Replaced the uninformative OpenAlex citation for the second Velaux titanosaur with the independently read Garrigatitan account.",
+        "Restricted the histology explanation to tissue evidence of maturity; the accessible research abstract does not identify the particular outer growth-mark pattern previously described.",
+        "Replaced the specific Iberian island reconstruction with the European archipelago supported by the HAL abstract.",
+        "Improved the maturity-evidence quiz choices and explanation, and removed the suggestion that a rock layer formed at one instant."
+      ],
+      "uncertain": [
+        "The HAL abstract establishes maturity in sampled individuals, not the species' complete adult size range; particular foods also remain unidentified."
+      ],
+      "level1Differences": [
+        "Qualify 'fully grown' in the summary, growth section, and quiz explanation as 'mature' or 'nearly finished growing': the HAL abstract reports histological maturity, not proof that every bit of skeletal growth had ended. Level 1 was not edited."
+      ]
+    },
+    "australodocus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australodocus: surviving specimens, discovery, and competing classifications",
+          "url": "https://en.wikipedia.org/wiki/Australodocus"
+        },
+        {
+          "title": "2019 Tendaguru sauropod reassessment: research abstract indexed by OpenAlex",
+          "url": "https://api.openalex.org/works?filter=doi:https%3A%2F%2Fdoi.org%2F10.1093%2Fzoolinnean%2Fzly068&select=id,title,abstract_inverted_index"
+        }
+      ],
+      "fixes": [
+        "The independently retrieved research abstract confirms CT examination, 117 taxa scored for 542 characters, and tentative placement among non-titanosaurian somphospondylans.",
+        "Replaced the blocked UCL citation with the accessible indexed research abstract; the independently read Australodocus account supports two surviving neck vertebrae, collection in 1909, and the naming tribute to Boheti bin Amrani.",
+        "Improved Level 2 scan-question distractors and changed the final Level 3 question from classification recall to evaluating a hypothetical new bone."
+      ],
+      "uncertain": [
+        "The sparse fossils and competing published analyses leave its precise relationships tentative; shared air chambers alone do not establish titanosaur membership."
+      ],
+      "level1Differences": []
+    },
+    "austroposeidon": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A New Giant Titanosauria (Dinosauria: Sauropoda) from the Late Cretaceous Bauru Group, Brazil",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0163373"
+        }
+      ],
+      "fixes": [
+        "The primary description supports titanosaur classification, approximately 25 meters estimated length, neck/back/sacral material, a forked lamina, and Late Cretaceous provenance in Sao Paulo.",
+        "Qualified the assigned positions of the neck and first back vertebrae: the primary description treats these positions as anatomical interpretations.",
+        "Introduced the glossary explanation of 'estimate' before the numerical estimate and made the camellae definition explicitly interpretive.",
+        "Confirmed that the sandstone interpretation concerns a possible floodplain deposit, while CT rings were interpreted as growth structures without establishing an annual cycle."
+      ],
+      "uncertain": [
+        "Body length is reconstructed from incomplete remains; the timing and formation of the internal rings remain unresolved, so counting rings cannot establish age in years."
+      ],
+      "level1Differences": []
+    },
+    "baalsaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Baalsaurus mansillai: original description, jaw comparisons, and computed tomography",
+          "url": "https://www.scielo.br/j/aabc/a/kBhGZF8YRJ3PbFLCs8vwTXq/?lang=en"
+        },
+        {
+          "title": "Baalsaurus: specimen, locality, and classification overview",
+          "url": "https://en.wikipedia.org/wiki/Baalsaurus"
+        }
+      ],
+      "fixes": [
+        "The primary description confirms a titanosaur represented by a mostly complete right dentary, a roughly right-angled outline, 13 sockets, an inclined symphysis, and developing teeth seen with CT.",
+        "Clarified that the first ten sockets extend to the bend and that the tenth occupies the turn, following the source's numbered anatomical account.",
+        "Removed the unverified 91-88 million-year range and the narrower boundary claim; retained the primary description's broader Turonian-Coniacian age assignment.",
+        "Replaced implausible Level 2 jaw-identification distractors with misconceptions about size and locality."
+      ],
+      "uncertain": [
+        "The source's socket-count prose is internally inconsistent when separately listing the corner socket; its stated total of 13 and explicit placement of socket ten at the bend were retained.",
+        "One jaw cannot establish variation across individuals, the particular plants eaten, or the rate of tooth replacement."
+      ],
+      "level1Differences": []
+    }
+  }
+}

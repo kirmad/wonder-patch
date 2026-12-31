@@ -1,0 +1,522 @@
+{
+  "chemical-bonds": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A chemical bond holds particles such as atoms together.",
+          "Two hydrogen atoms can join to make one molecule, a group of bonded atoms.",
+          "Each hydrogen atom brings one electron to the pair.",
+          "An electron carries a tiny negative charge.",
+          "The two electrons help hold the pair together."
+        ],
+        "s2": [
+          "Each hydrogen atom has a positively charged center.",
+          "Both centers pull on the negatively charged electrons.",
+          "The electrons can spend time near both centers.",
+          "A link made by sharing electrons is a covalent bond.",
+          "The centers also push each other away if they get too close."
+        ],
+        "s3": [
+          "A grain of table salt contains a repeating pattern of charged particles.",
+          "Each of these particles is an ion.",
+          "Sodium ions are positive, and chloride ions are negative.",
+          "The pull between opposite charges holds the crystal together.",
+          "Each ion has several neighbors of the opposite charge."
+        ],
+        "s4": [
+          "Draw two H letters with room for two dots between them.",
+          "Circle both letters and both dots to show one hydrogen molecule.",
+          "On another sheet, draw a checkerboard of plus and minus signs.",
+          "Pick a plus sign in the middle and count its minus neighbors along the edges.",
+          "Your flat drawing shows why one ion can attract several others."
+        ],
+        "s5": [
+          "Not every covalent bond shares electrons evenly.",
+          "In hydrogen chloride, chlorine pulls the shared electrons closer than hydrogen does.",
+          "The electrons are still shared between the two atoms.",
+          "A simple line drawing can hide this uneven sharing."
+        ]
+      },
+      "words": {
+        "chemical bond": "a pull that keeps atoms or ions joined",
+        "molecule": "a group of atoms bonded together",
+        "electron": "a tiny particle with negative charge",
+        "covalent bond": "a bond made by sharing electrons",
+        "ion": "an atom or group of atoms with an overall electric charge"
+      },
+      "quiz": [
+        {"q": "Why put the two dots between the hydrogen letters?", "choices": ["They mark two more atoms", "They stand for electrons shared by both atoms", "They show charges the atoms have lost"], "answer": 1, "why": "Both hydrogen centers attract the same two electrons."},
+        {"q": "Which pattern best models a slice through a salt crystal?", "choices": ["A checkerboard of alternating charges", "A row of only positive charges", "Separate blocks of positive and negative charges"], "answer": 0, "why": "Each ion has nearby neighbors with the opposite charge."},
+        {"q": "Which arrow would show the pull on a positive ion from a negative ion?", "choices": ["An arrow pointing away from the negative ion", "An arrow pointing across the line between them", "An arrow pointing toward the negative ion"], "answer": 2, "why": "Opposite charges attract one another."},
+        {"q": "What can a plain line between hydrogen and chlorine fail to show?", "choices": ["Whether the atoms are joined", "How evenly they share electrons", "Which two atoms the line connects"], "answer": 1, "why": "A line marks a bond but does not show where its electrons spend more time."}
+      ],
+      "howWeKnow": [
+        "Scientists use patterns in light from hydrogen molecules to work out how far apart atoms sit.",
+        "Electron-sharing models show an even spread in hydrogen and an uneven spread in hydrogen chloride."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax: Covalent Bonding", "url": "https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding"},
+        {"title": "OpenStax: Ionic and Molecular Compounds", "url": "https://openstax.org/books/chemistry-2e/pages/2-6-ionic-and-molecular-compounds"},
+        {"title": "NIST Chemistry WebBook: Hydrogen", "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C1333740&Mask=1000"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A chemical bond is an attraction that keeps atoms or ions together.",
+          "A covalent bond holds atoms together by letting them share electrons.",
+          "A hydrogen molecule has two atoms connected by one covalent bond.",
+          "The bond length is the distance between two bonded atom centers in their lowest-energy arrangement.",
+          "For hydrogen, that distance is about 74 picometers.",
+          "A picometer is one trillionth of a meter."
+        ],
+        "s2": [
+          "Both positively charged hydrogen centers attract the same pair of negatively charged electrons.",
+          "Electron density describes how likely electrons are to be found in different regions.",
+          "In hydrogen, the electron density is symmetric around the midpoint between the atoms.",
+          "The two positive centers repel each other.",
+          "At that lowest-energy distance, attractive and repulsive forces balance in the model."
+        ],
+        "s3": [
+          "An ionic bond is the attraction between ions with opposite charges.",
+          "A crystal lattice is a pattern of particles that repeats in three dimensions.",
+          "In solid sodium chloride, positive sodium ions alternate with negative chloride ions in the crystal lattice.",
+          "Each sodium ion has six chloride ions as its nearest neighbors.",
+          "The attractions in the crystal extend throughout the lattice."
+        ],
+        "s4": [
+          "Sketch a flat slice of a salt lattice as a square grid with alternating charges.",
+          "Count the four nearest neighbors of an ion in the middle of your sketch.",
+          "Imagine stacking more slices above and below.",
+          "Start each new layer with the opposite charge from the previous layer's first spot.",
+          "The ion now has two more nearest neighbors beyond the original flat slice."
+        ],
+        "s5": [
+          "Covalent bonds can have uneven electron density.",
+          "In hydrogen chloride, the shared electrons are more likely to be near chlorine.",
+          "That uneven sharing gives chlorine a partial negative charge.",
+          "A partial charge is smaller than the full charge of one electron in this example.",
+          "Pressure can also change the arrangement of bonded molecules in a solid.",
+          "Researchers found a new arrangement of molecules in solid hydrogen squeezed above 212 gigapascals.",
+          "A gigapascal is a unit of pressure equal to a billion pascals."
+        ]
+      },
+      "words": {
+        "chemical bond": "an attraction that holds atoms or ions together",
+        "covalent bond": "a link in which atoms share electrons",
+        "bond length": "the usual distance between the centers of bonded atoms",
+        "electron density": "a map of where electrons are more or less likely to be",
+        "ionic bond": "the pull between ions with opposite charges",
+        "crystal lattice": "a three-dimensional repeating arrangement of particles"
+      },
+      "quiz": [
+        {"q": "If a hydrogen model has a bond 740 picometers long, how does it compare with the real molecule?", "choices": ["It is about one tenth as long", "It is about the right length", "It is about ten times as long"], "answer": 2, "why": "The measured reference distance is about 74 picometers, and 740 is ten times 74."},
+        {"q": "If shared electrons shift toward one atom without leaving the bond, which prediction best fits?", "choices": ["That atom becomes slightly more negative", "That atom becomes slightly more positive", "The atoms must become separate ions"], "answer": 0, "why": "Negative charge gathers nearer that atom, but the electrons are still shared."},
+        {"q": "What is missing if a model gives each sodium ion only its four neighbors in one flat slice?", "choices": ["Two nearest sodium ions in the same slice", "Two nearest chloride ions in other layers", "Four nearest chloride ions in other layers"], "answer": 1, "why": "There is one more nearest chloride ion above the slice and one below it."},
+        {"q": "Why is a checkerboard of ions a better starting model than a collection of separate sodium-chloride pairs?", "choices": ["It shows sodium and chloride sharing electrons equally", "It shows all nearest neighbors having the same charge", "It shows how one ion can attract several nearby ions"], "answer": 2, "why": "The crystal is an extended pattern of opposite charges, not a set of isolated pairs."},
+        {"q": "Which change would make a hydrogen drawing worse at showing its covalent bond?", "choices": ["Putting both shared electrons entirely around just one hydrogen", "Showing the two centers as equally sized dots", "Replacing the line with two dots between the centers"], "answer": 0, "why": "In a hydrogen molecule the two identical atoms share the electrons evenly."}
+      ],
+      "howWeKnow": [
+        "NIST tabulates the distance between hydrogen nuclei using spectra, patterns of absorbed or emitted light.",
+        "Researchers used X-ray scattering patterns to detect a change in how compressed hydrogen molecules were arranged."
+      ],
+      "openQuestion": "As hydrogen is squeezed, how do changing bonds connect molecular structures with a possible atomic metal?",
+      "sources": [
+        {"title": "NIST Chemistry WebBook: Hydrogen", "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C1333740&Mask=1000"},
+        {"title": "OpenStax: Covalent Bonding", "url": "https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding"},
+        {"title": "OpenStax: Lattice Structures in Crystalline Solids", "url": "https://openstax.org/books/chemistry-2e/pages/10-6-lattice-structures-in-crystalline-solids"},
+        {"title": "Ultrahigh-pressure crystallographic passage towards metallic hydrogen (abstract)", "url": "https://doi.org/10.1038/s41586-025-08936-w"}
+      ]
+    }
+  },
+  "ions": {
+    "2": {
+      "sections": {
+        "s1": [
+          "An atom has positive particles called protons.",
+          "It also has negative particles called electrons.",
+          "One proton and one electron have charges that exactly balance.",
+          "An atom is neutral when all those charges balance.",
+          "If they do not balance, the atom is an ion."
+        ],
+        "s2": [
+          "The nucleus is the center of an atom and contains its protons.",
+          "An atom can lose an electron without changing its nucleus.",
+          "Losing an electron leaves more positive charges than negative charges.",
+          "Gaining an electron leaves more negative charges than positive charges."
+        ],
+        "s3": [
+          "In a grain of table salt, sodium ions have a positive charge.",
+          "Chloride ions have a negative charge.",
+          "The grain has equal numbers of these two ions.",
+          "Their opposite charges balance, making the whole grain neutral.",
+          "When salt dissolves, the ions can move through the water."
+        ],
+        "s4": [
+          "On paper, draw three plus signs for protons and three dots for electrons.",
+          "Match each plus sign with one dot.",
+          "Cross out a dot and see which sign has no partner now.",
+          "Restore the dot and add one more to make a different ion.",
+          "Notice that the plus signs never had to change."
+        ],
+        "s5": [
+          "An ion can be more than one atom.",
+          "Some groups of bonded atoms have a charge that does not balance.",
+          "The whole group then acts as one ion.",
+          "Some minerals in bones contain charged groups called phosphate ions."
+        ]
+      },
+      "words": {
+        "protons": "positive particles in the center of an atom",
+        "electrons": "negative particles found around an atom's center",
+        "neutral": "having no overall electric charge",
+        "ion": "an atom or bonded group with an overall charge",
+        "nucleus": "the center of an atom"
+      },
+      "quiz": [
+        {"q": "An atom has three protons and four electrons. What charge does it have?", "choices": ["Positive", "Neutral", "Negative"], "answer": 2, "why": "One electron's negative charge has no positive charge to balance it."},
+        {"q": "A positive ion gains just enough electrons to match its proton count. What happens?", "choices": ["It becomes neutral", "It becomes more positive", "It must become negative"], "answer": 0, "why": "The equal counts make the electric charges balance."},
+        {"q": "How can a salt grain be neutral even though its particles are charged?", "choices": ["The ions lose their charges in the grain", "The sum of the positive and negative charges is zero", "Only the outside ions keep their charges"], "answer": 1, "why": "There are equal numbers of ions with equal and opposite charges."},
+        {"q": "Which change can turn a neutral atom into an ion without changing its element?", "choices": ["Losing an electron", "Gaining a proton", "Losing a proton"], "answer": 0, "why": "Changing the electron count changes the charge, while the proton count still identifies the element."}
+      ],
+      "howWeKnow": [
+        "Mineral formulas show how phosphate groups and calcium ions balance their electric charges.",
+        "Water scientists measure how easily electricity flows to learn about dissolved ions."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax: Ionic and Molecular Compounds", "url": "https://openstax.org/books/chemistry-2e/pages/2-6-ionic-and-molecular-compounds"},
+        {"title": "USGS: Conductivity and Water", "url": "https://www.usgs.gov/special-topics/water-science-school/science/conductivity-electrical-conductance-and-water"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Net charge is what remains after positive and negative charges are added together.",
+          "One proton's positive charge exactly balances one electron's negative charge.",
+          "An ion is an atom or bonded group with a net charge other than zero.",
+          "A cation is an ion with positive net charge.",
+          "An anion is an ion with negative net charge."
+        ],
+        "s2": [
+          "A neutral calcium atom has 20 protons.",
+          "Its 20 electrons make the net charge zero.",
+          "When calcium loses two electrons, 18 electrons remain.",
+          "The resulting calcium ion has a charge of plus two.",
+          "It remains calcium because its proton count still equals 20."
+        ],
+        "s3": [
+          "A polyatomic ion is a group of bonded atoms that carries a net charge.",
+          "A phosphate ion contains one phosphorus atom bonded to four oxygen atoms.",
+          "The entire phosphate group carries a charge of minus three.",
+          "In calcium phosphate, two phosphate ions balance the charge of three calcium ions.",
+          "That ratio makes the compound electrically neutral."
+        ],
+        "s4": [
+          "On paper, give calcium ions two plus signs each.",
+          "Draw a box with three minus signs to represent one phosphate ion.",
+          "Try to match all the signs without splitting any box.",
+          "Using three calcium ions and two phosphate ions gives six pairs of opposite charges.",
+          "Crossing out each pair in your model represents adding their charges, not removing the ions."
+        ],
+        "s5": [
+          "Conductivity is a measure of how easily electric current moves through a material.",
+          "In dry solid table salt, ions cannot move freely through the crystal.",
+          "When salt dissolves in water, its ions can move and carry charge.",
+          "Conductivity can help reveal dissolved ions without identifying exactly which ones are present.",
+          "For two years, researchers sampled water between grains in two streambeds in London, Ontario.",
+          "They compared chloride measurements with electrical maps of the streambeds to study road-salt pollution."
+        ]
+      },
+      "words": {
+        "net charge": "the electric charge left after positive and negative charges are added",
+        "ion": "an atom or bonded group that has a net electric charge",
+        "cation": "a positively charged ion",
+        "anion": "a negatively charged ion",
+        "polyatomic ion": "a bonded group of atoms that has a charge as a whole",
+        "conductivity": "how readily electric current can travel through a substance"
+      },
+      "quiz": [
+        {"q": "Two calcium samples differ by two electrons per atom but not by proton count. What can you infer?", "choices": ["Their calcium particles have different net charges", "One sample must contain a different element", "Their charges are equal because calcium has 20 protons"], "answer": 0, "why": "The element depends on protons, but the charge depends on the difference between protons and electrons."},
+        {"q": "Which smallest combination balances an ion with charge plus two and phosphate with charge minus three?", "choices": ["Two positive ions and three phosphates", "Three positive ions and two phosphates", "One of each ion"], "answer": 1, "why": "Three charges of plus two and two charges of minus three sum to zero."},
+        {"q": "Why can a neutral salt solution carry current better than dry solid salt?", "choices": ["Water changes all the ions into negative particles", "The solution has more protons than electrons overall", "Positive and negative ions can move through the solution"], "answer": 2, "why": "Mobile charges can carry current even if their total charge balances."},
+        {"q": "If stream water conducts unusually well, what would best test whether chloride helped cause that reading?", "choices": ["Test the water directly for chloride", "Repeat only the conductivity reading", "Record the color of the water"], "answer": 0, "why": "Conductivity is sensitive to dissolved ions in general, so identifying chloride calls for a separate measurement."},
+        {"q": "A neutral atom gains two electrons and then loses one. What does the model predict?", "choices": ["It ends with a charge of plus one", "It ends with a charge of minus one", "It ends with no net charge"], "answer": 1, "why": "One extra electron remains compared with the starting atom."}
+      ],
+      "howWeKnow": [
+        "USGS scientists use probes to measure how easily water carries electric current.",
+        "The Ontario study compared streambed electrical maps with chloride measurements in water collected between sediment grains."
+      ],
+      "openQuestion": "After a town cuts its use of road salt, how long will groundwater keep delivering chloride to nearby streambeds?",
+      "sources": [
+        {"title": "OpenStax: Ionic and Molecular Compounds", "url": "https://openstax.org/books/chemistry-2e/pages/2-6-ionic-and-molecular-compounds"},
+        {"title": "USGS: Conductivity and Water", "url": "https://www.usgs.gov/special-topics/water-science-school/science/conductivity-electrical-conductance-and-water"},
+        {"title": "Road salt chloride exposure in urban streambeds (abstract)", "url": "https://doi.org/10.1016/j.scitotenv.2024.177488"}
+      ]
+    }
+  },
+  "chemical-reactions": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A chemical reaction changes starting substances into different substances.",
+          "Damp iron can react with oxygen and form rust.",
+          "Crushing a piece of ice changes its shape.",
+          "The crushed ice is still made of water.",
+          "A change in shape alone does not show that a reaction happened."
+        ],
+        "s2": [
+          "Reactants are the substances that take part at the start.",
+          "Bonds are attractions that hold particles such as atoms together.",
+          "During a reaction, some bonds can break.",
+          "New bonds can connect the same atoms in different ways.",
+          "Those new arrangements make the products of the reaction."
+        ],
+        "s3": [
+          "A coat of paint can help keep an iron railing from rusting.",
+          "The paint keeps water and oxygen away from the iron.",
+          "A scratch can uncover a small patch of bare metal.",
+          "That patch can rust if water and oxygen reach it.",
+          "The scratch itself is not the same change as forming rust."
+        ],
+        "s4": [
+          "On paper, label one card methane and two cards oxygen.",
+          "Mark four hydrogen atoms and one carbon atom on the methane card.",
+          "Mark two oxygen atoms on each oxygen card.",
+          "Draw a carbon dioxide card with one carbon and two oxygen atoms.",
+          "Draw two water cards, each with two hydrogen atoms and one oxygen atom.",
+          "Match the atoms across your two sets of cards."
+        ],
+        "s5": [
+          "Bubbles can be a clue when a reaction makes a gas.",
+          "Boiling water also makes bubbles.",
+          "The bubbles in steadily boiling water are mainly water vapor.",
+          "To tell whether a reaction happened, look for a substance that was not there before."
+        ]
+      },
+      "words": {
+        "chemical reaction": "a change in which different substances form",
+        "reactants": "substances that take part at the start of a reaction",
+        "bonds": "attractions that keep particles together",
+        "products": "the substances a reaction forms"
+      },
+      "quiz": [
+        {"q": "Why might a scratched part of a painted iron railing rust first?", "choices": ["The scratch turns iron directly into rust", "Water and oxygen can reach the iron there", "The painted areas supply extra iron"], "answer": 1, "why": "The scratch opens a gap in the barrier that keeps water and oxygen away."},
+        {"q": "What would best show that bubbles came from a reaction?", "choices": ["The bubbles grew larger", "The bubbles reached the surface", "The gas was a new substance made from the starting materials"], "answer": 2, "why": "A new substance is stronger evidence than bubbles alone."},
+        {"q": "Your starting cards show four hydrogen atoms, but your product cards show only two. What should you do?", "choices": ["Check the product cards for missing hydrogen atoms", "Erase two hydrogen atoms from the starting cards", "Replace two oxygen atoms with hydrogen atoms"], "answer": 0, "why": "The hydrogen atoms still belong somewhere in a complete model of the reaction."},
+        {"q": "Which comparison shows a chemical change rather than just a new shape?", "choices": ["A whole ice cube and crushed ice", "Bare iron and rust on its surface", "A straight piece of wire and the same wire bent"], "answer": 1, "why": "Rust differs from the starting iron, while crushing and bending only change shape."}
+      ],
+      "howWeKnow": [
+        "Rust on iron is evidence of a reaction because rust differs from the bare metal.",
+        "A drawing of methane reacting with oxygen lets us trace each atom into a product."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax: Physical and Chemical Properties", "url": "https://openstax.org/books/chemistry-2e/pages/1-3-physical-and-chemical-properties"},
+        {"title": "OpenStax: Writing and Balancing Chemical Equations", "url": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations"},
+        {"title": "OpenStax: Corrosion", "url": "https://openstax.org/books/chemistry-2e/pages/17-6-corrosion"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A chemical reaction rearranges atoms into substances with different chemical identities.",
+          "Reactants are the substances that react.",
+          "Products are the substances the reaction makes.",
+          "A physical change alters form or state without changing chemical identity.",
+          "Melting ice is a physical change because its molecules remain water."
+        ],
+        "s2": [
+          "Atoms can switch partners when old bonds break and new bonds form.",
+          "A chemical equation represents a reaction with symbols and formulas.",
+          "A coefficient is a number written before a formula to show how many units it represents.",
+          "The coefficients in a balanced equation keep the count of each element equal before and after.",
+          "Changing a small number inside a formula instead would change the substance being represented.",
+          "Breaking a bond requires an input of energy.",
+          "Forming a bond releases energy.",
+          "A reaction releases energy overall when forming new bonds releases more energy than breaking old bonds requires."
+        ],
+        "s3": [
+          "Corrosion is the gradual chemical damage of a material such as metal.",
+          "Rusting can start when iron gives up electrons at spots on its surface.",
+          "Dissolved oxygen takes up electrons in reactions at other spots.",
+          "Further reactions in moist air form rust from iron-containing products.",
+          "Rust can flake away and expose fresh metal to water and oxygen."
+        ],
+        "s4": [
+          "Sketch one methane molecule and two oxygen molecules on the left side of a page.",
+          "Draw one carbon dioxide molecule and two water molecules on the right.",
+          "Use the same color for each element on both sides.",
+          "Trace oxygen from its starting molecules into both products.",
+          "Test what goes wrong if you erase one water molecule on the right."
+        ],
+        "s5": [
+          "Reaction rate is how fast a reactant disappears or a product forms.",
+          "Concentration tells how much of a substance is present in a given volume.",
+          "One set of rate data shows what happens when ozone reacts with nitric oxide.",
+          "The measurements were made at 25 degrees Celsius.",
+          "With nitric oxide concentration fixed, doubling ozone concentration doubled the starting rate.",
+          "Other reactions can respond differently to doubling a concentration.",
+          "Outside laboratories, changing salt deposits and wet periods complicate predictions of steel corrosion along coasts."
+        ]
+      },
+      "words": {
+        "reactants": "substances used in a chemical reaction",
+        "products": "substances formed by a chemical reaction",
+        "physical change": "a change in form or state that keeps the substance's identity",
+        "chemical equation": "a written model of a reaction using formulas and symbols",
+        "coefficient": "a number before a formula that counts whole units of that substance",
+        "corrosion": "damage to a material caused by chemical reactions with its surroundings",
+        "reaction rate": "how quickly a starting substance is used up or a new one forms"
+      },
+      "quiz": [
+        {"q": "Why would intact paint slow rusting on an iron railing?", "choices": ["It changes iron into a different element", "It makes any rust weigh less", "It blocks water and oxygen from reaching the surface"], "answer": 2, "why": "Rusting needs access to water and oxygen, which the coating helps block."},
+        {"q": "A methane reaction drawing has one carbon dioxide and only one water molecule on the product side. Why add another water molecule?", "choices": ["The first product drawing is short two hydrogen atoms and one oxygen atom", "The first product drawing is short one carbon atom", "A balanced equation must always show the same number of molecules on each side"], "answer": 0, "why": "Another water molecule accounts for both missing hydrogen atoms and the missing oxygen atom."},
+        {"q": "Which comparison best tests whether changing ozone concentration affects the initial rate?", "choices": ["Change both gas concentrations together", "Change ozone concentration while holding nitric oxide concentration fixed", "Hold both concentrations fixed but compare two different temperatures"], "answer": 1, "why": "Keeping the other conditions fixed helps isolate the effect of changing ozone."},
+        {"q": "If a rusty flake falls off a wet iron beam, what is likely beneath it?", "choices": ["Iron permanently shielded from the air", "Iron already turned completely into rust throughout the beam", "Iron newly exposed to conditions that can cause more rust"], "answer": 2, "why": "A flake can uncover fresh surface where corrosion can continue."},
+        {"q": "Why change a coefficient rather than a small number inside a product formula when balancing?", "choices": ["It changes the amount without changing which substance the formula names", "It changes the element without changing the number of atoms", "It changes the speed without changing the amount"], "answer": 0, "why": "A coefficient counts whole units; changing a formula itself changes what each unit contains."}
+      ],
+      "howWeKnow": [
+        "Rate data for ozone and nitric oxide show how trials can isolate the effect of changing one concentration.",
+        "Researchers compare steel exposed to different salt levels to study coastal corrosion."
+      ],
+      "openQuestion": "How reliably can coastal salt and wetness measurements predict steel corrosion over the next 50 years?",
+      "sources": [
+        {"title": "OpenStax: Physical and Chemical Properties", "url": "https://openstax.org/books/chemistry-2e/pages/1-3-physical-and-chemical-properties"},
+        {"title": "OpenStax: Writing and Balancing Chemical Equations", "url": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations"},
+        {"title": "OpenStax: Covalent Bonding", "url": "https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding"},
+        {"title": "OpenStax: Rate Laws", "url": "https://openstax.org/books/chemistry-2e/pages/12-3-rate-laws"},
+        {"title": "OpenStax: Corrosion", "url": "https://openstax.org/books/chemistry-2e/pages/17-6-corrosion"},
+        {"title": "Marine Atmospheric Corrosion of Carbon Steel: A Review", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5506973/fullTextXML"}
+      ]
+    }
+  },
+  "conservation-of-mass": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Mass tells how much matter is in something.",
+          "A balance can compare an object's mass with a known mass.",
+          "Air takes up space and has mass.",
+          "Even a gas you cannot see belongs in a mass count."
+        ],
+        "s2": [
+          "A closed system keeps matter from entering or leaving.",
+          "In an ordinary chemical reaction, the atoms change groups.",
+          "The atoms that were present at the start are still there afterward.",
+          "The total mass stays the same as far as an ordinary balance can tell."
+        ],
+        "s3": [
+          "When methane burns completely, it combines with oxygen.",
+          "The reaction makes carbon dioxide and water.",
+          "These new substances are the products.",
+          "An imaginary closed box lets us picture both products staying in one place.",
+          "No real fire is needed for this model."
+        ],
+        "s4": [
+          "Draw a box with one methane molecule and two oxygen molecules.",
+          "Label methane with one carbon and four hydrogen atoms.",
+          "Label each oxygen molecule with two oxygen atoms.",
+          "In a second box, draw one carbon dioxide molecule and two water molecules.",
+          "Count the atoms of each kind in both boxes before making any holes."
+        ],
+        "s5": [
+          "Imagine making a gap in the second box.",
+          "If some gas leaves without anything entering, the box and its contents lose mass.",
+          "The escaped gas still has mass outside the box.",
+          "A box can also gain mass if more matter goes in than comes out."
+        ]
+      },
+      "words": {
+        "mass": "a measure of how much matter is present",
+        "balance": "a tool for comparing or measuring masses",
+        "closed system": "a system that matter cannot enter or leave",
+        "products": "substances made in a reaction"
+      },
+      "quiz": [
+        {"q": "Some gas leaves a box and nothing enters. Why does a balance show less mass?", "choices": ["The gas takes some matter outside the box", "The gas has no mass after it escapes", "The box makes the remaining matter lighter"], "answer": 0, "why": "The balance no longer measures the gas that left."},
+        {"q": "What should you compare to check the paper model of methane burning?", "choices": ["The amount of space each drawing uses", "The number of atoms of each kind on both sides", "Only the number of molecules on each side"], "answer": 1, "why": "Atoms change groups, so the count for each kind of atom should stay the same."},
+        {"q": "Water becomes droplets on the inside of a sealed box. What should happen to its total measured mass?", "choices": ["It should rise as more droplets form", "It should fall as invisible water disappears", "It should stay the same"], "answer": 2, "why": "The water changed form but none left the box."},
+        {"q": "Which matter belongs in the final mass of a closed box after methane reacts completely with oxygen?", "choices": ["Both the carbon dioxide and the water, along with the box", "Only the water and the box", "Only the carbon dioxide and the box"], "answer": 0, "why": "Both products still have mass and both are inside."}
+      ],
+      "howWeKnow": [
+        "Mass measurements include unseen gases when scientists compare all the matter before and after changes.",
+        "Counting atoms in the methane model shows that the products contain all the starting atoms."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax: Phases and Classification of Matter", "url": "https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter"},
+        {"title": "OpenStax: Writing and Balancing Chemical Equations", "url": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Mass is a property we measure with a balance.",
+          "Weight is the pull of gravity on an object, not the same as mass.",
+          "The system boundary is the real or imaginary line that separates what we count from everything else.",
+          "Matter cannot pass through the boundary of a closed system.",
+          "An open system can exchange matter with its surroundings."
+        ],
+        "s2": [
+          "Conservation of mass means the total mass stays constant in a closed system for ordinary chemical measurements.",
+          "In a chemical reaction, atoms of each element persist even as their bonds change.",
+          "A balance measures the container and its contents together when both are placed on it.",
+          "Gas made during a reaction counts toward that total if it stays inside.",
+          "For ordinary chemistry, any mass change from energy crossing the boundary is far too small to detect on a classroom balance."
+        ],
+        "s3": [
+          "Complete combustion of methane means burning it in oxygen to form only carbon dioxide and water.",
+          "The balanced model uses two oxygen molecules for every methane molecule.",
+          "It produces one carbon dioxide molecule and two water molecules per methane molecule.",
+          "In the model, both sides have one carbon atom, four hydrogen atoms, and four oxygen atoms.",
+          "The carbon atom moves from a methane molecule into a carbon dioxide molecule."
+        ],
+        "s4": [
+          "Draw a boundary around the starting molecules on one side of a sheet of paper.",
+          "Draw a second boundary around the products on the other side.",
+          "Color the four oxygen atoms the same way on both sides.",
+          "Now draw an arrow carrying carbon dioxide across the second boundary.",
+          "Count carbon inside the boundary again after the gas leaves.",
+          "Expand the boundary around the escaped gas to recover that carbon in your count."
+        ],
+        "s5": [
+          "A mass budget tracks material stored in a system and material crossing its boundary.",
+          "A bog cannot be treated as closed when gases escape into the air.",
+          "Carbon can leave a bog in methane.",
+          "It can also leave in carbon dioxide.",
+          "Researchers used measurements from an Alaskan bog to test a model of its carbon stores and gas releases.",
+          "Different routes for methane to reach the air changed the model's predictions."
+        ]
+      },
+      "words": {
+        "system boundary": "the edge that defines what is included in a measurement or model",
+        "closed system": "a system that does not exchange matter with its surroundings",
+        "open system": "a system that can gain or lose matter across its boundary",
+        "conservation of mass": "the rule that a closed system's measured mass stays constant in ordinary chemistry",
+        "complete combustion": "burning a fuel made of carbon and hydrogen fully into carbon dioxide and water",
+        "mass budget": "an account of the mass stored, entering, and leaving"
+      },
+      "quiz": [
+        {"q": "A container and everything inside it lose 2 grams when only gas escapes. What does that suggest?", "choices": ["The escaping gas gained 2 grams later", "About 2 grams of matter crossed out of the measured boundary", "The reaction destroyed 2 grams of atoms"], "answer": 1, "why": "When only matter leaving changes the reading, the decrease estimates the mass that left."},
+        {"q": "Condensation appears inside a sealed container after a reaction. What prediction follows?", "choices": ["Adding the mass of the droplets again is necessary", "The mass falls because gas has become liquid", "The total reading stays the same within the balance's limits"], "answer": 2, "why": "The droplets replace some vapor but both forms count in the same reading."},
+        {"q": "A diagram of complete methane combustion shows just one oxygen molecule reacting per methane molecule. What exposes the problem?", "choices": ["The proposed products require four oxygen atoms, but the drawing supplies only two", "The products contain more carbon atoms than the starting methane", "The products contain fewer hydrogen atoms than the starting methane"], "answer": 0, "why": "Carbon dioxide needs two oxygen atoms and the two water molecules need two more."},
+        {"q": "An uncovered iron sample gets heavier as it rusts without flaking. How can that fit conservation of mass?", "choices": ["Iron atoms gain mass merely by changing partners", "Matter from the surroundings enters and becomes part of the sample", "The sample becomes a closed system during rusting"], "answer": 1, "why": "The sample's boundary is open, so material such as oxygen can join the solid."},
+        {"q": "A bog study measures carbon dioxide leaving but ignores methane leaving. How does that affect its carbon budget?", "choices": ["It overcounts carbon carried out by gas", "It makes no difference because methane is invisible", "It undercounts carbon carried out by gas"], "answer": 2, "why": "Each escaping methane molecule carries a carbon atom that the budget would miss."}
+      ],
+      "howWeKnow": [
+        "The methane equation lets us trace carbon, hydrogen, and oxygen atoms from starting molecules into products.",
+        "The bog study checked carbon storage and gas-release predictions against field measurements."
+      ],
+      "openQuestion": "How will thawing ground change the share of carbon leaving northern bogs as methane rather than carbon dioxide?",
+      "sources": [
+        {"title": "OpenStax: Phases and Classification of Matter", "url": "https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter"},
+        {"title": "OpenStax: Writing and Balancing Chemical Equations", "url": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations"},
+        {"title": "OpenStax: Corrosion", "url": "https://openstax.org/books/chemistry-2e/pages/17-6-corrosion"},
+        {"title": "Wikipedia: Conservation of mass", "url": "https://en.wikipedia.org/wiki/Conservation_of_mass"},
+        {"title": "Projected Methane Emissions From a Boreal Thermokarst Bog (abstract)", "url": "https://doi.org/10.1111/gcb.70880"}
+      ]
+    }
+  }
+}

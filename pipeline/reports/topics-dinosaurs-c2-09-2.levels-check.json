@@ -1,0 +1,107 @@
+{
+  "digest": "b97b50fbbfde4b199aca69f66d473ba2c54c6952eda526fe0d440a7d3cabf2f3",
+  "entries": {
+    "heyuannia": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Heyuannia (Wikipedia, full article through REST API)",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/html/Heyuannia"
+        },
+        {
+          "title": "Dinosaur origin of egg color: oviraptors laid blue-green eggs (PeerJ full text via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5580385/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Clarified oviraptorid classification and scoped the approximately 1.5-meter estimate to the Chinese species, consistent with the independently read overview.",
+        "Made the embryo-based shell attribution tentative; added pore-mediated gas and water-vapor movement, the attached-sediment pigment control, and pigment decay documented in the 2017 PeerJ study.",
+        "Strengthened reasoning-question distractors and explanations while retaining varied correct positions; replaced the abstract citation with the full text actually read."
+      ],
+      "uncertain": [
+        "The egg-color study attributes Macroolithus yaotunensis shells to Heyuannia huangi using embryo evidence; that attribution is not a direct observation of egg laying.",
+        "Preservation changes pigment amounts, limiting exact color reconstruction; camouflage, signaling, and the original nesting background remain hypotheses rather than demonstrated functions.",
+        "The overview records differing classifications of the Mongolian species; both levels retain qualified wording rather than treating that assignment as universal."
+      ],
+      "level1Differences": []
+    },
+    "khaan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Khaan (Wikipedia, full article through MediaWiki API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Khaan&format=json"
+        },
+        {
+          "title": "Cranial muscle reconstructions quantify adaptation for high bite forces in Oviraptorosauria (NCBI full text)",
+          "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC8863891/unicode"
+        },
+        {
+          "title": "Bite-force study abstract and publication metadata (Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMC8863891&resultType=core&format=json"
+        }
+      ],
+      "fixes": [
+        "Specified that the modeled opening is narrow relative to some meat-eating dinosaurs, rather than describing it without a comparison; retained the study's 40-degree maximum-gape estimate.",
+        "Verified that the scanned skull was MPC-D 100/973, the larger referred specimen, and that restoration and muscle-stretch assumptions constrain the results.",
+        "Replaced weak quiz distractors with relevant competing interpretations and distinguished actual gut contents from merely nearby plant fossils.",
+        "Updated both levels to cite the independently read NCBI full text after the Europe PMC full-text request timed out."
+      ],
+      "uncertain": [
+        "Bite and gape estimates depend on restored bone geometry and reconstructed muscles; they support feeding capabilities, not a directly observed usual diet.",
+        "Feathering is inferred from relatives; neighboring skeletons do not establish social pairing, and their roughly 1.2-meter lengths do not represent every individual's size.",
+        "The roughly 75-71-million-year range dates the fossil-bearing rocks broadly, not the lifespan of an individual or a proven duration for the species."
+      ],
+      "level1Differences": []
+    },
+    "beipiaosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Beipiaosaurus (Wikipedia, full article through MediaWiki API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Beipiaosaurus&format=json"
+        },
+        {
+          "title": "A new feather type in a nonavian theropod and the early evolution of feathers (PNAS abstract via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMC2630069&resultType=core&format=json"
+        }
+      ],
+      "fixes": [
+        "Clarified that the developmental model uses feather growth to propose evolutionary steps, rather than simply describing different shapes growing on one individual; aligned the glossary and evidence summary.",
+        "Added the overview's approximately 10-15-centimeter broad-filament measurement and explained at Level 2 what comparing feather shapes establishes.",
+        "Replaced a vague evidence-summary sentence with the actual comparison of unbranched strips and finer feathers.",
+        "Improved reasoning-question distractors and distinguished evidence of coexistence from evidence of evolutionary order."
+      ],
+      "uncertain": [
+        "The abstract independently confirms single broad filaments in two specimens and their match to a predicted early feather form; their display function is inferred rather than observed.",
+        "The overview reports differing length estimates; about two meters remains a rounded description, while Level 3 explicitly identifies 2.2 meters as one published estimate.",
+        "The distribution of broad filaments through growth is unresolved; missing feather traces alone cannot establish that feathers were absent."
+      ],
+      "level1Differences": []
+    },
+    "erlikosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Erlikosaurus (Wikipedia, full article through MediaWiki API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Erlikosaurus&format=json"
+        },
+        {
+          "title": "Edentulism, beaks, and biomechanical innovations in the evolution of theropod dinosaurs (PNAS abstract via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMC3870693&resultType=core&format=json"
+        }
+      ],
+      "fixes": [
+        "Specified bony hand claws in the fossil-evidence question, avoiding an implication that bones would directly measure the missing outer claw covering.",
+        "Reworked quiz distractors around model assumptions, missing anatomy, and competing dietary evidence; clarified that actual gut contents would identify swallowed plants more directly than nearby leaves.",
+        "Retained the source-supported distinction between a modeled reduction in snout bending and an inferred leaf-stripping action."
+      ],
+      "uncertain": [
+        "Much of the skeleton is missing, so overall length and the size of unpreserved hand claws remain estimates or inferences from relatives.",
+        "The PNAS abstract supports reduced bending with a modeled keratinous covering; the original beak's exact shape, material properties, and usual foods are not directly preserved.",
+        "The approximately 96-89-million-year range describes the relevant rock succession broadly, not a precisely dated individual."
+      ],
+      "level1Differences": []
+    }
+  }
+}

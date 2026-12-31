@@ -1,0 +1,203 @@
+{
+  "digest": "ce1faae6696f8e96281ef37b1646595a81e07cc0f9153b0a616ca5c9a97ef8fe",
+  "entries": {
+    "leaf-insect": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia API: Phylliidae, full reference extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Phylliidae"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Phylliidae",
+          "url": "https://api.gbif.org/v1/species/match?name=Phylliidae"
+        },
+        {
+          "title": "Crossref: Abstract and publication date of the Cryptophyllium study",
+          "url": "https://api.crossref.org/works/10.3897/zookeys.1018.61033"
+        }
+      ],
+      "fixes": [
+        "Kept the whole family rather than choosing a species; GBIF confirms Phylliidae, Insecta, Phasmida, and Phylliidae.",
+        "Connected the 2021 discovery sentence to the four countries actually represented in the study abstract; verified 13 new species and three-gene comparisons.",
+        "Removed the unread publisher-page citation while retaining the independently read Crossref abstract.",
+        "Replaced several quiz distractors with relevant feeding, wing-function, and classification misconceptions; retained the verified answer positions."
+      ],
+      "uncertain": [
+        "The Phylliidae account explicitly leaves some food plants unknown; the lessons appropriately distinguish captive feeding from evidence of wild host plants.",
+        "The open question about poorly studied wild food plants is not presented as an established dependence on a particular plant."
+      ],
+      "level1Differences": [
+        "Qualify the life-section and quiz claim that a nymph turns green after starting to eat. The Phylliidae account describes increasing greenness after hatching but also color variation linked to several environmental conditions; it does not establish feeding as the sole cause or a universal green outcome."
+      ]
+    },
+    "field-cricket": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Orthoptera and Allied Insects: Gryllus campestris",
+          "url": "https://www.orthoptera.org.uk/species/gryllus-campestris"
+        },
+        {
+          "title": "Wikipedia API: Gryllus campestris",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Gryllus_campestris"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Gryllus campestris",
+          "url": "https://api.gbif.org/v1/species/match?name=Gryllus%20campestris"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible quiz alternatives with misconceptions about vegetation, shelter, flight, calling, survey timing, and growth; preserved the supported keys.",
+        "Confirmed the Level 1 species scope and GBIF classification: Gryllus campestris, Insecta, Orthoptera, Gryllidae.",
+        "Retained the 17 to 23 millimeter combined adult range and explicitly human-audible 100 meter call distance, both supported by the recording scheme."
+      ],
+      "uncertain": [
+        "The recording scheme verifies mainly herbivorous feeding on grasses, but the independently read sources do not verify Level 1's specific small-or-dead-insect feeding claim.",
+        "The recording scheme mentions overwintering adults as well as late instars, while Wikipedia describes the usual late-instar cycle; the levels avoid saying every individual overwinters as a juvenile.",
+        "The open question about wet summers is a population-specific research question, not a measured habitat requirement."
+      ],
+      "level1Differences": [
+        "Add species-specific evidence for the food-section claim about eating small or dead insects, or narrow it to the mainly grass-based diet documented by the Orthoptera recording scheme."
+      ]
+    },
+    "grasshopper": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia API: Grasshopper, anatomy and biology sections",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Grasshopper"
+        },
+        {
+          "title": "European Nucleotide Archive Taxonomy: Caelifera",
+          "url": "https://www.ebi.ac.uk/ena/taxonomy/rest/scientific-name/Caelifera"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Acrididae",
+          "url": "https://api.gbif.org/v1/species/match?name=Acrididae"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Tetrigidae",
+          "url": "https://api.gbif.org/v1/species/match?name=Tetrigidae"
+        }
+      ],
+      "fixes": [
+        "Made the broad use of grasshopper for Caelifera explicit rather than implying that common-name boundaries are uniform.",
+        "Retained Insecta, Orthoptera, and family multiple, independently supported by ENA's suborder lineage and the two GBIF family records.",
+        "Improved distractors about feeding, egg placement, and wings without changing supported answer keys.",
+        "Verified the approximately one meter locust jump as an example, not a distance achieved by every grasshopper; retained the desert-locust scope for crowding cues."
+      ],
+      "uncertain": [
+        "Common-name usage varies: the Grasshopper reference notes narrower modern usages, while ENA's Caelifera includes groundhoppers and pygmy mole crickets. The lesson now explicitly states its broad scope.",
+        "The rainfall question concerns differences among egg-overwintering species; the references do not establish a single rainfall response for the entire suborder."
+      ],
+      "level1Differences": [
+        "Qualify the body-section wing description and life-section statement that wings grow during molts with 'many species' or 'winged species'. The Grasshopper reference identifies naturally wingless groups, so these statements are not universal across the entry's broad Caelifera scope."
+      ]
+    },
+    "termite": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia API: Termite, classification, life cycle, feeding, and communication",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Termite"
+        },
+        {
+          "title": "Europe PMC: Death of an order, 2007 study abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMC2464702&resultType=core&format=json"
+        },
+        {
+          "title": "Europe PMC: Termite mounds harness diurnal temperature oscillations for ventilation",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.1423242112&resultType=core&format=json"
+        },
+        {
+          "title": "European Nucleotide Archive Taxonomy: Isoptera synonym and Termitoidae lineage",
+          "url": "https://www.ebi.ac.uk/ena/taxonomy/rest/any-name/Isoptera"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Termitidae",
+          "url": "https://api.gbif.org/v1/species/match?name=Termitidae"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Kalotermitidae",
+          "url": "https://api.gbif.org/v1/species/match?name=Kalotermitidae"
+        }
+      ],
+      "fixes": [
+        "Clarified symbionts as organisms associated with another species and separated that definition from their location in the gut.",
+        "Replaced the original PMC-page citations with the Europe PMC abstract actually read for the 2007 ancestry study.",
+        "Revised distractors to address digestion, food sharing, signaling, and worker loss rather than impossible body functions.",
+        "Confirmed Insecta, Blattodea, and multiple families; retained the widely used name Isoptera with the already explicit alternative Termitoidae.",
+        "Verified that the ventilation account and airflow-reversal reasoning refer specifically to the measured Odontotermes obesus mounds, not all termite nests."
+      ],
+      "uncertain": [
+        "ENA treats Isoptera as a synonym of unranked Termitoidae, whereas other classifications retain Isoptera as an infraorder; the group is not one species or one family.",
+        "The 2015 ventilation abstract establishes a mechanism for one studied species; responses of differently shaped mounds to changed heating remain an investigation question."
+      ],
+      "level1Differences": []
+    },
+    "water-strider": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia API: Gerridae, anatomy, life cycle, ecology, and feeding",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Gerridae"
+        },
+        {
+          "title": "Europe PMC: The hydrodynamics of water strider locomotion, 2003 study abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/nature01793&resultType=core&format=json"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Gerridae",
+          "url": "https://api.gbif.org/v1/species/match?name=Gerridae"
+        }
+      ],
+      "fixes": [
+        "Explained surface tension directly in the Level 2 section instead of leaving its meaning only in the glossary.",
+        "Replaced the imprecise 'backward push' description with momentum transfer, defined momentum, and explained the role of vortices.",
+        "Changed the Level 3 wave question from absence of visible waves to absence of generated surface waves; naked-eye visibility is not the study's test.",
+        "Improved distractors about leg wetting, prey detection, and egg placement while preserving answer positions.",
+        "Confirmed Gerridae, Insecta, Hemiptera, and Gerridae, retaining freshwater and marine members."
+      ],
+      "uncertain": [
+        "The Gerridae overview contains a wave-essential propulsion explanation that conflicts with the directly read 2003 experimental abstract; the lesson follows the high-speed-video and particle-tracking evidence.",
+        "The open-ocean rough-water question is explicitly a research question; the freshwater locomotion study does not demonstrate a response for every Halobates species."
+      ],
+      "level1Differences": [
+        "Qualify 'They take about two months to grow up' by species and water temperature. The Gerridae reference gives an approximate 60 to 70 days but explicitly reports temperature-dependent development.",
+        "Limit the egg-placement sentence to many freshwater species. The same Gerridae account describes Halobates eggs on floating ocean debris, which matters because Level 1 includes oceanic species."
+      ]
+    },
+    "garden-spider": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "University of Michigan Animal Diversity Web: Argiope aurantia",
+          "url": "https://animaldiversity.org/accounts/Argiope_aurantia/"
+        },
+        {
+          "title": "Wikipedia API: Argiope aurantia",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Argiope_aurantia"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Argiope aurantia",
+          "url": "https://api.gbif.org/v1/species/match?name=Argiope%20aurantia"
+        }
+      ],
+      "fixes": [
+        "Improved distractors about web supports, prey sensing, sac protection, sticky silk, and wind damage; preserved supported answer keys.",
+        "Confirmed the Level 1 species scope and Argiope aurantia, Arachnida, Araneae, Araneidae classification.",
+        "Verified the sex-specific 19 to 28 and 5 to 9 millimeter body ranges and the 300 to 1,400 eggs per sac against Animal Diversity Web.",
+        "Retained the distinction between autumn hatching and spring emergence; Level 1's 'come out in spring' is consistent with that distinction.",
+        "Retained uncertainty about the stabilimentum rather than choosing one function from conflicting study summaries."
+      ],
+      "uncertain": [
+        "Animal Diversity Web gives a southern range limit of Costa Rica, while the Wikipedia distribution section says Colombia. These independently read sources disagree; neither higher-level lesson asserts a southern endpoint.",
+        "Animal Diversity Web summarizes studies with differing stabilimentum findings; neither prey attraction nor bird avoidance should be presented as its settled sole function."
+      ],
+      "level1Differences": [
+        "Recheck the habitat claim 'Canada to Colombia' and the South America region tag before retaining them as settled facts. Wikipedia repeats Colombia, but the University of Michigan account instead gives Costa Rica; use a resolved taxonomic distribution source or a less specific range statement."
+      ]
+    }
+  }
+}

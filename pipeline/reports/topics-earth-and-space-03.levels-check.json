@@ -1,0 +1,240 @@
+{
+  "digest": "ef0e2716fc944ab887b3a176efcb80158eeed419ce66ebf47c6055bd9aa01aab",
+  "entries": {
+    "autumn": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Autumn leaf color",
+          "url": "https://en.wikipedia.org/wiki/Autumn_leaf_color"
+        },
+        {
+          "title": "Evergreen",
+          "url": "https://en.wikipedia.org/wiki/Evergreen"
+        },
+        {
+          "title": "The Seasons, the Equinox, and the Solstices (National Weather Service)",
+          "url": "https://www.weather.gov/cle/Seasons"
+        },
+        {
+          "title": "Meteorological Versus Astronomical Seasons (NOAA)",
+          "url": "https://www.ncei.noaa.gov/news/meteorological-versus-astronomical-seasons"
+        },
+        {
+          "title": "2026 Seasons Data (U.S. Naval Observatory)",
+          "url": "https://aa.usno.navy.mil/api/seasons?year=2026"
+        },
+        {
+          "title": "Duration of Daylight/Darkness Table for One Year (U.S. Naval Observatory)",
+          "url": "https://aa.usno.navy.mil/data/Dur_OneYear"
+        },
+        {
+          "title": "Equinox",
+          "url": "https://en.wikipedia.org/wiki/Equinox"
+        }
+      ],
+      "fixes": [
+        "Expanded Level 3 leaf senescence with nutrient recovery and sealing at the leaf base, supported by Autumn leaf color.",
+        "Restricted the faster daylight-loss comparison to middle latitudes, avoiding an unqualified extension into polar darkness.",
+        "Made Level 2 evidence refer explicitly to sunrise and sunset calculations; improved pigment and seasonal-calendar distractors without changing the correct answers.",
+        "Independently confirmed hidden carotenoids, newly produced autumn anthocyanins, evergreen leaf replacement, opposite hemispheric seasons and NOAA's fixed autumn months."
+      ],
+      "uncertain": [
+        "Autumn leaf color describes drought and other stresses affecting coloration; it does not establish one universal drought response for all tree species."
+      ],
+      "level1Differences": []
+    },
+    "winter": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Winter",
+          "url": "https://en.wikipedia.org/wiki/Winter"
+        },
+        {
+          "title": "Winter Precipitation (National Weather Service)",
+          "url": "https://www.weather.gov/lmk/winter-precip"
+        },
+        {
+          "title": "The Seasons, the Equinox, and the Solstices (National Weather Service)",
+          "url": "https://www.weather.gov/cle/Seasons"
+        },
+        {
+          "title": "Meteorological Versus Astronomical Seasons (NOAA)",
+          "url": "https://www.ncei.noaa.gov/news/meteorological-versus-astronomical-seasons"
+        },
+        {
+          "title": "Rise, Set, and Twilight Definitions (U.S. Naval Observatory)",
+          "url": "https://aa.usno.navy.mil/faq/RST_defs"
+        },
+        {
+          "title": "Polar night",
+          "url": "https://en.wikipedia.org/wiki/Polar_night"
+        },
+        {
+          "title": "What Causes the Seasons? (NASA Space Place)",
+          "url": "https://spaceplace.nasa.gov/seasons/en/"
+        }
+      ],
+      "fixes": [
+        "Explained that cooling can continue after the shortest day while energy losses exceed gains, rather than describing the lag only as delayed warming.",
+        "Simplified the first explanation of axial tilt and made the Level 2 evidence statement identify seasonal diagrams.",
+        "Replaced implausible snow and seasonal-lag distractors and distinguished polar-night twilight from a hidden sunrise.",
+        "Confirmed warm-layer melting against NWS precipitation guidance, northern meteorological winter against NOAA, and the 6-degree civil-twilight limit against USNO."
+      ],
+      "uncertain": [
+        "USNO cautions that actual twilight brightness depends on clouds and atmospheric conditions; a calculated twilight angle does not guarantee a particular brightness."
+      ],
+      "level1Differences": []
+    },
+    "longest-and-shortest-days": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Solstice",
+          "url": "https://en.wikipedia.org/wiki/Solstice"
+        },
+        {
+          "title": "The Seasons, the Equinox, and the Solstices (National Weather Service)",
+          "url": "https://www.weather.gov/cle/Seasons"
+        },
+        {
+          "title": "Duration of Daylight/Darkness Table for One Year (U.S. Naval Observatory)",
+          "url": "https://aa.usno.navy.mil/data/Dur_OneYear"
+        },
+        {
+          "title": "Sunrise and Sunset Times Near the Solstices (U.S. Naval Observatory)",
+          "url": "https://aa.usno.navy.mil/faq/rs_solstices"
+        },
+        {
+          "title": "Midnight sun",
+          "url": "https://en.wikipedia.org/wiki/Midnight_sun"
+        }
+      ],
+      "fixes": [
+        "Aligned the section definition of solar noon with the meridian-crossing definition in the glossary and USNO, instead of using an unqualified daily-height maximum.",
+        "Replaced the nonexistent spring-solstice option with a real astronomical event and made the repeated 24-hour-daylight question explicitly polar.",
+        "Specified middle-latitude cities in the opposite-hemisphere reasoning question and replaced rotation-stopping distractors with timing misconceptions.",
+        "Verified the approximately December 8 earliest sunset, December 21 shortest daylight and January 5 latest sunrise specifically at 40 degrees north against USNO."
+      ],
+      "uncertain": [
+        "USNO presents the sunrise and sunset dates as approximate and latitude-dependent; the entry does not apply the 40-degree-north dates worldwide."
+      ],
+      "level1Differences": []
+    },
+    "nearly-equal-day-and-night": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Equinox",
+          "url": "https://en.wikipedia.org/wiki/Equinox"
+        },
+        {
+          "title": "Length of Day and Night at the Equinoxes (U.S. Naval Observatory)",
+          "url": "https://aa.usno.navy.mil/faq/equinoxes"
+        },
+        {
+          "title": "Rise, Set, and Twilight Definitions (U.S. Naval Observatory)",
+          "url": "https://aa.usno.navy.mil/faq/RST_defs"
+        },
+        {
+          "title": "2026 Seasons Data (U.S. Naval Observatory)",
+          "url": "https://aa.usno.navy.mil/api/seasons?year=2026"
+        },
+        {
+          "title": "Duration of Daylight/Darkness Table for One Year (U.S. Naval Observatory)",
+          "url": "https://aa.usno.navy.mil/data/Dur_OneYear"
+        }
+      ],
+      "fixes": [
+        "Replaced unrelated or implausible quiz distractors with misconceptions about the solar edge, refraction, time zones and the global equinox instant.",
+        "Confirmed March 20, 2026 at 14:46 UTC directly from the USNO seasons API.",
+        "Confirmed approximately March 17 and September 26 for twelve-hour daylight at 40 degrees north, and slightly longer daylight throughout the year near the equator, against USNO.",
+        "Verified the 34-arcminute standard refraction value and the distinct contributions of refraction and the Sun's visible width; retained all correct answer positions."
+      ],
+      "uncertain": [
+        "USNO notes that atmospheric conditions can shift actual sunrise or sunset by a minute or more, with larger effects at high latitudes; terrain and observer height also matter."
+      ],
+      "level1Differences": []
+    },
+    "sun-at-midnight": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Midnight sun",
+          "url": "https://en.wikipedia.org/wiki/Midnight_sun"
+        },
+        {
+          "title": "What Causes the Seasons? (NASA Space Place)",
+          "url": "https://spaceplace.nasa.gov/seasons/en/"
+        },
+        {
+          "title": "Rise, Set, and Twilight Definitions (U.S. Naval Observatory)",
+          "url": "https://aa.usno.navy.mil/faq/RST_defs"
+        },
+        {
+          "title": "Sunrise and Sunset Times Near the Solstices (U.S. Naval Observatory)",
+          "url": "https://aa.usno.navy.mil/faq/rs_solstices"
+        },
+        {
+          "title": "Polar night",
+          "url": "https://en.wikipedia.org/wiki/Polar_night"
+        }
+      ],
+      "fixes": [
+        "Added the Sun's visible width as a separate explanation for visibility beyond the geometric polar-circle limit, complementing refraction.",
+        "Located the Level 2 polar-night example closer to the pole instead of implying that the midnight-sun and polar-night boundaries coincide.",
+        "Improved distractors about rotation, distance, daylight saving time and clock midnight while preserving reasoning questions and correct keys.",
+        "Confirmed approximately 23.5-degree tilt, approximately 66.5-degree polar circles, longer polar-day seasons toward the poles, and roughly six months of polar daylight."
+      ],
+      "uncertain": [
+        "Midnight sun and USNO explain that atmospheric refraction, the Sun's apparent width and local horizons affect visibility; a printed polar circle is not an exact observed-visibility boundary."
+      ],
+      "level1Differences": []
+    },
+    "rocks": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "What Is the Difference Between a Rock and a Mineral? (U.S. Geological Survey)",
+          "url": "https://www.usgs.gov/faqs/what-difference-between-a-rock-and-a-mineral"
+        },
+        {
+          "title": "Igneous Rocks (National Park Service)",
+          "url": "https://www.nps.gov/subjects/geology/igneous.htm"
+        },
+        {
+          "title": "Sedimentary Rocks (National Park Service)",
+          "url": "https://www.nps.gov/subjects/geology/sedimentary.htm"
+        },
+        {
+          "title": "Frost weathering",
+          "url": "https://en.wikipedia.org/wiki/Frost_weathering"
+        },
+        {
+          "title": "Halite",
+          "url": "https://en.wikipedia.org/wiki/Halite"
+        },
+        {
+          "title": "Grand Canyon Geology (National Park Service)",
+          "url": "https://www.nps.gov/grca/learn/nature/grca-geology.htm"
+        },
+        {
+          "title": "Geologic Formations (Grand Canyon National Park)",
+          "url": "https://www.nps.gov/grca/learn/nature/geologicformations.htm"
+        }
+      ],
+      "fixes": [
+        "Replaced the oldest-exposed-rock superlative with NPS's directly supported event: heat and pressure changed some canyon rocks about 1.75 billion years ago.",
+        "Removed the unverified claim about lava dates bracketing sediment in nearby basins; explained instead that dated lava on canyon walls postdates those walls.",
+        "Replaced the broad geology-hub citation in Level 3 with the independently read NPS formation page supporting the numerical age and lava evidence.",
+        "Made the unresolved question address the Colorado River's route, which NPS explicitly identifies as incompletely explained.",
+        "Improved grain-comparison and outcrop distractors; independently confirmed mineral structure, underground granite formation, quartz and feldspar, cementation, evaporated halite and ice-growth stresses."
+      ],
+      "uncertain": [
+        "NPS describes unresolved aspects of how the Colorado River acquired its route and began carving the canyon; the text does not assign one exact age to the entire landscape."
+      ],
+      "level1Differences": []
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "centrosaurus": {
+    "checked": true,
+    "fixes": [
+      "Fossil location listed only Alberta -> included Saskatchewan as well; the freshly fetched article records Centrosaurus apertus material from Saskatchewan. Source: https://en.wikipedia.org/wiki/Centrosaurus"
+    ],
+    "unsure": [
+      "Herd travel and flood burial remain interpretations, not directly observed behavior. Retained 'may' and the statement that time spent together is unknown. The API article supports the age, length, anatomy, plant diet, mixed-age bonebeds, and all three quiz answers. Sources: https://en.wikipedia.org/wiki/Centrosaurus ; https://www.tyrrellmuseum.com/research/scientists/dave_eberth"
+    ]
+  },
+  "chasmosaurus": {
+    "checked": true,
+    "fixes": [
+      "About 76 to 75 million years ago -> about 76 to 74 million years ago, following the fetched museum's approximate range. Source: https://www.nhm.ac.uk/discover/dino-directory/chasmosaurus.html",
+      "About 4.3 to 4.8 meters -> about 4.8 meters; the API article specifically assigns the 4.8-meter estimate to Chasmosaurus belli and describes recent reassignment of material formerly called Chasmosaurus russelli. Source: https://en.wikipedia.org/wiki/Chasmosaurus",
+      "Skin probably stretched across the frill openings -> the frill may have helped attract attention; replaced an unsupported-in-the-fetched-sources soft-tissue detail with an explicitly tentative display explanation. Source: https://en.wikipedia.org/wiki/Chasmosaurus",
+      "Juvenile frill narrowed toward the back and adult frill was wider and squarer -> independently worded comparison of a narrowing young frill with a more widely spreading adult frill. Preserved the supported juvenile quiz answer. Source: https://www.sciencedaily.com/releases/2016/01/160114113643.htm",
+      "Wikipedia and juvenile-discovery references only -> added the museum source used for the date range. Source: https://www.nhm.ac.uk/discover/dino-directory/chasmosaurus.html"
+    ],
+    "unsure": [
+      "Published age summaries differ: the Wikipedia API infobox gives about 77 to 74 million years, while the London museum gives about 76 to 74 million years. The displayed range is approximate, not an exact lifespan for the genus. Sources: https://en.wikipedia.org/wiki/Chasmosaurus ; https://www.nhm.ac.uk/discover/dino-directory/chasmosaurus.html",
+      "Parental care and the purpose of the frill are uncertain. Retained explicit uncertainty rather than treating a young skeleton as proof of care. The fetched sources support Alberta, plant eating, four-legged movement, frill openings, size, glossary meanings, and quiz answers. Sources: https://en.wikipedia.org/wiki/Chasmosaurus ; https://www.sciencedaily.com/releases/2016/01/160114113643.htm"
+    ]
+  },
+  "diabloceratops": {
+    "checked": true,
+    "fixes": [
+      "A fossil skull -> a partial fossil skull; stated more clearly that the body-length figure is a careful estimate rather than a measurement of a complete skeleton. Sources: https://en.wikipedia.org/wiki/Diabloceratops ; https://nhmu.utah.edu/diabloceratops-eatoni",
+      "Revised ages for Wahweap fossils (Cretaceous Research) -> identified Beveridge and colleagues' 2022 paper in Palaeogeography, Palaeoclimatology, Palaeoecology. Read the PDF and confirmed table 3 on page 16 gives the holotype locality a modeled age of 81.27 million years, with +0.15/-0.26 uncertainty; retained the rounded 81.3-million-year age. Source: https://par.nsf.gov/servlets/purl/10395959"
+    ],
+    "unsure": [
+      "The 4.5-meter body length is reconstructed from incomplete remains, and the particular plants eaten are unknown. The fetched API article and museum description support the horns, frill spikes, plant-feeding beak, Utah locality, glossary meanings, and quiz answers. Sources: https://en.wikipedia.org/wiki/Diabloceratops ; https://nhmu.utah.edu/diabloceratops-eatoni",
+      "The older museum profile still gives about 79.5 million years. The newer primary dating study supports about 81.3 million years instead; its uncertainty limits do not establish how long the genus existed. Sources: https://nhmu.utah.edu/diabloceratops-eatoni ; https://par.nsf.gov/servlets/purl/10395959"
+    ]
+  },
+  "einiosaurus": {
+    "checked": true,
+    "fixes": [
+      "A grown Einiosaurus had a downward-curving nose horn -> some grown Einiosaurus had downward-curving nose horns; the skull description distinguishes small upright adult horn cores from large forward-curving adult horn cores. Source: https://en.wikipedia.org/wiki/Einiosaurus",
+      "Its nose horn always curved like a hook -> some adults had a hook-shaped horn; qualified the anatomy sentence and first quiz question and explanation. Source: https://en.wikipedia.org/wiki/Einiosaurus",
+      "Young horns were less curved than adult horns generally -> young horns were smaller and straighter than some adult horns, and adult horns also varied. Replaced the overgeneralized third quiz with a question about young horns. Source: https://en.wikipedia.org/wiki/Einiosaurus"
+    ],
+    "unsure": [
+      "Herd behavior and the reason animals gathered remain interpretations. The freshly fetched API text and infobox support Montana, about 74.5 to 74 million years, the 4.5-meter estimate, four-legged plant eating, two large frill spikes, two bonebed sites, glossary meanings, and revised quiz answers. Source: https://en.wikipedia.org/wiki/Einiosaurus"
+    ]
+  },
+  "kosmoceratops": {
+    "checked": true,
+    "fixes": [
+      "Eye horns pointed sideways -> eye horns spread outward and then curved downward, preserving a shape detail shown by the skull. Updated the eye-horn quiz to ask about their outward spread and explain the downward curve. Sources: https://en.wikipedia.org/wiki/Kosmoceratops ; https://nhmu.utah.edu/press/amazing-horned-dinosaurs-unearthed-lost-continent",
+      "Ten little hooks lined the back of the frill -> ten bony hooks edged the back of the frill; independently reworded the verified count without changing quiz answers. Sources: https://en.wikipedia.org/wiki/Kosmoceratops ; https://nhmu.utah.edu/press/amazing-horned-dinosaurs-unearthed-lost-continent"
+    ],
+    "unsure": [
+      "Horn functions remain hypotheses. Length estimates vary between about 4.5 meters in the API article and about 5 meters in the museum release, supporting the retained approximate range. Both sources support the 15 head ornaments, ten frill hooks, pointed beak, adult skull and other bones, wet habitat, plant diet, Utah locality, about 76-million-year age, glossary meanings, and quiz answers. Sources: https://en.wikipedia.org/wiki/Kosmoceratops ; https://nhmu.utah.edu/press/amazing-horned-dinosaurs-unearthed-lost-continent"
+    ]
+  },
+  "nasutoceratops": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "The purpose of the enlarged nose remains unknown, and horn display remains a hypothesis, as the text already states. Compared the fetched API article and museum release with every claim, age, size estimate, number, glossary meaning, and quiz answer. The API article documents the 4.5-meter estimate, forward-curving eye horns, rounded frill, three patches of skin impressions, Utah locality, and approximately 76 to 75.5-million-year age; the museum independently supports the diet, habitat, anatomy, and uncertain nose function. Sources: https://en.wikipedia.org/wiki/Nasutoceratops ; https://nhmu.utah.edu/press/big-nosed-long-horned-dinosaur-discovered-utah"
+    ]
+  },
+  "pachyrhinosaurus": {
+    "checked": true,
+    "fixes": [
+      "A large Pachyrhinosaurus was about one van long -> the largest kinds were longer than most vans; corrected the familiar comparison to fit the retained 5-to-8-meter, species-dependent estimates. Source: https://en.wikipedia.org/wiki/Pachyrhinosaurus",
+      "Unqualified statements about the nose pad and missing nose spike -> explicitly described grown animals in the summary, introduction, and nose-boss quiz question; skull ornamentation changed during growth. Sources: https://en.wikipedia.org/wiki/Pachyrhinosaurus ; https://www.app.pan.pl/article/item/app20110033.html",
+      "Its frill still had spikes -> spikes also stuck out from its bony frill; removed wording that suggested an evolutionary sequence not established by the paragraph. Source: https://en.wikipedia.org/wiki/Pachyrhinosaurus",
+      "Wordy Alberta-find date label -> shorter Alberta-fossil date label, keeping the date range explicitly regional rather than implying it covers every Alaskan specimen. Source: https://en.wikipedia.org/wiki/Pachyrhinosaurus"
+    ],
+    "unsure": [
+      "Age summaries conflict for the Alaskan species: the 2012 description says 70 to 69 million years, whereas the freshly fetched Wikipedia article says 73 million years. Did not invent a resolution or extend the displayed Alberta-only 73.5-to-71-million-year range to Alaska. Sources: https://www.app.pan.pl/article/item/app20110033.html ; https://en.wikipedia.org/wiki/Pachyrhinosaurus",
+      "Group travel and boss function remain uncertain. The fetched sources support adult bosses, frill horns, plant-cutting teeth, Alberta and Alaska finds, species-dependent lengths, mixed-age Pipestone Creek remains, glossary meanings, and quiz answers. Sources: https://en.wikipedia.org/wiki/Pachyrhinosaurus ; https://www.app.pan.pl/article/item/app20110033.html"
+    ]
+  },
+  "styracosaurus": {
+    "checked": true,
+    "fixes": [
+      "About 75 million years ago in the fact box -> about 75.5 to 74.5 million years ago; replaced a rounded midpoint with the approximate range in the freshly fetched API infobox, while keeping the simple rounded age in the prose. Source: https://en.wikipedia.org/wiki/Styracosaurus"
+    ],
+    "unsure": [
+      "Specific horn and frill functions remain debated, and low browsing is an inference. The fetched API article supports anatomy, relationship to Centrosaurus, 5-to-5.5-meter length, diet, Alberta locality, glossary meanings, and quiz answers. The juvenile-study page and PDF returned HTTP 403, but independently fetched search-indexed abstract and full-text excerpts confirm the subadult skull's short parietal processes; the API article also identifies this smaller, younger skull. Sources: https://en.wikipedia.org/wiki/Styracosaurus ; https://journals.library.ualberta.ca/vamp/index.php/VAMP/article/view/29361"
+    ]
+  }
+}

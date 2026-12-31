@@ -1,0 +1,93 @@
+{
+  "digest": "ad977f61dcb78888ed901a758090f14a7dbe143b884e1bb0a1121e3dcec15924",
+  "entries": {
+    "astrophocaudia": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Astrophocaudia (Wikipedia; read through MediaWiki extracts API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Astrophocaudia&format=json"
+        },
+        {
+          "title": "D'Emic (2012), Revision of the sauropod dinosaurs of the Lower Cretaceous Trinity Group, southern USA (abstract via OpenAlex)",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1080/14772019.2012.667446"
+        }
+      ],
+      "fixes": [
+        "Revised quiz distractors to address fossil interpretation and competing predictions about joint function rather than unrelated body parts or tail length. D'Emic's abstract identifies the added tail articulations as diagnostic.",
+        "Cross-checked the 24 tail bones, two neck bones, tooth, Albian Paluxy Formation provenance, 2012 naming, and previous Pleurocoelus assignment against the independently read references; no factual changes were needed."
+      ],
+      "uncertain": [
+        "The sources describe distinctive tail articulations, not a measured living range of motion. Reduced twisting remains a stated hypothesis, not a demonstrated result.",
+        "Compatible bone sizes and absence of duplicate elements support one individual without proving association. The incomplete skeleton does not directly establish total length or particular food plants."
+      ],
+      "level1Differences": []
+    },
+    "atacamatitan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Kellner and colleagues (2011), A new titanosaur sauropod from the Atacama Desert, Chile",
+          "url": "https://www.scielo.br/j/aabc/a/7ytHwwmmCzWgf6dwfGGm6MC/?lang=en"
+        }
+      ],
+      "fixes": [
+        "Clarified the definition of hollows and explained sauropods in the first Level 3 classification sentence.",
+        "Improved quiz distractors about preservation, association, and minimum bone length. The original description records a femur lacking its head, 1.10 meters of preserved length, and collection within two square meters.",
+        "Retained the independently read original description as the sole source at both levels. It supports the rounded dorsal pleurocoels, limb features, locality, and 2011 description."
+      ],
+      "uncertain": [
+        "The original description uses the titanosaur to support a Late Cretaceous age for the local fossil-bearing outcrops; it does not establish a precise date or one age for every Tolar Formation exposure.",
+        "The partial skeleton lacks jaws, teeth, and neck bones. Specific foods and feeding height remain unestablished, and proximity of the bones alone does not prove one individual."
+      ],
+      "level1Differences": []
+    },
+    "athenar": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Whitlock and colleagues (2025), Athenar bermani, a new species of dicraeosaurid sauropod from Dinosaur National Monument, Utah, U.S.A.",
+          "url": "https://palaeo-electronica.org/content/pdfs/1550.pdf"
+        },
+        {
+          "title": "Athenar (Wikipedia; read through MediaWiki extracts API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Athenar&format=json"
+        }
+      ],
+      "fixes": [
+        "Explained dicraeosaurid in plainer words at first use and replaced the irrelevant comparison with food entry by an explanation of preserved nerve pathways.",
+        "Added the primary description's distinguishing toothlike projection at a skull seam; this is a bone feature, not a feeding tooth.",
+        "Deepened the ancestry-versus-growth discussion using the paper's comparison of very small diplodocids lacking the roof openings with reproductively mature dicraeosaurids retaining them.",
+        "Revised weak quiz distractors while retaining the source-supported answer keys. Independently confirmed CM 26552, the braincase and partial roof, Carnegie Quarry provenance, approximately 150-151-million-year age, and 2025 naming."
+      ],
+      "uncertain": [
+        "Open braincase sutures suggest a subadult individual; they do not prove an exact age. Whether Athenar's roof openings changed during growth remains unresolved without a growth series.",
+        "The naming paper supports dicraeosaurid placement through anatomical comparison and reserves a full phylogenetic analysis for separate work. Preserved skull fragments cannot establish body length, neck reach, or particular food plants."
+      ],
+      "level1Differences": []
+    },
+    "atlasaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Atlasaurus (Wikipedia; read through MediaWiki extracts API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Atlasaurus&format=json"
+        },
+        {
+          "title": "Xing and colleagues (2015), A new basal eusauropod from the Middle Jurassic of Yunnan, China, and faunal compositions and transitions of Asian sauropodomorph dinosaurs",
+          "url": "https://www.app.pan.pl/archive/published/app60/app20120151.pdf"
+        }
+      ],
+      "fixes": [
+        "Replaced irrelevant Level 3 feeding-model distractors with anatomical and biological alternatives, preserving the neck-mobility answer.",
+        "Independently checked the 1.95-meter humerus, approximately two-meter femur, estimated 15-meter body length, broad denticulate teeth, Guettioua Formation provenance, 1981 discovery, and 1999 naming against the read reference.",
+        "Checked the relationship discussion against Xing and colleagues, who explicitly describe Atlasaurus's phylogenetic position as unstable; retained the cautious wording rather than assigning a definite family."
+      ],
+      "uncertain": [
+        "Atlasaurus's exact position among sauropods remains sensitive to anatomical sampling and analysis, as illustrated by the independently read relationship study.",
+        "Body length is an estimate. Long limbs and tooth shape do not establish usual feeding height or particular food plants."
+      ],
+      "level1Differences": []
+    }
+  }
+}

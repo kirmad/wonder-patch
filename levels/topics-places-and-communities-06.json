@@ -1,0 +1,730 @@
+{
+  "buses": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A city bus can take many people along the same streets.",
+          "Its route is the path it follows from stop to stop.",
+          "A shop and a school might be on the same route.",
+          "A stop near both places can serve riders with different plans."
+        ],
+        "s2": [
+          "Buses that go to different places can pull up at the same pole.",
+          "The number on the bus helps you match it to your route.",
+          "The destination is the place the bus is headed.",
+          "Reading the destination helps when buses with the same number travel in opposite directions."
+        ],
+        "s3": [
+          "A schedule tells you when buses are planned to come.",
+          "Some routes have buses close together in time, so missing one means a shorter wait.",
+          "On many buses, you can press a button or pull a cord before your stop.",
+          "That request tells the driver someone wants to get off."
+        ],
+        "s4": [
+          "The driver can help check that you are on the right bus.",
+          "Some drivers can lower the front of the bus closer to the curb.",
+          "A ramp makes a sloping path into the bus for someone using a wheelchair.",
+          "Leaving that entrance clear gives people room to get on."
+        ],
+        "s5": [
+          "Imagine your stop serves buses to the library and to the pool.",
+          "The first bus might not be the one you need.",
+          "Read its sign while you wait back from the road with your adult.",
+          "Inside, listen for stop names so you can get ready before yours."
+        ]
+      },
+      "words": {
+        "route": "the path a bus takes past its stops",
+        "destination": "the place a bus is headed",
+        "schedule": "a list of planned times",
+        "ramp": "a sloping surface connecting two heights"
+      },
+      "quiz": [
+        {"q":"Two buses with your route number head opposite ways. What helps you choose?","choices":["The sign showing where each is headed","The shape of each bus","The number of doors"],"answer":0,"why":"The destination tells you which direction each bus is going."},
+        {"q":"Why pull the stop cord before your stop?","choices":["To ask which route the bus follows","To tell the driver you want to get off","To ask for the next stop's name"],"answer":1,"why":"The driver gets a request to stop."},
+        {"q":"What makes it easier to roll a wheelchair into a bus?","choices":["A wider aisle farther inside","A shelter beside the stop","A ramp at the entrance"],"answer":2,"why":"A slope connects the ground and bus floor without a step."},
+        {"q":"Which route would usually make a missed bus less of a problem?","choices":["One with short gaps between buses","One with more seats on each bus","One with bigger signs"],"answer":0,"why":"A short gap means the next bus is due sooner."}
+      ],
+      "howWeKnow": [
+        "TriMet's rider guide explains how passengers check signs, request stops, and board using ramps.",
+        "Its service page shows that some routes are planned to run more often."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"TriMet: Riding the Bus","url":"https://trimet.org/howtoride/bus.htm"},
+        {"title":"TriMet: Frequent Service","url":"https://trimet.org/schedules/frequentservice.htm"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A transit network is a set of routes that together link places people need to reach.",
+          "A route groups trips that share part of the same path.",
+          "A transfer means switching from one vehicle to another during a trip.",
+          "A stop served by several routes can become a useful place to transfer.",
+          "A route map helps riders see connections that a single bus sign cannot show."
+        ],
+        "s2": [
+          "A bus's front sign can show its route number and destination.",
+          "A route number alone may not distinguish the two directions of a line.",
+          "An articulated bus has sections connected by a joint that lets them turn relative to each other.",
+          "The joint bends as the two sections follow a turn.",
+          "The extra section makes room for more riders than a shorter bus typically holds."
+        ],
+        "s3": [
+          "Headway is the gap in time between buses going the same way on a route.",
+          "TriMet schedules its Frequent Service bus lines with headways of 15 minutes or less most of the day.",
+          "Shorter headways usually reduce the wait for someone who arrives without checking the schedule.",
+          "A schedule describes the plan rather than promising the exact time a bus will arrive.",
+          "A delayed bus can leave a longer gap in front of it."
+        ],
+        "s4": [
+          "Kneeling is when a bus lowers part of its body to bring the doorway nearer the curb.",
+          "A lower doorway makes the step smaller.",
+          "A boarding ramp provides a sloped path for someone who needs to roll aboard.",
+          "On TriMet buses, the driver can set out the ramp when needed.",
+          "Keeping the boarding area open gives riders room to move away from the door."
+        ],
+        "s5": [
+          "Suppose a route crosses town without going near your school.",
+          "A transfer can make the trip possible even without a direct bus.",
+          "A late first bus can make a normally quick connection take much longer.",
+          "A map shows where the routes meet but cannot show whether today's buses arrive together.",
+          "Comparing planned and actual arrival times can reveal which connections are hard to make."
+        ]
+      },
+      "words": {
+        "transit network":"the routes that work together to serve an area",
+        "transfer":"a change from one vehicle to another during a trip",
+        "articulated bus":"a bus with sections joined so they can bend around turns",
+        "headway":"the time between consecutive vehicles traveling in the same direction on a route",
+        "kneeling":"lowering part of a bus to make the doorway easier to reach"
+      },
+      "quiz":[
+        {"q":"A new line crosses two existing routes. What could improve even if it does not run downtown?","choices":["The number of seats on the existing buses","The number of trips possible by changing buses","The travel speed of every bus downtown"],"answer":1,"why":"The new line can connect places on routes that previously did not meet."},
+        {"q":"A bus arrives late and the next bus stays on time. What happens to the gap behind the late bus?","choices":["It grows","It stays the same","It shrinks"],"answer":2,"why":"The following bus arrives closer to the delayed bus than planned."},
+        {"q":"Two routes have equal travel times, but one runs twice as often. Which detail favors that route for an unscheduled trip?","choices":["There is usually less waiting before boarding","The bus must travel faster","The bus must have more seats"],"answer":0,"why":"More trips in the same period generally mean shorter waits."},
+        {"q":"Why might a low doorway still need a ramp?","choices":["Lowering the bus removes all height differences automatically","A remaining gap can still be hard to roll across","A low floor makes ramps useful only for unloading"],"answer":1,"why":"Lowering reduces the height difference, but the ramp can bridge what remains."},
+        {"q":"What evidence best tests whether a transfer works reliably after school?","choices":["Counts of seats on both buses","A map showing that the lines meet","Actual arrival and departure times at the shared stop over several school days"],"answer":2,"why":"Repeated observations show whether the second bus usually leaves enough time for a rider to switch."}
+      ],
+      "howWeKnow":[
+        "TriMet's service listing gives a published example of how closely departures are scheduled.",
+        "Its rider guide documents boarding features, while the articulated bus reference explains how the joint allows a longer vehicle to turn."
+      ],
+      "openQuestion":"Which change would make after-school trips more reliable on a particular network: more frequent buses or timetables that give riders longer to transfer?",
+      "sources":[
+        {"title":"Wikipedia: Articulated bus","url":"https://en.wikipedia.org/wiki/Articulated_bus"},
+        {"title":"TriMet: Riding the Bus","url":"https://trimet.org/howtoride/bus.htm"},
+        {"title":"TriMet: Frequent Service","url":"https://trimet.org/schedules/frequentservice.htm"}
+      ]
+    }
+  },
+  "trains": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A train follows tracks that can link neighborhoods or carry people between towns.",
+          "Riders get on and off at a station.",
+          "A platform is the waiting area next to the track.",
+          "Signs help people find the right platform when several trains stop at one station."
+        ],
+        "s2": [
+          "Passenger cars have doors and space for riders.",
+          "Freight is goods being moved, such as grain or lumber.",
+          "A freight train can use different kinds of cars for different loads.",
+          "Joining cars lets one train carry many loads on the same trip."
+        ],
+        "s3": [
+          "Rails are the metal bars that guide train wheels.",
+          "When the rails curve, the wheels follow the curve.",
+          "A locomotive is a vehicle that supplies power to move a train.",
+          "Some trains use motors in their cars instead of a separate locomotive."
+        ],
+        "s4": [
+          "On a train with a driver, the driver controls when it moves and stops.",
+          "Announcements and signs help riders know when their stop is coming.",
+          "People waiting to get on can let riders come out first.",
+          "That leaves more room at a doorway shared by both groups."
+        ],
+        "s5": [
+          "From a public waiting area, look for the line or raised tiles near the edge.",
+          "Stay behind the safety markings with your adult while the train comes in.",
+          "Look at the destination sign before getting on.",
+          "Two trains can look alike while taking riders to different places."
+        ]
+      },
+      "words": {
+        "platform":"the area beside the track where passengers wait and board",
+        "freight":"goods carried from place to place",
+        "rails":"metal bars that guide the wheels",
+        "locomotive":"a rail vehicle that powers a train"
+      },
+      "quiz":[
+        {"q":"What tells you which of two similar trains is going your way?","choices":["How many doors it has","The destination on its sign","The shape of the windows"],"answer":1,"why":"The destination shows where the train is headed."},
+        {"q":"Why let riders get off before boarding?","choices":["To make everyone use a different door","To keep seats empty for the next station","To leave room at the doorway"],"answer":2,"why":"The same doorway may serve people going both ways."},
+        {"q":"Why can't a train simply steer around a curve of its own choosing?","choices":["Its wheels follow the rails","Its driver can steer only when the doors are closed","Its cars can turn only beside station platforms"],"answer":0,"why":"The rails set the path for the wheels."},
+        {"q":"A business wants to send many loads of lumber together. What feature helps?","choices":["A larger station sign","Several freight cars joined together","Seats for more riders"],"answer":1,"why":"Each freight car adds room for goods on the same trip."}
+      ],
+      "howWeKnow":[
+        "The train reference describes two ways of putting power into a train.",
+        "TriMet's guide shows how signs, announcements, and platform markings help riders on its trains."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"Wikipedia: Train","url":"https://en.wikipedia.org/wiki/Train"},
+        {"title":"TriMet: Riding MAX Light Rail","url":"https://trimet.org/howtoride/max.htm"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A railway connects places along tracks that remain in place from one trip to the next.",
+          "Track gauge is the distance between the inner sides of the two rails.",
+          "Standard gauge measures 1,435 millimeters.",
+          "Some railway systems use a different gauge.",
+          "An ordinary train built for one gauge cannot run directly onto tracks of another gauge."
+        ],
+        "s2": [
+          "Passenger cars are laid out for people to enter, ride, and leave.",
+          "Freight, meaning goods carried from place to place, travels in cars shaped for different loads.",
+          "A single train can include several cars even if only one provides power.",
+          "A locomotive is a vehicle built to pull or push other rail vehicles.",
+          "Some passenger trains instead have motors built into their cars."
+        ],
+        "s3": [
+          "Rolling resistance is the force that acts against a wheel as it rolls.",
+          "Steel wheels on steel rails generally have low rolling resistance.",
+          "Low rolling resistance means less energy is needed to keep the wheels rolling.",
+          "Moving extra mass still takes additional energy when the train speeds up.",
+          "The rails guide the wheels along curves without a driver steering the train like a car."
+        ],
+        "s4": [
+          "Light rail is a type of city rail service that uses trains developed from streetcars.",
+          "On TriMet's MAX light rail, route names and destination signs help riders distinguish trains.",
+          "MAX trains stop at every station on their route.",
+          "Riders therefore do not need to request a stop as they might on a bus.",
+          "MAX gives the next stop both on a display and through a spoken announcement."
+        ],
+        "s5": [
+          "Imagine two towns with railway stations but differently spaced tracks.",
+          "Connecting their tracks would not by itself make a direct trip possible for an ordinary train.",
+          "Passengers could switch trains at a station where the two lines meet.",
+          "Goods might have to be moved between cars there.",
+          "The time spent switching matters when comparing that route with another shipping option."
+        ]
+      },
+      "words":{
+        "track gauge":"the distance between the inside faces of a pair of rails",
+        "freight":"goods traveling from one place to another",
+        "locomotive":"a rail vehicle that supplies power to move other rail vehicles",
+        "rolling resistance":"force that opposes a wheel's rolling motion",
+        "light rail":"a type of city railway service with trains based on streetcars"
+      },
+      "quiz":[
+        {"q":"Two railways meet but use different track gauges. What can passengers do if an ordinary train cannot continue?","choices":["Stay aboard because connected tracks always fit the same wheels","Continue on the same train because matching rail height is enough","Change to a train built for the other track"],"answer":2,"why":"The second train has wheels suited to the spacing of the other railway."},
+        {"q":"What does low rolling resistance help explain?","choices":["Why it takes less energy to keep a train rolling than it would with greater resistance","Why a train needs no additional energy to speed up","Why adding freight never changes a train's energy needs"],"answer":0,"why":"A smaller force opposing motion means less work is needed to offset it."},
+        {"q":"What would be the best evidence that a passenger train does not need a separate locomotive?","choices":["It has doors in several cars","Its passenger cars have motors that turn their wheels","Its cars are linked together"],"answer":1,"why":"Motors in the cars can supply power for the train's movement."},
+        {"q":"Why does MAX provide both spoken and written stop announcements?","choices":["Written messages replace the need to identify the train's destination","Repeating the message makes the train reach the station sooner","Riders can use another form when one is hard to hear or see"],"answer":2,"why":"Presenting the same stop information in two forms helps riders who cannot use one of them."},
+        {"q":"One freight route is shorter but requires moving goods between trains. What should a shipper compare?","choices":["Total travel time including the transfer","Only each train's top speed","Only the length of the first route segment"],"answer":0,"why":"Moving the load can offset time saved by taking the shorter route."}
+      ],
+      "howWeKnow":[
+        "The train reference explains how steel wheels, rail spacing, and different power arrangements affect train operation.",
+        "The standard-gauge reference gives the nominal rail spacing as 1,435 millimeters.",
+        "TriMet documents the visual and spoken stop information provided on MAX."
+      ],
+      "openQuestion":"Where would a shared transfer station save riders more time than rebuilding track so trains from two networks could run through?",
+      "sources":[
+        {"title":"Wikipedia: Train","url":"https://en.wikipedia.org/wiki/Train"},
+        {"title":"Wikipedia: Standard-gauge railway","url":"https://en.wikipedia.org/wiki/Standard-gauge_railway"},
+        {"title":"Wikipedia: Light rail","url":"https://en.wikipedia.org/wiki/Light_rail"},
+        {"title":"TriMet: Riding MAX Light Rail","url":"https://trimet.org/howtoride/max.htm"}
+      ]
+    }
+  },
+  "bicycles": {
+    "2": {
+      "sections":{
+        "s1":[
+          "A bicycle can take someone to a shop without needing space for a car.",
+          "A bike lane sets aside part of a road for riders.",
+          "A path away from the road can keep riders apart from cars.",
+          "Some paths are shared with people on foot, so riders still watch for others."
+        ],
+        "s2":[
+          "The frame holds the parts of a bicycle together.",
+          "The two wheels are lined up, with one following the other.",
+          "The handlebars let you point the front wheel where you want to go.",
+          "Your feet press pedals to supply the push that drives many bikes."
+        ],
+        "s3":[
+          "On many bicycles, turning the pedals pulls a chain around toothed wheels.",
+          "The chain passes that turning motion to the back wheel.",
+          "A gear changes how much the back wheel turns for each pedal turn.",
+          "An easier gear helps on a hill, but each turn carries you a shorter distance."
+        ],
+        "s4":[
+          "A cyclist is someone riding a bicycle.",
+          "A cyclist on a shared path may slow down near people on foot.",
+          "Slowing gives the rider more time to notice someone stepping sideways.",
+          "Leaving extra space helps everyone move without brushing past each other."
+        ],
+        "s5":[
+          "A helmet that fits snugly helps protect your head.",
+          "A trusted adult can help you check the fit before riding.",
+          "On bikes with hand brakes, squeezing a lever makes the brakes slow a wheel.",
+          "Practice only with your adult in a place away from traffic."
+        ]
+      },
+      "words":{
+        "bike lane":"part of a road marked for bicycle travel",
+        "frame":"the main structure that holds the bicycle together",
+        "chain":"linked pieces that carry turning motion between toothed wheels",
+        "gear":"a setting that changes how much the wheel turns for each pedal turn",
+        "cyclist":"a person who rides a bicycle"
+      },
+      "quiz":[
+        {"q":"Which change can make pedaling up a hill easier?","choices":["Choosing a gear that moves the wheel farther per turn","Keeping the same gear and turning the pedals more slowly","Choosing an easier gear"],"answer":2,"why":"An easier gear trades distance per turn for an easier push."},
+        {"q":"On a typical chain-driven bicycle, what carries motion to the back wheel?","choices":["The chain","The brake lever","The handlebars"],"answer":0,"why":"The pedals pull the chain, which turns a toothed wheel at the back."},
+        {"q":"Why slow down near people walking on a shared path?","choices":["To make the bike narrower while passing","To have time to react if someone moves sideways","To make everyone on the path move at one speed"],"answer":1,"why":"People do not always keep moving in a straight line."},
+        {"q":"Where is the better place to practice with a trusted adult?","choices":["A busy bike lane during rush hour","A narrow shared path full of walkers","An open area away from traffic"],"answer":2,"why":"You can practice stopping and turning without mixing with traffic."}
+      ],
+      "howWeKnow":[
+        "The bicycle reference explains how the chain and toothed wheels move the back wheel.",
+        "The Highway Code describes different cycling spaces and explains why helmet fit matters."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"Wikipedia: Bicycle","url":"https://en.wikipedia.org/wiki/Bicycle"},
+        {"title":"The Highway Code: Rules for cyclists","url":"https://www.gov.uk/guidance/the-highway-code/rules-for-cyclists-59-to-82"}
+      ]
+    },
+    "3":{
+      "sections":{
+        "s1":[
+          "A bicycle moves a rider using a pair of wheels set one behind the other.",
+          "Cycle infrastructure means the paths, lanes, and other features built to support bicycle travel.",
+          "A painted lane marks space for cycling without physically separating it from motor traffic.",
+          "An off-road path can separate riders from motor traffic along part of a trip.",
+          "A shared path can still bring people traveling at different speeds into the same space."
+        ],
+        "s2":[
+          "The drivetrain is the set of parts that transfers turning motion from the rider to the driven wheel.",
+          "On many bikes, the pedals turn a toothed wheel that pulls a chain.",
+          "At the back, the chain goes around a sprocket, a toothed wheel that the links fit around.",
+          "The rear sprocket can drive the back wheel as the rider pedals.",
+          "By about 1885, chain-driven bicycles already had a layout resembling many upright bikes used today."
+        ],
+        "s3":[
+          "On a chain-driven bike without hub gears, gear ratio compares the front and rear tooth counts.",
+          "With 40 front teeth and 20 rear teeth, one pedal turn drives the rear wheel twice.",
+          "This assumes the chain is driving the wheel rather than the rider coasting.",
+          "Keeping the same front gear but using a larger rear sprocket reduces the number of wheel turns.",
+          "An easier gear lets the rider push less forcefully to produce the same turning effect at the wheel.",
+          "Cadence is the rate at which the rider turns the pedals."
+        ],
+        "s4":[
+          "Riders can change gears to keep a comfortable cadence as the slope changes.",
+          "A rider passing someone on foot has to account for the space that person may move into.",
+          "More space between the two gives each person room to adjust.",
+          "A properly fitted helmet helps protect the rider's head if a fall happens.",
+          "A helmet does not make a crowded path easier to share."
+        ],
+        "s5":[
+          "Friction is a force that resists surfaces sliding past each other.",
+          "A rim brake uses pads that press against the outer edge of a wheel.",
+          "Friction between the pads and rim slows the spinning wheel.",
+          "A disc brake instead squeezes pads against a disc attached near the wheel's center.",
+          "The two designs use the same basic force at different places."
+        ]
+      },
+      "words":{
+        "cycle infrastructure":"features built to make bicycle travel possible or easier",
+        "drivetrain":"parts that carry motion from the pedals to the driven wheel",
+        "sprocket":"a toothed wheel whose teeth fit a chain",
+        "gear ratio":"the comparison of front and rear tooth counts on a simple chain drive",
+        "cadence":"how quickly a rider turns the pedals",
+        "friction":"a force that opposes sliding between surfaces"
+      },
+      "quiz":[
+        {"q":"What changes if a rider keeps the same front gear but chooses a larger rear sprocket?","choices":["The back wheel turns more per pedal turn","The back wheel turns less per pedal turn","The back wheel turns the same amount because the front gear is unchanged"],"answer":1,"why":"The same length of moving chain covers a smaller fraction of a larger rear sprocket."},
+        {"q":"A rider has trouble keeping the pedals moving on a hill. Which change would help most directly?","choices":["Use a gear that turns the wheel farther per pedal turn","Keep the same gear but turn the pedals more slowly","Use a gear that turns the wheel less per pedal turn"],"answer":2,"why":"A lower ratio requires less force at the pedals for the same turning effect at the wheel."},
+        {"q":"Two brakes both use pads, but one squeezes the rim and one squeezes a disc. What do they share?","choices":["They use friction on a part that turns with the wheel","They slow the wheel by changing the gear ratio","They slow the bike mainly by adding weight near the wheel"],"answer":0,"why":"Both resist the motion of a surface that spins with the wheel."},
+        {"q":"A town moves a bike route from a road to a shared path. Which remaining concern should planners investigate?","choices":["Motor traffic must increase on the shared path","Riders and walkers still need space to pass each other","All riders must travel at the same speed once cars are removed"],"answer":1,"why":"Separation from cars does not remove encounters between cyclists and people on foot."},
+        {"q":"On a bike without hub gears, which measurement tests the wheel-turn prediction for 40 front teeth and 20 rear teeth?","choices":["The wheel turns while the rider coasts for ten seconds","The pedal turns while the rider brakes to a stop","The rear-wheel turns during a known number of pedal turns while the chain drives it"],"answer":2,"why":"Comparing the two motions while pedaling tests the predicted two wheel turns per pedal turn."}
+      ],
+      "howWeKnow":[
+        "The bicycle reference describes chain drives, brake designs, and the familiar layout's development around 1885.",
+        "The tooth-count example applies the chain mechanism, while the Highway Code describes how riders share space."
+      ],
+      "openQuestion":"Which changes to a particular shared path would best reduce conflicts between faster riders and people walking?",
+      "sources":[
+        {"title":"Wikipedia: Bicycle","url":"https://en.wikipedia.org/wiki/Bicycle"},
+        {"title":"The Highway Code: Rules for cyclists","url":"https://www.gov.uk/guidance/the-highway-code/rules-for-cyclists-59-to-82"}
+      ]
+    }
+  },
+  "ferries": {
+    "2": {
+      "sections":{
+        "s1":[
+          "A ferry can make the trip between two shores again and again.",
+          "It gives people a way across water where a road does not reach.",
+          "Some places use ferries even when a bridge offers another way around.",
+          "The schedule shows when the next trip is planned to leave."
+        ],
+        "s2":[
+          "A dock is the place beside the water where a ferry stops.",
+          "People on foot and people bringing cars may wait in different areas.",
+          "Some ferries have space below for vehicles and seats elsewhere for people.",
+          "Other ferries carry people but do not have room for cars."
+        ],
+        "s3":[
+          "The ferry comes alongside the dock before people move between land and boat.",
+          "A ramp makes a path across the gap.",
+          "On some ferries a ramp is wide enough for cars to drive aboard.",
+          "When the boat reaches the other shore, riders get off where the workers direct them."
+        ],
+        "s4":[
+          "The crew is the group of people who work aboard the ferry.",
+          "Crew members tell riders when the way onto the boat is ready.",
+          "On a car ferry, staff may direct cars to particular places.",
+          "Following those directions keeps the loading area moving in order."
+        ],
+        "s5":[
+          "Imagine making the same crossing on foot and in a car.",
+          "Both trips might use the same boat but start in different waiting spots.",
+          "Check the instructions for your way of traveling with a trusted adult.",
+          "Stay with your adult and follow the crew's directions once aboard."
+        ]
+      },
+      "words":{
+        "schedule":"a list of planned times for trips",
+        "dock":"a place where a boat stops beside land",
+        "ramp":"a surface that connects two places so people or vehicles can cross",
+        "crew":"the people who work on a vessel"
+      },
+      "quiz":[
+        {"q":"Why might cars and people on foot wait in different places?","choices":["They must always cross to different shores","They may use different spaces to get aboard","They travel at different speeds after the ferry leaves"],"answer":1,"why":"Keeping boarding groups separate helps each reach the right entrance."},
+        {"q":"What lets a car roll from land onto a car ferry?","choices":["The seating area","The ticket window","The ramp"],"answer":2,"why":"The ramp provides a surface between the ferry and the dock."},
+        {"q":"Why check a schedule before leaving home?","choices":["To plan when to reach the dock","To find your assigned seat aboard","To learn which boarding entrance is open"],"answer":0,"why":"The schedule identifies planned departure times."},
+        {"q":"If a ferry carries only people, what should a family bringing a car look for?","choices":["An earlier trip on that same ferry","A ferry route that carries vehicles","A different waiting area at the same dock"],"answer":1,"why":"The car needs a ferry with room and loading arrangements for vehicles."}
+      ],
+      "howWeKnow":[
+        "Washington State Ferries explains how boarding differs for riders on foot and riders bringing vehicles.",
+        "The ferry reference describes boats that serve different kinds of crossings and carry different loads."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"Wikipedia: Ferry","url":"https://en.wikipedia.org/wiki/Ferry"},
+        {"title":"Washington State Ferries: First-time riders","url":"https://wsdot.wa.gov/travel/washington-state-ferries/rider-information/first-time-riders"}
+      ]
+    },
+    "3":{
+      "sections":{
+        "s1":[
+          "A ferry route links shores through repeated trips rather than through a fixed structure above the water.",
+          "A terminal is the shore facility where a ferry loads and unloads.",
+          "People can use a terminal to connect a ferry trip with a trip on land.",
+          "A sailing is one scheduled trip by a ferry.",
+          "A ferry with several stops can link communities that a straight crossing between two docks would skip."
+        ],
+        "s2":[
+          "A vehicle deck is a floor of the vessel set aside for vehicles.",
+          "A passenger-only ferry does not need to set aside that space.",
+          "On a car ferry, the space occupied by each vehicle affects how many can fit.",
+          "The space available for people can be different from the space available for their vehicles.",
+          "A full line of cars does not by itself tell you whether there is room for more people on foot."
+        ],
+        "s3":[
+          "A loading ramp provides a continuous surface between the terminal and the vessel.",
+          "A ferry needs to be in position before passengers can use that connection.",
+          "At Washington State Ferries, walk-on passengers are advised to be aboard at least five minutes before departure.",
+          "Drivers on most of its routes are advised to reach the tollbooth line at least 20 minutes before departure.",
+          "The two times refer to different points in the boarding process.",
+          "Some trips require an earlier arrival, so this is not a universal minimum."
+        ],
+        "s4":[
+          "A vehicle reservation is an arrangement made ahead of time for space on a sailing.",
+          "Washington State Ferries offers vehicle reservations on selected routes.",
+          "Vehicles with reservations must arrive at least 30 minutes early, depending on the route.",
+          "Passengers should follow the instructions for their own route because boarding rules are not uniform.",
+          "On board, ferry workers direct people toward the side where they will get off.",
+          "That instruction matters when passengers cannot tell from their seats which exit meets the dock."
+        ],
+        "s5":[
+          "Imagine a ferry reaching shore just as a bus leaves.",
+          "The missed connection could make the whole trip much longer for someone on foot.",
+          "An earlier ferry might solve the problem if another sailing is available.",
+          "Coordinating the bus and ferry schedules could help without shortening the crossing itself.",
+          "Actual arrival times would show whether the scheduled connection gives people enough time to switch."
+        ]
+      },
+      "words":{
+        "terminal":"a shore facility for passengers or vehicles to enter and leave a ferry",
+        "sailing":"one scheduled ferry trip",
+        "vehicle deck":"a floor of the vessel used for cars and other vehicles",
+        "loading ramp":"a surface joining a vessel and its loading area on land",
+        "vehicle reservation":"an advance arrangement for a vehicle to have space on a trip"
+      },
+      "quiz":[
+        {"q":"A ferry has room for more people inside, but no more deck space for cars. What might still be possible?","choices":["Fitting more cars by selling fewer walk-on tickets","Adding cars because the ferry has unused seats","Taking additional walk-on riders if boarding rules permit"],"answer":2,"why":"Space for people and space for cars are separate limits."},
+        {"q":"Why shouldn't a driver treat the five-minute walk-on boarding advice as the time to join the car line?","choices":["The car line comes before processing and loading, so more time is needed","The car-line time already includes the ferry crossing","The car line and the walk-on boarding ramp are the same stage"],"answer":0,"why":"The instructions refer to different stages: waiting at a tollbooth and already being aboard."},
+        {"q":"What would best show that a bus and ferry connection works in practice?","choices":["A map with the bus stop drawn next to the dock","Observed ferry arrivals and bus departures on several days","A list of seats available on both vehicles"],"answer":1,"why":"Actual times show whether people can reach the bus before it leaves."},
+        {"q":"A town wants to add a ferry stop between two existing terminals. What trade-off should it weigh?","choices":["The extra stop must reduce every passenger's total journey time","Serving another community removes all need for bus connections","Serving another community can add time for through riders"],"answer":2,"why":"An extra stop can improve access while lengthening trips between the original terminals."},
+        {"q":"Why doesn't one family's vehicle reservation prove another family can reserve on a different ferry route?","choices":["The operator offers reservations only on selected routes","A reservation covers every route used on the same day","Having a vehicle ticket always includes a reservation"],"answer":0,"why":"Evidence about one route does not establish whether the same service is offered on another."}
+      ],
+      "howWeKnow":[
+        "Washington State Ferries publishes separate arrival instructions for people traveling on foot and people bringing vehicles.",
+        "Its route examples show that advance vehicle reservations are not offered on all services."
+      ],
+      "openQuestion":"Where would timing a bus to meet each ferry help more riders than adding another sailing?",
+      "sources":[
+        {"title":"Wikipedia: Ferry","url":"https://en.wikipedia.org/wiki/Ferry"},
+        {"title":"Washington State Ferries: First-time riders","url":"https://wsdot.wa.gov/travel/washington-state-ferries/rider-information/first-time-riders"}
+      ]
+    }
+  },
+  "airports": {
+    "2": {
+      "sections":{
+        "s1":[
+          "At many airports, the terminal is where travelers begin their trip through the airport.",
+          "A sign near the entrance can help you find your airline.",
+          "Airline workers or machines can help travelers check in for their flights.",
+          "Travelers may leave larger bags with the airline before heading toward their plane."
+        ],
+        "s2":[
+          "A boarding pass shows which flight a traveler is taking.",
+          "Two flights to the same city can leave from different places in the terminal.",
+          "A gate is a place where travelers get on their flight.",
+          "Match your flight number to a display to find the right gate."
+        ],
+        "s3":[
+          "Many airports have a security checkpoint before the gates.",
+          "There, workers screen travelers and the bags they plan to carry onto the plane.",
+          "Different airports may have different instructions for getting through this area.",
+          "Travelers can follow the signs and staff directions as they move toward their gate."
+        ],
+        "s4":[
+          "Airline staff check boarding passes so each traveler gets onto the right flight.",
+          "A gate may be used by different flights during the day.",
+          "Checking your flight number again helps you know whose turn it is to board.",
+          "Listen with your adult when staff announce which passengers should come forward."
+        ],
+        "s5":[
+          "An airplane can roll slowly on a taxiway between the terminal area and the runway.",
+          "A runway is the long surface the plane uses to take off or land.",
+          "The separate routes give planes room for different kinds of movement.",
+          "From a terminal window, see if you can spot a plane slowly rolling toward takeoff."
+        ]
+      },
+      "words":{
+        "terminal":"a building where passengers prepare to leave or finish arriving",
+        "boarding pass":"a document that shows which flight a traveler may board",
+        "gate":"the place in the terminal where people board a flight",
+        "taxiway":"a path for planes rolling slowly on the ground",
+        "runway":"the long surface used for takeoff and landing"
+      },
+      "quiz":[
+        {"q":"Two flights go to the same city. What best helps you find yours on a display?","choices":["The airline name alone","The city name alone","The flight number"],"answer":2,"why":"A flight number helps distinguish trips with the same destination."},
+        {"q":"Why read the display again even if you already know the gate?","choices":["It can show which flight is using the gate now","It guarantees that your flight cannot change gates","It shows that everyone waiting is on your flight"],"answer":0,"why":"Different flights may use the same gate over the course of a day."},
+        {"q":"Where is an airplane likely to roll slowly on its way to takeoff?","choices":["Through the terminal","Along a taxiway","Through a passenger checkpoint"],"answer":1,"why":"Taxiways link the places where planes park and where they take off."},
+        {"q":"Why check bags at the passenger checkpoint?","choices":["To put every bag into the plane's luggage hold","To find out which airline each person will use","To screen items people plan to carry aboard"],"answer":2,"why":"The checkpoint screens passengers and their carry-on items."}
+      ],
+      "howWeKnow":[
+        "The airport reference describes separate spaces for passengers, parked planes, and takeoffs.",
+        "It also describes security checks of passengers and the bags they carry."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"Wikipedia: Airport","url":"https://en.wikipedia.org/wiki/Airport"},
+        {"title":"Wikipedia: Boarding pass","url":"https://en.wikipedia.org/wiki/Boarding_pass"}
+      ]
+    },
+    "3":{
+      "sections":{
+        "s1":[
+          "A passenger terminal is a building that links travelers' routes on the ground to their flights.",
+          "Travelers may need to walk between several areas before reaching their plane.",
+          "A boarding pass is a document that identifies a traveler and the flight they may board.",
+          "The destination alone may not identify a flight when several departures serve the same city.",
+          "A flight number helps a traveler match a boarding pass to a departure display."
+        ],
+        "s2":[
+          "The apron is the paved or designated area where planes park to be loaded or serviced.",
+          "A taxiway is a path that planes use to roll between parts of an airport.",
+          "A runway is a surface where aircraft take off or land.",
+          "A plane may pass through all three areas between boarding and takeoff.",
+          "Airport diagrams distinguish these areas so the sequence of ground movements can be understood."
+        ],
+        "s3":[
+          "Runways at the same airport do not have to be the same length.",
+          "Seattle-Tacoma International Airport's three runways range from about 2,591 to 3,627 meters long.",
+          "A longer runway provides more distance for a plane to speed up or slow down.",
+          "Taxiways serve a different purpose because planes normally move along them at low speed.",
+          "Counting only runways misses the links that planes use to reach the terminal area."
+        ],
+        "s4":[
+          "Screening means checking travelers and their belongings before allowing them into a controlled part of the terminal.",
+          "The aim is to find items that passengers are not allowed to carry aboard.",
+          "A boarding pass identifies a flight but does not show what is inside someone's bag.",
+          "A check at the gate therefore serves a different purpose from a security check.",
+          "Travelers should follow staff instructions because procedures can differ between airports."
+        ],
+        "s5":[
+          "Imagine looking at a terminal map and an airport diagram side by side.",
+          "A terminal map can help a traveler find the way to a gate.",
+          "An airport diagram can show how an aircraft reaches a runway from its parking area.",
+          "The shortest walk between gates may have nothing to do with the route a plane takes.",
+          "Each map is useful for a different question about the same airport."
+        ]
+      },
+      "words":{
+        "passenger terminal":"a building where people pass between ground travel and air travel",
+        "boarding pass":"an airline document that identifies the traveler and their flight",
+        "apron":"an area where aircraft park for loading or service",
+        "taxiway":"a ground path for aircraft moving between airport areas",
+        "runway":"a surface for aircraft taking off or landing",
+        "screening":"checking people and belongings before they enter a controlled area"
+      },
+      "quiz":[
+        {"q":"A taxiway linking an aircraft parking area to a runway closes. Which movement might need rerouting?","choices":["A departing plane rolling toward takeoff","Passengers walking between terminal gates","A plane already flying toward its destination"],"answer":0,"why":"Taxiways provide ground connections, so closing one can change the plane's route to the runway."},
+        {"q":"Why can choosing a departure by destination alone lead a traveler to the wrong flight?","choices":["Each gate always serves the same city","Several different flights can serve that city","A boarding pass identifies only the airline, not the flight"],"answer":1,"why":"The destination can match several trips, while the flight number helps distinguish them."},
+        {"q":"Which evidence best tests a claim that all runways at one airport are the same length?","choices":["A map of the gates","The number of flights on a busy day","A table of runway lengths for that airport"],"answer":2,"why":"A table gives the measurements needed to compare the runways directly."},
+        {"q":"Why doesn't checking boarding passes at the gate replace earlier security screening?","choices":["Matching a traveler to a flight does not check the contents of their bags","A valid boarding pass guarantees that all carried items are permitted","Screening is needed only for travelers without boarding passes"],"answer":0,"why":"The checks serve different purposes: screening examines people and belongings, while boarding checks identify the right passengers."},
+        {"q":"Which source would help explain why taking off can involve a long ground trip even when the gate is near the terminal entrance?","choices":["A boarding pass showing the passenger's flight","A diagram tracing taxiways from the parking area to the runway","A list of places to check in"],"answer":1,"why":"A short walk for passengers does not determine the ground route of the aircraft."}
+      ],
+      "howWeKnow":[
+        "The Port of Seattle lists runway lengths in feet; converting those measurements shows differences within one airport.",
+        "The airport reference distinguishes security checks from boarding, while the FAA provides airport diagrams."
+      ],
+      "openQuestion":"Which changes to the layout of a busy terminal would most reduce missed connections for travelers who need more time to move?",
+      "sources":[
+        {"title":"Wikipedia: Airport","url":"https://en.wikipedia.org/wiki/Airport"},
+        {"title":"Wikipedia: Boarding pass","url":"https://en.wikipedia.org/wiki/Boarding_pass"},
+        {"title":"Port of Seattle: SEA Airport Basics","url":"https://www.portseattle.org/page/sea-airport-basics"},
+        {"title":"Federal Aviation Administration: Airport Diagrams","url":"https://www.faa.gov/airports/runway_safety/diagrams/"}
+      ]
+    }
+  },
+  "crossing-the-street": {
+    "2": {
+      "sections":{
+        "s1":[
+          "A crosswalk shows a place meant for people to get across a street.",
+          "Your trusted adult can help choose a place with a clear view.",
+          "Parked vehicles can hide moving traffic from that view.",
+          "Stop together on the sidewalk before stepping into the street."
+        ],
+        "s2":[
+          "Painted stripes can help people spot where the crossing is.",
+          "A signal can tell people when to wait and when they may start across.",
+          "Some signals give information through sound as well as lights.",
+          "The marks and messages are not exactly the same in every place."
+        ],
+        "s3":[
+          "Before crossing, check with your adult for traffic in every direction.",
+          "A driver may turn toward the crosswalk from a different street.",
+          "Even when a signal says to walk, wait until your adult says it is safe.",
+          "Keep watching for traffic while you walk across together."
+        ],
+        "s4":[
+          "A pedestrian is someone traveling on foot.",
+          "A crossing guard may help pedestrians cross near a school.",
+          "A curb ramp makes a slope between the sidewalk and street.",
+          "It lets people using wheels cross without going down a step."
+        ],
+        "s5":[
+          "From well back on the sidewalk, notice where drivers turn.",
+          "Look with your adult for places where a turning vehicle might cross your path.",
+          "A gap in one lane does not mean every lane is clear.",
+          "A clear view helps you and your adult check before crossing."
+        ]
+      },
+      "words":{
+        "crosswalk":"part of the street set aside for people to cross",
+        "signal":"a light or sound that gives instructions",
+        "pedestrian":"a person who travels on foot",
+        "curb ramp":"a slope connecting the sidewalk to the street"
+      },
+      "quiz":[
+        {"q":"Why check more than one direction at a corner?","choices":["Some vehicles may turn into the crossing","All traffic always comes from the nearest lane","A walk signal means every vehicle has already stopped"],"answer":0,"why":"A car can come from another street and turn across your path."},
+        {"q":"What helps someone roll from the sidewalk to the crossing without a step?","choices":["A painted stripe","A curb ramp","A signal light"],"answer":1,"why":"The ramp slopes between the two heights."},
+        {"q":"A signal changes to walk. What should you do before stepping out?","choices":["Start as soon as the person beside you moves","Check only the nearest lane","Check for traffic and wait for your adult to say it is safe"],"answer":2,"why":"The signal cannot tell you whether every driver has stopped or the crossing is clear."},
+        {"q":"Why can a parked van make a crossing harder to check?","choices":["It can block your view of moving vehicles","It makes approaching drivers stop sooner","It makes only the nearest lane matter"],"answer":0,"why":"You and a driver may have trouble seeing each other past the van."}
+      ],
+      "howWeKnow":[
+        "The Highway Code explains why pedestrians should check for turning traffic and choose clear views.",
+        "The crossing reference describes markings and signals used in different places."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"The Highway Code: Rules for pedestrians","url":"https://www.gov.uk/guidance/the-highway-code/rules-for-pedestrians-1-to-35"},
+        {"title":"Wikipedia: Pedestrian crossing","url":"https://en.wikipedia.org/wiki/Pedestrian_crossing"}
+      ]
+    },
+    "3":{
+      "sections":{
+        "s1":[
+          "A pedestrian crossing is a designated place for people to cross a road.",
+          "A sight line is the clear path your eyes have to what you need to see.",
+          "A parked van can interrupt the sight line between someone waiting to cross and an approaching driver.",
+          "A clear view helps the driver notice the person sooner.",
+          "A clear view also helps a person decide whether it is safe to start crossing."
+        ],
+        "s2":[
+          "Tactile paving is a surface with bumps or bars that people can feel underfoot.",
+          "Raised bumps can mark the approach to a crossing where the curb drops.",
+          "An accessible pedestrian signal gives crossing information in forms besides a light, such as sound or vibration.",
+          "A visitor may not recognize another area's crossing signals without learning the local meanings.",
+          "A signal can tell someone when crossing is permitted without showing that all drivers have stopped."
+        ],
+        "s3":[
+          "A leading pedestrian interval is a head start for people walking before certain vehicles receive a green light.",
+          "A typical head start is about three to seven seconds at crossings using this design.",
+          "That extra time can let people move far enough into the crossing to be seen by turning drivers.",
+          "Not every corner uses a head start.",
+          "Even with a walk signal, check all directions with your trusted adult before crossing."
+        ],
+        "s4":[
+          "A curb ramp is a sloping link between the sidewalk and roadway.",
+          "The slope makes a crossing reachable without a step for someone using a wheelchair.",
+          "A refuge island is a protected waiting space between parts of a crossing.",
+          "It can let someone handle one direction of traffic at a time on a two-way street.",
+          "Ramps, warning surfaces, and waiting spaces address different needs."
+        ],
+        "s5":[
+          "A countdown timer can tell people already crossing how much time remains to finish.",
+          "It is not necessarily a message that someone waiting should start.",
+          "A broad street can take longer to cross than a narrow one.",
+          "A walk at one person's pace cannot show whether others are given enough time.",
+          "To evaluate a crossing, planners can observe how people with different walking speeds actually use it."
+        ]
+      },
+      "words":{
+        "sight line":"an unobstructed view between two points",
+        "tactile paving":"textured ground that provides clues people can feel",
+        "accessible pedestrian signal":"a crossing signal that can provide information by sound or touch",
+        "leading pedestrian interval":"a few seconds when people can start crossing before certain vehicles get a green light",
+        "curb ramp":"a slope connecting the sidewalk and street",
+        "refuge island":"a protected place to pause between parts of a crossing"
+      },
+      "quiz":[
+        {"q":"Why might moving a parking space farther from a crosswalk help?","choices":["It changes how long drivers have a green light","It can give drivers and pedestrians clearer views of each other","It guarantees that every turning driver will yield"],"answer":1,"why":"A vehicle parked farther back is less likely to block the view near the crossing."},
+        {"q":"Why can a short head start help at a corner with turning traffic?","choices":["It gives people a longer distance to cross","It guarantees that no vehicle can turn during the entire crossing","It gives people time to become visible before certain vehicles get a green light"],"answer":2,"why":"Someone already in the crosswalk can be easier to notice than someone still at the curb, but traffic still needs checking."},
+        {"q":"If a curb ramp removes the step, why might textured paving still matter?","choices":["It gives a felt warning where the edge is less obvious","It tells people exactly when a signal changes","It replaces the need for a clear walking space"],"answer":0,"why":"The ramp makes rolling easier, while the texture helps signal the boundary underfoot."},
+        {"q":"What evidence would best show whether a long crosswalk gives enough time?","choices":["A count of the stripes","Observed crossing times for people walking at different speeds","An estimate of the fastest person's crossing time"],"answer":1,"why":"People take different amounts of time, so varied observations are more useful than a single fast example."},
+        {"q":"How might a refuge island help on a two-way road?","choices":["It makes all drivers stop automatically","It makes signals unnecessary for every crossing","It offers a place to pause before checking the next direction of traffic"],"answer":2,"why":"The island breaks one long crossing into two shorter parts."}
+      ],
+      "howWeKnow":[
+        "The Highway Code explains how textured paving and a clear view help people near crossings.",
+        "The pedestrian crossing reference describes head-start timing and distinguishes a countdown from the signal to begin walking."
+      ],
+      "openQuestion":"At a particular busy crossing, which combination of signal timing and street design would best help people who need more time?",
+      "sources":[
+        {"title":"The Highway Code: Rules for pedestrians","url":"https://www.gov.uk/guidance/the-highway-code/rules-for-pedestrians-1-to-35"},
+        {"title":"Wikipedia: Pedestrian crossing","url":"https://en.wikipedia.org/wiki/Pedestrian_crossing"}
+      ]
+    }
+  }
+}

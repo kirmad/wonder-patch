@@ -1,0 +1,153 @@
+{
+  "digest": "6496e3946d63c4ef13f7f5c5bd09b9eb15f5ddfa9c74120ec45427fbc367f7fb",
+  "entries": {
+    "indonesian-speckled-carpetshark": {
+      "checked": true,
+      "sources": [
+        {"title": "FishBase: Hemiscyllium freycineti", "url": "https://www.fishbase.se/summary/Hemiscyllium-freycineti.html"},
+        {"title": "WoRMS: accepted Hemiscyllium freycineti and classification, read through the REST API", "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281035"},
+        {"title": "Allen et al. (2016): Review of the bamboo shark genus Hemiscyllium, species account on pages 61-64", "url": "https://oceansciencefoundation.org/josf/josf23d.pdf"},
+        {"title": "Population of the walking shark in Misool, Raja Ampat, published abstract", "url": "https://ejournal.unsrat.ac.id/index.php/jasm/article/view/30597"},
+        {"title": "First assessment of life history and spatial ecology of the Raja Ampat epaulette shark (2026)", "url": "https://www.frontiersin.org/journals/fish-science/articles/10.3389/frish.2026.1820382/full"}
+      ],
+      "fixes": [
+        "Replaced the oversimplified small shoulder spot with the fragmented ocellus described in the 2016 taxonomic review.",
+        "Added the 2026 study's habitat comparison and reported prey list instead of treating all possible foods as wholly undocumented.",
+        "Replaced the old 72-centimeter growth discussion with measured average growth of 7.8 centimeters yearly for immature sharks and 2.8 for adults during the 2024-2025 study.",
+        "Added the study's lack of recorded movement between six sites without converting non-detection into proof that crossings are impossible.",
+        "Verified the Misool abstract's 58 sightings, roughly 20-kilometer route, and most common 31-40-centimeter size group; retained the distinction between survey counts and total population.",
+        "Updated evidence explanations and citations, defined immature at first use, and improved identification and movement questions and distractors."
+      ],
+      "uncertain": [
+        "The 2026 paper lists snails, crabs, and worms in its background; that list does not quantify diet composition or establish food preferences.",
+        "Growth rates and habitat proportions describe the Dampier Strait sample, not every shark or every island.",
+        "FishBase reports paired eggs, but the 2016 review explicitly noted limited species-specific reproductive information; egg laying remains attributed where appropriate.",
+        "The absence of observed inter-site movement does not determine the frequency of rare deep-channel crossings."
+      ],
+      "level1Differences": [
+        "Qualify 'only around Raja Ampat': the 2016 review includes a nearby Amsterdam Island record and leaves the adjacent mainland boundaries unresolved; the 2026 paper includes surrounding Southwest Papua regions.",
+        "Scope the growth and habitat statements to their study: the 2026 paper supports approximately 3 inches of annual growth in immature sharks and slower adult growth, but these are sample averages rather than fixed individual rates."
+      ]
+    },
+    "papuan-epaulette-shark": {
+      "checked": true,
+      "sources": [
+        {"title": "FishBase: Hemiscyllium hallstromi", "url": "https://www.fishbase.se/summary/Hemiscyllium-hallstromi.html"},
+        {"title": "WoRMS: accepted Hemiscyllium hallstromi and classification, read through the REST API", "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281036"},
+        {"title": "Allen et al. (2016): Review of the bamboo shark genus Hemiscyllium, species account on pages 70-73", "url": "https://oceansciencefoundation.org/josf/josf23d.pdf"},
+        {"title": "Shark-References: Hemiscyllium hallstromi, original description and type specimens", "url": "https://www.shark-references.com/index.php/species/view/Hemiscyllium-hallstromi"}
+      ],
+      "fixes": [
+        "Corrected the writer's exclusion of Torres Strait: the 2016 review documents Murray Island and Jervis Reef specimens assigned to this species, supporting Level 1's inclusion of that region.",
+        "Replaced the older Gulf of Papua-to-Milne Bay range with the review's Port Moresby and Torres Strait records and unresolved boundaries.",
+        "Used the review's habitat depth of at least 20 meters rather than implying FishBase's 15-meter range was a complete limit.",
+        "Described the unspotted snout rather than implying the entire area below the eyes lacks spots; the review describes cheek spots.",
+        "Checked the 1967 description and the two name-bearing specimens, replaced the phylogenetic aside with documented Taronga Zoo history, and clarified evidence explanations and reasoning questions."
+      ],
+      "uncertain": [
+        "The review provisionally identifies Torres Strait specimens as H. hallstromi but requests additional specimens and genetic evidence because of resemblance to H. ocellatum.",
+        "Detailed wild diet and breeding observations remain limited; FishBase's paired-egg account is presented as a reference report rather than a newly verified breeding experiment.",
+        "A reported 77-centimeter individual provides scale, not a demonstrated absolute maximum for every population."
+      ],
+      "level1Differences": [
+        "Remove or independently source the claim that newborns are shorter than a new pencil. The review describes approximately 185-188-millimeter juveniles, not measured hatchlings, and FishBase supplies no hatchling length."
+      ]
+    },
+    "brownbanded-bamboo-shark": {
+      "checked": true,
+      "sources": [
+        {"title": "Florida Museum: Brownbanded bambooshark", "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/chiloscyllium-punctatum/"},
+        {"title": "FishBase: Chiloscyllium punctatum", "url": "https://www.fishbase.se/summary/Chiloscyllium-punctatum.html"},
+        {"title": "WoRMS: accepted Chiloscyllium punctatum and classification, read through the REST API", "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277833"},
+        {"title": "Brown banded bamboo shark shows high genetic diversity and differentiation in Malaysian waters, full text", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8295251/fullTextXML"},
+        {"title": "Captive breeding and embryonic development of Chiloscyllium punctatum, publisher abstract supplied through Crossref", "url": "https://api.crossref.org/works?query.title=Captive%20breeding%20and%20embryonic%20development%20of%20Chiloscyllium%20punctatum&rows=1&select=title,DOI,abstract,resource"}
+      ],
+      "fixes": [
+        "Made the dorsal-fin identification clue concrete: projecting rear tips, supported by the museum and FishBase descriptions.",
+        "Added the genetic study's sample of 135 sharks across five areas while retaining that mitochondrial differences indicate connectivity rather than directly tracking movement.",
+        "Added the captive breeding abstract's 692 eggs from six females over two breeding seasons, July 2004-February 2006, and average hatching time of 153 days at 21-25 degrees Celsius.",
+        "Kept captive hatching results separate from unknown wild development conditions and improved quiz distractors and evidence explanations."
+      ],
+      "uncertain": [
+        "Mitochondrial patterns alone do not measure present-day movements or separate the effects of egg dispersal from movements by swimming sharks.",
+        "Maximum-size accounts differ: the Florida Museum gives an older 104-centimeter maximum, while FishBase now reports 132 centimeters.",
+        "The inspected museum and FishBase accounts support low-oxygen tolerance but do not establish Level 1's separate claim about unusually salty water."
+      ],
+      "level1Differences": [
+        "Correct 'six aquarium females once laid 692 eggs in a year': the primary breeding abstract explicitly gives July 2004-February 2006, covering two breeding and laying seasons.",
+        "Update the size ceiling if it is intended as a maximum: FishBase lists 132 centimeters, exceeding Level 1's approximately 1 meter and the older museum figure.",
+        "Present the 3-5-month hatching interval as captive, condition-dependent information, not a universal schedule. The primary abstract reports an average of 153 days at 21-25 degrees Celsius.",
+        "Supply species-specific evidence for the extra-salty-water claim or qualify it; tolerance of low oxygen is not evidence of tolerance of high salinity."
+      ]
+    },
+    "whitespotted-bamboo-shark": {
+      "checked": true,
+      "sources": [
+        {"title": "FishBase: Chiloscyllium plagiosum", "url": "https://www.fishbase.se/summary/Chiloscyllium-plagiosum.html"},
+        {"title": "WoRMS: accepted Chiloscyllium plagiosum and classification, read through the REST API", "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277832"},
+        {"title": "Long-Axis Rotation of Jaws of Bamboo Sharks During Suction Feeding, full text", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9314715/fullTextXML"},
+        {"title": "Artificial insemination and parthenogenesis in the whitespotted bamboo shark, full text", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8116330/fullTextXML"}
+      ],
+      "fixes": [
+        "Separated the crustacean definition from the diet statement so the term is explained before use and each sentence introduces one main idea.",
+        "Improved photographic identification, suction-distance, depth-sampling, and wild-parentage reasoning questions with more plausible alternatives.",
+        "Required comparable search effort in the depth-use question so observation frequency is not confused with survey effort.",
+        "Separated the Level 2 X-ray and parentage evidence into distinct, shorter sentences.",
+        "Checked the existing outward-then-inward jaw rotations and genetically verified mixed reproductive origins against the two original studies; retained their limits."
+      ],
+      "uncertain": [
+        "The X-ray paper demonstrates jaw rotation but does not establish its contribution to suction performance or independently prove Level 1's separate tooth-folding claim.",
+        "The parentage study concerns captive females, including artificially inseminated females; it does not estimate parthenogenesis frequency in the wild.",
+        "The exact six-year, three-pup anecdote in Level 1 was not independently established by the 2021 study and is not used as evidence in these levels.",
+        "FishBase's 10-13-centimeter hatchling records and Level 1's approximately 15 centimeters need not describe identical conditions or every hatchling."
+      ],
+      "level1Differences": [
+        "Qualify the approximately 15-centimeter hatchling statement or cite its particular observation; FishBase reports hatching at 10-13 centimeters, so neither value should be presented as universal.",
+        "If stating a recorded maximum, reconcile Level 1's approximately 93 centimeters with FishBase's 95-centimeter female record."
+      ]
+    },
+    "grey-bamboo-shark": {
+      "checked": true,
+      "sources": [
+        {"title": "FishBase: Chiloscyllium griseum", "url": "https://www.fishbase.se/summary/Chiloscyllium-griseum.html"},
+        {"title": "WoRMS: accepted Chiloscyllium griseum and classification, read through the REST API", "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277829"},
+        {"title": "Acoustic discrimination in the grey bamboo shark", "url": "https://www.nature.com/articles/s41598-022-10257-1"},
+        {"title": "Captive breeding and rearing of grey bamboo shark, institutional repository abstract", "url": "https://eprints.cmfri.org.in/123/"}
+      ],
+      "fixes": [
+        "Corrected the hearing study description: 16 sharks entered training and seven successfully learned, rather than describing seven as the complete experimental cohort.",
+        "Qualified the 20-30-hertz discrimination result as demonstrated by some sharks under test conditions within the 90-210-hertz range.",
+        "Added the breeding study's 27 cases from one captive female over three months, 67-85 days of development, and approximately 60 percent hatching success.",
+        "Defined invertebrates before the tentative diet statement, strengthened the seasonal egg-count reasoning question, and added the warning that many country records need confirmation."
+      ],
+      "uncertain": [
+        "FishBase describes the wild invertebrate diet as probable; chopped sardines supplied to captive sharks do not establish natural prey.",
+        "Hearing performance in successful juvenile learners does not establish performance in every shark or the sounds used during wild hunting.",
+        "FishBase flags eastern records as misidentifications and warns that many country records still need confirmation."
+      ],
+      "level1Differences": [
+        "Identify the setting of the reproductive and tiny-pup figures as one captive breeding study. Its 27 eggs, roughly 10-12-week development, and average newborn mass of 5 grams are not species-wide wild estimates."
+      ]
+    },
+    "slender-bamboo-shark": {
+      "checked": true,
+      "sources": [
+        {"title": "FishBase: Chiloscyllium indicum", "url": "https://www.fishbase.se/summary/Chiloscyllium-indicum.html"},
+        {"title": "WoRMS: accepted Chiloscyllium indicum (Gmelin, 1789) and classification, read through the REST API", "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=367212"},
+        {"title": "Shark-References: Chiloscyllium indicum", "url": "https://www.shark-references.com/index.php/species/view/Chiloscyllium-indicum"}
+      ],
+      "fixes": [
+        "Defined invertebrates before introducing the probable diet.",
+        "Reworked identification, diet, egg-survival, and range-map questions to compare plausible kinds of evidence rather than unrelated or implausible alternatives.",
+        "Verified the existing 65-centimeter length, 0-90-meter depth records, paired oval cases, yolk feeding, and 1789 name against the reference accounts and accepted WoRMS record."
+      ],
+      "uncertain": [
+        "FishBase treats entry into fresh water in the lower Perak River as possible, not established regular behavior; identification and measured salinity would be needed.",
+        "Shark-References lists a broader eastern range than FishBase, which flags distant records as other species; the levels preserve that disagreement rather than endorsing every listed occurrence.",
+        "The accepted Gmelin, 1789 species was distinguished from a separate unaccepted WoRMS record bearing the same binomial and referring to C. punctatum.",
+        "The diet remains probable rather than a measured list of foods and their frequency."
+      ],
+      "level1Differences": []
+    }
+  }
+}

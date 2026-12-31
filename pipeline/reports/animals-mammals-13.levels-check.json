@@ -1,0 +1,203 @@
+{
+  "digest": "4d1c7eee937db39c3272ab966295a896dd4e12cdc263bbf625c66751da929c83",
+  "entries": {
+    "hawaiian-monk-seal": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Hawaiian Monk Seal",
+          "url": "https://www.fisheries.noaa.gov/species/hawaiian-monk-seal"
+        },
+        {
+          "title": "Animal Diversity Web: Hawaiian monk seal",
+          "url": "https://animaldiversity.org/accounts/Monachus_schauinslandi/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Neomonachus schauinslandi",
+          "url": "https://api.gbif.org/v1/species/match?strict=true&name=Neomonachus%20schauinslandi"
+        }
+      ],
+      "fixes": [
+        "Defined prey within Level 2 food text and replaced weak quiz distractors with relevant alternatives while preserving varied answer positions.",
+        "Added NOAA's documented Johnston Atoll birth to Level 3. Reframed the associated evidence question so it does not imply that breeding there has never been documented.",
+        "Checked the five-to-six-week nursing interval and reported birth and weaning masses against ADW; checked dive durations, maximum versus usual depth, identification methods, diet, and molt against NOAA."
+      ],
+      "uncertain": [
+        "The feeding locations that best support newly independent pups remain an open research question; NOAA identifies juvenile food availability as an important survival factor."
+      ],
+      "level1Differences": [
+        "Revise the unsupported female average length of 8 feet (2.4 m). ADW gives a female mean of 2.25 m, about 7.4 feet, while NOAA's general species summary gives 6 to 7 feet. Use an explicitly attributed female estimate rather than presenting 8 feet as a verified average."
+      ]
+    },
+    "mediterranean-monk-seal": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Marine Mammal Commission: Mediterranean Monk Seal",
+          "url": "https://www.mmc.gov/priority-topics/species-of-concern/mediterranean-monk-seal/"
+        },
+        {
+          "title": "Animal Diversity Web: Monachus monachus",
+          "url": "https://animaldiversity.org/accounts/Monachus_monachus/"
+        },
+        {
+          "title": "The Monachus Guardian: Mediterranean Monk Seal fact file",
+          "url": "https://www.monachus-guardian.org/factfiles/medit01.htm"
+        },
+        {
+          "title": "Mediterranean monk seal: MediaWiki extract, including rock-lifting account",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Mediterranean%20monk%20seal%7CNorthern%20elephant%20seal%7CWeddell%20seal"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Monachus monachus",
+          "url": "https://api.gbif.org/v1/species/match?strict=true&name=Monachus%20monachus"
+        }
+      ],
+      "fixes": [
+        "Added a simple explanation of how coat differences help identify newborns and included octopuses among Level 2 foods, supported by ADW.",
+        "Replaced irrelevant quiz distractors and clarified evidence questions about storm exposure, repeated pup counts, prey frequency, beach disturbance, and genetic comparisons.",
+        "Verified the fragmented Mediterranean and eastern Atlantic scope, Cap Blanc cave risks, and the 2016 genetic findings against the Marine Mammal Commission."
+      ],
+      "uncertain": [
+        "The older ADW account gives a nursing interval of up to six weeks, whereas the specialist Monachus Guardian account gives about 16 to 17 weeks. Neither level teaches an exact nursing duration.",
+        "Newborn mass summaries differ: ADW gives 17 to 24 kg and the Monachus Guardian gives 15 to 20 kg. Level 3 presents the ADW range as a published estimate rather than an invariant measurement."
+      ],
+      "level1Differences": [
+        "Revise the claim that a pup first enters water at about two weeks. The Monachus Guardian says pups can swim and dive with ease by about two weeks, which does not establish their first water entry. Suggested wording: 'By about two weeks, pups can swim and dive well.'"
+      ]
+    },
+    "northern-elephant-seal": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Northern Elephant Seal",
+          "url": "https://www.fisheries.noaa.gov/species/northern-elephant-seal"
+        },
+        {
+          "title": "National Park Service: Elephant Seals at Point Reyes",
+          "url": "https://www.nps.gov/pore/learn/nature/elephant_seals.htm"
+        },
+        {
+          "title": "Head and Whisker Behaviours Observed During Foraging in Northern Elephant Seals: abstract read through Europe PMC",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=3&query=%22elephant%20seals%22%20AND%20whiskers"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Mirounga angustirostris",
+          "url": "https://api.gbif.org/v1/species/match?strict=true&name=Mirounga%20angustirostris"
+        }
+      ],
+      "fixes": [
+        "Corrected the Level 3 migration figure from more than 13,000 miles on one round trip to about 13,000 miles across males' two yearly round trips, as described by the National Park Service.",
+        "Added the National Park Service citation and corrected howWeKnow attribution for the travel total.",
+        "Removed unnecessary precision linking pup coat replacement to the end of nursing because NOAA's page gives inconsistent weaning ages.",
+        "Reworked quiz distractors and made location plus depth records explicit when testing for unseen seals near a boat. Retained five reasoning questions with varied answer positions."
+      ],
+      "uncertain": [
+        "NOAA's appearance section places weaning at about six weeks, while its reproduction section says about a month. The revised lessons describe the coat change without assigning it a fixed weaning age.",
+        "Whisker-based foraging is supported by the research abstract and the National Park Service account, but exact sensory contributions during individual hunts should not be inferred from surface observations alone."
+      ],
+      "level1Differences": []
+    },
+    "southern-elephant-seal": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian Antarctic Division: Southern elephant seal",
+          "url": "https://www.antarctica.gov.au/about-antarctica/animals/seals/elephant-seal/"
+        },
+        {
+          "title": "Animal Diversity Web: Mirounga leonina",
+          "url": "https://animaldiversity.org/accounts/Mirounga_leonina/"
+        },
+        {
+          "title": "Wikipedia: Southern elephant seal introduction via MediaWiki",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=Southern_elephant_seal"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Mirounga leonina",
+          "url": "https://api.gbif.org/v1/species/match?strict=true&name=Mirounga%20leonina"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible quiz distractors with relevant anatomical, seasonal, feeding, and measurement alternatives.",
+        "Changed the Level 3 fat-reserve question into a comparison of the same males before and after breeding, directly testing the energy-storage mechanism.",
+        "Specified southern spring in the Level 2 breeding question and added an independently read source for the largest-living-seal comparison.",
+        "Verified oxygen storage in blood and muscle, typical versus exceptional dives, approximately 24 days of nursing, approximately 40-to-120-kg pup growth, molt dates, and tracking to Antarctica against the Australian Antarctic Division."
+      ],
+      "uncertain": [
+        "Adult mass summaries are not absolute species records: the Australian Antarctic Division reports males up to about 3,000 kg, while ADW describes males exceeding 3,700 kg. Level 3 explicitly attributes its figure to the Division.",
+        "The Australian Antarctic Division describes the reasons for contrasting regional population trends as incompletely understood; this remains the Level 3 open question."
+      ],
+      "level1Differences": []
+    },
+    "weddell-seal": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian Antarctic Division: Weddell seal",
+          "url": "https://www.antarctica.gov.au/about-antarctica/animals/seals/weddell-seal/"
+        },
+        {
+          "title": "Weddell seals produce ultrasonic vocalizations: published abstract via Crossref",
+          "url": "https://api.crossref.org/works/10.1121/10.0002867"
+        },
+        {
+          "title": "Complementary use of stable isotopes and fatty acids for quantitative diet estimation of sympatric predators, the Antarctic pack-ice seals: published abstract via Crossref",
+          "url": "https://api.crossref.org/works/10.1007/s00442-021-05045-z"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Leptonychotes weddellii",
+          "url": "https://api.gbif.org/v1/species/match?strict=true&name=Leptonychotes%20weddellii"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible quiz distractors with relevant alternatives about breathing-hole access, ice clearing, prey depth, survey limits, and acoustic evidence.",
+        "Replaced the blocked publisher link in both levels with the independently read Crossref abstract endpoint.",
+        "Verified the 2017-to-2018 recording interval, nine ultrasonic call types, and frequencies approaching 50 kHz against the study abstract; these are not claims about the species' maximum possible frequency.",
+        "Verified incisor and canine ice scraping, stable fast-ice pupping, approximately one-week swimming onset, pup masses, and reported dive depth against the Australian Antarctic Division."
+      ],
+      "uncertain": [
+        "The ultrasonic study explicitly leaves call function unresolved. The lessons do not claim that these calls demonstrate echolocation or a proven social function.",
+        "The Level 1 assertion about whiskers sensing a fish's water trail was not independently established by the Weddell-specific sources read; this is a verification gap, not proof that the behavior is absent."
+      ],
+      "level1Differences": [
+        "Qualify or directly source the food sentence asserting that Weddell whiskers sense a fish's trail. The Australian Antarctic Division supports the diet and diving account, and the 2021 isotope/fatty-acid study supports Antarctic silverfish as prey, but neither establishes that specific sensory behavior."
+      ]
+    },
+    "ross-seal": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian Antarctic Division: Ross seal",
+          "url": "https://www.antarctica.gov.au/about-antarctica/animals/seals/ross-seal/"
+        },
+        {
+          "title": "Animal Diversity Web: Ommatophoca rossii",
+          "url": "https://animaldiversity.org/accounts/Ommatophoca_rossii/"
+        },
+        {
+          "title": "Seal Conservation Society: Ross Seal",
+          "url": "https://www.pinnipeds.org/seal-information/species-information-pages/the-phocid-seals/ross-seal"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Ommatophoca rossii",
+          "url": "https://api.gbif.org/v1/species/match?strict=true&name=Ommatophoca%20rossii"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible quiz distractors with relevant feeding, survey, and behavioral alternatives and retained the distinction between presence and inferred activity.",
+        "Made Level 3 birth timing explicitly an older published account and nursing length explicitly uncertain rather than implying a well-established timetable.",
+        "Added the Seal Conservation Society source to both levels and explained the conflicting nursing evidence in howWeKnow.",
+        "Checked pointed teeth and the tentative dim-light eye explanation against the Australian Antarctic Division, and female length, diet remains, and limited breeding observations against ADW."
+      ],
+      "uncertain": [
+        "Nursing estimates conflict: ADW reports four to six weeks from older literature, whereas the Seal Conservation Society says perhaps two to three weeks. The lessons retain only a cautious several-weeks description.",
+        "Large eyes as a dim-water adaptation and particular calls as mate-finding signals remain hypotheses, not established functions; the text and questions preserve that distinction.",
+        "Hard prey remains support fish and squid consumption but can bias estimates of their relative dietary importance."
+      ],
+      "level1Differences": [
+        "Qualify the Level 1 estimate of about four weeks of nursing. ADW gives four to six weeks, but the Seal Conservation Society gives perhaps two to three weeks; 'Nursing may last several weeks' better reflects the disagreement without selecting an unsupported exact timetable."
+      ]
+    }
+  }
+}

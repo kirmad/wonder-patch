@@ -1,0 +1,230 @@
+{
+  "digest": "c5f863f963efc32b26889e72d6b0d836e1f1ce2553ce7539e5089607988daeda",
+  "entries": {
+    "tomato-frog": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Dyscophus antongilii",
+          "url": "https://animaldiversity.org/accounts/Dyscophus_antongilii/"
+        },
+        {
+          "title": "Amphibian Species of the World: Dyscophus antongilii",
+          "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Microhylidae/Dyscophinae/Dyscophus/Dyscophus-antongilii"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Dyscophus antongilii",
+          "url": "https://api.gbif.org/v1/species/match?name=Dyscophus+antongilii&strict=true"
+        },
+        {
+          "title": "Dyscophus antongilii",
+          "url": "https://en.wikipedia.org/wiki/Dyscophus_antongilii"
+        },
+        {
+          "title": "Smithsonian National Zoo: Tomato frog, explicitly identified as Dyscophus guineti",
+          "url": "https://nationalzoo.si.edu/animals/tomato-frog"
+        }
+      ],
+      "fixes": [
+        "Removed the Smithsonian citation from both levels because the page explicitly describes Dyscophus guineti, not this entry's Dyscophus antongilii; replaced it with the species-specific Animal Diversity Web account.",
+        "Used Animal Diversity Web's reported two-to-four-day hatching interval and its captive observation of metamorphosis beginning after about one month; removed the misleading comparison of different species' development times.",
+        "Qualified tadpole filter feeding as a possibility, matching Animal Diversity Web's stated knowledge gap rather than presenting it as certain.",
+        "Revised the evidence summaries and development-time reasoning question, and replaced several unrelated or implausible quiz distractors."
+      ],
+      "uncertain": [
+        "Development accounts disagree: Wikipedia gives about 36 hours to hatch and 45 days from laying to metamorphosis, while Animal Diversity Web reports two to four days to hatch and captive metamorphosis beginning after about a month. These are not interchangeable, universal wild-development measurements.",
+        "Tadpole filter feeding is asserted by Wikipedia but described as possible by Animal Diversity Web; the revised levels state the uncertainty.",
+        "AMNH lists elevations of 0 to 600 meters, while Animal Diversity Web and Wikipedia summarize about 0 to 200 meters. Level 3 explicitly attributes the broader figure to the museum range account."
+      ],
+      "level1Differences": [
+        "Qualify the unqualified 36-hour hatching and 45-day metamorphosis timetable. Wikipedia supports those approximate figures, but the independently read species-specific Animal Diversity Web account gives different development observations, and Smithsonian's similar timetable concerns D. guineti.",
+        "Qualify the definite statement that tadpoles strain food from water: Animal Diversity Web says the larvae may be filter feeders and identifies limited knowledge of wild feeding."
+      ]
+    },
+    "wood-frog": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Amphibian Species of the World: Lithobates sylvaticus",
+          "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Ranidae/Lithobates/Lithobates-sylvaticus"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Lithobates sylvaticus",
+          "url": "https://api.gbif.org/v1/species/match?name=Lithobates+sylvaticus&strict=true"
+        },
+        {
+          "title": "Animal Diversity Web: Wood frog",
+          "url": "https://animaldiversity.org/accounts/Lithobates_sylvaticus/"
+        },
+        {
+          "title": "Wood frog",
+          "url": "https://en.wikipedia.org/wiki/Wood_frog"
+        },
+        {
+          "title": "Larson and colleagues, 2014: Wood frog adaptations to overwintering in Alaska, research abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1242%2Fjeb.101931&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Replaced the narrow adult length summary with Animal Diversity Web's approximately 35-to-76-millimeter snout-to-rear range and added that source to Level 3.",
+        "Made the freezing evidence more precise: the 2014 Alaska study reported 100 percent survival among 18 tracked frogs after an average of 193 consecutive days frozen.",
+        "Replaced blocked publisher links with the independently read Europe PMC research abstract and improved several Level 2 quiz distractors."
+      ],
+      "uncertain": [
+        "The 193-day survival result concerns 18 frogs in Interior Alaska, not a universal freezing duration or temperature limit for all wood frog populations.",
+        "The publisher blocked direct access; the primary study's abstract, including sample size, duration, glucose measurements, and survival, was independently read through Europe PMC rather than the full paper."
+      ],
+      "level1Differences": []
+    },
+    "american-toad": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Amphibian Species of the World: Anaxyrus americanus",
+          "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Bufonidae/Anaxyrus/Anaxyrus-americanus"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Anaxyrus americanus",
+          "url": "https://api.gbif.org/v1/species/match?name=Anaxyrus+americanus&strict=true"
+        },
+        {
+          "title": "Animal Diversity Web: American toad",
+          "url": "https://animaldiversity.org/accounts/Anaxyrus_americanus/"
+        },
+        {
+          "title": "American toad",
+          "url": "https://en.wikipedia.org/wiki/American_toad"
+        }
+      ],
+      "fixes": [
+        "Explained the tongue's role in capturing food in Level 2 and clarified that shelter is used during daytime rests, consistent with Animal Diversity Web.",
+        "Added the temperature dependence of egg development to Level 3, giving a mechanism for the reported three-to-twelve-day hatching interval.",
+        "Replaced several unrelated or biologically implausible distractors while preserving varied answer positions and the reasoning objectives."
+      ],
+      "uncertain": [
+        "Animal Diversity Web's range paragraph includes western United States and Mexican locations inconsistent with current AMNH taxonomy records. The levels appropriately retain the AMNH-supported eastern range.",
+        "Call-duration summaries vary: Animal Diversity Web gives 4 to 20 seconds, while Wikipedia's eastern-form account gives 6 to 30 seconds. The retained Level 3 duration is explicitly approximate, not a fixed limit."
+      ],
+      "level1Differences": []
+    },
+    "cane-toad": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian Museum: Cane toad",
+          "url": "https://australian.museum/learn/animals/frogs/cane-toad/"
+        },
+        {
+          "title": "Amphibian Species of the World: Rhinella marina",
+          "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Bufonidae/Rhinella/Rhinella-marina"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Rhinella marina",
+          "url": "https://api.gbif.org/v1/species/match?name=Rhinella+marina&strict=true"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Rhinella horribilis",
+          "url": "https://api.gbif.org/v1/species/match?name=Rhinella+horribilis&strict=true"
+        },
+        {
+          "title": "Cane toad",
+          "url": "https://en.wikipedia.org/wiki/Cane_toad"
+        }
+      ],
+      "fixes": [
+        "Replaced the unsupported root-feeding explanation of failed Australian biological control with the documented mismatch between beetles high on cane plants and poorly climbing toads; updated the linked reasoning question.",
+        "Corrected evidence attribution: the Australian Museum documents the 1935 introduction and subsequent spread, while the historical account supplies the cane-farm rationale.",
+        "Used the independently read GBIF accepted-species record for Rhinella horribilis and retained multiple for the scientific-name field, preserving Level 1's broader Central and South American scope.",
+        "Improved the species-split and predator-defense distractors without changing the correct answers."
+      ],
+      "uncertain": [
+        "Older cane-toad sources may combine Rhinella marina and Rhinella horribilis. Australian introduction, size, and development examples in these levels are specifically about R. marina, not automatically both species.",
+        "Australian Museum development times vary from about ten days in warm shallow water to longer than a month in colder areas; the retained month-long tadpole summary is approximate."
+      ],
+      "level1Differences": [
+        "Explain that the combined Central and South American native range uses the older broad cane-toad scope. Current AMNH separates South American, east-of-Andes Rhinella marina from the western relative R. horribilis, independently accepted by GBIF; Australia's introduced population is R. marina."
+      ]
+    },
+    "common-toad": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Froglife: Common toad",
+          "url": "https://www.froglife.org/who-we-are/common-toad-2/"
+        },
+        {
+          "title": "Amphibian Species of the World: Bufo bufo",
+          "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Bufonidae/Bufo/Bufo-bufo"
+        },
+        {
+          "title": "Amphibian Species of the World: Bufo spinosus",
+          "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Bufonidae/Bufo/Bufo-spinosus"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Bufo bufo",
+          "url": "https://api.gbif.org/v1/species/match?name=Bufo+bufo&strict=true"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Bufo spinosus",
+          "url": "https://api.gbif.org/v1/species/match?name=Bufo+spinosus&strict=true"
+        },
+        {
+          "title": "Common toad",
+          "url": "https://en.wikipedia.org/wiki/Common_toad"
+        }
+      ],
+      "fixes": [
+        "Removed the overly specific directional description of the parotoid glands, retaining the supported slanting-position comparison.",
+        "Replaced the single ten-day hatch figure with weather-dependent timing and Froglife's explicitly British two-to-four-week summary.",
+        "Retained multiple and the explanation that the older broad range includes Bufo spinosus, as supported by AMNH's separate species accounts and GBIF.",
+        "Revised Level 2 identification, feeding, and taxonomy distractors to use more plausible alternatives."
+      ],
+      "uncertain": [
+        "Wikipedia describes hatching after about ten days and pond departure around twelve weeks; Froglife gives two to four weeks to hatch and about sixteen weeks before legs begin growing. These accounts should not be treated as a single universal development schedule.",
+        "The molecular split and current ranges support distinct Bufo bufo and Bufo spinosus; an old common-toad locality cannot be assigned solely from its historical common name."
+      ],
+      "level1Differences": [
+        "Separate northwestern African spiny toads, Bufo spinosus, from European common toads, Bufo bufo. Current AMNH species accounts assign Morocco, Algeria, and Tunisia to B. spinosus, so the existing broad range needs an explicit scope explanation.",
+        "Qualify the ten-day hatching and twelve-week pond-departure figures as variable observations. Froglife reports substantially longer development in its British account, with timing dependent on local weather."
+      ]
+    },
+    "fire-salamander": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Amphibian Species of the World: Salamandra salamandra",
+          "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Caudata/Salamandridae/Salamandrinae/Salamandra/Salamandra-salamandra"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Salamandra salamandra",
+          "url": "https://api.gbif.org/v1/species/match?name=Salamandra+salamandra&strict=true"
+        },
+        {
+          "title": "Animal Diversity Web: Salamandra salamandra, reproductive observations",
+          "url": "https://animaldiversity.org/accounts/Salamandra_salamandra/"
+        },
+        {
+          "title": "Fire salamander",
+          "url": "https://en.wikipedia.org/wiki/Fire_salamander"
+        },
+        {
+          "title": "Schulte and colleagues, 2024: Stress response of fire salamander larvae differs between habitat types, full text",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10987980/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Specified that the 64-larva comparison measured hormone released into water, not direct internal hormone levels, and identified the German study's 2022 sampling.",
+        "Updated the reasoning question to match hormone release and preserved its distinction between an observed habitat difference and proof of a particular cause.",
+        "Replaced the blocked publisher citation with the independently read open full text and improved warning-color and elevation distractors."
+      ],
+      "uncertain": [
+        "The field comparison sampled two ponds and two streams in Kottenforst, Germany. Its hormone-release difference does not establish a universal ranking of all ponds and streams or isolate one causal factor.",
+        "The 250-to-1,000-meter elevation band is a commonly reported band, not the species' full possible elevation range.",
+        "Animal Diversity Web retains an older range extending into Africa and the Middle East; the levels instead follow current AMNH's European Salamandra salamandra range."
+      ],
+      "level1Differences": [
+        "Expand the range summary to western as well as central and southern Europe. Current AMNH records explicitly include Portugal, France, and Belgium; the existing wording omits this western part of the range."
+      ]
+    }
+  }
+}

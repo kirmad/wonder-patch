@@ -1,0 +1,465 @@
+[
+  {
+    "id": "free-fall-orbits",
+    "name": "Falling Around Earth",
+    "subject": "science",
+    "group": "science-physics",
+    "emoji": "🛰️",
+    "wiki": "Orbit",
+    "summary": "A satellite can fall all the way around Earth.",
+    "sections": {
+      "s1": [
+        "Picture a satellite high above Earth's round surface.",
+        "Its path bends as it moves around Earth.",
+        "We call that path an orbit."
+      ],
+      "s2": [
+        "Earth's gravity pulls the satellite toward Earth's middle.",
+        "Without that pull, the satellite would go straight ahead.",
+        "Its sideways motion carries it over Earth's curving surface.",
+        "Gravity bends that motion into a path around Earth."
+      ],
+      "s3": [
+        "The Moon follows an orbit around Earth.",
+        "People build other satellites and send them into orbit.",
+        "The International Space Station carries people around Earth."
+      ],
+      "s4": [
+        "Draw a big circle for Earth.",
+        "Draw a loop around it for the satellite's path.",
+        "Trace the loop without letting your finger touch Earth."
+      ],
+      "s5": [
+        "In orbit, astronauts can float inside their spacecraft.",
+        "They fall along with the spacecraft, not away from it.",
+        "Earth's gravity still pulls on them both."
+      ]
+    },
+    "facts": [
+      {"label": "Natural satellite", "value": "The Moon is a satellite that people did not build."},
+      {"label": "Path shape", "value": "An orbit can look like a stretched circle."}
+    ],
+    "words": {
+      "satellite": "An object that travels around another object in space",
+      "orbit": "A path an object takes around another in space",
+      "gravity": "A pull that draws things toward one another"
+    },
+    "quiz": [
+      {"q": "What keeps bending the satellite's path?", "choices": ["Earth's shadow", "Earth's gravity", "Earth's clouds"], "answer": 1, "why": "Gravity keeps pulling the satellite toward Earth's middle."},
+      {"q": "What helps a satellite keep missing Earth?", "choices": ["It stops above Earth", "It drops straight down", "It moves sideways fast enough"], "answer": 2, "why": "Its sideways motion carries it onward as it falls."},
+      {"q": "What falls along with the spacecraft in orbit?", "choices": ["The astronauts inside", "The clouds below", "The ground beneath"], "answer": 0, "why": "Gravity pulls the astronauts and their spacecraft together."}
+    ],
+    "tryIt": "Draw Earth and trace a satellite's loop around it.",
+    "related": ["magnetic-fields", "wave-patterns"],
+    "sources": [
+      {"title": "Wikipedia: Orbit", "url": "https://en.wikipedia.org/wiki/Orbit"},
+      {"title": "NASA: What Is an Orbit?", "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-an-orbit/"},
+      {"title": "NASA: What Is Microgravity?", "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-2/"}
+    ]
+  },
+  {
+    "id": "magnetic-fields",
+    "name": "Mapping a Magnetic Field",
+    "subject": "science",
+    "group": "science-physics",
+    "emoji": "🧭",
+    "wiki": "Magnetic field",
+    "summary": "Tiny compass needles help us map a magnet's reach.",
+    "sections": {
+      "s1": [
+        "Picture a bar magnet with little compasses around it.",
+        "The needles point different ways in different spots.",
+        "They turn even without touching the magnet."
+      ],
+      "s2": [
+        "A magnet has a magnetic field around it.",
+        "The field turns each little needle to line up.",
+        "The north tip points along the field at that spot."
+      ],
+      "s3": [
+        "Earth has its own magnetic field, too.",
+        "Hikers can use a compass to find their way.",
+        "A nearby magnet can turn the needle away from north."
+      ],
+      "s4": [
+        "Look at a drawing of compasses around a bar magnet.",
+        "Trace the curves that follow the needles' north tips.",
+        "Outside, arrows point from its north pole to its south pole."
+      ],
+      "s5": [
+        "We call the curves in this picture field lines.",
+        "There are no real threads stretched around the magnet.",
+        "The field is there even between the drawn lines."
+      ]
+    },
+    "facts": [
+      {"label": "Closer lines", "value": "On field maps, closer lines show stronger magnetic fields."},
+      {"label": "Loops", "value": "The lines loop back through the inside of the magnet."}
+    ],
+    "words": {
+      "compass": "A tool with a tiny magnet that turns",
+      "magnetic field": "An unseen effect that can turn a compass needle",
+      "field lines": "Curves we draw to show a field's direction"
+    },
+    "quiz": [
+      {"q": "Which needle tip shows the field's direction?", "choices": ["The north tip", "The south tip", "Neither tip"], "answer": 0, "why": "The north tip lines up with the field's direction."},
+      {"q": "What are the curves around the magnet?", "choices": ["Tiny wires", "Drawn field lines", "Threads of metal"], "answer": 1, "why": "We draw the curves to show an unseen field."},
+      {"q": "What can turn a compass needle away from north?", "choices": ["A paper map", "A pencil mark", "A nearby magnet"], "answer": 2, "why": "A nearby magnet has a field of its own."}
+    ],
+    "tryIt": "Trace one curve on a picture of a magnet's field.",
+    "related": ["electromagnets", "free-fall-orbits"],
+    "sources": [
+      {"title": "Wikipedia: Magnetic field", "url": "https://en.wikipedia.org/wiki/Magnetic_field"},
+      {"title": "OpenStax: Magnetic Fields and Magnetic Field Lines", "url": "https://openstax.org/books/college-physics-2e/pages/22-3-magnetic-fields-and-magnetic-field-lines"}
+    ]
+  },
+  {
+    "id": "electromagnets",
+    "name": "Magnets You Can Switch On",
+    "subject": "science",
+    "group": "science-physics",
+    "emoji": "🧲",
+    "wiki": "Electromagnet",
+    "summary": "Moving electric charges can make a coil act magnetic.",
+    "sections": {
+      "s1": [
+        "Picture a wire curled into loops like a spring.",
+        "Those loops make a shape called a coil.",
+        "Switch on the current, and the coil acts like a magnet."
+      ],
+      "s2": [
+        "Electric current means electric charges move through the wire.",
+        "The moving charges make a magnetic field around the wire.",
+        "The fields from each loop strengthen the field inside.",
+        "A magnet that works this way is an electromagnet."
+      ],
+      "s3": [
+        "Some cranes use electromagnets to pick up scrap steel.",
+        "With current flowing, the crane's magnet holds the steel.",
+        "The crane switches off the current to drop its load."
+      ],
+      "s4": [
+        "Draw loops of wire and add arrows along them.",
+        "Trace the arrows to follow the current through the coil.",
+        "Mark the space inside, where the fields add together.",
+        "A grown-up must supervise any work with real equipment.",
+        "Use only low-voltage learning equipment, never wall sockets."
+      ],
+      "s5": [
+        "A coil can make a field without any iron inside.",
+        "Putting iron inside the coil can make the field stronger.",
+        "The wire stops making its field when the current stops.",
+        "An iron core can stay a little magnetic afterward."
+      ]
+    },
+    "facts": [
+      {"label": "Power off", "value": "A fridge magnet does not need current to work."},
+      {"label": "Iron inside", "value": "The iron inside a coil is called a core."}
+    ],
+    "words": {
+      "coil": "Wire curled into a row of loops",
+      "current": "The flow of electric charges",
+      "electromagnet": "A magnet that uses electric current"
+    },
+    "quiz": [
+      {"q": "What makes a magnetic field around the wire?", "choices": ["The wire's color", "The air nearby", "Electric current"], "answer": 2, "why": "Moving electric charges make a field around the wire."},
+      {"q": "What can make the coil's field stronger?", "choices": ["Iron inside it", "Paper beside it", "Paint around it"], "answer": 0, "why": "An iron piece inside can strengthen the coil's field."},
+      {"q": "How does the crane drop the steel?", "choices": ["It curls the wire tighter", "It switches off the current", "It moves the steel higher"], "answer": 1, "why": "The wire stops making its field without current."}
+    ],
+    "tryIt": "Trace an arrow through each loop in a coil drawing.",
+    "related": ["magnetic-fields", "free-fall-orbits"],
+    "sources": [
+      {"title": "Wikipedia: Electromagnet", "url": "https://en.wikipedia.org/wiki/Electromagnet"},
+      {"title": "OpenStax: Magnetic Fields Produced by Currents", "url": "https://openstax.org/books/college-physics-2e/pages/22-9-magnetic-fields-produced-by-currents-amperes-law"}
+    ]
+  },
+  {
+    "id": "pressure-and-area",
+    "name": "Same Push, Different Pressure",
+    "subject": "science",
+    "group": "science-physics",
+    "emoji": "❄️",
+    "wiki": "Pressure",
+    "summary": "Wide snowshoes spread your push over more snow.",
+    "sections": {
+      "s1": [
+        "A narrow shoe can sink into soft snow.",
+        "A wide snowshoe helps you stay nearer the top.",
+        "Its wide bottom rests on a bigger patch of snow."
+      ],
+      "s2": [
+        "A push or a pull is a force.",
+        "Here, area means the size of the patch you touch.",
+        "Pressure tells how much push each bit of that patch gets.",
+        "The same push across more area gives less pressure."
+      ],
+      "s3": [
+        "Picture the same person standing still in each drawing.",
+        "The snowshoes spread that person's weight over more snow.",
+        "Spreading a push does not make the push smaller."
+      ],
+      "s4": [
+        "Compare drawings of a narrow sole and a snowshoe.",
+        "Color the parts that would rest on the snow.",
+        "Which drawing has the bigger patch of color?"
+      ],
+      "s5": [
+        "A smaller area can help when you want a dent.",
+        "Compare a crayon's pointed tip with its flat end.",
+        "Press each end gently into soft dough.",
+        "With the same push, the smaller tip can sink farther."
+      ]
+    },
+    "facts": [
+      {"label": "Same force", "value": "Sharing one push over more area lowers the pressure."},
+      {"label": "Small patch", "value": "A narrow sole presses on a smaller patch of snow."}
+    ],
+    "words": {
+      "force": "A push or a pull",
+      "area": "How much space a flat patch covers",
+      "pressure": "How much push each bit of a surface gets"
+    },
+    "quiz": [
+      {"q": "Which one presses on a bigger patch?", "choices": ["A crayon tip", "A wide snowshoe", "A narrow shoe sole"], "answer": 1, "why": "The wide snowshoe rests on more snow at once."},
+      {"q": "What happens when the same push spreads out?", "choices": ["The pressure goes down", "The pressure goes up", "The pressure stays the same"], "answer": 0, "why": "Each bit of the bigger patch gets less push."},
+      {"q": "What stays the same when you spread one push?", "choices": ["The size of the patch", "The pressure on each bit", "The whole force"], "answer": 2, "why": "Spreading the push does not change its total force."}
+    ],
+    "tryIt": "Color the bottoms of a drawn shoe and snowshoe.",
+    "related": ["pressure-underwater", "archimedes-principle"],
+    "sources": [
+      {"title": "Wikipedia: Pressure", "url": "https://en.wikipedia.org/wiki/Pressure"},
+      {"title": "OpenStax: Pressure", "url": "https://openstax.org/books/college-physics-2e/pages/11-3-pressure"}
+    ]
+  },
+  {
+    "id": "pressure-underwater",
+    "name": "Pressure Deeper Underwater",
+    "subject": "science",
+    "group": "science-physics",
+    "emoji": "🌊",
+    "wiki": "Hydrostatic pressure",
+    "summary": "In still water, deeper spots have higher pressure.",
+    "sections": {
+      "s1": [
+        "Picture a dot just under the pool's surface.",
+        "Now picture another dot close to the pool's floor.",
+        "The water pressure is higher at the deeper dot."
+      ],
+      "s2": [
+        "Your depth tells how far below the surface you are.",
+        "At a deeper spot, more water lies straight above you.",
+        "The weight of that taller stack adds more pressure."
+      ],
+      "s3": [
+        "Ocean water presses harder on things deep down.",
+        "Some underwater vehicles have strong walls to handle that pressure.",
+        "Those vehicles help people explore far below the waves."
+      ],
+      "s4": [
+        "Draw two pools side by side, both open to the air.",
+        "Give them the same still water and matching water levels.",
+        "Make one pool wide and the other narrow.",
+        "Mark a dot the same distance below each surface.",
+        "At those dots, the water pressure is the same."
+      ],
+      "s5": [
+        "Water does not push only from above.",
+        "It also pushes sideways against the pool's walls.",
+        "Water even pushes up against the bottom of a float."
+      ]
+    },
+    "facts": [
+      {"label": "What matters", "value": "Pool width does not set the pressure at a spot."},
+      {"label": "Same depth", "value": "In still pool water, pressure matches at the same depth."}
+    ],
+    "words": {
+      "depth": "How far down a spot is below the top",
+      "pressure": "How much push each bit of a surface gets"
+    },
+    "quiz": [
+      {"q": "Which dot has higher pressure in the pool?", "choices": ["The dot near the floor", "The dot near the surface", "Both dots match"], "answer": 0, "why": "The lower dot has a taller stack of water above."},
+      {"q": "Which drawn pool has more pressure at matching depths?", "choices": ["The wide pool", "The narrow pool", "Neither pool"], "answer": 2, "why": "The depths match, even though the widths differ."},
+      {"q": "How does water push against the pool's walls?", "choices": ["Only upward", "Sideways", "Only downward"], "answer": 1, "why": "Water presses against the walls as well as other surfaces."}
+    ],
+    "tryIt": "Draw two dots at different depths in a pool picture.",
+    "related": ["pressure-and-area", "archimedes-principle"],
+    "sources": [
+      {"title": "Wikipedia: Hydrostatic pressure", "url": "https://en.wikipedia.org/wiki/Hydrostatic_pressure"},
+      {"title": "NOAA: How Does Pressure Change With Ocean Depth?", "url": "https://oceanservice.noaa.gov/facts/pressure.html"},
+      {"title": "OpenStax: Variation of Pressure with Depth in a Fluid", "url": "https://openstax.org/books/college-physics-2e/pages/11-4-variation-of-pressure-with-depth-in-a-fluid"}
+    ]
+  },
+  {
+    "id": "archimedes-principle",
+    "name": "Weighing the Water an Object Moves Aside",
+    "subject": "science",
+    "group": "science-physics",
+    "emoji": "⚓",
+    "wiki": "Archimedes' principle",
+    "summary": "Weigh the spilled water to find the upward push.",
+    "sections": {
+      "s1": [
+        "Picture a stone going into a cup full of water.",
+        "The stone takes up space that water filled before.",
+        "Some water spills over the rim to make room."
+      ],
+      "s2": [
+        "The stone displaces water, or moves it aside.",
+        "Water gives the stone an upward push called buoyancy.",
+        "That push equals the weight of the water moved aside.",
+        "Other liquids and even gases give this kind of push."
+      ],
+      "s3": [
+        "Water pushes up on an anchor as it sinks.",
+        "The anchor weighs more than the water it moves aside.",
+        "The same rule works for things that float, too."
+      ],
+      "s4": [
+        "Imagine weighing a dry stone above a brimful cup.",
+        "The stone hangs from a scale above the water.",
+        "Lower it fully underwater without touching the cup.",
+        "Catch all spilled water in a bowl below.",
+        "Hold the stone still and weigh just that water.",
+        "The stone's scale reading drops by about that water's weight."
+      ],
+      "s5": [
+        "Only the part under water moves water aside.",
+        "A floating log still moves some water aside.",
+        "The water it moves aside weighs as much as the log."
+      ]
+    },
+    "facts": [
+      {"label": "Rule's name", "value": "This rule is named for Archimedes, an ancient Greek thinker."},
+      {"label": "Two weights", "value": "A sinking stone weighs more than the water it displaces."}
+    ],
+    "words": {
+      "displaces": "Takes up space and moves something else aside",
+      "buoyancy": "The upward push from a liquid or gas"
+    },
+    "quiz": [
+      {"q": "What weight matches the upward push on the stone?", "choices": ["The cup's weight", "The whole stone's weight", "The spilled water's weight"], "answer": 2, "why": "The spilled water shows how much water moved aside."},
+      {"q": "When does water push up on an anchor?", "choices": ["It pushes even while the anchor sinks", "It pushes only before the anchor gets wet", "It never pushes on an anchor"], "answer": 0, "why": "Things that sink still get an upward push."},
+      {"q": "Which part of a floating log moves water aside?", "choices": ["The part in the air", "The part under water", "Only the parts at the ends"], "answer": 1, "why": "The part under water takes up space water once filled."}
+    ],
+    "tryIt": "Lower a spoon into water and watch the level rise.",
+    "related": ["pressure-underwater", "surface-tension"],
+    "sources": [
+      {"title": "Wikipedia: Archimedes' principle", "url": "https://en.wikipedia.org/wiki/Archimedes%27_principle"},
+      {"title": "OpenStax: Archimedes' Principle", "url": "https://openstax.org/books/college-physics-2e/pages/11-7-archimedes-principle"}
+    ]
+  },
+  {
+    "id": "surface-tension",
+    "name": "The Springy Surface of Water",
+    "subject": "science",
+    "group": "science-physics",
+    "emoji": "💧",
+    "wiki": "Surface tension",
+    "summary": "Water's springy surface helps a little drop stay round.",
+    "sections": {
+      "s1": [
+        "Look at a picture of water drops on a leaf.",
+        "Some drops sit like round beads on the leaf.",
+        "They do not always spread into a flat puddle."
+      ],
+      "s2": [
+        "Water is made of tiny bits called molecules.",
+        "Water molecules pull on other water molecules nearby.",
+        "That pull helps the water's surface resist being stretched.",
+        "We call this effect surface tension."
+      ],
+      "s3": [
+        "A water strider is a small insect with long legs.",
+        "It can skim along the top of a pond.",
+        "Surface tension helps hold it up as it moves."
+      ],
+      "s4": [
+        "Look at a close picture of a water strider.",
+        "Find where the water bends under its feet.",
+        "Those little dents show the surface bending without breaking."
+      ],
+      "s5": [
+        "The surface acts a little like a stretchy skin.",
+        "But there is no separate sheet to peel off.",
+        "The surface is just the outside of the water."
+      ]
+    },
+    "facts": [
+      {"label": "Tiny dents", "value": "A strider's feet can leave dips in the water surface."},
+      {"label": "Drop shape", "value": "Surface tension helps small water drops keep a round shape."}
+    ],
+    "words": {
+      "molecules": "Tiny building blocks that make up things like water",
+      "surface tension": "The way a liquid's surface resists being stretched",
+      "water strider": "An insect that skims across the top of water"
+    },
+    "quiz": [
+      {"q": "What pulls on other water molecules nearby?", "choices": ["A sheet of skin", "Other water molecules", "A tiny stone"], "answer": 1, "why": "Nearby water molecules pull on one another."},
+      {"q": "What can you spot under a water strider's feet?", "choices": ["Round air bubbles", "Little piles of sand", "Small dents in the water"], "answer": 2, "why": "The surface bends where the insect's feet press."},
+      {"q": "What is the surface of the water?", "choices": ["The outside of the water itself", "A sheet you can peel off", "A frozen layer on every pond"], "answer": 0, "why": "The surface is water, not a separate skin."}
+    ],
+    "tryIt": "Put a water drop on wax paper and look closely.",
+    "related": ["archimedes-principle", "wave-patterns"],
+    "sources": [
+      {"title": "Wikipedia: Surface tension", "url": "https://en.wikipedia.org/wiki/Surface_tension"},
+      {"title": "USGS: Surface Tension and Water", "url": "https://www.usgs.gov/water-science-school/science/surface-tension-and-water"}
+    ]
+  },
+  {
+    "id": "wave-patterns",
+    "name": "Waves as Traveling Disturbances",
+    "subject": "science",
+    "group": "science-physics",
+    "emoji": "〰️",
+    "wiki": "Wave",
+    "summary": "A ripple can travel far while a float mostly bobs.",
+    "sections": {
+      "s1": [
+        "Picture a drop landing in a tray of still water.",
+        "Little rings spread out from where the drop lands.",
+        "Each moving ring is part of a ripple."
+      ],
+      "s2": [
+        "The drop sets a little patch of water moving.",
+        "That patch nudges the water beside it into motion.",
+        "As more patches move, the wave pattern travels outward."
+      ],
+      "s3": [
+        "Wind can start waves on a lake.",
+        "A floating leaf can bob as a wave passes.",
+        "The high part, called the crest, keeps moving past it."
+      ],
+      "s4": [
+        "Float a small leaf in a tray of still water.",
+        "Tap the water gently near one end of the tray.",
+        "The leaf bobs, moving up and down as ripples pass.",
+        "Watch each ripple move on beyond the floating leaf."
+      ],
+      "s5": [
+        "The leaf may slide a little as it bobs.",
+        "But the ripple can travel much farther than the leaf.",
+        "Watch both to see two different kinds of motion."
+      ]
+    },
+    "facts": [
+      {"label": "Wave starter", "value": "A falling drop can start ripples in still water."},
+      {"label": "Passing pattern", "value": "A crest can move on while a leaf mostly bobs."}
+    ],
+    "words": {
+      "ripple": "A small wave on a surface",
+      "crest": "The high part of a wave"
+    },
+    "quiz": [
+      {"q": "Where do the rings start in the tray?", "choices": ["At every edge at once", "Under the tray", "Where the drop lands"], "answer": 2, "why": "The falling drop moves the water where it lands."},
+      {"q": "What is the high part of a wave called?", "choices": ["The crest", "The bottom", "The edge"], "answer": 0, "why": "The crest is the high part that moves past."},
+      {"q": "What mostly happens to the leaf during a ripple?", "choices": ["It follows the ripple to the edge", "It bobs as the ripple passes", "It sinks to the bottom"], "answer": 1, "why": "The ripple can go much farther than the leaf."}
+    ],
+    "tryIt": "Tap shallow water and watch a small leaf bob.",
+    "related": ["surface-tension", "free-fall-orbits"],
+    "sources": [
+      {"title": "Wikipedia: Wave", "url": "https://en.wikipedia.org/wiki/Wave"},
+      {"title": "NOAA: Why Does the Ocean Have Waves?", "url": "https://oceanservice.noaa.gov/facts/wavesinocean.html"},
+      {"title": "OpenStax: Waves", "url": "https://openstax.org/books/college-physics-2e/pages/16-9-waves"}
+    ]
+  }
+]

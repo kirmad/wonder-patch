@@ -1,0 +1,86 @@
+{
+  "albertavenator": {
+    "checked": true,
+    "fixes": [
+      "Shorter and wider than in similar dinosaurs -> unusually short and wide within its own dinosaur family; the comparison concerns troodontid frontal bones, not all similar dinosaurs. Sources: https://en.wikipedia.org/wiki/Albertavenator (English Wikipedia API text), https://sciencesources.eurekalert.org/news-releases/511857",
+      "Skull defined only by head shape -> head bones surrounding and protecting the brain; clearer anatomical meaning, consistent with the skull-roof fossils described in https://en.wikipedia.org/wiki/Albertavenator"
+    ],
+    "unsure": [
+      "The approximately person-length comparison, feathers, two-legged movement, and possible hunting are reconstructions from relatives, not observations of a complete Albertavenator skeleton. The Royal Ontario Museum release supports the size comparison and reconstruction; exact size and diet remain unknown."
+    ]
+  },
+  "archaeornithoides": {
+    "checked": true,
+    "fixes": [
+      "Wikipedia-only source list -> added Bever and Norell's museum research supporting the explicitly uncertain troodontid relationship. Sources: https://en.wikipedia.org/wiki/Archaeornithoides (English Wikipedia API text), https://digitallibrary.amnh.org/server/api/core/bitstreams/89422e64-089b-4e29-9f2a-b1d3271aaf30/content (independently retrieved indexed research text)"
+    ],
+    "unsure": [
+      "Troodontid membership has only weak support in Bever and Norell's analysis. The text correctly presents it as possible rather than settled.",
+      "The 50 to 60 centimeter juvenile length is an estimate from head fragments, not a measured whole body. Pillow length is approximate; adult size and actual meals are unknown. Tooth gripping is a tentative functional inference, not preserved feeding evidence."
+    ]
+  },
+  "atrociraptor": {
+    "checked": true,
+    "fixes": [
+      "Around a door's height -> estimated body length close to a door's height; prevents a length estimate being mistaken for standing height. Source: https://en.wikipedia.org/wiki/Atrociraptor (English Wikipedia API text; estimated length 1.8 to 2 meters)",
+      "New skull finds suggest it might have been longer -> newer bones suggest a broader, sturdier skull; the university release supports skull robustness, not an increased body-length estimate. Source: https://www.eurekalert.org/news-releases/1156185"
+    ],
+    "unsure": [
+      "The two newly described skull-roof bones are tentatively assigned to Atrociraptor; the topic retains 'might'. Their assignment does not establish a new body length.",
+      "Feathers and hunting are anatomical inferences. Exact diet remains unknown. About 72 million years refers to the first specimen's rock interval, not every tooth tentatively assigned to this genus.",
+      "The CT paper's publisher blocked direct access; the independently fetched Wikipedia API article explicitly describes Powers and colleagues' 2022 CT examination of the specimen."
+    ]
+  },
+  "austroraptor": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Compared all prose, size and location facts, glossary definitions, and quiz keys with https://en.wikipedia.org/wiki/Austroraptor (English Wikipedia API text) and https://pmc.ncbi.nlm.nih.gov/articles/PMC2679073/. The first description supports approximately 5 meters; the Wikipedia article documents the later 6 meter estimate and the second specimen's hand and foot material.",
+      "Fish eating is a proposed interpretation of tooth shape, not preserved stomach contents. The quiz correctly asks what it might have eaten. The big-car comparison is approximate.",
+      "Detailed placement of unenlagiines varies among studies; the child-facing text avoids treating a disputed narrow classification as certain."
+    ]
+  },
+  "bambiraptor": {
+    "checked": true,
+    "fixes": [
+      "Roughly 75 million years ago in prose and facts -> Late Cretaceous; the newer formation-wide study dates deposition to about 82.4 to 74.4 million years ago, but its fetched abstract does not directly date this individual. Avoided both an unverified precise fossil age and Wikipedia's older 72 million year figure. Sources: https://en.wikipedia.org/wiki/Bambiraptor (English Wikipedia API text), https://par.nsf.gov/biblio/10565300-updating-upper-cretaceous-campanian-two-medicine-formation-montana-lithostratigraphic-revisions-new-ca-id-tims-pb-ages-calibrated-framework-dinosaur-occurrences",
+      "No feathers survived -> scientists found no feathers with these bones, followed by a separate sentence identifying inference from relatives; avoids confusing lack of preserved feathers with lack of feathers in life. Source: https://en.wikipedia.org/wiki/Bambiraptor",
+      "Unretrievable AMNH exhibition link -> removed from the source list; the museum returned HTTP 403, so it was not treated as independently verified evidence."
+    ],
+    "unsure": [
+      "Exact adult size and taxonomic identity remain debated; the young specimen may represent another named raptor, and some researchers question whether all assigned bones belong together.",
+      "The approximately one-meter length includes a reconstructed missing tail tip. Fast running, feathers, and possible lizard prey are explicitly presented as inferences."
+    ]
+  },
+  "boreonykus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Compared all claims, the rounded 73 million year age, glossary meaning, and quiz keys with https://en.wikipedia.org/wiki/Boreonykus (English Wikipedia API text). Independently retrieved indexed text of Bell and Currie's original paper supports the right frontal, ridge, Pipestone Creek bonebed, and tentative claw referrals: https://bioone.org/journals/journal-of-vertebrate-paleontology/volume-36/issue-1/02724634.2015.1034359/A-High-Latitude-Dromaeosaurid-Boreonykus-certekorum-gen-et-sp-nov/10.1080/02724634.2015.1034359.pdf",
+      "Closest relatives differ among analyses. The newer saurornitholestine interpretation is also described in the independently fetched https://www.geologypage.com/2026/12/atrociraptor-fossil-skull-bones-robust-raptor.html; no narrow subgroup is asserted in the topic.",
+      "Loose teeth and claws are referred material rather than a securely associated whole skeleton. Exact length and prey remain unknown; hunting is inferred from relatives. Direct publisher access to the original paper was blocked."
+    ]
+  },
+  "borogovia": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Compared all prose, the approximate 2 meter length, locations, glossary meaning, and quiz keys with https://en.wikipedia.org/wiki/Borogovia (English Wikipedia API text) and the independently fetched anatomical revision https://pmc.ncbi.nlm.nih.gov/articles/PMC8656384/.",
+      "Possible weight support by the second toe is an older functional suggestion, not a demonstrated behavior. The revision finds the unusual foot's function difficult to establish. The text appropriately uses 'may'.",
+      "Length and the sofa comparison are approximate reconstructions from partial lower limbs. Diet and facial appearance are not established by the known material."
+    ]
+  },
+  "buitreraptor": {
+    "checked": true,
+    "fixes": [
+      "Nearby rock layers date to about 111 to 106 million years ago -> Early Cretaceous, based on newly dated rocks; 111.4 million years dates a Candeleros ash bed, while 106.8 million years dates the overlying Huincul Formation. These are not measured first and last appearances of Buitreraptor. Source: https://bicyt.conicet.gov.ar/fichas/produccion/13239992",
+      "New estimates place its rocks in the Early Cretaceous -> new rock dates place it in the Early Cretaceous; identifies the basis of the revision simply. Sources: https://bicyt.conicet.gov.ar/fichas/produccion/13239992, https://en.wikipedia.org/wiki/Buitreraptor (English Wikipedia API text)",
+      "Each hand had three long, thin fingers -> three slender fingers reached out from each hand, in prose and quiz explanation; retained the verified anatomy with fresh wording. Source: https://en.wikipedia.org/wiki/Buitreraptor"
+    ],
+    "unsure": [
+      "The 2026 rock dates revise older ages, including the 90 million year date in the independently fetched 2005 Field Museum release: https://www.eurekalert.org/news-releases/636616. The topic follows the newer research without assigning an exact date to the skeleton.",
+      "The 1.5 meter total length and rooster-body comparison are approximate. Possible lizard prey and feathers are inferences; no feather fossils or actual meals are documented for this animal in the fetched sources.",
+      "All three quiz keys, tooth-edge and finger claims, fossil completeness, and glossary meanings were compared with the fetched Wikipedia text and Field Museum release. Narrow evolutionary placement is debated and is not asserted."
+    ]
+  }
+}

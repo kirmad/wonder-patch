@@ -1,0 +1,215 @@
+{
+  "digest": "990a6df72c5b72965fc934f821c31521af92b24ced9a262b295a625e366ed05a",
+  "entries": {
+    "leopard": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Panthera pardus",
+          "url": "https://animaldiversity.org/accounts/Panthera_pardus/"
+        },
+        {
+          "title": "Caching reduces kleptoparasitism in a solitary, large felid (Crossref abstract)",
+          "url": "https://api.crossref.org/works/10.1111%2F1365-2656.12654"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Panthera pardus",
+          "url": "https://api.gbif.org/v1/species/match?name=Panthera+pardus"
+        }
+      ],
+      "fixes": [
+        "Replaced the unavailable Europe PMC citation with the independently read Crossref abstract. It confirms 2,032 prey items, 104 leopards, 2013-2015, 51 percent hoisting, and more theft of unhoisted kills.",
+        "Replaced weak den-moving quiz distractors while retaining the answer supported by Animal Diversity Web's account of den changes and cub protection. Specified daily predator visit rates at comparable dens in the advanced evidence question to avoid confusing longer observation with greater detection risk.",
+        "Confirmed species-wide scope and all four classification fields against GBIF; no taxonomy change was needed."
+      ],
+      "uncertain": [
+        "The caching study concerns Sabi Sand, not every leopard population; its observational comparisons support reduced food theft without establishing a universal hoisting rate. The text retains that geographic limit."
+      ],
+      "level1Differences": []
+    },
+    "jaguar": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Panthera onca",
+          "url": "https://animaldiversity.org/accounts/Panthera_onca/"
+        },
+        {
+          "title": "San Diego Zoo Wildlife Alliance: Jaguar",
+          "url": "https://animals.sandiegozoo.org/animals/jaguar"
+        },
+        {
+          "title": "Panthera: Jaguar",
+          "url": "https://panthera.org/cat/jaguar"
+        },
+        {
+          "title": "The Use of Camera Traps and Auxiliary Satellite Telemetry to Estimate Jaguar Population Density in Northwestern Costa Rica (Crossref abstract)",
+          "url": "https://api.crossref.org/works/10.3390%2Fani12192544"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Panthera onca",
+          "url": "https://api.gbif.org/v1/species/match?name=Panthera+onca"
+        },
+        {
+          "title": "Animal Diversity Web: Acinonyx jubatus, comparative tail measurements",
+          "url": "https://animaldiversity.org/accounts/Acinonyx_jubatus/"
+        }
+      ],
+      "fixes": [
+        "Added nursing for about five to six months to both levels, supported independently by Animal Diversity Web and San Diego Zoo; eating meat does not imply immediate weaning.",
+        "Replaced the broad Europe PMC search with the exact study's independently read Crossref abstract. It confirms 19 identified jaguars, June 2016-June 2017, and auxiliary telemetry from one female.",
+        "Used 'side' instead of unexplained 'flank' in the younger quiz and improved distractors. Changed a diet prediction from fewer turtle sightings to actual scarcity, since sightings alone do not establish abundance.",
+        "Confirmed Panthera onca, Mammalia, Carnivora and Felidae through GBIF; retained the species' varied habitats rather than narrowing it to rainforest."
+      ],
+      "uncertain": [
+        "The Costa Rican study's telemetry involved one female; the text appropriately presents camera-placement bias as a concern, not proof of the true population sex ratio.",
+        "The Level 1 shortest-tail superlative lacks a defined comparison group. Overlapping tail ranges in the two Animal Diversity Web accounts do not establish a universal ranking."
+      ],
+      "level1Differences": [
+        "Revise life: 'Cubs drink milk for about three months' understates nursing duration. Both Animal Diversity Web's jaguar account and San Diego Zoo report nursing until about five to six months, overlapping with meat eating.",
+        "Qualify habitat's southwestern United States statement: Panthera describes lone dispersing males, with no recorded viable breeding population there for nearly a century. Avoid implying an established local breeding population.",
+        "Clarify or soften the shortest-tail claim in fun and its quiz, especially 'No other big cat has such a short tail.' Animal Diversity Web reports jaguar tails of 70-90 centimeters and cheetah tails of 60-80 centimeters; these accounts do not support that unqualified comparison. Define the intended group and measurement or describe the tail without a universal superlative."
+      ]
+    },
+    "cheetah": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Acinonyx jubatus",
+          "url": "https://animaldiversity.org/accounts/Acinonyx_jubatus/"
+        },
+        {
+          "title": "Smithsonian National Zoo: Cheetah",
+          "url": "https://nationalzoo.si.edu/animals/cheetah"
+        },
+        {
+          "title": "Panthera: Cheetah",
+          "url": "https://panthera.org/cat/cheetah"
+        },
+        {
+          "title": "Locomotion dynamics of hunting in wild cheetahs (NCBI abstract)",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=23765495&retmode=xml"
+        },
+        {
+          "title": "Animal behavior informed by history: Was the Asiatic cheetah an obligate gazelle hunter? (Crossref abstract)",
+          "url": "https://api.crossref.org/works/10.1371%2Fjournal.pone.0284593"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Acinonyx jubatus",
+          "url": "https://api.gbif.org/v1/species/match?name=Acinonyx+jubatus"
+        }
+      ],
+      "fixes": [
+        "Corrected 'stride' from one step to the distance covered before the same foot returns to the ground.",
+        "Replaced the uninformative observation that most runs were below the fastest run with the study's finding that most hunts used moderate speeds. NCBI confirms 367 predominantly hunting runs, five Botswana cheetahs and a recorded maximum of 93 kilometers per hour.",
+        "Qualified solid spotting with 'most' because Panthera documents king cheetahs with blotches and stripes within the same species.",
+        "Replaced weak younger-level quiz distractors and unavailable Europe PMC links with the NCBI study abstract and Crossref prey-study abstract actually read.",
+        "Confirmed the native Iranian population, historical mountain-prey evidence, and species-wide GBIF classification without treating Asiatic cheetahs as a separate species."
+      ],
+      "uncertain": [
+        "The cub mantle's camouflage function remains a proposed explanation, as reflected by 'may' in the text and Smithsonian's account.",
+        "The Botswana maximum is a measurement from five cheetahs, not the species' absolute speed limit; Smithsonian reports higher sprint capabilities, so it does not contradict Level 1's approximate 97 kilometers per hour."
+      ],
+      "level1Differences": []
+    },
+    "great-white-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: White shark",
+          "url": "https://www.fisheries.noaa.gov/species/white-shark"
+        },
+        {
+          "title": "Florida Museum: White shark",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/carcharodon-carcharias/"
+        },
+        {
+          "title": "Vertebral Bomb Radiocarbon Suggests Extreme Longevity in White Sharks",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0084006"
+        },
+        {
+          "title": "World Register of Marine Species: Carcharodon carcharias",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Carcharodon%20carcharias?like=false&marine_only=true"
+        },
+        {
+          "title": "Animal Diversity Web: Carcharodon carcharias, reproductive account",
+          "url": "https://animaldiversity.org/accounts/Carcharodon_carcharias/"
+        }
+      ],
+      "fixes": [
+        "Removed the New Zealand 1.45-meter preserved-pup claim, which was not substantiated by the cited museum page. Replaced it with the museum's documented newborn range of 109-165 centimeters.",
+        "Corrected both howWeKnow passages and the museum citation title so they no longer claim that this source documents a particular preserved specimen.",
+        "Replaced the unavailable age-study abstract with the primary PLOS article actually read; it confirms eight northwestern Atlantic sharks and an estimated 73-year-old male.",
+        "Clarified serrated teeth as having small points along their edges and replaced implausible quiz distractors.",
+        "Confirmed the WoRMS classification, including Elasmobranchii, Lamniformes and Lamnidae. NOAA independently supports the nursery sites, diet shift and partial internal warming."
+      ],
+      "uncertain": [
+        "The 73-year result is an estimated age for one regional study individual, not a typical lifespan or a directly observed birth-to-death record. The text retains that distinction."
+      ],
+      "level1Differences": []
+    },
+    "whale-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Whale shark",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/rhincodon-typus/"
+        },
+        {
+          "title": "An astronomical pattern-matching algorithm for computer-aided identification of whale sharks Rhincodon typus (Crossref abstract)",
+          "url": "https://api.crossref.org/works/10.1111%2Fj.1365-2664.2005.01117.x"
+        },
+        {
+          "title": "World Register of Marine Species: Rhincodon typus",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Rhincodon%20typus?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Replaced the unavailable Europe PMC link with the independently read Crossref abstract, which confirms the astronomy-derived matching method, over 90 percent correct matching in its test, and oblique-angle failures.",
+        "Replaced weak photo and diving quiz distractors while preserving the answer positions and evidence-based explanations.",
+        "Independently confirmed the museum's 1,928-meter dive record, 20 filtering pads, 1995 Taiwanese female with roughly 300 developing young, and prenatal 42-63-centimeter measurements.",
+        "Confirmed Rhincodon typus, Elasmobranchii, Orectolobiformes and Rhincodontidae against WoRMS; no classification correction was needed."
+      ],
+      "uncertain": [
+        "The pregnant female does not establish typical litter size or birth intervals; the prenatal measurements are not presented as measured newborn sizes.",
+        "The museum leaves the marking function unresolved, and a depth record alone cannot identify feeding behavior. These limits remain explicit."
+      ],
+      "level1Differences": []
+    },
+    "tiger-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Tiger shark",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/galeocerdo-cuvier/"
+        },
+        {
+          "title": "Ocean warming alters the distributional range, migratory timing, and spatial protections of an apex predator, the tiger shark (Crossref abstract)",
+          "url": "https://api.crossref.org/works/10.1111%2Fgcb.16045"
+        },
+        {
+          "title": "World Register of Marine Species: Galeocerdo cuvier",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Galeocerdo%20cuvier?like=false&marine_only=true"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Galeocerdo cuvier",
+          "url": "https://api.gbif.org/v1/species/match?name=Galeocerdo+cuvier"
+        }
+      ],
+      "fixes": [
+        "Added Atlantic scope to the younger-level warming result rather than implying identical worldwide movements.",
+        "Replaced the unavailable Europe PMC link with the independently read Crossref abstract; it confirms 2010-2019 western North Atlantic tracking, earlier and farther-north migration during warm periods, and complementary long-term capture records.",
+        "Replaced the tag question's unrelated distractors with competing geographic interpretations and changed the advanced embryo question to reasoning about evidence for additional nourishment.",
+        "Verified uterine-fluid nourishment without a placenta, 13-16-month gestation, 10-82 pups and 51-76-centimeter newborns against Florida Museum.",
+        "Retained the WoRMS family Galeocerdonidae while independently confirming the explicitly discussed alternative Carcharhinidae in GBIF; scientific name, class and order agree."
+      ],
+      "uncertain": [
+        "Family placement differs between authorities: WoRMS uses Galeocerdonidae, whereas GBIF and Florida Museum use Carcharhinidae. This is a classification-framework difference, not uncertainty about species identity.",
+        "The migration evidence is regional and does not establish identical responses in other oceans; the advanced account preserves that limit."
+      ],
+      "level1Differences": [
+        "Review the 'Requiem Sharks' shelf label if the site standardizes on the WoRMS family used in these levels. That label follows the Carcharhinidae placement retained by GBIF and Florida Museum, while WoRMS places this species in Galeocerdonidae. Do not describe the older placement as an undisputed error."
+      ]
+    }
+  }
+}

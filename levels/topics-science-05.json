@@ -1,0 +1,762 @@
+{
+  "light-bends": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A spoon resting in a glass can look crooked after you add water.",
+          "The part in the air still looks like it did before.",
+          "The part in the water seems to start in a different place.",
+          "The spoon has not changed shape; the light reaching you has changed paths."
+        ],
+        "s2": [
+          "Light travels more slowly through water than through air.",
+          "Refraction is the bending that happens when light crosses between them at a slant.",
+          "Your eyes receive the light only after it has turned.",
+          "The spoon seems to be where that last stretch of light points back."
+        ],
+        "s3": [
+          "A pool can look shallower than it really is.",
+          "Light from the bottom bends on its way into the air.",
+          "The bottom has not moved, even if it looks closer.",
+          "A lens uses curved surfaces to bend light, too.",
+          "A lens in eyeglasses can steer light to help the eye form a clearer picture."
+        ],
+        "s4": [
+          "Put a coin in an empty bowl and step back until the rim hides it.",
+          "Stay still while someone pours water gently into the bowl.",
+          "Stop pouring before the water reaches the rim.",
+          "See whether the water redirects light from the coin past the rim to your eyes."
+        ],
+        "s5": [
+          "A boundary is where two materials meet.",
+          "The flat surface of still water is a boundary between water and air.",
+          "Light heading straight up through that surface speeds up but does not turn.",
+          "A speed change does not always bring a change in direction."
+        ]
+      },
+      "words": {
+        "refraction": "a turn in a wave's path caused by a change in its speed",
+        "lens": "a clear piece shaped to steer light",
+        "boundary": "the place where two materials meet"
+      },
+      "quiz": [
+        {"q":"What changes when water makes a straight spoon look crooked?","choices":["The shape of the spoon","The path of the light","The position of the spoon"],"answer":1,"why":"Light from the underwater part turns at the surface."},
+        {"q":"How can adding water bring a hidden coin into view?","choices":["Light bends past the rim.","Water makes the coin wider.","Light begins passing through the bowl."],"answer":0,"why":"The water changes how light from the coin reaches your eyes."},
+        {"q":"Why might a pool bottom look closer than it is?","choices":["Water magnifies every distance equally.","Light reflects from the surface instead of the bottom.","Light leaves the water at a different angle."],"answer":2,"why":"Following the outgoing light backward gives the wrong depth."},
+        {"q":"What happens to light traveling straight up through a flat water surface?","choices":["It slows down and turns.","It speeds up without turning.","It speeds up and turns sideways."],"answer":1,"why":"At this angle, the speed changes but the direction does not."}
+      ],
+      "howWeKnow": [
+        "OpenStax shows how a simulated ray's angles can be measured on both sides of a surface.",
+        "A drawing of rays from underwater explains why the bottom can seem higher."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"OpenStax Physics: Refraction","url":"https://openstax.org/books/physics/pages/16-2-refraction"},
+        {"title":"OpenStax Physics: Lenses","url":"https://openstax.org/books/physics/pages/16-3-lenses"},
+        {"title":"Wikipedia: Refraction","url":"https://en.wikipedia.org/wiki/Refraction"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A clear pool can look shallower than a ruler shows it to be.",
+          "Apparent depth is the distance below the surface where an object seems to be.",
+          "Refraction is a change in a wave's direction when its speed changes.",
+          "Rays from the pool floor bend when they enter the air at a slant.",
+          "Tracing those outgoing rays backward places the floor at a shallower depth."
+        ],
+        "s2": [
+          "The normal is an imaginary line at right angles to the surface where a ray strikes.",
+          "The refractive index equals light's speed in empty space divided by its speed in a material.",
+          "For visible light, fresh water at 20 degrees Celsius has a refractive index near 1.33.",
+          "A ray entering water from air at a slant bends toward the normal.",
+          "A ray leaving water for air bends away from the normal if it passes through."
+        ],
+        "s3": [
+          "A curved eyeglass surface has a different normal at each point.",
+          "Parallel rays striking different points can therefore leave in different directions.",
+          "A converging lens is a clear piece shaped to bring rays parallel to its centerline together.",
+          "An eyeglass lens can change where incoming rays come to a focus.",
+          "The right lens helps bring the focus to the light-sensitive layer at the back of the eye."
+        ],
+        "s4": [
+          "Place a coin in a clear tub before adding water.",
+          "Stand a ruler next to the coin to measure how deep the water is above it.",
+          "Look at the coin almost straight down through the still surface.",
+          "From nearly straight above, its apparent depth should be about three quarters of the real depth.",
+          "Shift your viewpoint sideways to test whether the apparent position stays the same."
+        ],
+        "s5": [
+          "Air at different temperatures can have different refractive indices.",
+          "A hot road can create a layer of warmer air beneath cooler air.",
+          "Light from the sky can curve as it passes through those changing layers.",
+          "A mirage is a displaced image caused by bending light in air.",
+          "Light from the sky can reach you from below and look like a reflection off water.",
+          "The same changing air can blur images of stars seen through ground telescopes.",
+          "Astronomers measure this distortion using a nearby reference star.",
+          "Computer-controlled mirrors change shape to reduce the blur."
+        ]
+      },
+      "words": {
+        "apparent depth":"how far below a surface an object seems to lie",
+        "refraction":"a change in a wave's direction because its speed changes",
+        "normal":"a line perpendicular to a surface at a chosen point",
+        "refractive index":"the speed of light in a vacuum divided by its speed in a material",
+        "converging lens":"a clear optical part that brings parallel light rays together",
+        "mirage":"an image shifted by light bending in air"
+      },
+      "quiz": [
+        {"q":"A coin is 12 centimeters below still water. From almost straight above, what apparent depth is most likely?","choices":["About 9 centimeters","About 12 centimeters","About 16 centimeters"],"answer":0,"why":"Near a straight-down view, the apparent depth is about three quarters of the real depth."},
+        {"q":"A ray enters water from air along the normal. Which prediction fits?","choices":["It bends away from the normal.","It stays on the same line but slows down.","It stays on the same line at the same speed."],"answer":1,"why":"A ray crossing squarely changes speed without changing direction."},
+        {"q":"Why can a curved eyeglass surface steer parallel rays by different amounts?","choices":["The rays have different speeds in the air.","The material changes as you move across the surface.","The rays meet different parts of the surface at different angles."],"answer":2,"why":"The surface tilts differently from point to point, changing the angle to the normal."},
+        {"q":"If air right above a road cools to match the air higher up, what happens to the heat mirage?","choices":["It should weaken.","It should strengthen.","It should keep the same strength."],"answer":0,"why":"A smaller temperature difference reduces the change in refractive index that curves the rays."},
+        {"q":"Which observation best separates a depth illusion from actual movement of a coin?","choices":["The entire bowl weighs more after adding water.","A ruler shows the coin stays put while its image shifts as you move.","The coin looks bright under a larger lamp."],"answer":1,"why":"A fixed measured position and a shifting image show that the light path has changed."}
+      ],
+      "howWeKnow":[
+        "OpenStax gives measured refractive indices and an equation that predicts how angles change at a boundary.",
+        "Tracing rays backward gives an apparent depth about three quarters of the ruler depth for a nearly straight-down view.",
+        "The European Southern Observatory describes measuring atmospheric distortion with reference stars."
+      ],
+      "openQuestion":"How can ground telescopes correct refraction from rapidly shifting air across a wider patch of sky at once?",
+      "sources":[
+        {"title":"OpenStax Physics: Refraction","url":"https://openstax.org/books/physics/pages/16-2-refraction"},
+        {"title":"OpenStax Physics: Lenses","url":"https://openstax.org/books/physics/pages/16-3-lenses"},
+        {"title":"Wikipedia: Refraction","url":"https://en.wikipedia.org/wiki/Refraction"},
+        {"title":"European Southern Observatory: Adaptive Optics","url":"https://www.eso.org/public/teles-instr/technology/adaptive_optics/"}
+      ]
+    }
+  },
+  "rainbows": {
+    "2": {
+      "sections": {
+        "s1":[
+          "A shower can leave drops in the air while the Sun shines behind you.",
+          "You may see an arc where drops send colored light toward your eyes.",
+          "The arc is part of a circle, even if you see only its top.",
+          "A person standing elsewhere sees light from a different set of drops."
+        ],
+        "s2":[
+          "Refraction makes sunlight turn as it enters a drop.",
+          "Some of the light hits the back of the drop and bounces.",
+          "That bounce inside the drop is a reflection.",
+          "The light turns again as it leaves, and different colors turn by different amounts.",
+          "Red and violet reach your eyes from drops in different directions."
+        ],
+        "s3":[
+          "A rainbow does not need a whole rainstorm.",
+          "Mist near a fountain can supply enough drops on a sunny day.",
+          "The drops need sunlight, but they must be in front of you.",
+          "A shaded patch of mist will not make the same sunlit bow."
+        ],
+        "s4":[
+          "After a shower, look for an arc with the Sun behind you.",
+          "Notice how high the bow reaches above the horizon.",
+          "A lower Sun lets more of the rainbow's circle rise into view.",
+          "Compare the shape on two bright, showery days if you get the chance."
+        ],
+        "s5":[
+          "Sometimes a paler bow appears beyond the bright one.",
+          "Its light bounces twice before leaving the drops.",
+          "The extra bounce sends the returning colors out in a different order.",
+          "On that outer bow, red is the color nearest the bright bow."
+        ]
+      },
+      "words":{
+        "arc":"a curved part of a circle",
+        "refraction":"a turn in light's path as it changes speed",
+        "reflection":"a bounce of light off a surface",
+        "mist":"a cloud of tiny water drops near you"
+      },
+      "quiz":[
+        {"q":"Where are you most likely to see a rainbow in fountain spray?","choices":["In spray between you and the Sun","In shaded spray with the Sun behind you","In sunlit spray with the Sun behind you"],"answer":2,"why":"Sunlit droplets opposite the Sun can send rainbow light toward you."},
+        {"q":"What makes red and violet fan out instead of leaving in exactly the same direction?","choices":["The colors bend by different amounts.","The colors move the drops to different heights.","The colors make the drops different sizes."],"answer":0,"why":"The change in direction at a drop's surface depends on the light's color."},
+        {"q":"A faint outer arc has red on its inner edge. What likely happened to its light?","choices":["It crossed the drops without bouncing.","It bounced twice inside the drops.","It followed the same path as the brighter arc."],"answer":1,"why":"The second bounce makes an outer arc with the color order reversed."},
+        {"q":"If the Sun gets lower behind you while the drops stay sunlit, what usually changes?","choices":["More of the circle comes into view.","The bow loses its curved shape.","Less of the circle comes into view."],"answer":0,"why":"The center of the circle rises as the Sun drops."}
+      ],
+      "howWeKnow":[
+        "Weather Service ray drawings show sunlight turning at both crossings of a drop's surface.",
+        "A path with two bounces predicts the wider arc and its reversed colors."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"National Weather Service: How Do Rainbows Form?","url":"https://www.weather.gov/fgz/Rainbow"},
+        {"title":"Wikipedia: Rainbow","url":"https://en.wikipedia.org/wiki/Rainbow"}
+      ]
+    },
+    "3": {
+      "sections":{
+        "s1":[
+          "The center of a sunlit rainbow is opposite the Sun from your viewpoint.",
+          "The antisolar point is the direction exactly opposite the Sun from where you stand.",
+          "The primary bow is the main bright ring around that point.",
+          "Its red edge lies about 42 degrees from the antisolar point.",
+          "The ground usually hides the lower part of the ring."
+        ],
+        "s2":[
+          "Refraction is the turning of light when its speed changes as it crosses a surface at a slant.",
+          "Sunlight refracts as it enters a raindrop.",
+          "Internal reflection is a bounce off the drop's surface from inside.",
+          "Primary rainbow light reflects once before refracting again on its way out.",
+          "Dispersion is the spreading of colors because they refract by different amounts.",
+          "Different colors reach your eye most strongly from drops at different angles."
+        ],
+        "s3":[
+          "Sunlit fountain spray can return colored light along the same paths as a shower.",
+          "Moving sideways changes which drops lie at the right angle from your eye.",
+          "A person beside you receives rainbow light from a different set of drops.",
+          "From a high viewpoint, sunlit drops may lie below the horizon you would see from level ground.",
+          "Their light can reveal the lower arc if nothing blocks your view."
+        ],
+        "s4":[
+          "Face away from the Sun when you watch a rainbow.",
+          "Use the direction of your shadow as a clue to where the center lies.",
+          "On level ground, a shorter shadow usually means the Sun is higher.",
+          "With the Sun 30 degrees above the horizon, the primary bow's red crest is about 12 degrees above it.",
+          "From level ground, a Sun higher than 42 degrees usually puts the whole primary bow below the horizon."
+        ],
+        "s5":[
+          "The secondary bow is the fainter ring made by two internal reflections.",
+          "It appears roughly 50 degrees or more from the antisolar point.",
+          "Its red edge faces inward, unlike the red edge of the primary bow.",
+          "A rare twinned rainbow splits into two arcs that join at the base.",
+          "The two arcs of a twinned rainbow show the same color order.",
+          "Different sizes and shapes of falling drops may help explain the split."
+        ]
+      },
+      "words":{
+        "antisolar point":"the direction exactly opposite the Sun, which can lie below the horizon",
+        "primary bow":"the usually brighter rainbow formed by one bounce inside each contributing drop",
+        "refraction":"a turn caused by a change in light's speed",
+        "internal reflection":"a bounce off a surface while the light remains inside the material",
+        "dispersion":"the separation of colors because the light bends by different amounts",
+        "secondary bow":"the usually dimmer rainbow formed by two bounces inside each contributing drop",
+        "twinned rainbow":"a rainbow with two arcs that share a base and have the same color order"
+      },
+      "quiz":[
+        {"q":"With drops lit in the same part of the sky, what happens to the red crest as the Sun drops?","choices":["It moves lower.","It rises.","It stays at the same height."],"answer":1,"why":"The point opposite the Sun rises, carrying the center of the bow with it."},
+        {"q":"If every visible color bent equally at a drop's surface, what would the drop fail to do?","choices":["Turn any incoming light","Reflect any light internally","Separate colors into different directions"],"answer":2,"why":"Without differences in bending, the colors would leave together rather than fan out."},
+        {"q":"Two arcs share a base and both have red on the outer edge. Which explanation best matches?","choices":["A split primary bow","An ordinary primary and secondary bow","A full circular secondary bow"],"answer":0,"why":"A normal secondary bow does not join the primary at its base and reverses the colors."},
+        {"q":"Why might someone high above a waterfall see more of a rainbow than someone on level ground?","choices":["The drops lower the Sun's angle.","Sunlit drops below the observer can complete the circle.","The higher viewpoint makes the colors refract more strongly."],"answer":1,"why":"The lower arc can become visible when there are lit drops below the viewer and no obstacle blocks them."},
+        {"q":"Two friends move apart while looking at a spray rainbow. Which account best explains why they both see it?","choices":["A fixed group of drops sends the entire bow into both eyes.","The drops move sideways to follow each person.","Each friend sees light from drops at the right angles for their viewpoint."],"answer":2,"why":"A bow is set by angles relative to the viewer, not fixed to a particular set of drops."}
+      ],
+      "howWeKnow":[
+        "The Weather Service uses ray diagrams and measured bow angles to connect one and two reflections with different arcs.",
+        "The same color order in both branches helps distinguish observations of twinned bows from ordinary double rainbows."
+      ],
+      "openQuestion":"Which mixtures of drop sizes and shapes are most likely to make a twinned rainbow in a real shower?",
+      "sources":[
+        {"title":"National Weather Service: How Do Rainbows Form?","url":"https://www.weather.gov/fgz/Rainbow"},
+        {"title":"Wikipedia: Rainbow","url":"https://en.wikipedia.org/wiki/Rainbow"}
+      ]
+    }
+  },
+  "see-through-or-not": {
+    "2": {
+      "sections":{
+        "s1":[
+          "A clear window lets you pick out individual leaves on a tree.",
+          "A frosted window can look just as bright but hide the leaves' edges.",
+          "The bright patch tells you some light made it through.",
+          "Brightness alone does not tell you whether you can see a clear picture."
+        ],
+        "s2":[
+          "A transparent sheet passes light without spreading it much.",
+          "On its way through a translucent sheet, light can scatter in many directions.",
+          "Light from neighboring spots on an object can spread into overlapping patches.",
+          "An opaque sheet blocks nearly all visible light from passing through."
+        ],
+        "s3":[
+          "A clear folder can protect a drawing while leaving its details easy to see.",
+          "A frosted window lets daylight into a room without giving a sharp view.",
+          "A wooden door hides shapes because almost no light passes through it.",
+          "The door can still look bright because it sends some light back."
+        ],
+        "s4":[
+          "Draw a large letter next to a small letter on a white card.",
+          "Hold wax paper a little in front of the card and compare the two letters.",
+          "Move the wax paper closer to the card without moving your head.",
+          "Check whether less space lets you see the smaller letter more clearly."
+        ],
+        "s5":[
+          "A clear sheet does not have to be colorless.",
+          "A clear blue folder can make white paper underneath look blue.",
+          "The folder takes in some colors of light more than others.",
+          "The colors can change even when the edges of the letters stay sharp."
+        ]
+      },
+      "words":{
+        "transparent":"lets light through without blurring the view much",
+        "translucent":"lets light through but blurs the view",
+        "scatter":"to spread out in many directions",
+        "opaque":"blocks nearly all the light you could see through it"
+      },
+      "quiz":[
+        {"q":"A pane looks bright, but a tree behind it looks like a blur. Which description fits best?","choices":["Transparent and colorless","Opaque and shiny","Translucent and scattering"],"answer":2,"why":"Light passes through, but it spreads enough to hide the tree's details."},
+        {"q":"Which sheet would work best if you want to read a page through it?","choices":["Clear plastic","Frosted plastic","Thick cardboard"],"answer":0,"why":"Clear plastic lets light through without spreading it enough to blur the letters."},
+        {"q":"Through a blue folder, the letters look tinted but sharp. What changed most?","choices":["The shape of each letter","The mix of colors reaching your eyes","The distance light travels along the page"],"answer":1,"why":"The folder passes some colors more readily than others without blurring the edges much."},
+        {"q":"Why can a wooden door look bright even when you cannot see through it?","choices":["Some light bounces off the side you see.","Most light passes through from behind.","The door spreads light passing through into a clear image."],"answer":0,"why":"Looking bright from the front does not mean light is passing through the door."}
+      ],
+      "howWeKnow":[
+        "The University of Akron describes comparing how well you can see objects through different materials.",
+        "Checking both brightness and edges separates light passing through from a clear view."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"University of Akron: Can You See the Light?","url":"https://www.uakron.edu/polymer/agpa-k12outreach/lesson-plans/can-you-see-the-light"},
+        {"title":"Wikipedia: Transparency and Translucency","url":"https://en.wikipedia.org/wiki/Transparency_and_translucency"}
+      ]
+    },
+    "3": {
+      "sections":{
+        "s1":[
+          "A frosted pane can light a room while hiding the details of a face outside.",
+          "Transmission means light passes through a material.",
+          "Transmittance is the fraction of incoming light that makes it through.",
+          "Scattering sends light off in different directions.",
+          "Two panes could transmit 70 percent of incoming light and still scatter very different amounts."
+        ],
+        "s2":[
+          "Light crossing a smooth clear pane usually comes out in an orderly pattern.",
+          "Tiny tilts on a rough surface redirect rays at different angles.",
+          "Scattering can also happen when light crosses between tiny regions of different materials inside a sheet.",
+          "Absorption happens when a material takes in energy from light.",
+          "A sheet can absorb much of the incoming light but still pass the rest without much scattering."
+        ],
+        "s3":[
+          "A clear colored pane can transmit some colors more strongly than others.",
+          "If the pane scatters little light, the edges of an object behind it can remain sharp.",
+          "A frosted pane spreads light from one part of an object across a patch in your view.",
+          "Patches from neighboring parts overlap and obscure fine detail.",
+          "An opaque mirror blocks light from passing through but sends much of it back."
+        ],
+        "s4":[
+          "Draw thick and thin stripes on the same white card.",
+          "View the card through wax paper under steady room lighting.",
+          "Keep the card still while you move the sheet farther from it.",
+          "Contrast is the difference in brightness between light and dark parts of a picture.",
+          "At larger gaps, the thin stripes usually lose contrast before the thick ones.",
+          "That pattern suggests light from nearby stripes is spreading into the spaces between them."
+        ],
+        "s5":[
+          "A diffuser is a material that spreads light into many directions.",
+          "An object behind a thick diffuser can be invisible to a normal camera.",
+          "In 2020, researchers used short pulses of light to study objects behind a thick diffuser.",
+          "Their test used a foam sheet 2.54 centimeters thick.",
+          "Sensitive detectors measured when returning light arrived.",
+          "A computer used those timings to estimate the shape and position of the hidden objects.",
+          "That laboratory result alone does not establish performance in changing outdoor fog."
+        ]
+      },
+      "words":{
+        "transmission":"the passage of light through a material",
+        "transmittance":"the share of incoming light that passes through",
+        "scattering":"the redirection of light in different directions",
+        "absorption":"the transfer of energy from light into a material",
+        "contrast":"the difference in brightness between parts of an image",
+        "diffuser":"a material that spreads light in many directions"
+      },
+      "quiz":[
+        {"q":"Two sheets transmit 70 percent of the same incoming light. Why could only one give a sharp view?","choices":["A sharp view is impossible at 70 percent.","One sheet could scatter less of its transmitted light.","Both sheets must absorb all the light."],"answer":1,"why":"The fraction that gets through does not tell you which directions it travels."},
+        {"q":"Which result best shows that a sheet absorbs some light without scattering much?","choices":["Printed letters are brighter and blurrier.","Printed letters are dimmer and blurrier.","Less light passes through, little is reflected, and the letters still look sharp."],"answer":2,"why":"The missing light is not mostly reflected, while sharp edges show that light was not spread much."},
+        {"q":"What should happen if you pull wax paper away from thin stripes while keeping the rest of the setup fixed?","choices":["The stripes usually lose contrast.","The stripes usually become sharper.","The stripes usually look brighter than the white card."],"answer":0,"why":"A larger gap lets light from more neighboring parts overlap in the view through the sheet."},
+        {"q":"Why can a mirror show a sharp image without being transparent?","choices":["It transmits light in many directions.","It sends light back in an orderly way.","It absorbs all incoming light."],"answer":1,"why":"A mirror preserves a pattern in reflected light rather than in transmitted light."},
+        {"q":"Which evidence would best test whether a diffuser imaging method can also work outdoors?","choices":["A brighter photograph through clear glass","Another still image behind the same laboratory sheet","Accurate locations recovered for known objects through changing fog"],"answer":2,"why":"Changing fog is the new condition, and known positions let researchers measure errors."}
+      ],
+      "howWeKnow":[
+        "The University of Akron's comparison tests whether a material lights the far side and whether details remain visible.",
+        "A 2020 experiment recovered the shapes and positions of objects from timed returns of light passing through a diffuser."
+      ],
+      "openQuestion":"How well can cameras using timed light pulses recover object shapes through outdoor fog that thickens or moves during a measurement?",
+      "sources":[
+        {"title":"University of Akron: Can You See the Light?","url":"https://www.uakron.edu/polymer/agpa-k12outreach/lesson-plans/can-you-see-the-light"},
+        {"title":"Wikipedia: Transparency and Translucency","url":"https://en.wikipedia.org/wiki/Transparency_and_translucency"},
+        {"title":"Three-Dimensional Imaging Through Scattering Media Based on Confocal Diffuse Tomography","url":"https://doi.org/10.1038/s41467-020-18346-3"}
+      ]
+    }
+  },
+  "colors-in-light": {
+    "2": {
+      "sections":{
+        "s1":[
+          "Light that looks white can contain many colors traveling together.",
+          "A prism is a clear shape with flat sides that can spread those colors apart.",
+          "Catch the light on white paper to see a band of changing colors.",
+          "The prism sorts the colors rather than painting the light."
+        ],
+        "s2":[
+          "Light travels in waves, and wavelength tells how far apart their peaks are.",
+          "Different wavelengths bend by different amounts as light passes through the prism.",
+          "In a simple glass prism, violet usually bends farther from its original path than red.",
+          "The visible spectrum is the range of wavelengths our eyes can sense.",
+          "Sunlight's colors blend because it contains many wavelengths between the ones we name."
+        ],
+        "s3":[
+          "Raindrops can spread colors without having flat sides like a prism.",
+          "Light changes direction at the curved surface of each drop.",
+          "Different colors reach your eyes from different parts of the sky.",
+          "In the brightest bow, red lies farther outside than violet."
+        ],
+        "s4":[
+          "With a grown-up, aim a white flashlight through a narrow gap toward a clear prism.",
+          "Catch the light that comes out on a sheet of white paper.",
+          "Turn the prism a little at a time until the band shows up.",
+          "Watch the paper instead of looking into the flashlight.",
+          "The narrow gap helps keep neighboring colors from overlapping too much."
+        ],
+        "s5":[
+          "A prism cannot spread one wavelength into a whole band of wavelengths.",
+          "A beam made almost entirely of one wavelength makes a much narrower patch.",
+          "A color you see does not always come from a single wavelength.",
+          "Pink comes from a mixture, so it has no spot of its own."
+        ]
+      },
+      "words":{
+        "prism":"a clear shape with flat sides that can bend light",
+        "wavelength":"the distance from one wave peak to the next",
+        "visible spectrum":"the range of light wavelengths people can see"
+      },
+      "quiz":[
+        {"q":"What happens when white light passes through a prism and forms a band?","choices":["The prism separates colors already in the light.","The paper adds colors to the light.","The prism only bends the violet light."],"answer":0,"why":"The prism changes the directions of different colors by different amounts."},
+        {"q":"Why are there no sharp borders between neighboring colors in a smooth spectrum?","choices":["The prism swaps the ends of the band.","The band contains many wavelengths in between named colors.","Only the brightest colors make it to the paper."],"answer":1,"why":"The wavelengths vary gradually, so neighboring colors blend."},
+        {"q":"How should a beam made of nearly one wavelength compare with white light through the same prism?","choices":["It should cover a wider band.","It should have the same spread.","It should make a much narrower patch."],"answer":2,"why":"A narrow range of wavelengths gives the prism fewer directions to spread the light into."},
+        {"q":"Why can you see pink on a screen even though a prism's spectrum has no pink band?","choices":["A mixture of wavelengths can look pink.","Pink is too dim to see through glass.","Every violet wavelength turns pink outside a prism."],"answer":0,"why":"Some colors come from mixtures rather than any single wavelength in the spectrum."}
+      ],
+      "howWeKnow":[
+        "NASA shows an experiment where a prism sends the colors in white light in different directions.",
+        "Comparing the red and violet ends shows how much their paths have separated."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"NASA Science: Visible Light","url":"https://science.nasa.gov/ems/09_visiblelight/"},
+        {"title":"OpenStax Physics: Refraction","url":"https://openstax.org/books/physics/pages/16-2-refraction"},
+        {"title":"Wikipedia: Visible Spectrum","url":"https://en.wikipedia.org/wiki/Visible_spectrum"},
+        {"title":"National Weather Service: How Do Rainbows Form?","url":"https://www.weather.gov/fgz/Rainbow"}
+      ]
+    },
+    "3": {
+      "sections":{
+        "s1":[
+          "White light can contain many kinds of light traveling together.",
+          "Wavelength is the distance from one wave crest to the next.",
+          "The visible spectrum is the range of light wavelengths humans can usually detect.",
+          "A nanometer is one billionth of a meter.",
+          "Human vision commonly covers wavelengths around 380 to 700 nanometers.",
+          "The exact limits differ among viewers and viewing conditions.",
+          "Violet light is near the short end of that range."
+        ],
+        "s2":[
+          "Refraction is the turning of light as it crosses between materials at a slant and changes speed.",
+          "In ordinary prism glass, violet light travels slower than red light.",
+          "A typical glass prism therefore turns violet farther from the original direction than red.",
+          "Dispersion is the spreading of light because different wavelengths turn by different amounts.",
+          "A continuous range of wavelengths makes the colors grade smoothly into one another."
+        ],
+        "s3":[
+          "A spectrometer is an instrument that measures how much light arrives at different wavelengths.",
+          "An absorption line is a narrow dip where less light reaches the instrument than at nearby wavelengths.",
+          "Atoms in a star's outer layers can absorb light at particular wavelengths.",
+          "A pattern of dips can help identify which atoms absorbed light.",
+          "A color image alone can hide dips within the broad colors it records."
+        ],
+        "s4":[
+          "With an adult, use a prism to spread flashlight light onto white paper.",
+          "Look at the projected band rather than into the beam.",
+          "Compare the band made with a wide gap in front of the light and one made with a narrow gap.",
+          "A wide gap lets shifted copies of the band overlap more.",
+          "A narrow gap can make nearby parts of the spectrum easier to tell apart."
+        ],
+        "s5":[
+          "A spectrum can also describe how strongly a surface reflects different wavelengths.",
+          "Different minerals may leave different patterns in reflected light.",
+          "The Mars Reconnaissance Orbiter has used patterns of reflected light to study minerals on Mars.",
+          "Its spectrometer measured both visible and infrared light.",
+          "Infrared light has longer wavelengths than visible red.",
+          "Its finest maps sample patches about 18 meters across.",
+          "Airborne dust complicates the view because it scatters light before that light reaches the instrument."
+        ]
+      },
+      "words":{
+        "wavelength":"the distance between matching points in neighboring waves",
+        "visible spectrum":"the range of light wavelengths that humans can detect with their eyes",
+        "nanometer":"one billionth of a meter",
+        "refraction":"a change in light's direction caused by a change in speed",
+        "dispersion":"the separation of wavelengths as light bends by different amounts",
+        "spectrometer":"an instrument that measures light at different wavelengths",
+        "absorption line":"a narrow dip in a spectrum caused by light being absorbed"
+      },
+      "quiz":[
+        {"q":"Two narrow beams enter the same ordinary glass prism along the same path. Which should turn farther overall?","choices":["A 680-nanometer beam","A 410-nanometer beam","Both beams should turn by the same amount."],"answer":1,"why":"The shorter visible wavelength is nearer violet and generally turns more in ordinary prism glass."},
+        {"q":"Why would a prism with no difference in refraction across wavelengths fail to show a band of colors?","choices":["It would absorb the short wavelengths.","The light would no longer bend at the surfaces.","The wavelengths would leave together rather than fan out."],"answer":2,"why":"Dispersion requires different wavelengths to take different paths."},
+        {"q":"A star has several dips at the same wavelengths that a laboratory sample absorbs. What is the strongest conclusion?","choices":["The pattern supports the presence of the same kind of atom.","The star must have the same temperature as the sample.","The sample and the star must emit equally bright light."],"answer":0,"why":"A match across several dips is evidence for the absorber, not for the total brightness or temperature."},
+        {"q":"Why might a narrower gap make two nearby colors easier to distinguish on the paper?","choices":["It makes violet travel faster through glass.","It reduces the overlap of bands from different parts of the gap.","It adds wavelengths missing from the flashlight."],"answer":1,"why":"Overlap can wash out fine differences even though the prism still separates wavelengths."},
+        {"q":"What would best check whether a change in a Martian spectrum comes from airborne dust instead of a new surface mineral?","choices":["Use only the reddest pixel from one image.","Compare two entirely different sites during the same storm.","Compare repeated spectra of the same site in dusty and clearer conditions."],"answer":2,"why":"Repeating the measurement at one site helps separate the effect of the changing dust from the surface underneath."}
+      ],
+      "howWeKnow":[
+        "NASA illustrates the separation of visible wavelengths by a prism and describes dips measured in starlight.",
+        "The Mars Reconnaissance Orbiter uses a spectrometer to map differences among surface materials rather than relying on color photographs alone."
+      ],
+      "openQuestion":"Which combinations of wavelengths best separate the signatures of Martian surface minerals from changing airborne dust?",
+      "sources":[
+        {"title":"NASA Science: Visible Light","url":"https://science.nasa.gov/ems/09_visiblelight/"},
+        {"title":"OpenStax Physics: Refraction","url":"https://openstax.org/books/physics/pages/16-2-refraction"},
+        {"title":"NASA Science: Mars Reconnaissance Orbiter Science Instruments","url":"https://science.nasa.gov/mission/mars-reconnaissance-orbiter/science-instruments/"}
+      ]
+    }
+  },
+  "seeing-color": {
+    "2": {
+      "sections":{
+        "s1":[
+          "A red sock might look less bright under one lamp than under another.",
+          "The sock has not changed just because you carried it to another room.",
+          "The lamp may shine a different mix of colors onto the sock.",
+          "The sock can only send back some of the light it receives."
+        ],
+        "s2":[
+          "To reflect light is to send it back.",
+          "A red sock tends to reflect red light more strongly than many other colors.",
+          "Cones in your eyes are tiny cells that react to light.",
+          "Different types of cones respond more strongly to different parts of the light.",
+          "Your brain uses the pattern of signals from the cones to help you see color."
+        ],
+        "s3":[
+          "Color vision is how we tell colors apart.",
+          "A color pair that looks very different to you can look similar to someone else.",
+          "Some people have trouble telling certain reds and greens apart.",
+          "On a map, labels or different shapes can mark paths without relying on color."
+        ],
+        "s4":[
+          "Put a red sock beside a blue sock on a white sheet.",
+          "Compare the socks and the sheet near a window in daylight.",
+          "Move the whole set under a room lamp without changing the arrangement.",
+          "Notice whether the socks or the sheet seem to change color.",
+          "Look at the cloth, not the bright window or bulb."
+        ],
+        "s5":[
+          "Rods are cells in your eyes that work well in very dim light.",
+          "They can help you see the outline of a toy when a room is nearly dark.",
+          "Rods alone do not let you tell its colors apart.",
+          "When the room gets brighter, signals from cones help you see the colors again."
+        ]
+      },
+      "words":{
+        "reflect":"to send light back from a surface",
+        "cones":"light-sensing cells that help you see color",
+        "color vision":"the ability to tell colors apart",
+        "rods":"light-sensing cells that work especially well in dim light"
+      },
+      "quiz":[
+        {"q":"What can make a red sock look different under another lamp?","choices":["The lamp provides a different mix of light.","The sock changes into another fabric.","The sock stops needing light to be seen."],"answer":0,"why":"What reaches your eyes depends partly on which colors of light shine on the sock."},
+        {"q":"What could help readers who cannot tell two map colors apart?","choices":["Make both paths wider by the same amount.","Give the paths different labels or patterns.","Keep the colors but remove the map key."],"answer":1,"why":"Labels or patterns give readers another way to tell the paths apart."},
+        {"q":"In very dim light you see a toy's shape but not its colors. Which explanation fits best?","choices":["The toy stops reflecting any light.","Cones are doing most of the work.","Rods help you see, but cones get too little light to show colors well."],"answer":2,"why":"Rods are useful in dim light even when we can barely see colors."},
+        {"q":"What part of seeing color happens after light reaches the eye?","choices":["The lamp selects which light to give off.","The sock sends back part of the light.","The brain uses signals from light-sensing cells."],"answer":2,"why":"The brain uses those signals to build what you see."}
+      ],
+      "howWeKnow":[
+        "The National Eye Institute explains how light-sensing cells send information to the brain.",
+        "Measured responses show rods work well when light is too faint for clear color vision."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"National Eye Institute: How the Eyes Work","url":"https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work"},
+        {"title":"National Eye Institute: Color Blindness","url":"https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/color-blindness"},
+        {"title":"Wikipedia: Color Vision","url":"https://en.wikipedia.org/wiki/Color_vision"}
+      ]
+    },
+    "3": {
+      "sections":{
+        "s1":[
+          "Light that reaches your eye from a sock depends on the light shining on it.",
+          "Reflectance describes how much incoming light a surface sends back at each wavelength.",
+          "Changing the lamp changes the light available for the sock to reflect.",
+          "The sock's reflectance can stay the same even as its appearance changes.",
+          "Color constancy is the tendency to see an object as roughly the same color under different lighting."
+        ],
+        "s2":[
+          "The retina is the light-sensitive layer at the back of the eye.",
+          "Cones are cells in the retina that help the brain distinguish colors.",
+          "Most people have three types of cones that respond best to short, medium, or long wavelengths.",
+          "Their ranges overlap, so one wavelength can stimulate more than one cone type.",
+          "The brain uses differences in the cone signals to help determine what color you see."
+        ],
+        "s3":[
+          "Color vision deficiency means that some colors are harder to tell apart.",
+          "Some forms change how one of the cone types responds to light.",
+          "Then some reds and greens can produce cone signals that are harder to distinguish.",
+          "A graph with two colored lines can remain readable if one line is dashed.",
+          "The dash pattern helps because the graph no longer asks readers to rely only on color."
+        ],
+        "s4":[
+          "Compare the same colored fabric in ordinary daylight and under a room lamp.",
+          "Put the fabric on a white card so the light falls on both surfaces.",
+          "Notice whether the card still seems white even if the two light sources look different.",
+          "A nearby white surface can give a clue to the color of the lighting.",
+          "Even with that clue, two light sources need not make the fabric look exactly the same."
+        ],
+        "s5":[
+          "Rods are cells that are especially sensitive to faint light.",
+          "In very dim light, rods provide most of the signals we use to see.",
+          "Rods alone do not provide the comparisons needed for ordinary color vision.",
+          "Even in good light, people can disagree about the color of an object in a photo.",
+          "In 2017, researchers linked disagreements about a famous dress photo to how viewers interpreted its lighting.",
+          "A person's guesses about the light may change what color they attribute to the cloth.",
+          "This relationship does not prove that daily lighting habits caused the disagreements."
+        ]
+      },
+      "words":{
+        "reflectance":"the share of incoming light a surface sends back at each wavelength",
+        "color constancy":"the tendency to see the same object color when the lighting changes",
+        "retina":"the light-sensitive layer at the back of the eye",
+        "cones":"light-sensitive cells whose signals help the brain distinguish colors",
+        "color vision deficiency":"a difference in vision that makes some colors harder to distinguish",
+        "rods":"cells in the retina that respond especially well to faint light"
+      },
+      "quiz":[
+        {"q":"What could explain why a sock looks different under two lamps even though the fabric is unchanged?","choices":["The sock's reflectance must have changed.","The two lamps can supply different wavelengths for the sock to reflect.","The colored fabric gives off its own light under both lamps."],"answer":1,"why":"The same fabric reflects a share of what it receives, and the lamps can supply different mixes."},
+        {"q":"Why would a single cone response be a poor way to tell colors apart?","choices":["Each cone responds only to one exact wavelength.","A cone's signal directly names the color it detects.","Different wavelengths can produce the same strength of response in one cone."],"answer":2,"why":"Comparing the activity of several cone types supplies information that one cone cannot give."},
+        {"q":"Which observation is the best example of color constancy?","choices":["A white card still looks mostly white under a warmer lamp.","A blue toy becomes impossible to locate in the dark.","Two socks differ in color under the same lamp."],"answer":0,"why":"The card's perceived color stays similar even as the lighting changes."},
+        {"q":"What should happen when a room gets dim enough for rods to dominate?","choices":["Colors become easier to distinguish than shapes.","Some outlines stay visible while colors become harder to tell apart.","The colors grow clearer as all objects look brighter."],"answer":1,"why":"Rods work well with little light but do not supply the comparisons needed for ordinary color vision."},
+        {"q":"Which result would most support the idea that lighting clues help explain disagreements about a photo's colors?","choices":["The object looks the same to everyone after the image is made smaller.","Observers take longer to describe the photo when it has more details.","Changing only background lighting clues changes the reported color of the unchanged object patch."],"answer":2,"why":"If the patch stays the same, the change in reports points to how viewers interpret the surrounding light."}
+      ],
+      "howWeKnow":[
+        "Studies of light-sensitive cells show that the three cone types respond to overlapping ranges of wavelengths.",
+        "In the dress study, participants matched both the dress colors and the lighting they thought the photo showed.",
+        "Differences in their lighting matches helped explain differences in their dress color matches."
+      ],
+      "openQuestion":"How much does a person's usual exposure to daylight or indoor lighting shape their color judgments when a photograph gives conflicting clues?",
+      "sources":[
+        {"title":"National Eye Institute: How the Eyes Work","url":"https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work"},
+        {"title":"National Eye Institute: Color Blindness","url":"https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/color-blindness"},
+        {"title":"Wikipedia: Color Vision","url":"https://en.wikipedia.org/wiki/Color_vision"},
+        {"title":"What #theDress Reveals About the Role of Illumination Priors in Color Perception and Color Constancy","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC5812438/"}
+      ]
+    }
+  },
+  "sound": {
+    "2": {
+      "sections":{
+        "s1":[
+          "A guitar string moves back and forth after you pluck it.",
+          "That repeated motion is a vibration.",
+          "The moving string starts a sound wave in the air around it.",
+          "The wave can reach your ear even though the string stays on the guitar."
+        ],
+        "s2":[
+          "When a vibrating surface moves forward, it squeezes nearby air a little.",
+          "When the surface moves back, nearby air spreads out again.",
+          "These changes in how closely the air is packed move outward as a sound wave.",
+          "The air near the string does not have to travel across the room."
+        ],
+        "s3":[
+          "Air is not the only material that carries sound.",
+          "A small tap on one end of a table can send vibrations through the wood.",
+          "Water also carries sound, including calls made by whales.",
+          "Sound can travel at different speeds through different materials."
+        ],
+        "s4":[
+          "Rest two fingers lightly on the front of your throat.",
+          "Hum a comfortable note softly, then stop.",
+          "The small folds inside your throat vibrate while air flows past them.",
+          "Compare what you feel during the hum with what you feel afterward.",
+          "Pitch is how high or low the note sounds to you.",
+          "Faster vibrations usually make a higher note."
+        ],
+        "s5":[
+          "A perfect vacuum is a space with no matter to carry a vibration.",
+          "A sound wave cannot cross that empty space.",
+          "Light can cross the same gap, so seeing an event does not mean hearing it.",
+          "On Earth, a sound often gets weaker as it spreads through the air."
+        ]
+      },
+      "words":{
+        "vibration":"a repeated back-and-forth movement",
+        "sound wave":"a traveling disturbance that can make something vibrate",
+        "pitch":"how high or low a sound seems",
+        "vacuum":"a space with little or no matter"
+      },
+      "quiz":[
+        {"q":"What crosses the room when someone plucks a guitar string?","choices":["The string's back-and-forth movement as a traveling disturbance","A steady flow of air from the string to your ear","The whole vibrating string"],"answer":0,"why":"Nearby air wiggles as the disturbance spreads; the string stays in place."},
+        {"q":"You feel a tap through a wooden table. What carried it from the far end?","choices":["Air flowing along the tabletop","The whole table sliding toward you","Vibrations traveling in the wood"],"answer":2,"why":"A solid material can carry vibrations, just as air and water can."},
+        {"q":"Why does the buzz you feel in your throat fade when you stop humming?","choices":["Your fingers block the sound from leaving.","The folds no longer vibrate to make the note.","Your mouth keeps all the vibrations inside."],"answer":1,"why":"When you stop making the note, the vibration that you felt stops."},
+        {"q":"A device flashes and beeps. Which signal can cross a completely empty gap?","choices":["The flash but not the beep","Both the flash and the beep","The beep but not the flash"],"answer":0,"why":"Light can cross empty space; sound needs matter to carry it."}
+      ],
+      "howWeKnow":[
+        "OpenStax shows how squeezing and spreading air produces a wave from a moving string.",
+        "The hearing institute explains why moving folds in the throat produce the buzz of a hum."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"OpenStax Physics: Speed of Sound, Frequency, and Wavelength","url":"https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength"},
+        {"title":"NIDCD: Taking Care of Your Voice","url":"https://www.nidcd.nih.gov/health/taking-care-your-voice"},
+        {"title":"NOAA Ocean Service: How Far Does Sound Travel in the Ocean?","url":"https://oceanservice.noaa.gov/facts/sound.html"}
+      ]
+    },
+    "3": {
+      "sections":{
+        "s1":[
+          "A plucked string transfers some of its energy to nearby air.",
+          "A compression is a region where air is squeezed more tightly than usual.",
+          "A rarefaction is a region where the air is less tightly packed than usual.",
+          "Repeated motion of the string sets up alternating compressions and rarefactions.",
+          "The pressure pattern travels outward while the sound makes nearby air move back and forth."
+        ],
+        "s2":[
+          "A longitudinal wave makes particles move back and forth along the same line that the wave travels.",
+          "Sound traveling through air is a longitudinal wave.",
+          "Frequency is the number of wave cycles that pass each second.",
+          "One cycle per second is one hertz.",
+          "Higher frequency usually means a higher pitch for a steady tone.",
+          "Amplitude is the largest pressure change from the usual air pressure."
+        ],
+        "s3":[
+          "In air at 0 degrees Celsius, sound travels about 331 meters per second.",
+          "In fresh water at 20 degrees Celsius, it travels about 1,480 meters per second.",
+          "The speed depends on the material's density and how strongly it resists being squeezed.",
+          "With density unchanged, greater resistance to squeezing lets pressure changes travel faster.",
+          "Temperature can change the speed even if the material stays the same.",
+          "A perfect vacuum cannot carry sound because there are no particles to pass on the vibration."
+        ],
+        "s4":[
+          "Pluck a guitar string gently and listen to the note as it fades.",
+          "The note sounds quieter as the pressure changes at your ear get smaller.",
+          "The pitch usually stays close to the same as the amplitude fades.",
+          "Next, compare a soft pluck with a slightly firmer pluck on the same string.",
+          "Keep the string tuning and length the same to compare loudness without deliberately changing frequency."
+        ],
+        "s5":[
+          "The speed of sound in the ocean changes with depth as temperature and pressure change.",
+          "Sound rays can bend toward a layer where sound travels more slowly.",
+          "A sound channel is a region that guides sound by bending it back toward that slower layer.",
+          "Sounds can travel very long distances along such a channel.",
+          "Hydrophones are underwater microphones that can record distant whale calls.",
+          "Noise from ships may make some of those calls harder for other whales to hear."
+        ]
+      },
+      "words":{
+        "compression":"a region of higher pressure where particles are closer together",
+        "rarefaction":"a region of lower pressure where particles are farther apart",
+        "longitudinal wave":"a wave whose particles move along the same line as the wave's path",
+        "frequency":"the number of repeating cycles per second",
+        "hertz":"a unit equal to one cycle per second",
+        "amplitude":"the size of a wave's greatest change from its resting value",
+        "sound channel":"a layer that guides sound around a region where it moves more slowly"
+      },
+      "quiz":[
+        {"q":"A pulse crosses equal distances in air at 0 degrees Celsius and fresh water at 20 degrees Celsius. Which arrives first?","choices":["The pulse in air","The pulse in water","The two pulses arrive together."],"answer":1,"why":"In the stated conditions, the measured speed is larger in fresh water."},
+        {"q":"A steady guitar note fades but does not noticeably change pitch. Which change best explains that?","choices":["Amplitude falls while frequency stays nearly the same.","Frequency falls while amplitude stays the same.","Both quantities increase as the string stops moving."],"answer":0,"why":"Smaller pressure swings make the note quieter without necessarily changing the rate of vibration."},
+        {"q":"Which observation supports a traveling pressure pattern rather than a stream of air from a speaker?","choices":["The air is steadily swept away from the speaker.","A microphone responds only when a steady breeze reaches it.","Local air motion reverses direction while the disturbance reaches a distant microphone."],"answer":2,"why":"Sound produces local back-and-forth motion rather than requiring air to flow from the source to the microphone."},
+        {"q":"If a slow layer guides sound in the ocean, where should researchers start looking for a strong recording of a distant call?","choices":["Near the slow layer","Only at the water surface","Only far below the slow layer"],"answer":0,"why":"Bending toward the slower layer can keep the sound near it over long distances."},
+        {"q":"Which test isolates whether ship noise hides whale calls from a recording detector?","choices":["Compare call counts from different whale groups in quiet and noisy waters.","Mix identical recorded calls with quiet and noisy backgrounds, then compare the detector's success.","Compare two detectors using only recordings without ship noise."],"answer":1,"why":"Fixed calls isolate background noise's effect on the detector, but do not measure what living whales hear."}
+      ],
+      "howWeKnow":[
+        "OpenStax compares measured sound speeds in different materials and diagrams the pressure changes produced by a string.",
+        "NOAA describes how recordings from hydrophones show that calls can travel far in ocean sound channels."
+      ],
+      "openQuestion":"How does seasonal change in ocean sound channels alter how far whales can hear one another near busy shipping routes?",
+      "sources":[
+        {"title":"OpenStax Physics: Speed of Sound, Frequency, and Wavelength","url":"https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength"},
+        {"title":"NOAA Ocean Service: How Far Does Sound Travel in the Ocean?","url":"https://oceanservice.noaa.gov/facts/sound.html"},
+        {"title":"NOAA Fisheries: Ocean Noise","url":"https://www.fisheries.noaa.gov/national/science-data/ocean-noise"}
+      ]
+    }
+  }
+}

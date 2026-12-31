@@ -1,0 +1,82 @@
+{
+  "digest": "75a5796778dff2f28576f735a2725d89320b3f4295ba9bdb273d5ef5ac1d2c2f",
+  "entries": {
+    "coconut-palm": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Coconut",
+          "url": "https://en.wikipedia.org/wiki/Coconut"
+        },
+        {
+          "title": "PLOS ONE: Independent Origins of Cultivated Coconut in the Old World Tropics",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0021143"
+        }
+      ],
+      "fixes": [
+        "Used the encyclopedia's 4 to 6 metre frond range instead of an unnecessarily precise 5.5 metre example; omitted flower color not established by the independently read sources.",
+        "Made the separate thin seed coat explicit so the shell-versus-seed-coat reasoning question is supported by the lesson; clarified germination and the seedling's absorption of endosperm using the fruit anatomy account.",
+        "Identified the 2011 study's Pacific and Indo-Atlantic genetic groups rather than leaving their geography unspecified; independently confirmed 1,322 samples and the qualified Madagascar trade-route interpretation in the original paper.",
+        "Replaced the unread IFAS citation and the unverified best-germination claim with independently read anatomy and population-study evidence; revised Level 2 howWeKnow accordingly."
+      ],
+      "uncertain": [
+        "The 2011 study supports human-mediated mixing in the western Indian Ocean but does not determine every earliest island arrival or the exact contribution of drifting fruits; the open question retains that uncertainty."
+      ],
+      "level1Differences": []
+    },
+    "ginkgo-tree": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NC State Extension: Ginkgo biloba",
+          "url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/"
+        },
+        {
+          "title": "Wikipedia: Ginkgo biloba",
+          "url": "https://en.wikipedia.org/wiki/Ginkgo_biloba"
+        },
+        {
+          "title": "Nature Communications via Europe PMC: Resequencing 545 ginkgo genomes across the world reveals the evolutionary history of the living fossil",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6744486/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Replaced the Nature page, which returned a JavaScript challenge, with the original study's independently read Europe PMC full-text API URL.",
+        "Confirmed 545 trees from 51 populations in the 2019 study, its Chinese refugia evidence, and its inference of multiple introductions from eastern China; retained the existing qualified account.",
+        "Cross-checked branching leaf veins, seasonal leaf loss, separate pollen- and seed-producing trees, pollination versus fertilization, and fleshy seed coats rather than fruit against the botanical references; quiz keys remain consistent."
+      ],
+      "uncertain": [
+        "The encyclopedia describes continuing uncertainty about which Chinese stands are genuinely wild; the 2019 study also documents human movement within China, supporting retention of the wild-versus-planted open question.",
+        "Similar fossil leaves do not reliably distinguish every extinct species; both levels appropriately avoid treating an ancient fan-shaped leaf as proof of the modern species."
+      ],
+      "level1Differences": []
+    },
+    "african-baobab": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Oregon State University: Adansonia digitata",
+          "url": "https://landscapeplants.oregonstate.edu/plants/adansonia-digitata"
+        },
+        {
+          "title": "Wikipedia: Adansonia digitata",
+          "url": "https://en.wikipedia.org/wiki/Adansonia_digitata"
+        },
+        {
+          "title": "PLOS ONE: African Baobabs with False Inner Cavities: The Radiocarbon Investigation of the Lebombo Eco Trail Baobab",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0117193"
+        }
+      ],
+      "fixes": [
+        "Scoped the fruit-bat flower visits to West Africa in both levels, matching the geographical example in the independently read pollination account rather than implying identical pollinators throughout the range.",
+        "Verified juvenile undivided leaves, adult compound leaves, approximately 20 metre height, and leaf emergence before rain against Oregon State; the encyclopedia supports the usual five to seven leaflets and dry-season leaf loss.",
+        "Read the 2015 Lebombo study directly and confirmed Mozambique, five fused stems, the wood-age evidence for a growth-enclosed cavity, and an estimated oldest stem age around 1,400 years; retained the restriction to some hollow baobabs."
+      ],
+      "uncertain": [
+        "The approximately 1,400-year stem age is a radiocarbon-based reconstruction, not an exact observed planting date, as the 2015 study's sampling and age estimates make clear.",
+        "The checked sources support pollen transfer by bats but do not quantify how changed visit rates affect eventual seedling establishment across savannas; the open question does not supply an unsupported numerical prediction."
+      ],
+      "level1Differences": []
+    }
+  }
+}

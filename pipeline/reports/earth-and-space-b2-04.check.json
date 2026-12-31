@@ -1,0 +1,72 @@
+{
+  "ocean-salinity": {
+    "checked": true,
+    "fixes": [
+      "A kilogram of seawater holds about 35 grams of salt. -> Seawater averages about 35 grams of salt in each kilogram. Made the average explicit rather than implying every sample has this saltiness; Wikipedia Salinity, Definitions, fetched through the English Wikipedia API, https://en.wikipedia.org/wiki/Salinity; NOAA, https://oceanservice.noaa.gov/facts/whysalty.html.",
+      "How much salt is mixed into water. -> How much dissolved salt a certain amount of water holds. Clarified that salinity concerns concentration, not the total salt in an unspecified quantity; https://en.wikipedia.org/wiki/Salinity.",
+      "Independently checked the remaining claims, both facts, glossary, evaporation activity, and all three quiz answers: river inflow, evaporation leaving salt, rain dilution, rainy surface changes, melting ice, geographic differences, Mediterranean saltiness, and satellite measurements. Sources: English Wikipedia Salinity API text; NASA salinity science, https://salinity.oceansciences.org/science.htm; NOAA geographic and temporal salinity discussion, https://www.climate.gov/news-features/featured-images/shifting-ocean-surface-saltiness-2004-2013."
+    ],
+    "unsure": []
+  },
+  "nebulae": {
+    "checked": true,
+    "fixes": [
+      "You can spot it without a telescope under dark skies. -> With dark skies, your eyes alone can find this cloud. Reworded the Orion visibility fact away from the source's presentation; NASA Messier 42, https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-42/.",
+      "Independently checked every remaining claim, both facts, both glossary meanings, comparison activity, and all three quiz answers. English Wikipedia Nebula text fetched through the API supports gas, dust, gravitational clumping, and different nebula origins: https://en.wikipedia.org/wiki/Nebula. NASA Messier 42 supports Orion's sky-map location, new stars, and bright central region: https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-42/. NASA Messier 57 supports the Ring Nebula's appearance, Sun-like stellar remnant, and Lyra location: https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-57/. Wikipedia Nebula's planetary-nebula discussion supports expelled outer layers and illumination by the remaining hot core."
+    ],
+    "unsure": []
+  },
+  "protostars": {
+    "checked": true,
+    "fixes": [
+      "That glow does not mean steady hydrogen fusion has started. -> That glow does not mean steady core hydrogen fusion has started. Also made the matching quiz explicitly about steady hydrogen fusion rather than fusion generally. A protostar can have deuterium fusion without being a main-sequence star; English Wikipedia Protostar, Protostellar evolution, fetched through the API, https://en.wikipedia.org/wiki/Protostar.",
+      "Webb's picture of cloud L1527 -> Webb's near-infrared picture of L1527. Identified the view for which NASA explicitly describes the protostar as hidden behind the dark disk. Replaced the ESA source entry with the directly fetched NASA near-infrared article: https://science.nasa.gov/missions/webb/nasas-webb-catches-fiery-hourglass-as-new-star-forms/.",
+      "When tiny centers of atoms join and release energy. -> When centers of small atoms join and release energy. Limited the child-friendly fusion definition to light atoms; fusion of sufficiently heavy nuclei does not release energy. Sources: https://science.nasa.gov/universe/stars/ and English Wikipedia Protostar API text.",
+      "Independently checked all other sentences, both facts, all glossary meanings, inward-arrow activity, and all quiz choices and answer indices. Wikipedia Protostar API text supports inward collection, disk feeding, and energy from infalling matter. NASA's L1527 articles support the edge-on disk, Taurus location, opposite outflows, and cavities: https://science.nasa.gov/missions/webb/nasas-webb-catches-fiery-hourglass-as-new-star-forms/ and https://science.nasa.gov/missions/webb/nasas-webb-captures-celestial-fireworks-around-forming-star/. NASA Star Basics supports stable core hydrogen fusion as the main-sequence stage: https://science.nasa.gov/universe/stars/."
+    ],
+    "unsure": []
+  },
+  "main-sequence-stars": {
+    "checked": true,
+    "fixes": [
+      "Notice sunlight without looking at the Sun alone -> Added Keep your eyes away from the Sun itself. Made the safe approach to this daylight observation explicit and added its source; NASA eye-safety guidance, https://science.nasa.gov/eclipses/safety/.",
+      "When tiny centers of atoms join and release energy. -> When centers of small atoms join and release energy. Kept the shared fusion definition consistent and avoided claiming every fusion reaction releases energy; NASA Star Basics distinguishes energy-producing light-element fusion from energy-consuming heavier-element fusion: https://science.nasa.gov/universe/stars/.",
+      "Independently checked every remaining claim, both facts, all glossary meanings, core-labeling activity, and all three quiz answers. English Wikipedia Main sequence text fetched through the API supports core hydrogen-to-helium fusion, the long main-sequence lifetime, core hydrogen depletion, mass-dependent lifetimes, and slow brightening: https://en.wikipedia.org/wiki/Main_sequence. NASA Star Basics supports the Sun's stage, energy production and outward transport, and lower-mass stars' slower fuel use: https://science.nasa.gov/universe/stars/. NASA Star Types confirms the Sun's approximate age of 4.6 billion years and smaller main-sequence stars: https://science.nasa.gov/universe/stars/types/. Fusion combines atomic nuclei rather than oxygen-dependent chemical combustion."
+    ],
+    "unsure": []
+  },
+  "red-giants": {
+    "checked": true,
+    "fixes": [
+      "The core shrinks, but hydrogen still fuses in a layer outside it. -> The core shrinks and gets hotter. / Hydrogen still fuses in a layer around that core. Made the contrast between a heating core and cooling surface explicit, using shorter sentences; English Wikipedia Red giant, Characteristics and Stellar evolution, fetched through the API, https://en.wikipedia.org/wiki/Red_giant.",
+      "Joins tiny centers of atoms and releases energy. -> Joins centers of small atoms and releases energy. Kept the glossary consistent with the corrected light-atom fusion definition; NASA Star Basics, https://science.nasa.gov/universe/stars/.",
+      "Independently checked all remaining claims, both facts, all glossary meanings, before-and-after drawing activity, and all three quiz answers. Wikipedia Red giant API text supports Arcturus, core hydrogen depletion, shell fusion, expansion, cooler orange or red surfaces, and increased total luminosity despite surface cooling. NASA Star Types confirms naked-eye Arcturus, the Sun's red-giant stage billions of years ahead, and a Sun-like star leaving a white dwarf: https://science.nasa.gov/universe/stars/types/."
+    ],
+    "unsure": []
+  },
+  "white-dwarfs": {
+    "checked": true,
+    "fixes": [
+      "Fusion no longer powers the leftover core. -> Steady core fusion no longer powers this leftover center. Distinguished the ordinary cooling remnant from exceptional fusion events involving white dwarfs, including the supernovae discussed in this batch; English Wikipedia White dwarf and Supernova texts fetched through the API, https://en.wikipedia.org/wiki/White_dwarf and https://en.wikipedia.org/wiki/Supernova.",
+      "Independently checked every remaining sentence, both facts, both glossary meanings, gas-and-core drawing activity, and all three quiz answers. Wikipedia White dwarf API text confirms residual heat, Earth-like size, high density, gradual dimming and reddening, and Sirius B as the nearest known example. NASA Star Types independently supports a Sun-like star's exposed core, the large mass compared with Earth, cooling over billions of years, varied visible colors, and the need for a telescope: https://science.nasa.gov/universe/stars/types/. NASA Star Basics supports outer-layer loss and a possible surrounding planetary nebula: https://science.nasa.gov/universe/stars/."
+    ],
+    "unsure": []
+  },
+  "supernovae": {
+    "checked": true,
+    "fixes": [
+      "Gas from a nearby star can set off rapid fusion inside it. -> A nearby partner star can add gas to it. / Enough added gas can trigger a sudden burst of fusion. Clarified that the donor is a companion and that gas transfer can, rather than must, trigger a supernova. Updated the corresponding quiz question, correct choice, and explanation; English Wikipedia Supernova API text, https://en.wikipedia.org/wiki/Supernova; NASA, https://spaceplace.nasa.gov/supernova/en/.",
+      "A crushed core can remain as a neutron star. -> A massive star's collapsed core can remain as a neutron star. Tied the remnant to the massive-star path rather than implying both described explosions leave neutron stars; English Wikipedia Supernova and Neutron star API texts, https://en.wikipedia.org/wiki/Supernova and https://en.wikipedia.org/wiki/Neutron_star.",
+      "Independently checked all other claims, both facts, glossary definitions, expanding-arrow activity, and all three quiz answers. NASA Messier 1 confirms the Crab explosion's observation in 1054, Chinese daytime observations, the expanding gas, and the central neutron star: https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-1/. Wikipedia Supernova API text and NASA's supernova article support massive-core collapse, white-dwarf transfer or merger paths, fading brilliance that can exceed a galaxy's, and the fact that most stars do not become supernovae. NASA Star Basics supports a Sun-like star shedding its layers instead: https://science.nasa.gov/universe/stars/."
+    ],
+    "unsure": []
+  },
+  "neutron-stars": {
+    "checked": true,
+    "fixes": [
+      "Draw a line from one end to the other. / Draw a circle with that line across its middle. -> Measure Manhattan's length with a paper strip, use that strip for the circle's width, and keep the circle and map at the same scale. Made the city comparison reproducible and explicitly approximate rather than an exact size claim. Updated the activity to copy the map's blocks into the circle and the quiz explanation to give the approximate 20-kilometer width; English Wikipedia Neutron star API text, https://en.wikipedia.org/wiki/Neutron_star; NASA Star Types, https://science.nasa.gov/universe/stars/types/.",
+      "Independently checked all remaining claims, both facts, glossary meanings, and all quiz choices and answer indices. Wikipedia Neutron star API text supports a collapsed massive-star core, roughly 10-kilometer radius, typically more than a solar mass, density, rotation, and detectable beams. NASA Star Types corroborates the Manhattan comparison and radio or X-ray observations. NASA Messier 1 confirms the Crab's central neutron star and approximately 30 pulses each second, consistent with about 30 rotations each second: https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-1/."
+    ],
+    "unsure": []
+  }
+}

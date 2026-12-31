@@ -1,0 +1,495 @@
+{
+  "alloys": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A shiny spoon might look like it contains just one kind of metal.",
+          "Many spoons are made from an alloy, a metal mixed with other elements.",
+          "An element is a basic kind of matter, such as iron or copper.",
+          "Mixing elements can change how easily the finished material bends or scratches."
+        ],
+        "s2": [
+          "An atom is a tiny piece of an element.",
+          "Atoms in many metals are packed in rows.",
+          "Adding atoms of a different size can push those rows out of line.",
+          "That change can make it harder for the metal to bend and stay bent."
+        ],
+        "s3": [
+          "Copper and zinc make brass, which can be shaped into instruments.",
+          "Traditional bronze gets its hardness from adding tin to copper.",
+          "Makers can pour melted bronze into a mold, a hollow form that gives it shape.",
+          "When the mix cools and hardens, it keeps the shape of the mold."
+        ],
+        "s4": [
+          "Imagine two strips shaped alike, one made of pure copper and one made of bronze.",
+          "Which strip would need a stronger push to leave a bend?",
+          "A fair comparison would use strips of the same thickness.",
+          "A thicker strip might be harder to bend because of its shape alone."
+        ],
+        "s5": [
+          "Carbon is not a metal, but it helps turn iron into steel.",
+          "Carbon atoms are small enough to fit between iron atoms.",
+          "Even a little carbon can change how easily the metal bends.",
+          "Not all steel has the same mix, so not all steel behaves alike."
+        ]
+      },
+      "words": {
+        "alloy": "A material made by combining a metal with at least one other element",
+        "element": "A basic kind of matter made of one kind of atom",
+        "atom": "A tiny unit of an element",
+        "mold": "A hollow form that shapes a material as it hardens"
+      },
+      "quiz": [
+        {"q": "Why might two copper mixtures bend differently?", "choices": ["They have different added elements.", "They both contain copper.", "They are both solid."], "answer": 0, "why": "Added elements can change how easily the metal bends."},
+        {"q": "Which pair makes the fairest bending comparison?", "choices": ["A thick bronze strip and a thin copper strip", "Copper and bronze strips of the same size", "A copper wire and a bronze sheet"], "answer": 1, "why": "Matching the shapes makes it easier to compare the materials."},
+        {"q": "Why can carbon fit between iron atoms?", "choices": ["Its atoms are the same size as iron atoms.", "Its atoms squeeze iron atoms closer together.", "Its atoms are small enough."], "answer": 2, "why": "Small carbon atoms can fit in gaps between larger iron atoms."},
+        {"q": "Why does a bronze object take the shape of its mold?", "choices": ["The metal takes its shape after it leaves the mold.", "The liquid mix hardens inside the mold.", "The hardened mix spreads into the shape of the mold."], "answer": 1, "why": "The mold holds the melted mixture in place until it becomes solid."}
+      ],
+      "howWeKnow": [
+        "Comparisons of copper and tin bronze show that adding tin can make copper harder.",
+        "Descriptions of steel show where small carbon atoms can sit among iron atoms."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Alloy", "url": "https://en.wikipedia.org/wiki/Alloy"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "An alloy is a metallic material made by combining a metal with one or more other elements.",
+          "Its composition tells you which elements it contains and how much of each is present.",
+          "A metal's ductility tells you how far it can stretch before breaking.",
+          "Adding carbon to iron can increase strength at the cost of some ductility.",
+          "An alloy that suits one job may be a poor choice for another."
+        ],
+        "s2": [
+          "A crystal lattice is a repeating set of positions inside a solid.",
+          "In a substitutional alloy, some added atoms take positions normally occupied by atoms of the main metal.",
+          "Zinc can replace some copper atoms in brass.",
+          "In an interstitial alloy, smaller atoms instead occupy gaps between the main metal's atoms.",
+          "Carbon can occupy gaps between iron atoms in steel.",
+          "Atoms of different sizes can distort the surrounding lattice.",
+          "Those distortions can make it harder for the material to change shape permanently."
+        ],
+        "s3": [
+          "The name steel covers many recipes rather than one fixed composition.",
+          "Some steels need to bend back repeatedly without taking on a permanent bend.",
+          "A spring is one example of an object that needs this behavior.",
+          "Other steels are chosen for cutting tools that need to keep a hard edge.",
+          "A hard surface by itself does not tell you how a part will behave under repeated bending.",
+          "In recycled aluminum, leftover iron can form particles whose shapes affect how the metal handles a load."
+        ],
+        "s4": [
+          "Imagine comparing two steel samples to see how carbon content affects bending.",
+          "Start with pieces that have the same length, width, and thickness.",
+          "Their heating and cooling history should also match.",
+          "Compare the force required to leave each sample bent after the force is removed.",
+          "If both the recipe and cooling history differed, either difference could help explain the result."
+        ],
+        "s5": [
+          "In 1906, Alfred Wilm discovered that an aluminum alloy could get harder after sitting for a while.",
+          "In some alloys, atoms can slowly gather into tiny solid particles after quick cooling.",
+          "These particles can get in the way when parts of the surrounding lattice try to shift.",
+          "The metal can therefore harden without anyone changing the recipe.",
+          "Testing a sample at only one time can miss this change."
+        ]
+      },
+      "words": {
+        "alloy": "A metallic material containing a metal and at least one other element",
+        "composition": "The ingredients of a material and the amount of each",
+        "ductility": "How much a material can stretch before breaking",
+        "crystal lattice": "A repeating arrangement of positions inside a solid",
+        "substitutional alloy": "An alloy with some atoms in place of the main metal's atoms",
+        "interstitial alloy": "An alloy with small atoms in gaps between the main metal's atoms"
+      },
+      "quiz": [
+        {"q": "A brass model replaces some copper atoms with larger zinc atoms. How could this help explain greater hardness?", "choices": ["The zinc forms a protective layer only on the surface.", "The added atoms let the rows slide more easily.", "The added atoms distort the lattice, making permanent shape changes harder."], "answer": 2, "why": "The different atom sizes disturb the regular arrangement and can resist permanent changes of shape."},
+        {"q": "Two steels differ in both recipe and cooling method. Why can't a bending test isolate the effect of carbon?", "choices": ["Cooling can also change how steel bends.", "Using the same shape removes the effect of cooling.", "Matching the samples' masses would isolate the carbon effect."], "answer": 0, "why": "The test changes two factors that could both affect how steel behaves."},
+        {"q": "Why might a cooled alloy have greater measured hardness a few days later?", "choices": ["Its surface became smoother during storage.", "Tiny solid particles have formed inside it.", "Its larger metal grains have all become easier to bend."], "answer": 1, "why": "Particles that form over time can hinder shifts in the surrounding lattice."},
+        {"q": "A spring must return to its starting shape. Which observation best supports choosing a sample for it?", "choices": ["It has the shiniest surface.", "It stretches far before finally breaking.", "It returns to shape after many bends."], "answer": 2, "why": "Repeated recovery directly tests the behavior a spring needs."},
+        {"q": "Two samples have the same recipe but different hardness. What is worth checking next?", "choices": ["How they were heated and cooled", "Whether the harder one has a shinier surface", "Whether the larger sample contains more metal in total"], "answer": 0, "why": "Heating and cooling can change an alloy's internal structure without changing its composition."}
+      ],
+      "howWeKnow": [
+        "Wilm compared hardness at different times after cooling and found that the alloy hardened while it sat.",
+        "The reference describes different atom positions in brass and steel, showing that alloys need not share one arrangement."
+      ],
+      "openQuestion": "How can engineers keep recycled aluminum alloys strong and easy to shape when the mix of leftover elements varies?",
+      "sources": [
+        {"title": "Wikipedia: Alloy", "url": "https://en.wikipedia.org/wiki/Alloy"},
+        {"title": "Impurity-Tolerance Design and Strengthening–Toughening Strategies in Recycled Aluminium Alloys", "url": "https://doi.org/10.3390/cryst16100667"}
+      ]
+    }
+  },
+  "rusting": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Rust forms when iron reacts with oxygen in the presence of water.",
+          "A rusty flake can break away and uncover fresh metal.",
+          "More rust can form on the iron that is now bare.",
+          "Scientists call damage from reactions like these corrosion."
+        ],
+        "s2": [
+          "Oxygen is a gas in the air that can also mix into water.",
+          "A thin layer of water lets tiny charged particles move across the surface.",
+          "This movement helps reactions that change iron into new materials.",
+          "Salt dissolved in water often makes these reactions happen faster."
+        ],
+        "s3": [
+          "Road salt can make wet steel parts on a car rust faster.",
+          "Steel can rust because iron is its main ingredient.",
+          "Paint adds a barrier, or cover, between steel and its surroundings.",
+          "A chip in the paint gives water a path to the steel."
+        ],
+        "s4": [
+          "Look at photos of painted iron that has been outdoors.",
+          "Compare a place where paint has chipped with a place where it looks smooth.",
+          "Look for rusty streaks that start at the chipped spot.",
+          "The streak shows where rust washed down, not necessarily everywhere iron was lost."
+        ],
+        "s5": [
+          "Some outdoor steel gets a coating made of a metal called zinc.",
+          "That coating acts like a shield while it covers the steel.",
+          "Zinc can also react instead of the iron near a small scratch.",
+          "The shield cannot keep doing that after the nearby zinc is used up."
+        ]
+      },
+      "words": {
+        "corrosion": "Damage caused when a metal reacts with its surroundings",
+        "oxygen": "A gas in air that helps iron rust",
+        "barrier": "Something that blocks contact between two things",
+        "zinc": "A metal that can coat steel to help protect it from rust"
+      },
+      "quiz": [
+        {"q": "Which bare steel piece would usually rust faster in air?", "choices": ["One wet with plain water", "One wet with salty water", "One kept dry"], "answer": 1, "why": "Dissolved salt often speeds rusting when water and oxygen are present."},
+        {"q": "What best shows that iron can keep reacting after a rusty flake falls away?", "choices": ["New rust appears at the uncovered spot.", "A brown stain spreads below the rusty spot.", "A loose flake is found beside the gate."], "answer": 0, "why": "New rust at the uncovered spot shows that the exposed iron can react again."},
+        {"q": "Where is rust more likely to start on a painted gate?", "choices": ["Under clean paint with no damage", "On a sound second coat", "At a chip exposing the metal"], "answer": 2, "why": "Water and oxygen can reach the iron at the chip."},
+        {"q": "Which observation suggests zinc does more than simply cover steel?", "choices": ["Steel stays dry beneath an unbroken coating.", "A small scratch stays protected while nearby zinc wears away.", "Water rolls off smooth zinc into a puddle."], "answer": 1, "why": "Nearby zinc can react instead of iron even where a scratch breaks the cover."}
+      ],
+      "howWeKnow": [
+        "Road salt's effect on cars shows how salty water can make steel rust faster.",
+        "The textbook explains why zinc can protect steel even when a nearby scratch exposes it."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax Chemistry 2e: Corrosion", "url": "https://openstax.org/books/chemistry-2e/pages/17-6-corrosion"},
+        {"title": "Wikipedia: Rust", "url": "https://en.wikipedia.org/wiki/Rust"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Corrosion is the damage that happens when a metal reacts with its surroundings.",
+          "Rust is not a single substance with a fixed recipe.",
+          "Common rust contains several compounds made from iron, oxygen, and sometimes hydrogen.",
+          "The rust layer can crack or flake instead of sealing the iron underneath.",
+          "A broad stain alone does not show how much load-bearing metal is left."
+        ],
+        "s2": [
+          "Rusting is electrochemical, meaning that its reactions involve the movement of electric charge.",
+          "An electron is a tiny particle carrying negative charge.",
+          "In an early step, an iron atom loses two electrons.",
+          "It becomes an ion, which is an atom or group of atoms with an electric charge.",
+          "Electrons can move through the metal to a place where dissolved oxygen takes them up.",
+          "A film of water provides a path for ions to move.",
+          "Dissolved salts supply extra ions that help the water carry charge."
+        ],
+        "s3": [
+          "Paint works as a physical barrier to water and oxygen.",
+          "Its protection is weaker where a scratch reaches bare iron.",
+          "In 1837, Stanislas Sorel patented an early zinc-based method for protecting iron.",
+          "Galvanization protects iron or steel by covering it with zinc.",
+          "An intact zinc coating also keeps the surroundings away from the iron.",
+          "Near a small break in the coating, zinc can lose electrons more readily than iron.",
+          "The zinc is gradually used up as it protects the iron."
+        ],
+        "s4": [
+          "Imagine a researcher comparing salt spray with fresh water spray on bare steel.",
+          "Both sets of samples should spend the same amount of time wet.",
+          "Using pieces from the same sheet helps keep the steel composition consistent.",
+          "A lab can compare how much metal each piece lost after removing the rust.",
+          "Weighing a piece with rust still attached includes material that joined the iron during the reaction."
+        ],
+        "s5": [
+          "Not every layer formed by corrosion protects metal in the same way.",
+          "Outdoor copper can develop a patina, a coating containing compounds formed as the copper reacts.",
+          "An intact patina can slow further corrosion by separating copper from its surroundings.",
+          "Ordinary rust is less protective because it can flake away and expose fresh iron.",
+          "Predicting protection therefore requires knowing how a coating behaves, not simply whether it is visible."
+        ]
+      },
+      "words": {
+        "corrosion": "Damage to a metal caused by reactions with its surroundings",
+        "electrochemical": "Involving chemical reactions and moving electric charge",
+        "electron": "A tiny particle with negative charge",
+        "ion": "An atom or group of atoms that carries a charge",
+        "galvanization": "Coating metal with zinc to help stop corrosion"
+      },
+      "quiz": [
+        {"q": "Why might steel rust faster on salty winter roads than on roads wet with fresh water?", "choices": ["Salt supplies all the oxygen needed for rust.", "Dissolved salt makes the water carry charge better.", "Salt makes the steel itself conduct less electricity."], "answer": 1, "why": "Extra dissolved ions make it easier for charge to travel through the water film."},
+        {"q": "Why can a small break in zinc coating be less harmful than a similar break in paint?", "choices": ["Zinc can react in place of nearby iron.", "Zinc makes exposed iron waterproof without covering it.", "Paint and zinc protect only by blocking contact with water."], "answer": 0, "why": "Zinc that is still connected to the iron can protect a small exposed area by corroding first."},
+        {"q": "What best compares how much iron two rusty samples lost?", "choices": ["Compare the mass of rust still attached.", "Compare the area covered by rust stains.", "Compare metal loss after rust removal."], "answer": 2, "why": "Compare each sample's initial and final clean metal masses; rust itself includes material acquired during the reaction."},
+        {"q": "Copper under an intact patina corrodes slowly, but iron under flaky rust keeps corroding. What best explains this contrast?", "choices": ["A thicker-looking layer always protects better.", "A continuous coating can block contact, while flakes can expose fresh metal.", "The color of a coating determines whether oxygen can pass through."], "answer": 1, "why": "Protection depends on the coating's ability to separate metal from its surroundings, not merely its color or appearance."},
+        {"q": "One sample gets saltwater and also stays wet longer. Why is attributing all its extra rust to salt premature?", "choices": ["The longer wet time may also have increased corrosion.", "The larger rust patch proves salt was the only cause.", "Fresh water supplies too few ions for any corrosion to occur."], "answer": 0, "why": "Wet time and dissolved salt both affect the conditions for corrosion."}
+      ],
+      "howWeKnow": [
+        "The textbook compares copper's protective patina with iron rust that flakes off and exposes fresh metal.",
+        "Its reaction equations account for two electrons released for each iron atom that becomes an iron ion in the first step."
+      ],
+      "openQuestion": "How can engineers better predict where the deepest corrosion will form on a bridge as salt levels and wet periods change?",
+      "sources": [
+        {"title": "OpenStax Chemistry 2e: Corrosion", "url": "https://openstax.org/books/chemistry-2e/pages/17-6-corrosion"},
+        {"title": "Wikipedia: Rust", "url": "https://en.wikipedia.org/wiki/Rust"},
+        {"title": "Wikipedia: Galvanization", "url": "https://en.wikipedia.org/wiki/Galvanization"}
+      ]
+    }
+  },
+  "crystals": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A crystal has an orderly arrangement of tiny pieces inside.",
+          "In a salt crystal, a pattern repeats in all directions.",
+          "That pattern is far too small to see with your eyes.",
+          "Flat sides can give you a clue about the hidden order."
+        ],
+        "s2": [
+          "A solution is a liquid with something dissolved in it.",
+          "When salty water dries up, less water is left to hold the salt.",
+          "Salt pieces can collect into a tiny crystal.",
+          "The crystal grows as more pieces attach in places that continue the pattern."
+        ],
+        "s3": [
+          "Halite is the mineral name for the kind of salt in table salt.",
+          "Halite often grows into shapes with square sides.",
+          "Ordinary ice has a different inner pattern.",
+          "In a snow crystal, that pattern favors six main directions of growth."
+        ],
+        "s4": [
+          "Look at a close photo of salt and find a flat face.",
+          "A face is a flat outer surface of a solid shape.",
+          "Find another face that meets it along an edge.",
+          "Draw the two faces to show how they meet."
+        ],
+        "s5": [
+          "A broken crystal can have rough parts on its outside.",
+          "Breaking it does not remove the order inside the pieces.",
+          "Crystals can also grow against neighbors that block their flat faces.",
+          "The pattern inside tells you more than the outside shape alone."
+        ]
+      },
+      "words": {
+        "crystal": "A solid with tiny pieces arranged in an orderly pattern",
+        "solution": "A liquid with another material dissolved in it",
+        "halite": "A mineral made of the same salt used in table salt",
+        "face": "A flat outer surface of a solid shape"
+      },
+      "quiz": [
+        {"q": "Salty water loses water, and crystals grow. Which explanation fits?", "choices": ["Crystals grow by soaking up water that remains.", "Water turns into solid salt as it leaves.", "Dissolved salt joins crystals as water leaves."], "answer": 2, "why": "The remaining water can hold less of the salt as it evaporates."},
+        {"q": "Two crystal types have different inner patterns. What would you predict?", "choices": ["They may grow different shapes.", "Equal-sized crystals must grow identical faces.", "Both must grow cubes if nothing blocks them."], "answer": 0, "why": "The arrangement inside a crystal helps guide its growth."},
+        {"q": "What can happen when another crystal blocks a growing face?", "choices": ["All order inside disappears.", "The outer shape can be less regular.", "The crystal must stop growing on every side."], "answer": 1, "why": "A neighbor can limit growth in one direction without removing the inner pattern."},
+        {"q": "Which clue matters most if a salt crystal breaks?", "choices": ["Whether the pieces are still the same size", "Whether every edge is still smooth", "Whether the pieces still have order inside"], "answer": 2, "why": "Breaking changes the outside without erasing the pattern inside the pieces."}
+      ],
+      "howWeKnow": [
+        "Descriptions of halite and ice connect their different outer shapes to different patterns inside.",
+        "Some crystals grow against other solids and keep their inner order without developing neat faces."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Crystal", "url": "https://en.wikipedia.org/wiki/Crystal"},
+        {"title": "OpenStax Chemistry 2e: The Solid State of Matter", "url": "https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "An orderly crystal can have an uneven outside if it grew in a crowded space.",
+          "In an ordinary crystal, a lattice is a set of positions that repeats in three dimensions.",
+          "A unit cell is a small box showing a piece of the structure that can be stacked to model the whole.",
+          "For salt, one way to draw a unit cell is as a cube.",
+          "The cube's edges meet at right angles of 90 degrees."
+        ],
+        "s2": [
+          "An ion is an atom or group of atoms that has an electric charge.",
+          "In solid table salt, positive sodium ions and negative chloride ions alternate along the cubic unit cell's edges.",
+          "The pull between opposite charges helps keep the structure together.",
+          "At a growing surface, an arriving ion can become part of that pattern.",
+          "A crystal may grow at different speeds in different directions."
+        ],
+        "s3": [
+          "Halite, the mineral form of table salt, has a cubic structure.",
+          "Ordinary ice has a structure that favors six equivalent growth directions in one plane.",
+          "A snow crystal can show this order as six arms.",
+          "The arms may grow unevenly as the crystal passes through changing conditions.",
+          "A lopsided snow crystal can still have the same inner structure as a more even one."
+        ],
+        "s4": [
+          "A smooth face suggests order but does not prove that the particles are arranged regularly.",
+          "Diffraction occurs when waves spread or change direction after meeting a structure.",
+          "X-rays can produce sharp diffraction features when they scatter from regularly spaced layers.",
+          "The positions of those features help reveal the distances between layers.",
+          "Researchers can therefore look for hidden order even in a fragment with no natural faces."
+        ],
+        "s5": [
+          "A quasicrystal has a well-ordered internal pattern that does not repeat by simple shifts.",
+          "In 1982, Dan Shechtman saw a diffraction pattern that did not fit ordinary repeating crystals.",
+          "Its order showed that a pattern could be neither regularly repeating nor jumbled.",
+          "Scientists have since found quasicrystals in nature as well as making them in laboratories.",
+          "The discovery changed which kinds of ordered solids scientists count as crystals."
+        ]
+      },
+      "words": {
+        "lattice": "A regular set of positions that repeats through space",
+        "unit cell": "A small box of a crystal structure that can be copied to build a model of the pattern",
+        "ion": "An atom or group of atoms with an electric charge",
+        "diffraction": "The spreading or redirection of waves when they meet a structure",
+        "quasicrystal": "A solid with internal order but no pattern that repeats by simple shifts"
+      },
+      "quiz": [
+        {"q": "Two snow crystals have different arm lengths. What can you infer from shape alone?", "choices": ["They must have different kinds of ice.", "Neither can contain an orderly structure.", "Their arm lengths can differ even if their inner structures match."], "answer": 2, "why": "Growth conditions affect the outlines without necessarily changing the arrangement inside."},
+        {"q": "An irregular fragment shows sharp X-ray diffraction features. Why is that stronger evidence of order than its outline?", "choices": ["The scattered waves carry information about the arrangement inside.", "A rough outside means the fragment cannot have a regular inside.", "Sharp diffraction features directly measure the smoothness of outer faces."], "answer": 0, "why": "Diffraction probes the internal arrangement, while a fragment's outline can reflect breakage or crowded growth."},
+        {"q": "Why would separating all positive and negative ions into different regions misrepresent solid table salt?", "choices": ["It would change only the outside, leaving the nearby ion arrangements correct.", "It would remove the alternating neighbors whose opposite charges attract.", "It would make the number of ions, rather than their arrangement, determine the crystal structure."], "answer": 1, "why": "Oppositely charged neighbors alternate along the cubic cell's edges, and their attraction helps hold the crystal together."},
+        {"q": "A solid shows clear internal order but cannot be built from periodically repeating unit cells. Which interpretation fits best?", "choices": ["It must have a periodically repeating cell too small to detect.", "It must be amorphous because every ordered solid repeats periodically.", "It could be a quasicrystal."], "answer": 2, "why": "A quasicrystal has internal order without the repeating unit cells of ordinary crystals."},
+        {"q": "Two halite crystals grow side by side. What can happen where they meet?", "choices": ["Their outer faces can be interrupted while their inner patterns remain ordered.", "Their internal patterns must align because both contain the same ions.", "Each crystal must preserve six complete square faces as it grows."], "answer": 0, "why": "Neighbors can restrict the space for growth without changing the pattern inside each crystal."}
+      ],
+      "howWeKnow": [
+        "The textbook's salt structure shows how sodium and chloride positions repeat in three dimensions.",
+        "Shechtman's diffraction evidence showed clear order where a repeating unit cell could not explain it."
+      ],
+      "openQuestion": "Where else in nature do conditions allow quasicrystals to form and survive long enough for scientists to find them?",
+      "sources": [
+        {"title": "Wikipedia: Crystal", "url": "https://en.wikipedia.org/wiki/Crystal"},
+        {"title": "OpenStax Chemistry 2e: The Solid State of Matter", "url": "https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter"},
+        {"title": "Nobel Prize in Chemistry 2011: Press Release", "url": "https://www.nobelprize.org/prizes/chemistry/2011/press-release/"},
+        {"title": "Wikipedia: X-ray Crystallography", "url": "https://en.wikipedia.org/wiki/X-ray_crystallography"}
+      ]
+    }
+  },
+  "amorphous-solids": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A windowpane is a sheet of glass that keeps its shape at room temperature.",
+          "It does not need a repeating inner pattern to be stiff.",
+          "An amorphous solid is one without the repeating pattern found in ordinary crystals.",
+          "Window glass is one kind of amorphous solid."
+        ],
+        "s2": [
+          "At high temperatures, the tiny pieces in melted glass can move past one another.",
+          "The material grows stiffer as it cools.",
+          "The tiny pieces can lose their freedom to move before forming a repeating pattern.",
+          "Nearby pieces may still be joined in similar ways."
+        ],
+        "s3": [
+          "Glassmakers shape some glass while it is hot enough to flow.",
+          "For a bottle, a mold can help give the glass the right shape.",
+          "The shape stays in place once the glass is cool and stiff.",
+          "The outside shape comes from how it was made, not from an inner crystal pattern."
+        ],
+        "s4": [
+          "Draw a model, or simple picture, of parts in a crystal and in glass.",
+          "Give both drawings groups of dots that are close together.",
+          "In the crystal drawing, repeat each group at regular spaces across the page.",
+          "In the glass drawing, change how groups sit beside one another."
+        ],
+        "s5": [
+          "Some old windows have thicker edges on one side.",
+          "A glass sheet can start out uneven when it is made.",
+          "Studies suggest ordinary glass flows too slowly at room temperature to explain those edges.",
+          "Looking uneven is not enough to show that a solid has flowed."
+        ]
+      },
+      "words": {
+        "windowpane": "A sheet of glass in a window",
+        "amorphous solid": "A solid whose parts do not repeat in a crystal pattern",
+        "mold": "A form that gives a material its outside shape",
+        "model": "A simple picture or object that helps explain something"
+      },
+      "quiz": [
+        {"q": "Which observation shows that glass need not have a crystal pattern to be solid?", "choices": ["A cool pane holds its shape without repeating inner rows.", "Hot glass can flow into a mold.", "A pane lets light pass through it."], "answer": 0, "why": "The pieces do not need to form rows for the material to stay stiff."},
+        {"q": "Which drawing is a better model of glass?", "choices": ["Dots spaced far apart in perfect rows", "Close dots without rows that repeat across the page", "The same group of dots copied in neat rows"], "answer": 1, "why": "Glass has close neighbors but not the repeating layout of an ordinary crystal."},
+        {"q": "Which observation best explains why glassmakers work with hot glass?", "choices": ["Both hot and cold glass contain close-together particles.", "The mold stays the same shape as it cools.", "The hot glass flows, but the cool bottle keeps its shape."], "answer": 2, "why": "As glass cools, motion becomes harder and the glass grows stiff."},
+        {"q": "Which explanation fits an old pane with one thick edge?", "choices": ["The sheet was already uneven when made.", "Room-temperature flow visibly thickened the edge over centuries.", "Cooling forced a crystal pattern to grow along one edge."], "answer": 0, "why": "A pane can be uneven from the start, and room-temperature flow is far too slow to explain the difference."}
+      ],
+      "howWeKnow": [
+        "Textbook diagrams compare the order inside a crystal with the less regular arrangement inside glass.",
+        "Researchers used measurements on a medieval glass recipe to estimate how little it could move."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax Chemistry 2e: The Solid State of Matter", "url": "https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter"},
+        {"title": "Wikipedia: Glass", "url": "https://en.wikipedia.org/wiki/Glass"},
+        {"title": "Viscous Flow of Medieval Cathedral Glass: Abstract via Crossref", "url": "https://api.crossref.org/works/10.1111/jace.15092"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "An amorphous solid lacks the repeating arrangement that extends across an ordinary crystal.",
+          "Long-range order means a pattern continues far beyond a particle's nearest neighbors.",
+          "Window glass lacks that extended repetition.",
+          "Short-range order means nearby particles still tend to fit together in similar ways.",
+          "Glass can have short-range order without every group lining up like copies of a tile."
+        ],
+        "s2": [
+          "Viscosity measures how strongly a material resists flowing.",
+          "As melted glass cools, its viscosity rises.",
+          "The glass transition is the range of temperatures where the cooling material becomes too slow to rearrange during observation.",
+          "Cooling can leave the material stiff before its particles build a crystal pattern.",
+          "The measured transition can shift when the same material cools at a different rate."
+        ],
+        "s3": [
+          "Silicon dioxide can occur as crystalline quartz or as a glass.",
+          "These forms can contain the same kinds of atoms.",
+          "The difference lies in how the atoms are arranged over longer distances.",
+          "Cooling fast enough can leave too little time for a repeating arrangement to spread.",
+          "Not all melted materials need the same cooling rate to avoid crystallizing."
+        ],
+        "s4": [
+          "Imagine comparing powdered quartz and powdered glass made from silicon dioxide.",
+          "Their grains need not look different enough to identify by eye.",
+          "Diffraction occurs when waves spread or change direction after meeting a structure.",
+          "With X-rays, powdered quartz gives sharp peaks at particular angles.",
+          "The glass gives broader features rather than those narrow quartz peaks.",
+          "Broad features can still contain clues about the spacing of close neighbors."
+        ],
+        "s5": [
+          "Researchers studied a glass recipe like one used in Westminster Abbey.",
+          "A nanometer is one billionth of a meter.",
+          "Their model estimated at most about one nanometer of flow in a billion years at room temperature.",
+          "That estimate is too small to explain visibly uneven panes over a few centuries.",
+          "The researchers calculated the motion from measurements rather than watching a pane for a billion years."
+        ]
+      },
+      "words": {
+        "amorphous solid": "A solid without a crystal pattern that repeats over long distances",
+        "long-range order": "A pattern that extends far beyond the nearest particles",
+        "short-range order": "A regular way particles tend to sit near their closest neighbors",
+        "viscosity": "Resistance to flowing",
+        "glass transition": "The temperature range where movement in a cooling liquid becomes too slow for it to keep flowing as before",
+        "diffraction": "The spreading or redirection of waves when they meet a structure",
+        "nanometer": "One billionth of a meter"
+      },
+      "quiz": [
+        {"q": "Two solids contain only silicon and oxygen in the same proportions. Why might only one be crystalline?", "choices": ["Their grains have different visible outlines.", "Their atoms can be arranged differently.", "The samples have been ground into different grain sizes."], "answer": 1, "why": "The same ingredients can form either a repeating structure or a glass without extended repetition."},
+        {"q": "Which change could help a liquid form glass instead of crystals?", "choices": ["Cooling it fast enough to limit particle rearrangement", "Waiting longer at conditions favorable to crystal growth", "Adding crystals that can seed further growth"], "answer": 0, "why": "If the liquid stiffens quickly enough, a repeating pattern does not have time to spread."},
+        {"q": "A sample gives broad X-ray features but no sharp quartz peaks. What can those features still suggest?", "choices": ["Every neighboring particle is at a different distance.", "The material must be quartz.", "Nearby particles may have common spacings."], "answer": 2, "why": "Local order can leave broad features even when there is no repeating pattern over long distances."},
+        {"q": "Why does the cathedral glass estimate weaken the idea that old panes sagged visibly?", "choices": ["It proves the panes were installed with their thick edges downward.", "The predicted motion is tiny even over far longer than the panes have existed.", "It shows all glass compositions have identical resistance to flow."], "answer": 1, "why": "An estimated nanometer over a billion years cannot explain visible thickness differences over centuries."},
+        {"q": "Two labs cool the same glass at different rates and find different transition temperatures. What should they check first?", "choices": ["Whether the cooling rate changes when motion becomes too slow to observe", "Whether every glass has become quartz", "Whether viscosity is unrelated to temperature"], "answer": 0, "why": "The glass transition depends on how much time particles have to rearrange during cooling."}
+      ],
+      "howWeKnow": [
+        "X-ray patterns distinguish the sharp peaks of ordered crystals from broader features in amorphous solids.",
+        "The cathedral glass study used measured material properties and a mathematical model to estimate flow at room temperature."
+      ],
+      "openQuestion": "What changes in the way neighboring particles move together as different liquids stiffen into glasses?",
+      "sources": [
+        {"title": "Wikipedia: Amorphous Solid", "url": "https://en.wikipedia.org/wiki/Amorphous_solid"},
+        {"title": "Wikipedia: Glass Transition", "url": "https://en.wikipedia.org/wiki/Glass_transition"},
+        {"title": "OpenStax Chemistry 2e: The Solid State of Matter", "url": "https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter"},
+        {"title": "Wikipedia: Glass", "url": "https://en.wikipedia.org/wiki/Glass"},
+        {"title": "Viscous Flow of Medieval Cathedral Glass: Abstract via Crossref", "url": "https://api.crossref.org/works/10.1111/jace.15092"}
+      ]
+  }
+  }
+}

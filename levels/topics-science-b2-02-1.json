@@ -1,0 +1,521 @@
+{
+  "genes": {
+    "2": {
+      "sections": {
+        "s1": [
+          "DNA is a long molecule that stores information in its chemical letters.",
+          "A gene is a stretch of DNA a cell can use to make a useful molecule.",
+          "The order of the letters in that stretch carries the information.",
+          "Two genes can carry different instructions because their letters come in different orders."
+        ],
+        "s2": [
+          "To use many genes, a cell first makes a working copy called RNA.",
+          "The copy lets the cell use the instructions without cutting up its DNA.",
+          "The cell reads some RNA copies to build proteins, which do many kinds of work.",
+          "For instance, some proteins help muscle cells pull when you bend your arm."
+        ],
+        "s3": [
+          "A trait is a feature of a living thing, such as height.",
+          "Many genes help shape height because growing takes many different cell jobs.",
+          "Some of those genes affect how bones grow longer.",
+          "Getting enough food also matters, so height is not set by DNA alone."
+        ],
+        "s4": [
+          "Draw a long strip with two separate boxes to stand for two genes.",
+          "Put a different short string of letters inside each box.",
+          "Copy the letters from just one box onto another sheet.",
+          "Your drawing shows how one message can be copied while the rest stays in place."
+        ],
+        "s5": [
+          "Some RNA copies do their jobs without being read to make proteins.",
+          "One kind of RNA helps bring building blocks to a growing protein.",
+          "Some stretches of DNA outside genes help control how often a gene is copied.",
+          "So finding a gene does not tell you how busy it is in a cell."
+        ]
+      },
+      "words": {
+        "DNA": "A molecule that stores inherited information",
+        "gene": "A stretch of DNA used to make a useful molecule",
+        "RNA": "A molecule cells can make by copying information from DNA",
+        "trait": "A feature of a living thing"
+      },
+      "quiz": [
+        {"q": "Why can two genes carry different instructions?", "choices": ["Their DNA letters can be in different orders", "They must be in different cells", "They must be different lengths"], "answer": 0, "why": "The order of the letters carries information, even when two stretches are the same length."},
+        {"q": "Which molecule carries a fresh working copy of a gene's message?", "choices": ["The finished protein", "The original DNA", "RNA"], "answer": 2, "why": "A cell can make RNA from a DNA stretch without using up the original."},
+        {"q": "Why might two people with similar instructions for growth reach different heights?", "choices": ["Each person uses just one growth gene", "Their bodies may have had different nutrition while growing", "Height is fixed before birth"], "answer": 1, "why": "Nutrition can affect how much a child grows, along with many genes."},
+        {"q": "What might happen if a nearby control stretch helps a gene get copied more often?", "choices": ["The cell could make more RNA from that gene", "Each RNA copy would contain a different message", "Each RNA copy would last longer before breaking down"], "answer": 0, "why": "A control stretch can change how much RNA is made without changing the gene's message."}
+      ],
+      "howWeKnow": [
+        "Scientists read human DNA and identified stretches whose messages can be used to build proteins.",
+        "Studies linking DNA differences with height point to many genes rather than a single height gene."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "NHGRI: Gene", "url": "https://www.genome.gov/genetics-glossary/Gene"},
+        {"title": "NHGRI: The Human Genome Project", "url": "https://www.genome.gov/human-genome-project"},
+        {"title": "MedlinePlus Genetics: ACTA1 gene", "url": "https://medlineplus.gov/genetics/gene/acta1/"},
+        {"title": "MedlinePlus Genetics: How do genes direct the production of proteins?", "url": "https://medlineplus.gov/genetics/understanding/howgeneswork/makingprotein/"},
+        {"title": "MedlinePlus Genetics: What is noncoding DNA?", "url": "https://medlineplus.gov/genetics/understanding/basics/noncodingdna/"},
+        {"title": "MedlinePlus Genetics: Is height determined by genetics?", "url": "https://medlineplus.gov/genetics/understanding/traits/height/"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A genome is the complete set of an organism's DNA.",
+          "A gene is a region of DNA that a cell uses to produce a working RNA or protein.",
+          "Genes take up only part of a genome.",
+          "The Human Genome Project read the order of human DNA letters between 1990 and 2003.",
+          "Scientists estimate that humans have about 20,000 genes that carry protein-making instructions."
+        ],
+        "s2": [
+          "Transcription is the process of making an RNA copy from a DNA template.",
+          "Messenger RNA is the kind of copy that carries instructions for a protein.",
+          "A ribosome is the cell's protein-building machine.",
+          "Translation is the process in which a ribosome uses messenger RNA to build a protein.",
+          "The ribosome reads the message in groups of three letters.",
+          "Most groups specify one amino acid, a building block of a protein."
+        ],
+        "s3": [
+          "A variant is a difference in a DNA sequence compared with another version.",
+          "Researchers have linked many variants to differences in human height.",
+          "Most known height-associated variants have small effects individually.",
+          "Some affect growth plates, the places where long bones lengthen during childhood.",
+          "Nutrition can also influence how much those bones grow."
+        ],
+        "s4": [
+          "Write twelve letters for the protein-coding part of a pretend RNA message.",
+          "Divide it into four groups of three letters.",
+          "Insert an extra letter after the first group.",
+          "Starting from the beginning, divide the new message into groups of three again.",
+          "The first group stays the same, but the later group boundaries shift.",
+          "That shift can change the sequence of protein building blocks after the insertion."
+        ],
+        "s5": [
+          "An enhancer is a DNA stretch that helps increase transcription of a gene.",
+          "An enhancer can act from far away along the DNA strand.",
+          "Changing an enhancer can change how much RNA a cell makes without changing the protein instructions.",
+          "Some genes instead produce RNA that already does a job without translation.",
+          "For example, certain working RNAs help a ribosome assemble proteins."
+        ]
+      },
+      "words": {
+        "genome": "The complete set of DNA in an organism",
+        "transcription": "Making an RNA copy using DNA as a template",
+        "ribosome": "A cell structure that builds proteins",
+        "translation": "Building a protein by reading a messenger RNA",
+        "variant": "A difference in a stretch of DNA compared with another version",
+        "enhancer": "A DNA stretch that can increase how often a gene is copied into RNA"
+      },
+      "quiz": [
+        {"q": "A protein's instructions are unchanged, but a nearby DNA change reduces its RNA copies. Which explanation fits best?", "choices": ["The ribosomes build proteins more slowly", "The change affected a DNA stretch that controls transcription", "The RNA copies must contain different protein instructions"], "answer": 1, "why": "Control DNA can affect how often a message is copied without rewriting it."},
+        {"q": "A cell makes its usual amount of messenger RNA, but its ribosomes stop working. What happens first?", "choices": ["The cell makes extra RNA instead of protein", "The cell must copy the gene again before building protein", "The cell stops building new protein from the message"], "answer": 2, "why": "The RNA message is still there, but ribosomes are needed to turn it into a protein."},
+        {"q": "Why could adding one letter near the start of a protein message have a larger effect than replacing one letter?", "choices": ["Adding a letter can shift the boundaries of all later groups", "Adding a letter changes only the group containing it", "Replacing one letter shifts every later group"], "answer": 0, "why": "The ribosome reads in groups of three, so an extra letter can change what many later groups say."},
+        {"q": "Many variants each show a small link to height. What does this suggest about predicting height from just one of them?", "choices": ["It can predict height exactly if found in both parents", "It gives only a small part of the picture", "It tells us the child's nutrition matters more than DNA"], "answer": 1, "why": "Many other variants and growing conditions also help shape height."},
+        {"q": "A cell loses the ability to make an RNA that helps build proteins. Why might this affect several proteins?", "choices": ["The helper RNA must carry a separate message for each protein", "Losing the helper changes the DNA instructions for several proteins", "Different proteins can rely on the same assembly helper"], "answer": 2, "why": "One working RNA can help the cell assemble proteins specified by many different messages."}
+      ],
+      "howWeKnow": [
+        "The Human Genome Project provided a DNA sequence that later researchers could reexamine to refine their count of protein-making genes.",
+        "Studies that compare DNA variants with measured height reveal statistical links without necessarily showing how each variant works."
+      ],
+      "openQuestion": "Which DNA control stretches explain height-linked differences that researchers have not yet traced to a specific job in growing bones?",
+      "sources": [
+        {"title": "NHGRI: Gene", "url": "https://www.genome.gov/genetics-glossary/Gene"},
+        {"title": "NHGRI: The Human Genome Project", "url": "https://www.genome.gov/human-genome-project"},
+        {"title": "MedlinePlus Genetics: How do genes direct the production of proteins?", "url": "https://medlineplus.gov/genetics/understanding/howgeneswork/makingprotein/"},
+        {"title": "MedlinePlus Genetics: What is noncoding DNA?", "url": "https://medlineplus.gov/genetics/understanding/basics/noncodingdna/"},
+        {"title": "MedlinePlus Genetics: Is height determined by genetics?", "url": "https://medlineplus.gov/genetics/understanding/traits/height/"}
+      ]
+    }
+  },
+  "inherited-traits": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Two pea plants from the same parent can share some features and differ in others.",
+          "A feature such as flower color is a trait.",
+          "The tiny plant inside each seed carries genes that help shape its traits.",
+          "To inherit a gene means to get a copy from a parent."
+        ],
+        "s2": [
+          "A pea seed can start when a sperm cell joins an egg cell.",
+          "Pollen supplies the sperm, and the egg sits inside a flower part called an ovule.",
+          "An ovule is the part of the flower that can become a seed.",
+          "Each joining cell supplies one copy of the flower color gene.",
+          "Both copies can come from one plant if it supplies the pollen and the ovule.",
+          "Two seeds can receive different pairs of copies even if they share a parent."
+        ],
+        "s3": [
+          "The environment includes the light, water, and other conditions around a plant.",
+          "A plant that loses water faster than it takes water up may droop.",
+          "This drooping is called wilt and can ease when the plant gets enough water.",
+          "The plant can perk up without changing the genes it received."
+        ],
+        "s4": [
+          "Imagine two related seedlings that start at about the same size.",
+          "Draw one in bright light and one in shade.",
+          "If they grow differently, the change in light gives you one possible reason.",
+          "To compare them fairly, give them the same amount of water in your drawing."
+        ],
+        "s5": [
+          "A dog can learn to sit on cue by practicing with a person.",
+          "A puppy does not arrive knowing a cue just because its parent learned it.",
+          "In the same way, a plant's droop from dry soil is not passed along.",
+          "What runs in a family and what happens during life are not always the same."
+        ]
+      },
+      "words": {
+        "trait": "A feature of a living thing",
+        "inherit": "Receive a gene copy from a parent",
+        "environment": "The surroundings and conditions a living thing experiences",
+        "ovule": "A part of a flower that can develop into a seed"
+      },
+      "quiz": [
+        {"q": "Two seedlings share a parent but bloom in different colors. What could explain this?", "choices": ["Seeds always get identical gene copies", "The seedlings received different pairs of flower color copies", "One seed inherited its parent's temporary wilt"], "answer": 1, "why": "Related seedlings need not receive the same combination of gene copies."},
+        {"q": "A dry plant droops, then perks up after watering. What best explains the change?", "choices": ["The plant grew a new set of leaves", "The plant's inherited leaf shape changed", "Water reached its leaves again"], "answer": 2, "why": "The same plant can regain water and firmness without a change to its inherited genes."},
+        {"q": "How can one pea plant supply both gene copies to a seed?", "choices": ["Its own sperm and egg cells can join", "One egg cell can supply both copies without sperm", "One pollen grain can become a seed without an egg"], "answer": 0, "why": "A pea plant can supply both the pollen carrying sperm and the ovule containing an egg."},
+        {"q": "To compare how light affects two seedlings, what should you keep the same?", "choices": ["Only the amount of shade", "The amount of water they get", "Neither the water nor the soil"], "answer": 1, "why": "Equal watering makes water less likely to explain a difference in growth."}
+      ],
+      "howWeKnow": [
+        "Mendel controlled which plants supplied pollen and counted the flower colors in their young plants.",
+        "Plant growers observe that temporarily wilted leaves can firm up again when they regain water."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax Biology 2e: Mendel's Experiments and the Laws of Probability", "url": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability"},
+        {"title": "OpenStax Biology 2e: Pollination and Fertilization", "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"},
+        {"title": "OpenStax Biology 2e: Passive Transport", "url": "https://openstax.org/books/biology-2e/pages/5-2-passive-transport"},
+        {"title": "OpenStax Biology 2e: Behavioral Biology", "url": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior"},
+        {"title": "University of Minnesota Extension: Watering established trees and shrubs", "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/watering-established-trees-and-shrubs"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Heredity is the passing of genetic information from parents to offspring.",
+          "A pea seed contains a young plant whose DNA comes from the cells that joined to start it.",
+          "A generation is a group of offspring at the same step in a family line.",
+          "Two seedlings in the same generation can receive different combinations of DNA.",
+          "Family resemblance therefore does not mean all the young plants are alike."
+        ],
+        "s2": [
+          "Pollination is the movement of pollen to the part of a flower that receives it.",
+          "A pea plant can receive pollen from its own flowers.",
+          "Fertilization is the joining of a sperm cell from pollen with an egg cell.",
+          "For the pea flower color gene, each joining cell supplies one copy.",
+          "A parent with two different copies can pass either copy to a particular seed.",
+          "That is why seeds from one self-pollinated plant can differ."
+        ],
+        "s3": [
+          "Gregor Mendel presented the results of his pea experiments in 1865.",
+          "A line breeds true if its offspring keep showing the same trait when it fertilizes itself.",
+          "In one experiment, he moved pollen between purple and white pea lines that bred true for color.",
+          "All the plants in the first generation of the cross bloomed purple.",
+          "White flowers returned after those purple offspring fertilized themselves.",
+          "Their return showed that an inherited possibility can be present without being visible in a parent."
+        ],
+        "s4": [
+          "Imagine growing seedlings from each of two pea families under both bright and dim light.",
+          "Give every group the same amount of water.",
+          "Keep soil and temperature the same too.",
+          "A change under dim light in both families would point to an effect of the environment.",
+          "A difference between families under the same light could point to an inherited effect.",
+          "Use several seedlings in each group because one unusual plant could mislead you."
+        ],
+        "s5": [
+          "Turgor pressure is the push from water-filled cells against their walls.",
+          "As leaves lose water, their cells can lose that push.",
+          "The leaves can firm up again when their cells regain water.",
+          "The tendency to wilt sooner can differ even when wilting itself is a response to conditions.",
+          "Observing recovery helps distinguish a temporary water shortage from a lasting inherited difference in leaf shape."
+        ]
+      },
+      "words": {
+        "heredity": "The passing of genetic information from parents to offspring",
+        "generation": "A group of offspring at the same step in a family line",
+        "pollination": "The movement of pollen to a flower's receiving surface",
+        "fertilization": "The joining of a sperm cell and an egg cell",
+        "turgor pressure": "The outward push of a water-filled plant cell against its wall"
+      },
+      "quiz": [
+        {"q": "White flowers reappear among young plants whose parents all had purple flowers. Which explanation fits best?", "choices": ["The white-associated gene copy could pass through purple plants", "Purple plants can pass only the copy visible in their flowers", "A white-associated copy always makes its carrier's flowers white"], "answer": 0, "why": "The return of white supports the idea that the purple parents carried a copy their own color did not reveal."},
+        {"q": "Peas from both families grow differently in dim light than in bright light. What is the strongest conclusion?", "choices": ["The growth difference must come from only one family", "The growth difference must be inherited in both families", "Less light likely affected growth in both families"], "answer": 2, "why": "The shared response to the same change points to a growing condition."},
+        {"q": "One plant from each family grows to a different height under the same conditions. What would improve the comparison?", "choices": ["Measure one of the plants twice", "Grow and measure more seedlings from each family", "Move just the shorter plant to a brighter spot"], "answer": 1, "why": "Multiple seedlings help show whether the difference is typical of those families."},
+        {"q": "If every pollen and egg cell from a self-fertilizing plant carries the same flower color copy, what follows?", "choices": ["Its seedlings all receive that copy twice", "Its seedlings get only one copy because there is one parent", "Its seedlings must all receive different pairs"], "answer": 0, "why": "Both cells contribute a copy even when they come from the same plant."},
+        {"q": "What observation would best support water loss rather than an inherited leaf shape as the cause of drooping?", "choices": ["Some nearby plants grew from related seeds", "The plant has two sizes of leaves", "The same leaves recover their shape after the plant regains water"], "answer": 2, "why": "A reversible change in the same leaves points to a temporary condition."}
+      ],
+      "howWeKnow": [
+        "Mendel chose the pollen sources, then compared flower colors across generations rather than relying on family resemblances alone.",
+        "Growers distinguish temporary wilting by watching the same leaves lose firmness during the day and recover overnight."
+      ],
+      "openQuestion": "Which inherited differences help some pea families recover faster than others after repeated dry spells in different soils?",
+      "sources": [
+        {"title": "OpenStax Biology 2e: Mendel's Experiments and the Laws of Probability", "url": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability"},
+        {"title": "OpenStax Biology 2e: Pollination and Fertilization", "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"},
+        {"title": "OpenStax Biology 2e: Passive Transport", "url": "https://openstax.org/books/biology-2e/pages/5-2-passive-transport"},
+        {"title": "University of Minnesota Extension: Watering established trees and shrubs", "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/watering-established-trees-and-shrubs"},
+        {"title": "Europe PMC: Metabolism and Signalling in Pea (Pisum sativum) Leaves Exposed to Drought and Subsequent Recovery (2025 abstract)", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3Apea+AND+TITLE_ABS%3Adrought+AND+TITLE_ABS%3Arecovery%29+AND+FIRST_PDATE%3A%5B2020-01-01+TO+2026-12-30%5D&format=json&resultType=core&pageSize=3"}
+      ]
+    }
+  },
+  "different-gene-versions": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A gene can come in more than one version, and each version is an allele.",
+          "An allele can have a different order of DNA letters from another version.",
+          "In some garden peas, different alleles of one gene help explain purple and white flowers.",
+          "Purple petals contain a pigment, which is a substance that gives them color."
+        ],
+        "s2": [
+          "A pea plant has two copies of the flower color gene in this example.",
+          "One working copy can help the plant make enough pigment for purple petals.",
+          "Here, the purple version is dominant because one copy is enough for purple petals.",
+          "The white version is called recessive because white petals appear when both copies match it."
+        ],
+        "s3": [
+          "A purple flower tells you the plant has at least one purple version.",
+          "It does not tell you what the second version is.",
+          "A white flower tells you both copies are white versions in this example.",
+          "A purple plant can pass along the white version even though its flowers look purple."
+        ],
+        "s4": [
+          "On paper, draw one purple circle and one white circle for a parent plant.",
+          "Make the same pair for a second parent.",
+          "Draw lines joining each circle from the first plant to each from the second.",
+          "Only one of the four pairs joins white to white."
+        ],
+        "s5": [
+          "Being dominant does not make an allele more common in a garden.",
+          "If most plants start with only white versions, most flowers can still be white.",
+          "In a small family, chance can give you more white flowers than your drawing suggests.",
+          "The drawing shows possible pairs, not the exact order or colors of the next seedlings."
+        ]
+      },
+      "words": {
+        "allele": "One version of a gene",
+        "pigment": "A substance that gives something color",
+        "dominant": "Describes a version whose effect shows in a plant with two different versions",
+        "recessive": "Describes a version whose effect can be hidden by a different version"
+      },
+      "quiz": [
+        {"q": "A pea plant has one purple version and one white version. What color do you predict?", "choices": ["White", "Purple", "A lighter purple halfway between the two"], "answer": 1, "why": "One working copy helps make enough pigment for the purple color to show."},
+        {"q": "What can you tell from a purple flower alone in this example?", "choices": ["The plant must have two purple versions", "The plant must have exactly one white version", "The plant could have either one or two purple versions"], "answer": 2, "why": "Both possible pairs with a purple version produce the same visible color."},
+        {"q": "Can two purple plants with one white version each have a white-flowered seedling?", "choices": ["Yes, if each passes on its white version", "Yes, but only if both pass on purple", "No, because the seedling must look like one parent"], "answer": 0, "why": "White flowers appear if the seedling receives the white version from both parents."},
+        {"q": "Most flowers in a garden are white. What does that tell you about the purple version?", "choices": ["It cannot be dominant", "It can still be dominant", "It changes from dominant to recessive as white flowers become common"], "answer": 1, "why": "Dominance describes what a pair does, not how often the versions occur."}
+      ],
+      "howWeKnow": [
+        "Mendel counted white flowers among the young plants of purple parents, revealing a hidden version.",
+        "Researchers linked white flowers in garden peas to changes in a gene that helps make pigment."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax Biology 2e: Mendel's Experiments and the Laws of Probability", "url": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability"},
+        {"title": "PLOS One: Identification of Mendel's White Flower Character", "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0013230"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "An allele is one version of a gene.",
+          "A genotype is the combination of gene versions an organism has at a particular place in its DNA.",
+          "A phenotype is an observable feature, such as petal color.",
+          "In Mendel's peas, two different genotypes can produce the same purple phenotype.",
+          "That makes flower color alone an incomplete clue to which alleles a purple plant carries."
+        ],
+        "s2": [
+          "In these peas, anthocyanin is the type of pigment that colors purple petals.",
+          "The A gene helps control whether petals make this pigment.",
+          "A working copy produces a protein that helps turn on pigment-making genes.",
+          "In one white-flowered variety, a DNA letter change alters how the cell prepares the RNA copy.",
+          "The altered RNA has an early stop signal for protein building.",
+          "One working allele is enough for purple petals even if the other copy does not work."
+        ],
+        "s3": [
+          "A dominant allele is one whose effect shows when paired with a different version.",
+          "A recessive allele is one whose effect is hidden in that pair.",
+          "Two purple pea parents can each carry one recessive allele for white flowers.",
+          "A white offspring in this cross must receive the recessive allele from both parents.",
+          "Mendel counted 705 purple and 224 white offspring after his purple plants fertilized themselves.",
+          "Those counts are close to three purple plants for every white one."
+        ],
+        "s4": [
+          "Write A for the working version and a for the white version.",
+          "Draw a grid and label its two columns A and a for one parent.",
+          "Label its two rows A and a for a second parent.",
+          "In each square, combine the labels from its row and column.",
+          "Only one square contains two lowercase letters.",
+          "With these parents, each seed has a one-in-four chance of producing a white-flowered plant.",
+          "A group of four seedlings need not include exactly one white plant."
+        ],
+        "s5": [
+          "White petals do not always point to the same DNA change.",
+          "Researchers found more than one change in the A gene among white pea varieties.",
+          "They also linked white flowers in other peas to changes in a different gene.",
+          "More than one gene matters because making pigment depends on several steps.",
+          "Comparing DNA can help researchers distinguish explanations that look identical in the flower bed."
+        ]
+      },
+      "words": {
+        "allele": "One version of a gene",
+        "genotype": "The combination of gene versions at a particular DNA location",
+        "phenotype": "A feature that can be observed or measured",
+        "anthocyanin": "A type of plant pigment that can give petals a purple color",
+        "dominant": "Describes an allele whose effect shows when paired with a different version",
+        "recessive": "Describes an allele whose effect is masked in a pair with a dominant version"
+      },
+      "quiz": [
+        {"q": "Two purple plants each carry a white allele. If one offspring is white, what is the next seed's chance of white flowers?", "choices": ["Zero, because the parents already produced a white seedling", "One in two, because the white version just appeared", "One in four, because the next seed gets a new pair"], "answer": 2, "why": "One seed's genotype does not change the combinations available to the next seed."},
+        {"q": "In the A gene model, a purple and a white parent produce white offspring. What must the purple parent carry?", "choices": ["A purple allele and a white allele", "Two purple alleles", "Two white alleles"], "answer": 0, "why": "The offspring with white flowers received a white allele from each parent."},
+        {"q": "Why do 705 purple and 224 white offspring fit the model even though the ratio is not exactly three to one?", "choices": ["The model says every group of four must always contain one white plant", "Chance can make actual counts differ from the expected ratio", "The ratio only applies if the two colors have exactly equal counts"], "answer": 1, "why": "The model gives the chance for each seed, not a forced pattern for every batch."},
+        {"q": "Two white pea varieties have changes in different genes that help make pigment. What does this show?", "choices": ["A white flower gives the exact sequence of both genes", "The two changes must make different petal colors", "The same phenotype can be reached by disrupting different steps"], "answer": 2, "why": "Blocking different parts of the pigment-making process can leave both plants without purple pigment."},
+        {"q": "If one working A allele can make enough pigment, what is the likely result of pairing it with a nonworking A allele?", "choices": ["Purple petals still form", "White petals form because both copies must work", "Petals must be exactly half as purple"], "answer": 0, "why": "In these peas, a single working version supports enough pigment production for purple petals."}
+      ],
+      "howWeKnow": [
+        "Mendel's counts show how often white flowers returned when purple plants from his cross fertilized themselves.",
+        "Researchers compared DNA sequences from pea varieties and restored pigment in patches of white petals by supplying a working version."
+      ],
+      "openQuestion": "How often did white-flower alleles arise independently in pea populations that have not yet been sampled?",
+      "sources": [
+        {"title": "OpenStax Biology 2e: Mendel's Experiments and the Laws of Probability", "url": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability"},
+        {"title": "PLOS One: Identification of Mendel's White Flower Character", "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0013230"}
+      ]
+    }
+  },
+  "growing-from-one-cell": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A zebrafish begins when an egg cell and a sperm cell join.",
+          "The single cell they make is called a zygote.",
+          "The zygote carries information from both cells.",
+          "At this point there are no eyes or fins to see."
+        ],
+        "s2": [
+          "Cell division is how one cell makes two new cells.",
+          "In a zebrafish, the earliest splits happen in a small cap above the yolk.",
+          "The yolk holds food the young fish can use before it starts eating.",
+          "The next splits make four smaller cells in the cap.",
+          "The growing number of cells does not mean the egg gets bigger at every split."
+        ],
+        "s3": [
+          "An embryo is an animal or plant in the early stages of developing.",
+          "A clear covering surrounds the zebrafish egg.",
+          "That covering lets researchers watch many changes without opening the egg.",
+          "As the zebrafish takes shape, its head and tail become easier to tell apart."
+        ],
+        "s4": [
+          "Draw a wide oval for the yolk and one small cap on top.",
+          "Draw another view with a line splitting the cap but not the yolk.",
+          "Add a second splitting line across the first to show four cells from above.",
+          "Compare the two drawings to see what changed and what stayed the same."
+        ],
+        "s5": [
+          "Making more cells is only part of making a fish.",
+          "Some cells move into new positions as the body takes shape.",
+          "Different groups of cells take on different jobs, such as becoming muscle.",
+          "Fish can reach similar stages of growth without hatching at exactly the same time."
+        ]
+      },
+      "words": {
+        "zygote": "The first cell made when an egg and sperm join",
+        "cell division": "The process in which a cell splits into new cells",
+        "yolk": "Stored food in an egg",
+        "embryo": "A plant or animal at an early stage of development"
+      },
+      "quiz": [
+        {"q": "Where would you draw the first dividing line in a zebrafish egg?", "choices": ["All the way through the yolk", "Across the cap above the yolk", "Across the clear covering outside the egg"], "answer": 1, "why": "The earliest splits divide the cap and leave the big yolk region undivided."},
+        {"q": "How can the cap have more cells without taking up much more room right away?", "choices": ["It divides into smaller pieces", "Each new cell grows bigger immediately", "Each new cell takes up as much room as the original cap"], "answer": 0, "why": "The early divisions split the cap into smaller cells."},
+        {"q": "Why does the egg's clear covering help researchers?", "choices": ["It shows exactly which genes each cell is using", "It reveals every cell's future job", "It lets them see the embryo at several stages"], "answer": 2, "why": "Researchers can watch the body change while it is still inside the covering."},
+        {"q": "What has to happen besides making more cells for a fish to take shape?", "choices": ["Every cell takes on the same job", "Different groups of cells take on different jobs", "All cells stay in the original cap"], "answer": 1, "why": "Body parts form as cells move and groups of them become suited to different jobs."}
+      ],
+      "howWeKnow": [
+        "Researchers drew zebrafish eggs at several stages, showing how the first dividing lines cross.",
+        "They also followed embryos of similar ages and saw that they did not all hatch together."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Embryo (MediaWiki article extract)", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Embryo&format=json"},
+        {"title": "ZFIN: Zygote Period Description", "url": "https://zfin.org/zf_info/zfbook/stages/zygote.html"},
+        {"title": "ZFIN: Cleavage Period Description", "url": "https://zfin.org/zf_info/zfbook/stages/cleave_stgs.html"},
+        {"title": "ZFIN: Drawings of Zebrafish Developmental Stages", "url": "https://zfin.org/zf_info/zfbook/stages/figs/fig1.html"},
+        {"title": "ZFIN: Gastrula Period Description", "url": "https://zfin.org/zf_info/zfbook/stages/gast.html"},
+        {"title": "ZFIN: Hatching Period Description", "url": "https://zfin.org/zf_info/zfbook/stages/hatch.html"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A zygote is the single cell that forms when sperm and egg join.",
+          "A zebrafish zygote has a large region filled with yolk, its stored food.",
+          "A cap of cell material collects at one end above the yolk.",
+          "The cap is where the first cell divisions become visible.",
+          "An observer can follow many stages through the egg's clear protective covering."
+        ],
+        "s2": [
+          "Cleavage is the series of early divisions that splits the cap into smaller cells.",
+          "A blastomere is one of the cells made by these divisions.",
+          "The first split passes through the cap but not through the yolk.",
+          "The second split runs at a right angle to the first.",
+          "From above, the four blastomeres form a two-by-two arrangement.",
+          "Early blastomeres remain connected to the yolk region."
+        ],
+        "s3": [
+          "Gastrulation is a stage when cells move into groups that will form different parts of the body.",
+          "During this stage, some cells turn inward beneath the outer cells.",
+          "Other movements help set up the body from head to tail.",
+          "A somite is one of the repeating blocks of tissue that form along the embryo's back.",
+          "Somites form in order from nearer the head toward the tail.",
+          "At 28.5 degrees Celsius, the staging guide shows about 18 somites at 18 hours after fertilization.",
+          "Around that stage, about two more somites form each hour at that temperature."
+        ],
+        "s4": [
+          "Imagine two microscope images taken at the same number of hours after fertilization.",
+          "Count only the fully formed tissue blocks in each image.",
+          "The embryo with more blocks is further along in that part of development.",
+          "In one study, embryos at 25 degrees Celsius reached 20 blocks at about 23.5 hours.",
+          "At 33 degrees Celsius, they reached the same stage at about 14.5 hours.",
+          "The images can therefore tell you more about the stage than elapsed time alone."
+        ],
+        "s5": [
+          "Differentiation is the process by which cells become specialized for particular jobs.",
+          "For instance, some cells from somites become muscle that helps the fish move.",
+          "Cells can change in different ways depending on where they end up in the embryo.",
+          "At 28.5 degrees Celsius, zebrafish often hatch during their third day.",
+          "Hatching time varies, so it is a less useful sign of stage than visible body landmarks."
+        ]
+      },
+      "words": {
+        "zygote": "The first cell formed when an egg and a sperm join",
+        "cleavage": "The series of early cell divisions after fertilization",
+        "blastomere": "A cell made during the earliest divisions of an embryo",
+        "gastrulation": "A stage when cells move to set up the main regions of the body",
+        "somite": "One of a series of tissue blocks that form along the back of an embryo",
+        "differentiation": "The process by which cells become suited to specific jobs"
+      },
+      "quiz": [
+        {"q": "Why should a drawing of the two-cell stage show a divided cap but a single yolk region?", "choices": ["The first dividing groove runs through the cap only", "The yolk divides completely during the next division instead", "The first dividing groove starts inside the yolk"], "answer": 0, "why": "The earliest cleavage does not cut the zebrafish yolk into separate pieces."},
+        {"q": "Two embryos both have 20 fully formed somites. One has been developing longer at a cooler temperature. What does this suggest?", "choices": ["The cooler embryo must be at a later somite stage", "The embryos reached the same somite stage at different rates", "The warmer embryo must have started with more somites"], "answer": 1, "why": "The count gives the same stage even though the cooler embryo took longer to reach it."},
+        {"q": "During gastrulation, cells divide normally but stop moving inward. What would you expect?", "choices": ["The right groups would form just because the cell count grew", "Every new cell would become muscle", "Some cells would fail to reach the positions needed to form body tissues"], "answer": 2, "why": "Making more cells cannot replace the movements that put cells in the right places."},
+        {"q": "One fish has hatched and another is still in its egg. What would best show whether their bodies have reached similar stages?", "choices": ["Compare visible landmarks in both bodies", "Assume the one inside is at an earlier stage", "Use the order in which the eggs were found"], "answer": 0, "why": "Hatching varies, so matching body features provides better evidence of developmental progress."},
+        {"q": "An embryo has 18 somites. About how many should it have an hour later at 28.5 degrees Celsius?", "choices": ["Still about 18", "About 20", "About 36"], "answer": 1, "why": "Around the 18-somite stage, the embryo usually forms about two additional somites per hour at this temperature."}
+      ],
+      "howWeKnow": [
+        "Zebrafish stage drawings compare the shape and position of cells across early divisions.",
+        "Researchers timed embryos at different temperatures and counted fully formed somites to compare how quickly they reached the same stage.",
+        "Researchers traced dye-marked cells from an early somite to a muscle segment that formed later."
+      ],
+      "openQuestion": "What explains why some zebrafish embryos hatch earlier than others even at the same temperature and a similar stage of development?",
+      "sources": [
+        {"title": "ZFIN: Zygote Period Description", "url": "https://zfin.org/zf_info/zfbook/stages/zygote.html"},
+        {"title": "ZFIN: Cleavage Period Description", "url": "https://zfin.org/zf_info/zfbook/stages/cleave_stgs.html"},
+        {"title": "ZFIN: Drawings of Zebrafish Developmental Stages", "url": "https://zfin.org/zf_info/zfbook/stages/figs/fig1.html"},
+        {"title": "ZFIN: Gastrula Period Description", "url": "https://zfin.org/zf_info/zfbook/stages/gast.html"},
+        {"title": "ZFIN: Segmentation Period Description", "url": "https://zfin.org/zf_info/zfbook/stages/seg.html"},
+        {"title": "ZFIN: Developmental Timing at Different Temperatures", "url": "https://zfin.org/zf_info/zfbook/stages/figs/fig2.html"},
+        {"title": "ZFIN: Rate of Somite Formation", "url": "https://zfin.org/zf_info/zfbook/stages/figs/fig18.html"},
+        {"title": "ZFIN: Hatching Period Description", "url": "https://zfin.org/zf_info/zfbook/stages/hatch.html"}
+      ]
+    }
+  }
+}

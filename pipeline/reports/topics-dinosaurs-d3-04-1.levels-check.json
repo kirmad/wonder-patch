@@ -1,0 +1,117 @@
+{
+  "digest": "63bcdec6c0a64ba4e2e8f8875d1ebb3ad3425f5cca2d9e0b9ba9876a53b57d7b",
+  "entries": {
+    "bonatitan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Salgado and colleagues: Redescription of Bonatitan reigi (research abstract via OpenAlex)",
+          "url": "https://api.openalex.org/works/doi:10.1080/08912963.2014.894038"
+        },
+        {
+          "title": "Martinelli and Forasiepi: Late Cretaceous vertebrates from Bajo de Santa Rosa (research abstract via OpenAlex)",
+          "url": "https://api.openalex.org/works/doi:10.22179/REVMACN.6.88"
+        },
+        {
+          "title": "Bonatitan (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Bonatitan"
+        },
+        {
+          "title": "Sauropoda: anatomy and feeding (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Sauropoda"
+        }
+      ],
+      "fixes": [
+        "Changed the Level 2 evidence note from relative shapes to body proportions, matching the redescription's stated basis for separating individuals.",
+        "Replaced the original-description search URL with its exact DOI record and standardized both research-abstract links at both levels.",
+        "Replaced implausible Level 3 burial-setting distractors with competing interpretations; the original report documents mixed terrestrial, freshwater, and marine remains."
+      ],
+      "uncertain": [
+        "Neck length and preferred feeding height remain unknown; the incomplete material and sauropod comparisons support cautious reconstruction, not direct measurements.",
+        "Retained titanosaur classification without a narrower family assignment: the redescription and the later classification summarized by Wikipedia differ in its finer placement."
+      ],
+      "level1Differences": []
+    },
+    "arenysaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Pereda-Suberbiola and colleagues: The last hadrosaurid dinosaurs of Europe (research abstract via OpenAlex)",
+          "url": "https://api.openalex.org/works/doi:10.1016/j.crpv.2009.05.002"
+        },
+        {
+          "title": "Late Maastrichtian tetrapods and stratigraphy of the Western Tremp Syncline (Geosciences)",
+          "url": "https://www.mdpi.com/2076-3263/11/4/162"
+        },
+        {
+          "title": "Arenysaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Arenysaurus"
+        },
+        {
+          "title": "Hadrosauridae: teeth and hollow crests (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Hadrosauridae"
+        }
+      ],
+      "fixes": [
+        "Replaced a regional 67-66-million-year range with an explicit distinction between the fossil site's age and the roughly 66-million-year extinction boundary. The regional review places Blasi 3 in upper C30n, before that boundary.",
+        "Added an explanation of matching magnetic-reversal patterns between rock sections, grounding the existing reasoning quiz in the regional review's correlation evidence.",
+        "Improved two Level 3 quiz items' distractors and reframed the sound question around evidence needed to constrain a possible call, not a definite reconstruction.",
+        "Standardized the naming-study citation to the exact independently read DOI record at both levels."
+      ],
+      "uncertain": [
+        "The partial skull does not establish a complete crest reconstruction or actual calls; comparisons with hollow-crested relatives remain indirect.",
+        "The regional rock chronology does not establish a precise lifespan or duration for the species; Level 1's about 66 million years remains an approximate date."
+      ],
+      "level1Differences": []
+    },
+    "atlascopcosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Herne and colleagues: New small-bodied ornithopods from the Australian-Antarctic rift system, 2019",
+          "url": "https://doi.org/10.1017/jpa.2018.95"
+        },
+        {
+          "title": "Atlascopcosaurus: specimen, teeth, and classification references (Open Paleo)",
+          "url": "https://open-paleo.org/genus/atlascopcosaurus/"
+        },
+        {
+          "title": "Atlascopcosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Atlascopcosaurus"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "Wikipedia assigns the holotype to Dinosaur Cove East, conflicting with the explicit specimen-by-specimen account in Herne and colleagues. Followed that 2019 paper's Point Lewis locality, also reported by Open Paleo.",
+        "Herne and colleagues regard referred lower jaws and lower teeth as inconclusively assigned because none was associated with a matching upper jaw.",
+        "The genus's distinctness has been disputed. Two-legged movement and the two-to-three-meter body length remain comparisons with relatives, not observations of a complete skeleton."
+      ],
+      "level1Differences": [
+        "Revise s4's jaw locality, the Where found fact, and the locality quiz's answer and explanation: Herne and colleagues identify the name-bearing jaw NMV P166409 as coming from Point Lewis, Victoria, not Dinosaur Cove. Their account separately identifies referred upper-jaw material from Dinosaur Cove; these finds should not be conflated."
+      ]
+    },
+    "augustynolophus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Augustynolophus, the California State Dinosaur (Natural History Museum of Los Angeles County)",
+          "url": "https://nhm.org/stories/augustynolophus-california-state-dinosaur"
+        },
+        {
+          "title": "Prieto-Marquez and colleagues: Augustynolophus and crest evolution in Saurolophini (University of New England research abstract)",
+          "url": "https://rune.une.edu.au/entities/publication/7124058b-ef9d-4868-baff-af6e40878e15"
+        },
+        {
+          "title": "Augustynolophus: discovery and specimen history (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Augustynolophus"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "Crest signaling is a possible function, not observed behavior; the crest study establishes anatomy rather than its use.",
+        "Two incomplete specimens do not establish the full pattern of crest changes during growth. The smaller specimen is only tentatively identified as juvenile in the specimen history."
+      ],
+      "level1Differences": []
+    }
+  }
+}

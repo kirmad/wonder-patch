@@ -1,0 +1,71 @@
+{
+  "uranus": {
+    "checked": true,
+    "fixes": [
+      "Keep it sideways as you walk around the table -> Keep its opening pointed toward the same wall, with separate spinning and carrying steps. Being sideways alone does not keep the model's axis pointing in a fixed direction; the revised model distinguishes rotation from orbit. Sources: https://en.wikipedia.org/wiki/Uranus (English Wikipedia API extract); https://science.nasa.gov/uranus/facts/.",
+      "orbit: A trip around another object in space -> The curved path one object follows around another. The glossary now defines the path, while the lesson explains one completed trip. Source: https://science.nasa.gov/uranus/facts/."
+    ],
+    "unsure": []
+  },
+  "neptune": {
+    "checked": true,
+    "fixes": [
+      "Neptune looks blue from far away -> Neptune looks pale blue through a telescope. This avoids suggesting the deeply saturated blue in enhanced pictures is its natural color. Sources: https://en.wikipedia.org/wiki/Neptune (English Wikipedia API extract); https://science.nasa.gov/neptune/neptune-facts/.",
+      "They found Neptune there with a telescope -> Observers found Neptune close to that place. Its observed position was near, rather than precisely at, the predicted position. The preceding section retains telescope viewing. Sources: https://en.wikipedia.org/wiki/Neptune (English Wikipedia API extract); https://science.nasa.gov/neptune/neptune-facts/."
+    ],
+    "unsure": []
+  },
+  "the-moon": {
+    "checked": true,
+    "fixes": [
+      "The whole Moon stays round through these changes -> The whole Moon stays shaped like a ball. The matching quiz now asks about its ball shape and explains changing views of the sunlit half, distinguishing the solid Moon from its apparent bright outline. Sources: https://en.wikipedia.org/wiki/Moon (English Wikipedia API extract); https://science.nasa.gov/moon/facts/; https://science.nasa.gov/moon/moon-phases/."
+    ],
+    "unsure": []
+  },
+  "moon-phases": {
+    "checked": true,
+    "fixes": [
+      "Use a lamp for the Sun indoors; hold a ball out above your head; turn slowly -> Use a grown-up's cool lamp and an opaque ball just above eye level, carried in front while turning. Explicitly keep the head's shadow off the ball, so the activity models phases rather than an eclipse. Sources for the lighting geometry and shadow distinction: https://en.wikipedia.org/wiki/Lunar_phase (English Wikipedia API extract); https://science.nasa.gov/moon/moon-phases/.",
+      "phases: The shapes we see as the Moon's bright part changes -> Our changing views of the Moon's sunlit half. This avoids implying that phases change the amount of the whole Moon lit by the Sun. Sources: https://en.wikipedia.org/wiki/Lunar_phase (English Wikipedia API extract); https://science.nasa.gov/moon/moon-phases/."
+    ],
+    "unsure": []
+  },
+  "solar-eclipses": {
+    "checked": true,
+    "fixes": [
+      "The Moon covers part of the Sun -> Some sunlight still reaches us; the Moon blocks our view of the rest. The total-eclipse sentence likewise identifies the Sun's bright face, keeping the explanation about the observer's view. Sources: https://en.wikipedia.org/wiki/Solar_eclipse (English Wikipedia API extract); https://science.nasa.gov/eclipses/safety/.",
+      "Look at the Sun only through certified eclipse glasses -> Use adult-checked eclipse glasses meeting ISO 12312-2, reject damaged glasses and sunglasses, and keep the glasses on while looking toward the Sun. A generic certified claim is not enough to establish safe filters. Source: https://science.nasa.gov/eclipses/safety/.",
+      "Watch a picture from a grown-up's eclipse projector -> Watch a pinhole projector's picture on paper with the Sun behind you; never look through the pinhole at the Sun. The added instructions distinguish safe projection from direct viewing. Source: https://science.nasa.gov/eclipses/safety/.",
+      "Never use binoculars with eclipse glasses to watch the Sun -> Never look through cameras, binoculars, or telescopes wearing eclipse glasses. The warning now covers the other optical devices NASA identifies. Source: https://science.nasa.gov/eclipses/safety/."
+    ],
+    "unsure": []
+  },
+  "stars": {
+    "checked": true,
+    "fixes": [
+      "A star is a huge ball of hot gas -> Stars are huge balls made of very hot gas. Reworded the standard description in original language. Sources: https://en.wikipedia.org/wiki/Star (English Wikipedia API extract); https://science.nasa.gov/universe/stars/.",
+      "Most stars get their light from changes deep inside -> Most stars make energy by joining tiny particles inside. This gives a concrete, age-appropriate account of fusion rather than unexplained changes. Sources: https://en.wikipedia.org/wiki/Star (English Wikipedia API extract); https://science.nasa.gov/universe/stars/.",
+      "The farther it is, the less light reaches us -> The same star looks dimmer from farther away. Comparing the same star avoids implying that distance alone determines the relative brightness of different stars. Source: https://en.wikipedia.org/wiki/Star (English Wikipedia API extract, apparent brightness and distance).",
+      "Some stars may shine for trillions of years; our Milky Way holds more than 100 billion stars -> Scientists think some stars can shine for trillions of years; scientists think our Milky Way has over 100 billion stars. The wording identifies a lifetime prediction and a population estimate, rather than direct counts or observations over those lifetimes. Sources: https://en.wikipedia.org/wiki/Star (English Wikipedia API extract); https://science.nasa.gov/universe/stars/.",
+      "Starlight -> starlight in the glossary, matching the ordinary noun used in the lesson. Source for the meaning: https://en.wikipedia.org/wiki/Star (English Wikipedia API extract)."
+    ],
+    "unsure": []
+  },
+  "galaxies": {
+    "checked": true,
+    "fixes": [
+      "galaxy: A great group of stars held together in space -> A huge star system held together by gravity. The glossary now names the force already explained in the lesson. Sources: https://en.wikipedia.org/wiki/Galaxy (English Wikipedia API extract); https://science.nasa.gov/universe/galaxies/."
+    ],
+    "unsure": [
+      "The Sun's galactic travel time is approximate: NASA Galaxy Basics gives about 240 million years, while NASA Solar System Facts gives about 230 million years. The existing about 240 million wording is retained as a supported rounded estimate. Sources: https://science.nasa.gov/universe/galaxies/; https://science.nasa.gov/solar-system/solar-system-facts/."
+    ]
+  },
+  "telescopes": {
+    "checked": true,
+    "fixes": [
+      "Never point a telescope straight at the Sun -> Never aim a telescope at the Sun yourself. The revised child-facing rule removes straight and leaves solar observing to properly equipped experts. Source: https://science.nasa.gov/eclipses/safety/.",
+      "Early glass telescopes came from the Netherlands -> The earliest telescope records came from the Netherlands. This states what surviving evidence establishes without claiming a certain inventor or origin for all early instruments. Sources: https://en.wikipedia.org/wiki/Telescope (English Wikipedia API extract, history)."
+    ],
+    "unsure": []
+  }
+}

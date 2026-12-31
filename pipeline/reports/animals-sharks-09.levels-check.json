@@ -1,0 +1,150 @@
+{
+  "digest": "49603912b8483b7fcc9b063a1ff9a658d721f062603108b6c3512c0e92a4c263",
+  "entries": {
+    "sharpnose-sevengill-shark": {
+      "checked": true,
+      "sources": [
+        {"title": "Florida Museum: Sharpnose Sevengill Shark", "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/sharpnose-sevengill-shark/"},
+        {"title": "FishBase: Heptranchias perlo", "url": "https://www.fishbase.se/summary/Heptranchias-perlo.html"},
+        {"title": "Wikipedia: Sharpnose sevengill shark, article text through MediaWiki", "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Sharpnose_sevengill_shark&prop=wikitext&format=json"},
+        {"title": "WoRMS: accepted record for Heptranchias perlo", "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/105832"}
+      ],
+      "fixes": [
+        "Replaced the unsupported 300-600-meter catch concentration with FishBase's explicitly attributed usual range of 180-450 meters; Level 3 distinguishes this from the museum's records down to 1,000 meters.",
+        "Replaced unverified Great Meteor Seamount and Tunisia diet rankings with food groups and nocturnal feeding supported by the museum and FishBase; revised howWeKnow to describe the evidence actually read.",
+        "Aligned approximate newborn length with the approximately 25 centimeters in both independent species accounts.",
+        "Replaced the underwater-mountain movement question with an unresolved annual-movement question that does not assume a documented association with particular seamounts.",
+        "WoRMS independently confirms the existing species name, class Elasmobranchii, order Hexanchiformes, and family Hexanchidae."
+      ],
+      "uncertain": [
+        "Depth summaries vary: FishBase also mentions 100-400 meters in its biology text, whereas the museum gives a much wider occurrence range. Neither summary establishes one globally representative capture distribution.",
+        "The independently read accounts do not substantiate the removed regional diet rankings; the hypothetical quiz about testing regional prey availability remains a reasoning exercise rather than a reported result."
+      ],
+      "level1Differences": [
+        "Revisit habitat's statement that most sharks occur at 300-600 meters. FishBase instead labels 180-450 meters usual, and the museum reports occurrences at 27-1,000 meters; distinguish a source-specific typical range from total recorded depths.",
+        "The Tunisia-specific crustacean claim and seamount grouping claim need their own supporting evidence. The museum and FishBase accounts read here establish a broad diet and shelf/slope habitat, not those regional details."
+      ]
+    },
+    "greenland-shark": {
+      "checked": true,
+      "sources": [
+        {"title": "Florida Museum: Greenland Shark", "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/greenland-shark/"},
+        {"title": "Eye lens radiocarbon reveals centuries of longevity in the Greenland shark: study abstract through Europe PMC", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1126/science.aaf1703&format=json&resultType=core"},
+        {"title": "Wikipedia: Greenland shark, article text through MediaWiki", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Sharpnose_sevengill_shark%7CPacific_sleeper_shark%7CGreenland_shark"},
+        {"title": "WoRMS: accepted record for Somniosus microcephalus", "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/105919"}
+      ],
+      "fixes": [
+        "Expanded Level 3's radiocarbon explanation to distinguish radioactive change from the retention of early lens material.",
+        "Specified that the 272-512-year interval is the largest sampled shark's approximately 95.4 percent probability range, not a population lifespan range.",
+        "Replaced the loose female-maturity wording with the study's estimate of 156 years and approximately 22 years of uncertainty.",
+        "WoRMS confirms Somniosus microcephalus, Elasmobranchii, Squaliformes, and Somniosidae; retained that classification rather than the museum page's older Dalatiidae placement."
+      ],
+      "uncertain": [
+        "The original Science page was blocked; the independently read Europe PMC study abstract supplies the 28 females, 502-centimeter specimen, age interval, and maturity estimate. These are modeled estimates, not known birth dates.",
+        "Seal remains do not resolve hunting versus scavenging. The levels appropriately retain ambush as a proposed explanation, not a demonstrated routine."
+      ],
+      "level1Differences": [
+        "Life should say longest known vertebrate lifespan and communicate uncertainty around the 392-year estimate. The study abstract reports 392 plus or minus 120 years for one shark, with a 95.4 percent probability range.",
+        "Replace the approximate first-pup age with an estimate of female breeding maturity. The lens study estimates maturity at 156 plus or minus 22 years, not the age of an observed first birth.",
+        "Qualify the one-foot-per-second swimming statement as an approximate study average rather than a fixed speed; the independently read Greenland shark account reports an average of 0.34 meters per second."
+      ]
+    },
+    "pacific-sleeper-shark": {
+      "checked": true,
+      "sources": [
+        {"title": "Depth and movement behaviour of the Pacific sleeper shark in the north-east Pacific Ocean: publisher abstract through Crossref", "url": "https://api.crossref.org/works/10.1111/j.1095-8649.2006.01175.x"},
+        {"title": "Diet of Pacific sleeper shark, a potential Steller sea lion predator, in the north-east Pacific Ocean: publisher abstract through Crossref", "url": "https://api.crossref.org/works/10.1111/j.1095-8649.2006.01096.x"},
+        {"title": "Alaska Department of Fish and Game: Sleeper Sharks: Awake and Hungry", "url": "https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=146"},
+        {"title": "Wikipedia: Pacific sleeper shark, article text through MediaWiki", "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Pacific_sleeper_shark&prop=wikitext&format=json"},
+        {"title": "WoRMS: accepted record for Somniosus pacificus", "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/271654"}
+      ],
+      "fixes": [
+        "Replaced the Level 2 egg-count quiz with a comparison of observing births, counting eggs, and estimating from maternal length, avoiding implausible distractors.",
+        "Changed the Level 3 egg-survival reasoning answer to follow pregnancies through actual birth; late embryo counts alone cannot establish how many young are born.",
+        "Independently confirmed the tracking study's 61 percent at 150-450 meters, median daily depth range of 184 meters, and frequent ascents above 100 meters.",
+        "Independently confirmed the 198-stomach sample, August versus May food differences, genetic identification of mammal remains, and evidence favoring scavenging for much whale material.",
+        "WoRMS confirms the existing Somniosus pacificus, Elasmobranchii, Squaliformes, and Somniosidae classification."
+      ],
+      "uncertain": [
+        "Publisher pages were blocked; numerical tracking and diet findings were independently checked against publisher-supplied Crossref abstracts, not inaccessible full articles.",
+        "Early development, gestation duration, and the relationship between egg numbers and live litter size remain poorly established in the accounts read. The levels correctly avoid a numerical litter estimate."
+      ],
+      "level1Differences": [
+        "The 300-egg statement and quiz should distinguish an egg count from an established litter or embryo count and identify the underlying observation. The reproductive summary is explicitly uncertain, and the independently read tracking and diet abstracts do not verify egg-to-pup survival.",
+        "Qualify catching fast salmon as an inference from diet evidence. The diet-study abstract says salmon were most likely consumed alive rather than scavenged; stomach contents alone do not document a capture."
+      ]
+    },
+    "cookiecutter-shark": {
+      "checked": true,
+      "sources": [
+        {"title": "Florida Museum: Cookiecutter Shark", "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/cookiecutter-shark/"},
+        {"title": "Integrating multiple chemical tracers to elucidate the diet and habitat of Cookiecutter Sharks: publisher abstract through Crossref", "url": "https://api.crossref.org/works/10.1038/s41598-021-89903-z"},
+        {"title": "Wikipedia: Cookiecutter shark, article text through MediaWiki", "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Cookiecutter_shark&prop=wikitext&format=json"},
+        {"title": "WoRMS: accepted record for Isistius brasiliensis", "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/215612"}
+      ],
+      "fixes": [
+        "Reworded the unresolved throat-band question to ask whether it lures larger animals, instead of assuming that it does and asking only how often.",
+        "Verified that the account consistently concerns the dark-collared Isistius brasiliensis, not the related largetooth cookiecutter.",
+        "The museum supports connected lower teeth, swallowing the shed row, yolk-fed live birth, and six to twelve young; calcium reuse appropriately remains a proposed benefit.",
+        "The independently read study abstract supports small prey being most important in the Hawaiian 17-43-centimeter sample and confirms the use of chemical tracers and stomach DNA.",
+        "WoRMS confirms Isistius brasiliensis, Elasmobranchii, Squaliformes, and Dalatiidae."
+      ],
+      "uncertain": [
+        "The Nature page presented a browser challenge, and the open-full-text API failed. Diet findings were verified from the publisher-supplied Crossref abstract, not the inaccessible full text.",
+        "The function of the throat band and the extent of calcium recycling are not established by the descriptive observations cited. Local diet results must not be generalized to all oceans."
+      ],
+      "level1Differences": [
+        "Change the assertion that swallowed teeth supply calcium for new teeth, including the quiz explanation, to a hypothesis. The museum explicitly describes maintaining calcium levels as a proposed benefit.",
+        "The claim that no other shark glows as strongly needs comparative measurements or replacement with a directly supported description of greenish belly light. The museum documents the glow but does not establish a measured brightness ranking."
+      ]
+    },
+    "kitefin-shark": {
+      "checked": true,
+      "sources": [
+        {"title": "Florida Museum: Kitefin Shark", "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/kitefin-shark/"},
+        {"title": "FishBase: Dalatias licha", "url": "https://www.fishbase.se/summary/Dalatias-licha.html"},
+        {"title": "Frontiers in Marine Science: Bioluminescence of the Largest Luminous Vertebrate, the Kitefin Shark, Dalatias licha: First Insights and Comparative Aspects", "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2021.633582/full"},
+        {"title": "WoRMS: accepted record for Dalatias licha", "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/105910"}
+      ],
+      "fixes": [
+        "Added independently read FishBase evidence and attributed its 1.82-meter recorded maximum instead of relying on an unverified claim about the usual size of most catches.",
+        "Expanded litter and newborn measurements to FishBase's broader cited ranges of ten to twenty young and 30-42 centimeters; aligned howWeKnow with the measurement source actually read.",
+        "Replaced implausible quiz distractors involving air between teeth and moving food toward the back fins; clarified that liver oil reduces the tendency to sink.",
+        "The 2021 Frontiers study independently supports documented light emission in Chatham Rise specimens and inspection of light organs; the levels appropriately distinguish observing glow from demonstrating its function.",
+        "WoRMS confirms Dalatias licha, Elasmobranchii, Squaliformes, and Dalatiidae."
+      ],
+      "uncertain": [
+        "FishBase cites both ten to sixteen young at about 30 centimeters and the broader ten-to-twenty, 30-42-centimeter ranges. These published summaries vary; neither range should be read as a guaranteed litter outcome.",
+        "The roles of the glow in free-swimming kitefins remain hypotheses. A record of litter size also does not establish an individual female's interval between births."
+      ],
+      "level1Differences": []
+    },
+    "dwarf-lanternshark": {
+      "checked": true,
+      "sources": [
+        {"title": "FishBase: Etmopterus perryi", "url": "https://www.fishbase.se/summary/Etmopterus-perryi.html"},
+        {"title": "A matter of size: the population structure of the smallest known living shark, Etmopterus perryi, from deep waters off the Colombian Caribbean coast: publisher abstract through Crossref", "url": "https://api.crossref.org/works/10.1111/jfb.14755"},
+        {"title": "Wikipedia: Dwarf lanternshark, article text through MediaWiki", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Sharpnose_sevengill_shark%7CPacific_sleeper_shark%7CDwarf_lanternshark"},
+        {"title": "Frontiers in Marine Science: Bioluminescence of the Largest Luminous Vertebrate, the Kitefin Shark, Dalatias licha: First Insights and Comparative Aspects", "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2021.633582/full"},
+        {"title": "WoRMS: accepted record for Etmopterus perryi", "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/271637"}
+      ],
+      "fixes": [
+        "Replaced implausible identification and digestion distractors while preserving the original answer positions and reasoning objectives.",
+        "Removed the original-description citation because it was not independently read; retained the actually read species summaries and newer survey evidence.",
+        "Independently verified the Colombian study's 87 stations, 153 specimens, 230-530-meter capture range, 289-millimeter maximum, and estimated female 50-percent maturity length of 203 millimeters.",
+        "Retained the newer survey values instead of reverting to the older maximum and depth limits still appearing in the encyclopedia summary.",
+        "WoRMS confirms Etmopterus perryi, Elasmobranchii, Squaliformes, and Etmopteridae."
+      ],
+      "uncertain": [
+        "The survey publisher page was blocked; its publisher-supplied Crossref abstract independently confirms the quantitative results. The 203-millimeter maturity estimate describes a group, with a reported 95 percent interval of 190-214 millimeters.",
+        "Species-specific diet remains poorly documented. The Frontiers work concerns other luminous sharks, so it supports the comparative counterillumination hypothesis rather than demonstrating that function in Etmopterus perryi.",
+        "A largest measured individual does not establish a biological maximum or settle comparisons of the smallest shark species."
+      ],
+      "level1Differences": [
+        "Update the 21-centimeter maximum, pencil comparison, hand-size generalization, and associated quiz explanation: the Colombian survey documents a specimen 289 millimeters, or 28.9 centimeters, long.",
+        "Update the apparently exclusive 283-439-meter habitat range. The newer Colombian survey recorded this species from 230 to 530 meters.",
+        "Keep smallest-shark wording qualified. The newer survey extends the measured size range, and the encyclopedia account notes comparable small maturity sizes in other species."
+      ]
+    }
+  }
+}

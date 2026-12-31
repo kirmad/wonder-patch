@@ -1,0 +1,425 @@
+[
+  {
+    "id": "energy",
+    "name": "Energy",
+    "subject": "science",
+    "group": "science-energy-changes",
+    "emoji": "🔦",
+    "wiki": "Energy",
+    "summary": "Energy from a battery helps a flashlight glow.",
+    "sections": {
+      "s1": [
+        "Click a flashlight on and point it at a wall.",
+        "A bright spot appears where the light lands.",
+        "The light carries some energy from the battery.",
+        "You cannot see the energy stored inside the battery."
+      ],
+      "s2": [
+        "The battery stores energy in the materials inside it.",
+        "The switch closes a loop called a circuit.",
+        "Electricity flows around the loop and carries energy.",
+        "The lamp gives off light and warmth."
+      ],
+      "s3": [
+        "A flashlight helps you look under a bed.",
+        "A battery can also make a toy fan turn."
+      ],
+      "s4": [
+        "Shine a flashlight on a piece of paper.",
+        "Click it off and watch the spot disappear."
+      ],
+      "s5": [
+        "When the switch is off, the loop has a gap.",
+        "Electricity stops flowing, even with the battery still inside."
+      ]
+    },
+    "facts": [
+      {"label": "Starting point", "value": "The battery holds energy before the light comes on."},
+      {"label": "Two changes", "value": "The lamp gives off light and warmth."}
+    ],
+    "words": {"circuit": "A path that electricity can flow around"},
+    "quiz": [
+      {"q": "Where does the flashlight store energy before it shines?", "choices": ["In the battery", "On the wall", "In its bright spot"], "answer": 0, "why": "The battery stores energy inside the flashlight."},
+      {"q": "What closes the loop inside the flashlight?", "choices": ["The paper", "The switch", "The light beam"], "answer": 1, "why": "The switch closes the loop so electricity flows."},
+      {"q": "What does the lamp give off besides light?", "choices": ["Water drops", "Air bubbles", "Warmth"], "answer": 2, "why": "The lamp gives off warmth as well as light."}
+    ],
+    "tryIt": "Click a flashlight on and off near a wall.",
+    "related": ["stored-energy", "moving-heat", "energy-from-sunlight"],
+    "sources": [
+      {"title": "Wikipedia: Energy", "url": "https://en.wikipedia.org/wiki/Energy"},
+      {"title": "U.S. Energy Information Administration: Forms of Energy", "url": "https://www.eia.gov/energyexplained/what-is-energy/forms-of-energy.php"},
+      {"title": "OpenStax Physics: Ohm's Law", "url": "https://openstax.org/books/physics/pages/19-1-ohms-law"},
+      {"title": "Wikipedia: Flashlight", "url": "https://en.wikipedia.org/wiki/Flashlight"}
+    ]
+  },
+  {
+    "id": "energy-of-motion",
+    "name": "Energy of Motion",
+    "subject": "science",
+    "group": "science-energy-changes",
+    "emoji": "⚽",
+    "wiki": "Kinetic energy",
+    "summary": "A ball has energy of motion when it rolls.",
+    "sections": {
+      "s1": [
+        "Picture two balls that match in size.",
+        "One sits still while the other rolls.",
+        "Only the rolling ball has energy of motion."
+      ],
+      "s2": [
+        "Another name for energy of motion is kinetic energy.",
+        "A push gets a still ball rolling.",
+        "The same ball has more kinetic energy at higher speeds."
+      ],
+      "s3": [
+        "A turning wheel has energy of motion.",
+        "So does a bird flying past your window."
+      ],
+      "s4": [
+        "Set two matching soft balls on the floor.",
+        "Leave one still and roll the other gently.",
+        "Watch what happens when their sides bump."
+      ],
+      "s5": [
+        "The rolling ball can send the still one rolling.",
+        "Some energy passes from one ball to the other."
+      ]
+    },
+    "facts": [
+      {"label": "At rest", "value": "A still ball has no energy of motion."},
+      {"label": "Speed", "value": "The same ball has more motion energy at higher speeds."}
+    ],
+    "words": {"kinetic energy": "Energy something has because it moves"},
+    "quiz": [
+      {"q": "Which ball has energy of motion at first?", "choices": ["The still ball", "The rolling ball", "Both balls"], "answer": 1, "why": "Only one ball is moving at first."},
+      {"q": "When does the same ball have more kinetic energy?", "choices": ["When it sits still", "When it rolls slowly", "When it rolls faster"], "answer": 2, "why": "Higher speed gives the same ball more kinetic energy."},
+      {"q": "What can a bump do to the still ball?", "choices": ["Start it rolling", "Make it smaller", "Change its color"], "answer": 0, "why": "The rolling ball can pass energy to it."}
+    ],
+    "tryIt": "Roll a soft ball toward another on the floor.",
+    "related": ["energy", "stored-energy", "energy-from-wind"],
+    "sources": [
+      {"title": "Wikipedia: Kinetic Energy", "url": "https://en.wikipedia.org/wiki/Kinetic_energy"},
+      {"title": "U.S. Energy Information Administration: Forms of Energy", "url": "https://www.eia.gov/energyexplained/what-is-energy/forms-of-energy.php"}
+    ]
+  },
+  {
+    "id": "stored-energy",
+    "name": "Stored Energy",
+    "subject": "science",
+    "group": "science-energy-changes",
+    "emoji": "🚗",
+    "wiki": "Potential energy",
+    "summary": "Lifting a toy car stores energy for rolling downhill.",
+    "sections": {
+      "s1": [
+        "Hold a toy car still at a ramp's top.",
+        "Its height above the floor gives it stored energy.",
+        "At the bottom, it has less stored energy from height."
+      ],
+      "s2": [
+        "We call this stored energy potential energy.",
+        "When you let go, gravity pulls the car downhill.",
+        "Some stored energy changes into energy of motion.",
+        "At the bottom, the moving car can keep rolling."
+      ],
+      "s3": [
+        "A bike at the top of a hill stores energy.",
+        "The bike can pick up speed on the way down."
+      ],
+      "s4": [
+        "On the floor, prop some cardboard on a low book.",
+        "Let a toy car roll down without pushing it.",
+        "Try starting it halfway down the same ramp."
+      ],
+      "s5": [
+        "Your hand does work when you lift the car.",
+        "Lifting the car adds stored energy from height."
+      ]
+    },
+    "facts": [
+      {"label": "Height", "value": "The same car stores more energy from height higher up."},
+      {"label": "Going downhill", "value": "The car gains motion energy as it speeds up."}
+    ],
+    "words": {
+      "potential energy": "Stored energy from height or a stretched spring",
+      "gravity": "Earth's pull on things near it"
+    },
+    "quiz": [
+      {"q": "Where does the car store the most energy from height?", "choices": ["At the bottom", "Halfway down", "At the top"], "answer": 2, "why": "The top is the highest spot on the ramp."},
+      {"q": "What pulls the car down the ramp?", "choices": ["Gravity", "Wind", "The book"], "answer": 0, "why": "Earth's gravity pulls the car downhill after you let go."},
+      {"q": "What gives the car stored energy from height again?", "choices": ["Rolling past the ramp", "Lifting the car again", "Leaving it on the floor"], "answer": 1, "why": "Lifting the car brings it higher again."}
+    ],
+    "tryIt": "Let a toy car roll down a low cardboard ramp.",
+    "related": ["energy-of-motion", "energy", "energy-from-moving-water"],
+    "sources": [
+      {"title": "Wikipedia: Potential Energy", "url": "https://en.wikipedia.org/wiki/Potential_energy"},
+      {"title": "OpenStax Physics: Mechanical Energy and Conservation of Energy", "url": "https://openstax.org/books/physics/pages/9-2-mechanical-energy-and-conservation-of-energy"}
+    ]
+  },
+  {
+    "id": "moving-heat",
+    "name": "Moving Heat",
+    "subject": "science",
+    "group": "science-energy-changes",
+    "emoji": "☕",
+    "wiki": "Heat transfer",
+    "summary": "A warm mug passes energy to the cooler air.",
+    "sections": {
+      "s1": [
+        "Picture a warm mug on a kitchen table.",
+        "The air around the mug is cooler.",
+        "Over time, the mug loses some of its warmth."
+      ],
+      "s2": [
+        "Heat is energy moving from warmer to cooler things.",
+        "Energy moves from the mug's surface into nearby air.",
+        "The air near the mug warms as the mug cools."
+      ],
+      "s3": [
+        "Warm toast also cools in the kitchen air.",
+        "A cold spoon warms up in your hand.",
+        "In that case, heat moves from hand to spoon."
+      ],
+      "s4": [
+        "Leave warm mugs alone and use a cool spoon.",
+        "Hold a cool, dry spoon for a little while.",
+        "Notice how the part in your hand warms up."
+      ],
+      "s5": [
+        "The mug cools until it matches the room's temperature.",
+        "Once they match, the air no longer cools the mug."
+      ]
+    },
+    "facts": [
+      {"label": "Direction", "value": "Heat goes from the warmer thing to the cooler thing."},
+      {"label": "Near the mug", "value": "Nearby air warms while the mug cools."}
+    ],
+    "words": {"heat": "Energy that moves from warmer to cooler things", "temperature": "How warm or cool something is"},
+    "quiz": [
+      {"q": "Where does heat go from the warm mug?", "choices": ["Into cooler air", "Into warmer air only", "Nowhere at all"], "answer": 0, "why": "The warm mug passes energy to the cooler air."},
+      {"q": "What happens to air touching the warm mug?", "choices": ["It cools", "It warms", "It freezes"], "answer": 1, "why": "The air gets energy from the mug."},
+      {"q": "Which way does heat move with a cool spoon?", "choices": ["From spoon to hand", "From spoon to plate", "From hand to spoon"], "answer": 2, "why": "Your hand is warmer than the cool spoon."}
+    ],
+    "tryIt": "Notice a cool spoon warming in your hand.",
+    "related": ["keeping-heat-in-or-out", "energy", "energy-from-sunlight"],
+    "sources": [
+      {"title": "Wikipedia: Heat Transfer", "url": "https://en.wikipedia.org/wiki/Heat_transfer"},
+      {"title": "OpenStax Physics: Heat, Specific Heat, and Heat Transfer", "url": "https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer"}
+    ]
+  },
+  {
+    "id": "keeping-heat-in-or-out",
+    "name": "Keeping Heat In or Out",
+    "subject": "science",
+    "group": "science-energy-changes",
+    "emoji": "🧊",
+    "wiki": "Thermal insulation",
+    "summary": "A dry towel helps an ice cube melt more slowly.",
+    "sections": {
+      "s1": [
+        "Picture matching ice cubes in two matching cups.",
+        "Both cups sit together in a warm room.",
+        "A thick, dry towel covers one cup completely.",
+        "The other cup has no towel around it."
+      ],
+      "s2": [
+        "Heat moves from the warm room toward both cubes.",
+        "The towel acts as insulation and slows that movement.",
+        "Ice in the wrapped cup usually melts more slowly."
+      ],
+      "s3": [
+        "A coat slows heat leaving your body.",
+        "A thick lunch bag slows heat reaching cold food.",
+        "Both slow heat transfer instead of making things cold."
+      ],
+      "s4": [
+        "Put two matching cubes in separate, matching cups.",
+        "Wrap one cup fully in a dry towel.",
+        "Unwrap the cup later and compare the two cubes."
+      ],
+      "s5": [
+        "Insulation does not stop heat from moving.",
+        "Even wrapped ice melts if the room stays warm."
+      ]
+    },
+    "facts": [
+      {"label": "Ice", "value": "Melting ice takes in energy from warmer things."},
+      {"label": "Wrap", "value": "A dry towel slows heat moving toward the ice."}
+    ],
+    "words": {"insulation": "Something that slows the movement of heat"},
+    "quiz": [
+      {"q": "Which cup's ice usually melts more slowly?", "choices": ["The uncovered cup's ice", "The wrapped cup's ice", "Both always melt equally fast"], "answer": 1, "why": "The towel slows heat moving toward the wrapped cup."},
+      {"q": "What does a coat slow down?", "choices": ["Your heartbeat", "The wind outside", "Heat leaving your body"], "answer": 2, "why": "A coat helps your body keep its warmth longer."},
+      {"q": "What happens to ice inside the wrapped cup?", "choices": ["It still melts", "It never melts", "It makes more ice"], "answer": 0, "why": "The towel only slows down heat moving in."}
+    ],
+    "tryIt": "Compare ice in cups with and without a towel.",
+    "related": ["moving-heat", "energy-from-sunlight", "energy"],
+    "sources": [
+      {"title": "Wikipedia: Thermal Insulation", "url": "https://en.wikipedia.org/wiki/Thermal_insulation"},
+      {"title": "OpenStax Physics: Heat, Specific Heat, and Heat Transfer", "url": "https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer"},
+      {"title": "Wikipedia: Melting", "url": "https://en.wikipedia.org/wiki/Melting"}
+    ]
+  },
+  {
+    "id": "energy-from-sunlight",
+    "name": "Energy from Sunlight",
+    "subject": "science",
+    "group": "science-energy-changes",
+    "emoji": "☀️",
+    "wiki": "Solar energy",
+    "summary": "Sunlight can warm a room or power a calculator.",
+    "sections": {
+      "s1": [
+        "Look for a small dark strip on some calculators.",
+        "That strip can hold a tiny solar cell.",
+        "Light gives the cell energy to run the calculator."
+      ],
+      "s2": [
+        "Sunlight carries energy to the solar cell.",
+        "The cell uses that light energy to make electricity.",
+        "The electricity lets the screen show numbers."
+      ],
+      "s3": [
+        "Many solar panels on roofs hold several cells.",
+        "Sunlight can also warm a floor through a window.",
+        "The floor gets warmer without making electricity."
+      ],
+      "s4": [
+        "Find a patch of sunlight on the floor.",
+        "Watch where the bright patch falls later that day."
+      ],
+      "s5": [
+        "Solar panels can help charge a battery.",
+        "The charged battery can run a lamp after dark."
+      ]
+    },
+    "facts": [
+      {"label": "Light to electricity", "value": "A solar cell uses light to make electricity."},
+      {"label": "Direct warming", "value": "Sunlight through a window can warm a floor."}
+    ],
+    "words": {"solar cell": "A device that uses light to make electricity"},
+    "quiz": [
+      {"q": "What brings energy to the solar cell?", "choices": ["Warm water", "Moving air", "Sunlight"], "answer": 2, "why": "Sunlight carries energy to the solar cell."},
+      {"q": "What can sunlight do to a floor?", "choices": ["Warm it", "Make it move", "Give it a battery"], "answer": 0, "why": "Sunlight can warm the floor without making electricity."},
+      {"q": "What can run the lamp after dark?", "choices": ["The sunny floor", "A charged battery", "The window glass"], "answer": 1, "why": "A battery charged by solar panels can power the lamp."}
+    ],
+    "tryIt": "Look for a sunny patch on your floor.",
+    "related": ["energy", "moving-heat", "energy-from-wind"],
+    "sources": [
+      {"title": "Wikipedia: Solar Energy", "url": "https://en.wikipedia.org/wiki/Solar_energy"},
+      {"title": "U.S. Energy Information Administration: Photovoltaics and Electricity", "url": "https://www.eia.gov/energyexplained/solar/photovoltaics-and-electricity.php"},
+      {"title": "U.S. Energy Information Administration: Solar Thermal Collectors", "url": "https://www.eia.gov/energyexplained/solar/solar-thermal-collectors.php"}
+    ]
+  },
+  {
+    "id": "energy-from-wind",
+    "name": "Energy from Wind",
+    "subject": "science",
+    "group": "science-energy-changes",
+    "emoji": "🌬️",
+    "wiki": "Wind power",
+    "summary": "Moving air can help a wind turbine make electricity.",
+    "sections": {
+      "s1": [
+        "You can feel moving air on your cheeks.",
+        "That moving air has energy of motion.",
+        "A breeze can make a toy pinwheel spin."
+      ],
+      "s2": [
+        "Wind flows past the blades of a wind turbine.",
+        "The moving air makes the blades turn.",
+        "The blades turn a machine called a generator.",
+        "The generator uses that motion to make electricity."
+      ],
+      "s3": [
+        "Some wind turbines stand together in open fields.",
+        "Other wind turbines stand out at sea."
+      ],
+      "s4": [
+        "Hold a toy pinwheel outside in a breeze.",
+        "Turn it toward the wind and watch it spin."
+      ],
+      "s5": [
+        "Some windmills turn stones that grind grain into flour.",
+        "Those windmills do not need to make electricity."
+      ]
+    },
+    "facts": [
+      {"label": "First step", "value": "Moving air turns the turbine's blades."},
+      {"label": "Another job", "value": "Some windmills grind grain instead of making electricity."}
+    ],
+    "words": {
+      "turbine": "A machine with blades turned by moving air or water",
+      "generator": "A machine that uses motion to make electricity"
+    },
+    "quiz": [
+      {"q": "What turns the blades of a wind turbine?", "choices": ["Moving air", "Sunlight", "Falling water"], "answer": 0, "why": "Wind is moving air that makes the blades turn."},
+      {"q": "Which part uses the turning motion to make electricity?", "choices": ["The tower", "The generator", "The pinwheel"], "answer": 1, "why": "The blades turn the generator to make electricity."},
+      {"q": "What do some windmills make by grinding grain?", "choices": ["Batteries", "Ice", "Flour"], "answer": 2, "why": "Their turning stones crush the grain into flour."}
+    ],
+    "tryIt": "Watch which way a flag flaps in the wind.",
+    "related": ["energy-of-motion", "energy-from-moving-water", "energy-from-sunlight"],
+    "sources": [
+      {"title": "Wikipedia: Wind Power", "url": "https://en.wikipedia.org/wiki/Wind_power"},
+      {"title": "U.S. Energy Information Administration: Electricity Generation from Wind", "url": "https://www.eia.gov/energyexplained/wind/electricity-generation-from-wind.php"},
+      {"title": "U.S. Energy Information Administration: History of Wind Power", "url": "https://www.eia.gov/energyexplained/wind/history-of-wind-power.php"},
+      {"title": "Wikipedia: Windmill", "url": "https://en.wikipedia.org/wiki/Windmill"}
+    ]
+  },
+  {
+    "id": "energy-from-moving-water",
+    "name": "Energy from Moving Water",
+    "subject": "science",
+    "group": "science-energy-changes",
+    "emoji": "💧",
+    "wiki": "Hydropower",
+    "summary": "Moving water can turn a turbine to help make electricity.",
+    "sections": {
+      "s1": [
+        "Picture water rushing downhill through a pipe.",
+        "The rushing water has energy of motion.",
+        "Using moving water to do a job is hydropower."
+      ],
+      "s2": [
+        "Water pushes on the blades of a turbine.",
+        "The blades turn and spin a generator.",
+        "The generator uses that motion to make electricity."
+      ],
+      "s3": [
+        "Some dams hold river water behind a wall.",
+        "Water can flow from behind the dam to a turbine.",
+        "A dam can also change how a river flows."
+      ],
+      "s4": [
+        "Ask a grown-up to help at a sink.",
+        "Pour a little water over a toy water wheel.",
+        "Watch the water push the wheel around."
+      ],
+      "s5": [
+        "A dam can block fish swimming up a river.",
+        "A fish ladder gives some fish a way around."
+      ]
+    },
+    "facts": [
+      {"label": "Water's job", "value": "Moving water can turn a turbine's blades."},
+      {"label": "River changes", "value": "A dam can get in the way of swimming fish."}
+    ],
+    "words": {
+      "hydropower": "Using moving water to do a job",
+      "turbine": "A machine with blades turned by moving air or water",
+      "fish ladder": "A water path some fish use to pass a dam"
+    },
+    "quiz": [
+      {"q": "What pushes on the blades of the turbine?", "choices": ["A fish ladder", "Moving water", "A wall"], "answer": 1, "why": "Water pushes the blades and makes them turn."},
+      {"q": "What makes electricity when the water turns the turbine?", "choices": ["The dam wall", "The pipe", "The generator"], "answer": 2, "why": "The turbine spins the generator to make electricity."},
+      {"q": "What can help some fish get past a dam?", "choices": ["A fish ladder", "A wire", "A toy wheel"], "answer": 0, "why": "A fish ladder gives fish another path to swim."}
+    ],
+    "tryIt": "With a grown-up, spin a toy wheel using water.",
+    "related": ["energy-from-wind", "energy-of-motion", "stored-energy"],
+    "sources": [
+      {"title": "Wikipedia: Hydropower", "url": "https://en.wikipedia.org/wiki/Hydropower"},
+      {"title": "U.S. Energy Information Administration: Hydropower", "url": "https://www.eia.gov/energyexplained/hydropower/"},
+      {"title": "U.S. Energy Information Administration: Hydropower and the Environment", "url": "https://www.eia.gov/energyexplained/hydropower/hydropower-and-the-environment.php"}
+    ]
+  }
+]

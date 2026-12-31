@@ -1,0 +1,69 @@
+{
+  "weaving": {
+    "checked": true,
+    "fixes": [
+      "Look for tiny squares where the threads meet. -> Notice how some threads pass over other threads. Woven fabrics need not show tiny squares; Wikipedia Weaving, introduction and weave structures, fetched through the English Wikipedia API: https://en.wikipedia.org/wiki/Weaving",
+      "The threads held in place are called the warp. / The threads that stay in place -> Threads running along the cloth's length form the warp. / The threads that run along the cloth's length. Defined warp by direction, not immobility, since loom mechanisms raise and lower warp threads; https://en.wikipedia.org/wiki/Weaving",
+      "Keep going across, then start the next strip underneath. -> Start the next strip under, then over. / Switch the starting step for each new strip. Made alternation between successive rows explicit, matching plain-weave interlacing; https://en.wikipedia.org/wiki/Weaving",
+      "Met Andean Textiles source -> Bard Graduate Center Ecology source. The Met request returned a rate-limit/security response rather than readable evidence. Independently verified the retained historical Andean weaving claim in Wikipedia Weaving's Indigenous American textiles text. Checked contemporary Diné weaving, sheep wool, patterns, materials, loom, weft, all glossary meanings, and all three quiz answers against https://en.wikipedia.org/wiki/Weaving, https://exhibitions.bgc.bard.edu/shapedbytheloom/, and https://exhibitions.bgc.bard.edu/shapedbytheloom/theme/ecology/. The paper activity applies the checked over-under structure without requiring yarn or a loom."
+    ],
+    "unsure": []
+  },
+  "mosaics": {
+    "checked": true,
+    "fixes": [
+      "Small pieces fit together to make one big picture. -> Small pieces join to make pictures or patterns. Included nonfigurative mosaics rather than defining every mosaic as a picture; Wikipedia Mosaic, introduction, fetched through the API: https://en.wikipedia.org/wiki/Mosaic",
+      "Small bits of stone or glass are called tesserae. -> The little mosaic pieces are called tesserae. Clarified that the name describes mosaic pieces, not any stone or glass fragments; https://en.wikipedia.org/wiki/Mosaic and https://www.getty.edu/publications/romanmosaics/",
+      "Pressing the pieces into the paste keeps them from shifting. -> The paste hardens and holds the pieces still. Distinguished the setting material's role from pressure alone; https://en.wikipedia.org/wiki/Mosaic. Checked stone and glass materials, irregular piece shapes, floor/wall/ceiling uses, Roman floor examples, tesserae and mosaic definitions, and all quiz answers against this article and Getty Roman Mosaics: https://www.getty.edu/publications/romanmosaics/. The torn-paper-and-glue task is a safe classroom model of the checked assembly process, not a claim that Roman mosaics used paper."
+    ],
+    "unsure": []
+  },
+  "rhythm": {
+    "checked": true,
+    "fixes": [
+      "A space where you stop making sound / What is a quiet space in music called? -> A planned quiet time in your musical part / What marks a planned quiet time in your part? Changed the explanation to During your rest, other players may still make sounds. A rest belongs to a musical part and does not necessarily silence the whole group; added Wikipedia Rest (music), fetched through the API: https://en.wikipedia.org/wiki/Rest_(music).",
+      "Rhythm source alone -> Added a direct rest reference. Independently checked long and short sound durations, silences, repetition and change, poetry, glossary meanings, and all quiz answers against Wikipedia Rhythm and Rest (music), both fetched through the API: https://en.wikipedia.org/wiki/Rhythm and https://en.wikipedia.org/wiki/Rest_(music). Verified the final exercise's rest is before its last tap, answer index 1. Clapping, tapping, or listening are optional ways to explore the stated pattern; matching another person's pace is not required."
+    ],
+    "unsure": []
+  },
+  "fast-and-slow-music": {
+    "checked": true,
+    "fixes": [
+      "Do each step sooner to play the pattern faster. -> Make each step equally shorter for a faster pattern. Preserved relative timing rather than suggesting arbitrary changes to just some spaces; Wikipedia Tempo and Rhythm, fetched through the API: https://en.wikipedia.org/wiki/Tempo and https://en.wikipedia.org/wiki/Rhythm",
+      "What stays the same when you speed up? -> What stays the same in our faster pattern? Scoped the answer to this exercise, which keeps the tap/rest order. Checked all three quiz answers and explanations, tempo and beat meanings, beat spacing, beats per minute, and possible tempo changes against https://en.wikipedia.org/wiki/Tempo and https://en.wikipedia.org/wiki/Rhythm.",
+      "Tempo source alone -> Added Wikipedia Dynamics (music), also fetched through the API, to support the speed/loudness distinction and the possibility of soft fast music or loud slow music: https://en.wikipedia.org/wiki/Dynamics_(music)."
+    ],
+    "unsure": []
+  },
+  "melody": {
+    "checked": true,
+    "fixes": [
+      "Melody source alone -> Added direct Pitch (music) and Humming references. Independently checked ordered musical tones, pitch, repeated notes, note lengths, wordless tunes, contour tracing, both glossary definitions, and all three quiz answers against Wikipedia Melody, Pitch (music), and Humming, all fetched through the API: https://en.wikipedia.org/wiki/Melody, https://en.wikipedia.org/wiki/Pitch_(music), and https://en.wikipedia.org/wiki/Humming. The API-fetched Orchestra article also identifies flute and piano as musical instruments: https://en.wikipedia.org/wiki/Orchestra. Retained optional quiet humming or finger tracing without requiring singing."
+    ],
+    "unsure": []
+  },
+  "percussion-instruments": {
+    "checked": true,
+    "fixes": [
+      "In a shaker, beads bump against the shell. -> In some shakers, beads bump against the shell. Changed the quiz to What makes beads bump inside our example shaker? Avoided implying that every shaker contains beads or even has a container; Wikipedia Shaker (musical instrument), fetched through the API: https://en.wikipedia.org/wiki/Shaker_(musical_instrument)",
+      "Keep each sound at a level that feels comfortable. -> Keep sounds soft and comfortable for everyone nearby. / Ask a grown-up for help keeping sounds soft. Kept quiet breaks and added adult help rather than relying solely on perceived comfort; NIH NIDCD explains that loudness and exposure time both matter and adults should protect children's hearing: https://www.nidcd.nih.gov/health/noise-induced-hearing-loss",
+      "General percussion reference alone -> Added Shaker (musical instrument), Drumhead, Xylophone, and NIH NIDCD references. Checked striking, shaking, scraping, drumhead vibration, hands/sticks, closed shaker fillings, scraper grooves, pitched bars, all glossary meanings, and all quiz answers against API-fetched https://en.wikipedia.org/wiki/Percussion_instrument, https://en.wikipedia.org/wiki/Shaker_(musical_instrument), https://en.wikipedia.org/wiki/Drumhead, https://en.wikipedia.org/wiki/Xylophone, and https://en.wikipedia.org/wiki/G%C3%BCiro. Soft cardboard tapping and scraping are applications of these sound-making actions."
+    ],
+    "unsure": []
+  },
+  "orchestras": {
+    "checked": true,
+    "fixes": [
+      "An orchestra is one kind of instrumental ensemble. -> An orchestra brings together people who play instruments. Replaced an unnecessary technical adjective while retaining ensemble and its definition; Wikipedia Orchestra, fetched through the API: https://en.wikipedia.org/wiki/Orchestra",
+      "Some instruments play a tune while others play underneath. -> Some instruments play a tune while others support it. Replaced a potentially literal spatial interpretation with the accompaniment role; API-fetched https://en.wikipedia.org/wiki/Melody and https://en.wikipedia.org/wiki/Orchestra. Checked four Western symphony instrument families, violin/flute/trumpet/drum placement, rehearsal, conductor cues and conductorless groups, shared parts, glossary meanings, and all three quiz answers against Orchestra. Checked Indonesian diversity, Balinese gongs/drums/flute, and gamelan meaning against the independently fetched Smithsonian program notes: https://asia-archive.si.edu/podcast/balinese-music-and-dance-gamelan-mitra-kusuma/. Retained comparison without ranking traditions."
+    ],
+    "unsure": []
+  },
+  "dance": {
+    "checked": true,
+    "fixes": [
+      "Dance and Smithsonian sources alone -> Added Choreography and Wheelchair DanceSport sources for arrangement of movements and seated participation. Independently checked storytelling, social and ceremonial purposes, improvised and arranged moves, solo/group dancing, dancing without music, shapes, glossary meanings, and all quiz answers against API-fetched https://en.wikipedia.org/wiki/Dance, https://en.wikipedia.org/wiki/Choreography, and https://en.wikipedia.org/wiki/Wheelchair_DanceSport. Checked the specific Balinese story-character claim against the Smithsonian's legong discussion: https://asia-archive.si.edu/podcast/balinese-music-and-dance-gamelan-mitra-kusuma/. Retained comfortable seated or standing movement and the gentle two-hand-shape activity."
+    ],
+    "unsure": []
+  }
+}

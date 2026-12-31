@@ -1,0 +1,500 @@
+{
+  "ph-scale": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Two clear liquids can look alike and still behave differently.",
+          "The pH scale puts numbers on how acidic or basic liquids containing water are.",
+          "A sample at pH 4 is more acidic than one at pH 6.",
+          "The smaller number points toward the acidic end, not the basic end."
+        ],
+        "s2": [
+          "Water contains tiny charged particles called ions.",
+          "Acidic water has more hydrogen ions than hydroxide ions.",
+          "In neutral water, those two kinds of ions balance each other.",
+          "At 25 degrees Celsius, that balance gives a pH of 7.",
+          "The next rule works best when little other material is dissolved in the water.",
+          "A drop of one pH step means about ten times as many hydrogen ions per spoonful."
+        ],
+        "s3": [
+          "Rain can be a little acidic even far from factories.",
+          "Carbon dioxide from the air dissolves in falling drops.",
+          "Some of that gas reacts with the water to make a weak acid.",
+          "So a rain sample below pH 7 does not prove that the air was polluted."
+        ],
+        "s4": [
+          "On paper, mark two pretend stream samples at pH 5 and pH 6.",
+          "Draw one dot beside pH 6 and ten dots beside pH 5.",
+          "The dots compare hydrogen ions in equal amounts of water.",
+          "They do not count every acid particle in either sample."
+        ],
+        "s5": [
+          "A classroom chart often stops at 0 and 14.",
+          "Some very acidic liquids have pH numbers below zero.",
+          "A minus sign does not mean the liquid has fewer than zero particles.",
+          "It means the reading goes beyond the low end of the classroom chart."
+        ]
+      },
+      "words": {
+        "pH scale": "A number scale for comparing how acidic or basic a liquid is",
+        "ions": "Atoms or groups of atoms with an electric charge",
+        "hydrogen ions": "Positively charged hydrogen particles that attach to water molecules in water",
+        "neutral": "Neither acidic nor basic"
+      },
+      "quiz": [
+        {"q": "A stream reading falls from pH 6 to pH 5. What changed?", "choices": ["The water became more acidic.", "The water became more basic.", "The water became neutral."], "answer": 0, "why": "Moving down the scale means the water is more acidic."},
+        {"q": "When little other material is dissolved, how do equal spoonfuls at pH 4 and pH 5 compare?", "choices": ["The pH 4 spoonful has about half as many hydrogen ions.", "The pH 4 spoonful has about twice as many hydrogen ions.", "The pH 4 spoonful has about ten times as many hydrogen ions."], "answer": 2, "why": "For these dilute samples, one step down means about ten times as many hydrogen ions per spoonful."},
+        {"q": "Why might rain far from factories read below pH 7?", "choices": ["Clear drops cannot contain ions.", "Carbon dioxide from air can form a weak acid.", "All rainwater is exactly pH 7."], "answer": 1, "why": "Carbon dioxide can dissolve in rain and react with the water."},
+        {"q": "Two clear cups hold water samples at pH 6 and pH 8. Which is more basic?", "choices": ["The pH 8 sample", "The pH 6 sample", "Neither, because both look clear"], "answer": 0, "why": "The higher pH points toward the basic end, even when both samples look alike."}
+      ],
+      "howWeKnow": [
+        "OpenStax compares the amounts of two kinds of ions in pure water at 25 degrees Celsius.",
+        "The USGS describes measuring collected rain samples to compare acidity across places."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax: pH and pOH", "url": "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh"},
+        {"title": "USGS: Acid Rain and Water", "url": "https://www.usgs.gov/water-science-school/science/acid-rain-and-water"},
+        {"title": "Wikipedia: pH", "url": "https://en.wikipedia.org/wiki/PH"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "An acid can pass a hydrogen ion to a water molecule.",
+          "Hydronium is a water molecule with an extra hydrogen ion and a positive charge.",
+          "Chemists define pH using hydrogen ion activity, a measure of how effectively hydrogen ions act in a solution.",
+          "In dilute water samples, hydronium concentration, the amount per liter, gives a useful approximation.",
+          "Other dissolved ions can make the approximation less reliable in concentrated solutions."
+        ],
+        "s2": [
+          "The scale is logarithmic, meaning equal steps represent equal ratios rather than equal differences.",
+          "A fall from pH 6 to pH 5 means hydrogen ion activity increases tenfold.",
+          "A fall from pH 6 to pH 4 means it increases a hundredfold.",
+          "Hydroxide is a negatively charged particle formed when water loses a hydrogen ion.",
+          "Neutral water contains equal concentrations of hydronium and hydroxide.",
+          "At 25 degrees Celsius, that balance gives pure water a pH of 7.00."
+        ],
+        "s3": [
+          "Carbon dioxide can dissolve in water as raindrops fall through air.",
+          "Some dissolved carbon dioxide reacts with water to form carbonic acid.",
+          "OpenStax calculates a pH of 5.70 for its example of water saturated with air at 25 degrees Celsius.",
+          "That example shows why mildly acidic rain does not by itself identify a pollution source.",
+          "Measuring rain repeatedly across a region can reveal patterns that a single sample cannot show."
+        ],
+        "s4": [
+          "A pH meter can use a glass sensor to turn a difference in voltage into a pH reading.",
+          "Before trusting the readings, scientists calibrate the meter, which means checking and adjusting it against liquids of known pH.",
+          "Imagine that a standard labeled pH 7 reads as 7.4 before you test a stream.",
+          "The mismatch warns you not to trust the meter's next reading without adjustment.",
+          "Use a table to separate the known standard value from the value the meter reports."
+        ],
+        "s5": [
+          "The pH of neutral water changes with temperature.",
+          "OpenStax gives a pH of 6.31 for pure water at 80 degrees Celsius.",
+          "At that temperature, pure water forms more hydronium and hydroxide than at 25 degrees Celsius.",
+          "Their concentrations still match because water forms the two ions in pairs.",
+          "Calling the warmer water acidic just because its pH is below 7 would miss that balance."
+        ]
+      },
+      "words": {
+        "hydronium": "A water molecule carrying an extra hydrogen ion",
+        "hydrogen ion activity": "A measure of the effective amount of hydrogen ions in a solution",
+        "concentration": "The amount of a substance in a given volume of solution",
+        "logarithmic": "Using equal steps to show equal ratios",
+        "hydroxide": "A negatively charged ion made of one oxygen and one hydrogen atom",
+        "calibrate": "Check and adjust a measuring tool against known standards"
+      },
+      "quiz": [
+        {"q": "Hydrogen ion activity rises a hundredfold during a storm. How does the pH reading change?", "choices": ["It rises by two units.", "It falls by two units.", "It falls by one unit."], "answer": 1, "why": "Each tenfold increase lowers pH by one unit, and two such steps multiply to one hundred."},
+        {"q": "Which observation best supports calling pure water at pH 6.31 neutral?", "choices": ["Its hydronium and hydroxide concentrations match.", "It looks as clear as colder water.", "It contains fewer ions than colder water."], "answer": 0, "why": "Neutrality depends on the balance of these ions, not on a fixed pH at every temperature."},
+        {"q": "A meter reads 7.4 in a standard labeled pH 7. What should happen before comparing stream readings?", "choices": ["Subtract 0.4 from every future reading without checking.", "Round readings to the nearest whole number.", "Calibrate the meter using known standards."], "answer": 2, "why": "A mismatch at one point does not tell you how the meter behaves across the scale."},
+        {"q": "Why is one rain reading of pH 5.7 weak evidence for a new pollution source?", "choices": ["Any value below 7 makes rain strongly acidic.", "Carbon dioxide alone can explain a reading near that value.", "Rain cannot pick up substances from air."], "answer": 1, "why": "Naturally dissolved carbon dioxide can lower the pH of rain, so more evidence is needed."},
+        {"q": "Two concentrated solutions have the same measured pH. What can you infer?", "choices": ["They contain the same total amount of acid per liter.", "They must contain the same dissolved salts.", "They have comparable hydrogen ion activity."], "answer": 2, "why": "pH compares activity, not the total acid present or the identities of dissolved salts."}
+      ],
+      "howWeKnow": [
+        "OpenStax uses hydronium concentrations at two temperatures to calculate different pH values for pure water.",
+        "The pH reference explains how readings in standard solutions anchor the glass sensor's measurements.",
+        "USGS describes collecting rain and tracking weather to map where acidic rain falls."
+      ],
+      "openQuestion": "Which headwater streams will see the largest temporary drops in pH as extreme rainstorms change in the coming decades?",
+      "sources": [
+        {"title": "OpenStax: pH and pOH", "url": "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh"},
+        {"title": "USGS: Acid Rain and Water", "url": "https://www.usgs.gov/water-science-school/science/acid-rain-and-water"},
+        {"title": "Wikipedia: pH", "url": "https://en.wikipedia.org/wiki/PH"}
+      ]
+    }
+  },
+  "acid-base-indicators": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Red cabbage leaves hold a pigment, a substance that gives them color.",
+          "Water can carry some of the pigment out of the leaves.",
+          "The colored water can act as a pH indicator.",
+          "That means a color change offers a clue about how acidic or basic a liquid is."
+        ],
+        "s2": [
+          "The pigment can take different forms in water.",
+          "An acid can pass hydrogen ions, tiny charged particles, to some pigment forms.",
+          "The forms do not all absorb the same colors of light.",
+          "When the mix of forms changes, the color you see can change too."
+        ],
+        "s3": [
+          "Cabbage indicator often looks red or pink in an acidic sample such as vinegar.",
+          "It can look blue in a basic sample.",
+          "It often stays purple near neutral, meaning neither acidic nor basic.",
+          "Different batches of cabbage juice may not give exactly the same shades."
+        ],
+        "s4": [
+          "Imagine two drawings of cups on a white page.",
+          "Give one cup the reddish shade of a known acidic sample.",
+          "Give the other cup the blue shade of a known basic sample.",
+          "A similar shade in a third drawing suggests a similar kind of sample.",
+          "The shade does not tell you which liquid was in that cup."
+        ],
+        "s5": [
+          "Some indicators only change color across a small part of the pH scale.",
+          "Outside that part, different pH values can give the same color.",
+          "A dark liquid can hide an indicator's color altogether.",
+          "Sometimes you need a different test, such as a pH meter."
+        ]
+      },
+      "words": {
+        "pigment": "A substance that gives something color",
+        "pH indicator": "A substance that gives a pH clue by changing color",
+        "neutral": "Neither acidic nor basic"
+      },
+      "quiz": [
+        {"q": "Two samples turn the cabbage indicator reddish. What does that suggest?", "choices": ["Both liquids must be vinegar.", "Both samples are probably acidic.", "Both samples are probably basic."], "answer": 1, "why": "A reddish shade gives an acidity clue without naming the liquid."},
+        {"q": "Why can one cabbage pigment show different colors?", "choices": ["Every pigment form absorbs light in the same way.", "The pigment only makes the liquid's original color darker.", "Different forms of the pigment absorb light differently."], "answer": 2, "why": "Changing which forms are present changes the color that reaches your eyes."},
+        {"q": "Which sample would make the color clue hardest to see?", "choices": ["A very dark liquid", "A clear liquid against white paper", "A clear liquid in a clear cup"], "answer": 0, "why": "A dark liquid's own color can mask the indicator."},
+        {"q": "Why might two liquids with different pH values turn a narrow-range indicator the same color?", "choices": ["The indicator makes both liquids have the same pH.", "Both values lie on the same side of the part where the indicator changes.", "Each color always stands for just one exact pH."], "answer": 1, "why": "Different values on the same side of an indicator's color-changing range can give the same color."}
+      ],
+      "howWeKnow": [
+        "The pH indicator reference shows cabbage extract changing color across a row of samples.",
+        "OpenStax compares indicator colors over different parts of the pH scale."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: pH indicator", "url": "https://en.wikipedia.org/wiki/PH_indicator"},
+        {"title": "OpenStax: Acid-Base Titrations", "url": "https://openstax.org/books/chemistry-2e/pages/14-7-acid-base-titrations"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Red cabbage gets much of its color from anthocyanins, a family of colored substances made by plants.",
+          "A cabbage extract is the liquid that carries substances drawn out of the leaves.",
+          "The extract is a mixture of pigments rather than one pure indicator.",
+          "Acidic samples often give its pigments a red or pink appearance.",
+          "Changing the recipe for the extract can make a color chart harder to reproduce."
+        ],
+        "s2": [
+          "A proton is the positively charged particle that an acid can transfer to another substance.",
+          "Some forms of an indicator molecule differ by whether they hold an extra proton.",
+          "The different forms absorb different wavelengths, which are distances between the peaks of light waves.",
+          "Changing the pH changes the proportions of the indicator forms.",
+          "At some pH values, the visible shade comes from more than one form."
+        ],
+        "s3": [
+          "A transition range is the span of pH values over which an indicator visibly changes color.",
+          "OpenStax places the color change of phenolphthalein at about pH 8.3 to 10.",
+          "A liquid at pH 7 can leave this indicator colorless.",
+          "A liquid at pH 5 can leave it colorless too.",
+          "A colorless result with this indicator cannot distinguish those two samples."
+        ],
+        "s4": [
+          "Imagine building a color chart for one batch of cabbage extract.",
+          "Start with reference liquids whose pH readings are already known.",
+          "Compare the colors using the same lighting and amounts of extract.",
+          "Use a reference without indicator to see whether a sample already has a strong color.",
+          "When two reference shades are hard to tell apart, report a range instead of choosing one exact number."
+        ],
+        "s5": [
+          "In a lab, chemists can add a base bit by bit while watching the pH of an acidic sample.",
+          "The end point is the stage identified by a visible signal such as a lasting change of color.",
+          "A good indicator changes during the steep part of the pH rise near the amount needed to finish the reaction.",
+          "An indicator that changes too soon can suggest that less base was needed than was actually required.",
+          "The best choice depends on the chemicals reacting, not just on which color is easiest to name."
+        ]
+      },
+      "words": {
+        "anthocyanins": "A family of plant pigments that can change color with pH",
+        "extract": "A liquid containing substances drawn out of another material",
+        "proton": "The positively charged particle transferred in many acid-base reactions",
+        "wavelengths": "Distances between repeating peaks in light waves",
+        "transition range": "The span of pH values over which an indicator visibly changes color",
+        "end point": "The moment an indicator signal marks the chosen stopping point in a test"
+      },
+      "quiz": [
+        {"q": "Two liquids at pH 5 and pH 7 leave phenolphthalein colorless. Which explanation fits?", "choices": ["The liquids have the same pH.", "The indicator turned both liquids neutral.", "Both values are below its visible transition range."], "answer": 2, "why": "An indicator can keep one appearance across many pH values outside its transition range."},
+        {"q": "A class prepares a fresh batch of cabbage extract. What most improves its estimate of an unknown pH?", "choices": ["Make reference colors with the new batch under the same lighting.", "Use an old chart made under different lights.", "Use deeper cups only for the unknown sample."], "answer": 0, "why": "Matching the batch and viewing conditions helps isolate pH as the reason for color differences."},
+        {"q": "Why can an indicator appear to change gradually over several pH values?", "choices": ["All its molecules switch at exactly the same pH.", "The proportions of differently colored forms shift across that range.", "The color must come only from the sample itself."], "answer": 1, "why": "The shade can blend contributions from multiple indicator forms whose proportions change."},
+        {"q": "The reaction nears completion during a steep rise from pH 8 to pH 10. Which indicator is the best match?", "choices": ["One changing around pH 3 to 4", "One changing around pH 5 to 6", "One changing around pH 8.3 to 10"], "answer": 2, "why": "A change within the steep rise signals a base amount close to the amount needed."},
+        {"q": "A dark sample barely changes color after indicator is added. Which evidence would best settle its pH?", "choices": ["A reading from a calibrated pH meter", "A guess based on how dark the liquid looks", "A repeat under dimmer lighting"], "answer": 0, "why": "A pH meter does not rely on seeing the indicator through the sample's own color."}
+      ],
+      "howWeKnow": [
+        "The indicator reference shows cabbage extract samples with different colors across acidic and basic conditions.",
+        "OpenStax plots indicator transition ranges against pH curves to show why the same indicator can suit one reaction but not another."
+      ],
+      "openQuestion": "How can plant pigment test strips stay readable after months of storage without losing sensitivity to small pH changes?",
+      "sources": [
+        {"title": "Wikipedia: pH indicator", "url": "https://en.wikipedia.org/wiki/PH_indicator"},
+        {"title": "OpenStax: Acid-Base Titrations", "url": "https://openstax.org/books/chemistry-2e/pages/14-7-acid-base-titrations"},
+        {"title": "Wikipedia: pH", "url": "https://en.wikipedia.org/wiki/PH"}
+      ]
+    }
+  },
+  "acid-base-neutralization": {
+    "2": {
+      "sections": {
+        "s1": [
+          "An acid can hand over a tiny charged particle called a hydrogen ion.",
+          "A base can accept that particle.",
+          "This kind of reaction is called neutralization.",
+          "The particles do not vanish when the acid and base react."
+        ],
+        "s2": [
+          "Some bases supply charged particles called hydroxide ions in water.",
+          "A hydroxide ion can take a hydrogen ion and become a water molecule.",
+          "Other kinds of bases can accept hydrogen ions without starting as hydroxide ions.",
+          "What forms during the reaction depends on which acid and base meet."
+        ],
+        "s3": [
+          "Some growers use garden lime when a soil test shows the ground is too acidic.",
+          "Crushed limestone is one kind of garden lime.",
+          "Part of the limestone reacts with acid in the soil.",
+          "A soil test helps growers avoid changing soil that is already right for their plants."
+        ],
+        "s4": [
+          "Draw four acid dots and three base squares on paper.",
+          "Let each square accept one hydrogen ion from one acid dot.",
+          "After three matches, one acid dot still has no partner.",
+          "That spare dot helps explain why the liquid can remain acidic."
+        ],
+        "s5": [
+          "The pH is a number that tells how acidic or basic a watery mixture is.",
+          "Leftover base can push the final pH above the neutral point.",
+          "Even without extra starting base, some new particles can make the liquid basic.",
+          "The word neutralization describes the reaction, not a promise about its final pH."
+        ]
+      },
+      "words": {
+        "hydrogen ion": "A tiny positively charged particle that an acid can pass on",
+        "neutralization": "A reaction where an acid and a base counteract each other",
+        "hydroxide ion": "A charged particle that can take a hydrogen ion to make water",
+        "garden lime": "A material used to make overly acidic soil less acidic",
+        "pH": "A number showing how acidic or basic a liquid is"
+      },
+      "quiz": [
+        {"q": "In a one-to-one drawing, three acid dots meet five base squares. What is left unmatched?", "choices": ["Two acid dots", "Two base squares", "No dots or squares"], "answer": 1, "why": "Three squares match three dots, leaving two squares without partners."},
+        {"q": "Why might a grower test soil before using garden lime?", "choices": ["All soils need the same amount.", "The test turns limestone into acid.", "The soil may already have the right pH for the plants."], "answer": 2, "why": "Lime raises soil pH, which may not help soil that is already suitable."},
+        {"q": "What happens when a hydroxide ion takes a hydrogen ion?", "choices": ["They form a water molecule.", "The hydroxide becomes an extra hydrogen ion.", "The two particles disappear."], "answer": 0, "why": "The particles become parts of a water molecule rather than vanishing."},
+        {"q": "The acid and base have reacted in matching amounts. Can the liquid still be basic?", "choices": ["No, its pH must be 7.", "Yes, particles made by the reaction can affect pH.", "Yes, but only if some added base did not react."], "answer": 1, "why": "Some reaction products can make the liquid basic even without leftover starting base."}
+      ],
+      "howWeKnow": [
+        "OpenStax graphs show different pH values when the reacting amounts of acid and base match.",
+        "Minnesota soil specialists explain how limestone reacts with acid and why growers use soil tests."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax: Bronsted-Lowry Acids and Bases", "url": "https://openstax.org/books/chemistry-2e/pages/14-1-bronsted-lowry-acids-and-bases"},
+        {"title": "OpenStax: Acid-Base Titrations", "url": "https://openstax.org/books/chemistry-2e/pages/14-7-acid-base-titrations"},
+        {"title": "University of Minnesota Extension: Liming Materials for Minnesota Soils", "url": "https://extension.umn.edu/liming/liming-materials-minnesota-soils"},
+        {"title": "University of Minnesota Extension: Soil Test pH and Liming", "url": "https://blog-crop-news.extension.umn.edu/2024/03/soil-test-ph-and-liming-common.html"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A proton is the hydrogen ion that an acid can transfer to a base.",
+          "Hydronium is a water molecule with an extra proton and a positive charge.",
+          "Hydronium can then transfer that proton to hydroxide, a negatively charged particle made of oxygen and hydrogen.",
+          "Together, these two ions produce two water molecules.",
+          "Other dissolved ions can remain in solution instead of taking part in that transfer."
+        ],
+        "s2": [
+          "A titration measures how much of one solution is needed to react with another.",
+          "The equivalence point is reached when the added base exactly matches the acid's reacting amount.",
+          "In one OpenStax example, 25.00 milliliters of hydrochloric acid react with 25.00 milliliters of equally concentrated sodium hydroxide.",
+          "The acid and base in that example react in a one-to-one ratio.",
+          "The equal volumes work in this case because the solutions have the same concentration and react in that ratio."
+        ],
+        "s3": [
+          "Soil laboratories can measure pH in a mixture of soil and water.",
+          "Some soils resist a pH change more than others.",
+          "A buffer is a mixture that resists changes in pH.",
+          "Some laboratories add a standard buffer to a separate soil sample and check how far its pH drops.",
+          "That extra test helps estimate lime needs for many mineral soils."
+        ],
+        "s4": [
+          "On paper, sketch how pH changes as base is added to an acid sample.",
+          "Start with a low pH and draw a steep rise near the equivalence point.",
+          "At 25 degrees Celsius, mark pH 7.00 after 25.00 milliliters of base in the strong acid example.",
+          "For an otherwise comparable example with acetic acid, mark pH 8.72 at the same volume.",
+          "The different heights show that matching reacting amounts does not guarantee a final pH of 7."
+        ],
+        "s5": [
+          "Acetic acid leaves acetate behind when it gives up a proton.",
+          "Acetate is its conjugate base, the form left after an acid loses a proton.",
+          "Some acetate takes protons from water.",
+          "Each such transfer leaves a hydroxide ion behind.",
+          "That explains why the acetic acid example is basic even with no excess sodium hydroxide added."
+        ]
+      },
+      "words": {
+        "proton": "A positively charged hydrogen ion transferred from acid to base",
+        "hydronium": "A water molecule carrying an extra proton",
+        "hydroxide": "A negatively charged ion made of one hydrogen and one oxygen atom",
+        "titration": "A test that measures a reacting amount by adding a solution in measured steps",
+        "equivalence point": "The point at which the reacting amounts of acid and base match",
+        "buffer": "A mixture that resists changes in pH",
+        "conjugate base": "The form of an acid after it gives up a proton"
+      },
+      "quiz": [
+        {"q": "Why doesn't equal volume alone prove that a one-to-one titration has reached equivalence?", "choices": ["The two solutions could have different concentrations.", "Equivalence always requires more base by volume.", "Equal volumes always produce a neutral mixture."], "answer": 0, "why": "Equal volumes can contain different amounts of the reacting substances."},
+        {"q": "Why do the hydrochloric acid and acetic acid examples differ at equivalence?", "choices": ["The acetic acid sample has extra added hydroxide left over.", "The acetic acid sample contains acetate, which can accept protons from water.", "The hydrochloric acid sample still contains unreacted strong acid."], "answer": 1, "why": "Acetate reacts with water to make some hydroxide even after the starting acid and base have reacted in matching amounts."},
+        {"q": "Two soils have the same water pH, but one lowers a standard buffer's pH much more. What does that suggest?", "choices": ["They certainly need the same amount of lime.", "The larger drop proves the soil is less acidic in every way.", "The soil causing the larger drop may need more lime to reach the same target."], "answer": 2, "why": "The buffer test helps reveal acid that a water pH reading alone does not capture."},
+        {"q": "What would happen if more sodium hydroxide were added just past equivalence in the strong acid example?", "choices": ["Excess hydroxide would make the mixture more basic.", "The extra base would replace the acid already used.", "The mixture would stay at pH 7.00."], "answer": 0, "why": "Once the matching amount has reacted, additional strong base leaves extra hydroxide in solution."},
+        {"q": "At equal concentrations and temperatures, a weaker proton-accepting product replaces acetate. How should the final pH compare?", "choices": ["Higher, because more hydroxide forms.", "Lower, because less hydroxide forms.", "Unchanged, because product identity does not matter."], "answer": 1, "why": "A product that accepts protons less readily from water produces less hydroxide under otherwise matching conditions."}
+      ],
+      "howWeKnow": [
+        "OpenStax plots two titration examples that use the same concentration and volume of base but reach different equivalence pH values.",
+        "Minnesota Extension explains how a water pH test and a separate buffer test answer different questions about the same soil."
+      ],
+      "openQuestion": "How can soil tests better predict uneven pH changes across a field as rainfall and growing seasons shift?",
+      "sources": [
+        {"title": "OpenStax: Bronsted-Lowry Acids and Bases", "url": "https://openstax.org/books/chemistry-2e/pages/14-1-bronsted-lowry-acids-and-bases"},
+        {"title": "OpenStax: Acid-Base Titrations", "url": "https://openstax.org/books/chemistry-2e/pages/14-7-acid-base-titrations"},
+        {"title": "University of Minnesota Extension: Soil Test pH and Liming", "url": "https://blog-crop-news.extension.umn.edu/2024/03/soil-test-ph-and-liming-common.html"}
+      ]
+    }
+  },
+  "metals": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A smooth metal spoon can send light back toward your eyes.",
+          "That shine is called luster.",
+          "Glass can shine too, so one clue cannot tell you what a sample is.",
+          "A metal surface can also become dull while the material underneath stays the same."
+        ],
+        "s2": [
+          "Metal atoms share tiny charged particles that can move through the solid.",
+          "Moving charges help metals conduct, or carry, electricity.",
+          "Those particles can also carry energy from warmer parts to cooler parts.",
+          "That helps explain why heat spreads through the bottom of a metal pan."
+        ],
+        "s3": [
+          "Copper is useful inside wires because electric current moves easily through it.",
+          "Copper can also be pulled into long strands without snapping.",
+          "Aluminum is useful as foil, a sheet thin enough to fold easily.",
+          "A piece of aluminum weighs less than a copper piece of the same size."
+        ],
+        "s4": [
+          "Look at pictures of wire, foil, and a metal pan.",
+          "Sketch each object's shape beneath its picture.",
+          "Mark where a thin strand helps carry current through a small space.",
+          "Mark where a wide sheet helps cover something without much metal."
+        ],
+        "s5": [
+          "A fridge magnet sticks to some iron objects.",
+          "It does not stick to plain copper or aluminum.",
+          "Copper still conducts electricity even though the magnet does not stick.",
+          "A magnet gives a clue about the kind of metal, not a test for all metals."
+        ]
+      },
+      "words": {
+        "luster": "The shine of a surface that reflects light",
+        "conduct": "Allow heat or electric charge to move through",
+        "foil": "A very thin sheet of metal"
+      },
+      "quiz": [
+        {"q": "A shiny object does not stick to a fridge magnet. What can you conclude?", "choices": ["It has to be glass.", "It could still be a metal.", "It has to be iron."], "answer": 1, "why": "Many metals can shine without sticking to a fridge magnet."},
+        {"q": "Which two traits make copper useful in a thin wire?", "choices": ["It is light and sticks to magnets.", "It is shiny and blocks current.", "It carries current well and can be drawn into strands."], "answer": 2, "why": "A wire needs a material that carries current and can take a long, thin shape."},
+        {"q": "Why does heat move beyond the warmest part of a metal pan?", "choices": ["Energy moves through the metal toward cooler parts.", "The metal can only warm where it touches the stove.", "The shiny surface makes each part glow."], "answer": 0, "why": "Metals conduct heat, so warming need not stay in one place."},
+        {"q": "Two solid blocks are the same size. Which would you expect to weigh less?", "choices": ["The copper block", "The aluminum block", "Neither, since they are the same size"], "answer": 1, "why": "The same amount of space holds less mass when filled with aluminum rather than copper."}
+      ],
+      "howWeKnow": [
+        "The Royal Society of Chemistry compares how much equal volumes of copper and aluminum weigh.",
+        "OpenStax connects the motion of charged particles in metals with their ability to carry electricity."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax: The Solid State of Matter", "url": "https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter"},
+        {"title": "Royal Society of Chemistry: Copper", "url": "https://periodic-table.rsc.org/element/29/copper"},
+        {"title": "Royal Society of Chemistry: Aluminium", "url": "https://periodic-table.rsc.org/element/13/aluminium"},
+        {"title": "Exploratorium: Eddy Currents", "url": "https://www.exploratorium.edu/snacks/eddy-currents"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Electrons are negatively charged particles found in atoms.",
+          "In a metal, some electrons can move throughout the solid instead of remaining with one atom.",
+          "Metallic bonding is the attraction between these shared electrons and the positively charged parts of the atoms.",
+          "That mobility helps explain several traits that metals often share.",
+          "A shiny surface alone is not enough to identify metallic bonding.",
+          "Different metals can share a kind of bonding and still differ greatly in strength or mass for their size."
+        ],
+        "s2": [
+          "Electrical conductivity describes how readily a material carries electric current.",
+          "Within a metal wire, an electric field gives the moving electrons a small net drift.",
+          "Moving electrons can also carry thermal energy from hotter regions toward cooler ones.",
+          "Malleability is the ability to flatten or reshape a material under pressure without breaking it.",
+          "Metal atoms can shift past one another while shared electrons continue to help bind them."
+        ],
+        "s3": [
+          "Density is the mass packed into a given volume.",
+          "At room temperature, copper has a density of about 8.96 grams per cubic centimeter.",
+          "Aluminum has a density of about 2.70 grams per cubic centimeter.",
+          "An aluminum piece of the same volume therefore has about 30 percent of the copper piece's mass.",
+          "Low mass for a given size helps explain why aluminum is useful in aircraft parts."
+        ],
+        "s4": [
+          "An Exploratorium demonstration compares a falling magnet in a copper tube with one falling through a nonmetal tube.",
+          "The magnet falls more slowly through the copper.",
+          "The moving magnet makes the magnetic field at each point in the tube change.",
+          "Eddy currents are loops of electric current that a changing magnetic field can create in a conductor.",
+          "The currents produce their own magnetic effect, which opposes the magnet's fall."
+        ],
+        "s5": [
+          "A stationary fridge magnet does not cling to ordinary copper.",
+          "A magnet moving through a copper tube can still be slowed by the copper.",
+          "The motion matters because a steady magnetic field does not keep driving eddy currents in an unmoving tube.",
+          "The two observations test different things, so they do not contradict each other.",
+          "To interpret a material test, record how the object and the testing tool move as well as what they do."
+        ]
+      },
+      "words": {
+        "metallic bonding": "The attraction between positively charged parts of metal atoms and shared electrons",
+        "electrons": "Negatively charged particles found in atoms",
+        "electrical conductivity": "How easily electric current flows through a material",
+        "malleability": "The ability to change shape under pressure without breaking",
+        "density": "Mass per unit of volume",
+        "eddy currents": "Loops of electric current that can form in a conductor in a changing magnetic field"
+      },
+      "quiz": [
+        {"q": "If a copper part is replaced by a solid aluminum part of equal volume, what will probably happen to its mass?", "choices": ["It will drop to about 30 percent.", "It will remain the same.", "It will rise to about three times the old mass."], "answer": 0, "why": "At equal volume the mass ratio follows the density ratio, about 2.70 divided by 8.96."},
+        {"q": "Why can a metal change shape under pressure without immediately breaking?", "choices": ["Its atoms keep their original positions as the shape changes.", "Atoms can shift while shared electrons still bind them.", "It must melt before its atoms can shift past one another."], "answer": 1, "why": "Metallic bonding can continue after atoms shift positions."},
+        {"q": "Why does a falling magnet slow in copper even though a still magnet does not cling to it?", "choices": ["The tube blocks air beneath the magnet like a sealed container.", "Copper attracts the moving magnet in the same way that iron attracts a still magnet.", "The moving magnet sets up loops of current in copper."], "answer": 2, "why": "The moving magnet changes the field through the tube, and the currents oppose its fall."},
+        {"q": "A sample looks shiny but carries electric current poorly. What conclusion best fits the clues?", "choices": ["Shine alone is not sufficient evidence that the sample behaves like a typical metal.", "The sample must be copper because copper can shine.", "The sample must be a metal because conductivity is unrelated to metals."], "answer": 0, "why": "Nonmetals can shine too, while typical metals are useful electrical conductors."},
+        {"q": "Which comparison best tests whether the tube material matters in the falling magnet demonstration?", "choices": ["Drop different magnets into the same tube.", "Drop the same magnet through equally sized copper and plastic tubes.", "Drop the same magnet through different lengths of copper tube."], "answer": 1, "why": "Keeping the magnet and tube size the same makes tube material the main difference."}
+      ],
+      "howWeKnow": [
+        "Royal Society of Chemistry tables report densities by comparing mass per volume for different elements at room temperature.",
+        "OpenStax relates the shared electrons in metallic solids to their electrical and thermal behavior.",
+        "The Exploratorium's comparison uses a nonmetal tube to show that a tube alone does not cause the slow fall."
+      ],
+      "openQuestion": "What new metal mixtures could carry current nearly as well as copper while surviving repeated bending much longer?",
+      "sources": [
+        {"title": "OpenStax: The Solid State of Matter", "url": "https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter"},
+        {"title": "OpenStax: Model of Conduction in Metals", "url": "https://openstax.org/books/university-physics-volume-2/pages/9-2-model-of-conduction-in-metals"},
+        {"title": "Royal Society of Chemistry: Copper", "url": "https://periodic-table.rsc.org/element/29/copper"},
+        {"title": "Royal Society of Chemistry: Aluminium", "url": "https://periodic-table.rsc.org/element/13/aluminium"},
+        {"title": "Exploratorium: Eddy Currents", "url": "https://www.exploratorium.edu/snacks/eddy-currents"}
+      ]
+    }
+  }
+}

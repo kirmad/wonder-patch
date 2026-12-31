@@ -1,0 +1,195 @@
+{
+  "digest": "25a445acee4cb04681147cac677cd0e8a50596eb8cd40b08f80de7bedd882b26",
+  "entries": {
+    "king-cobra": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Smithsonian National Zoo: King cobra",
+          "url": "https://nationalzoo.si.edu/animals/king-cobra"
+        },
+        {
+          "title": "Das and colleagues, 2024: Taxonomic revision of the king cobra species complex",
+          "url": "https://doi.org/10.5852/ejt.2024.961.2681"
+        }
+      ],
+      "fixes": [
+        "Replaced inaccessible Reptile Database citations and the corresponding evidence sentence with the independently read original revision. Its abstract reports 148 whole and five skeletal specimens, earlier molecular evidence, and four recognized species.",
+        "Retained genus-wide Ophiophagus scope rather than incorrectly applying the revised Ophiophagus hannah to all Asian king cobras. Smithsonian independently supplies Reptilia, Squamata, and Elapidae.",
+        "Checked hood mechanics, prey, leaf-nest heating, egg counts, maximum length, and low-frequency hissing against Smithsonian. Kept extreme length and older broad-source measurements explicitly qualified.",
+        "Reworked weak quiz distractors into anatomical misconceptions or inadequate sampling comparisons while preserving varied answer positions and five Level 3 reasoning questions."
+      ],
+      "uncertain": [
+        "Smithsonian uses the older broad Ophiophagus hannah concept. Its length, clutch, and behavioral summaries are not independent comparisons of all four revised species.",
+        "The revision establishes species boundaries, not differences in wild nest temperatures. The Level 3 question appropriately leaves those differences unresolved."
+      ],
+      "level1Differences": [
+        "Clarify the broad common-name scope when adding classification: the 2024 revision restricts Ophiophagus hannah and recognizes Ophiophagus bungarus, Ophiophagus kaalinga, and Ophiophagus salvatana separately. Level 1's Asian range should not be attached to the restricted species alone."
+      ]
+    },
+    "green-iguana": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "University of Michigan Animal Diversity Web: Iguana iguana",
+          "url": "https://animaldiversity.org/accounts/Iguana_iguana/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Iguana iguana match",
+          "url": "https://api.gbif.org/v1/species/match?name=Iguana+iguana"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Iguana rhinolopha match",
+          "url": "https://api.gbif.org/v1/species/match?name=Iguana+rhinolopha"
+        },
+        {
+          "title": "GBIF: Iguana rhinolopha distribution records",
+          "url": "https://api.gbif.org/v1/species/2459663/distributions"
+        },
+        {
+          "title": "Wikipedia: Green iguana, article text via MediaWiki API",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Green%20iguana&format=json"
+        }
+      ],
+      "fixes": [
+        "Corrected the single-species classification to Iguana with an explicit multiple-green-iguana-species qualification. GBIF accepts Iguana rhinolopha separately and records it as native to Mexico; Animal Diversity Web uses an older Iguana iguana concept spanning Mexico to South America.",
+        "Explained the broad common-name scope in both levels and qualified the 90 to 120 day incubation figure as coming from the older broad university account.",
+        "Replaced the unconfirmed 54 percent fiber statistic and unread study citation with a plain explanation of rear-gut microbial fiber breakdown, directly supported by Animal Diversity Web.",
+        "Replaced the insufficiently sourced tail-balance claim with documented tail detachment. Independently read article text confirms propulsion by tail strokes; revised the related reasoning question.",
+        "Verified Reptilia, Squamata, and Iguanidae in the university classification and checked accepted species names and family independently with GBIF. GBIF uses a different higher-rank arrangement, so its class field was not mistaken for the site's conventional reptile class.",
+        "Revised quiz alternatives to test competing explanations or sampling weaknesses rather than unrelated body features. Replaced unverified source listings with independently read references."
+      ],
+      "uncertain": [
+        "Green iguana species boundaries differ between older accounts and newer treatments. The multiple-species label deliberately preserves the Level 1 common-name scope without claiming every source adopts identical boundaries.",
+        "The older university account is not species-specific evidence for every currently separated green iguana. Its incubation and life-history summaries should not be treated as identical measurements for each species.",
+        "Wikipedia describes nasal glands expelling excess salts, but the precise Level 1 sneeze wording was not independently confirmed in the institutional sources read."
+      ],
+      "level1Differences": [
+        "Clarify that the Mexico-to-South America account uses a broad green-iguana concept, not necessarily Iguana iguana alone under current GBIF taxonomy. GBIF separately accepts Iguana rhinolopha and records native Mexican occurrence.",
+        "Qualify or independently document the unqualified 20 to 70 egg range. Animal Diversity Web's older broad account gives an average of 10 to 30 and reports up to 65, so it does not establish that exact Level 1 interval for the entire group."
+      ]
+    },
+    "leatherback-sea-turtle": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Leatherback turtle",
+          "url": "https://www.fisheries.noaa.gov/species/leatherback-turtle"
+        },
+        {
+          "title": "University of Michigan Animal Diversity Web: Dermochelys coriacea",
+          "url": "https://animaldiversity.org/accounts/Dermochelys_coriacea/"
+        }
+      ],
+      "fixes": [
+        "Independently confirmed Dermochelys coriacea, Reptilia, Testudines, and Dermochelyidae in NOAA and university classifications.",
+        "Confirmed the bones beneath the skin, seven dorsal ridges, soft-prey feeding structures, fat insulation, and tropical nesting requirements. Added a concise explanation of countercurrent heat conservation supported by the university anatomy account.",
+        "Replaced the vague final Level 2 nesting sentence with the documented ability to lay several nests within one season.",
+        "Checked approximately 100 eggs, 8 to 12 day nesting intervals, roughly two months of development, uncertain 9 to 20 year maturity estimates, Canadian-to-Caribbean tracking, Pacific migrations, and the roughly 1,200 meter dive extreme against NOAA.",
+        "Revised implausible quiz alternatives while retaining distinctions between maxima and typical behavior, repeated nests and individual females, and nesting protection versus full-life-cycle protection."
+      ],
+      "uncertain": [
+        "NOAA explicitly describes maturity and longevity as uncertain. The 9 to 20 year maturity span remains a range of estimates, not an exact age for all turtles.",
+        "A reported maximum dive depth does not establish typical depth or duration. The Level 1 claim that most dives last three to eight minutes was not verified in the independently read references."
+      ],
+      "level1Differences": [
+        "Revise the suggestion that the leatherback has skin instead of any shell, including the first quiz explanation. NOAA and Animal Diversity Web describe a carapace containing small bones beneath the skin; it lacks the usual hard outer scales, not the entire shell structure.",
+        "Qualify the six to seven foot size as applying to large individuals and specify the measurement. NOAA gives adult length as five to six feet, while Animal Diversity Web reports an upper length near 2.13 meters.",
+        "Source the three to eight minute 'most dives' statement to a defined tracking study and population, or remove that generalization. NOAA gives a possible duration up to 85 minutes, which is not evidence for a typical-duration distribution."
+      ]
+    },
+    "hawksbill-sea-turtle": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Hawksbill turtle",
+          "url": "https://www.fisheries.noaa.gov/species/hawksbill-turtle"
+        },
+        {
+          "title": "Gruber and Sparks, 2015: First Observation of Fluorescence in Marine Turtles",
+          "url": "https://digitallibrary.amnh.org/server/api/core/bitstreams/3590c09a-cb37-4772-afef-d8fec9225404/content"
+        },
+        {
+          "title": "University of Michigan Animal Diversity Web: Eretmochelys imbricata",
+          "url": "https://animaldiversity.org/accounts/Eretmochelys_imbricata/"
+        }
+      ],
+      "fixes": [
+        "Independently confirmed Eretmochelys imbricata, Reptilia, Testudines, and Cheloniidae using NOAA and the university classification.",
+        "Checked regional sponge reliance, Hawaiian dietary flexibility, eastern Pacific mangrove use, floating cover for young turtles, three to five nests, 130 to 160 eggs, and seaward hatchling orientation against NOAA.",
+        "Read the original fluorescence paper, including its methods and discussion. Confirmed the July 2015 Solomon Islands observation near 20 meters, blue illumination, green and red signals, and the tentative contribution of shell algae.",
+        "Reworded the plate-overlap description in original language and made the estuary definition explicitly refer to freshwater mixing with seawater.",
+        "Revised quiz distractors into plausible feeding, light-production, habitat-evidence, and counting misconceptions. Kept the algae comparison as supporting evidence rather than proof of causation."
+      ],
+      "uncertain": [
+        "The original fluorescence paper leaves the source of turtle fluorescence and its possible behavioral function unresolved; an algal contribution to red shell fluorescence is a suggestion, not a complete explanation.",
+        "Neither NOAA nor the university account independently verifies the Level 1 eye-closing behavior during jellyfish feeding.",
+        "The older university page contains age estimates inconsistent with modern NOAA estimates. The audit uses NOAA's 20 to 35 year maturity estimate rather than the older page's three-year figure."
+      ],
+      "level1Differences": [
+        "Narrow the 'first reptiles ever seen glowing this way' claim to the documented discovery. Gruber and Sparks report the first biofluorescence observation in marine tetrapods, including hawksbill and loggerhead turtles; the paper does not establish priority across all reptiles.",
+        "Remove or independently source the statement that shell color changes with water temperature. The read sources describe shell coloration and blue-light fluorescence, not a demonstrated temperature-driven color mechanism.",
+        "Independently document the eye-closing statement and its quiz explanation before presenting them as established facts. NOAA and Animal Diversity Web support jellyfish consumption but do not establish that claimed protective behavior."
+      ]
+    },
+    "eastern-box-turtle": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Smithsonian National Zoo: Eastern box turtle",
+          "url": "https://nationalzoo.si.edu/animals/eastern-box-turtle"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Terrapene carolina carolina match",
+          "url": "https://api.gbif.org/v1/species/match?name=Terrapene+carolina+carolina"
+        }
+      ],
+      "fixes": [
+        "Independently confirmed the accepted subspecies Terrapene carolina carolina with GBIF, and Reptilia, Testudines, and Emydidae with Smithsonian.",
+        "Checked the hinged plastron, terrestrial microhabitats, age-related dietary differences, four or five usual eggs with wider variation, temperature-related sex determination, and overlapping home ranges against Smithsonian.",
+        "Retained the important distinction between a home range about 230 meters across and daily travel distance. Kept warmer-nest predictions restricted to temperatures suitable for development.",
+        "Replaced the unread Animal Diversity Web citation and evidence claim with the sources actually used. Improved shell-mechanism and repeated-location quiz alternatives."
+      ],
+      "uncertain": [
+        "The home-range figure is a Smithsonian summary, not a universal boundary for every individual or a daily walking distance.",
+        "The future ability of nest-site choice to offset warming is not established by the descriptive sources; the open question intentionally leaves it unresolved."
+      ],
+      "level1Differences": []
+    },
+    "alligator-snapping-turtle": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Smithsonian National Zoo: Alligator snapping turtle",
+          "url": "https://nationalzoo.si.edu/animals/alligator-snapping-turtle"
+        },
+        {
+          "title": "U.S. Fish and Wildlife Service: Alligator snapping turtle",
+          "url": "https://www.fws.gov/species/alligator-snapping-turtle-macrochelys-temminckii"
+        },
+        {
+          "title": "Federal Register, 2024: Suwannee alligator snapping turtle final rule, full text",
+          "url": "https://www.federalregister.gov/documents/full_text/html/2024/06/27/2024-13946.html"
+        }
+      ],
+      "fixes": [
+        "Made the two-species scope explicit in Level 2 while retaining Macrochelys in the classification. The 2024 federal rule recognizes Macrochelys temminckii and Macrochelys suwanniensis and restricts the latter to the Suwannee basin.",
+        "Independently checked the modern genus spelling and family against federal sources; Smithsonian supplies Reptilia and Testudines but retains the older spelling Macroclemys.",
+        "Verified camouflage, tongue-lure feeding, freshwater habitat, terrestrial nesting, and the reported 40 to 50 minute submerged span against Smithsonian and federal accounts.",
+        "Checked the approximately 113 kilogram male extreme, 11 to 21 year maturity span, and eight to 52 eggs against the Fish and Wildlife Service account. These measurements remain explicitly assigned to Macrochelys temminckii.",
+        "Replaced the unread university citation with independently read federal material and linked directly to the rule text that was read. Revised quiz alternatives to test mechanisms, species-aware sampling, and fair dive comparisons."
+      ],
+      "uncertain": [
+        "The federal rule warns that much Suwannee life-history information comes from the genus as a whole. Species-specific measurements should not be assumed identical across both species.",
+        "The federal rule records vegetation, including acorns, but does not establish that acorns are abundant in every population's diet.",
+        "Captive longevity is documented at least to 80 years in federal accounts, but the frequency of wild individuals surviving beyond 50 years is not established by the sources read."
+      ],
+      "level1Differences": [
+        "Clarify that the broad account covers more than one species under the 2024 federal treatment; do not attach the entire range and every life-history number to Macrochelys temminckii alone.",
+        "Replace the unqualified adulthood estimate of about 12 years with a variable, more-than-a-decade explanation. The Fish and Wildlife Service gives 11 to 21 years for Macrochelys temminckii.",
+        "Replace 'plenty of acorns' and its quiz explanation with a qualified statement that acorns can be eaten. The federal rule documents acorns but not that general abundance claim.",
+        "Qualify 'many live for more than 50 years' or support it with wild survival data. Federal sources document a captive individual surviving at least 80 years but do not demonstrate that frequency in the wild."
+      ]
+    }
+  }
+}

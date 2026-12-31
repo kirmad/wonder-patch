@@ -1,0 +1,105 @@
+{
+  "aeolosaurus": {
+    "checked": true,
+    "fixes": [
+      "About 14 meters compared with a big school bus -> roughly three parked cars, an approximate length comparison rather than an exact vehicle measurement; https://en.wikipedia.org/wiki/Aeolosaurus (English Wikipedia extract fetched through the API).",
+      "No one has found its skull yet -> scientists have not found a skull for it; updated the matching quiz to describe the known fossil record rather than everyone's discoveries; https://en.wikipedia.org/wiki/Aeolosaurus."
+    ],
+    "unsure": [
+      "Checked the sections, facts, all three quiz answers, glossary meanings and activity against the fetched Wikipedia article. It supports the 14-meter estimate, robust limbs, forward-leaning tail spines, inferred downward tail curve, plant diet, associated skin bones, Late Cretaceous Argentine finds, seven tail vertebrae with limb remains, diagnostic tail anatomy and absence of known skull remains. Tail posture and armor arrangement remain interpretations, as the text indicates.",
+      "Brazilian material is tentative; the former Brazilian species Aeolosaurus maximus became Arrudatitan in 2021. Retained only the explicitly possible Brazilian tail-bone record. The fetched CONICET URL returned a JavaScript application shell, not readable research text, so it was not treated as corroboration. Wikipedia was read independently through its API.",
+      "No unresolved glossary concern after independently fetching https://api.dictionaryapi.dev/api/v2/entries/en/estimate and https://api.dictionaryapi.dev/api/v2/entries/en/skull."
+    ]
+  },
+  "alamosaurus": {
+    "checked": true,
+    "fixes": [
+      "A grown Alamosaurus may have reached 26 meters -> older estimates put it at about 26 meters, with an explicit size-uncertainty sentence and matching fact; incomplete specimens and reassignment weaken a precise genus-wide estimate; https://en.wikipedia.org/wiki/Alamosaurus and https://giw.utahgeology.org/index.php/GIW/article/view/156.",
+      "Joined neck bones and the Big Bend helicopter story presented as secure Alamosaurus evidence -> the documented shoulder bone and a simple explanation that some formerly assigned bones have another name; https://en.wikipedia.org/wiki/Alamosaurus and https://giw.utahgeology.org/index.php/GIW/article/view/156.",
+      "About 68 to 66 million years ago -> Late Cretaceous in the section and fact, avoiding a firm range assembled from disputed referred material; https://en.wikipedia.org/wiki/Alamosaurus and https://giw.utahgeology.org/index.php/GIW/article/view/156.",
+      "Helicopter quiz -> shoulder-bone naming quiz, keeping the correct answer at index 0 and matching the surviving text; https://en.wikipedia.org/wiki/Alamosaurus.",
+      "Older National Park Service source -> the 2025 primary reassessment in the source list; https://giw.utahgeology.org/index.php/GIW/article/view/156.",
+      "A trace or part of life from long ago -> a preserved clue to life from long ago, adding the essential preservation requirement to the fossil definition; https://api.dictionaryapi.dev/api/v2/entries/en/fossil."
+    ],
+    "unsure": [
+      "The 2025 paper names Utetitan for the Utah skeleton and assigns some Texas fossils to it; other North American material remains unresolved. Wikipedia also reports a study separating the famous neck series from Alamosaurus. The NPS page was fetched and confirms the helicopter event, but does not resolve the dinosaur's revised identity. That anecdote was therefore removed, not declared false.",
+      "The 26-meter length remains a historical estimate, not a measurement of a complete secure Alamosaurus skeleton. Two large buses are only a rough length comparison. The sources differ in numerical dating and specimen scope, so the child-facing text now gives only the supported period.",
+      "Compared every remaining statement, quiz choice and explanation, glossary meaning and activity with the fetched sources. Plant diet, four-legged build, long neck and tail, shoulder-bone type specimen, New Mexico origin and absence of a known skull are supported. Teeth and Mexican bones remain expressly tentative; exact preferred plants are unknown.",
+      "Glossary senses independently checked at https://api.dictionaryapi.dev/api/v2/entries/en/sturdy and https://api.dictionaryapi.dev/api/v2/entries/en/fossil; the missing preservation qualifier was fixed."
+    ]
+  },
+  "ampelosaurus": {
+    "checked": true,
+    "fixes": [
+      "About 71 million years old -> about 72 million years old in the section and fact, rounding the reported 71.5-million-year age to a whole million; https://en.wikipedia.org/wiki/Ampelosaurus (English Wikipedia API extract).",
+      "Fourteen meters compared with a big school bus -> roughly three parked cars, an approximate length comparison; https://en.wikipedia.org/wiki/Ampelosaurus.",
+      "It may have eaten plants near those rivers -> we do not know which plants it ate, removing an unnecessary feeding-location guess; https://en.wikipedia.org/wiki/Ampelosaurus."
+    ],
+    "unsure": [
+      "Checked all claims, the three quiz answers and explanations, glossary meanings and drawing activity against the fetched Wikipedia text and https://www.nhm.ac.uk/discover/dino-directory/ampelosaurus.html. Island setting, long neck and tail, plant diet, four-legged stance, skin armor, river deposits, southern French bones and teeth, and a likely second titanosaur at Bellevue are supported.",
+      "Isolated bones at Bellevue are not all securely assigned to Ampelosaurus; retained the existing warning. Fourteen meters is one published size estimate, not a direct complete-body measurement. The museum gives 15 meters and a broader age range; the article's locality-specific 71.5-million-year age supports the rounded 72-million-year wording. Armor placement and exact diet remain unknown.",
+      "No unresolved glossary concern after independently fetching https://api.dictionaryapi.dev/api/v2/entries/en/armor and https://api.dictionaryapi.dev/api/v2/entries/en/island."
+    ]
+  },
+  "ardetosaurus": {
+    "checked": true,
+    "fixes": [
+      "That one bone was about as long as a broom -> that estimate makes the bone about a broom's length; the quiz explanation now also calls the length an estimate rather than a direct complete-bone measurement; https://palaeo-electronica.org/content/2024/5327-new-diplodocine-sauropod."
+    ],
+    "unsure": [
+      "Checked every section claim, fact, quiz answer and explanation, glossary meaning and activity against the English Wikipedia API text, the fetched original paper and its plain-language abstract at https://palaeo-electronica.org/content/2024/5328-new-diplodocine-sauropod-abstracts. The original paper supports Wyoming provenance, approximately 150 million years, diplodocine relationships, neck/back/tail material, diagnostic bony ridges and the fire history.",
+      "The primary paper estimates the thigh bone at about 1300 millimeters from the quarry map, expressly noting accuracy limitations. It independently confirms rib growth cycles and a maturity-related outer bone layer. The broom is a rough familiar comparison. Full length, missing anatomy and exact relationships remain uncertain.",
+      "No unresolved glossary concern after independently fetching https://api.dictionaryapi.dev/api/v2/entries/en/ridge and https://api.dictionaryapi.dev/api/v2/entries/en/quarry."
+    ]
+  },
+  "austrosaurus": {
+    "checked": true,
+    "fixes": [
+      "A 20-meter estimate without an immediate preservation warning -> added 'Few bones survive, so its size is uncertain.'; https://en.wikipedia.org/wiki/Austrosaurus and https://www.swinburne.edu.au/news/2017/07/new-look-at-an-old-dinosaur-the-rediscovery-of-the-lost-austrosaurus-site/."
+    ],
+    "unsure": [
+      "Compared every claim, numeric fact, quiz answer and explanation, glossary definition and activity against the fetched Wikipedia API text and Swinburne's account of the research. Swinburne supports the 104-to-102-million-year age, Queensland locality, 1932 discovery, later recovery of ribs and very incomplete skeleton. Wikipedia supports the published 20-meter estimate and small air-sac chambers inside backbone bones.",
+      "Four parked cars illustrate approximate length, not an exact measurement. The animal's full size is insecure. Marine burial is supported, but transport out to sea remains a possibility, not observed behavior; the text keeps 'may have drifted' and clearly distinguishes land life from seafloor burial.",
+      "No unresolved glossary concern after independently fetching https://api.dictionaryapi.dev/api/v2/entries/en/backbone and https://api.dictionaryapi.dev/api/v2/entries/en/drift."
+    ]
+  },
+  "bajadasaurus": {
+    "checked": true,
+    "fixes": [
+      "It may have been about the size of an elephant -> removed the unsupported whole-animal comparison; retained the unknown total length and made the measured fossil spine the concrete size comparison; https://en.wikipedia.org/wiki/Bajadasaurus and https://pmc.ncbi.nlm.nih.gov/articles/PMC6362061/.",
+      "Fossil spines nearly as long as a pillow -> about 58 centimeters, roughly a bed pillow's length; the number matches the existing fact and original study; https://pmc.ncbi.nlm.nih.gov/articles/PMC6362061/.",
+      "Southern Argentina -> northern Patagonia, Argentina, matching the actual discovery area more precisely; https://en.wikipedia.org/wiki/Bajadasaurus and https://pmc.ncbi.nlm.nih.gov/articles/PMC6362061/."
+    ],
+    "unsure": [
+      "Checked all remaining claims, all three quiz answers and explanations, glossary definitions and drawing activity against the fetched English Wikipedia API text and original Scientific Reports study. They support an Early Cretaceous age, river deposits, narrow front teeth, a largely complete skull and a few neck elements, and a paired 58-centimeter forward-curving spine on one neck vertebra. Wikipedia also documents the initially exposed teeth and protective block excavation.",
+      "The elephant comparison in Wikipedia describes dicraeosaurids generally and does not establish Bajadasaurus body size, so it was removed. Spine function, coverings, exact neck arrangement and complete body length remain uncertain; defense is retained only as a hypothesis. The pillow comparison is approximate.",
+      "No unresolved glossary concern after independently fetching https://api.dictionaryapi.dev/api/v2/entries/en/spine and https://api.dictionaryapi.dev/api/v2/entries/en/ancient; the bone-projection sense of spine matches the primary paper."
+    ]
+  },
+  "dicraeosaurus": {
+    "checked": true,
+    "fixes": [
+      "Fourteen meters or more -> about 14 meters in one estimate, avoiding an open-ended lower bound; https://en.wikipedia.org/wiki/Dicraeosaurus (English Wikipedia API extract).",
+      "At least as long as a big school bus -> roughly three parked cars, keeping the comparison approximate rather than a firm minimum; https://en.wikipedia.org/wiki/Dicraeosaurus."
+    ],
+    "unsure": [
+      "Checked every claim, quiz answer and explanation, glossary meaning and tracing activity against the fetched Wikipedia API text, https://www.nhm.ac.uk/discover/dino-directory/dicraeosaurus.html and the introduction of https://pmc.ncbi.nlm.nih.gov/articles/PMC6362061/. These support Late Jurassic southeastern Tanzania, a relatively short broad neck, Y-shaped neural spines, plant eating, probable low browsing, larger neighboring sauropods, associated skeletons and the 'forked lizard' name.",
+      "The museum gives 20 meters, whereas Wikipedia gives 14 to 15 meters. The child-facing text now explicitly presents 14 meters as one estimate. Preferred plants and feeding-height partitioning are not direct observations; the existing unknown/probability wording is retained. The museum's numerical age range extends beyond the Jurassic, so it was not used to add dates.",
+      "No unresolved glossary concern after independently fetching https://api.dictionaryapi.dev/api/v2/entries/en/forked and https://api.dictionaryapi.dev/api/v2/entries/en/skeleton; the Y-shaped two-way division is the relevant sense here."
+    ]
+  },
+  "futalognkosaurus": {
+    "checked": true,
+    "fixes": [
+      "Bones from three individuals -> bones from three individuals of this dinosaur; identifies whose individuals are counted; https://en.wikipedia.org/wiki/Futalognkosaurus (English Wikipedia API extract).",
+      "Individuals means separate animals of the same kind -> single living things, each counted on its own; removes a restriction that is not part of the word's meaning; https://api.dictionaryapi.dev/api/v2/entries/en/individual, interpreted in the biological context of https://en.wikipedia.org/wiki/Futalognkosaurus.",
+      "How many individuals left bones at the site? -> how many Futalognkosaurus individuals are known from these fossils?; updated explanation to avoid falsely limiting the whole fossil community to three animals; https://en.wikipedia.org/wiki/Futalognkosaurus and https://doi.org/10.1590/S0001-37652007000300013.",
+      "Fish and leaf fossils hint at a warm home -> rocks suggest a warm home with rainy seasons; ties the climate inference to the primary study's sedimentological evidence rather than the mere presence of fish and leaves; https://doi.org/10.1590/S0001-37652007000300013."
+    ],
+    "unsure": [
+      "Compared every claim, date, number, quiz answer and explanation, glossary meaning and activity with the fetched Wikipedia API text and the full relevant portions of the original study. Wikipedia supports the 24-meter estimate, fourteen neck vertebrae, deep neck, nearly three-meter-wide hips and three known specimens. The original study independently supports fourteen cervical elements, giant plant-eating sauropod anatomy, Patagonia, river deposits, leaf and fish fossils, and a warm humid setting.",
+      "The roughly 94-to-86-million-year span is broad stratigraphic dating, not proof this genus existed throughout that interval. Length estimates vary substantially; the 24-meter figure remains explicitly one estimate, with two buses only a rough comparison. The skeleton is incomplete and exact foods are unknown. Other dinosaur taxa and many other organisms also occur at the site, which is why the counting quiz was narrowed.",
+      "Glossary senses independently checked at https://api.dictionaryapi.dev/api/v2/entries/en/vertebra and https://api.dictionaryapi.dev/api/v2/entries/en/individual; the over-restricted individuals definition was fixed."
+    ]
+  }
+}

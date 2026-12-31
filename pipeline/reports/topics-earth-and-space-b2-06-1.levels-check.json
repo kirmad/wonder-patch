@@ -1,0 +1,132 @@
+{
+  "digest": "c75ccb83f7d7bbe5936a071e3398ff89488f63122de5bf7d045d1e7e30cfbb29",
+  "entries": {
+    "hubble-space-telescope": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "About Hubble (NASA)",
+          "url": "https://science.nasa.gov/mission/hubble/overview/about-hubble/"
+        },
+        {
+          "title": "Hubble's Optics (NASA)",
+          "url": "https://science.nasa.gov/mission/hubble/observatory/design/optics/"
+        },
+        {
+          "title": "Hubble's First Light (NASA)",
+          "url": "https://science.nasa.gov/mission/hubble/overview/hubbles-first-light/"
+        },
+        {
+          "title": "Hubble Deep Fields (NASA)",
+          "url": "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-deep-fields/"
+        },
+        {
+          "title": "Hubble Details Early Galaxy Transforming Neighborhood (NASA)",
+          "url": "https://science.nasa.gov/missions/hubble/hubble-details-early-galaxy-transforming-neighborhood/"
+        }
+      ],
+      "fixes": [
+        "Separated atmospheric blur from the mirror-curvature flaw into single-idea Level 3 sentences; NASA's optics page distinguishes these causes.",
+        "Replaced weak Level 3 quiz distractors while retaining the source-supported keys about corrective optics and combining exposures.",
+        "Added NASA's June 2026 early-galaxy study to support the ionization discussion and unresolved question; Deep Fields verifies 342 exposures, about ten days, and roughly 3,000 galaxies."
+      ],
+      "uncertain": [
+        "The contribution of faint early galaxies to ionizing intergalactic gas remains a research question; NASA's 2026 study calls for more galaxy samples to explain the process."
+      ],
+      "level1Differences": []
+    },
+    "james-webb-space-telescope": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "James Webb Space Telescope (NASA)",
+          "url": "https://science.nasa.gov/mission/webb/"
+        },
+        {
+          "title": "Webb's Orbit (NASA)",
+          "url": "https://science.nasa.gov/mission/webb/orbit/"
+        },
+        {
+          "title": "Webb's Mirrors (NASA)",
+          "url": "https://science.nasa.gov/mission/webb/webbs-mirrors/"
+        },
+        {
+          "title": "Pillars of Creation: Hubble and Webb Images Side by Side (NASA)",
+          "url": "https://science.nasa.gov/asset/webb/pillars-of-creation-hubble-and-webb-images-side-by-side/"
+        },
+        {
+          "title": "Pillars of Creation: NIRCam Image (NASA)",
+          "url": "https://science.nasa.gov/asset/webb/pillars-of-creation-nircam-image/"
+        }
+      ],
+      "fixes": [
+        "Reworded the Level 2 filter explanation to describe selecting a wavelength range without claiming that the camera can record only one range at a time; NASA's image metadata documents filter-based measurements.",
+        "Separated mirror diameter from launch folding and clarified that the supporting structure folded; NASA's mirror page verifies 6.5 meters, eighteen segments, and the folding wings.",
+        "Added NASA's orbit reference for L2 geometry and revised weak Level 3 quiz distractors; the NIRCam caption independently supports six filters, assigned colors, and jets interacting with surrounding material."
+      ],
+      "uncertain": [
+        "The images do not establish a complete count of the youngest embedded stars; NASA's NIRCam caption describes improved population estimates and ongoing star-formation modeling."
+      ],
+      "level1Differences": []
+    },
+    "io-moon": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Io (NASA)",
+          "url": "https://science.nasa.gov/jupiter/jupiter-moons/io/"
+        },
+        {
+          "title": "Io Facts (NASA)",
+          "url": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+        },
+        {
+          "title": "Europa Facts: Orbital Resonance (NASA)",
+          "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+        },
+        {
+          "title": "Shamshu Mons and Patera, Io (NASA)",
+          "url": "https://science.nasa.gov/photojournal/shamshu-mons-and-patera-io/"
+        },
+        {
+          "title": "NASA's Juno Mission Uncovers Heart of Jovian Moon's Volcanic Rage",
+          "url": "https://www.nasa.gov/missions/juno/nasas-juno-mission-uncovers-heart-of-jovian-moons-volcanic-rage/"
+        }
+      ],
+      "fixes": [
+        "Explained gravity in the Level 2 heating section and replaced implausible quiz distractors with alternatives about illumination, surface change, and heating.",
+        "Reframed the Level 3 crater comparison using equal impact counts per square kilometer, so different moon sizes do not undermine the resurfacing inference.",
+        "Added qualified Level 3 evidence from Juno's 2024 gravity analysis favoring a mostly solid interior rather than a shallow global magma ocean, with a matching evidence sentence and citation.",
+        "Verified the 4:2:1 orbital timing against Europa Facts and the Shamshu image date of February 22, 2000, and scale of about 345 meters per pixel against its original NASA caption."
+      ],
+      "uncertain": [
+        "Juno constrains interior models rather than directly mapping where heat is generated; the shallow-versus-deep distribution of tidal heating remains an open question."
+      ],
+      "level1Differences": []
+    },
+    "europa-moon": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Europa Facts (NASA)",
+          "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+        },
+        {
+          "title": "Europa Clipper (NASA)",
+          "url": "https://science.nasa.gov/mission/europa-clipper/"
+        }
+      ],
+      "fixes": [
+        "Replaced the unquantified claim about reflecting most sunlight with NASA's directly supported comparison to Earth's Moon.",
+        "Separated the fracture definition from fracture lengths into single-idea Level 3 sentences.",
+        "Revised weak quiz distractors while preserving reasoning about induction, alternative explanations for broken ice, tidal heating, and habitability.",
+        "Verified the roughly 3,100-kilometer diameter, 3.5-day orbit, estimated 60-150-kilometer ocean depth, October 2024 launch, and planned 49 flybys against NASA's references."
+      ],
+      "uncertain": [
+        "NASA identifies a salty global ocean as the leading explanation for Galileo's induced magnetic field, not a directly observed ocean; its depth remains an estimate.",
+        "Surface-to-ocean material exchange and habitability remain uncertain; NASA describes proposed transport mechanisms, and Clipper investigates suitable conditions rather than directly detecting life."
+      ],
+      "level1Differences": []
+    }
+  }
+}

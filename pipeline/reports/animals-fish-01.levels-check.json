@@ -1,0 +1,237 @@
+{
+  "digest": "4141d33c4dc6a07caf123b3b4819f4a3a20bfdea2928267c1b15aa0833782ef9",
+  "entries": {
+    "manta-ray": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Giant Manta Ray",
+          "url": "https://www.fisheries.noaa.gov/species/giant-manta-ray"
+        },
+        {
+          "title": "Manta ray: independently read MediaWiki extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Manta_ray&format=json"
+        },
+        {
+          "title": "WoRMS: Mobula",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Mobula?like=false&marine_only=false"
+        },
+        {
+          "title": "WoRMS: Mobula alfredi",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Mobula%20alfredi?like=false&marine_only=false"
+        },
+        {
+          "title": "WoRMS: Mobula birostris",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Mobula%20birostris?like=false&marine_only=false"
+        },
+        {
+          "title": "WoRMS: Mobula yarae",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Mobula%20yarae?like=false&marine_only=false"
+        }
+      ],
+      "fixes": [
+        "Made the multiple-species scope explicit in science.name while retaining all three accepted scientific names; WoRMS independently confirms their shared class, order, and family.",
+        "Defined filter feeding as food-water separation without imposing a mesh-like straining mechanism, consistent with the feeding accounts.",
+        "Replaced several unrelated or implausible quiz distractors with alternatives about feeding, evidence, and population replacement; retained varied answer positions."
+      ],
+      "uncertain": [
+        "NOAA still describes two manta species and lists Rajiformes, whereas WoRMS accepts the 2025 species Mobula yarae under Myliobatiformes. Used the current WoRMS records for classification.",
+        "NOAA treats approximately one-year gestation as an estimate; depth tags alone do not establish the amount of food caught during deep dives."
+      ],
+      "level1Differences": [
+        "Qualify the pale underside as usual rather than universal: NOAA's Appearance section describes a black color form that is almost black on both sides. The Level 1 statement that mantas lack a working stinging spine is compatible with the giant manta's vestigial tail thorn and does not need reversal."
+      ]
+    },
+    "stingray": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Bluespotted Ribbontail Ray",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/bluespotted-ribbontail-ray/"
+        },
+        {
+          "title": "Stingray: independently read MediaWiki extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Stingray&format=json"
+        },
+        {
+          "title": "Freshwater whipray reproductive microanatomy: Europe PMC abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186/s40850-021-00070-0&format=json&resultType=core"
+        },
+        {
+          "title": "Southern stingray: independently read account of spiracle ventilation",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Southern_stingray&format=json"
+        },
+        {
+          "title": "WoRMS: Dasyatidae",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Dasyatidae?like=false&marine_only=false"
+        },
+        {
+          "title": "WoRMS: Potamotrygonidae",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Potamotrygonidae?like=false&marine_only=false"
+        }
+      ],
+      "fixes": [
+        "Separated the initial histotroph definition from the explanation of its uterine origin to reduce the number of new ideas per sentence.",
+        "Updated the museum citation to its resolved address and replaced the failing publisher DOI link with the independently read Europe PMC abstract.",
+        "Added the independently read spiracle account and improved quiz alternatives about breathing, tides, embryonic nutrition, and species comparisons."
+      ],
+      "uncertain": [
+        "The museum reports that the bluespotted ribbontail ray's lifespan and exact gestation remain undetermined; neither is assigned a precise value here. Reproductive timing is not generalized across stingrays."
+      ],
+      "level1Differences": []
+    },
+    "anglerfish": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "MBARI: Deep-sea anglerfish",
+          "url": "https://www.mbari.org/animal/deep-sea-anglerfish/"
+        },
+        {
+          "title": "Humpback anglerfish: independently read MediaWiki extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Humpback_anglerfish&format=json"
+        },
+        {
+          "title": "Anglerfish luminous symbionts: Europe PMC study abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.7554/eLife.47606&format=json&resultType=core"
+        },
+        {
+          "title": "WoRMS: Ceratioidei",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Ceratioidei?like=false&marine_only=false"
+        },
+        {
+          "title": "NOAA Ocean Service: What causes ocean currents?",
+          "url": "https://oceanservice.noaa.gov/facts/current.html"
+        }
+      ],
+      "fixes": [
+        "Replaced several implausible quiz distractors and made the male scent question explicitly concern complete darkness.",
+        "Replaced the blocked eLife landing page citation with the independently read study abstract; it supports environmental acquisition through bacterial sequence evidence.",
+        "Preserved Ceratioidei and multiple families rather than narrowing the deep-sea page to Melanocetus johnsonii; WoRMS independently confirms the class and order."
+      ],
+      "uncertain": [
+        "The humpback account bases temporary rather than fused attachment on very few examined pairs; the levels appropriately distinguish it from permanent attachment in other species.",
+        "Bacterial sequences in seawater support an environmental source but do not directly document a bacterium entering a lure; the quiz retains that evidence limit."
+      ],
+      "level1Differences": [
+        "Remove the claim that deep water is still. NOAA's currents account explicitly describes density-driven circulation at deep as well as shallow ocean levels.",
+        "Recheck the size line's scope: one female/male length pair cannot describe the entire deep-sea group. If humpback anglerfish is intended, the read species account reports females to 153 millimeters and males to 28 millimeters, rather than a typical female length of 18 centimeters. MBARI documents much broader size variation among deep-sea anglerfishes."
+      ]
+    },
+    "lanternfish": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Lanternfish: independently read MediaWiki extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Lanternfish&format=json"
+        },
+        {
+          "title": "Ninety East Ridge lanternfish larvae: Europe PMC study abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.7717/peerj.19144&format=json&resultType=core"
+        },
+        {
+          "title": "WoRMS: Myctophidae",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Myctophidae?like=false&marine_only=false"
+        }
+      ],
+      "fixes": [
+        "Clarified that counterillumination is light produced on the underside, not light arriving from below the fish.",
+        "Improved distractors about migration, camouflage, recent meals, and food-web energy transfer.",
+        "Linked the larval study to the abstract actually read; independently confirmed its 0-200 meter sampling, 260 lanternfish larvae, and 38 species. WoRMS confirms the family-level scope and classification."
+      ],
+      "uncertain": [
+        "The read ecology account describes migration varying with species, life stage, sex, latitude, and season. The levels avoid treating the nightly journey as universal, and do not infer global abundance from one regional larval sample."
+      ],
+      "level1Differences": [
+        "Qualify the universal light and migration statements. The read lanternfish account identifies Taaningichthys paurolychnus as lacking photophores and describes nonmigrating or irregularly migrating species. Use most or many instead of every kind and unqualified day/night movements."
+      ]
+    },
+    "coelacanth": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Coelacanth: independently read MediaWiki extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Coelacanth&format=json"
+        },
+        {
+          "title": "West Indian Ocean coelacanth: historical recognition and local knowledge",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=West_Indian_Ocean_coelacanth&format=json"
+        },
+        {
+          "title": "African coelacanth age estimates: Europe PMC study abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016/j.cub.2021.05.054&format=json&resultType=core"
+        },
+        {
+          "title": "North Maluku coelacanth observations: Europe PMC study abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41598-025-90287-7&format=json&resultType=core"
+        },
+        {
+          "title": "VIMS: Coelacanth observations and anatomy",
+          "url": "https://www.vims.edu/research/facilities/fishcollection/_archive/highlights/coelacanth.php"
+        },
+        {
+          "title": "Animal Diversity Web: African coelacanth anatomy and senses",
+          "url": "https://animaldiversity.org/accounts/Latimeria_chalumnae/"
+        },
+        {
+          "title": "WoRMS: Latimeria",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Latimeria?like=false&marine_only=false"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible or redundant quiz alternatives with comparisons about steering, tail thrust, annual marks, and limits of fossil evidence.",
+        "Added independently read observational and anatomical references and linked both research studies to their read abstracts.",
+        "Independently confirmed the 27-specimen scale study, estimated century lifespan and five-year gestation, 2025 North Maluku report, and living-genus classification without narrowing the page to one species."
+      ],
+      "uncertain": [
+        "The 2021 scale study supports annual increments through validation rather than tracking an entire century-long life; lifespan and gestation remain estimates for the African species.",
+        "The rostral organ's electrical-sensing role is described as inferred in the university account. Retained may and could rather than presenting prey detection as directly observed.",
+        "The older university account gives earlier gestation estimates; used the 2021 scale study for life-history estimates rather than those superseded numbers."
+      ],
+      "level1Differences": [
+        "Attribute the roughly five-year development estimate specifically to African coelacanths and to scale-based research; the 2021 study does not establish Indonesian gestation.",
+        "Replace the quiz explanation that people had only known coelacanths from fossils with a statement about scientific recognition. The read West Indian Ocean account records prior knowledge among local fishers; 1938 was not humanity's first encounter with living coelacanths."
+      ]
+    },
+    "gulper-eel": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Pelican eel: independently read MediaWiki extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Pelican_eel&format=json"
+        },
+        {
+          "title": "Fishes of Australia: Pelican eel",
+          "url": "https://fishesofaustralia.net.au/home/species/3300"
+        },
+        {
+          "title": "Woods Hole Oceanographic Institution: Pelican eel",
+          "url": "https://www.whoi.edu/ocean-learning-hub/ocean-facts/pelican-eel/"
+        },
+        {
+          "title": "Ocean Exploration Trust: Gulper Eel Balloons Its Massive Jaws",
+          "url": "https://nautiluslive.org/video/2018/09/20/gulper-eel-balloons-its-massive-jaws"
+        },
+        {
+          "title": "WoRMS: Eurypharynx pelecanoides",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Eurypharynx%20pelecanoides?like=false&marine_only=false"
+        }
+      ],
+      "fixes": [
+        "Removed categorical identification of the filmed eel as young: the original Nautilus account says it was likely a juvenile.",
+        "Added the museum-supported alternative that tail light may divert predators, alongside the uncertain prey-lure interpretation.",
+        "Separated stomach evidence, male anatomy, and filmed movement into three Level 3 evidence sentences.",
+        "Replaced unviewed video and robotics-paper citations with independently read institutional accounts, improved quiz alternatives, and independently confirmed the species classification."
+      ],
+      "uncertain": [
+        "Tail-light function is unresolved in the sources: Woods Hole describes prey attraction, while Fishes of Australia proposes diverting predators. Neither is presented here as the sole established function.",
+        "Stomach contents establish sampled diet, but a large expandable mouth and the 2018 inflation recording do not alone establish routine capture of whole prey groups. Retained could and might for this proposed feeding mechanism.",
+        "Enlarged male smell organs are observed anatomy; locating mates by scent remains an inference rather than directly documented behavior in these sources."
+      ],
+      "level1Differences": [
+        "Replace the statement that the jaw stretches with an explanation that the jaws unfold and the soft skin or throat expands. The museum anatomy account and pelican-eel reference distinguish jaw dimensions from expandable tissue.",
+        "Qualify scooping food and water as a proposed capture method rather than treating mouth inflation alone as proof. The pelican-eel account labels lunge feeding a hypothesis, and the original Nautilus page documents an inflating mouth rather than demonstrating routine prey-group capture."
+      ]
+    }
+  }
+}

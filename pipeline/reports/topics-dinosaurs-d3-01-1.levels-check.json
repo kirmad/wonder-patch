@@ -1,0 +1,113 @@
+{
+  "digest": "90f2c71cd5d69a8e736d0e08217040f31d6f87174d7a5d7981c26650c40fe1d7",
+  "entries": {
+    "anhuilong": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Anhuilong (Wikipedia, read through the MediaWiki extracts API)",
+          "url": "https://en.wikipedia.org/wiki/Anhuilong"
+        },
+        {
+          "title": "Open Paleo: Anhuilong specimen, horizon, and diagnostic proportions",
+          "url": "https://open-paleo.org/genus/anhuilong/"
+        }
+      ],
+      "fixes": [
+        "Clarified that dividing forearm length by upper limb length compares proportions, not bone thickness; Open Paleo reports radius/humerus and ulna/humerus ratios of 0.50 and 0.56.",
+        "Replaced inaccessible primary-paper citations with independently read references supporting the three complete left forelimb bones, Middle Jurassic occurrence, and relationships.",
+        "Revised three Level 3 quiz distractors to present relevant but weaker anatomical or proportional comparisons."
+      ],
+      "uncertain": [
+        "Only the three forelimb bones are documented in the checked references, so neck length, exact foods, and effects on stride remain unestablished.",
+        "The original publisher returned HTTP 403; detailed measurements were independently checked against Open Paleo, with anatomy and the published relationship result also checked against Wikipedia."
+      ],
+      "level1Differences": []
+    },
+    "antarctosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Antarctosaurus (Wikipedia, read through the MediaWiki extracts API)",
+          "url": "https://en.wikipedia.org/wiki/Antarctosaurus"
+        },
+        {
+          "title": "Paulina Carabajal (2012): Neuroanatomy of Titanosaurid Dinosaurs From the Upper Cretaceous of Patagonia (published abstract via Crossref)",
+          "url": "https://api.crossref.org/works/10.1002/ar.22572"
+        }
+      ],
+      "fixes": [
+        "Added a plain-language identification of titanosaurs in Level 3 so its classification is understandable without relying on another level.",
+        "Cited the independently read published CT-study abstract, which explicitly includes Antarctosaurus and confirms comparisons of brain endocasts and inner-ear canals.",
+        "Checked the 1929 naming, approximately 1.39-meter femur, disputed larger referred femur, probable early Campanian provenance, and uncertain Brazilian assignment against the detailed Wikipedia account."
+      ],
+      "uncertain": [
+        "The square jaw, braincase, and other original bones are not securely demonstrated to belong to one individual or species.",
+        "The larger separately referred femur and the fragmentary Brazilian material cannot securely establish the type species' size or geographic range.",
+        "The early Campanian assignment is probable rather than an exact age determination."
+      ],
+      "level1Differences": []
+    },
+    "antetonitrus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Antetonitrus (Wikipedia, read through the MediaWiki extracts API)",
+          "url": "https://en.wikipedia.org/wiki/Antetonitrus"
+        },
+        {
+          "title": "McPhee (2013): Antetonitrus anatomy dissertation, University of the Witwatersrand (primary anatomical text)",
+          "url": "https://wiredspace.wits.ac.za/server/api/core/bitstreams/741d05b7-6231-439e-b4ab-a39f5b5d5528/content"
+        },
+        {
+          "title": "McPhee and colleagues (2017): The sauropodomorph biostratigraphy of the Elliot Formation (full text)",
+          "url": "https://app.pan.pl/archive/published/app62/app003772017.pdf"
+        },
+        {
+          "title": "The Long Bone Histology of the Sauropodomorph, Antetonitrus ingenipes (published abstract via Crossref)",
+          "url": "https://api.crossref.org/works/10.1002/ar.23898"
+        }
+      ],
+      "fixes": [
+        "Replaced broad-wrist claims with the documented short, broad bone at the thumb's base; McPhee identifies this as metacarpal I, a palm bone.",
+        "Reframed weight-support explanations around the hind limbs rather than treating a broadened wrist as demonstrated evidence; updated the affected glossary and quizzes.",
+        "Kept possible grasping and occasional two-legged posture as anatomical inferences, and softened the claim about how much time was spent on four feet.",
+        "Confirmed the Early Jurassic age using the 2017 study's reassignment of the type locality to the upper Elliot Formation, rather than the older age in the 2013 dissertation.",
+        "Verified unevenly occurring subadult growth marks and the lack of a simple bone-size/growth-mark relationship against the published histology abstract.",
+        "Replaced inaccessible anatomy-paper citations with the independently read institutional dissertation and identified the histology source as an abstract."
+      ],
+      "uncertain": [
+        "The anatomical evidence suggests grasping ability and possible two-legged posture but does not establish their frequency or circumstances.",
+        "The original collection may include multiple individuals; the revised additional-hand question does not assume that only one individual is already known."
+      ],
+      "level1Differences": [
+        "Revise Level 1 s2's wide-wrist support sentence and the second quiz item: McPhee's primary anatomical account describes short, broad metacarpals, which are palm bones, not wrist bones (hand description, pp. 67-72). Use the documented palm anatomy and hind-limb weight-support evidence instead of presenting broadened wrists as established evidence."
+      ]
+    },
+    "arackar": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Arackar (Wikipedia, read through the MediaWiki extracts API)",
+          "url": "https://en.wikipedia.org/wiki/Arackar"
+        },
+        {
+          "title": "Rubilar-Rogers and colleagues (2021): Arackar licanantay original description (CONICET institutional abstract)",
+          "url": "https://bicyt.conicet.gov.ar/fichas/produccion/en/11984295"
+        }
+      ],
+      "fixes": [
+        "Replaced the unverified two-square-meter bone distribution and no-duplicate-bones statements with the verified skeletal inventory and the study's comparison of 405 anatomical features across 87 taxa.",
+        "Checked the subadult identification, approximately 6.3-meter individual length, diagnostic vertebral hollows, and recovered relationship with Isisaurus against the original authors' institutional abstract.",
+        "Removed an imprecise reference to the end of the time of dinosaurs and avoided implying a verified count of preserved back vertebrae.",
+        "Improved the Level 3 family-tree question's distractors and cited the independently read institutional abstract rather than an unread full-paper citation."
+      ],
+      "uncertain": [
+        "The roughly 6.3-meter estimate describes an immature individual; a fully grown Arackar's length remains unknown.",
+        "The checked sources assign the fossil-bearing beds broadly to the Campanian-Maastrichtian, not an exact date.",
+        "The closest-relative statement describes the original study's analysis, not a relationship immune to revision."
+      ],
+      "level1Differences": []
+    }
+  }
+}

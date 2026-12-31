@@ -1,0 +1,105 @@
+{
+  "digest": "c4fe909a2d10b5b1490298d200f05a13f96534be62e742b5d6b6754f96719316",
+  "entries": {
+    "albertosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Albertosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Albertosaurus"
+        },
+        {
+          "title": "Albertosaurus sarcophagus (Australian Museum)",
+          "url": "https://australian.museum/learn/dinosaurs/fact-sheets/albertosaurus-sarcophagus/"
+        },
+        {
+          "title": "Cretaceous Alberta (Royal Tyrrell Museum)",
+          "url": "https://www.tyrrellmuseum.com/whats_on/exhibits/cretaceous_alberta"
+        }
+      ],
+      "fixes": [
+        "Replaced the unqualified minimum of 26 individuals with the Royal Tyrrell Museum's conservative minimum of 12. Wikipedia explains that higher counts depend on distinguishing incomplete remains using size differences.",
+        "Used the museum's age of more than 69 million years for the Dry Island setting instead of attaching one approximate date to all Albertosaurus fossils.",
+        "Added microscopic bone-growth evidence for age estimates, as described in Wikipedia, and clarified river erosion and the related quiz distractors."
+      ],
+      "uncertain": [
+        "Bonebed counts depend on counting methods: the museum reports at least 12 individuals, whereas other accounts report 26. The revised text separates the conservative minimum from higher estimates.",
+        "Shared burial does not establish cooperative hunting. Wikipedia discusses floods, drought and temporary gatherings as alternatives; age-related prey differences remain hypotheses."
+      ],
+      "level1Differences": []
+    },
+    "alioramus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Alioramus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Alioramus"
+        },
+        {
+          "title": "Alioramus altai (Australian Museum)",
+          "url": "https://australian.museum/learn/dinosaurs/fact-sheets/alioramus-altai/"
+        }
+      ],
+      "fixes": [
+        "Removed the precise tooth total assigned specifically to Alioramus altai because the independently read references did not clearly establish that species-specific count. Retained the numerous sharp, blade-like teeth supported by the references.",
+        "Replaced the apparent 72-to-66-million-year duration of the Nemegt deposits with an explicitly uncertain late-Cretaceous age. Wikipedia supports a probable Maastrichtian assignment, not a demonstrated occurrence throughout the entire stage.",
+        "Reworked growth-related quiz distractors to test fossil evidence and age comparisons without claims that all fossils shrink or that young fossils always preserve more teeth."
+      ],
+      "uncertain": [
+        "Wikipedia reports no confirmed adult Alioramus, so adult size and the extent of skull changes during growth remain uncertain.",
+        "Slender jaws and blade-like teeth support feeding hypotheses but do not identify particular meals. The early length estimate may be high because fossilization lengthened the skull, according to Wikipedia.",
+        "The read references do not establish exact numerical ages for both fossil localities."
+      ],
+      "level1Differences": [
+        "Clarify the Level 1 When field: roughly 72 to 66 million years ago describes broad Maastrichtian stage boundaries, not a demonstrated Alioramus lifespan. Wikipedia's Paleoenvironment section gives a probable stage assignment and notes dating uncertainty; label those boundaries as geological context or state that exact fossil ages are uncertain."
+      ]
+    },
+    "daspletosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Daspletosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Daspletosaurus"
+        },
+        {
+          "title": "Gorgosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Gorgosaurus"
+        },
+        {
+          "title": "A new tyrannosaur with evidence for anagenesis and crocodile-like facial sensory system (Scientific Reports)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5372470/"
+        }
+      ],
+      "fixes": [
+        "Replaced fossil-color and burial-duration distractors in the identification quiz with alternatives about skeleton completeness and burial depth, keeping comparative bone shape as the supported answer."
+      ],
+      "uncertain": [
+        "Wikipedia's reported hadrosaur gut remains establish consumption on one occasion, not preferred prey or hunting rather than scavenging. Dietary differences between Daspletosaurus and Gorgosaurus remain unresolved."
+      ],
+      "level1Differences": []
+    },
+    "gorgosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Gorgosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Gorgosaurus"
+        },
+        {
+          "title": "Exceptionally preserved stomach contents of a young tyrannosaurid reveal an ontogenetic dietary shift in an iconic extinct predator (Science Advances)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10846869/"
+        }
+      ],
+      "fixes": [
+        "Added the study's evidence of large plant-eating dinosaurs consumed by adults, linking the dietary-shift inference to adult and juvenile meals rather than the juvenile alone.",
+        "Added the study's energy-based explanation for a shift toward larger prey as predators grew.",
+        "Refocused the open question on local prey availability and variation in transition timing. The study already proposes an approximate transition stage from anatomical and bite-force evidence."
+      ],
+      "uncertain": [
+        "The two Citipes meals come from one juvenile and cannot establish every juvenile's usual diet. Different digestion levels support separate feeding events, not precise meal times.",
+        "The age and size at which diets shifted are estimates; local variation in that transition remains unresolved. Montana referrals are appropriately tentative in both levels."
+      ],
+      "level1Differences": []
+    }
+  }
+}

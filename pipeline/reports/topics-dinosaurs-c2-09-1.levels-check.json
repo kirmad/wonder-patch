@@ -1,0 +1,105 @@
+{
+  "digest": "1f7fb249c4837ce4901d1bcb5ff7e5b868d75b384d356624463ddf3dd059db18",
+  "entries": {
+    "caudipteryx": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Caudipteryx (Wikipedia, independently read through MediaWiki extracts)",
+          "url": "https://en.wikipedia.org/wiki/Caudipteryx"
+        },
+        {
+          "title": "Caudipteryx (Natural History Museum, London)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/caudipteryx.html"
+        }
+      ],
+      "fixes": [
+        "Restricted tail stiffness to the region near its tip, matching the anatomical description in Wikipedia.",
+        "Made the gizzard-stone quiz explain grinding through stomach-muscle action, consistent with the museum's proposed digestive role.",
+        "Replaced a weak flight-comparison distractor while retaining the distinction between feather evidence and evidence for powered flight."
+      ],
+      "uncertain": [
+        "The sources support approximate size and age, not exact species-wide measurements; about 125 million years remains appropriate.",
+        "Swallowed stones support a possible food-processing mechanism, not a particular usual diet; the tail fan's main function remains unresolved."
+      ],
+      "level1Differences": []
+    },
+    "citipati": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Citipati (Wikipedia, independently read through MediaWiki extracts)",
+          "url": "https://en.wikipedia.org/wiki/Citipati"
+        },
+        {
+          "title": "A Second Specimen of Citipati osmolskae Associated with a Nest of Eggs (American Museum Novitates, 2018 abstract via museum API)",
+          "url": "https://digitallibrary.amnh.org/server/api/core/items/3f1ac844-9c94-4743-ba49-55d6b1833c0d"
+        },
+        {
+          "title": "Cranial Muscle Reconstructions Quantify Adaptation for High Bite Forces in Oviraptorosauria (2022 full text)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8863891/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Added the museum's nesting-paper reference to both levels; its abstract independently confirms a second brooding adult and matching egg arrangement.",
+        "Replaced vague environmental wording with sandstone formation and evidence from ancient dunes, supported by Wikipedia's paleoenvironment account.",
+        "Reworked the crest quiz to distinguish preserved bony anatomy from an outline or inferred feathers."
+      ],
+      "uncertain": [
+        "Brooding poses support nest tending but do not measure heat transfer to the eggs; long arm feathers and a tail fan remain anatomical inferences.",
+        "The 2022 muscle reconstructions support a powerful bite, not identification of the animal's usual foods."
+      ],
+      "level1Differences": []
+    },
+    "conchoraptor": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Conchoraptor (Wikipedia, independently read through MediaWiki extracts)",
+          "url": "https://en.wikipedia.org/wiki/Conchoraptor"
+        },
+        {
+          "title": "Cranial Muscle Reconstructions Quantify Adaptation for High Bite Forces in Oviraptorosauria (2022 full text)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8863891/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Explained leverage before using it in a reasoning question, following the jaw-joint and muscle-position mechanics in the 2022 study.",
+        "Clarified that a genus can contain one or more species, rather than implying it must contain several.",
+        "Replaced filler with a direct specimen definition and improved quizzes about growth-related crests, feeding evidence, and scan limitations."
+      ],
+      "uncertain": [
+        "Retained Late Cretaceous without a precise numerical age; possible Nemegt Formation material remains conditional on identification.",
+        "The 2022 models depend on reconstructed bones and muscles; their strong-bite results allow tough foods but do not establish shellfish specialization or a usual menu."
+      ],
+      "level1Differences": []
+    },
+    "gigantoraptor": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Gigantoraptor (Wikipedia, independently read through MediaWiki extracts)",
+          "url": "https://en.wikipedia.org/wiki/Gigantoraptor"
+        },
+        {
+          "title": "A Gigantic Bird-like Dinosaur from the Late Cretaceous of China (Nature, 2007 abstract via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:17565365&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Corrected the Level 2 lower-jaw sentence and glossary: the dinosaur's mandible comprised multiple bones, as described in Wikipedia's skull account.",
+        "Added Caenagnathidae within Oviraptorosauria, following the later classification summarized in Wikipedia rather than the original oviraptorid assignment.",
+        "Separated the insulation definition from the size-dependent heat-loss explanation to reduce conceptual load.",
+        "Improved quiz distractors and the missing-skeleton question; changed the discovery-abstract citation to the independently read Europe PMC response."
+      ],
+      "uncertain": [
+        "Eight meters and 1,400 kilograms are original estimates for the known individual, not exact measurements or species averages; the discovery abstract independently confirms the mass estimate and rapid-growth inference.",
+        "The approximate eleven-year age includes reconstructed missing growth lines; seven preserved lines alone do not provide that age directly.",
+        "The formation's precise age, usual diet, and extent of feather covering remain uncertain; the wording does not treat them as established."
+      ],
+      "level1Differences": [
+        "Minor anatomy correction needed in s2's reference to the lower jaw as 'that bone' and the glossary definition of jaw as a single bone. Wikipedia's skull description identifies dentary, angular, and fused articular-surangular-coronoid elements. Use 'lower-jaw bones' and define the jaw as the bony part forming the mouth rather than one bone."
+      ]
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "digest": "221f9c523bd1c2aa39c04ff9ffdbbb7972487f6791bd8df6aa6d837ff277ecc9",
+  "entries": {
+    "carbon-dioxide-in-drinks": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Carbonation",
+          "url": "https://en.wikipedia.org/wiki/Carbonation"
+        },
+        {
+          "title": "Wikipedia: Carbonated water",
+          "url": "https://en.wikipedia.org/wiki/Carbonated_water"
+        },
+        {
+          "title": "Wikipedia: Henry's law",
+          "url": "https://en.wikipedia.org/wiki/Henry%27s_law"
+        },
+        {
+          "title": "ACS Omega: How Many CO2 Bubbles in a Glass of Beer?",
+          "url": "https://doi.org/10.1021/acsomega.1c00256"
+        }
+      ],
+      "fixes": [
+        "Scoped the definition of carbonation to drinks; the Carbonation reference also covers chemical reactions outside beverages.",
+        "Replaced implausible quiz distractors with misconceptions about dissolved gas, pressure, equilibrium and bubble-starting sites; checked every answer key against Henry's law and the bubble study.",
+        "Grounded the unresolved question in the bubble study's explicit limitation: real glasses contain gas pockets with different sizes, unlike its simplified counting model."
+      ],
+      "uncertain": [
+        "The bubble study's approximately 5.5 grams per liter describes its tested lager, not all drinks. Its simplified model estimates bubble-count scale rather than an exact count for every glass."
+      ],
+      "level1Differences": []
+    },
+    "emulsions": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Emulsion",
+          "url": "https://en.wikipedia.org/wiki/Emulsion"
+        },
+        {
+          "title": "Journal of the Science of Food and Agriculture: Understanding the synergistic effect of pea protein and rice bran protein interaction in stabilizing palm kernel oil-in-water emulsion assisted by high-pressure homogenization",
+          "url": "https://doi.org/10.1002/jsfa.13883"
+        }
+      ],
+      "fixes": [
+        "Replaced the precise cold-storage temperature with refrigerated storage while retaining the supported 28-day result, because the paper gives inconsistent temperatures.",
+        "Defined emulsifier at its first Level 3 appearance and separated its definition, tension reduction and droplet-formation mechanism into individual sentences.",
+        "Improved quiz distractors about dissolution, droplet surface area, coatings and stability; retained the distinction between droplets rising and merging supported by the Emulsion reference.",
+        "Used the full research title and tied the open question to the paper's stated need for protein treatments that improve stability under acidic and salty conditions."
+      ],
+      "uncertain": [
+        "The protein paper's abstract reports 4 degrees Celsius for the 28-day result, while its shelf-life methods and conclusion report 5 degrees Celsius. The revised lesson does not choose between them.",
+        "The reported storage and high-pressure results apply to the tested pea-protein, rice-bran-protein and palm-kernel-oil formulation, not every emulsion."
+      ],
+      "level1Differences": []
+    },
+    "soap-and-grease": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Soap",
+          "url": "https://en.wikipedia.org/wiki/Soap"
+        },
+        {
+          "title": "Wikipedia: Micelle",
+          "url": "https://en.wikipedia.org/wiki/Micelle"
+        },
+        {
+          "title": "U.S. Geological Survey: Hardness of Water",
+          "url": "https://www.usgs.gov/special-topics/water-science-school/science/hardness-water"
+        },
+        {
+          "title": "Journal of Oleo Science: Effects of Water Hardness on Textile Detergency Performance in Aqueous Cleaning Systems",
+          "url": "https://doi.org/10.5650/jos.ess15168"
+        }
+      ],
+      "fixes": [
+        "Made hydrophilic and hydrophobic explicit first-use definitions, broadened the surfactant definition beyond liquid-liquid boundaries, and aligned its glossary definition with tension reduction.",
+        "Added concentration and temperature conditions for micelle formation, supported by the Micelle reference, while preserving the distinction between micelles and oil droplets.",
+        "Improved quiz distractors about wiping, rinsing, calcium reactions and grease removal; checked the very-hard threshold above 180 milligrams per liter as calcium carbonate against USGS.",
+        "Described the study's comparison of stained and initially clean fabrics directly in howWeKnow, matching its dirt-removal and redeposition experiment."
+      ],
+      "uncertain": [
+        "The textile study tested particular surfactants and cotton fabrics; its measured cleaning results cannot establish exact effects on plates or the best soap mixture for blended fabrics."
+      ],
+      "level1Differences": []
+    },
+    "measuring-speed": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Speed",
+          "url": "https://en.wikipedia.org/wiki/Speed"
+        },
+        {
+          "title": "Sensors: Analysis of the Validity and Reliability of the Photo Finish Smartphone App to Measure Sprint Time",
+          "url": "https://doi.org/10.3390/s24206719"
+        }
+      ],
+      "fixes": [
+        "Separated the study's approximately 0.012-second signed mean difference from the explanation of positive-negative cancellation, keeping one new idea per sentence.",
+        "Specified that only one runner pauses in the reasoning question, making the comparison of moving-time averages unambiguous.",
+        "Replaced the crowded-race open question with the study's explicitly unresolved issue of phone-model and distance effects, and supplied the full study title.",
+        "Independently checked the worked calculations: 4 meters in 2 seconds is 2 meters per second, and 24 meters in 8 seconds is 3 meters per second."
+      ],
+      "uncertain": [
+        "The phone study used five participants and two Android phone models; its small signed mean difference is not a bound on individual timing errors or proof of accuracy across other devices and distances."
+      ],
+      "level1Differences": []
+    }
+  }
+}

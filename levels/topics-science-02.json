@@ -1,0 +1,755 @@
+{
+  "pushes-and-pulls": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Give a toy car a gentle push along a clear floor.",
+          "Your hand applies a force, which is a push or a pull.",
+          "The car speeds up while your hand pushes it forward.",
+          "Push from the side and you may send it in a new direction."
+        ],
+        "s2": [
+          "The strength of a force matters, but so does its direction.",
+          "Pushes on one object work together when they point the same way.",
+          "Equal pushes along one line in opposite directions are balanced.",
+          "When all forces balance, a toy's speed and direction stay the same."
+        ],
+        "s3": [
+          "A full laundry basket takes more effort to get moving than an empty one.",
+          "The clothes add mass, which is how much matter the basket holds.",
+          "The same overall push changes the full basket's speed more slowly.",
+          "Pulling back on a rolling basket can slow it down."
+        ],
+        "s4": [
+          "Put a soft sponge on a flat table.",
+          "Press down gently with your palm and look at the sponge from the side.",
+          "The table pushes up and keeps the sponge from moving down.",
+          "Even without going anywhere, the sponge can get flatter."
+        ],
+        "s5": [
+          "Not every force needs two things to touch.",
+          "Gravity is the pull that draws a falling ball toward Earth.",
+          "The pull acts before the ball touches the ground.",
+          "As it falls, the ball usually speeds up."
+        ]
+      },
+      "words": {
+        "force": "A push or a pull",
+        "balanced": "Canceling overall, so speed and direction do not change",
+        "mass": "How much matter something contains",
+        "gravity": "The pull between things that have mass"
+      },
+      "quiz": [
+        {"q":"What can a sideways push do to a rolling toy?", "choices":["Change where it is headed", "Only speed it up straight ahead", "Only slow it down straight ahead"], "answer":0, "why":"A sideways push changes motion in the direction of the push."},
+        {"q":"Two hands push equally along one line from opposite ends of a resting toy. What happens?", "choices":["It rolls toward the first hand", "It stays still", "It rolls toward the second hand"], "answer":1, "why":"The pushes balance along that line, so they do not start the toy moving."},
+        {"q":"Why does a full basket speed up less than an empty basket with the same overall push?", "choices":["Its weight points backward", "Its clothes cancel the push", "It has more mass"], "answer":2, "why":"A larger mass needs more overall force to get the same change in speed."},
+        {"q":"What does pressing a sponge against a table show?", "choices":["A push works only if something moves away", "A push can change shape without moving something across a surface", "A push from underneath makes the sponge thicker"], "answer":1, "why":"Your hand and the table squeeze the sponge from opposite sides."}
+      ],
+      "howWeKnow": [
+        "The textbook shows how pushes from two different directions combine to move a skater.",
+        "Comparing pushes on different masses shows why the same overall push does not always work equally."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"OpenStax University Physics: Forces", "url":"https://openstax.org/books/university-physics-volume-1/pages/5-1-forces"},
+        {"title":"OpenStax University Physics: Newton's Second Law", "url":"https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A force is a push or a pull that can change motion or shape.",
+          "A vector describes something with both a size and a direction.",
+          "A force is a vector because a push to the left differs from an equally strong push to the right.",
+          "A newton is the standard unit for measuring force.",
+          "A force diagram uses arrows to represent pushes and pulls on the chosen object."
+        ],
+        "s2": [
+          "Net force is the combined effect of all forces acting on one object.",
+          "Along a straight line, forces pointing the same way add together.",
+          "Equal forces pointing in opposite directions give zero net force.",
+          "Velocity describes an object's speed and direction.",
+          "Acceleration measures how quickly velocity changes.",
+          "The acceleration of an object points in the same direction as its net force."
+        ],
+        "s3": [
+          "Suppose two people push a cart with 8 newtons each in the same direction.",
+          "Together they supply 16 newtons of forward force.",
+          "If friction pushes back with 4 newtons, the net force is 12 newtons forward.",
+          "On a cart with a mass of 6 kilograms, that produces an acceleration of 2 meters per second squared.",
+          "Doubling the cart's mass would halve that acceleration if the net force stayed the same."
+        ],
+        "s4": [
+          "Rest a foam sponge on a flat surface and press lightly on its top.",
+          "Deformation is a change in an object's shape or size.",
+          "The downward force from your hand produces visible deformation.",
+          "The table's upward force balances the hand's downward push plus the sponge's weight once the sponge stops changing shape.",
+          "Once the sponge sits still at its new thickness, the forces on it balance even though it is compressed."
+        ],
+        "s5": [
+          "A steady push is easier to describe than the rapidly changing push from a breaking wave.",
+          "When a wave strikes a sea wall, it presses against the wall's surface.",
+          "Sensors at different spots can record how strongly the water presses there.",
+          "Another kind of sensor can measure how much air is mixed into the water there.",
+          "Researchers on the island of Alderney recorded both kinds of measurements at a real breakwater."
+        ]
+      },
+      "words": {
+        "vector": "A quantity described by its size and direction",
+        "newton": "The standard unit of force; one newton accelerates one kilogram by one meter per second squared",
+        "net force": "The single combined effect of all the forces on one object",
+        "acceleration": "How quickly velocity changes",
+        "deformation": "A change in shape or size"
+      },
+      "quiz": [
+        {"q":"A cart feels 9 newtons east and 4 newtons west. What should its acceleration do?", "choices":["Point west, because the forces oppose each other", "Be zero, because both forces act at once", "Point east, because 5 newtons remain eastward"], "answer":2, "why":"The opposing force subtracts from the stronger one, leaving an eastward net force."},
+        {"q":"The same net force acts on two carts, but one has twice the mass. What happens?", "choices":["The heavier cart accelerates half as much", "The heavier cart accelerates twice as much", "Both carts accelerate equally"], "answer":0, "why":"For a fixed net force, acceleration is inversely related to mass."},
+        {"q":"A puck is moving straight ahead when a brief sideways force acts. Which prediction is best?", "choices":["Its direction stays fixed because the sideways force adds no forward push", "Its direction changes because the force adds sideways motion", "It reverses because the sideways force cancels its forward motion"], "answer":1, "why":"The sideways acceleration changes the direction of its velocity."},
+        {"q":"A compressed sponge stays still between a hand and a table. What does that show?", "choices":["Only the hand exerts a force on the sponge", "The table's force must be stronger because the sponge is thinner", "Balanced forces can hold the sponge in a changed shape"], "answer":2, "why":"Zero net force describes the sponge's motion, not whether it is deformed."},
+        {"q":"Why measure bubbles and water pressure at the same spots on a wave barrier?", "choices":["To replace pressure readings with bubble counts", "To compare local changes in air content with local changes in pressure", "To prove that all waves contain the same amount of air"], "answer":1, "why":"Paired measurements help test whether changes in air content go along with changes in impact pressure."}
+      ],
+      "howWeKnow": [
+        "OpenStax relates measured acceleration to independent measurements of force and mass.",
+        "The Alderney field study paired pressure and air content measurements at the breakwater to examine real wave impacts."
+      ],
+      "openQuestion": "How much can measurements of trapped air improve predictions of the strongest forces from breaking waves at full-sized sea walls?",
+      "sources": [
+        {"title":"OpenStax University Physics: Forces", "url":"https://openstax.org/books/university-physics-volume-1/pages/5-1-forces"},
+        {"title":"OpenStax University Physics: Newton's Second Law", "url":"https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law"},
+        {"title":"Measurement and Analysis of Wave Loading on a Full Scale Coastal Structure", "url":"https://doi.org/10.24382/3954"}
+      ]
+    }
+  },
+  "friction": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Slide a toy block across a table and let go.",
+          "Even after your hand stops pushing, the table still acts on the block.",
+          "Friction is a force that works against slipping where things touch.",
+          "The block slows because friction pushes against its slide."
+        ],
+        "s2": [
+          "Friction can act before anything slips.",
+          "A small sideways push may not move a block at all.",
+          "That is because friction pushes back just enough to balance your push.",
+          "Push hard enough and the block starts to slide.",
+          "It often takes less effort to keep it sliding than to start it."
+        ],
+        "s3": [
+          "When you step forward, your shoe presses down and back on the ground.",
+          "Friction gives your shoe grip, a hold that keeps it from sliding.",
+          "The ground pushes your shoe forward instead of letting it slip backward.",
+          "On ice, there may not be enough grip for a strong step."
+        ],
+        "s4": [
+          "Place a toy block on a board covered with a sheet of paper.",
+          "Slowly lift one end of the board just until the block slips.",
+          "Repeat with a piece of cloth instead of paper.",
+          "A steeper slope before slipping means the block had a better hold on that covering.",
+          "Keep each covering flat, using the same block for both tests.",
+          "Keep the low end on the floor so the block cannot fall far."
+        ],
+        "s5": [
+          "Rub your palms together gently and feel what changes.",
+          "Your muscles supply energy, which lets things move or change.",
+          "Friction transfers some of that energy into warmth in your skin.",
+          "You can feel the result even when you cannot see the rubbing surfaces change."
+        ]
+      },
+      "words": {
+        "friction": "A force that opposes slipping between touching surfaces",
+        "grip": "A hold that prevents slipping",
+        "energy": "What allows movement or other changes to happen"
+      },
+      "quiz": [
+        {"q":"What slows a block after you stop pushing it across a table?", "choices":["The block uses up a forward force stored by your hand", "Friction from the table pushes against its slide", "Friction pushes forward but weakens as the block moves"], "answer":1, "why":"Sliding friction acts opposite the block's movement along the table."},
+        {"q":"Why can a gently pushed block stay still?", "choices":["Friction balances the push", "No forces act on a block while it stays still", "A push does not count before motion starts"], "answer":0, "why":"Friction can oppose the tendency to slip even before the block moves."},
+        {"q":"On the same board, a block slips sooner on paper than cloth. What does that suggest?", "choices":["Cloth must create more friction at every sliding speed", "Paper has less friction with every kind of block", "It grips the cloth better before sliding"], "answer":2, "why":"The board had to tilt farther to overcome the grip between the block and the cloth."},
+        {"q":"Why might your palms feel warmer after rubbing them?", "choices":["Some of the effort of rubbing warms your skin", "Friction creates energy without using your body's energy", "Sliding keeps energy only in the motion of your hands"], "answer":0, "why":"Working against friction transfers some of your energy into warmth."}
+      ],
+      "howWeKnow": [
+        "A textbook coin test uses a tilting book to show when a surface loses its grip.",
+        "Comparing the start of sliding with steady sliding helps separate two effects of friction."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"OpenStax University Physics: Friction", "url":"https://openstax.org/books/university-physics-volume-1/pages/6-2-friction"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Friction works against slipping or the tendency to slip along a contact.",
+          "Even a surface that looks polished has tiny features where it touches another surface.",
+          "Only some of those features actually meet when two hard surfaces touch.",
+          "At those spots, materials can stick slightly or catch on one another.",
+          "The resistance at those contacts contributes to the friction we measure."
+        ],
+        "s2": [
+          "Static friction acts along a contact and can keep touching surfaces from starting to slip.",
+          "On a level table, it can match a gentle sideways push on a stationary crate.",
+          "Increasing the push eventually exceeds what static friction can supply.",
+          "Kinetic friction is the force that opposes the motion of surfaces already sliding past one another.",
+          "For many dry surface pairs, the force needed to start sliding exceeds what is needed to keep sliding steadily."
+        ],
+        "s3": [
+          "The normal force is the support push perpendicular to the surfaces where they touch.",
+          "Pressing two dry surfaces together harder usually increases the friction force during sliding.",
+          "A coefficient is a number that relates the size of one quantity to another.",
+          "The coefficient of kinetic friction is the ratio of sliding friction to normal force in this simple model.",
+          "With a coefficient of 0.30 and a normal force of 100 newtons, the estimated sliding friction is 30 newtons.",
+          "The coefficient has no units because both forces use the same unit."
+        ],
+        "s4": [
+          "Tilt a board slowly with a small block resting on it, keeping the lower end on the floor.",
+          "Watch for the angle at which the block first starts sliding.",
+          "A greater starting angle indicates a larger maximum static friction relative to the support force.",
+          "Repeat with the same face of the block several times.",
+          "A range of starting angles tells you how repeatable the measurement is.",
+          "The angle where sliding begins does not tell you directly how strong friction is after the block starts moving."
+        ],
+        "s5": [
+          "A fault is a break in rock where the two sides can move past each other.",
+          "Friction can keep parts of a fault stuck while forces build up.",
+          "Different parts of a natural fault may grip differently.",
+          "A 2025 modeling study tested how uneven friction and uneven loading changed patterns of slip along a fault.",
+          "The study found more varied slip patterns when it combined several kinds of unevenness in the model."
+        ]
+      },
+      "words": {
+        "static friction": "Friction that resists the start of sliding",
+        "kinetic friction": "Friction between surfaces sliding past each other",
+        "normal force": "The push at a contact that points at a right angle to the surface",
+        "coefficient": "A number used to relate two measured quantities",
+        "fault": "A break in rock along which the sides can move"
+      },
+      "quiz": [
+        {"q":"A horizontal push on a resting box doubles, but the box does not move. What happens to static friction?", "choices":["It stays at its maximum the whole time", "It decreases because the box is at rest", "It doubles to match the push"], "answer":2, "why":"Before the limit is reached, static friction adjusts to balance the sideways push."},
+        {"q":"What changes if you press harder on a block while dragging it across the same dry surface?", "choices":["The surface usually exerts more sliding friction", "The sliding friction stays fixed because the materials are unchanged", "The surface usually exerts less sliding friction"], "answer":0, "why":"The harder press increases the normal force, which tends to increase sliding friction."},
+        {"q":"A block starts sliding at different angles in repeated trials. What is the strongest conclusion?", "choices":["The heaviest trial is the one with the greatest angle", "The measurement has some spread, so one exact angle is not enough", "The starting angle measures only the force after sliding begins"], "answer":1, "why":"The spread matters when comparing results, even when the same block and board are used."},
+        {"q":"Two blocks have equal normal forces and different sliding friction coefficients. Which is harder to drag steadily?", "choices":["The block with the smaller coefficient", "Neither, because their normal forces match", "The block with the larger coefficient"], "answer":2, "why":"At the same normal force, the higher coefficient gives a larger opposing force."},
+        {"q":"Which observation would best test a model that links differences in fault grip to differences in slip?", "choices":["The total length of a fault without any details of its motion", "Records of where parts with different estimated grip start or stop sliding", "The average slip distance without knowing where it occurred"], "answer":1, "why":"Location-specific evidence can be compared with the model's predicted patterns."}
+      ],
+      "howWeKnow": [
+        "The OpenStax tilt test separates the angle that starts a slide from a lower angle that sustains steady sliding.",
+        "A 2025 study changed friction and loading across a simulated fault to compare patterns of fast and slow slip."
+      ],
+      "openQuestion": "Which differences in grip along a real fault are most useful for predicting where a slip will start and stop?",
+      "sources": [
+        {"title":"OpenStax University Physics: Friction", "url":"https://openstax.org/books/university-physics-volume-1/pages/6-2-friction"},
+        {"title":"Effects of Stress and Friction Heterogeneity on Spatiotemporal Complexity of Seismic and Aseismic Slip on Strike-Slip Faults (abstract via Crossref)", "url":"https://api.crossref.org/works/10.1029/2025JB031270"}
+      ]
+    }
+  },
+  "magnets": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A fridge magnet can attract a steel door, which means it pulls toward the door.",
+          "The magnet can still pull when a thin piece of paper is between them.",
+          "The paper does not need to stick to the magnet on its own.",
+          "The magnet presses the paper against the door, which helps hold it up."
+        ],
+        "s2": [
+          "The north and south ends of a bar magnet are its poles.",
+          "A north pole and a south pole pull toward each other.",
+          "Two north poles repel, which means they push apart.",
+          "Two south poles also push apart.",
+          "Turning one magnet around changes which poles face each other."
+        ],
+        "s3": [
+          "A field is an influence that reaches through the space around a magnet.",
+          "Earth has a magnetic field of its own.",
+          "A compass holds a tiny magnet that turns freely.",
+          "Away from other magnets, the needle usually points roughly north and south."
+        ],
+        "s4": [
+          "With an adult, use one large fridge magnet to compare a steel lid and kitchen foil.",
+          "Bring it to the same distance from each item.",
+          "Many steel lids will stick, while aluminum foil will not.",
+          "Try a wooden spoon as another comparison.",
+          "The results show why being made of metal is not enough to make something stick."
+        ],
+        "s5": [
+          "A piece of iron can be pulled even if it was not already a magnet.",
+          "A nearby magnet can make the iron behave like a magnet itself.",
+          "In some kinds of iron, much of this effect fades when the nearby magnet goes away.",
+          "Materials that keep the effect can make magnets that work on their own."
+        ]
+      },
+      "words": {
+        "attract": "Pull toward one another",
+        "poles": "The north and south ends of a bar magnet",
+        "repel": "Push away from one another",
+        "field": "An influence that acts through space without contact"
+      },
+      "quiz": [
+        {"q":"What happens when the north poles of two magnets face each other?", "choices":["They pull together", "They push apart", "They make no push or pull"], "answer":1, "why":"Like poles repel."},
+        {"q":"How can a magnet hold paper to a steel door?", "choices":["The paper carries the pull only while touching both surfaces", "The paper itself pulls strongly on the steel door", "The magnet pulls on the steel through the paper"], "answer":2, "why":"The magnetic pull can act across the paper, so the magnet squeezes the paper against the door."},
+        {"q":"Which object would best show that a metal does not always stick to a magnet?", "choices":["A piece of aluminum foil", "A steel lid that sticks", "A spoon made of wood"], "answer":0, "why":"Aluminum is a metal, but foil does not stick to an ordinary fridge magnet."},
+        {"q":"Away from nearby magnets or steel objects, why does a compass needle keep pointing roughly north when you turn its case?", "choices":["The needle stays fixed to the case as you turn it", "Its tiny magnet turns in Earth's field", "The needle always follows the direction your hand turns"], "answer":1, "why":"The needle can turn independently of the case and line up with the local magnetic field."}
+      ],
+      "howWeKnow": [
+        "Compass needles show a magnetic effect by turning without touching the thing that makes them turn.",
+        "Tests on iron show that it can become magnetic when placed in an outside magnetic field."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"OpenStax University Physics: Magnetism and Its Historical Discoveries", "url":"https://openstax.org/books/university-physics-volume-2/pages/11-1-magnetism-and-its-historical-discoveries"},
+        {"title":"OpenStax University Physics: Magnetism in Matter", "url":"https://openstax.org/books/university-physics-volume-2/pages/12-7-magnetism-in-matter"},
+        {"title":"Wikipedia: Stainless steel - Magnetism", "url":"https://en.wikipedia.org/wiki/Stainless_steel"},
+        {"title":"Wikipedia: Aluminium", "url":"https://en.wikipedia.org/wiki/Aluminium"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A magnetic field describes the direction and strength of a magnetic influence at each location.",
+          "A small compass needle turns to line up with the part of the local field that lies in its plane.",
+          "A pole is one of the regions we call north and south, usually at opposite ends of a magnet.",
+          "Alongside a bar magnet, compasses can trace a field directed from the north pole toward the south pole.",
+          "Two magnets can attract or repel depending on which poles face."
+        ],
+        "s2": [
+          "A magnetic domain is a tiny region where the magnetic effects of many atoms point the same way.",
+          "Different domains in an iron object can point in different directions and mostly cancel one another.",
+          "An outside field can favor domains pointing along it.",
+          "Those domains can grow at the expense of domains pointing other ways.",
+          "In a permanent magnet, enough alignment remains to make a field after the outside field is removed."
+        ],
+        "s3": [
+          "A fridge magnet sticks well to some steel doors because it can magnetize the steel nearby.",
+          "Some stainless steels do not respond strongly enough for a fridge magnet to stick.",
+          "Aluminum foil does not stick to a fridge magnet either.",
+          "These comparisons tell us that the arrangement and kinds of atoms matter more than whether something is called metal.",
+          "Even an object that does not noticeably stick can have a weak magnetic response."
+        ],
+        "s4": [
+          "Set a compass on a wooden table and note where the needle points.",
+          "With an adult, place a large magnet nearby without touching the compass.",
+          "The compass now responds to the combined effects of Earth and the nearby magnet.",
+          "Move the magnet farther away along the same line and compare the needle's direction.",
+          "The needle should approach its original direction as Earth's field becomes more important than the magnet's field."
+        ],
+        "s5": [
+          "An electric current is a flow of electric charge.",
+          "In 1820, Hans Christian Oersted reported that a current in a wire could turn a nearby compass needle.",
+          "The needle's turn was evidence that the current created a magnetic field.",
+          "In an electric motor, a field produced by current can help turn the moving part.",
+          "Some motors also use permanent magnets that need to remain strongly magnetic as the motor warms up.",
+          "Rare-earth elements are a group of metals used in many powerful permanent magnets.",
+          "Researchers seek alternatives that balance magnetic strength, heat tolerance, and material cost."
+        ]
+      },
+      "words": {
+        "magnetic field": "A map of the direction and strength of a magnetic influence in space",
+        "pole": "One of two regions of a magnet called north and south",
+        "magnetic domain": "A small patch of material with atomic magnetic effects lined up",
+        "permanent magnet": "A magnet that keeps making its own field after the field used to magnetize it is removed",
+        "electric current": "A flow of electric charge"
+      },
+      "quiz": [
+        {"q":"Why might an iron sample with many magnetic domains have little magnetic pull at first?", "choices":["Different domains can point in directions that mostly cancel", "The domains all point the same way but are too small to matter", "Iron domains work only while touching another magnet"], "answer":0, "why":"The effects of domains pointing in different directions can add up to almost nothing overall."},
+        {"q":"An iron part keeps attracting things after an outside magnet is removed. What most likely changed?", "choices":["All its domains returned to their original opposing directions", "More domains stayed aligned instead of returning to their old arrangement", "The outside magnet's field stayed unchanged after it moved away"], "answer":1, "why":"A lasting imbalance in domain directions can create a permanent field."},
+        {"q":"What would best show that moving charge in a wire, rather than the wire alone, turns a compass needle?", "choices":["Moving the wire to a different room while carrying the compass", "Comparing two different wires without supplying current", "Turning the current on and off without moving the wire or compass"], "answer":2, "why":"Keeping the positions fixed isolates the effect of the current."},
+        {"q":"What should a compass do as a magnet that deflects its needle is moved farther away?", "choices":["Turn back toward its reading without the magnet", "Turn farther away from its reading without the magnet", "Hold the same angle as long as there is any magnetic field from the magnet"], "answer":0, "why":"The magnet's influence usually gets weaker with distance, leaving Earth's field more important."},
+        {"q":"Two proposed motor magnets start equally strong. Which observation better supports using one in a hot motor?", "choices":["It attracts the same steel lid at room temperature", "It retains more magnetism after being tested at working temperature", "It turns the same compass needle equally far before heating"], "answer":1, "why":"Maintaining magnetism at operating temperature matters when the motor warms up."}
+      ],
+      "howWeKnow": [
+        "Oersted observed a compass needle turn near a current, linking magnetism to moving electric charge.",
+        "Measurements of iron in a changing field show that some magnetism can remain after the outside field is removed."
+      ],
+      "openQuestion": "Which rare-earth-free magnet designs could best combine compact size, heat tolerance, and magnetic strength in future electric motors?",
+      "sources": [
+        {"title":"OpenStax University Physics: Magnetism and Its Historical Discoveries", "url":"https://openstax.org/books/university-physics-volume-2/pages/11-1-magnetism-and-its-historical-discoveries"},
+        {"title":"OpenStax University Physics: Magnetism in Matter", "url":"https://openstax.org/books/university-physics-volume-2/pages/12-7-magnetism-in-matter"},
+        {"title":"OpenStax College Physics: Ferromagnets and Electromagnets", "url":"https://openstax.org/books/college-physics/pages/22-2-ferromagnets-and-electromagnets"},
+        {"title":"Wikipedia: Stainless steel - Magnetism", "url":"https://en.wikipedia.org/wiki/Stainless_steel"},
+        {"title":"Wikipedia: Aluminium", "url":"https://en.wikipedia.org/wiki/Aluminium"},
+        {"title":"The Future of Permanent-Magnet-Based Electric Motors: How Will Rare Earths Affect Electrification?", "url":"https://www.mdpi.com/1996-1944/17/4/848"}
+      ]
+    }
+  },
+  "inertia": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Set a soft toy on a low cart and roll it slowly.",
+          "When the cart stops, the toy may keep moving forward.",
+          "Inertia is the tendency to keep moving the same way or to stay still.",
+          "A push or pull is needed to slow the toy or turn it aside."
+        ],
+        "s2": [
+          "A resting toy will stay still if the forces on it balance.",
+          "A moving toy keeps the same speed and direction if all its forces balance.",
+          "A rolling cart usually slows down because its forces do not balance.",
+          "Friction is a force at touching surfaces that acts against slipping.",
+          "Friction in the wheels and air pushing back can both slow the cart."
+        ],
+        "s3": [
+          "When a bus starts moving, your feet move with the floor.",
+          "The rest of your body tends to stay where it was.",
+          "That can make you feel as though you lean backward.",
+          "When a car slows, a seat belt helps slow your body too."
+        ],
+        "s4": [
+          "Set the same toy loosely on the cart again.",
+          "Cover the cart's top with cloth before a second slow roll.",
+          "Compare how far the toy slides when you stop the cart each time.",
+          "If the cloth grips better, it can slow the toy sooner.",
+          "The toy's inertia has not changed just because the surface has changed."
+        ],
+        "s5": [
+          "Mass tells how much matter an object contains.",
+          "A cart with a book aboard has more mass than the empty cart.",
+          "Compare both carts with the same overall push.",
+          "The cart with the book gains speed more slowly because it has more inertia."
+        ]
+      },
+      "words": {
+        "inertia": "The tendency to keep the same speed and direction or to stay at rest",
+        "friction": "A force that resists slipping between touching surfaces",
+        "mass": "How much matter an object contains"
+      },
+      "quiz": [
+        {"q":"Why can a toy keep going when the cart beneath it stops?", "choices":["The stop pulls it forward", "The toy tends to keep its motion", "Inertia gives it a new forward push"], "answer":1, "why":"The toy was already moving. It keeps moving until forces slow it down."},
+        {"q":"A cart rolls farther on a smooth floor than on carpet. What is the better explanation?", "choices":["The smooth floor changes the cart's mass", "The carpet gives the cart more inertia", "The carpet puts up more resistance to rolling"], "answer":2, "why":"The same cart has the same inertia, but the surfaces affect how quickly it slows."},
+        {"q":"The same overall push acts on a full cart and an empty cart. Which gains speed faster?", "choices":["The empty cart", "The full cart", "Both carts gain speed equally"], "answer":0, "why":"The empty cart has less mass, so its motion changes more easily."},
+        {"q":"How does a seat belt help when a car slows suddenly?", "choices":["It removes your body's inertia", "It pulls back on you so your body slows with the car", "It makes you keep the car's earlier speed"], "answer":1, "why":"Your body tends to keep moving forward until the belt or another force slows it."}
+      ],
+      "howWeKnow": [
+        "Comparing motion on rough and smooth surfaces helps show what slows moving objects.",
+        "Measurements of different masses show that the same overall push can produce different changes in speed."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"OpenStax University Physics: Newton's First Law", "url":"https://openstax.org/books/university-physics-volume-1/pages/5-2-newtons-first-law"},
+        {"title":"OpenStax University Physics: Newton's Second Law", "url":"https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Inertia is an object's resistance to changes in speed or direction.",
+          "Imagine watching a toy rider from the floor as a cart rolls by.",
+          "When a bumper stops the cart, it does not act directly on the rider.",
+          "If little slows the rider during the stop, it moves past the front of the cart.",
+          "Compared with the floor, the rider is continuing forward rather than suddenly gaining speed."
+        ],
+        "s2": [
+          "Velocity describes how fast an object moves and which way it is going.",
+          "Net force is the result of combining all the pushes and pulls on the object.",
+          "A frame is the viewpoint from which you measure motion.",
+          "Newton's first law uses a frame that does not accelerate or rotate.",
+          "In such a frame, an object's velocity stays the same when its net force is zero.",
+          "A cart rounding a corner at constant speed still changes velocity because it changes direction.",
+          "That change is evidence that some net force acted on the cart."
+        ],
+        "s3": [
+          "Inertial mass measures how much an object resists a change in velocity when a net force acts.",
+          "A greater inertial mass means a smaller change in velocity for the same net force and time.",
+          "Imagine applying a steady net force of 2 newtons to a cart for one second.",
+          "A 1 kilogram cart would gain 2 meters per second of speed if the push points along its motion.",
+          "Under the same conditions, a 2 kilogram cart would gain only 1 meter per second."
+        ],
+        "s4": [
+          "Try a low cart, a soft toy, and a folded towel as a gentle stop.",
+          "Keep the cart's starting speed similar for each run.",
+          "On the second run, lay a piece of nonslip cloth between the toy and the cart.",
+          "If the cloth increases friction enough, the rider should move less relative to the cart during the stop.",
+          "A side view can help you tell when the cart stops and when the rider stops."
+        ],
+        "s5": [
+          "Gravitational mass measures how strongly gravity pulls on an object in a given place.",
+          "If both masses grow in proportion, a heavier object's stronger gravitational pull exactly offsets its greater resistance to acceleration.",
+          "That predicts the same free fall for different objects when air resistance is absent.",
+          "In 2017, researchers compared the falls of rubidium atoms prepared in different energy states.",
+          "The researchers included atoms prepared in a combined quantum state that shares features of both energy states.",
+          "For the two separate energy states, the comparison reached a relative uncertainty of a few parts per billion."
+        ]
+      },
+      "words": {
+        "inertia": "The tendency to keep the same velocity, including staying still",
+        "velocity": "Speed in a specified direction",
+        "net force": "The combined effect of all forces on one object",
+        "frame": "The viewpoint or reference system used to measure motion",
+        "inertial mass": "A measure of how strongly an object resists changes in velocity for a given force",
+        "gravitational mass": "A measure of how strongly an object responds to gravity"
+      },
+      "quiz": [
+        {"q":"A cart circles at steady speed. Why is this not an example of zero net force?", "choices":["A forward force must keep its speed from falling", "A sideways force is needed to keep changing its direction", "Inertia supplies a forward push the entire time"], "answer":1, "why":"Velocity includes direction, so a turn requires a net force even when speed stays constant."},
+        {"q":"A cart with twice the mass must gain the same speed in the same time. What should change?", "choices":["The net force should double", "The net force should halve", "The net force should stay the same"], "answer":0, "why":"Twice the inertial mass requires twice the net force to produce the same acceleration."},
+        {"q":"A rider slides less after you add grippy cloth. What best explains the difference?", "choices":["Its mass decreased when you added cloth", "The cloth removed the need for a force to slow it", "Friction transmitted more of the cart's slowdown to the rider"], "answer":2, "why":"Higher friction can exert more backward force on the rider without changing its inertia."},
+        {"q":"How could you tell whether a rider sped up when its cart stopped?", "choices":["Track the rider's position over time against marks fixed to the floor", "Measure only how far the rider moves past the cart's front", "Compare the rider's weight before and after the stop"], "answer":0, "why":"Measurements against the floor separate changes in the rider's speed from changes in the cart's speed."},
+        {"q":"Which observation would challenge the prediction that inertial and gravitational mass are proportional?", "choices":["Two objects experience different pulls but fall together in a vacuum", "Two objects released together in a vacuum repeatedly gain speed at different rates", "A broad paper sheet falls slower than a paper ball in air"], "answer":1, "why":"With air effects removed and the objects in the same gravitational field, different fall rates would contradict the prediction."}
+      ],
+      "howWeKnow": [
+        "Motion experiments distinguish changes caused by outside forces from the motion that continues when forces balance.",
+        "The rubidium study compared downward acceleration for atoms prepared in separate energy states and a combined quantum state."
+      ],
+      "openQuestion": "Will future experiments with colder atoms or more precise measurements detect any difference in free fall between different quantum states?",
+      "sources": [
+        {"title":"OpenStax University Physics: Newton's First Law", "url":"https://openstax.org/books/university-physics-volume-1/pages/5-2-newtons-first-law"},
+        {"title":"OpenStax University Physics: Newton's Second Law", "url":"https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law"},
+        {"title":"Quantum test of the equivalence principle for atoms in coherent superposition of internal energy states (abstract via Crossref)", "url":"https://api.crossref.org/works/10.1038/ncomms15529"},
+        {"title":"Current Status and Prospects on High-Precision Quantum Tests of the Weak Equivalence Principle with Cold Atom Interferometry (abstract via Crossref)", "url":"https://api.crossref.org/works/10.3390/sym15091769"}
+      ]
+    }
+  },
+  "floating-and-sinking": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Set an empty plastic cup upright on water deep enough for it to float.",
+          "Buoyancy is an upward push from water on the cup.",
+          "Weight is the downward pull of gravity on the cup.",
+          "The cup floats steadily when the water's upward support balances its weight."
+        ],
+        "s2": [
+          "To displace water means to move it out of the space something takes up.",
+          "If the cup sits deeper, more of it displaces water.",
+          "That gives the cup a stronger upward push.",
+          "An object sinks if the water cannot push up enough to balance its weight."
+        ],
+        "s3": [
+          "A solid lump of steel usually sinks.",
+          "A ship made of steel can float because it has a wide, hollow shape.",
+          "Its outside shape moves a lot of water aside while keeping much of its inside dry.",
+          "That lets even a heavy ship get enough upward push to float."
+        ],
+        "s4": [
+          "With an adult, float a foil boat in a shallow bowl.",
+          "Place one small washer at a time near the middle.",
+          "Watch the waterline, where the water meets the boat.",
+          "The heavier boat sits deeper and pushes more water out of its way.",
+          "The boat may sink if water spills over its sides and fills it."
+        ],
+        "s5": [
+          "A small piece of flat foil can sometimes rest on water without sinking.",
+          "Water holds together at its surface and can help support light foil.",
+          "This extra help acts where water touches the edges.",
+          "If the foil gets fully covered, the water's surface no longer holds it up."
+        ]
+      },
+      "words": {
+        "buoyancy": "The upward push from water or another fluid",
+        "weight": "The force of gravity pulling on an object",
+        "displace": "Move water or another fluid aside by taking up its space",
+        "waterline": "The line where the water surface meets a floating object"
+      },
+      "quiz": [
+        {"q":"What keeps an empty cup floating in one spot vertically?", "choices":["The water pushes up as much as gravity pulls down", "The water pushes up harder than gravity pulls down", "Gravity pulls down harder than water pushes up"], "answer":0, "why":"The upward support and downward weight balance when the cup floats steadily."},
+        {"q":"After you add a washer, a foil boat floats steadily without flooding. What should you notice?", "choices":["The boat rises out of the water", "The boat sits deeper in the water", "The boat keeps the same depth because its shape is unchanged"], "answer":1, "why":"The loaded boat sits deeper as it gains the extra upward support it needs."},
+        {"q":"Why can a steel ship float while a solid piece of steel sinks?", "choices":["Spreading the steel out reduces its total mass", "Water gives extra support to steel just because it is metal", "Its shape can move enough water aside before the ship fills"], "answer":2, "why":"A wide, hollow shape can displace enough water to support the ship."},
+        {"q":"A flat piece of foil stays on top until its edge slips underwater. What may have helped hold it up?", "choices":["A decrease in its weight while its top stayed dry", "Water holding together along the edge of the foil", "Support that water gives only to flat objects, never hollow ones"], "answer":1, "why":"The surface can provide extra support while the foil's edges meet it."}
+      ],
+      "howWeKnow": [
+        "A clay boat and a clay lump can behave differently even when they weigh the same.",
+        "A paper clip resting on water shows how the surface can support a small metal object."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"OpenStax University Physics: Archimedes' Principle and Buoyancy", "url":"https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy"},
+        {"title":"USGS Water Science School: Surface Tension and Water", "url":"https://www.usgs.gov/water-science-school/science/surface-tension-and-water"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Pressure tells how much force presses on each unit of area.",
+          "In still water, pressure increases with depth.",
+          "The lower face of a submerged box feels higher water pressure than the top face does.",
+          "That difference gives the box a net upward force.",
+          "This upward force from a fluid is called buoyancy."
+        ],
+        "s2": [
+          "A submerged object displaces water by taking up space that water would otherwise occupy.",
+          "Archimedes' principle says buoyancy equals the weight of the displaced fluid.",
+          "For an ordinary boat, we can ignore support from air and the water's surface.",
+          "If a floating boat displaces 100 grams of water, the boat and its load together have a mass of 100 grams.",
+          "An object can still feel buoyancy even if it sinks.",
+          "Released from rest, it begins sinking if its weight exceeds buoyancy and no other force supports it."
+        ],
+        "s3": [
+          "Density measures mass per unit of volume, or how much matter fits into a given space.",
+          "To find a ship's average density, include the air inside the hull in the overall volume.",
+          "The whole ship can therefore be less dense than water even though its steel is much denser.",
+          "Seawater contains dissolved salts that usually make it denser than fresh water at the same temperature.",
+          "A given ship needs to displace less volume in denser water to support the same weight."
+        ],
+        "s4": [
+          "Make a foil boat with tall sides and set it in a shallow tray of water.",
+          "Add matching washers one at a time and compare how deeply the boat sits.",
+          "Keep the load near the middle so the boat is less likely to tip.",
+          "Surface tension is the tendency of a liquid surface to resist being stretched.",
+          "It can help support a small sheet of foil placed carefully on the water's surface.",
+          "Compare this with an equal piece crumpled tightly and released just below the surface."
+        ],
+        "s5": [
+          "An iceberg can capsize, or turn over in water, without sinking.",
+          "Melting can change the shape of the part that lies underwater.",
+          "A change in shape can shift where the upward push acts.",
+          "If that push and the iceberg's weight no longer line up, they can turn the iceberg.",
+          "A laboratory study let floating pieces of ice melt and recorded sudden rolls between periods of steady floating.",
+          "Predicting those rolls for irregular icebergs in moving seawater is harder than predicting whether ice will float."
+        ]
+      },
+      "words": {
+        "pressure": "Force spread over a surface, measured per unit of area",
+        "buoyancy": "An upward force from a surrounding fluid",
+        "Archimedes' principle": "The rule that buoyancy equals the weight of the fluid moved aside",
+        "density": "The mass in a specified volume",
+        "surface tension": "The tendency of a liquid surface to resist stretching",
+        "capsize": "Turn over while in water"
+      },
+      "quiz": [
+        {"q":"A floating boat moves from fresh water to denser seawater. What should change?", "choices":["It should sit lower to displace more seawater", "It should sit higher because less seawater volume supplies the same buoyancy", "It should sit at the same depth because its weight is unchanged"], "answer":1, "why":"The boat displaces the same weight of water, but denser water needs less volume to supply that weight."},
+        {"q":"A boat floats steadily after a 20 gram load is added. How much more water mass is displaced?", "choices":["20 grams", "Less than 20 grams because part of the boat remains dry", "More than 20 grams because water pressure increases with depth"], "answer":0, "why":"The added buoyancy must equal the added weight, so the extra displaced water has the same mass as the load."},
+        {"q":"A fully submerged metal block starts sinking when released from rest. What explains this?", "choices":["Water pressure only acts downward once it is submerged", "The upward push from water exactly equals the block's weight", "Water pushes up, but gravity pulls down harder"], "answer":2, "why":"Buoyancy still acts; it just does not balance the object's weight."},
+        {"q":"A tiny metal sheet stays up only until water covers its edges. Which explanation best accounts for this?", "choices":["Its metal gains mass when the water touches all sides", "It had help from surface tension before it went underwater", "Covering it removes the upward effect of all water pressure"], "answer":1, "why":"Once fully submerged, the foil no longer has a line of contact with the surface to supply extra support."},
+        {"q":"Why might a melting iceberg turn over even though it stays afloat throughout?", "choices":["Its changing shape can shift where the water pushes up", "Its mass must increase until the upward push vanishes", "Melting makes the water exert equal pressure at all depths"], "answer":0, "why":"Forces that balance vertically can still turn an iceberg if their lines of action no longer line up."}
+      ],
+      "howWeKnow": [
+        "Comparing a clay lump with a clay boat tests how shape changes floating without changing mass.",
+        "Melting ice experiments recorded both changes in shape and sudden rolls, linking the two under controlled conditions."
+      ],
+      "openQuestion": "Can measurements of an iceberg's changing underwater shape predict when it will roll in an ocean with waves and currents?",
+      "sources": [
+        {"title":"OpenStax University Physics: Archimedes' Principle and Buoyancy", "url":"https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy"},
+        {"title":"USGS Water Science School: Surface Tension and Water", "url":"https://www.usgs.gov/water-science-school/science/surface-tension-and-water"},
+        {"title":"Wikipedia: Seawater", "url":"https://en.wikipedia.org/wiki/Seawater"},
+        {"title":"Shape evolution and capsize dynamics of melting ice", "url":"https://doi.org/10.1103/rc7r-h66q"},
+        {"title":"Modelling capsizing icebergs in the open ocean", "url":"https://doi.org/10.1093/gji/ggaa353"}
+      ]
+    }
+  },
+  "stretch-and-spring-back": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Lay a stretchy sock flat and look at its cuff.",
+          "The cuff is the band at the top of the sock.",
+          "Pull the sides apart gently and notice how the opening widens.",
+          "Let go and watch it move back toward its starting shape."
+        ],
+        "s2": [
+          "Elasticity is the ability to go back to a starting shape after bending or stretching.",
+          "While you stretch the cuff, it pulls inward against your hands.",
+          "When you let go, that inward pull brings the sides closer again.",
+          "A sock worn many times may no longer return to exactly the same width."
+        ],
+        "s3": [
+          "A cushion changes shape when you sit on it.",
+          "Squeezing something into a smaller space is called compression.",
+          "The cushion pushes back while your weight compresses it.",
+          "When you stand up, its springy material helps it fill out again."
+        ],
+        "s4": [
+          "Lay a sock beside a ruler and note the width of the cuff.",
+          "Stretch it gently a little wider, then let it rest flat again.",
+          "Compare the new width with the first one.",
+          "Test a second sock to see which comes closer to its starting width."
+        ],
+        "s5": [
+          "A material can spring back after a small change but stay bent after a bigger one.",
+          "A sheet of paper may flatten again after a gentle bend.",
+          "Fold it firmly instead and a crease can remain.",
+          "The force is gone, but the paper has not fully recovered its shape."
+        ]
+      },
+      "words": {
+        "cuff": "The band of cloth around the opening of a sock",
+        "elasticity": "The ability to return to a starting shape after a force is removed",
+        "compression": "A squeeze that makes something shorter or smaller"
+      },
+      "quiz": [
+        {"q":"What makes a gently stretched sock cuff get smaller when you let go?", "choices":["The cuff's own weight pulls the opening closed", "The stretched cuff pulls inward", "The cuff closes only because your fingers push it together"], "answer":1, "why":"The material pulls back toward its starting shape."},
+        {"q":"Which example shows springing back after compression?", "choices":["A folded paper corner keeps its crease", "A stretched cuff stays wider", "A cushion fills out after you stand up"], "answer":2, "why":"Your weight squeezed the cushion, and the cushion expanded again when that force was gone."},
+        {"q":"Which measurement best shows whether a sock cuff came back to its starting size?", "choices":["Its width before stretching and after letting go", "Its width while stretched compared with the length of the sock", "Its width while stretched compared with a different sock's width"], "answer":0, "why":"You need to compare the same cuff before the pull and after it has relaxed."},
+        {"q":"What does a crease left after folding tell you?", "choices":["The paper did not fully recover its shape", "Your hand is still pushing the paper", "The paper can never spring back from any bend"], "answer":0, "why":"Paper can recover from a gentler bend even if a sharp fold leaves a mark."}
+      ],
+      "howWeKnow": [
+        "Lab tests measure how far a material changes shape while a known force acts on it.",
+        "Measuring again after the force is gone shows whether the change lasted."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"OpenStax University Physics: Stress, Strain, and Elastic Modulus", "url":"https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"},
+        {"title":"OpenStax University Physics: Elasticity and Plasticity", "url":"https://openstax.org/books/university-physics-volume-1/pages/12-4-elasticity-and-plasticity"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Elasticity is the ability to recover a starting shape when the force that changed it is removed.",
+          "In a gently pulled piece of rubber, long chains of molecules straighten and line up more than before.",
+          "When you let go, those chains can return toward their more jumbled shapes.",
+          "A knitted sock cuff can also stretch because its loops of yarn change shape.",
+          "In 2018, researchers tracked individual stitches while stretching a knitted fabric."
+        ],
+        "s2": [
+          "A restoring force is a push or pull that acts toward a starting position.",
+          "Within a range of small stretches, doubling a spring's stretch usually doubles its restoring force.",
+          "This relationship is known as Hooke's law.",
+          "The stretches that follow this rule form the spring's linear range.",
+          "The spring constant measures how much extra force is needed for each extra unit of stretch.",
+          "A spring with a constant of 50 newtons per meter pulls back with 1 newton at 2 centimeters of stretch.",
+          "A larger spring constant means the spring stretches less under the same force."
+        ],
+        "s3": [
+          "Stress measures the force applied per unit of area.",
+          "The elastic limit is the greatest stress from which a material still fully recovers.",
+          "Some materials can spring back even after their stretch stops increasing in proportion to force.",
+          "Plastic deformation is a change in shape that remains after the load is removed.",
+          "Loading a material beyond its elastic limit can cause plastic deformation.",
+          "For example, a paper clip can spring back from a small bend yet remain bent after a larger one.",
+          "This difference explains why an object can look flexible and still be left with a permanent bend."
+        ],
+        "s4": [
+          "Trace the relaxed width of a sock cuff on paper.",
+          "Stretch the cuff gently to a second marked width.",
+          "Notice how the pull feels as you go a little farther.",
+          "Release the cuff and compare its width with the first marks.",
+          "Your comparison can test whether the cuff returns to its starting size.",
+          "You would need measured forces at several widths to test whether a cuff follows Hooke's law."
+        ],
+        "s5": [
+          "Fatigue is damage that builds up as a material is loaded again and again.",
+          "Even when most of a rubber part still springs back, a tiny existing crack can get longer.",
+          "A lab study repeatedly pulled rubber samples to track how cracks grew under different loading histories.",
+          "The tested rubber showed different crack growth when the pulls repeated at different rates.",
+          "Real rubber parts can face less regular changes in force than a simple laboratory test applies.",
+          "Knowing how different sequences affect cracks could improve predictions of how long rubber parts last."
+        ]
+      },
+      "words": {
+        "elasticity": "The ability to recover a starting size or shape after a force ends",
+        "restoring force": "A force that acts toward a starting position",
+        "Hooke's law": "The rule that restoring force grows in direct proportion to stretch within a spring's linear range",
+        "spring constant": "The restoring force per unit of stretch in a spring's linear range",
+        "elastic limit": "The stress threshold beyond which a material no longer fully recovers",
+        "plastic deformation": "A lasting change in shape after the force is removed",
+        "fatigue": "Damage that builds up from repeated loading"
+      },
+      "quiz": [
+        {"q":"A spring needs 1 newton to extend 2 centimeters. How much force extends it 4 centimeters within its linear range?", "choices":["Half a newton", "One newton", "Two newtons"], "answer":2, "why":"In the linear range, twice the stretch requires twice the force."},
+        {"q":"Two springs feel the same pull in their linear range, but one stretches less. What does that suggest?", "choices":["The one that stretches less has a larger spring constant", "The one that stretches less has a smaller spring constant", "They must have the same spring constant"], "answer":0, "why":"A larger spring constant means more force per unit of stretch."},
+        {"q":"Doubling a pull does not double a strip's stretch, but the strip still recovers fully. What can you conclude?", "choices":["The strip has passed its elastic limit", "The strip can act elastically without following Hooke's law over that range", "The strip underwent plastic deformation"], "answer":1, "why":"Returning to the starting shape is a separate question from whether stretch is proportional to force."},
+        {"q":"Which test would best check whether a sock cuff follows Hooke's law over a range?", "choices":["Measure only how long the cuff takes to recover", "Measure only its starting width and its width after release", "Measure the force needed at several different stretches"], "answer":2, "why":"You need several matched force and stretch values to see whether one grows in proportion to the other."},
+        {"q":"What would best test whether the order of small and large pulls affects crack growth?", "choices":["Use matching rubber samples and the same counts of each pull, but change the order", "Use different rubbers and change the number of pulls as well", "Make the same pulls in the same order on every sample"], "answer":0, "why":"Keeping the rubber and pull counts the same isolates the effect of changing the order."}
+      ],
+      "howWeKnow": [
+        "Force and shape measurements show where stretch stops increasing in proportion to force and whether the material still recovers.",
+        "Repeated loading tests track crack growth while changing features such as the size or timing of the pull."
+      ],
+      "openQuestion": "How can engineers predict crack growth in rubber parts that face irregular sequences of small and large pulls?",
+      "sources": [
+        {"title":"OpenStax University Physics: Stress, Strain, and Elastic Modulus", "url":"https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"},
+        {"title":"OpenStax University Physics: Elasticity and Plasticity", "url":"https://openstax.org/books/university-physics-volume-1/pages/12-4-elasticity-and-plasticity"},
+        {"title":"Geometry and Elasticity of a Knitted Fabric", "url":"https://doi.org/10.1103/physrevx.8.021075"},
+        {"title":"Effect of mechanical loading history on fatigue crack growth of non-crystallizing rubber (abstract via OpenAlex)", "url":"https://api.openalex.org/works/https://doi.org/10.1016/j.engfracmech.2021.108010"}
+      ]
+    }
+  }
+}

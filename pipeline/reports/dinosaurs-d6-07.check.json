@@ -1,0 +1,89 @@
+{
+  "atlantosaurus": {
+    "checked": true,
+    "fixes": [
+      "Walked on fours -> walked on four legs, using more concrete wording; https://www.nps.gov/dino/learn/nature/dinosaurs-of-dinosaur.htm",
+      "Sauropod glossary omitted diet -> includes plant-eating, checked alongside its long neck and four legs; https://www.nps.gov/dino/learn/nature/dinosaurs-of-dinosaur.htm"
+    ],
+    "unsure": [
+      "Compared the summary, all sections, facts, glossary and all three quiz answers and explanations with the English Wikipedia API extract for Atlantosaurus and the two cited NPS pages. The original hip-area backbone material does not reliably distinguish a separate species. A possible relationship to Apatosaurus remains unresolved; exact diet and complete body shape are unknown. About 150 million years is an approximate Late Jurassic age, not an exact fossil date."
+    ]
+  },
+  "australotitan": {
+    "checked": true,
+    "fixes": [
+      "First skeleton -> a partial skeleton, avoiding an unsupported discovery-order claim and making incompleteness explicit in the opening and nickname quiz; https://en.wikipedia.org/wiki/Australotitan and https://camd.org.au/eromanga-nhm-qm-collaboration-on/",
+      "Another name for the same dinosaur -> scientists are unsure whether separate names are justified, distinguishing a proposed synonym from an established identification; https://discovery.ucl.ac.uk/id/eprint/10188868/",
+      "Fossils include legs -> fossils include leg bones, matching the preserved material rather than implying complete limbs; https://en.wikipedia.org/wiki/Australotitan",
+      "Scans as computer copies of real things -> computer pictures recording an object's shape, matching the 3D digitisation used in these studies; https://camd.org.au/eromanga-nhm-qm-collaboration-on/ and https://discovery.ucl.ac.uk/id/eprint/10188868/"
+    ],
+    "unsure": [
+      "Compared every factual field, glossary meaning and quiz answer with the English Wikipedia API extract, the Queensland Museum account republished by CAMD, the UCL-hosted 2024 study abstract and NPS sauropod information. Cooper's nickname, partial limb and pelvic material, Eromanga locality, large size and scanning are supported. Around 95 million years is approximate. The 2024 authors suggest synonymy with Diamantinasaurus but conservatively leave the specimen less precisely identified. Whole-body proportions and particular food plants remain unknown."
+    ]
+  },
+  "bothriospondylus": {
+    "checked": true,
+    "fixes": [
+      "Four bones from the middle back -> four back bones, avoiding an unsupported precise position within the dorsal series; https://en.wikipedia.org/wiki/Bothriospondylus",
+      "Cannot distinguish it by those pockets -> worn bones lack clear distinguishing features, explaining the broader identification problem rather than implying shared pockets alone invalidate a name; https://en.wikipedia.org/wiki/Bothriospondylus",
+      "Sauropods glossary omitted diet -> includes plant-eating; https://www.nps.gov/dino/learn/nature/dinosaurs-of-dinosaur.htm",
+      "Unread Wiley citation -> removed after its publisher page returned HTTP 403; the factual comparison instead uses the fetched English Wikipedia API text and NPS sauropod page."
+    ],
+    "unsure": [
+      "Compared all sections, summary, facts, glossary and quiz answers and explanations with the English Wikipedia API extract and NPS sauropod page. Wiltshire, Late Jurassic age, four original dorsal vertebrae, lateral excavations and dubious status are supported. The sparse, eroded material does not establish a more precise identity or full body shape; particular food plants are unknown."
+    ]
+  },
+  "bruhathkayosaurus": {
+    "checked": true,
+    "fixes": [
+      "Scientists cannot tell how big it was -> scientists are not sure how big the whole dinosaur was, allowing for published estimates without treating them as reliable measurements; https://en.wikipedia.org/wiki/Bruhathkayosaurus",
+      "Sauropod glossary omitted diet -> includes plant-eating; https://www.nps.gov/dino/learn/nature/dinosaurs-of-dinosaur.htm",
+      "Unread Eurekamag citation -> removed after HTTP 403; fossil loss, photographs and taxonomic uncertainty were checked against the fetched English Wikipedia API text, including its summaries of the 2017, 2022 and 2024 studies."
+    ],
+    "unsure": [
+      "Compared every factual field, glossary meaning and quiz answer with the English Wikipedia API extract and NPS sauropod page. Reports describe hip and limb material from near Kallamedu, Tamil Nadu, about 70 million years ago; the fossils disintegrated and photographs remain. The identity of the supposed giant leg bone and validity of the name remain disputed. Whole-body size cannot be securely established, so no numerical size or record-breaking claim is given."
+    ]
+  },
+  "campylodoniscus": {
+    "checked": true,
+    "fixes": [
+      "Small jaw piece -> upper jaw piece, removing an unnecessary unmeasured size claim and opening with the actual evidence; https://en.wikipedia.org/wiki/Campylodoniscus and https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0151661",
+      "Name means curved tooth -> name points to a little curved tooth, preserving the diminutive added when Campylodon was renamed; https://en.wikipedia.org/wiki/Campylodoniscus",
+      "One jaw piece is not enough -> this jaw lacks clear distinguishing features, avoiding the false general implication that a single bone can never support a dinosaur name; https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0151661",
+      "Sauropod glossary omitted diet -> includes plant-eating; https://www.nps.gov/dino/learn/nature/dinosaurs-of-dinosaur.htm"
+    ],
+    "unsure": [
+      "Compared all factual text, glossary and three quiz answers and explanations with the English Wikipedia API extract, the PLOS paper's maxilla discussion and Figure 31 caption, and NPS sauropod information. The upper jaw fragment, teeth, Patagonian locality and doubtful name are supported. Wikipedia gives about 95 million years, but the PLOS paper states that the jaw's precise stratigraphic position within the Chubut Group is unknown. The broader Late Cretaceous wording is retained; neck length and particular food plants are not established."
+    ]
+  },
+  "chondrosteosaurus": {
+    "checked": true,
+    "fixes": [
+      "Scientists cannot tell whether the bones need their own name -> the bones lack clear distinguishing features, making the reason for the doubtful identification explicit; https://en.wikipedia.org/wiki/Chondrosteosaurus"
+    ],
+    "unsure": [
+      "Compared every section, summary, fact, glossary meaning and quiz answer and explanation with the English Wikipedia API extract and NPS sauropod information. Two neck vertebrae, hollows and internal passages, the air-sac interpretation, Isle of Wight locality and Early Cretaceous age are supported. The material lacks diagnostic traits; its exact identity, complete neck length and particular food plants remain unknown. Air sacs and passages are defined as pouches holding air and small connecting paths, not as evidence of cartilage."
+    ]
+  },
+  "eucamerotus": {
+    "checked": true,
+    "fixes": [
+      "Bumps and hollows -> ridges and hollows in both the section and quiz, matching the diagnostic features discussed by the later team; https://en.wikipedia.org/wiki/Eucamerotus and https://www.researchgate.net/profile/Paul-Upchurch/publication/278025152_Sauropod_dinosaurs/links/557991e808ae7521587172bc/Sauropod-dinosaurs.pdf (2011 chapter text retrieved through web search)",
+      "Hollows are only empty spaces inside something -> spaces or dips inside or on something, covering the external fossae actually used in the comparisons; https://en.wikipedia.org/wiki/Eucamerotus"
+    ],
+    "unsure": [
+      "Compared all factual fields, glossary and three quiz answers and explanations with the English Wikipedia API extract, the retrieved 2011 chapter passage diagnosing Eucamerotus, and NPS sauropod information. The original neural arch in a large stone block, Isle of Wight locality, Early Cretaceous age, ridges and hollows, and river-associated environment are supported. Earlier authors doubted the name, while the 2011 team recognized distinguishing features; the child-facing text preserves that disagreement rather than declaring the name universally invalid. Complete height and particular food plants are unknown."
+    ]
+  },
+  "hypselosaurus": {
+    "checked": true,
+    "fixes": [
+      "Walked on fours -> used four legs, using more concrete wording without changing the cautious sauropod inference; https://www.nps.gov/dino/learn/nature/dinosaurs-of-dinosaur.htm",
+      "Sauropods glossary omitted diet -> includes plant-eating; https://www.nps.gov/dino/learn/nature/dinosaurs-of-dinosaur.htm",
+      "Unread MNHN citation -> removed after HTTP 403; the two eggshell fragments and original limb and tail material were compared with the fetched English Wikipedia API account instead."
+    ],
+    "unsure": [
+      "Compared every factual field, glossary and quiz answer and explanation with the English Wikipedia API extract and NPS sauropod information. The two associated eggshell fragments, pair of tail vertebrae, partial hindlimb, Provence locality and approximate 70-million-year age are supported. Nearby eggshells do not establish which dinosaur laid the eggs. The original bones lack reliable distinguishing features; exact neck length and a secure identity remain unknown."
+    ]
+  }
+}

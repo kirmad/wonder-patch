@@ -1,0 +1,108 @@
+{
+  "digest": "7311526f0158adc7e236656346fdf9161bcac860b0d05d0dcde2c55a6f61e72c",
+  "entries": {
+    "ferganasaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Alifanov and Averianov (2003), original-description abstract independently read through OpenAlex",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1671/0272-4634(2003)023[0358:fvgesn]2.0.co;2"
+        },
+        {
+          "title": "Ferganasaurus (Wikipedia; discovery, naming, and geological setting)",
+          "url": "https://en.wikipedia.org/wiki/Ferganasaurus"
+        }
+      ],
+      "fixes": [
+        "Replaced the Open Paleo citations with the independently read original-description abstract indexed by OpenAlex. It supports the partial skeleton, sixteen recovered tail vertebrae, curved femur, missing manus, and Callovian Balabansai setting.",
+        "Made the absence of measured neck anatomy explicit at both levels; the original abstract lists back, tail, pelvic, and limb material rather than neck bones.",
+        "Removed numerical Callovian boundaries not established by the sources read, retaining the supported stage assignment and distinction between a stage and an individual burial.",
+        "Reworked reasoning-question distractors and explanations while preserving the verified answer keys and varied correct positions."
+      ],
+      "uncertain": [
+        "Wikipedia describes the whole holotype as lost, whereas the original-description abstract specifically identifies the manus as lost and describes other skeletal material. Followed the primary abstract's narrower bone-loss statement, consistent with Level 1.",
+        "The original paper's full text could not be accessed through the publisher, author-posted copy, or institutional repository. Anatomical checks used its independently retrieved indexed abstract, with Wikipedia supplying discovery and naming dates.",
+        "The original analysis did not resolve its closest sauropod relationships. Neck proportions, mouth anatomy, and feeding behavior remain incompletely known; feeding statements are identified as inferences."
+      ],
+      "level1Differences": []
+    },
+    "fushanosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wang and colleagues (2019), A new titanosauriform dinosaur from Late Jurassic of Junggar Basin, Xinjiang",
+          "url": "http://sjdz.jlu.edu.cn/CN/PDF/10.3969/j.issn.1004-5589.2019.03.001"
+        },
+        {
+          "title": "Fushanosaurus (Wikipedia; later classification cautions)",
+          "url": "https://en.wikipedia.org/wiki/Fushanosaurus"
+        }
+      ],
+      "fixes": [
+        "Read the original PDF, including the specimen description, measurement table, and geological discussion. Confirmed the single right femur, approximately 180-centimeter length, approximately 9-centimeter fourth-trochanter height, and Shishugou assignment.",
+        "Replaced the additional tendon-and-muscle explanation with the directly documented position of the fourth trochanter; aligned its glossary definition with that description.",
+        "Tightened the body-proportion prediction question so shortening the modeled neck is compared with otherwise similar proportions, not an unconstrained animal.",
+        "Replaced implausible reasoning distractors concerning fossil age and changing measured bone length; retained the evidence-based correct answers."
+      ],
+      "uncertain": [
+        "The original study proposed Titanosauriformes, but later comparisons summarized by Wikipedia question whether the femur features distinguish that group from other sauropods, including mamenchisaurids.",
+        "The near-30-meter estimate in the naming paper scales from other sauropods. It is not a measured body length and remains dependent on uncertain proportions.",
+        "The fossil's Late Jurassic assignment follows the original authors' interpretation of nearby alternating mudstone and sandstone; it is not a direct numerical date of the femur."
+      ],
+      "level1Differences": []
+    },
+    "galvesaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Perez-Pueyo and colleagues (2019), New contributions to the phylogenetic position of the sauropod Galvesaurus herreroi",
+          "url": "https://bgm.revistas.csic.es/index.php/bgm/article/view/191"
+        },
+        {
+          "title": "Galvesaurus (Wikipedia; discovery and contrasting classification results)",
+          "url": "https://en.wikipedia.org/wiki/Galvesaurus"
+        }
+      ],
+      "fixes": [
+        "Confirmed the 2019 study's right coracoid, partial right pubis, proposed Lusotitan relationship, lower Villar del Arzobispo placement, and late Kimmeridgian-early Tithonian age.",
+        "Reworked reasoning distractors so competing answers address incomplete anatomical evidence, study recency, shared characters, and geography rather than dinosaur-name length.",
+        "Retained cautious classification wording at both levels instead of treating the 2019 brachiosaurid result as settled."
+      ],
+      "uncertain": [
+        "The 2019 abstract places Galvesaurus with Lusotitan within Brachiosauridae, while Wikipedia summarizes a 2024 analysis placing it outside that family. The 2024 publisher page was inaccessible, so the later result was checked through the independently read encyclopedia account rather than full primary text.",
+        "The partial skeleton does not establish mouth shape or preferred feeding height. Diet and feeding reach remain comparative inferences."
+      ],
+      "level1Differences": []
+    },
+    "garrigatitan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Diez Diaz and colleagues (2021), A new titanosaur from the Upper Cretaceous of Velaux-La-Bastide Neuve",
+          "url": "https://orbi.uliege.be/handle/2268/260497"
+        },
+        {
+          "title": "Garrigatitan (Wikipedia; holotype and referred specimens)",
+          "url": "https://en.wikipedia.org/wiki/Garrigatitan"
+        },
+        {
+          "title": "Mocho and colleagues (2024), Qunkasaura study and cautions about Garrigatitan specimen assignments",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11375222/?report=xml"
+        }
+      ],
+      "fixes": [
+        "Confirmed the two late Campanian bonebeds, Atsinganosaurus occurrence, hourglass-shaped humeri, and conditional size estimates against the naming study's institutional abstract.",
+        "Distinguished the immature sacral holotype described in the specimen summary from the sampled limb bones showing skeletal maturity in the naming-study abstract.",
+        "Changed wording about an attached sacrum and humerus to a connected skeleton preserving both bones, avoiding an implication that these nonadjacent bones articulate directly.",
+        "Added the independently read 2024 paper's warning that uncertain referred material complicates relationship analyses, together with its source.",
+        "Improved quiz distractors about mixed bonebeds, growth evidence, and species assignments; retained conditional wording for the largest size estimate."
+      ],
+      "uncertain": [
+        "Loose bones cannot all be securely assigned to Garrigatitan. The 2024 study explicitly recommends testing analyses restricted to more securely identified material.",
+        "The naming-study abstract gives approximately four to six meters for assigned subadult or adult individuals and at least twelve meters only if larger bones belong to Garrigatitan. Neither establishes its maximum adult size.",
+        "Microscopic evidence of growth in sampled limb bones does not establish their species identity or the maturity of a separate sacral specimen."
+      ],
+      "level1Differences": []
+    }
+  }
+}

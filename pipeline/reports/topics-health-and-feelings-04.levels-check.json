@@ -1,0 +1,178 @@
+{
+  "digest": "c59b9b21cd0818f5ce385f2b99e0429c2767e3e7610a0529ce89ca353d4f2598",
+  "entries": {
+    "cleaning-between-teeth": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "American Dental Association: Flossing",
+          "url": "https://www.mouthhealthy.org/all-topics-a-z/flossing"
+        },
+        {
+          "title": "Cochrane Review via Europe PMC: Home Use of Interdental Cleaning Devices",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1002%2F14651858.CD012018.pub2&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Made daily interdental cleaning explicit at Level 2 and connected plaque buildup with gingivitis at Level 3, following ADA guidance.",
+        "Replaced the Cochrane landing-page citation with the review abstract independently read through Europe PMC after the first page could not be displayed correctly.",
+        "Reworked weak quiz distractors into relevant misconceptions; checked all answer positions and explanations against ADA guidance and the review.",
+        "Verified the review's 2019 date, 35 adult trials, possible gingivitis benefit, and absence of trials measuring cavities between teeth."
+      ],
+      "uncertain": [
+        "The review rated evidence low or very low in certainty, with mostly short-term outcomes; it does not establish long-term cavity prevention in children."
+      ],
+      "level1Differences": []
+    },
+    "bathing-and-washing": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "American Academy of Dermatology: How Often Do Children Need to Take a Bath?",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/child-bathing"
+        },
+        {
+          "title": "American Academy of Dermatology: Dermatologists' Top Tips for Relieving Dry Skin",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin"
+        },
+        {
+          "title": "American Academy of Pediatrics: 5 Bathroom Safety Tips for Infants and Young Children",
+          "url": "https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Bathroom-Safety.aspx"
+        },
+        {
+          "title": "Wikipedia: Bathing (MediaWiki Extract)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Bathing%7CNasolacrimal+duct&format=json"
+        }
+      ],
+      "fixes": [
+        "Replaced off-topic quiz distractors with washing, skin-care, supervision, and evidence-measurement misconceptions while preserving the answer keys.",
+        "Verified the age 6-11 bathing guidance, change at puberty, and dry-skin-specific recommendation for warm baths or showers lasting 5-10 minutes.",
+        "Checked the young-child scope of Level 1's continuous adult supervision against AAP guidance; verified bathing customs and religious uses in the Bathing extract."
+      ],
+      "uncertain": [
+        "The sources provide practical guidance, not a comparison establishing one optimal bathing schedule for children with sensitive skin across climates."
+      ],
+      "level1Differences": []
+    },
+    "nose-and-tissue-care": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NHS: Common Cold",
+          "url": "https://www.nhs.uk/conditions/common-cold/"
+        },
+        {
+          "title": "NHS: How to Wash Your Hands",
+          "url": "https://www.nhs.uk/live-well/best-way-to-wash-your-hands/"
+        },
+        {
+          "title": "MedlinePlus: Stuffy or Runny Nose in Children",
+          "url": "https://medlineplus.gov/ency/article/003051.htm"
+        },
+        {
+          "title": "Moorfields Eye Hospital: Epiphora (Watering Eye)",
+          "url": "https://www.moorfields.nhs.uk/eye-conditions/epiphora-watering-eye"
+        }
+      ],
+      "fixes": [
+        "Added a plain-language Level 3 explanation of tear ducts draining into the nose, supporting Level 1's statement that crying can cause a runny nose.",
+        "Verified swollen nasal linings, multiple causes of a runny nose, prompt tissue disposal, and the NHS's approximately 20-second handwashing guidance.",
+        "Replaced weak quiz distractors and clarified that observing prompt tissue disposal measures behavior, not a reduction in infections."
+      ],
+      "uncertain": [
+        "NHS guidance supports tissue disposal and handwashing but does not compare classroom tissue-station layouts; the open question proposes a comparison rather than claiming a proven design."
+      ],
+      "level1Differences": []
+    },
+    "gear-that-helps-protect": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "American Academy of Pediatrics: Bike Helmets for Kids",
+          "url": "https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Bicycle-Helmets-What-Every-Parent-Should-Know.aspx"
+        },
+        {
+          "title": "National Eye Institute: Keep Your Eyes Healthy",
+          "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work/keep-your-eyes-healthy"
+        },
+        {
+          "title": "Legal Information Institute: 16 CFR 1203.12, Bicycle Helmet Test Requirements",
+          "url": "https://www.law.cornell.edu/cfr/text/16/1203.12"
+        }
+      ],
+      "fixes": [
+        "Added Level 3's crushable-foam mechanism using AAP's explanation of impact protection.",
+        "Replaced vague post-impact inspection advice with adult-arranged helmet replacement before riding after a bike crash, consistent with AAP's retirement advice after serious falls or crashes.",
+        "Reworked quiz distractors and added a reasoning question about foam damage after a crash.",
+        "Verified the U.S. requirement for at least 105 degrees of unobstructed vision to each side, distinct retention and impact tests, level positioning, snug straps, and task-specific eye protection."
+      ],
+      "uncertain": [
+        "Specified laboratory tests do not guarantee protection in every real fall; the cited sources do not compare long-term helmet-fit reminder strategies."
+      ],
+      "level1Differences": []
+    },
+    "sun-protection": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NHS: Sunscreen and Sun Safety",
+          "url": "https://www.nhs.uk/live-well/seasonal-health/sunscreen-and-sun-safety/"
+        },
+        {
+          "title": "FDA: Sunscreen, How to Help Protect Your Skin from the Sun",
+          "url": "https://www.fda.gov/drugs/nonprescription-over-counter-drugs-consumer-information/sunscreen-how-help-protect-your-skin-sun"
+        },
+        {
+          "title": "World Health Organization: Radiation, The Ultraviolet Index",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-the-ultraviolet-(uv)-index"
+        }
+      ],
+      "fixes": [
+        "Expanded UV at its first Level 2 appearance and clarified that tested water resistance retains rated protection rather than merely some protection.",
+        "Named UVA and UVB explicitly in the broad-spectrum quiz answer to avoid suggesting they are the only kinds of ultraviolet radiation.",
+        "Reworked distractors around heat, SPF, reapplication, and combined protection while preserving the correct answer positions.",
+        "Verified WHO's UV-index protection threshold of 3, SPF's primarily UVB-based exposure test, and the U.S.-specific 40- or 80-minute water-resistance labels."
+      ],
+      "uncertain": [
+        "Water-resistance labels describe standardized testing, not guaranteed protection after real-world swimming or towel drying; the cited sources do not rank school shade designs or reminder strategies."
+      ],
+      "level1Differences": []
+    },
+    "vaccines": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "World Health Organization: What Is Vaccination?",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination"
+        },
+        {
+          "title": "World Health Organization: How Do Vaccines Work?",
+          "url": "https://www.who.int/news-room/feature-stories/detail/how-do-vaccines-work"
+        },
+        {
+          "title": "World Health Organization: Global Immunization Efforts Over 50 Years",
+          "url": "https://www.who.int/news/item/24-04-2024-global-immunization-efforts-have-saved-at-least-154-million-lives-over-the-past-50-years"
+        },
+        {
+          "title": "The Lancet Study via Europe PMC: Modelling 50 Years of Immunization",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Contribution+of+vaccination+to+improved+survival+and+health%22&format=json&resultType=core&pageSize=1"
+        },
+        {
+          "title": "NHS: How to Wash Your Hands",
+          "url": "https://www.nhs.uk/live-well/best-way-to-wash-your-hands/"
+        }
+      ],
+      "fixes": [
+        "Explained the model's hypothetical no-vaccination comparison in separate Level 3 sentences and added the independently read original study abstract.",
+        "Replaced unexplained clinician wording with doctor and revised quiz distractors to test relevant misconceptions rather than unrelated facts.",
+        "Verified antigen-specific antibodies, memory cells, time needed to develop protection, vaccination records, and oral or nasal vaccine delivery.",
+        "Confirmed that about 154 million lives saved refers to a modelled global estimate for vaccination against 14 diseases during 1974-2024, not a count covering every vaccine."
+      ],
+      "uncertain": [
+        "The 154-million estimate depends on models of unobservable alternative outcomes; it cannot identify each individual whose life was saved.",
+        "Protection is not identical across vaccines or people, so the text does not promise a universal duration or complete protection."
+      ],
+      "level1Differences": []
+    }
+  }
+}

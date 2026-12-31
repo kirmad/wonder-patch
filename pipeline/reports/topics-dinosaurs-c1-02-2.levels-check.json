@@ -1,0 +1,114 @@
+{
+  "digest": "28e263a85401340505d2e6488997cfa27734f9665d34e5cd99d12b4734359d56",
+  "entries": {
+    "brontosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Brontosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Brontosaurus"
+        },
+        {
+          "title": "Return of the Brontosaurus (Yale News)",
+          "url": "https://news.yale.edu/2015/04/13/return-brontosaurus-qa-peabodys-jacques-gauthier"
+        },
+        {
+          "title": "A specimen-level phylogenetic analysis and taxonomic revision of Diplodocidae (PeerJ, public archive)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4393826/"
+        },
+        {
+          "title": "Brontosaurus: Reinstating a prehistoric icon (Natural History Museum)",
+          "url": "https://www.nhm.ac.uk/discover/brontosaurus-reinstating-a-prehistoric-icon.html"
+        }
+      ],
+      "fixes": [
+        "Replaced a Level 3 aside about naming dates with an approximate living age of 150 million years, supported by Yale and the Late Jurassic fossil record.",
+        "Linked the 2015 classification study to its independently read public archive and added the museum's discussion of anatomy and classification."
+      ],
+      "uncertain": [
+        "The museum describes continuing disagreement about genus boundaries; the 2015 study supports separation using 477 characters across its full specimen sample, not 477 differences between Brontosaurus and Apatosaurus.",
+        "The roughly 23-meter upper length concerns Brontosaurus excelsus rather than every individual; feeding height remains uncertain, as reflected in the conditional text."
+      ],
+      "level1Differences": []
+    },
+    "argentinosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Argentinosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Argentinosaurus"
+        },
+        {
+          "title": "Albian zircon U-Pb crystallization ages from tuff beds in the Candeleros and Huincul formations, Neuquén Basin, Argentina (CONICET research abstract)",
+          "url": "https://bicyt.conicet.gov.ar/fichas/produccion/13239992"
+        }
+      ],
+      "fixes": [
+        "Attributed the approximately 107-million-year ash date to one recent study instead of presenting it as an unqualified new consensus.",
+        "Identified the Level 3 dating study as a 2026 proposal and retained its distinction between an ash-bed date and a direct dinosaur-bone date."
+      ],
+      "uncertain": [
+        "The independently read CONICET abstract reports 106.8 million years with 2.2 million years of uncertainty for a Huincul ash bed and proposes an Albian age; this does not establish an exact age for the Argentinosaurus skeleton.",
+        "The approximately 30-35-meter lengths and reconstructed 1.6-meter vertebral height are estimates; missing neck and tail bones prevent a secure length ranking, as explained in the sections."
+      ],
+      "level1Differences": []
+    },
+    "ankylosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Ankylosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Ankylosaurus"
+        },
+        {
+          "title": "Ankylosaurus (Natural History Museum)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/ankylosaurus.html"
+        }
+      ],
+      "fixes": [
+        "Corrected Level 3 evidence wording from multiple later finds with clubs to the skeleton discovered in 1910; Wikipedia identifies it as the only known tail-club specimen of this genus.",
+        "Replaced hardened mud with horn-like material as a more plausible incorrect armor-material quiz choice, retaining bone as the correct answer."
+      ],
+      "uncertain": [
+        "Loose osteoderms do not establish the exact back-armor arrangement; both references support retaining this uncertainty.",
+        "A sideways swing was anatomically possible, but the fossils do not establish whether clubs served defense, contests between individuals, or both.",
+        "Wikipedia's introduction gives a broader 70-66-million-year range, while its detailed account and the museum give 68-66 million years; retained the latter approximate range."
+      ],
+      "level1Differences": []
+    },
+    "spinosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Spinosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Spinosaurus"
+        },
+        {
+          "title": "Tail-propelled aquatic locomotion in a theropod dinosaur (Nature, author-hosted paper)",
+          "url": "https://bpb-us-e1.wpmucdn.com/sites.harvard.edu/dist/6/58/files/2022/02/Ibrahim.etal_.Nature.ALL_.202028621.pdf"
+        },
+        {
+          "title": "Spinosaurus is not an aquatic dinosaur (eLife, publisher API)",
+          "url": "https://api.elifesciences.org/articles/80092/versions/1"
+        },
+        {
+          "title": "'Hell-heron' dinosaur discovered in the central Sahara (University of Chicago)",
+          "url": "https://news.uchicago.edu/story/hell-heron-dinosaur-discovered-central-sahara"
+        }
+      ],
+      "fixes": [
+        "Made the Level 2 soft-tissue sail reconstruction tentative, matching the uncertainty already preserved in Level 1.",
+        "Clarified that long projections above and below tail bones contributed to tail height, rather than describing all these structures as separate long bones.",
+        "Improved the explanation of conical teeth by describing rounded bases and pointed tips; also clarified the plain-language chevron definition.",
+        "Scoped detailed tail evidence, the whole-body diving prediction, and the below-one-meter-per-second surface-speed estimate to Spinosaurus aegyptiacus rather than silently extending them to every proposed species.",
+        "Replaced inaccessible publisher-page links with the author-hosted Nature paper and eLife's readable publisher API, both independently read."
+      ],
+      "uncertain": [
+        "The 2020 tail experiment supports greater thrust for its tested tail shape, while the 2022 whole-body model predicts difficult submergence; neither result directly measures a living animal's hunting behavior.",
+        "The function and soft-tissue outline of the back sail remain uncertain.",
+        "The University of Chicago's February 2026 account independently supports the Niger discovery and proposed Spinosaurus mirabilis species; an inland river habitat alone does not distinguish wading from underwater pursuit."
+      ],
+      "level1Differences": []
+    }
+  }
+}

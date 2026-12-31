@@ -1,0 +1,233 @@
+{
+  "digest": "c3cc7542368e4033835d138583c66f6d10c45d1ac613fd3d9acf96d0c5903c10",
+  "entries": {
+    "carolina-hammerhead": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "WoRMS REST: Accepted Sphyrna gilberti classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Sphyrna%20gilberti?like=false&marine_only=true"
+        },
+        {
+          "title": "Quattro and colleagues, 2013: Original species description and 54-specimen comparison",
+          "url": "https://mapress.com/zt/article/view/zootaxa.3702.2.5"
+        },
+        {
+          "title": "NASA NTRS: Barker and colleagues' hammerhead distribution survey",
+          "url": "https://ntrs.nasa.gov/api/citations/20210016342"
+        },
+        {
+          "title": "Barker and colleagues: Accepted manuscript, including Brazilian records and nursery discussion",
+          "url": "https://ntrs.nasa.gov/api/citations/20210016342/downloads/Revised%20Hammerhead%20Abundance%20(Barker%20et%20al.).docx.txt"
+        },
+        {
+          "title": "FishBase: Sphyrna gilberti identification, naming, and measured specimens",
+          "url": "https://www.fishbase.se/summary/Sphyrna-gilberti.html"
+        },
+        {
+          "title": "Wikipedia: Carolina hammerhead historical and general diet account",
+          "url": "https://en.wikipedia.org/wiki/Carolina_hammerhead"
+        }
+      ],
+      "fixes": [
+        "Removed 'hard' from the vertebra definition rather than implying a bony shark backbone.",
+        "Replaced Level 2's food list with an explanation of direct diet evidence; Level 3 now explicitly distinguishes a general menu account from species-specific research.",
+        "Added independently read FishBase and WoRMS references; WoRMS confirms Sphyrna gilberti, Elasmobranchii, Carcharhiniformes, and Sphyrnidae."
+      ],
+      "uncertain": [
+        "The original description and Barker survey do not establish the detailed diet listed without an attached citation in the Wikipedia account; no specific prey is presented as confirmed by those studies.",
+        "Adult maximum size and routes connecting United States and Brazilian records remain unresolved in the evidence read; nursery observations are not adult movement data."
+      ],
+      "level1Differences": [
+        "Revise 'about 10 fewer bones in its back' to fewer backbone pieces before the tail: sharks have cartilaginous skeletons, and the diagnostic count concerns precaudal vertebrae. Barker reports 83-91 for Carolina versus 92-99 for scalloped hammerheads, not a fixed difference of ten.",
+        "Qualify or remove the definite menu of fish, cephalopods, crustaceans, sharks, and rays. The checked primary research does not verify that detailed menu for Carolina hammerheads, although the Wikipedia account lists it."
+      ]
+    },
+    "snaggletooth-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "WoRMS REST: Accepted Hemipristis elongata classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Hemipristis%20elongata?like=false&marine_only=true"
+        },
+        {
+          "title": "FishBase: Snaggletooth shark anatomy, range, reproduction, and fossil-name notes",
+          "url": "https://www.fishbase.se/summary/Hemipristis-elongata.html"
+        },
+        {
+          "title": "Wikipedia: Snaggletooth shark placental development, prey, and living-genus scope",
+          "url": "https://en.wikipedia.org/wiki/Snaggletooth_shark"
+        }
+      ],
+      "fixes": [
+        "Removed unsupported inward/outward tooth-curvature directions while retaining the documented protruding, hooked lower teeth.",
+        "Separated the cephalopod definition from its diet claim, improved the fossil definition, and clarified that a yolk sac contains food.",
+        "Made habitat distractors more plausible and specified direct food comparisons so the Level 3 diet question has one strongest answer.",
+        "Aligned howWeKnow with prey, litter, and gestation evidence actually discussed; added the accessible FishBase address and WoRMS taxonomy."
+      ],
+      "uncertain": [
+        "FishBase gives seven to eight months of gestation but describes alternate-year reproduction only as possible; the levels preserve that qualification."
+      ],
+      "level1Differences": [
+        "Update the stated maximum of about 2.4 meters if it is intended as the known upper limit: the checked FishBase account lists a 259-centimeter total-length record.",
+        "Specify that this is the only living member of the genus Hemipristis, not that all close relatives are extinct. The checked taxonomy places it among other living weasel sharks in Hemigaleidae."
+      ]
+    },
+    "hooktooth-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "WoRMS REST: Accepted Chaenogaleus macrostoma classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Chaenogaleus%20macrostoma?like=false&marine_only=true"
+        },
+        {
+          "title": "Naturalis Sharks of the World: Hooktooth shark identification and biology",
+          "url": "https://sharks.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=62682"
+        },
+        {
+          "title": "FishBase: Hooktooth shark habitat, probable diet, live birth, and size",
+          "url": "https://www.fishbase.se/summary/Chaenogaleus-macrostoma.html"
+        },
+        {
+          "title": "Wikipedia: Hooktooth shark genus, extinct relative, and recorded depth",
+          "url": "https://en.wikipedia.org/wiki/Hooktooth_shark"
+        }
+      ],
+      "fixes": [
+        "Separated Level 3 cephalopod and crustacean definitions from the tentative feeding claims, keeping one new idea per sentence.",
+        "Explained crustaceans through jointed legs and an outer skeleton rather than relying on 'hard-shelled' alone.",
+        "Replaced implausible habitat distractors and added the accessible FishBase address and independently verified WoRMS taxonomy.",
+        "Retained the source-supported adult gill-slit measurement, roughly one-meter maximum, four-pup report, and at-least-20-centimeter birth size."
+      ],
+      "uncertain": [
+        "Naturalis explicitly calls the diet unrecorded and probable; FishBase likewise says 'probably'. Fish, cephalopods, and crustaceans remain possible foods, not a verified diet inventory.",
+        "The reviewed references do not establish breeding intervals or nursery locations; one reported litter size cannot answer either question."
+      ],
+      "level1Differences": [
+        "Change the definite feeding statements to likely or possible foods. Naturalis says the diet is unrecorded, and FishBase presents small fishes, cephalopods, and crustaceans as probable prey."
+      ]
+    },
+    "basking-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "WoRMS REST: Accepted Cetorhinus maximus classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Cetorhinus%20maximus?like=false&marine_only=true"
+        },
+        {
+          "title": "Florida Museum: Basking shark anatomy, feeding, and reproductive evidence",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/cetorhinus-maximus/"
+        },
+        {
+          "title": "FishBase: Basking shark migration and reproduction",
+          "url": "https://www.fishbase.se/summary/Cetorhinus-maximus.html"
+        },
+        {
+          "title": "Wikipedia: Basking shark plankton sampling, circling, and reproduction",
+          "url": "https://en.wikipedia.org/wiki/Basking_shark"
+        }
+      ],
+      "fixes": [
+        "Replaced an implausible feeding distractor and split the copepod explanation from its occurrence in feeding patches.",
+        "Defined copepods without requiring an unexplained technical word at first use.",
+        "Attributed long-distance tag evidence to FishBase in howWeKnow and added independently read FishBase and WoRMS references.",
+        "Retained the supported second-largest-fish ranking, ram-feeding mechanism, equator crossings, and migrations exceeding 9,000 kilometers without generalizing every track to every shark."
+      ],
+      "uncertain": [
+        "Gestation length, typical litter size, and birthing locations remain poorly established. The report of six young from one female is not a typical-litter estimate.",
+        "Circling has a courtship interpretation, but circling alone does not demonstrate mating."
+      ],
+      "level1Differences": [
+        "In the food chapter, use 'zooplankton, small drifting animals' rather than defining all plankton as tiny animals. The museum specifies zooplankton, while plankton also includes non-animal organisms; Level 1's own glossary already uses the broader definition."
+      ]
+    },
+    "megamouth-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "WoRMS REST: Accepted Megachasma pelagios classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Megachasma%20pelagios?like=false&marine_only=true"
+        },
+        {
+          "title": "Florida Museum: Megamouth shark tracking, anatomy, and stomach contents",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/megachasma-pelagios/"
+        },
+        {
+          "title": "Florida Museum: Megamouth encounter-record resource",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/sharks/megamouths/"
+        },
+        {
+          "title": "Bueno and colleagues, 2025: Identification and allometric scaling of mother-offspring specimens",
+          "url": "https://www.sharkmans-world.org/doc/Identification_and_Allometric_Scaling_of_Megamouth.pdf"
+        },
+        {
+          "title": "Duchatelet and colleagues, 2020: The megamouth shark is not a luminous species",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0242196"
+        }
+      ],
+      "fixes": [
+        "Corrected both pregnancy accounts: the 2025 paper describes six pups inside the female and a seventh nearby, rather than all seven found inside.",
+        "Preserved the measured pup range of approximately 1.65-1.84 meters; the paper reports 1,650-1,835 millimeters.",
+        "Matched tracking numbers to the cited museum Habitat section: roughly 120-160 meters by day and 12-25 meters at night over two days.",
+        "Split krill anatomy from grouping behavior and added independently verified WoRMS taxonomy.",
+        "Retained the experimentally supported distinction between reflecting light and producing it, without assigning the pale band a proven function."
+      ],
+      "uncertain": [
+        "The Florida Museum introductory blurb reverses the day-night pattern, but its detailed Habitat section reports deeper daytime and shallower nighttime positions. The PLOS introduction independently agrees with that direction.",
+        "The two-day track concerns one shark; it does not establish a universal pattern across ages and oceans.",
+        "The reflective band's function, precise feeding mechanics, typical litter size, and proposed prenatal egg feeding remain unresolved by the evidence read."
+      ],
+      "level1Differences": [
+        "Qualify the blanket day-deep/night-shallow statements and related quiz explanation: the cited detailed tracking record followed one shark for two days, not the whole species.",
+        "Replace the definite preference for jellyfish with evidence that jellyfish remains occurred in one examined stomach. The museum does not establish a preference, and its reviewed stomach-content summary does not verify the listed baby crabs.",
+        "Replace 'Nobody knew about this shark until 1976' with 'The first scientifically documented megamouth was found in 1976'. The 2025 research documents that encounter, not what every person previously knew."
+      ]
+    },
+    "shortfin-mako": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "WoRMS REST: Accepted Isurus oxyrinchus classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Isurus%20oxyrinchus?like=false&marine_only=true"
+        },
+        {
+          "title": "Florida Museum: Shortfin mako anatomy, development, habitat, and litter records",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/isurus-oxyrinchus/"
+        },
+        {
+          "title": "NOAA Fisheries: Shortfin mako distribution and classification",
+          "url": "https://www.fisheries.noaa.gov/species/shortfin-mako-shark"
+        },
+        {
+          "title": "Wikipedia: Shortfin mako individual travel record, hunting, and heat exchange",
+          "url": "https://en.wikipedia.org/wiki/Shortfin_mako_shark"
+        },
+        {
+          "title": "Europe PMC abstract: Bernal and colleagues, 2001, water-tunnel heat-balance study",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:11809779&format=json&resultType=core"
+        },
+        {
+          "title": "Europe PMC abstract: Tokunaga and colleagues, 2025, shortfin mako thermoregulation study",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40878923&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Defined prey within the Level 2 food chapter.",
+        "Clarified that warm blood leaving muscles transfers heat to cooler blood traveling toward them.",
+        "Added direct experimental heat-balance evidence and a scoped 2025 result: four tagged sharks had average muscle temperatures 1.5-3.9 degrees Celsius above ambient water.",
+        "Added temperature-measurement evidence to howWeKnow and independently read research and WoRMS citations.",
+        "Verified that the 2,128-kilometer, 37-day trip averages approximately 58 kilometers per day; retained the distinction from burst speed."
+      ],
+      "uncertain": [
+        "Reported maximum burst speeds vary between the museum and general account; the levels do not assert one exact maximum.",
+        "Taxonomic rank conventions differ: NOAA uses Chondrichthyes as the class, while WoRMS uses Elasmobranchii. The science fields consistently follow WoRMS, with the accepted name, order, and family agreeing.",
+        "Four tagged sharks in the 2025 study do not define a universal temperature elevation for all individuals, body regions, or conditions."
+      ],
+      "level1Differences": [
+        "The stated litter range of 4-18 pups excludes the checked Florida Museum account's reported upper value of 25; use a sourced range or explain regional variation.",
+        "Qualify 'Its body stays warmer' to say that some body regions, including swimming muscles, can remain warmer. The 2001 experiments and 2025 tag study concern regional heat retention, not uniform whole-body warming.",
+        "The reviewed evidence does not establish that most makos remain above 150 meters. The museum gives a surface-to-about-500-meter habitat range, and two sharks in the 2025 study reached 286-327 meters; do not imply a 150-meter lower limit."
+      ]
+    }
+  }
+}

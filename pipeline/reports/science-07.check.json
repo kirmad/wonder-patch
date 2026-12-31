@@ -1,0 +1,57 @@
+{
+  "electricity": {
+    "checked": true,
+    "fixes": [
+      "current: A flow of tiny bits with electric charge -> A flow of electric charge through a material; defines the charge flow directly, rather than introducing unnamed bits. Source: https://en.wikipedia.org/api/rest_v1/page/html/Electricity",
+      "Sources omit a safety reference -> added MedlinePlus after checking outlet and damaged-cord hazards against https://medlineplus.gov/ency/article/000053.htm"
+    ],
+    "unsure": []
+  },
+  "circuits": {
+    "checked": true,
+    "fixes": [
+      "One wire connects the battery to the bulb. The other wire connects the bulb back to the battery. -> One wire joins one battery end to the bulb. The other joins the bulb to the other battery end. Clarifies that the pictured loop uses different battery ends. Sources: https://en.wikipedia.org/api/rest_v1/page/html/Electrical_network and https://www.eia.gov/energyexplained/electricity/batteries-circuits-and-transformers.php",
+      "Wikipedia-only source list -> added the independently read EIA page supporting the battery-and-bulb loop, switches, and open-circuit quiz answers: https://www.eia.gov/energyexplained/electricity/batteries-circuits-and-transformers.php"
+    ],
+    "unsure": []
+  },
+  "conductors": {
+    "checked": true,
+    "fixes": [
+      "electrons: Tiny parts of matter that carry electric charge -> Tiny parts of matter with a negative electric charge; makes the glossary meaning more precise. Source: https://en.wikipedia.org/api/rest_v1/page/html/Electrical_conductor"
+    ],
+    "unsure": []
+  },
+  "electrical-insulators": {
+    "checked": true,
+    "fixes": [
+      "Covered-wire explanation without an explicit remaining hazard -> added Even covered wires are not always safe to touch. Insulation has limits and cords are not safe exploration materials. Sources: https://en.wikipedia.org/api/rest_v1/page/html/Insulator_%28electricity%29 and https://medlineplus.gov/ency/article/000053.htm",
+      "Wikipedia-only source list -> added the independently read MedlinePlus electrical-injury reference: https://medlineplus.gov/ency/article/000053.htm"
+    ],
+    "unsure": []
+  },
+  "batteries": {
+    "checked": true,
+    "fixes": [
+      "When the circuit closes, those materials begin to change. The battery then supplies energy as current flows. -> Changes inside help current flow around a closed circuit. As current flows, the battery supplies electrical energy. Avoids implying that chemical changes happen only after closing the circuit. Sources: https://en.wikipedia.org/api/rest_v1/page/html/Electric_battery and https://www.energy.gov/science/doe-explainsbatteries",
+      "Other batteries are made for one use only. -> Other batteries cannot recharge after their stored energy runs low. Avoids suggesting a disposable battery lasts for only one device session. Source: https://en.wikipedia.org/api/rest_v1/page/html/Electric_battery",
+      "Swallowed-battery warning without urgent action -> added Tell a grown-up right away if anyone swallows one. That person needs urgent help from medical experts. Gives prompt, child-appropriate action without medical dosing. Source: https://www.poison.org/battery/tips"
+    ],
+    "unsure": []
+  },
+  "static-electricity": {
+    "checked": true,
+    "fixes": [
+      "Examples without a direct explanation of static electricity -> added Static electricity comes from a buildup of electric charge. Sources: https://en.wikipedia.org/api/rest_v1/page/html/Static_electricity and https://www.scienceworld.ca/resource/static-electricity/",
+      "electrons: Tiny parts of matter that carry electric charge -> Tiny parts of matter with a negative electric charge. Source: https://www.scienceworld.ca/resource/static-electricity/"
+    ],
+    "unsure": []
+  },
+  "generators": {
+    "checked": true,
+    "fixes": [
+      "Other generators use steam to push their blades. -> Steam turns turbine blades at some power plants. Distinguishes the turbine blades from the generator they drive. Sources: https://en.wikipedia.org/api/rest_v1/page/html/Electric_generator and https://www.eia.gov/energyexplained/electricity/how-electricity-is-generated.php"
+    ],
+    "unsure": []
+  }
+}

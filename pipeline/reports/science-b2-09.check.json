@@ -1,0 +1,58 @@
+{
+  "alloys": {
+    "checked": true,
+    "fixes": [
+      "Mixing a metal with other ingredients makes an alloy. -> An alloy combines a metal with other elements. Avoids implying that any mixture containing metal is an alloy; https://en.wikipedia.org/wiki/Alloy (English Wikipedia text fetched through the API).",
+      "A mix of a metal and other elements -> A metal mixture containing two or more elements. Added These basic kinds of matter are called elements. and an elements glossary entry to explain the technical word; https://en.wikipedia.org/wiki/Alloy.",
+      "Traditional bronze gets its tin from the starting mix. -> Traditional bronze combines tin with copper, its main metal. Replaced a circular quiz explanation with the checked composition; https://en.wikipedia.org/wiki/Bronze.",
+      "Britannica: Bronze and Brass (fetch returned HTTP 403) -> Wikipedia: Bronze and Wikipedia: Brass, both independently fetched through the API. Verified copper-tin bronze, copper-zinc brass, bronze bells and statues, brass trumpets, and golden brass; https://en.wikipedia.org/wiki/Bronze and https://en.wikipedia.org/wiki/Brass."
+    ],
+    "unsure": []
+  },
+  "rusting": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "crystals": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "amorphous-solids": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "boiling": {
+    "checked": true,
+    "fixes": [
+      "The water leaves only from the surface of the puddle. -> Water turns into gas at the puddle's surface. Limits the claim to evaporation rather than ruling out water soaking into the ground; https://en.wikipedia.org/wiki/Boiling (English Wikipedia text fetched through the API) and https://www.usgs.gov/water-science-school/science/evaporation-and-water-cycle.",
+      "Where does water leave a drying puddle? -> Where does water evaporate from a puddle? Keeps the surface answer unambiguous without treating infiltration as impossible; https://en.wikipedia.org/wiki/Boiling and https://www.usgs.gov/water-science-school/science/evaporation-and-water-cycle.",
+      "Sources without a dedicated evaporation reference -> Added USGS: Evaporation and the Water Cycle, independently fetched to verify evaporation below boiling temperatures; https://www.usgs.gov/water-science-school/science/evaporation-and-water-cycle."
+    ],
+    "unsure": []
+  },
+  "condensation": {
+    "checked": true,
+    "fixes": [
+      "Air holds water vapor that you cannot see. -> Air contains water vapor that you cannot see. Describes water vapor as part of the air rather than suggesting that air acts like a sponge; https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle and https://en.wikipedia.org/wiki/Condensation (English Wikipedia text fetched through the API)."
+    ],
+    "unsure": []
+  },
+  "sublimation": {
+    "checked": true,
+    "fixes": [
+      "It does not leave a puddle from melting. -> In ordinary air, it does not melt into liquid. States the everyday conditions explicitly because carbon dioxide can be liquid at higher pressures; https://en.wikipedia.org/wiki/Sublimation (English Wikipedia text fetched through the API) and https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions.",
+      "Photo-only activity with a cold-skin warning -> Kept both and added Dry ice is not for children to handle. Makes the handling restriction explicit without inviting an experiment; https://chem.sas.rutgers.edu/cldf-demos/1029-cldf-demo-fog-formation."
+    ],
+    "unsure": []
+  },
+  "plasma-state": {
+    "checked": true,
+    "fixes": [
+      "Sources without dedicated neon-tube and Sun-viewing references -> Added Wikipedia: Neon Sign, independently fetched through the API, and NASA: Eclipse Safety. These support the glass-tube quiz answer and photo-only Sun-viewing instruction; https://en.wikipedia.org/wiki/Neon_sign and https://science.nasa.gov/eclipses/safety/."
+    ],
+    "unsure": []
+  }
+}

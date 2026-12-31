@@ -1,0 +1,108 @@
+{
+  "digest": "620252c0a2067ec98f8f981ed227796d95e9eb85c4df83a1c3880977486ec653",
+  "entries": {
+    "bactrosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Bactrosaurus (Wikipedia, read through REST HTML)",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/html/Bactrosaurus"
+        },
+        {
+          "title": "Prieto-Marquez: Cranial and appendicular ontogeny of Bactrosaurus johnsoni (research abstract via Crossref)",
+          "url": "https://api.crossref.org/works/10.1111/j.1475-4983.2011.01053.x"
+        },
+        {
+          "title": "Ornithopoda: plant feeding and chewing (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Ornithopoda"
+        }
+      ],
+      "fixes": [
+        "Aligned the Level 3 crest question with the section's specific claim about hollow crests; the Wikipedia account treats a crestless head as an inference.",
+        "Replaced weak tooth-replacement distractors with alternatives about jaw structure and tooth movement while preserving the correct answer positions."
+      ],
+      "uncertain": [
+        "Absence of a preserved hollow crest is not proof that no crest existed; the retained wording separates preservation from interpretation.",
+        "The age when club-shaped neural-spine tips developed is not resolved by the cranial and limb growth abstract and remains an open question."
+      ],
+      "level1Differences": []
+    },
+    "barilium": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Norman (2010): A taxonomy of iguanodontians from the lower Wealden Group of southern England (Zootaxa abstract)",
+          "url": "https://www.mapress.com/zt/article/view/zootaxa.2489.1.3"
+        },
+        {
+          "title": "Barilium: anatomy, type material and discovery history (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Barilium"
+        },
+        {
+          "title": "Ornithopoda: plant feeding and chewing (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Ornithopoda"
+        }
+      ],
+      "fixes": [
+        "Named Hypselospinus explicitly in the backbone comparison and described the sturdy hip as evidence of build rather than a demonstrated cause of body shape.",
+        "Replaced unexplained pelvic terminology with hip bones and improved quiz distractors without changing answer keys."
+      ],
+      "uncertain": [
+        "The eight-meter length is a reconstruction from incomplete remains, not a measured complete skeleton.",
+        "Plant eating is supported by its relationships, but the sources do not identify particular foods or settle its usual walking posture."
+      ],
+      "level1Differences": []
+    },
+    "barsboldia": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Barsboldia: discovery, preserved skeleton and classification history (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Barsboldia"
+        },
+        {
+          "title": "Prieto-Marquez (2011): A reapprisal of Barsboldia sicinskii (Journal of Paleontology abstract)",
+          "url": "https://doi.org/10.1666/10-106.1"
+        }
+      ],
+      "fixes": [
+        "Replaced the vague Level 3 reference to another branch with saurolophine, defined at first use and included within the seven-term glossary limit.",
+        "Improved the Level 2 hip-evidence question's alternatives using other preserved skeletal parts."
+      ],
+      "uncertain": [
+        "The 2011 analysis supports a saurolophine placement using hip traits, but the missing skull prevents a direct test using head anatomy.",
+        "Tall neural spines establish skeletal proportions, not the exact outline of the missing soft tissues."
+      ],
+      "level1Differences": []
+    },
+    "batyrosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Godefroit and colleagues (2012): Batyrosaurus description, institutional author-hosted proof",
+          "url": "https://biblio.naturalsciences.be/library-1/rbins-staff-publications/pdfs/Chapter%2020%20-%20Godefroit%20et%20al.pdf"
+        },
+        {
+          "title": "Batyrosaurus: fossil material and classification (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Batyrosaurus"
+        }
+      ],
+      "fixes": [
+        "Replaced the Level 2 point estimate of 84 million years with Late Cretaceous wording; the original description supports a Santonian-Campanian age through fossil-plant comparisons.",
+        "Added the age evidence at Level 2 and explained the Santonian and Campanian intervals at Level 3.",
+        "Replaced the precise jaw-slot count, not independently confirmed in the passages read, with an explanation of what isolated versus in-place teeth can show.",
+        "Qualified the blood-vessel interpretation at Level 2, clarified the brain-proximity inference at Level 3, and identified the institutional PDF as an author-hosted proof."
+      ],
+      "uncertain": [
+        "The original description tentatively identifies the eroded ungual as a thumb spike by comparison with Probactrosaurus; its position and function are not directly demonstrated.",
+        "The plant comparison supports a broad Santonian-Campanian age, not a precise date of 84 million years.",
+        "The endocast copies an internal space and anatomical impressions, not preserved brain tissue."
+      ],
+      "level1Differences": [
+        "Qualify the summary, s2, s3, thumb-claw length fact and first quiz item: the original description calls the eroded ungual only tentatively a thumb spike. The quiz currently treats the thumb identification as certain, and the length should not imply a securely identified complete external claw.",
+        "Qualify the approximately 84-million-year statements in s4 and the When fact: the original description dates Akkurgan broadly to the Santonian-Campanian using plant comparisons. A Late Cretaceous or explicitly broad interval is better supported.",
+        "Describe the vessel marks in s5 and its quiz explanation as interpreted impressions reproduced by the cast; the original description and Wikipedia account discuss anatomical interpretations, not preserved vessels."
+      ]
+    }
+  }
+}

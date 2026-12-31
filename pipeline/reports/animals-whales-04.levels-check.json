@@ -1,0 +1,252 @@
+{
+  "digest": "059007c3a80e5cf5de86f6277574476f9abe5e451b2f481d08119b628503f903",
+  "entries": {
+    "tucuxi": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Whale and Dolphin Conservation: Tucuxi",
+          "url": "https://uk.whales.org/whales-dolphins/species-guide/tucuxi/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Sotalia fluviatilis",
+          "url": "https://api.gbif.org/v1/species/match?name=Sotalia%20fluviatilis&strict=true"
+        },
+        {
+          "title": "Towards automated long-term acoustic monitoring of endangered river dolphins: a case study in the Brazilian Amazon floodplains",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10374533/fullTextXML"
+        },
+        {
+          "title": "Acoustic characteristics of biosonar sounds of free-ranging botos and tucuxis in the Negro River, Amazon, Brazil",
+          "url": "https://doi.org/10.1121/1.4926440"
+        },
+        {
+          "title": "Wikipedia: Tucuxi",
+          "url": "https://en.wikipedia.org/wiki/Tucuxi"
+        }
+      ],
+      "fixes": [
+        "Corrected the floodplain interpretation in both levels: the 2023 study explicitly pooled boto and tucuxi clicks because its classifier could not distinguish the species.",
+        "Replaced the broad suggestion of travel across flooded land with the study's distinction between tucuxis using deeper channels and botos entering flooded forest.",
+        "Revised evidence statements and quizzes so click detections do not establish dolphin species, individual counts, or feeding duration.",
+        "Verified Sotalia fluviatilis, Mammalia and Delphinidae; used the independently read GBIF backbone's Cetacea order consistently and replaced the unverified committee citation with that record.",
+        "Replaced implausible quiz distractors while preserving varied answer positions and the distinction between observation and inference."
+      ],
+      "uncertain": [
+        "The Mamiraua recordings establish combined river dolphin activity, not how much of that activity belonged to tucuxis; their specific seasonal use of these channels remains unresolved by this study.",
+        "Descriptions of typical group size differ: WDC reports a few individuals most often, while Wikipedia gives about 10-15; these do not justify a single basin-wide typical count."
+      ],
+      "level1Differences": [
+        "Qualify life chapter's 'often has about 10 to 15 dolphins' rather than presenting it as universal. WDC describes groups of just a few as most common; Wikipedia gives 10-15. Suggested revision: groups vary in size, and small groups are common."
+      ]
+    },
+    "guiana-dolphin": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Whale and Dolphin Conservation: Guiana dolphin",
+          "url": "https://uk.whales.org/whales-dolphins/species-guide/guiana-dolphin/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Sotalia guianensis",
+          "url": "https://api.gbif.org/v1/species/match?name=Sotalia%20guianensis&strict=true"
+        },
+        {
+          "title": "Electroreception in the Guiana dolphin",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3248726/"
+        },
+        {
+          "title": "Do Boat Traffic and Habitat Features Shape Habitat Use by Guiana Dolphins in a Brazilian Estuary?",
+          "url": "https://doi.org/10.1002/ece3.74004"
+        },
+        {
+          "title": "Wikipedia: Guiana dolphin",
+          "url": "https://en.wikipedia.org/wiki/Guiana_dolphin"
+        }
+      ],
+      "fixes": [
+        "Adjusted the birth interval from strictly more than two years to approximately two to nearly four years, matching WDC's reported two years to three years nine months.",
+        "Separated the first plain-language crustacean definition from the diet statement, retaining jointed legs and a hard outer covering.",
+        "Added Level 2 explanations linking body-size comparisons to identification, a varied diet to feeding locations, and birth intervals to slow numerical recovery.",
+        "Improved quiz distractors while retaining the experimentally measured 4.6 microvolts per centimeter threshold as a result from one male, not a species-wide measurement.",
+        "Verified the binomial, Mammalia and Delphinidae using GBIF; standardized the displayed order to GBIF's Cetacea and cited the matched record."
+      ],
+      "uncertain": [
+        "The electroreception experiment measured one living male and examined tissue from another individual; variation across ages and individuals was not established.",
+        "The experiment supports electrical detection through snout pits but does not measure how frequently wild dolphins use it to catch fish.",
+        "Pontal Bay's preference for relatively deeper, quieter areas is a local within-estuary result, not evidence that the species favors the deep ocean."
+      ],
+      "level1Differences": []
+    },
+    "atlantic-humpback-dolphin": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Whale and Dolphin Conservation: Atlantic humpback dolphin",
+          "url": "https://uk.whales.org/whales-dolphins/species-guide/atlantic-humpback-dolphin/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Sousa teuszii",
+          "url": "https://api.gbif.org/v1/species/match?name=Sousa%20teuszii&strict=true"
+        },
+        {
+          "title": "Re-assessment of the Conservation Status of the Atlantic Humpback Dolphin Using the IUCN Red List Criteria",
+          "url": "https://doi.org/10.1016/bs.amb.2015.09.001"
+        },
+        {
+          "title": "Wikipedia: Atlantic humpback dolphin",
+          "url": "https://en.wikipedia.org/wiki/Atlantic_humpback_dolphin"
+        },
+        {
+          "title": "Taxonomic revision of the humpback dolphins and description of a new species from Australia",
+          "url": "https://doi.org/10.1111/mms.12152"
+        }
+      ],
+      "fixes": [
+        "Reworked Level 2 survey and bycatch distractors into plausible errors about double counting, missed animals, and where fishing overlaps dolphin habitat.",
+        "Verified the approximately one-meter birth length, 2.8-meter adult male length, and usual water depths below 20 meters against the independently read species account.",
+        "Retained the 2015 date on the conservation review's conclusions rather than treating historical survey limitations as a current numerical assessment.",
+        "Verified Sousa teuszii, Mammalia and Delphinidae; followed GBIF's Cetacea order and replaced the committee citation with the independently matched taxonomy record."
+      ],
+      "uncertain": [
+        "WDC emphasizes that detailed diet evidence is scarce; the levels appropriately treat mullet as reported or possible prey without claiming a measured share of the diet.",
+        "The 2015 review cannot quantify population trends reliably; gaps in sightings can reflect inadequate coverage, and present-day connectivity is not established by that review."
+      ],
+      "level1Differences": []
+    },
+    "indo-pacific-humpback-dolphin": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Whale and Dolphin Conservation: Indo-Pacific humpback dolphin",
+          "url": "https://uk.whales.org/whales-dolphins/species-guide/indo-pacific-humpback-dolphin/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Sousa chinensis",
+          "url": "https://api.gbif.org/v1/species/match?name=Sousa%20chinensis&strict=true"
+        },
+        {
+          "title": "Influence of acoustic habitat variation on Indo-Pacific humpback dolphin in shallow waters of Hainan Island, China",
+          "url": "https://doi.org/10.1121/10.0001384"
+        },
+        {
+          "title": "Echolocation signals of free-ranging Indo-Pacific humpback dolphins in Sanniang Bay, China",
+          "url": "https://doi.org/10.1121/1.4929492"
+        },
+        {
+          "title": "First Report of a Common Dolphin Feeding Alongside Indo-Pacific Humpback Dolphins in the Beibuwan Gulf, China",
+          "url": "https://doi.org/10.1002/ece3.71767"
+        },
+        {
+          "title": "NOAA Fisheries: Taiwanese humpback dolphin",
+          "url": "https://www.fisheries.noaa.gov/species/taiwanese-humpback-dolphin"
+        },
+        {
+          "title": "Wikipedia: Indo-Pacific humpback dolphin",
+          "url": "https://en.wikipedia.org/wiki/Indo-Pacific_humpback_dolphin"
+        },
+        {
+          "title": "Taxonomic revision of the humpback dolphins and description of a new species from Australia",
+          "url": "https://doi.org/10.1111/mms.12152"
+        }
+      ],
+      "fixes": [
+        "Explained the sampled mean peak frequency, about 109 kilohertz, as the pitch carrying the most energy rather than introducing an unexplained peak-frequency term.",
+        "Verified the Hainan study's six stations, more than 100 kilometers of coastline and 75-day duration, and the two May 2022 mixed-species observations in Beibuwan Gulf.",
+        "Improved quiz distractors about geographic coloring, sound measurements, acoustic counting limitations and evidence needed to demonstrate feeding benefits.",
+        "Removed the calf-contaminant paper because no remaining claim used its findings.",
+        "Verified Sousa chinensis, Mammalia and Delphinidae; used GBIF's Cetacea order and replaced the committee citation with the independently checked taxonomy record."
+      ],
+      "uncertain": [
+        "Descriptions of calf color need age and geographic context: WDC calls calves pale gray, Wikipedia describes dark gray or black newborns, and NOAA describes dark-gray young Taiwanese dolphins. These accounts do not establish a universal shade at every age across the species; the levels avoid that claim.",
+        "The Beibuwan observations show association during foraging, not a measured improvement in capture success; a feeding benefit remains a hypothesis.",
+        "The NOAA account concerns the Taiwanese subspecies only and was not used to narrow this entry's full Sousa chinensis scope."
+      ],
+      "level1Differences": []
+    },
+    "indian-ocean-humpback-dolphin": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Whale and Dolphin Conservation: Indian Ocean humpback dolphin",
+          "url": "https://uk.whales.org/whales-dolphins/species-guide/indian-ocean-humpback-dolphin/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Sousa plumbea",
+          "url": "https://api.gbif.org/v1/species/match?name=Sousa%20plumbea&strict=true"
+        },
+        {
+          "title": "A Review of the Status of the Indian Ocean Humpback Dolphin in Pakistan",
+          "url": "https://doi.org/10.1016/bs.amb.2015.09.002"
+        },
+        {
+          "title": "Assessment of the Conservation Status of the Indian Ocean Humpback Dolphin Using the IUCN Red List Criteria",
+          "url": "https://doi.org/10.1016/bs.amb.2015.08.004"
+        },
+        {
+          "title": "Genomics of Population Differentiation in Humpback Dolphins, Sousa spp. in the Indo-Pacific Ocean",
+          "url": "https://doi.org/10.1093/jhered/esaa055"
+        },
+        {
+          "title": "Taxonomic revision of the humpback dolphins and description of a new species from Australia",
+          "url": "https://doi.org/10.1111/mms.12152"
+        },
+        {
+          "title": "Wikipedia: Indian Ocean humpback dolphin",
+          "url": "https://en.wikipedia.org/wiki/Indian_Ocean_humpback_dolphin"
+        }
+      ],
+      "fixes": [
+        "Replaced sediment in the delta definition with plain-language sand and mud, and explicitly connected the opportunistic-feeder definition to this dolphin.",
+        "Clarified recognition in the 2014 revision and described the later genomic comparison as differences between sampled eastern African and Arabian Sea dolphins, without asserting a proven oceanographic cause.",
+        "Verified all Pakistan study quantities: 46 surveys during 2005-2009, observed groups of 1-35, most groups of ten or fewer, and 87 photo-identified individuals with new individuals still being added.",
+        "Corrected the genomic paper's title and replaced weak quiz distractors with plausible sampling, identification and causal-inference errors.",
+        "Verified Sousa plumbea, Mammalia and Delphinidae using GBIF and standardized the order to that backbone's Cetacea convention."
+      ],
+      "uncertain": [
+        "The Pakistan observations describe particular places and survey periods, not a species-wide group-size average or a complete population count.",
+        "The genomic study suggests oceanographic explanations for differentiation but does not experimentally establish a single barrier or directly measure present movement rates."
+      ],
+      "level1Differences": [
+        "Qualify the life chapter's 'often has about 12 dolphins' and its quiz answer as place-dependent rather than generally typical. The Pakistan review reports a mean of 3.92 in the Indus Delta but 11.9 in Sonmiani Bay; most Indus groups contained ten or fewer. Group sizes vary substantially among sites."
+      ]
+    },
+    "australian-humpback-dolphin": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Whale and Dolphin Conservation: Australian humpback dolphin",
+          "url": "https://uk.whales.org/whales-dolphins/species-guide/australian-humpback-dolphin/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Sousa sahulensis",
+          "url": "https://api.gbif.org/v1/species/match?name=Sousa%20sahulensis&strict=true"
+        },
+        {
+          "title": "Habitat partitioning, co-occurrence patterns, and mixed-species group formation in sympatric delphinids",
+          "url": "https://doi.org/10.1038/s41598-023-30694-w"
+        },
+        {
+          "title": "Taxonomic revision of the humpback dolphins and description of a new species from Australia",
+          "url": "https://doi.org/10.1111/mms.12152"
+        },
+        {
+          "title": "Wikipedia: Australian humpback dolphin",
+          "url": "https://en.wikipedia.org/wiki/Australian_humpback_dolphin"
+        }
+      ],
+      "fixes": [
+        "Replaced the committee citation and evidence statement with the 2014 revision actually read, which combined genetics, skeletal and external features, coloring and geography.",
+        "Named Australian humpback and Indo-Pacific bottlenose dolphins explicitly in the depth-comparison quiz; 'the two species' could otherwise refer back to the Atlantic species in the preceding question.",
+        "Reframed the strand-feeding reasoning question around plausible observations demonstrating both benefit and risk, and improved identification and taxonomy distractors.",
+        "Verified the roughly 20-kilometer nearshore scope and mother-calf associations lasting up to four years against WDC, and the local shallower-water preference against the North West Cape study.",
+        "Verified Sousa sahulensis, Mammalia and Delphinidae with GBIF; used its Cetacea order consistently and added the matched taxonomy record."
+      ],
+      "uncertain": [
+        "The North West Cape study supports positive association and local habitat partitioning but does not establish what benefits the dolphins receive from mixed-species groups.",
+        "Nearshore distance and mother-calf duration are approximate observations, not strict limits applying to every individual."
+      ],
+      "level1Differences": []
+    }
+  }
+}

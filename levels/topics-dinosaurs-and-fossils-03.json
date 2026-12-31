@@ -1,0 +1,586 @@
+{
+  "what-was-a-dinosaur": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A dinosaur belongs to a particular branch of the reptile family.",
+          "A fossil skeleton can help us decide which branch an animal belongs to.",
+          "The hip socket is the place where the top of a leg bone fits.",
+          "Its shape helps show how the leg hung beneath the body."
+        ],
+        "s2": [
+          "Early dinosaur fossils come from rocks formed in the Triassic.",
+          "Dinosaurs were not the only reptiles living on land then.",
+          "Some dinosaurs walked on two legs and others walked on four.",
+          "The number of feet they used does not tell us which animals were dinosaurs."
+        ],
+        "s3": [
+          "A broken hip bone might hide the very part a scientist needs to see.",
+          "Scientists can compare it with better fossils from nearby branches of the family.",
+          "They also check how the thigh bone fits.",
+          "A set of matching clues is more helpful than a single feature."
+        ],
+        "s4": [
+          "Pterosaurs were flying reptiles related to dinosaurs.",
+          "They split off on a different branch, so they were not dinosaurs.",
+          "Plesiosaurs were swimming reptiles from another branch.",
+          "Sharing the same time in Earth's history does not put animals in the same group."
+        ],
+        "s5": [
+          "An ancestor is an earlier animal from which later animals descended.",
+          "The ancestors of birds include small dinosaurs that did not look exactly like modern birds.",
+          "Birds still belong to the dinosaur branch because of where that branch began.",
+          "A pigeon and a penguin are both living dinosaurs, even though only one can fly."
+        ]
+      },
+      "words": {"Triassic":"the geological period when the first known dinosaurs appeared","hip socket":"the hollow where a thigh bone joins the hip","ancestor":"an earlier animal from which later animals descended"},
+      "quiz": [
+        {"q":"Which clue best shows where the thigh bone pointed?","choices":["The shape of its joint","The size of a tooth","The thickness of a rib"],"answer":0,"why":"The way the thigh bone meets the hip shows how it was angled."},
+        {"q":"Why isn't a pterosaur a dinosaur?","choices":["Its flight ability rules out dinosaur ancestry","It lived on a separate family branch","Its body size puts it outside dinosaurs"],"answer":1,"why":"Pterosaurs were related to dinosaurs but belonged to a separate branch."},
+        {"q":"What helps most if a fossil's hip socket is broken?","choices":["Counting its ribs alone","Comparing its overall size alone","Comparing several remaining bone features"],"answer":2,"why":"Several features together can help narrow down the branch."},
+        {"q":"Why is a penguin a dinosaur?","choices":["Its ancestors were dinosaurs","Its upright walk alone proves membership","Its egg laying alone proves membership"],"answer":0,"why":"A bird still belongs to its dinosaur family branch even if it cannot fly."}
+      ],
+      "howWeKnow":["Scientists fit fossil thigh bones to hips to see how the joints could line up.","Bird skeletons share a pattern of features with one branch of fossil dinosaurs."],
+      "openQuestion":"",
+      "sources":[{"title":"Dinosaur — Wikipedia, MediaWiki extract","url":"https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Dinosaur&format=json"},{"title":"How dinosaurs evolved into birds — Natural History Museum","url":"https://www.nhm.ac.uk/discover/how-dinosaurs-evolved-into-birds.html"}]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A clade is a family branch containing an ancestor and all its descendants.",
+          "Dinosauria is the clade that contains all dinosaurs, including modern birds.",
+          "Scientists place a fossil on a branch by comparing its features with those of other animals.",
+          "A label like giant reptile describes appearance without saying where an animal belongs.",
+          "Even a small skeleton can preserve the features needed to identify a dinosaur."
+        ],
+        "s2": [
+          "Archosaurs are the wider reptile group that includes dinosaurs, pterosaurs and crocodilians.",
+          "Several early dinosaur fossils come from layers in Brazil dated to about 233 million years ago.",
+          "That places those fossils in the Triassic Period.",
+          "A dated fossil shows that its family branch already existed by that time.",
+          "It does not tell us exactly when the branch first split from its relatives."
+        ],
+        "s3": [
+          "The acetabulum is the socket in the pelvis that receives the top of the thigh bone.",
+          "In many dinosaur fossils, the inner wall of this socket has an opening.",
+          "In some early dinosaurs the socket was not open.",
+          "The upper end of a dinosaur's thigh bone turned inward toward the socket.",
+          "That fit helped hold the legs upright beneath the body."
+        ],
+        "s4": [
+          "An upright stance is also found in some reptiles outside the dinosaur group.",
+          "Some extinct relatives of crocodilians supported upright legs with a differently shaped hip joint.",
+          "Pterosaurs belong on a separate branch within the archosaurs.",
+          "Plesiosaurs were marine reptiles from outside Dinosauria.",
+          "Where an animal traveled matters less for classification than how it is related to other animals."
+        ],
+        "s5": [
+          "Theropods are the dinosaur branch that includes both Tyrannosaurus and birds.",
+          "Birds did not descend from Tyrannosaurus itself.",
+          "Instead, the two share an earlier theropod ancestor.",
+          "Only the bird branch of dinosaurs survived the extinction about 66 million years ago.",
+          "Flight is not required for membership, so even flightless birds belong within Dinosauria."
+        ]
+      },
+      "words":{"clade":"an ancestor and every branch descended from it","Archosaurs":"a reptile group that includes crocodilians, pterosaurs and dinosaurs","acetabulum":"the part of the pelvis that cups the top of the thigh bone","Theropods":"the dinosaur branch that includes birds and Tyrannosaurus"},
+      "quiz":[
+        {"q":"An early skeleton has a closed hip socket but several other dinosaur traits. What should scientists do?","choices":["Exclude it using the socket alone","Compare its full set of features with early relatives","Treat all its dinosaur-like features as convergence without further comparison"],"answer":1,"why":"The open socket is useful evidence, but even some early dinosaurs lacked it."},
+        {"q":"What would a well-identified dinosaur in older rocks change?","choices":["The date dinosaurs are known to have existed by","The date at which every dinosaur branch split","The family branch to which all flying reptiles belong"],"answer":0,"why":"An older dinosaur gives an earlier minimum age for the branch, not an exact origin date."},
+        {"q":"Two reptiles stood upright using differently shaped joints. What does this comparison show?","choices":["Both must be dinosaurs","Identical joint anatomy is required for an upright stance","The same stance can result from different joint shapes"],"answer":2,"why":"An upright stance is not enough to settle how the two reptiles are related."},
+        {"q":"Why does a penguin belong to Dinosauria while a pterosaur does not?","choices":["The penguin inherited a dinosaur ancestry","The penguin has the same hip socket as every dinosaur","Losing flight placed the penguin inside Dinosauria"],"answer":0,"why":"Membership in the group follows ancestry rather than habitat, flight or any single feature."},
+        {"q":"What is the strongest case for the identity of a partial skeleton?","choices":["It was found in a layer containing known dinosaurs","Several preserved joints match those on the same family branch","Its estimated length matches a famous specimen"],"answer":1,"why":"Matching anatomical features identify relationships more directly than shared location or overall size."}
+      ],
+      "howWeKnow":["Early dinosaur bones in dated Brazilian rock layers show that dinosaurs were present by about 233 million years ago.","Comparisons of hip sockets and thigh bones show that more than one joint design supported upright legs."],
+      "openQuestion":"Which poorly known Triassic reptiles were closest to the branch that became the first dinosaurs?",
+      "sources":[{"title":"Dinosaur — Wikipedia, MediaWiki extract","url":"https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Dinosaur&format=json"},{"title":"How dinosaurs evolved into birds — Natural History Museum","url":"https://www.nhm.ac.uk/discover/how-dinosaurs-evolved-into-birds.html"}]
+    }
+  },
+  "dinosaur-sizes": {
+    "2": {
+      "sections":{
+        "s1":[
+          "Saying biggest can mean longest, tallest, or heaviest.",
+          "Length runs from the tip of the snout to the end of the tail.",
+          "A long tail adds length without making the body taller.",
+          "Mass tells how much matter is in the whole animal."
+        ],
+        "s2":[
+          "Microraptor measured about 80 centimeters from its snout to its tail.",
+          "A large Tyrannosaurus could stretch about 13 meters.",
+          "That means one dinosaur could be many times longer than another.",
+          "Neither length tells us how thick the body was."
+        ],
+        "s3":[
+          "An estimate is an answer worked out from clues rather than measured directly.",
+          "A nearly complete skeleton gives clues for more of the animal's length.",
+          "If tail bones are missing, scientists can compare tails from close relatives.",
+          "Relatives can have different tails, so the missing length is still an estimate."
+        ],
+        "s4":[
+          "A model can show how much space the body might have filled around the bones.",
+          "Scientists can try a slimmer body and a broader one.",
+          "The broader body takes up more space and might have had more mass.",
+          "The bones alone do not show which outline is exactly right."
+        ],
+        "s5":[
+          "One leg bone of Patagotitan was more than two meters long.",
+          "That is taller than most people standing up.",
+          "Scientists can measure the real bone without guessing about missing skin.",
+          "The length of the whole animal takes more work to figure out."
+        ]
+      },
+      "words":{"Mass":"how much matter makes up an object","estimate":"an approximate answer worked out from clues","model":"a copy or picture used to test an idea"},
+      "quiz":[
+        {"q":"Which would a longer tail increase most directly?","choices":["Hip height","Snout-to-tail length","Skull width"],"answer":1,"why":"The measurement includes every part of the tail."},
+        {"q":"What helps most when several tail bones are missing?","choices":["Treating the remaining tail as complete","Giving every dinosaur the same tail length","Checking how tails are built in close relatives"],"answer":2,"why":"Close relatives give scientists a starting point for the missing length."},
+        {"q":"Two models have equal lengths and heights. Which body takes up more space?","choices":["The broader body","The narrower body","Neither, because equal length always means equal space"],"answer":0,"why":"With equal length and height, the broader body encloses more space."},
+        {"q":"Which number can be measured directly from a complete thigh bone?","choices":["The length of the whole dinosaur","The length of that thigh bone","The mass of the living dinosaur"],"answer":1,"why":"The intact bone can be measured without filling in missing body parts."}
+      ],
+      "howWeKnow":["Scientists measure bones they have and compare related skeletons for bones they lack.","They fit different body shapes around skeletons to see how much mass estimates can change."],
+      "openQuestion":"",
+      "sources":[{"title":"Microraptor — Natural History Museum","url":"https://www.nhm.ac.uk/discover/dino-directory/microraptor.html"},{"title":"Tyrannosaurus — Natural History Museum","url":"https://www.nhm.ac.uk/discover/dino-directory/tyrannosaurus.html"},{"title":"Patagotitan — Natural History Museum","url":"https://www.nhm.ac.uk/discover/dino-directory/patagotitan.html"},{"title":"Downsizing a giant: re-evaluating Dreadnoughtus body mass — Biology Letters","url":"https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4528471/fullTextXML"}]
+    },
+    "3": {
+      "sections":{
+        "s1":[
+          "Length measures a dinosaur from the tip of its snout to the tip of its tail.",
+          "Mass is the total amount of matter in its body.",
+          "Volume is the amount of space its body fills.",
+          "Two animals with the same length might have very different volumes.",
+          "A useful size comparison starts by naming what is being compared."
+        ],
+        "s2":[
+          "The Natural History Museum lists Microraptor at roughly 0.8 meters long.",
+          "The longest Tyrannosaurus estimates reported by the museum reach about 13 meters.",
+          "These figures differ by about a factor of sixteen.",
+          "That factor applies to length, not to mass.",
+          "Turning a length ratio into a mass ratio would require information about each animal's body shape."
+        ],
+        "s3":[
+          "The femur is the thigh bone, a major support for the body.",
+          "One Patagotitan leg bone exceeded two meters in length.",
+          "Circumference is the distance around something, such as the shaft of a femur.",
+          "Researchers relate body mass to the combined circumferences of the upper arm bone and femur in living four-legged animals.",
+          "The relationship is less certain for dinosaurs far heavier than any living land animal."
+        ],
+        "s4":[
+          "Researchers can also use a digital skeleton to build a three-dimensional body outline.",
+          "They vary the outline to test how much room the body tissues might occupy.",
+          "Density means how much mass is packed into a given volume.",
+          "Multiplying each part's volume by its estimated density gives that part's estimated mass.",
+          "Adding the parts gives a total that depends on both sets of assumptions."
+        ],
+        "s5":[
+          "One early limb-bone estimate put Dreadnoughtus at about 59 metric tonnes.",
+          "A 2015 study's volume models instead produced estimates ranging from about 22 to 38 metric tonnes.",
+          "The two results are estimates, not readings from a scale.",
+          "The difference shows why a single impressive number can be misleading.",
+          "A better-preserved skeleton could narrow the possible body outlines without revealing the exact flesh or fat."
+        ]
+      },
+      "words":{"Mass":"how much matter a body contains","Volume":"the amount of space something fills","femur":"the bone of the upper leg","Circumference":"the distance around an object","Density":"mass per amount of space"},
+      "quiz":[
+        {"q":"A new tail reconstruction is longer but thin. Which estimate is most directly affected?","choices":["Shoulder height","Thigh circumference","Total length"],"answer":2,"why":"Extending the tail changes length directly without requiring a large change in mass."},
+        {"q":"Two models have equal volume but different average densities. Which has greater mass?","choices":["The denser model","The less dense model","The longer model regardless of density"],"answer":0,"why":"At the same volume, more matter packed into that space means greater mass."},
+        {"q":"Why test several plausible body outlines for the same skeleton?","choices":["To eliminate the need for any density estimates","To see how missing tissue shapes affect the mass estimate","To make all mass methods produce one exact answer"],"answer":1,"why":"Different outlines tell researchers how much their answer depends on reconstructed tissue volume."},
+        {"q":"What would make a limb-bone method less certain for a giant dinosaur?","choices":["Its measurements were checked more than once","Both limb bones come from the same skeleton","Its predicted mass is far outside the range tested on living animals"],"answer":2,"why":"The relationship may not hold unchanged when extended far beyond the sizes used to establish it."},
+        {"q":"Why don't the contrasting Dreadnoughtus estimates by themselves settle its mass?","choices":["The methods rely on different assumptions","Taking their average removes all uncertainty","An older estimate is automatically more accurate"],"answer":0,"why":"Neither technique weighs the animal directly, so the assumptions need to be evaluated."}
+      ],
+      "howWeKnow":["Measurements of limb bones can be compared with mass and bone measurements from living animals.","Researchers also compare digital volume models, which gave substantially different results for Dreadnoughtus."],
+      "openQuestion":"How closely can independent methods agree on the mass of the largest known long-necked dinosaurs?",
+      "sources":[{"title":"Microraptor — Natural History Museum","url":"https://www.nhm.ac.uk/discover/dino-directory/microraptor.html"},{"title":"Tyrannosaurus — Natural History Museum","url":"https://www.nhm.ac.uk/discover/dino-directory/tyrannosaurus.html"},{"title":"Patagotitan — Natural History Museum","url":"https://www.nhm.ac.uk/discover/dino-directory/patagotitan.html"},{"title":"Downsizing a giant: re-evaluating Dreadnoughtus body mass — Biology Letters","url":"https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4528471/fullTextXML"},{"title":"A universal scaling relationship between body mass and proximal limb bone dimensions in quadrupedal terrestrial tetrapods — Europe PMC abstract","url":"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22A+universal+scaling+relationship+between+body+mass+and+proximal+limb+bone+dimensions+in+quadrupedal+terrestrial+tetrapods%22&resultType=core&format=json"}]
+    }
+  },
+  "dinosaur-family-trees": {
+    "2": {
+      "sections":{
+        "s1":[
+          "A family tree uses branches to show which dinosaurs were related.",
+          "A split points back to an ancestor shared by the branches.",
+          "An ancestor lived before the groups that came from it.",
+          "Two branch tips can show cousins without one coming from the other."
+        ],
+        "s2":[
+          "As dinosaur groups changed over time, they kept some features from earlier relatives.",
+          "Sauropods were a group of dinosaurs that included Diplodocus.",
+          "Many sauropods had long necks and tails.",
+          "Those shapes help tell their story, but scientists compare other bones too."
+        ],
+        "s3":[
+          "A trait is a feature, like the way a leg bone joins a hip.",
+          "Scientists compare many traits to see which ones different fossils share.",
+          "The same tooth shape could help two unrelated groups eat similar food.",
+          "Matching details from several parts of the body give a stronger clue."
+        ],
+        "s4":[
+          "A missing foot leaves scientists unable to compare its toes.",
+          "A new fossil might show toes that were missing from older finds.",
+          "Scientists can add the new clues and see if the tree changes.",
+          "Some early dinosaur branches are still hard to place."
+        ],
+        "s5":[
+          "Birds belong to a dinosaur branch called theropods.",
+          "Tyrannosaurus belongs to the wider theropod branch too.",
+          "Modern birds did not come from Tyrannosaurus itself.",
+          "Their branches meet farther back in dinosaur history."
+        ]
+      },
+      "words":{"ancestor":"an earlier animal from which later groups descend","Sauropods":"the dinosaur group with long-necked animals like Diplodocus","trait":"a feature that can be compared","theropods":"the dinosaur branch that includes birds"},
+      "quiz":[
+        {"q":"What does a split in a family tree show?","choices":["The size of two different dinosaurs","Two branches with shared ancestry","The places where the fossils were found"],"answer":1,"why":"A split links two descendant branches to an earlier ancestor."},
+        {"q":"Which is the stronger hint of a close relationship?","choices":["Several matching details in the hip, foot and jaw","A similar diet alone","Living in the same place alone"],"answer":0,"why":"Details from several parts of the body give scientists more evidence to compare."},
+        {"q":"What might a newly found foot do?","choices":["Prove that matching diets always mean close ancestry","Make skull comparisons unnecessary","Supply missing traits for a family tree"],"answer":2,"why":"Toe shapes and joints give scientists added clues for placing the dinosaur."},
+        {"q":"How are birds and Tyrannosaurus connected?","choices":["Modern birds descended directly from Tyrannosaurus","They share an earlier theropod ancestor","They are in separate branches with no dinosaur ancestor in common"],"answer":1,"why":"Both belong within theropods, but modern birds did not descend from Tyrannosaurus."}
+      ],
+      "howWeKnow":["Researchers compare features from many fossils rather than choosing branches by looks alone.","Birds fit within theropods because their skeletons share details with fossil members of that branch."],
+      "openQuestion":"",
+      "sources":[{"title":"Dinosaur classification — Wikipedia, MediaWiki extract","url":"https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Dinosaur_classification&format=json"},{"title":"How dinosaurs evolved into birds — Natural History Museum","url":"https://www.nhm.ac.uk/discover/how-dinosaurs-evolved-into-birds.html"}]
+    },
+    "3": {
+      "sections":{
+        "s1":[
+          "A phylogeny is a proposed history of how groups are related.",
+          "A branching diagram lets us draw that history as a tree.",
+          "A node is a split in the tree that represents a shared ancestor.",
+          "To compare two tips, trace them back to the node where their branches meet.",
+          "Tip positions on the page can change without changing the order in which branches split."
+        ],
+        "s2":[
+          "A character is a feature that scientists can compare, such as the shape of an ankle joint.",
+          "Some character differences arose as descendants changed over many generations.",
+          "Sauropods are the dinosaur group that includes long-necked forms such as Diplodocus.",
+          "A long neck is useful to describe a sauropod but cannot establish its family tree by itself.",
+          "That placement relies on patterns of characters across several parts of the skeleton."
+        ],
+        "s3":[
+          "A matrix is a table for recording which character forms each animal has.",
+          "A missing bone can leave a cell in the matrix unknown.",
+          "Unknown does not mean the animal lacked the feature.",
+          "Convergence happens when different branches independently develop similar features.",
+          "Considering characters from different body parts helps researchers check whether a resemblance tracks ancestry."
+        ],
+        "s4":[
+          "Theropods are the wider branch that contains both birds and Tyrannosaurus.",
+          "In the traditional tree, theropods branch closer to the long-necked dinosaur line than to the group containing Stegosaurus.",
+          "In 2017, a study comparing fossil features proposed a different arrangement.",
+          "That study linked theropods more closely with the group that includes Stegosaurus.",
+          "Later analyses have not settled which arrangement best explains the early fossil evidence.",
+          "New early skeletons could fill in character scores that are currently missing."
+        ],
+        "s5":[
+          "Archaeopteryx preserves a mix of birdlike and other dinosaur features from the late Jurassic.",
+          "Early bird fossils help document changes within the theropod branch.",
+          "They need not be the direct ancestors of modern birds to provide that evidence.",
+          "Modern birds and Tyrannosaurus share an ancestor that was already a theropod.",
+          "Uncertainty about deeper splits does not erase the evidence placing birds among theropods."
+        ]
+      },
+      "words":{"phylogeny":"a proposed history of how family branches are related","node":"a branch point that stands for a shared ancestor","character":"a feature that can be compared across animals","matrix":"a table that records information about each group","Convergence":"similar features evolving independently on different branches","Theropods":"the dinosaur branch that includes birds and Tyrannosaurus"},
+      "quiz":[
+        {"q":"If two tips swap sides around the same node, what happens to their relationship?","choices":["They share a more recent ancestor","They stop being related to each other","Their relationship stays the same"],"answer":2,"why":"The shared branch point matters, not the order of the tips on the page."},
+        {"q":"What should happen to a foot character when an entire fossil foot is missing?","choices":["Record it as unknown","Record the character as absent","Copy it from the closest-looking skull"],"answer":0,"why":"Missing evidence leaves a gap; it does not show which toes the animal had."},
+        {"q":"Similar teeth conflict with several shared hip and ankle features. What is worth testing?","choices":["Whether matching teeth must outweigh the other characters","Whether similar diets led to tooth shapes evolving separately","Whether dinosaurs lacking preserved teeth should be removed from the tree"],"answer":1,"why":"Convergence could explain why one character disagrees with other clues."},
+        {"q":"Which discovery would help most with the disputed early splits?","choices":["Another skeleton adding only traits already well documented in modern birds","A late dinosaur bone preserving only a feature shared by all competing groups","An early dinosaur skeleton with joints previously missing"],"answer":2,"why":"Newly visible characters near the disputed branches could help distinguish competing trees."},
+        {"q":"If an early bird fossil is a side branch, what can it still tell us?","choices":["Which combinations of traits existed within early theropods","The exact identity of the direct ancestor of living birds","That all its features passed unchanged into living birds"],"answer":0,"why":"A side branch can preserve character combinations from a stage in the wider group's history."}
+      ],
+      "howWeKnow":["A 2017 study compared fossil characters and recovered a different early tree from the traditional arrangement.","Late Jurassic fossils such as Archaeopteryx preserve combinations of traits used to place birds within theropods."],
+      "openQuestion":"Which early dinosaur family tree will best explain the evidence as more complete Triassic skeletons are discovered?",
+      "sources":[{"title":"Dinosaur classification — Wikipedia, MediaWiki extract","url":"https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Dinosaur_classification&format=json"},{"title":"How dinosaurs evolved into birds — Natural History Museum","url":"https://www.nhm.ac.uk/discover/how-dinosaurs-evolved-into-birds.html"},{"title":"A new hypothesis of dinosaur relationships and early dinosaur evolution — Europe PMC abstract","url":"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22A+new+hypothesis+of+dinosaur+relationships+and+early+dinosaur+evolution%22&resultType=core&format=json"}]
+    }
+  },
+  "dinosaur-feathers": {
+    "2": {
+      "sections":{
+        "s1":[
+          "An impression is a fossil mark that keeps the outline of something.",
+          "A feather impression can look like a thin shadow beside a skeleton.",
+          "Feathers are delicate and often disappear before they can leave marks.",
+          "Bare rock around a fossil does not always mean bare skin."
+        ],
+        "s2":[
+          "Sinosauropteryx had a coat that looked more like fuzz than a bird's wing.",
+          "Fossils show some of this fuzz along its back and tail.",
+          "The feathers were too simple to make wings like those of flying birds.",
+          "This tells us that feathers and flight do not always go together."
+        ],
+        "s3":[
+          "Scientists compare feather shapes on different fossils.",
+          "Some marks look like slender threads.",
+          "Others show a shaft, the narrow middle part of a feather.",
+          "A fossil can also preserve scales, small plates on the skin."
+        ],
+        "s4":[
+          "A soft coat can trap air and slow the loss of body heat.",
+          "Some dinosaurs may have stayed warmer that way.",
+          "Feathers could also help an animal blend into its surroundings.",
+          "A fossil shows the feathers, but it does not always reveal what they did."
+        ],
+        "s5":[
+          "Microraptor carried long feathers on its back legs as well as its arms.",
+          "Those feathers gave it more surface to push against the air.",
+          "Scientists think they helped Microraptor move through the air.",
+          "The fossils do not show exactly how the dinosaur held its legs in flight."
+        ]
+      },
+      "words":{"impression":"a mark that preserves an outline","shaft":"the middle stem that supports a feather","scales":"small plates that cover parts of an animal's skin"},
+      "quiz":[
+        {"q":"Why might a feathered dinosaur leave no visible feather marks?","choices":["Every fossil preserves its original skin covering","Only its bones were preserved","Feather marks form only beside wing bones"],"answer":1,"why":"Delicate feathers often disappear without leaving a fossil."},
+        {"q":"How could fuzz help a dinosaur on a chilly day?","choices":["By producing heat inside each strand","By letting more body heat escape","By holding a layer of air close to the skin"],"answer":2,"why":"Trapped air can slow the loss of heat."},
+        {"q":"What does one fossil patch of scales tell us?","choices":["That patch of skin had scales","The animal had no feathers anywhere","Every dinosaur in the area had scales"],"answer":0,"why":"A patch only tells us about the body part it preserves."},
+        {"q":"Which find helps explain why Microraptor is called four-winged?","choices":["Two feathered arms and two bare legs","Long feathers on its arms and legs","Long feathers on its arms and tail only"],"answer":1,"why":"Long feathers gave both pairs of limbs a broad surface."}
+      ],
+      "howWeKnow":["Fossils of Sinosauropteryx preserve traces of fuzz around parts of the skeleton.","Microraptor fossils show where long feathers grew on both the front and back limbs."],
+      "openQuestion":"",
+      "sources":[{"title":"Dinosaurs Evolved Feathers for Far More Than Flight — Smithsonian Magazine","url":"https://www.smithsonianmag.com/science-nature/dinosaurs-evolved-feathers-for-far-more-than-flight-180985012/"}]
+    },
+    "3": {
+      "sections":{
+        "s1":[
+          "An impression is a mark that preserves the shape of something that touched soft sediment.",
+          "Feather traces can show up as dark outlines in the rock bordering a fossil skeleton.",
+          "Plumage means the feathers that cover an animal.",
+          "Plumage is less likely to survive as a fossil than thick bones or teeth.",
+          "A fossil without feather traces is therefore not enough to establish that the animal had no feathers."
+        ],
+        "s2":[
+          "Sinosauropteryx lived about 124 million years ago.",
+          "Its fossils preserve filaments, thin strands that form a fuzzy covering.",
+          "The preserved fuzz follows parts of the neck, back and tail.",
+          "The strands did not make the broad surfaces seen in modern birds' flight feathers.",
+          "Sinosauropteryx shows that a dinosaur could have feathers without being a bird."
+        ],
+        "s3":[
+          "Psittacosaurus had scaly skin and long bristles on its tail.",
+          "Those bristles resemble simple feathers, but their evolutionary relationship remains uncertain.",
+          "Different coverings can occupy different zones of one animal's body.",
+          "A single fossil patch limits what we can say to the region it represents.",
+          "The plant eater Tianyulong also preserves traces of a strandlike covering.",
+          "Its distant relationship to birds leaves open whether similar coverings arose independently."
+        ],
+        "s4":[
+          "Insulation is a material or layer that slows heat loss.",
+          "Fluffy feathers insulate by holding pockets of still air near the body.",
+          "The large predator Yutyrannus had traces of fuzzy plumage.",
+          "The extent of that covering fits the idea that its fuzz helped retain heat.",
+          "Feathers used for display or camouflage are other possibilities in different dinosaurs."
+        ],
+        "s5":[
+          "Microraptor lived about 125 million years ago, after the earliest known birds.",
+          "Its long feathers extended from both the forelimbs and hind limbs.",
+          "Aerodynamics is the study of how air moves around objects.",
+          "Wind tunnel tests suggested that several plausible leg positions worked about equally well for gliding.",
+          "The fossils constrain possible limb positions but do not record the exact movements Microraptor used."
+        ]
+      },
+      "words":{"impression":"a mark in sediment or rock that preserves a shape","Plumage":"an animal's covering of feathers","filaments":"slender threads or strands","Insulation":"a layer that slows the movement of heat","Aerodynamics":"the study of how air flows around objects"},
+      "quiz":[
+        {"q":"Why is a fossil with no visible body covering weaker evidence than one with a clear feather outline?","choices":["Feathers may disappear before they leave a fossil","Scales always preserve better than feathers at every site","A bare skeleton records the whole original skin surface"],"answer":0,"why":"Absence of a preserved trace does not establish absence of the living feature."},
+        {"q":"What does a specimen with scales in one patch and fuzz in another suggest?","choices":["One patch must have come from a different species","A single animal could have different coverings in different places","The entire body must have been covered equally in fuzz and scales"],"answer":1,"why":"Different kinds of covering can occur on different parts of the same body."},
+        {"q":"Which test would best explore what Microraptor's leg feathers did in the air?","choices":["Test one model without hind-limb feathers or comparison models","Compare leg bone lengths without reconstructing feather surfaces","Compare models with the feathered hind limbs held at different angles"],"answer":2,"why":"Changing limb angles in a model tests how each position affects airflow and force."},
+        {"q":"Why is the discovery of fuzzy Yutyrannus relevant to feather function?","choices":["It shows that a large flightless animal could use fuzz for something other than flight","It proves that thick plumage always evolved for display","It shows that feather fossils reveal exact body temperature"],"answer":0,"why":"Its body size and fuzzy covering make nonflight functions such as insulation worth considering."},
+        {"q":"What would help distinguish a shared origin from separate origins of fuzzy coverings?","choices":["More fossils from just one already well-sampled species","Well-preserved body coverings on early fossils from several branches","A longer list of living birds without flight"],"answer":1,"why":"Comparing early branches can show how far back similar structures extend and where they occur."}
+      ],
+      "howWeKnow":["Fossil traces outline fuzz in Sinosauropteryx and longer specialized feathers on the limbs of Microraptor.","Researchers used wind tunnel tests and flight simulations to compare possible gliding positions for Microraptor."],
+      "openQuestion":"Did the earliest dinosaurs have a shared filamentous covering, or did similar coverings evolve separately in different groups?",
+      "sources":[{"title":"Dinosaurs Evolved Feathers for Far More Than Flight — Smithsonian Magazine","url":"https://www.smithsonianmag.com/science-nature/dinosaurs-evolved-feathers-for-far-more-than-flight-180985012/"},{"title":"Aerodynamic performance of the feathered dinosaur Microraptor and the evolution of feathered flight — Europe PMC abstract","url":"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22Aerodynamic%20performance%20of%20the%20feathered%20dinosaur%20Microraptor%22&resultType=core&format=json"}]
+    }
+  },
+  "dinosaur-eggs-and-nests": {
+    "2": {
+      "sections":{
+        "s1":[
+          "A bit of eggshell can keep its curve after it turns into a fossil.",
+          "Small holes called pores can help scientists recognize the shell.",
+          "An embryo is a young animal still growing inside an egg.",
+          "Tiny embryo bones can show what kind of animal grew inside that shell."
+        ],
+        "s2":[
+          "All the eggs laid together in one group form a clutch.",
+          "Some dinosaur clutches had eggs set around an empty middle.",
+          "Some had very little space in the center.",
+          "A wide opening could give a heavy adult room without resting on the eggs."
+        ],
+        "s3":[
+          "A fossil from Mongolia shows an adult Citipati over a group of eggs.",
+          "Its arms reached out to either side of the nest.",
+          "That pose is like the way some birds cover their eggs.",
+          "It makes caring for the eggs a good explanation for the pose."
+        ],
+        "s4":[
+          "Adult birds can share body heat while sitting over eggs.",
+          "Citipati may have warmed or shaded eggs from above.",
+          "Young Maiasaura bones in nests suggest that some young spent time there after hatching.",
+          "Those bones alone cannot show if an adult brought food."
+        ],
+        "s5":[
+          "Not every nest fossil has adult bones nearby.",
+          "Even if an adult is nearby, it might not have laid the eggs.",
+          "Finding an embryo inside an egg ties the animal directly to that egg.",
+          "Most fossils do not keep such a clear clue."
+        ]
+      },
+      "words":{"pores":"tiny openings in a surface","embryo":"a young animal growing before it hatches","clutch":"a set of eggs laid together"},
+      "quiz":[
+        {"q":"What might a wide opening in an egg ring allow?","choices":["A heavy adult could rest without pressing on the eggs","All the eggs could touch the center","An adult could lay every egg on top of another"],"answer":0,"why":"The opening leaves a spot for the adult's weight away from the shells."},
+        {"q":"What makes the Citipati pose a clue to egg care?","choices":["The fossil is from far away","The adult's arms stretched over the eggs","The floor beneath the nest was flat"],"answer":1,"why":"Some birds use a similar position when covering their eggs."},
+        {"q":"Which find best shows what was growing in an egg?","choices":["A fossil leaf by the shell","An adult's tooth several steps away","Tiny bones preserved inside the shell"],"answer":2,"why":"Bones inside the shell can belong to the embryo itself."},
+        {"q":"Why don't young Maiasaura bones alone prove adults fed them?","choices":["They show who was in the nest, not how food arrived","They show the adults ate only leaves","They show the nest was used before any young hatched"],"answer":0,"why":"A nest can preserve young animals without recording their meals or the adults' actions."}
+      ],
+      "howWeKnow":["A Mongolian fossil preserves the position of an adult Citipati and the eggs beneath it.","Shell structure and embryo bones give different clues about eggs and their makers."],
+      "openQuestion":"",
+      "sources":[{"title":"Were dinosaurs good parents? — Natural History Museum","url":"https://www.nhm.ac.uk/discover/were-dinosaurs-good-parents.html"},{"title":"Dinosaur egg — Wikipedia, MediaWiki extract","url":"https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Dinosaur+egg&format=json"}]
+    },
+    "3": {
+      "sections":{
+        "s1":[
+          "An embryo is a developing animal that has not yet hatched.",
+          "Fossil eggs sometimes preserve an embryo's bones within the shell.",
+          "Porosity describes how much open space a material contains in tiny holes, or pores.",
+          "Pores allow gases to move between the embryo and the air outside.",
+          "Buried eggs generally have shells that allow faster gas exchange than eggs laid in open nests.",
+          "Microscopic shell layers and pores together help distinguish eggshell from a similarly shaped stone.",
+          "A fossil egg can be informative even if its contents were not preserved."
+        ],
+        "s2":[
+          "A clutch is a group of eggs laid together.",
+          "Egg clutches from some birdlike dinosaurs preserve a ring with a gap at the center.",
+          "The middle of some smaller nests has little or no open space.",
+          "Some very large members of this dinosaur group may have exceeded 1,000 kilograms.",
+          "A wider gap could let a heavy adult rest inside the ring without putting its weight on the eggs."
+        ],
+        "s3":[
+          "Brooding means covering eggs or young with the body.",
+          "A roughly 75-million-year-old fossil from Mongolia preserves Citipati in a brooding position.",
+          "The adult's forelimbs extend to either side above the eggs.",
+          "The arrangement resembles how some modern birds spread their wings while covering a clutch.",
+          "The fossil preserves a posture, but not how long the adult held it."
+        ],
+        "s4":[
+          "Incubation means keeping eggs in conditions that let embryos grow.",
+          "An adult above a nest could affect how much sun or heat reaches the eggs.",
+          "The Citipati fossil cannot distinguish the relative importance of warming and shielding.",
+          "Young Maiasaura fossils preserved in nesting areas suggest some young remained near their nests after hatching.",
+          "That is different from direct evidence that an adult delivered food."
+        ],
+        "s5":[
+          "An ootaxon is a named fossil egg group based on features of the eggs themselves.",
+          "Eggs can be sorted this way even if no bones identify the dinosaur that laid them.",
+          "An embryo with distinctive bones can connect an egg type with a dinosaur group.",
+          "An adult skeleton found merely near eggs provides a less direct link.",
+          "Combining shell details with bones from inside eggs gives stronger evidence than using shell shapes alone."
+        ]
+      },
+      "words":{"embryo":"a developing animal before hatching","Porosity":"how much empty space a material has in tiny openings","clutch":"a set of eggs laid together","Brooding":"covering eggs or young with the body","Incubation":"maintaining conditions in which embryos can develop","ootaxon":"a named group of fossil eggs based on their features"},
+      "quiz":[
+        {"q":"If bigger adults needed to keep their weight off the shells, what pattern would support that idea?","choices":["Smaller central gaps in the largest nests","Identical central gaps across all nest sizes","Wider central gaps in nests of heavier adults"],"answer":2,"why":"A wider opening would offer more room for a heavy adult without directly loading the eggs."},
+        {"q":"Why is an embryo stronger evidence for the egg maker than a loose adult bone nearby?","choices":["The embryo's bones are directly associated with that egg","An adult bone can never be identified","Young animals always have larger bones than adults"],"answer":0,"why":"Bones still enclosed in the shell identify the developing animal much more directly."},
+        {"q":"What can the Citipati posture support without settling?","choices":["That the eggs all hatched at once","That the adult covered the eggs, without proving its main purpose","That all dinosaur groups incubated eggs exactly the same way"],"answer":1,"why":"The position shows how the adult was arranged, but not whether its main role was warming or shielding."},
+        {"q":"A round stone and a shell fragment are both curved. Which observation best separates them?","choices":["Both came from the same site","The stone is slightly darker","The fragment has consistent shell layers and tiny pores"],"answer":2,"why":"Shell structure and openings are more diagnostic than a rounded shape alone."},
+        {"q":"Which find would most strengthen the case that adults brought food to young at a nest?","choices":["Repeated food remains in nests containing young, beyond what nearby sediments would explain","A larger nest containing only unhatched eggs","One young animal found in a different rock layer"],"answer":0,"why":"Repeated food traces concentrated with nestlings would help distinguish food delivery from chance association."}
+      ],
+      "howWeKnow":["A Mongolian fossil preserves Citipati over a clutch with its forelimbs spread.","Researchers compare shell pores with living animals' eggs to investigate ancient nesting conditions.","Embryo bones inside fossil eggs can identify their dinosaur group more directly than nearby adult bones."],
+      "openQuestion":"How much did brooding adults warm their eggs compared with shielding them from the sun?",
+      "sources":[{"title":"Were dinosaurs good parents? — Natural History Museum","url":"https://www.nhm.ac.uk/discover/were-dinosaurs-good-parents.html"},{"title":"Dinosaur egg — Wikipedia, MediaWiki extract","url":"https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Dinosaur+egg&format=json"}]
+    }
+  },
+  "how-dinosaur-bodies-worked": {
+    "2": {
+      "sections":{
+        "s1":[
+          "Growth rings are marks that can form inside a bone as its growth slows.",
+          "These marks can hold clues about how the animal grew.",
+          "A trackway is a trail of fossil prints.",
+          "Tracks show where feet landed rather than how bones grew."
+        ],
+        "s2":[
+          "A growth spurt is a time when an animal grows much faster than before.",
+          "Older studies suggested that Tyrannosaurus grew especially quickly during its teen years.",
+          "A newer study suggests its fast-growing years lasted longer than scientists once thought.",
+          "Counting faint bone marks differently can change the estimated growth schedule.",
+          "Not every dinosaur grew as fast or followed the same schedule."
+        ],
+        "s3":[
+          "Wide spaces between rings can show that more bone formed between slowdowns.",
+          "Narrow spaces can show that the bone added less in that time.",
+          "A trail of prints can sometimes show both front and back feet touching down.",
+          "That tells us how the maker moved while leaving that trail."
+        ],
+        "s4":[
+          "Bone rings can record growth over several years.",
+          "A single trail records a much shorter stretch of life.",
+          "Neither kind of clue works like a thermometer.",
+          "A fast-growing bone does not tell us an animal's exact temperature."
+        ],
+        "s5":[
+          "A plant eater might leave larger footprints and smaller prints from its front feet.",
+          "Matching pairs of these prints help show when it walked on four feet.",
+          "A separate trail may show only the back feet.",
+          "Scientists also check whether the ground could have failed to hold shallow front prints."
+        ]
+      },
+      "words":{"Growth rings":"lines inside bone that mark slowdowns in growth","trackway":"a trail of preserved steps","growth spurt":"an interval when an animal grows especially quickly"},
+      "quiz":[
+        {"q":"Which clue is best for comparing bone growth at different times?","choices":["Spaces between growth rings","The outer length of one adult bone alone","The total size of one footprint alone"],"answer":0,"why":"Ring spacing can show how much bone was added between slowdowns."},
+        {"q":"What best supports walking on four feet for part of a trail?","choices":["Four isolated prints pointing in different directions","Repeating prints from both front and back feet","A single deep print that is wider than usual"],"answer":1,"why":"A repeating pattern links the two kinds of prints to the same animal's steps."},
+        {"q":"What does a trackway capture best?","choices":["An animal's whole life span","Its fastest year of growth","The steps it took across that patch of ground"],"answer":2,"why":"A trackway records a short event, not years of life."},
+        {"q":"Why doesn't a trail without front prints always prove two-footed walking?","choices":["The front feet might have left marks too shallow to survive","Front prints are always hidden inside back prints","Only the deepest prints count as evidence"],"answer":0,"why":"How well the ground preserves marks affects the tracks we can see."}
+      ],
+      "howWeKnow":["Researchers compare marks in several Tyrannosaurus bones to test different growth schedules.","Fossil tracksites preserve the order of steps, so researchers can look for repeating print patterns.","Computer models show that firm ground may fail to keep some footmarks."],
+      "openQuestion":"",
+      "sources":[{"title":"Prolonged growth and extended subadult development in the Tyrannosaurus rex species complex revealed by expanded histological sampling and statistical modeling — PeerJ, 2026","url":"https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12811967/fullTextXML"},{"title":"Dinosaur Ridge Trail — Dinosaur Ridge","url":"https://dinoridge.org/visit-dinosaur-ridge/dinosaur-ridge-trail/"},{"title":"Dinosaur Ridge — Wikipedia, MediaWiki extract","url":"https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Dinosaur+Ridge&format=json"},{"title":"Physiology of dinosaurs — Wikipedia, MediaWiki extract","url":"https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Physiology+of+dinosaurs&format=json"},{"title":"The 'Goldilocks' effect: preservation bias in vertebrate track assemblages — Europe PMC abstract","url":"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3AGoldilocks+AND+FIRST_PDATE%3A%5B2010-01-01+TO+2013-12-31%5D&resultType=core&format=json&pageSize=100"}]
+    },
+    "3": {
+      "sections":{
+        "s1":[
+          "Bone histology is the study of bone tissue under magnification.",
+          "A slice of fossil bone can preserve marks left when growth slowed.",
+          "A trace fossil records an animal's activity instead of part of its body.",
+          "A trackway is a sequence of prints from an animal moving across a surface.",
+          "Bone histology and trackways let us ask about changes on very different time scales."
+        ],
+        "s2":[
+          "SUE is a Tyrannosaurus specimen that lived about 67 million years ago.",
+          "An older museum account estimated SUE reached full size at about 19 years.",
+          "A 2026 study compared growth records from 17 Tyrannosaurus individuals.",
+          "Its preferred model suggested growth nearly stopped at ages between about 35 and 40 years.",
+          "Faint marks visible under specially filtered light changed the age estimates.",
+          "The model treated each counted mark as representing a separate year.",
+          "These assumptions need testing before any growth schedule can be considered settled.",
+          "Some sampled animals' exact species assignments are also debated."
+        ],
+        "s3":[
+          "When growth marks represent similar spans of time, a wider gap indicates more bone growth during that span.",
+          "A gap measures growth in that bone rather than mass gained across the whole body.",
+          "Stride length is the distance from one foot's print to its next print.",
+          "A change in stride length can help identify a change in how the animal was moving.",
+          "Footprint size and the condition of the ground matter when comparing different trails."
+        ],
+        "s4":[
+          "Metabolism is the set of processes that use energy and keep a body working.",
+          "Fast growth requires resources, so it gives researchers a clue about energy use.",
+          "Growth rate alone does not reveal exactly how much heat a dinosaur generated.",
+          "A trackway does not give a temperature reading either.",
+          "Dinosaur groups may have differed in how their energy use compared with that of living animals."
+        ],
+        "s5":[
+          "Dinosaurs left tracks in rock now exposed on the Colorado site known as Dinosaur Ridge.",
+          "Some of the site's tracks have been linked to ornithopods, a group of plant-eating dinosaurs.",
+          "A repeating pattern of front and rear prints supports walking on four feet while making that trail.",
+          "Missing front prints are harder to interpret if shallow marks did not preserve.",
+          "Even a clear trail records only the steps taken on that surface."
+        ]
+      },
+      "words":{"Bone histology":"the study of bone tissue at a small scale","trace fossil":"a fossil record of what an animal did","trackway":"a series of preserved prints left during movement","Stride length":"the distance between two successive prints of the same foot","Metabolism":"the processes that turn resources into usable energy and keep the body working","ornithopods":"a group of plant-eating dinosaurs"},
+      "quiz":[
+        {"q":"Two gaps between growth marks cover equal spans. What does a wider gap support?","choices":["More bone formed in that interval","The whole body gained exactly twice as much mass","The animal necessarily maintained a higher body temperature"],"answer":0,"why":"Spacing measures how much growth took place between the marks in that bone."},
+        {"q":"Which evidence best tests whether one individual's growth pattern was typical for its species?","choices":["Additional sections of only that individual's bone","Growth records from several members of the same species","One adult skeleton from a different dinosaur group"],"answer":1,"why":"Comparing several individuals helps separate a common growth pattern from one animal's history."},
+        {"q":"A trail crosses from soft mud into firm sediment and loses its front prints. What should be considered?","choices":["The missing prints alone prove a change to two-footed walking","The ground change rules out any preservation effect","The firmer surface may not have kept shallow front prints"],"answer":2,"why":"A change in preservation can make prints disappear even if the animal walks the same way."},
+        {"q":"Why not use a fast growth interval to assign an exact body temperature?","choices":["Growth is linked to energy use but does not measure temperature directly","Every dinosaur grew at the same rate regardless of conditions","Twice the ring spacing always means twice the body temperature"],"answer":0,"why":"Bone growth constrains some possibilities without telling us precisely how the animal regulated heat."},
+        {"q":"Which comparison most directly tests a change in stride during one trail?","choices":["Distances between a left print and the following right print","Distances between repeated prints of the same foot along the trail","Depths of successive prints without measuring their spacing"],"answer":1,"why":"Tracking the same foot over several steps gives comparable stride measurements."}
+      ],
+      "howWeKnow":["A 2026 study compared bone growth marks from 17 Tyrannosaurus individuals and tested four ways of counting those marks.","Tracks at Dinosaur Ridge show where feet touched the ground during short stretches of movement.","Computer simulations show that foot pressure and ground firmness affect whether a track forms."],
+      "openQuestion":"How much did resting energy use differ among dinosaur groups of similar body size?",
+      "sources":[{"title":"SUE the T. rex — Field Museum, older growth estimates","url":"https://www.fieldmuseum.org/blog/sue-t-rex"},{"title":"Prolonged growth and extended subadult development in the Tyrannosaurus rex species complex revealed by expanded histological sampling and statistical modeling — PeerJ, 2026","url":"https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12811967/fullTextXML"},{"title":"Dinosaur Ridge Trail — Dinosaur Ridge","url":"https://dinoridge.org/visit-dinosaur-ridge/dinosaur-ridge-trail/"},{"title":"Dinosaur Ridge — Wikipedia, MediaWiki extract","url":"https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Dinosaur+Ridge&format=json"},{"title":"Physiology of dinosaurs — Wikipedia, MediaWiki extract","url":"https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Physiology+of+dinosaurs&format=json"},{"title":"The 'Goldilocks' effect: preservation bias in vertebrate track assemblages — Europe PMC abstract","url":"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3AGoldilocks+AND+FIRST_PDATE%3A%5B2010-01-01+TO+2013-12-31%5D&resultType=core&format=json&pageSize=100"}]
+    }
+  }
+}

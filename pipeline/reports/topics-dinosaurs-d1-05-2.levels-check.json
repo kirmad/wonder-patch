@@ -1,0 +1,105 @@
+{
+  "digest": "aa4657926c1cf893367d140c89c11a824ed6615c7dab3cb065622df7d96b99e8",
+  "entries": {
+    "almas": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Pei and colleagues, 2017: Osteology of a New Late Cretaceous Troodontid Specimen from Ukhaa Tolgod (museum-hosted original paper)",
+          "url": "https://digitallibrary.amnh.org/server/api/core/bitstreams/047937da-a0da-4306-957c-2da671a3a001/content"
+        },
+        {
+          "title": "Almas ukhaa (Wikipedia text independently read through MediaWiki API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Almas_ukhaa&format=json"
+        }
+      ],
+      "fixes": [
+        "Qualified growth-stage language and the Level 2 quiz explanation: Pei et al. found both immature features and evidence of near-adult size, while bone sections could not establish maturity.",
+        "Added the original paper's distinction between the Ukhaa Tolgod beds and the Djadokhta Formation in its strict geographic sense.",
+        "Narrowed the snout definition to the front of the face and linked both levels directly to the independently read museum paper."
+      ],
+      "uncertain": [
+        "Exact maturity and typical adult skull size remain uncertain; the approximately eight-centimeter skull belongs to one specimen (Pei et al., 2017).",
+        "Diet and exact running speed are not established; the nearby shell fragments can be classified structurally without proving that Almas laid them (Pei et al., 2017; Wikipedia)."
+      ],
+      "level1Differences": []
+    },
+    "ambopteryx": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Ambopteryx (Wikipedia anatomy, classification, specimen and locality)",
+          "url": "https://en.wikipedia.org/wiki/Ambopteryx"
+        },
+        {
+          "title": "Wang and colleagues, 2019: A new Jurassic scansoriopterygid and the loss of membranous wings in theropod dinosaurs (Nature abstract through Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31068719&format=json&resultType=core"
+        },
+        {
+          "title": "Dececchi and colleagues, 2020: Aerodynamics Show Membrane-Winged Theropods Were a Poor Gliding Dead-end (complete iScience text)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7756141/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Rephrased Level 2 gliding without implying that wings supply forward propulsion or that the animal deliberately tried a movement.",
+        "Added the roles of gravitational energy and lift in Level 3 to explain gliding and support the aerodynamic reasoning questions.",
+        "Removed the unverified description of the membrane as stretchy: the flight study did not reconstruct its material properties.",
+        "Replaced inaccessible publisher and article-page links with the exact independently read abstract and full-text API sources."
+      ],
+      "uncertain": [
+        "The flight analysis supports limited gliding and makes powered flight highly unlikely, not an absolute impossibility under every assumption (Dececchi et al., 2020).",
+        "Complete wing outline, attachment geometry and membrane properties remain incompletely known; modeled performance depends on reconstruction and body mass (Dececchi et al., 2020)."
+      ],
+      "level1Differences": []
+    },
+    "changzhousaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Changzhousaurus (Wikipedia specimen, measurements, feather traces and uncertain classification)",
+          "url": "https://en.wikipedia.org/wiki/Changzhousaurus"
+        },
+        {
+          "title": "Xu, 2026: A new feathered dinosaur from Early Cretaceous of northern China highlighting the complexity of early pennaraptoran evolution (publisher's bilingual abstract)",
+          "url": "https://www.vertpala.ac.cn/CN/10.19615/j.cnki.2096-9899.260616"
+        }
+      ],
+      "fixes": [
+        "Scoped the Level 2 length to the known specimen and explained its paravian classification.",
+        "Added evidence of incomplete maturity to both levels rather than leaving the specimen's size open to interpretation as a fixed adult size (Wikipedia's account of Xu, 2026).",
+        "Defined primaries as feathers attached to the hand portion of the wing, not generically to the arm.",
+        "Replaced the unread news citation with the independently read original publication abstract."
+      ],
+      "uncertain": [
+        "Exact placement within Paraves remains unresolved: Xu discusses conflicting skeletal traits and favors an early deinonychosaurian position without a formal family-tree analysis (publisher abstract; Wikipedia).",
+        "Feather surfaces do not by themselves demonstrate sustained flapping flight or the tail fan's behavioral function; the text retains these limits (Xu, 2026; Wikipedia).",
+        "Detailed feather and claw measurements were checked against Wikipedia's account of the description; the publisher page supplied the original abstract rather than the complete paper."
+      ],
+      "level1Differences": []
+    },
+    "daliansaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Shen and colleagues, 2017: A New Troodontid Dinosaur from the Lower Cretaceous Yixian Formation of Liaoning Province, China (University of Edinburgh manuscript)",
+          "url": "https://www.pure.ed.ac.uk/ws/files/41311178/shen_2003_F_.pdf"
+        },
+        {
+          "title": "Daliansaurus (Wikipedia anatomy, preservation and later bone-histology findings)",
+          "url": "https://en.wikipedia.org/wiki/Daliansaurus"
+        }
+      ],
+      "fixes": [
+        "Replaced the unqualified adult interpretation with the distinction between the original vertebral-fusion inference and later microscopic evidence that growth had not completely stopped (original description; Wikipedia's histology review).",
+        "Specified that the metatarsals were unusually long relative to the thigh bone, preserving the original study's proportional comparison.",
+        "Separated the flexor-tubercle definition from the observation that the fourth claw's attachment bump was weakly developed."
+      ],
+      "uncertain": [
+        "The specimen was probably near full size, but skeletal fusion alone does not establish completed growth; the later histology result was independently checked through Wikipedia rather than the complete histology paper.",
+        "Feathers are inferred from relatives rather than preserved on this specimen, and the enlarged outer claw's exact function remains unknown (original description; Wikipedia).",
+        "Occurrence of several troodontids in the Lujiatun beds does not establish that they all coexisted locally (Shen et al., 2017)."
+      ],
+      "level1Differences": []
+    }
+  }
+}

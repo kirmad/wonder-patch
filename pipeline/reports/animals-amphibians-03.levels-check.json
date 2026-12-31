@@ -1,0 +1,157 @@
+{
+  "digest": "e6ead8baace587c52fc2766f82cfe61ab6524de6ee940e6105c21b66f77d38d1",
+  "entries": {
+    "spotted-salamander": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Ambystoma maculatum",
+          "url": "https://animaldiversity.org/accounts/Ambystoma_maculatum/"
+        },
+        {
+          "title": "Amphibian Species of the World: Ambystoma maculatum",
+          "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Caudata/Ambystomatidae/Ambystoma/Ambystoma-maculatum"
+        },
+        {
+          "title": "Europe PMC abstract: Intracellular invasion of green algae in a salamander host",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.1018259108&format=json&resultType=core"
+        },
+        {
+          "title": "Europe PMC abstract: Transcriptome analysis illuminates the nature of the intracellular interaction in a vertebrate-algal symbiosis",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.7554/elife.22054&format=json&resultType=core"
+        },
+        {
+          "title": "Wikipedia: Spotted salamander, MediaWiki extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Spotted_salamander&format=json"
+        }
+      ],
+      "fixes": [
+        "Replaced several implausible quiz distractors with relevant misconceptions and confounded comparisons; retained independently checked answer positions and explanations."
+      ],
+      "uncertain": [
+        "The 2011 imaging and DNA evidence establishes intracellular algae, not a nutritional benefit there; the 2017 abstract reports stressed intracellular algae. Retained the distinction between egg-covering oxygen production and unresolved intracellular effects."
+      ],
+      "level1Differences": [
+        "Qualify rainy spring breeding nights by location: Animal Diversity Web reports egg laying from late December in the south to early May in Nova Scotia.",
+        "Describe two rows of spots as usual rather than universal: Animal Diversity Web documents rare unspotted individuals."
+      ]
+    },
+    "hellbender": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Cryptobranchus alleganiensis",
+          "url": "https://animaldiversity.org/accounts/Cryptobranchus_alleganiensis/"
+        },
+        {
+          "title": "Amphibian Species of the World: Cryptobranchus alleganiensis",
+          "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Caudata/Cryptobranchidae/Cryptobranchus/Cryptobranchus-alleganiensis"
+        },
+        {
+          "title": "GBIF species match: Cryptobranchus alleganiensis",
+          "url": "https://api.gbif.org/v1/species/match?name=Cryptobranchus%20alleganiensis"
+        },
+        {
+          "title": "Europe PMC full text: Modulation of Paternal Care Behaviors in Response to Stream Conditions by Eastern Hellbenders",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11925150/fullTextXML"
+        },
+        {
+          "title": "Europe PMC abstract: Depleted Dissolved Oxygen Concentrations Impair the Embryonic and Early Larval Development of Eastern Hellbenders",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1002/jez.70064&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Clarified that dissolved oxygen is gas distributed through water, not merely mixed-in bubbles.",
+        "Separated the experimental oxygen measurement from the control comparison and explained control in plain words.",
+        "Improved quiz distractors to distinguish shelter availability, skin breathing, direct oxygen measurements and the limits of laboratory evidence."
+      ],
+      "uncertain": [
+        "ASW retains Appalachian and Ozark populations within Cryptobranchus alleganiensis while discussing proposed species splits; retained this explicit broad scope and the GBIF-confirmed Amphibia, Caudata and Cryptobranchidae classification.",
+        "The camera study associates lower oxygen with increased fanning but does not establish how completely fathers protect eggs during sustained low oxygen; retained the unresolved question.",
+        "The older university account says larvae receive no care, but the newer camera paper reports males remaining with eggs and larvae into spring and states that their later importance to larval survival is unknown. Level 1's continued nest attendance should not be rejected using the older account alone."
+      ],
+      "level1Differences": [
+        "Broaden the egg-count statement or identify a local sample: Animal Diversity Web reports 150 to 450 eggs per female, not just 150 to 200; the camera paper also distinguishes a female's contribution from nests receiving multiple females' eggs.",
+        "Do not give 60 centimeters as the maximum: Animal Diversity Web records individuals reaching 73.66 centimeters, so an approximate upper length of 74 centimeters is better supported."
+      ]
+    },
+    "eastern-newt": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Notophthalmus viridescens",
+          "url": "https://animaldiversity.org/accounts/Notophthalmus_viridescens/"
+        },
+        {
+          "title": "Amphibian Species of the World: Notophthalmus viridescens",
+          "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Caudata/Salamandridae/Pleurodelinae/Notophthalmus/Notophthalmus-viridescens"
+        },
+        {
+          "title": "GBIF species match: Notophthalmus viridescens",
+          "url": "https://api.gbif.org/v1/species/match?name=Notophthalmus%20viridescens"
+        },
+        {
+          "title": "Europe PMC abstract: Use of a specialized magnetoreception system for homing by the eastern red-spotted newt",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1242/jeb.188.1.275&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Specified midge larvae as the aquatic prey, rather than describing adult midges as developing in water; Animal Diversity Web identifies midge larvae as important adult-newt food.",
+        "Revised weak quiz distractors about warning colors, woodland loss and populations without efts while preserving correct answer positions."
+      ],
+      "uncertain": [
+        "ASW documents disagreement over named subspecies; retained the species-wide scope and called the red-spotted animals a regional form rather than asserting universally accepted subspecies boundaries.",
+        "The 1994 abstract distinguishes homeward orientation from shoreward orientation under long-wavelength light. Retained the narrower homeward result and did not extrapolate its laboratory effect to all outdoor navigation."
+      ],
+      "level1Differences": [
+        "Replace the universal water-to-eft-to-water sequence with a usual pattern: Animal Diversity Web describes populations that skip the eft stage, retain larval traits into reproductive maturity, or remain mainly terrestrial as adults.",
+        "Qualify the magnetic homing claim: the cited experiments concern the eastern red-spotted form under controlled light and magnetic conditions, not demonstrated reliance by every eastern newt navigating outdoors."
+      ]
+    },
+    "ringed-caecilian": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Amphibian Species of the World: Siphonops annulatus",
+          "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Gymnophiona/Siphonopidae/Siphonops/Siphonops-annulatus"
+        },
+        {
+          "title": "Europe PMC abstract: One hundred million years of skin feeding? Extended parental care in a Neotropical caecilian",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMC2610157&format=json&resultType=core"
+        },
+        {
+          "title": "Europe PMC abstract: Milk provisioning in oviparous caecilian amphibians",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1126/science.adi5379&format=json&resultType=core"
+        },
+        {
+          "title": "Europe PMC full text: Skin gland concentrations adapted to different evolutionary pressures in the head and posterior regions of Siphonops annulatus",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5824806/fullTextXML?format=xml"
+        },
+        {
+          "title": "Europe PMC full text: Morphological Evidence for an Oral Venom System in Caecilian Amphibians",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7385905/fullTextXML?format=xml"
+        },
+        {
+          "title": "Wikipedia: Siphonops annulatus, MediaWiki extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Siphonops_annulatus&format=json"
+        }
+      ],
+      "fixes": [
+        "Removed the unconfirmed 40-millimeter hatchling measurement, pale coloration, relative head width and specific egg-and-hatchling coiling observation; replaced them with independently supported post-hatching care and the 2024 captive observations.",
+        "Replaced the unconfirmed skin-fat claim with the directly supported role of maternal skin as food; retained the independently verified fat-rich milk claim in the supporting evidence.",
+        "Defined hatchling in Level 2 sections and distinguished captive feeding observations from unresolved wild-nest patterns in Level 3.",
+        "Adjusted howWeKnow to the observations and tooth specializations actually supported by the accessible 2008 abstract, without claiming verified filming methods.",
+        "Added the independently read MediaWiki extract supporting spoon-shaped teeth and the captive setting; improved evidence-reasoning quiz distractors."
+      ],
+      "uncertain": [
+        "The 2008 full text was inaccessible through the attempted journal and repository routes; its abstract independently confirms skin feeding and maternal and offspring specializations. Unsupported fine-scale details were removed rather than treated as verified.",
+        "The gland paper proposes lubrication and defense from anatomy and secretion differences; retained may and could rather than presenting inferred functions as experimentally established.",
+        "The relative nutritional contributions of skin and milk in wild nests remain unresolved by the sources read."
+      ],
+      "level1Differences": [
+        "Qualify November and December egg laying by study location rather than implying a universal calendar: ASW gives a broad South American range, while the accessible reproduction account does not establish those months across that range.",
+        "Soften the statement that the rear-end poison protects the animal to a proposed defensive role: the gland study explicitly presents this function as an inference from anatomy and secretions."
+      ]
+    }
+  }
+}

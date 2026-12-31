@@ -1,0 +1,492 @@
+{
+  "feedback-in-machines": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A line tracker can steer by looking at the floor just ahead.",
+          "A row of sensors helps it find tape against a lighter floor.",
+          "Each sensor detects how much light the floor reflects.",
+          "The robot reads the sensors as it moves.",
+          "Feedback happens when the robot uses that reading to adjust its next move."
+        ],
+        "s2": [
+          "The goal is to keep the tape under the middle of the robot.",
+          "A bump can push the robot sideways without changing its goal.",
+          "A robot that checks the tape can notice the sideways shift.",
+          "A robot that only follows a set plan may keep rolling in the wrong direction."
+        ],
+        "s3": [
+          "A controller is the part that decides what the robot should do next.",
+          "When the tape shows up to the left, the controller tells the robot to steer left.",
+          "The sensor then checks whether the tape is closer to the middle.",
+          "These steps form a loop because each move leads to another check."
+        ],
+        "s4": [
+          "The robot needs a reading it can trust.",
+          "A dark mark beside the tape might look like the path to its sensor.",
+          "A turn that is too sharp can send the robot across the tape.",
+          "Smaller turns can help the robot stay near the line."
+        ],
+        "s5": [
+          "Engineers can compare two ways of steering on the same path.",
+          "They can count how many times the robot strays off the tape.",
+          "They can try again on a path with tighter bends.",
+          "A setting that works on a gentle bend might not work on a tight one."
+        ]
+      },
+      "words": {
+        "sensor": "A part that detects something and sends a reading",
+        "feedback": "Information about what happened that helps guide the next action",
+        "controller": "The part that turns readings into commands",
+        "loop": "A set of steps in which the result starts another round"
+      },
+      "quiz": [
+        {"q": "The robot sees the tape to its right. Which move should bring it closer?", "choices": ["Steer left", "Steer right", "Keep going straight"], "answer": 1, "why": "Turning toward the tape brings the robot back toward its path."},
+        {"q": "Why check the tape again after turning?", "choices": ["To see whether the turn helped", "To make the next turn the same size", "To make the tape easier to see"], "answer": 0, "why": "The new reading shows whether the robot still needs to steer."},
+        {"q": "What could cause a wrong turn even with feedback?", "choices": ["The tape stays under the middle", "The sensor clearly sees the only line", "A dark floor mark looks like tape"], "answer": 2, "why": "A misleading reading can send the robot toward the wrong mark."},
+        {"q": "How could you compare two steering settings fairly?", "choices": ["Use a different path for each setting", "Try both settings on the same path", "Change the wheels for one setting"], "answer": 1, "why": "Keeping the path and robot the same helps isolate the effect of steering."}
+      ],
+      "howWeKnow": [
+        "Pololu describes sensors that measure reflected light to locate a line.",
+        "The feedback reference explains how new readings guide repeated corrections."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Feedback", "url": "https://en.wikipedia.org/wiki/Feedback"},
+        {"title": "Pololu: Arduino Library for the Pololu QTR Reflectance Sensors, version 3.1.0", "url": "https://www.pololu.com/docs/0J19/all"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Imagine a robot trying to keep the center of its body above a strip of tape.",
+          "A sensor measures how much light the floor sends back.",
+          "Dark tape usually returns less light than a pale floor.",
+          "A row of sensors can estimate where the tape lies beneath the robot.",
+          "Feedback means using a measured result to guide the next action."
+        ],
+        "s2": [
+          "The setpoint is the value the machine aims for, such as zero sideways distance from the tape.",
+          "The error is the difference between the estimate and the setpoint.",
+          "A patch of dust can make a wheel slip.",
+          "A disturbance is an outside change that interferes with the intended motion.",
+          "A fixed steering routine cannot respond to a disturbance it never measures."
+        ],
+        "s3": [
+          "A controller is the part that turns readings into commands.",
+          "A simple controller can ask for a bigger turn when it detects a larger sideways error.",
+          "Steering toward the tape uses negative feedback, which acts to reduce the sideways error.",
+          "The turn changes what the sensors see next.",
+          "Mechanical parts can carry feedback too.",
+          "In 1788, James Watt designed a governor to regulate steam engine speed."
+        ],
+        "s4": [
+          "A reading may describe where the tape was a moment ago.",
+          "During that delay, the robot keeps moving.",
+          "A strong correction based on an old reading can send the robot too far across the tape.",
+          "If the robot keeps overshooting, it may weave from side to side.",
+          "Even a fast controller can steer badly if a shadow distorts what the sensors report."
+        ],
+        "s5": [
+          "Imagine testing two steering rules at the same speed on the same course.",
+          "An overhead camera could show the sideways distance from the tape in centimeters.",
+          "The largest distance would reveal how far each robot strayed at its worst.",
+          "Repeated runs would help distinguish a reliable pattern from one lucky pass.",
+          "A second course could test whether the same pattern holds on tighter bends."
+        ]
+      },
+      "words": {
+        "feedback": "A measured result used to shape what happens next",
+        "setpoint": "The target value a system tries to reach or hold",
+        "error": "The difference between a reading and its target",
+        "disturbance": "An outside change that disrupts a system",
+        "controller": "The part that uses readings to decide what action to take",
+        "negative feedback": "A response that acts to reduce a difference from the target"
+      },
+      "quiz": [
+        {"q": "The tape is far to the right instead of a little to the right. What would the simple controller request?", "choices": ["The same right turn", "A sharper left turn", "A sharper right turn"], "answer": 2, "why": "A larger error calls for a stronger turn toward the tape."},
+        {"q": "Two robots use the same path and steering rule. Which is more likely to turn too late?", "choices": ["The one with older readings", "The one with fresher readings", "Neither, because the rule is the same"], "answer": 0, "why": "An older reading may not match the robot's current position."},
+        {"q": "What best supports the claim that a new rule reduces the worst drift?", "choices": ["It completes one run more quickly", "Its largest sideways distance is smaller across repeated runs", "It sends more commands each second"], "answer": 1, "why": "Repeated measurements of sideways distance directly test the claim about drift."},
+        {"q": "What do the steam engine governor and the tape tracker have in common?", "choices": ["They correct only at set times", "They both measure sideways distance", "They use what the machine is doing to change what it does next"], "answer": 2, "why": "Both use feedback, even though one regulates speed and the other steers."},
+        {"q": "A robot tracks straight tape well but weaves at tight bends. What could explain the difference?", "choices": ["Old readings matter more where the path changes quickly", "Curves prevent all light from reaching the sensors", "A curved path makes the setpoint a speed instead of a position"], "answer": 0, "why": "On a tight bend, the tape's position under the robot can change quickly between reading and correction."}
+      ],
+      "howWeKnow": [
+        "Pololu documents reflected-light measurements and sensor arrays that estimate a line's position.",
+        "The feedback reference explains error correction and how delayed responses can cause repeated overshooting."
+      ],
+      "openQuestion": "Which steering rule would keep a low-cost tape follower on course most reliably when shadows and wheel slip happen together?",
+      "sources": [
+        {"title": "Wikipedia: Feedback", "url": "https://en.wikipedia.org/wiki/Feedback"},
+        {"title": "Pololu: Arduino Library for the Pololu QTR Reflectance Sensors, version 3.1.0", "url": "https://www.pololu.com/docs/0J19/all"}
+      ]
+    }
+  },
+  "factory-robots": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A factory can split a big job into smaller steps.",
+          "A station is the place where one of those steps happens.",
+          "A robot arm can move a part from one station to the next.",
+          "Its joints let different sections of the arm turn."
+        ],
+        "s2": [
+          "A small part arrives at a marked spot.",
+          "The robot lowers its gripper, a tool that holds the part.",
+          "Holding the part steady lets the arm carry it without dropping it.",
+          "The gripper lets go once the part reaches its place in the tray."
+        ],
+        "s3": [
+          "A program tells the robot how to move.",
+          "Workers can save a place for the robot to pick up each part.",
+          "They can save another place for setting each part down.",
+          "Following the same route helps the robot fill the tray the same way each time."
+        ],
+        "s4": [
+          "The arm needs room for its whole swing.",
+          "A safety fence helps keep people out of that space while the arm works.",
+          "Some gates have a safety switch that stops motion when the gate opens.",
+          "Trained workers check that the safety switch works before relying on it."
+        ],
+        "s5": [
+          "A flat part might need a different tool than a round part.",
+          "A suction cup can lift some smooth parts by making a seal against them.",
+          "Workers can test whether a new tool holds the part through the whole move.",
+          "They also check where the part lands because a firm grip does not guarantee good placement."
+        ]
+      },
+      "words": {
+        "station": "A place where one step of a larger job happens",
+        "gripper": "A robot tool that grasps and holds something",
+        "program": "Instructions a machine follows",
+        "suction cup": "A flexible cup that sticks to a surface by sealing against it"
+      },
+      "quiz": [
+        {"q": "Why mark a pickup spot for each part?", "choices": ["The tray can move faster", "The arm can find the part at a saved position", "The fence can be made shorter"], "answer": 1, "why": "A saved position works best when the part arrives in the same place."},
+        {"q": "What should workers check if parts fall while the arm swings?", "choices": ["Whether the tool holds the part through the move", "Whether the landing spot has a clear mark", "Whether the tray has room for more parts"], "answer": 0, "why": "A marked landing spot cannot help a part that slips before reaching it."},
+        {"q": "Why might a smooth sheet work well with a suction cup?", "choices": ["The sheet needs less room around the arm", "The sheet keeps the lifting tool light", "The smooth surface helps the cup seal"], "answer": 2, "why": "A cup needs a seal against the surface to keep its hold."},
+        {"q": "Where does a fence need to keep people away from?", "choices": ["Only the pickup spot", "The space the arm and part can move through", "Only the tray at the end"], "answer": 1, "why": "The arm can pass through space between the two stations as well."}
+      ],
+      "howWeKnow": [
+        "The industrial robot article describes saved positions and different tools used to lift parts.",
+        "The interlock reference explains how guards and safety switches work together."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Industrial robot", "url": "https://en.wikipedia.org/wiki/Industrial_robot"},
+        {"title": "Wikipedia: Interlock (engineering)", "url": "https://en.wikipedia.org/wiki/Interlock_(engineering)"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A factory robot can be taught a route between two work stations.",
+          "An axis is one direction of movement or turning that a robot can control.",
+          "An actuator is a part that causes movement, such as a motor that turns a joint.",
+          "Moving several joints together lets a robot guide its tool along a curved path.",
+          "The electric Stanford arm, developed in 1969, had six axes."
+        ],
+        "s2": [
+          "An end effector is the working tool attached to the end of the arm.",
+          "For transferring parts, that tool might be a gripper with jaws.",
+          "A suction tool instead needs a surface it can seal against.",
+          "The robot must also turn the part to face the right way for the next station.",
+          "A tray can hold it in that position for the next step."
+        ],
+        "s3": [
+          "During setup, a worker can guide the robot to a position and store it.",
+          "The program can send the arm back to that position on later runs.",
+          "Repeatability describes how closely the arm returns to the same spot each time.",
+          "Accuracy describes how close the arm gets to the intended spot.",
+          "An arm that always stops three millimeters left of its goal can have good repeatability but poor accuracy for that task."
+        ],
+        "s4": [
+          "The space a moving arm can reach includes more than its two stopping points.",
+          "A guard can separate people from that space.",
+          "An interlock is a safety control that prevents or stops motion under certain conditions, such as when a gate opens.",
+          "Workers must consider the tool and the part when checking where the arm could reach.",
+          "A longer tool can reach beyond the path that a shorter tool took."
+        ],
+        "s5": [
+          "Different parts can require different tools even when their destinations are the same.",
+          "A camera can help locate parts that do not arrive in a fixed position.",
+          "A trial with many shapes can reveal which parts a new system struggles to pick up.",
+          "Separate tests can show whether the arm places those parts accurately.",
+          "Those measurements answer different questions about the same transfer."
+        ]
+      },
+      "words": {
+        "axis": "A direction of straight or turning movement a machine controls",
+        "actuator": "A part that uses energy to cause movement",
+        "end effector": "The tool at the working end of a robot arm",
+        "repeatability": "How closely repeated moves land in the same place",
+        "accuracy": "How close a result is to its intended target",
+        "interlock": "A control that permits a machine to run only under specified conditions"
+      },
+      "quiz": [
+        {"q": "Every part lands three millimeters to the left. What should the team check first?", "choices": ["Whether the saved destination matches the tray", "Whether the results are spread randomly", "Whether the gripper can hold heavier parts"], "answer": 0, "why": "The landings agree with each other, so the consistent offset points to a placement error."},
+        {"q": "Which change would most directly help when incoming parts stop at different positions?", "choices": ["A larger receiving tray", "A camera that locates each incoming part", "A quicker return after letting go"], "answer": 1, "why": "The robot needs the position of each part before it can guide the tool to it."},
+        {"q": "A suction tool must lift a new part with holes across its surface. What matters most for holding it?", "choices": ["Whether the tray still faces the same direction", "Whether the arm follows the same route", "Whether the suction tool can still make a seal"], "answer": 2, "why": "Holes can let air through and undermine the hold of a suction tool."},
+        {"q": "Why recheck the guarded space after fitting a longer tool?", "choices": ["The new tool can extend farther during the same arm motion", "The new tool might place parts more accurately", "The new tool might grip parts more firmly"], "answer": 0, "why": "Identical joint movements can carry the end of a longer tool into a different space."},
+        {"q": "Which test best separates pickup problems from placement problems?", "choices": ["Compare the robot's speed at the start and end", "Record missed pickups separately from misplaced parts", "Count only how many parts are in the tray after an hour"], "answer": 1, "why": "Separate counts show whether parts were never lifted or were lifted and set down incorrectly."}
+      ],
+      "howWeKnow": [
+        "The industrial robotics reference documents the Stanford arm and distinguishes accuracy from repeatability using repeated position measurements.",
+        "The interlock reference explains why safety switches must work with guards rather than replace other safeguards."
+      ],
+      "openQuestion": "Which combinations of vision and gripping tools will transfer the widest range of unfamiliar parts without slowing a mixed factory line?",
+      "sources": [
+        {"title": "Wikipedia: Industrial robot", "url": "https://en.wikipedia.org/wiki/Industrial_robot"},
+        {"title": "Wikipedia: Interlock (engineering)", "url": "https://en.wikipedia.org/wiki/Interlock_(engineering)"}
+      ]
+    }
+  },
+  "robotic-prostheses": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A prosthesis is a tool that can replace a body part or some of its jobs.",
+          "A powered hand may help someone hold an object while using their other hand.",
+          "Some powered hands respond when the person tightens certain muscles.",
+          "People use different tools for different tasks, and some choose not to use one."
+        ],
+        "s2": [
+          "A working muscle makes a tiny electrical signal.",
+          "The signal can guide the hand, but it does not power the hand.",
+          "A battery provides the energy to move the fingers.",
+          "A motor uses that energy to make parts inside the hand move."
+        ],
+        "s3": [
+          "An electrode is a contact that can pick up an electrical signal.",
+          "In some powered hands, an electrode touches the skin over a muscle.",
+          "Electronics read the signal and send the motor a command.",
+          "The fingers can then close around an object such as a cup."
+        ],
+        "s4": [
+          "A good fit helps the contacts stay against the skin.",
+          "If a contact lifts away, the hand may not receive a clear signal.",
+          "A hand can also work without a battery if a cable moves its parts.",
+          "Some people use shoulder movements to pull that cable."
+        ],
+        "s5": [
+          "Designers can place the contacts in a soft layer called a liner.",
+          "Researchers asked a small group to try one such liner at home.",
+          "The group's average comfort rating was higher with the new setup.",
+          "A small study cannot tell us whether most people would prefer the same design."
+        ]
+      },
+      "words": {
+        "prosthesis": "A tool that replaces a body part or helps with some of its jobs",
+        "signal": "A change that carries information",
+        "motor": "A device that uses energy to make parts move",
+        "electrode": "A contact that picks up or carries an electrical signal",
+        "liner": "A layer that sits between the body and the outer part of a prosthesis"
+      },
+      "quiz": [
+        {"q": "If a muscle signal is detected but the battery is empty, what will the powered hand lack?", "choices": ["A muscle signal", "A reason to open", "Energy for the motor"], "answer": 2, "why": "The signal carries information, but the battery supplies the energy."},
+        {"q": "Why does it matter if an electrode lifts away from the skin?", "choices": ["It may no longer pick up a clear signal", "It makes the motor move the fingers faster", "It makes the battery deliver extra energy"], "answer": 0, "why": "These contacts need to touch the skin to pick up the muscle signals reliably."},
+        {"q": "How can shoulder movement operate a hand without a battery?", "choices": ["It charges the motor directly", "It pulls a cable that moves the hand", "It sends a signal to the skin contacts"], "answer": 1, "why": "The cable carries the pull from the person's movement to the tool."},
+        {"q": "What is fair to say about the small liner study?", "choices": ["The new liner must be more comfortable for most users", "The liner alone must explain the difference in comfort", "The group's average comfort rating favored the new setup"], "answer": 2, "why": "Their ratings describe this group's experience with the new setup, not what everyone would choose."}
+      ],
+      "howWeKnow": [
+        "The prosthesis reference describes both cable tools and hands that read muscle signals.",
+        "The liner researchers collected ratings after participants used the new liner at home."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Prosthesis", "url": "https://en.wikipedia.org/wiki/Prosthesis"},
+        {"title": "PLOS One: A novel gel liner system with embedded electrodes for use with upper limb myoelectric prostheses", "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0198934"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A prosthesis is a device that replaces a body part or takes over some of its tasks.",
+          "A myoelectric hand uses electrical activity from muscles to control its motion.",
+          "A person can tighten a muscle even if the hand it once moved is absent.",
+          "The device can use the resulting activity as a command.",
+          "The value of that command depends on what the person wants to do."
+        ],
+        "s2": [
+          "An electrode is a contact that detects electrical activity at the skin.",
+          "A socket is the fitted shell that connects the prosthesis to the body.",
+          "The fit helps keep the contacts in place.",
+          "A shift in the socket can interrupt contact with the skin.",
+          "That loss of contact can make it harder for the hand to respond as intended."
+        ],
+        "s3": [
+          "In a simple control system, electronics compare the strength of the signal with a threshold, a level set in advance.",
+          "Passing that level can trigger a command to close the hand.",
+          "The battery provides the energy for the motor to act on that command.",
+          "Gears can pass the motor's turning motion to the fingers.",
+          "A cable device instead passes a pull from body movement to the tool."
+        ],
+        "s4": [
+          "A liner is a layer worn between the skin and the socket.",
+          "An ordinary liner can block contact between the skin and an electrode mounted in the socket.",
+          "A 2018 study tested a soft liner with electrodes built into it.",
+          "Eight men with above-elbow amputations tried the design at home.",
+          "For the final design, home use averaged 7.3 weeks per person.",
+          "Comfort scores averaged 9.0 out of 10, compared with 6.9 for participants' usual sockets."
+        ],
+        "s5": [
+          "The trial does not tell us how different users would rate the liner after a full year.",
+          "Participants also received new fitted sockets.",
+          "They had five days of training before home use.",
+          "These changes make it hard to separate the liner's effects from other improvements.",
+          "A longer trial could track whether wear changes the quality of the signal.",
+          "It could also track how often people choose the device during everyday tasks.",
+          "Electrical measurements test whether the liner carries signals reliably.",
+          "Users' reports reveal comfort that electrical measurements cannot establish."
+        ]
+      },
+      "words": {
+        "prosthesis": "A device that replaces a body part or some of its functions",
+        "myoelectric": "Using the electrical activity of muscles for control",
+        "electrode": "An electrical contact used here to detect muscle activity",
+        "socket": "The fitted shell that connects a prosthesis to the body",
+        "threshold": "A level a signal must pass before triggering a response",
+        "liner": "A layer that sits between the skin and the fitted shell"
+      },
+      "quiz": [
+        {"q": "What might happen if the threshold is raised but the person's muscle signal stays the same?", "choices": ["The battery might charge more slowly", "Some signals might no longer trigger closing", "Each signal might reach the motor sooner"], "answer": 1, "why": "A signal that cleared the old level might not clear the new one."},
+        {"q": "The hand responds while the person sits still but sometimes misses commands when the shell shifts. What should researchers check?", "choices": ["The weight of the object", "The speed of the motor when it receives a command", "Whether the contacts stay against the skin"], "answer": 2, "why": "The change in response happens when the fit shifts, which can break contact."},
+        {"q": "What would best test whether the liner still works well after a year?", "choices": ["Follow users for a year and track both signal quality and comfort", "Repeat the original study for the same number of weeks", "Check only unused liners stored for a year"], "answer": 0, "why": "Following users captures the effects of real wear on both the signals and the experience."},
+        {"q": "If the battery is empty, which design could still move by using the person's shoulder motion?", "choices": ["The powered hand with a higher signal threshold", "The hand operated by a cable", "The powered hand with a softer liner"], "answer": 1, "why": "A cable transfers the pull directly rather than relying on a battery-powered motor."},
+        {"q": "Why ask people about comfort after checking the electrical signal?", "choices": ["Comfort ratings measure how much power the battery has", "A clear electrical signal proves the liner is comfortable", "A liner can transmit a signal well and still be uncomfortable"], "answer": 2, "why": "Electrical measurements and user reports answer different questions about the device."}
+      ],
+      "howWeKnow": [
+        "Researchers tested how easily electricity passed through the contacts and wires before and after home use.",
+        "Comfort ratings came from eight men, limiting how confidently the results apply to other users."
+      ],
+      "openQuestion": "Which liner designs will best preserve skin contact and comfort for different users after a year of everyday wear?",
+      "sources": [
+        {"title": "Wikipedia: Prosthesis", "url": "https://en.wikipedia.org/wiki/Prosthesis"},
+        {"title": "PLOS One: A novel gel liner system with embedded electrodes for use with upper limb myoelectric prostheses", "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0198934"}
+      ]
+    }
+  },
+  "polymers": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A polymer is made of very large molecules with pieces that repeat.",
+          "A molecule is a group of atoms joined together.",
+          "Picture a paper chain with a long row of links.",
+          "A real chain is far too small to see with your eyes alone."
+        ],
+        "s2": [
+          "Some wraps and pipes can both be made from a plastic called polyethylene.",
+          "The wrap needs to bend around things.",
+          "The pipe needs to hold its shape.",
+          "The way the chains are built helps explain why the same kind of plastic can vary."
+        ],
+        "s3": [
+          "A branch is a side chain that sticks out from a main chain.",
+          "Lots of branches make it harder for chains to line up closely.",
+          "In polyethylene, less branched chains can fit together more neatly.",
+          "Closer packing helps make some kinds of polyethylene stiffer."
+        ],
+        "s4": [
+          "Plants make a polymer called cellulose.",
+          "The long molecules in cellulose help form strong fibers.",
+          "Cotton fibers contain cellulose and can be spun into thread.",
+          "A cotton thread and a strip of plastic wrap are useful for different reasons."
+        ],
+        "s5": [
+          "When comparing two plastics, match each piece's length, width, and thickness.",
+          "A thicker piece can be harder to bend even when both pieces use the same plastic.",
+          "Matching dimensions helps you see how the materials themselves differ.",
+          "You can pick a material based on how much the finished object needs to bend."
+        ]
+      },
+      "words": {
+        "polymer": "A substance made of very large molecules with repeating pieces",
+        "molecule": "A group of atoms joined together",
+        "polyethylene": "A family of plastics that can have straighter or more branched chains",
+        "branch": "A side chain attached to a main chain",
+        "cellulose": "A polymer that plants use to make strong fibers"
+      },
+      "quiz": [
+        {"q": "Which would usually make a stiffer piece of polyethylene at the same thickness?", "choices": ["Chains that pack more closely", "Chains with many branches that prevent close packing", "Chains spread farther apart"], "answer": 0, "why": "Closer packing helps some grades of polyethylene resist bending."},
+        {"q": "How would you make a fair bending comparison between two plastics?", "choices": ["Use a thicker piece of the first one", "Select two pieces of the same size and thickness", "Fold only one piece in half before comparing"], "answer": 1, "why": "Size and thickness can change bending even when the material stays the same."},
+        {"q": "Which observation shows that polymers are not limited to factory plastics?", "choices": ["A pipe can hold its shape", "Two wraps can bend differently", "Cotton fibers contain cellulose"], "answer": 2, "why": "Cellulose is a polymer made by plants."},
+        {"q": "Why can two things made from polyethylene bend differently?", "choices": ["Their chains can have different shapes", "All polyethylene chains pack the same way", "Bending changes the plastic into a different substance"], "answer": 0, "why": "Differences such as side branches can affect how tightly the chains pack."}
+      ],
+      "howWeKnow": [
+        "The chemistry text compares the chains in softer and stiffer kinds of polyethylene.",
+        "Its account of cellulose fibers shows how a plant polymer differs from those plastics."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Polymer", "url": "https://en.wikipedia.org/wiki/Polymer"},
+        {"title": "Chemistry LibreTexts: Polymer Structure and Properties", "url": "https://chem.libretexts.org/Courses/Duke_University/CHEM_210D%3A_Modern_Applications_of_Chemistry/3%3A_Textbook-_Modern_Applications_of_Chemistry/11%3A_Applications_in_Polymer_and_Biological_Chemistry/11.06%3A_Synthetic_Polymers/11.6.07%3A_Polymer_Structure_and_Properties"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A polymer consists of very large molecules built from repeating pieces.",
+          "A monomer is a small molecule that supplies building material for a polymer.",
+          "Polyethylene is a family of plastics built from the monomer ethylene.",
+          "A branch is a side chain that sticks out from a main chain.",
+          "Two forms of polyethylene can share the same kind of repeating piece but differ in branching."
+        ],
+        "s2": [
+          "A stiff pipe and a flexible film put different demands on polyethylene.",
+          "Density describes how much mass fits into a given volume.",
+          "High-density polyethylene usually contains fewer branches than low-density polyethylene.",
+          "Less branched chains can often pack more tightly.",
+          "The closer packing helps give high-density polyethylene its greater stiffness."
+        ],
+        "s3": [
+          "A crystalline region is a patch where sections of chains line up in a regular pattern.",
+          "Branches can interrupt that pattern.",
+          "An amorphous region is a patch without that regular arrangement.",
+          "Both kinds of region can occur in the same piece of polyethylene.",
+          "An atomic mass unit is a tiny unit used to describe the masses of atoms and molecules.",
+          "The chemistry text gives roughly 100,000 to one million atomic mass units as a mass range for high-density polyethylene chains."
+        ],
+        "s4": [
+          "Cellulose is a plant polymer built from repeating units derived from a sugar called glucose.",
+          "Cotton fibers are rich in cellulose.",
+          "In cellulose, a hydrogen bond attracts a hydrogen attached to one oxygen toward another oxygen.",
+          "Many hydrogen bonds help hold neighboring cellulose chains together.",
+          "The strong fibers show why branching alone cannot explain the properties of every polymer."
+        ],
+        "s5": [
+          "A fair bending test could compare equal-sized strips of two grades of polyethylene.",
+          "The strips could carry equal loads over the same gap.",
+          "The strip that bends less under that load offers more resistance to bending.",
+          "That test would compare stiffness but would not identify differences in chain shape by itself.",
+          "Studying the chains separately helps explain what the bending test shows."
+        ]
+      },
+      "words": {
+        "monomer": "A small starting molecule used to build a polymer",
+        "branch": "A side chain attached to the main chain",
+        "density": "Mass per unit of volume",
+        "crystalline region": "An area where parts of chains pack in an orderly pattern",
+        "amorphous region": "An area where chains lack that regular pattern",
+        "atomic mass unit": "A unit for expressing the mass of atoms and molecules",
+        "hydrogen bond": "An attraction involving hydrogen bonded to an atom such as oxygen and a nearby atom such as oxygen"
+      },
+      "quiz": [
+        {"q": "If a polyethylene sample has more branches, what change would you expect if other factors stay similar?", "choices": ["More room for chains to line up neatly", "Less room for chains to line up neatly", "A new kind of repeating unit"], "answer": 1, "why": "Extra branches can get in the way of regular packing."},
+        {"q": "Two strips span the same gap, but the stiffer-looking strip is twice as thick. What is the best next comparison?", "choices": ["Repeat with strips of equal thickness under the same load", "Give the thicker strip a larger load until they bend equally", "Keep the strips as they are and weigh them"], "answer": 0, "why": "Equal thickness makes it easier to tell whether the materials themselves differ in stiffness."},
+        {"q": "Why does cotton show that branching is not the whole story?", "choices": ["Cotton fibers consist mainly of polyethylene", "Cellulose chains contain no repeating pieces", "Attractions between cellulose chains help hold the fibers together"], "answer": 2, "why": "Forces between chains can strongly affect a material's behavior."},
+        {"q": "Two equal-volume polyethylene samples contain different masses. What would support the idea that the denser one packs more neatly?", "choices": ["Its surface has a darker color", "A structural test finds more regions where chains line up", "Its strip is cut to a greater thickness"], "answer": 1, "why": "Evidence of more orderly regions would directly support the proposed link between packing and density."},
+        {"q": "If a new film has to wrap around tight corners, which result best supports choosing it?", "choices": ["At the same thickness, it bends farther under the same load", "Its chains have a higher measured mass", "Its sample has a larger volume than the other films"], "answer": 0, "why": "The bending comparison measures the property needed for the job without confusing it with thickness."}
+      ],
+      "howWeKnow": [
+        "The chemistry text compares measured properties of polyethylene grades and relates them to differences in chain packing.",
+        "Its discussion of cellulose provides a separate example where attractions between chains help explain the material's strength."
+      ],
+      "openQuestion": "Which arrangements of branches could let a thinner polyethylene film stay flexible without tearing more easily during repeated use?",
+      "sources": [
+        {"title": "Wikipedia: Polymer", "url": "https://en.wikipedia.org/wiki/Polymer"},
+        {"title": "Chemistry LibreTexts: Polymer Structure and Properties", "url": "https://chem.libretexts.org/Courses/Duke_University/CHEM_210D%3A_Modern_Applications_of_Chemistry/3%3A_Textbook-_Modern_Applications_of_Chemistry/11%3A_Applications_in_Polymer_and_Biological_Chemistry/11.06%3A_Synthetic_Polymers/11.6.07%3A_Polymer_Structure_and_Properties"}
+      ]
+    }
+  }
+}

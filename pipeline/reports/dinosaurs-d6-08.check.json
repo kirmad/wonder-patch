@@ -1,0 +1,100 @@
+{
+  "iuticosaurus": {
+    "checked": true,
+    "fixes": [
+      "No teeth show which plants it could bite -> These tail bones don't show which plants it ate; keeps the limitation tied to the actual fossils rather than implying anything about teeth generally. Source: https://en.wikipedia.org/wiki/Iuticosaurus (English Wikipedia text independently fetched through its API).",
+      "Tail bones compared with unexplained titanosaurs -> tail bones compared with other sauropods; updated the matching quiz explanation without claiming a precise family assignment. Sources: https://en.wikipedia.org/wiki/Iuticosaurus and https://open-paleo.org/reference/mannion2013a/.",
+      "Sources without a general sauropod reference -> added the museum's sauropod overview for plant eating, four-legged posture, and the glossary meaning. Source: https://www.nhm.ac.uk/discover/dino-directory/body-shape/sauropod/gallery.html."
+    ],
+    "unsure": [
+      "The named tail bones do not securely distinguish a separate dinosaur kind. Their precise position among sauropods remains uncertain; the 2013 research summary also questions whether these tail shapes establish titanosaur membership.",
+      "The Early Cretaceous wording describes the main I. valdensis material. Material called I. lydekkeri comes from younger Upper Greensand rocks; these finds must not become one precise lifespan.",
+      "The fossils do not establish whole-tail length or particular food plants. The full 2013 journal article returned HTTP 403; its findings were checked through the accessible research summary and Wikipedia, not represented as a full-paper inspection."
+    ]
+  },
+  "macrurosaurus": {
+    "checked": true,
+    "fixes": [
+      "Diplodocus-specific museum citation -> general museum sauropod overview, which directly supports the diet, four-legged posture, and sauropods glossary without transferring Diplodocus-specific traits. Source: https://www.nhm.ac.uk/discover/dino-directory/body-shape/sauropod/gallery.html."
+    ],
+    "unsure": [
+      "The two Cambridge-area tail series were combined on an assumption. They are not securely established as one individual or one dinosaur kind; the text and quiz retain that uncertainty.",
+      "The Cambridge Greensand is younger than many fossils reworked into it. Probably late Early Cretaceous is an appropriately qualified fossil age, not a directly measured lifespan. Sources: https://en.wikipedia.org/wiki/Macrurosaurus (English Wikipedia text independently fetched through its API) and https://open-paleo.org/genus/macrurosaurus/.",
+      "The incomplete tail does not securely diagnose a separate kind or identify particular food plants. Both tail positions, find locations, all quiz keys, and the hips glossary were compared with the fetched topic and anatomy texts."
+    ]
+  },
+  "marmarospondylus": {
+    "checked": true,
+    "fixes": [
+      "One back bone, implying a complete vertebra -> part of one back bone; aligned the summary, chapters, fossil fact, and first quiz with the preserved vertebral centrum. Sources: https://en.wikipedia.org/wiki/Marmarospondylus (English Wikipedia text independently fetched through its API) and https://open-paleo.org/genus/marmarospondylus/.",
+      "This bone is called a vertebra -> the piece comes from a vertebra, followed by a separate definition of vertebra; distinguishes the fossil fragment from a whole backbone bone. Sources: https://open-paleo.org/genus/marmarospondylus/ and https://en.wikipedia.org/wiki/Vertebra (API text).",
+      "They can't tell from it whether this dinosaur was different -> It lacks clear signs of a separate dinosaur kind; explains the diagnostic problem rather than suggesting one bone can never identify a dinosaur. Source: https://open-paleo.org/genus/marmarospondylus/.",
+      "Sources without a general sauropod reference -> added the museum's overview to support the cautiously inferred diet and posture. Source: https://www.nhm.ac.uk/discover/dino-directory/body-shape/sauropod/gallery.html."
+    ],
+    "unsure": [
+      "A separate dinosaur kind cannot be securely identified from this material. Feeding reach is unknown.",
+      "Roughly 167 million years ago is a rounded indication of Bathonian age, not an exact fossil date or demonstrated species duration. The fetched Bathonian API text gives approximately 168.2 to 165.3 million years ago.",
+      "The fetched sources disagree about whether Owen's naming publication dates to 1874 or 1875. No naming year is asserted in the child-facing topic."
+    ]
+  },
+  "morinosaurus": {
+    "checked": true,
+    "fixes": [
+      "The tooth crown was about as long as a key -> Its tooth crown was about five centimeters tall; replaces a variable household comparison with the reported 50-millimeter crown measurement, not whole-tooth length. Source: https://en.wikipedia.org/wiki/Morinosaurus (English Wikipedia text independently fetched through its API).",
+      "Diplodocus-specific museum citation -> general sauropod overview for the cautiously inferred plant diet. Source: https://www.nhm.ac.uk/discover/dino-directory/body-shape/sauropod/gallery.html."
+    ],
+    "unsure": [
+      "The worn tooth is apparently lost. Surviving illustrations do not securely establish a separate dinosaur kind, full body size, or preferred food plants.",
+      "About 155 to 149 million years ago rounds the Kimmeridgian interval, not a measured lifespan. The fetched Kimmeridgian API text gives approximately 154.8 to 149.2 million years ago.",
+      "The original author also suggested that a partial upper arm bone belonged to the animal. That association is not established, so the topic remains focused on the naming tooth. The Morini name origin, French locality, all quiz answers, crown definition, and worn definition were checked against the topic and fetched anatomy/tooth-wear texts."
+    ]
+  },
+  "neosodon": {
+    "checked": true,
+    "fixes": [
+      "The teeth are broad and end in points -> The teeth look somewhat like spearheads or spoons; preserves the source's alternative spear-like and spatulate descriptions instead of asserting every tooth has a pointed end. Source: https://en.wikipedia.org/wiki/Neosodon (English Wikipedia text independently fetched through its API).",
+      "Quiz requiring pointed tooth ends -> quiz identifying the six teeth linked to the name; preserves answer index 2 and provides a new explanation supported by the fossil inventory. Source: https://en.wikipedia.org/wiki/Neosodon.",
+      "Diplodocus-specific museum citation -> general sauropod overview supporting the plant-eating, four-legged inference and sauropod glossary. Source: https://www.nhm.ac.uk/discover/dino-directory/body-shape/sauropod/gallery.html."
+    ],
+    "unsure": [
+      "The teeth do not securely establish a separate dinosaur kind. A proposed relationship to Turiasaurus is not certain and is not taught as fact.",
+      "Six teeth are historically linked to the name, not a complete associated jaw. A full jaw would be needed to directly show their arrangement. The new-tooth name meaning, first broken tooth, five later referrals, northern French locality, late Tithonian age, and all quiz answers were checked against the API text; the jaw glossary was also checked against the fetched Jaw text."
+    ]
+  },
+  "pukyongosaurus": {
+    "checked": true,
+    "fixes": [
+      "Fossils defined only as traces of life from long ago -> remains or marks of ancient life, kept over time; explicitly includes body fossils and preservation without limiting fossils to rock. Source: https://www.nps.gov/subjects/fossils/what-is-a-fossil.htm.",
+      "Sources without direct general fossil and sauropod references -> added National Park Service fossil guidance and the museum's sauropod overview. Sources: https://www.nps.gov/subjects/fossils/what-is-a-fossil.htm and https://www.nhm.ac.uk/discover/dino-directory/body-shape/sauropod/gallery.html."
+    ],
+    "unsure": [
+      "The bite-marked tail vertebra is referred material, not proof of a securely identified separate kind. The wording linked to Pukyongosaurus is retained. The marks indicate another dinosaur's teeth, not whether the animal was alive when bitten.",
+      "Common features and poor preservation prevent a secure diagnosis. Whole-neck length and preferred food plants are unknown. Hadong County, South Korea, Early Cretaceous age, neck/back material, all quiz answers, and glossary meanings were compared with the fetched sources.",
+      "Sources: https://en.wikipedia.org/wiki/Pukyongosaurus (English Wikipedia text independently fetched through its API) and https://open-paleo.org/reference/mannion2013a/. The full 2013 journal article returned HTTP 403; its accessible research summary was read instead."
+    ]
+  },
+  "tharosaurus": {
+    "checked": true,
+    "fixes": [
+      "Later, other scientists found no clear signs of that link -> A study in 2025 did not support that family link; dates the reassessment and makes clear that the initial relationship to the Diplodocus group is contested. Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC10403599/ and https://discovery.ucl.ac.uk/id/eprint/10211503/.",
+      "They found no clear reason to give it a separate name -> The bones lacked clear signs of a separate kind; ties the naming uncertainty to the reported lack of diagnostic fossil features. Sources: https://en.wikipedia.org/wiki/Tharosaurus (English Wikipedia text independently fetched through its API) and https://discovery.ucl.ac.uk/id/eprint/10211503/."
+    ],
+    "unsure": [
+      "The 2023 description identified a dicraeosaurid diplodocoid. Mannion and Moore's 2025 reassessment instead recovered an indeterminate eusauropod and questioned the diagnosis. The topic does not present the original oldest-diplodocoid claim as settled.",
+      "The fragmentary neck, back, tail, and rib fossils do not establish feeding reach. About 167 million years ago is rounded Middle Jurassic/Bathonian timing rather than an exact measured date.",
+      "The Thar Desert name origin, village locality in Rajasthan, anatomical inventory, coastal setting, rib/coast glossary meanings, and all quiz answers were checked against the API text, the original paper, the reassessment abstract, and the fetched anatomy/geology texts."
+    ]
+  },
+  "brohisaurus": {
+    "checked": true,
+    "fixes": [
+      "The finds include pieces of ribs, backbone, and limb bones -> The finds include broken ribs and pieces of limb bones; the fossil fact now matches. Backbone fragments are only tentatively identified in the more detailed inventory, so they are not presented as certain. Sources: https://en.wikipedia.org/wiki/Brohisaurus (English Wikipedia text independently fetched through its API) and https://open-paleo.org/genus/brohisaurus/.",
+      "Diplodocus-specific museum citation -> a topic-specific fossil record and the general sauropod overview; supports the actual remains and keeps diet/posture conditional on the sauropod identification. Sources: https://open-paleo.org/genus/brohisaurus/ and https://www.nhm.ac.uk/discover/dino-directory/body-shape/sauropod/gallery.html."
+    ],
+    "unsure": [
+      "The fragmentary remains do not securely diagnose a separate kind, and their precise dinosaur group is uncertain. The sauropod description, plant diet, and four-legged posture remain explicitly conditional.",
+      "About 155 to 149 million years ago rounds the reported Kimmeridgian age, not an established species lifespan. The fetched Kimmeridgian API text gives approximately 154.8 to 149.2 million years ago.",
+      "A 2025 alternative armored-dinosaur proposal mentioned on Wikipedia is not treated as an established classification. The Brohi name origin, Pakistan locality, ribs, all quiz keys, and limb/sauropod glossary meanings were independently compared with the fetched topic, fossil record, anatomy text, and museum overview."
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "ornithomimus": {
+    "checked": true,
+    "fixes": [
+      "fossil: an old trace or remain of a living thing -> a body part or trace saved from long ago; corrects the awkward singular noun and uses simpler wording. Sources: https://en.wikipedia.org/wiki/Ornithomimus (preserved bones, feathers, and skin); https://www.nhm.ac.uk/discover/dino-directory/ornithomimus.html (length, time, locality, and classification)."
+    ],
+    "unsure": [
+      "Exact foods, running speed, and feather functions are not directly demonstrated by these fossils. The page appropriately marks running and warmth as inferences and diet as unknown. Feather and skin evidence was compared with the Wikipedia API text and the University of Alberta research-news search result: https://www.ualberta.ca/en/science/news/2015/october/prehistoric-plumage-patterns.html.",
+      "Named species and referred specimens have a complicated history. Retained the supported broad Late Cretaceous date and Canada/United States locations rather than assigning a precise range to every specimen."
+    ]
+  },
+  "shenzhousaurus": {
+    "checked": true,
+    "fixes": [
+      "About two meters long, sofa comparison, and one-and-a-half-to-two-meter fact -> skull about nineteen centimeters long, with a grown-up's hand-span comparison. The Wikipedia API text gives a skull length of 185 millimeters; the fetched original description provides measurements but no supported total-length estimate in its readable text. Sources: https://en.wikipedia.org/wiki/Shenzhousaurus; https://digitallibrary.amnh.org/server/api/core/bitstreams/d613618a-7f1d-4133-b130-9b8e9800757b/content.",
+      "About 126 million years ago -> Early Cretaceous in both the section and fact. The Wikipedia API extract supports the period but gives no numerical age; the 2003 description uses an older 128-to-139-million-year bracket. Avoids presenting a modern specimen-specific numerical date without sufficient support. Sources: https://en.wikipedia.org/wiki/Shenzhousaurus; https://digitallibrary.amnh.org/server/api/core/bitstreams/d613618a-7f1d-4133-b130-9b8e9800757b/content.",
+      "Blocked DOI landing page and DinoDex total-size source -> American Museum of Natural History repository record for the original description. Read the museum-hosted PDF directly to verify lower-jaw teeth, missing tail end, pebbles, locality, and classification. Source: https://digitallibrary.amnh.org/items/e4426119-72ac-4cf8-9838-4e59f20f8e75."
+    ],
+    "unsure": [
+      "The whole-body length and a precise numerical age remain unconfirmed in sufficiently strong fetched evidence; neither is asserted in the revised page.",
+      "Pebbles are interpreted as swallowed stones, not direct proof of a particular meal or digestive function. Retained may have for their proposed food-grinding role and the statement that its food is unknown.",
+      "The fossil lacks the lower portions of the hind legs. Two-legged posture is a reconstruction from its anatomy and relatives, not a complete preserved pair of legs."
+    ]
+  },
+  "struthiomimus": {
+    "checked": true,
+    "fixes": [
+      "Looked a little like an ostrich with a tail -> had long legs, clawed hands, and toothless jaws. Replaces wording too close to the museum's ostrich-and-tail description with an independently worded anatomical summary. Sources: https://www.nhm.ac.uk/discover/dino-directory/struthiomimus.html; https://en.wikipedia.org/wiki/Struthiomimus.",
+      "It ran on two long legs -> Its long legs were well suited for running. Describes the skeletal evidence without implying observed running behavior. Source: https://en.wikipedia.org/wiki/Struthiomimus."
+    ],
+    "unsure": [
+      "Diet and the tail's balancing role remain inferred; the page retains may have. Wikipedia gives about 4.3 meters for S. altus, while the museum rounds to four meters, so about four meters is retained.",
+      "Some United States specimens have disputed assignments between Struthiomimus and Ornithomimus. Kept Alberta as the clear locality and avoided a precise age range. The almost-complete Alberta skeleton and three-fingered hands are supported by the Wikipedia API text."
+    ]
+  },
+  "borealopelta": {
+    "checked": true,
+    "fixes": [
+      "Canadian Encyclopedia source that could not be fetched -> directly fetched University of Saskatchewan research release supporting fern leaves, burned plant fragments, and possible feeding after fire. Source: https://www.eurekalert.org/news-releases/821844. Compared the remaining anatomy, 5.5-meter size, approximately 110-million-year age, Alberta mine discovery, and preservation claims with https://en.wikipedia.org/wiki/Borealopelta."
+    ],
+    "unsure": [
+      "Feeding among plants growing after fire is an inference from stomach contents, not a directly preserved landscape. Retained may have and the warning that one meal does not establish its usual diet."
+    ]
+  },
+  "edmontonia": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Published size estimates differ: the fetched museum page lists four meters, while the Wikipedia API text attributes a six-meter estimate to Gregory S. Paul. Retained the explicitly qualified one estimate wording rather than presenting six meters as settled. Sources: https://www.nhm.ac.uk/discover/dino-directory/edmontonia.html; https://en.wikipedia.org/wiki/Edmontonia.",
+      "Shoulder-spike functions remain inferred. Retained may have and the explicit unknown. Compared skull, beak, teeth, armor placement, Alberta discovery, Edmonton Formation name, glossary meanings, and quiz keys with the Wikipedia API text."
+    ]
+  },
+  "euoplocephalus": {
+    "checked": true,
+    "fixes": [
+      "Scientists do not know how often it swung its tail -> Scientists do not know every use of its tail. Identifies the meaningful uncertainty about tail-club behavior rather than an uninformative missing frequency. Source: https://en.wikipedia.org/wiki/Euoplocephalus.",
+      "Estimated length: About five meters -> A little over five meters, matching the section and the cited 5.3-meter estimate. Source: https://en.wikipedia.org/wiki/Euoplocephalus."
+    ],
+    "unsure": [
+      "Tail swinging is mechanically plausible, but defense, contests with its own kind, or both remain interpretations; kept may have for deterring predators.",
+      "Taxonomic revisions change which skeletons belong to this genus. Compared the Alberta discovery, armored head, beak, tail club, and reassigned fossils with the Wikipedia API article and the directly fetched revision: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0062421."
+    ]
+  },
+  "gastonia": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "The precise arrangement and number of some armor spikes remain reconstructed from disarticulated bones. The hip shield and spikes along the tail are supported by the directly fetched Utah Geological Survey article: https://geology.utah.gov/map-pub/survey-notes/utahs-prehistoric-tanks-the-ankylosaurs/.",
+      "The Wikipedia API article gives differing five- and six-meter estimates and conflicting higher-level family placements. Retained the explicitly qualified five-meter estimate and broad armored-dinosaur grouping. Verified Utah locality, Early Cretaceous age, beak, small teeth, no tail club, multiple skeletons, glossary meanings, and all quiz answers against https://en.wikipedia.org/wiki/Gastonia_(dinosaur). Exact plant foods and armor function remain appropriately qualified."
+    ]
+  },
+  "panoplosaurus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Size estimates differ: the fetched museum page gives seven meters, while the Wikipedia API text gives about five meters. Retained one estimate puts it at about five meters, not an unqualified size. Sources: https://www.nhm.ac.uk/discover/dino-directory/panoplosaurus.html; https://en.wikipedia.org/wiki/Panoplosaurus.",
+      "Some referred specimens are disputed, and the cheek plate might be an individual feature. Retained the explicit uncertainty about cheek plates and the cautious best-known fossils locality. Compared the 76-to-75-million-year date, skull bumps, neck plates, plant diet, first specimen's skull and hundreds of armor elements, glossary meanings, and quiz answers with the Wikipedia API text."
+    ]
+  }
+}

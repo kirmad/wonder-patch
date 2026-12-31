@@ -1,0 +1,98 @@
+{
+  "digest": "9f5b62dfc40117762039b62dcc1e2fdbc670960f0bb1f1208775880c5ffefcc6",
+  "entries": {
+    "feedback-in-machines": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Feedback",
+          "url": "https://en.wikipedia.org/wiki/Feedback"
+        },
+        {
+          "title": "Pololu: Arduino Library for the Pololu QTR Reflectance Sensors, version 3.1.0",
+          "url": "https://www.pololu.com/docs/0J19/all"
+        }
+      ],
+      "fixes": [
+        "Made the Level 2 line-position example explicitly use a sensor row and explained reflected-light detection; Pololu documents reflectance measurements and array-based line-position estimates.",
+        "Defined negative feedback by reduction of the error from a target, rather than opposition to any change; the Feedback reference supports this distinction.",
+        "Added the independently read sensor documentation to both levels and replaced generic howWeKnow wording with the evidence supporting sensing, correction, and delayed overshooting.",
+        "Checked the 1788 Watt governor date against Feedback; the camera comparison remains an imagined test, not a reported experiment."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "factory-robots": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Industrial robot",
+          "url": "https://en.wikipedia.org/wiki/Industrial_robot"
+        },
+        {
+          "title": "Wikipedia: Interlock (engineering)",
+          "url": "https://en.wikipedia.org/wiki/Interlock_(engineering)"
+        }
+      ],
+      "fixes": [
+        "Qualified the fence's protective effect and assigned safety-switch checking to trained workers; the interlock reference explains that guards, switches, and other safeguards must work together.",
+        "Added the independently read interlock reference to both levels and aligned howWeKnow with position measurements and guard-switch operation.",
+        "Replaced implausible suction and longer-tool quiz distractors while preserving the reasoning questions and varied answer positions.",
+        "Verified the Stanford arm's 1969 date and six axes, stored positions, end tools, and the accuracy-repeatability distinction against Industrial robot; the three-millimeter offset is an illustrative example."
+      ],
+      "uncertain": [
+        "OSHA and NIOSH pages returned HTTP 403, so they are not listed as independently read sources; accessible industrial-robot and interlock references support the limited safety explanation, not a complete workplace safeguarding plan."
+      ],
+      "level1Differences": []
+    },
+    "robotic-prostheses": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Prosthesis",
+          "url": "https://en.wikipedia.org/wiki/Prosthesis"
+        },
+        {
+          "title": "PLOS One: A novel gel liner system with embedded electrodes for use with upper limb myoelectric prostheses",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0198934"
+        }
+      ],
+      "fixes": [
+        "Changed the comfort claim to a group-average comparison; the study reports that individuals rated the liner equally or more comfortable, not that every participant reported improvement.",
+        "Specified the study's eight male participants with above-elbow amputations, average 7.3 weeks of final-design home use, and mean comfort scores of 9.0 versus 6.9 on a ten-point scale.",
+        "Added the new fitted sockets and five days of training as alternative influences on comfort, following the original study's discussion.",
+        "Clarified that electrical checks tested conduction through contacts and wires, while comfort came from user reports; revised the Level 2 evidence question to avoid claiming that the liner alone caused the improvement.",
+        "Cross-checked muscle-signal control, battery-supplied movement, electrode contact, and body-powered cables against Prosthesis and the original liner study."
+      ],
+      "uncertain": [
+        "The small study cannot establish comfort benefits for all users or durability after a full year; its authors call for longer testing.",
+        "New sockets and training accompanied the liner, so the comfort difference cannot confidently be attributed to the liner alone."
+      ],
+      "level1Differences": []
+    },
+    "polymers": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Polymer",
+          "url": "https://en.wikipedia.org/wiki/Polymer"
+        },
+        {
+          "title": "Chemistry LibreTexts: Polymer Structure and Properties",
+          "url": "https://chem.libretexts.org/Courses/Duke_University/CHEM_210D%3A_Modern_Applications_of_Chemistry/3%3A_Textbook-_Modern_Applications_of_Chemistry/11%3A_Applications_in_Polymer_and_Biological_Chemistry/11.06%3A_Synthetic_Polymers/11.6.07%3A_Polymer_Structure_and_Properties"
+        }
+      ],
+      "fixes": [
+        "Removed the implication that every branch is short; Polymer describes branching as side chains without that universal restriction.",
+        "Made the Level 2 comparison control length and width as well as thickness, consistent with the equal-size, equal-load Level 3 comparison.",
+        "Made the first hydrogen-bond explanation specific to oxygen-linked hydrogen and nearby oxygen in cellulose, rather than any attraction involving bonded hydrogen; LibreTexts describes hydrogen bonding between cellulose's oxygen-containing groups.",
+        "Verified the branching-packing-stiffness mechanism, mixed crystalline and amorphous regions, cotton cellulose, and the attributed HDPE chain-mass range against the independently read references."
+      ],
+      "uncertain": [
+        "The 100,000 to one million atomic mass unit range is attributed to the chemistry text; it is not presented as a universal limit for every HDPE grade.",
+        "The strip comparisons are proposed tests, not reported measurements, and cannot alone identify molecular structure or establish resistance to tearing."
+      ],
+      "level1Differences": []
+    }
+  }
+}

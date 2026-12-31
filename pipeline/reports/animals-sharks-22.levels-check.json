@@ -1,0 +1,181 @@
+{
+  "digest": "c361f89e2f8d1aa6c77e7de9bbaf1ab411c9cc93384d737bdc1bf1a8b4359da5",
+  "entries": {
+    "sandbar-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Sandbar Shark",
+          "url": "https://www.fisheries.noaa.gov/species/sandbar-shark"
+        },
+        {
+          "title": "Florida Museum: Sandbar Shark",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/carcharhinus-plumbeus/"
+        },
+        {
+          "title": "Wikipedia: Sandbar shark, read through MediaWiki",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Sandbar_shark&format=json"
+        },
+        {
+          "title": "WoRMS API: accepted classification of Carcharhinus plumbeus",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Carcharhinus%20plumbeus?like=false&marine_only=false"
+        }
+      ],
+      "fixes": [
+        "Replaced 'most of a year' with the 8-12-month gestation range independently documented by NOAA and Florida Museum.",
+        "Improved the identification question's alternatives so it tests the value of multiple body features rather than an obviously pointless action.",
+        "Verified the approximately 247-meter offshore depth, approximately 60-centimeter birth length, 13-14-year maturity estimate and cautious depredation wording against NOAA. WoRMS confirms the existing species name, class, order and family."
+      ],
+      "uncertain": [
+        "Longevity summaries conflict: NOAA estimates approximately 30 years, whereas Wikipedia gives 35-41 years. These references do not establish one universally typical lifespan."
+      ],
+      "level1Differences": [
+        "Qualify 'often live for 35 to 41 years' rather than presenting that interval as a settled typical lifespan: NOAA's species account estimates approximately 30 years, while the Wikipedia summary gives 35-41. Level 1 was not edited."
+      ]
+    },
+    "silky-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Silky Shark",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/carcharhinus-falciformis/"
+        },
+        {
+          "title": "Wikipedia: Silky shark, read through MediaWiki",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Silky_shark&format=json"
+        },
+        {
+          "title": "WoRMS API: accepted classification of Carcharhinus falciformis",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Carcharhinus%20falciformis?like=false&marine_only=false"
+        }
+      ],
+      "fixes": [
+        "Replaced a broad 'typical' surface-to-500-meter range with regional tracking evidence summarized in Wikipedia: sampled cruising sharks spent 99 percent of recorded time within 50 meters of the surface. Kept occasional deep dives distinct from time spent near the surface and from seafloor depth.",
+        "Added the tracking reference and its evidence explanation, and replaced fin counting with a plausible but inadequate depth proxy in the reasoning quiz.",
+        "Florida Museum independently supports the fin-tip ratio, overlapping regional litter ranges, stomach-content evidence and size segregation. Wikipedia also supports Level 1's hearing, first-year growth and large-gathering claims; WoRMS confirms all four classification fields."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "galapagos-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Galapagos Shark",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/carcharhinus-galapagensis/"
+        },
+        {
+          "title": "Wikipedia: Galapagos shark, read through MediaWiki",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Galapagos_shark&format=json"
+        },
+        {
+          "title": "WoRMS API: accepted classification of Carcharhinus galapagensis",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Carcharhinus%20galapagensis?like=false&marine_only=false"
+        }
+      ],
+      "fixes": [
+        "Described the first dorsal origin above the rear part of the pectoral fins rather than implying an exact alignment with their tips. Florida Museum uses a posterior inner-margin landmark, while Wikipedia uses rear tips.",
+        "Added the museum-supported warning that external clues can remain difficult to distinguish underwater, explained 'juveniles' at first use, and improved the identification question's alternatives.",
+        "Verified the offshore record of at least 50 kilometers, generally shallow juvenile habitat, 4-16-pup litters, diet changes with size and records beyond the Galapagos Islands. WoRMS confirms all four classification fields."
+      ],
+      "uncertain": [
+        "Fin-origin descriptions vary in precision between the museum profile and Wikipedia; neither general color nor fin placement alone guarantees identification of a lookalike."
+      ],
+      "level1Differences": []
+    },
+    "copper-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Bronze Whaler Shark",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/carcharhinus-brachyurus/"
+        },
+        {
+          "title": "Wikipedia: Copper shark, read through MediaWiki",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Copper_shark&format=json"
+        },
+        {
+          "title": "WoRMS API: accepted classification of Carcharhinus brachyurus",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Carcharhinus%20brachyurus?like=false&marine_only=false"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible quiz alternatives with comparisons involving tooth shape, feeding versus breeding gatherings, adult lengths, litter sizes and persistent hunting groups.",
+        "Recast the regional maturity question as a direct comparison of independently estimated maturity ages; it remains a reasoning question rather than fact recall.",
+        "Verified South African female maturity at approximately 19-20 years, reported 55-67-centimeter newborn lengths, 7-24-pup litters, the 1,320-kilometer movement record and seasonal sardine feeding. The sources also support Level 1's turn-taking observation; WoRMS confirms all four classification fields."
+      ],
+      "uncertain": [
+        "The references describe separated regional populations but do not quantify present-day breeding exchange among every coastal region; the open question retains that distinction."
+      ],
+      "level1Differences": []
+    },
+    "night-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Night Shark",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/carcharhinus-signatus/"
+        },
+        {
+          "title": "Wikipedia: Night shark, read through MediaWiki",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Night_shark&format=json"
+        },
+        {
+          "title": "WoRMS API: accepted classification of Carcharhinus signatus",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Carcharhinus%20signatus?like=false&marine_only=false"
+        }
+      ],
+      "fixes": [
+        "Made explicit in both levels that rapid first-year growth is estimated, not a directly witnessed growth history; scoped the approximately 25-centimeter first-year increase to Brazilian sharks.",
+        "Improved reasoning alternatives to compare simultaneous shark/prey depth records with one-sided sampling and first-year growth estimates with weaker adult-size or newborn-count proxies.",
+        "Verified Atlantic distribution, green eyes in life, seamount summit depths of 38-370 meters, daily depth changes and 50-72-centimeter newborn lengths. Wikipedia explicitly labels the roughly 2-kilometer extreme depth as reported and the 28-30-year longevity as estimated, consistent with Level 1's qualifications. WoRMS confirms all four classification fields."
+      ],
+      "uncertain": [
+        "Most life-history information comes from northeastern Brazil and may not transfer to the whole Atlantic.",
+        "Catch records support daily depth changes but do not by themselves distinguish effects of prey movement, light or fishing effort."
+      ],
+      "level1Differences": []
+    },
+    "ganges-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "DNA capture reveals transoceanic gene flow in endangered river sharks",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4629339/"
+        },
+        {
+          "title": "Europe PMC abstract: A rare contemporary record of the Critically Endangered Ganges shark Glyphis gangeticus",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29611178&resultType=core&format=json"
+        },
+        {
+          "title": "Shark-References: Glyphis gangeticus",
+          "url": "https://shark-references.com/species/view/Glyphis-gangeticus"
+        },
+        {
+          "title": "Wikipedia: Ganges shark, read through MediaWiki",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Ganges_shark&format=json"
+        },
+        {
+          "title": "WoRMS API: accepted classification of Glyphis gangeticus",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Glyphis%20gangeticus?like=false&marine_only=false"
+        }
+      ],
+      "fixes": [
+        "Expanded both levels beyond a Ganges-centered account to the accepted species scope that includes former Glyphis siamensis and Glyphis fowlerae. The 2015 primary study synonymizes these names using genetic and morphological comparisons; Shark-References lists the synonyms.",
+        "Added the 2015 DNA evidence linking samples from India and Pakistan with Myanmar, Borneo and Java, with a first-use DNA explanation and glossary entry.",
+        "Distinguished evidence for marine dispersal from direct tracking of individual routes or travel frequency; updated howWeKnow and the movement question accordingly.",
+        "Replaced an implausible litter-size distractor set with a comparison between documented litters and indirect population or adult-size measurements.",
+        "Verified the February 2016 Mumbai female and 266-centimeter total length against the 2018 paper's abstract, rather than relying on Wikipedia's internally inconsistent older maximum-length and marine-record statements. WoRMS confirms Glyphis gangeticus, Elasmobranchii, Carcharhiniformes and Carcharhinidae."
+      ],
+      "uncertain": [
+        "The usual litter size, gestation length and precise birth/nursery habitats remain poorly documented; live birth is presented as an expectation from relatives, not a witnessed birth.",
+        "Tooth shape and likely sensory abilities do not establish the usual diet or demonstrate the importance of electroreception during hunting.",
+        "Genetic evidence supports marine dispersal, but individual travel schedules and the time spent in each habitat remain unresolved. The 2015 study discusses sparse samples and disagreement among some species-delimitation analyses."
+      ],
+      "level1Differences": [
+        "Expand the habitat account beyond southern Asian rivers and a tentative coastal visit. The 2015 primary study includes accepted Ganges shark material from Myanmar, Borneo and Java as well as India and Pakistan, and supports marine dispersal; the 2018 paper documents an Arabian Sea specimen landed at Mumbai.",
+        "Qualify the approximately 2-foot newborn length as an estimate unless a documented birth measurement can be supplied. Wikipedia states a 56-61-centimeter birth-size range, but the 2015 study identifies comparable 556- and 610-millimeter animals as old museum comparison specimens, not documented births. The primary evidence read does not independently establish measured birth size."
+      ]
+    }
+  }
+}

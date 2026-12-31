@@ -1,0 +1,238 @@
+{
+  "digest": "00687976a5ab660efd93aca1707d35b07b78e55867ffff483e6c627f9350b29c",
+  "entries": {
+    "scalloped-hammerhead": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "WoRMS: Sphyrna lewini, accepted name and classification, read through the REST API",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105816"
+        },
+        {
+          "title": "NOAA Fisheries: Scalloped Hammerhead Shark",
+          "url": "https://www.fisheries.noaa.gov/species/scalloped-hammerhead-shark"
+        },
+        {
+          "title": "Florida Museum: Scalloped Hammerhead",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/sphyrna-lewini/"
+        },
+        {
+          "title": "Wikipedia: Scalloped hammerhead, read through MediaWiki",
+          "url": "https://en.wikipedia.org/wiki/Scalloped_hammerhead"
+        },
+        {
+          "title": "Mision Tiburon: Golfo Dulce Sanctuary, read through its WordPress API",
+          "url": "https://www.misiontiburon.org/golfo-dulce-sanctuary/"
+        },
+        {
+          "title": "McComb et al. (2009): Enhanced visual fields in hammerhead sharks, abstract read through Europe PMC",
+          "url": "https://doi.org/10.1242/jeb.032615"
+        },
+        {
+          "title": "Duncan et al. (2006): Global phylogeography of the scalloped hammerhead shark, abstract read through Europe PMC",
+          "url": "https://doi.org/10.1111/j.1365-294x.2006.02933.x"
+        },
+        {
+          "title": "Population structure and genetic connectivity of the scalloped hammerhead shark across Eastern Tropical Pacific nursery grounds, abstract read through Europe PMC",
+          "url": "https://doi.org/10.1371/journal.pone.0264879"
+        },
+        {
+          "title": "Keller et al. (2021): Map-like use of Earth's magnetic field in sharks, abstract read through Europe PMC",
+          "url": "https://doi.org/10.1016/j.cub.2021.03.103"
+        }
+      ],
+      "fixes": [
+        "Changed the Level 3 pregnancy estimate from roughly one year to the Florida Museum's 9-12 months, with attribution and a source.",
+        "Added Mision Tiburon's current institutional account supporting Golfo Dulce wetland nursery use.",
+        "Reworked several quiz choices to test prey shape, documented nighttime movements, and incomplete protection rather than obvious non-foods or unrelated tag effects."
+      ],
+      "uncertain": [
+        "Magnetic cues remain an appropriate research question here: Keller et al.'s displacement experiment tested bonnetheads, not scalloped hammerheads.",
+        "Wikipedia describes approximately three years among mangroves, but the independently read Mision Tiburon account confirms nursery use without establishing that exact duration. The original Golfo Dulce study was located but its publisher page returned a browser challenge, so it is not cited as read.",
+        "Level 1's ray-pinning technique is reported by Wikipedia, but no species-specific observation of that technique was independently read; the museum confirms ray consumption without documenting pinning.",
+        "Classification consistently follows WoRMS, which assigns class Elasmobranchii; NOAA instead uses Chondrichthyes at class rank."
+      ],
+      "level1Differences": [
+        "The magnetic-navigation sentence and quiz should supply species-specific experimental support or qualify the claim as a proposed cue. The independently read 2021 magnetic-map experiment concerns Sphyrna tiburo and cannot establish the same mechanism in Sphyrna lewini.",
+        "Qualify the statement that females return to their own birthplace. Duncan et al. (2006) could not establish natal nursery fidelity, and the 2022 nursery-genetics study describes reproductive philopatry as suggested by relatedness, not direct proof of every mother's return to her exact birthplace."
+      ]
+    },
+    "smooth-hammerhead": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "WoRMS: Sphyrna zygaena, accepted name and classification, read through the REST API",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105819"
+        },
+        {
+          "title": "Florida Museum: Smooth Hammerhead",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/smooth-hammerhead/"
+        },
+        {
+          "title": "Wikipedia: Smooth hammerhead, read through MediaWiki",
+          "url": "https://en.wikipedia.org/wiki/Smooth_hammerhead"
+        }
+      ],
+      "fixes": [
+        "Described summer migration as movement farther from the equator, distinguishing geographic direction from local water temperature.",
+        "Removed an apparently general maximum near 4 meters: the museum gives 3.7-4 meters, whereas Wikipedia reports 5 meters. Level 3 now acknowledges differing maximum-length estimates.",
+        "Replaced implausible quiz distractors involving instant tooth changes, inland nursery habitat, depth-dependent head shapes, and pups stopping growth."
+      ],
+      "uncertain": [
+        "Published maximum-length estimates differ between the independently read accounts; the revised text does not choose an unsupported universal limit.",
+        "Seasonal migration patterns are not evidence that these sharks seek the coldest available water; their broad tolerance and individual routes should remain distinct."
+      ],
+      "level1Differences": []
+    },
+    "winghead-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "WoRMS: Eusphyra blochii, accepted name and classification, read through the REST API",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280757"
+        },
+        {
+          "title": "FishBase: Eusphyra blochii",
+          "url": "https://www.fishbase.se/summary/Eusphyra-blochii.html"
+        },
+        {
+          "title": "Wikipedia: Winghead shark, read through MediaWiki",
+          "url": "https://en.wikipedia.org/wiki/Winghead_shark"
+        },
+        {
+          "title": "McComb et al. (2009): Enhanced visual fields in hammerhead sharks, abstract read through Europe PMC",
+          "url": "https://doi.org/10.1242/jeb.032615"
+        }
+      ],
+      "fixes": [
+        "Attributed newborn lengths of 32-45 centimeters specifically to FishBase instead of implying a complete range across sources.",
+        "Added the folded head extensions during birth to explain how the unusually wide head passes through the mother's opening, citing the independently read species account.",
+        "Replaced implausible Level 2 head-width choices with comparable measurements and made the estuary question distinguish a sighting from lifelong habitat requirements."
+      ],
+      "uncertain": [
+        "FishBase gives newborn lengths of 32-45 centimeters; Wikipedia gives 32-47 centimeters. Both support the scale, but their stated limits differ.",
+        "The visual-field study measured 48 degrees of forward binocular overlap, not hunting success or distance-judgment performance in murky water."
+      ],
+      "level1Differences": [
+        "Qualify the claim that widely separated eyes help the shark judge distance. McComb et al. directly measured overlapping visual fields; improved distance judgment is a proposed benefit rather than a performance result demonstrated by that study."
+      ]
+    },
+    "bonnethead": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "WoRMS: Sphyrna tiburo, accepted name and classification, read through the REST API",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158517"
+        },
+        {
+          "title": "WoRMS: Sphyrna alleni, accepted name and classification, read through the REST API",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1845494"
+        },
+        {
+          "title": "WoRMS: Sphyrna vespertina, accepted name and classification, read through the REST API",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=298507"
+        },
+        {
+          "title": "Florida Museum: Bonnethead",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/bonnethead/"
+        },
+        {
+          "title": "Wikipedia: Bonnethead, read through MediaWiki",
+          "url": "https://en.wikipedia.org/wiki/Bonnethead"
+        },
+        {
+          "title": "FishBase: Sphyrna vespertina",
+          "url": "https://www.fishbase.se/summary/Sphyrna-vespertina.html"
+        },
+        {
+          "title": "Leigh et al. (2018): Seagrass digestion by a notorious 'carnivore', abstract read through Europe PMC",
+          "url": "https://doi.org/10.1098/rspb.2018.1583"
+        },
+        {
+          "title": "Gonzalez et al. (2024): Sphyrna alleni sp. nov., a new hammerhead shark from the Caribbean and the Southwest Atlantic, publisher abstract",
+          "url": "https://mapress.com/zt/article/view/zootaxa.5512.4.2"
+        }
+      ],
+      "fixes": [
+        "Changed the Level 3 litter account from an apparently complete 4-12 range to the Florida Museum's attributed 4-14 range.",
+        "Explained organic material before presenting the feeding trial's approximately 50 percent digestibility result.",
+        "Preserved the broad Level 1 bonnethead scope and science.name='multiple': WoRMS accepts Sphyrna tiburo, Sphyrna alleni, and Sphyrna vespertina, while the 2024 study confirms the western Atlantic split."
+      ],
+      "uncertain": [
+        "The museum and Wikipedia retain older combined bonnethead ranges. Current taxonomy sources and the 2024 description take precedence for species boundaries.",
+        "The 2024 paper explicitly requests further nuclear-genetic and meristic study of eastern Pacific bonnetheads; accepted listing as Sphyrna vespertina is not a claim that every boundary question is settled.",
+        "The controlled Sphyrna tiburo feeding trial establishes digestion and uptake of plant carbon, not the seasonal share of energy supplied by seagrass in every wild population or other bonnethead species.",
+        "Litter summaries differ: Wikipedia gives 4-12 and the museum gives 4-14. The revision identifies its source rather than implying identical limits everywhere."
+      ],
+      "level1Differences": [
+        "The Americas-wide Atlantic/Pacific page combines sharks now assigned to Sphyrna tiburo, Sphyrna alleni, and Sphyrna vespertina. Explain that historical scope or separate the species; do not extend S. tiburo head dimorphism, gestation, or demonstrated plant digestion to every former bonnethead population.",
+        "Qualify or revise the 4-12 pup range, which is not an exhaustive upper limit in the independently read museum account reporting 4-14.",
+        "Change 'first shark known to eat plants' to 'first shark shown to digest seagrass nutrients.' Leigh et al. distinguish previously documented ingestion from their 2018 demonstration of digestion and assimilation."
+      ]
+    },
+    "scoophead": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "WoRMS: Sphyrna media, accepted name and classification, read through the REST API",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=271379"
+        },
+        {
+          "title": "FishBase: Sphyrna media",
+          "url": "https://www.fishbase.se/summary/Sphyrna-media.html"
+        },
+        {
+          "title": "Wikipedia: Scoophead, read through MediaWiki",
+          "url": "https://en.wikipedia.org/wiki/Scoophead"
+        },
+        {
+          "title": "Shark-References: Sphyrna media",
+          "url": "https://shark-references.com/species/view/Sphyrna-media"
+        }
+      ],
+      "fixes": [
+        "Changed the anal-fin rear edge from ambiguously 'curved' to 'indented' in the body description and matching quiz, preserving the documented concave shape.",
+        "Made Level 2 identification distractors shared head features rather than merely having fins or living in seawater.",
+        "Replaced implausible habitat and catch-trend distractors with marine habitats and biological alternatives relevant to the questions."
+      ],
+      "uncertain": [
+        "FishBase and Shark-References describe northern Peru as probable, not confirmed; that qualification remains explicit.",
+        "Sources describe a poorly known species. Range records do not establish inter-ocean movements, and the sources read do not establish usual litter size or repeatedly used newborn nursery sites."
+      ],
+      "level1Differences": []
+    },
+    "smalleye-hammerhead": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "WoRMS: Sphyrna tudes, accepted name and classification, read through the REST API",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105818"
+        },
+        {
+          "title": "Florida Museum: Smalleye Hammerhead",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/smalleye-hammerhead/"
+        },
+        {
+          "title": "FishBase: Sphyrna tudes",
+          "url": "https://www.fishbase.se/summary/Sphyrna-tudes.html"
+        },
+        {
+          "title": "Wikipedia: Smalleye hammerhead, read through MediaWiki",
+          "url": "https://en.wikipedia.org/wiki/Smalleye_hammerhead"
+        }
+      ],
+      "fixes": [
+        "Replaced unrelated or implausible quiz distractors about external eggs, Brazilian identity of Trinidad records, newborn-only schools, and color visible only in deep water.",
+        "Kept the independently supported Trinidad/Brazil distinction, age-related color changes, depth differences, and tentative dietary-pigment explanation."
+      ],
+      "uncertain": [
+        "The museum describes the carotenoid link as a hypothesis. The independently read accounts do not quantify pigment transfer or separate diet changes from changes within the skin.",
+        "FishBase retains older range and litter claims, including other oceans and a probable 6-9 pups. The museum and detailed species account explain historical misidentifications and provide region-specific reproductive observations; those are followed rather than silently merging incompatible summaries."
+      ],
+      "level1Differences": [
+        "Replace the unsupported functional certainty 'Big eyes would not help much there' with the observable point that cloudy water limits visibility. The sources do not report a comparison establishing how larger eyes would perform.",
+        "Give regional scope to the reproductive figures: the museum associates about ten months and 5-12 pups with Trinidad, reports up to 19 in Brazil, and calls the annual reproductive cycle 'thought' to occur. Do not present one fully established cycle for every population."
+      ]
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "aublysodon": {
+    "checked": true,
+    "fixes": [
+      "No row of tiny bumps -> edges without tiny sawlike points, distinguishing tooth-edge serrations from general bumps; https://en.wikipedia.org/wiki/Aublysodon",
+      "May not stand for a different dinosaur -> may not mean a separate kind of dinosaur, clarifying that the doubt concerns identification rather than whether the animal existed; https://en.wikipedia.org/wiki/Aublysodon"
+    ],
+    "unsure": [
+      "The missing naming tooth cannot securely identify a species. Juvenile tyrannosaur identity is probable, not certain; similar teeth are not unique to one species. The Montana origin, approximate 75-million-year age, upper-front position, D-shaped cross-section and lost specimen match the API article.",
+      "Compared all sections, facts, quiz answers and glossary meanings with the Aublysodon API text; the fossil definition also agrees with https://www.nhm.ac.uk/discover/what-is-a-fossil.html. No reliable whole-body appearance or specific prey is established."
+    ]
+  },
+  "deinodon": {
+    "checked": true,
+    "fixes": [
+      "First tyrannosaur fossils described -> first described fossils from T. rex's family, avoiding a claim about the entire broader tyrannosaur group; https://en.wikipedia.org/wiki/Deinodon",
+      "Two broken front teeth / broken front teeth -> teeth alone do not show the whole body / a set of fossil teeth. Removed an unnecessary, inadequately supported position-and-preservation claim; https://en.wikipedia.org/wiki/Deinodon and https://en.wikipedia.org/wiki/Aublysodon",
+      "A dinosaur that ate meat -> a meat-eating tyrannosaur, keeping the glossary term in the text after narrowing the historical claim; https://en.wikipedia.org/wiki/Deinodon",
+      "Cannot show Deinodon was a different dinosaur -> cannot show a separate kind of dinosaur, clarifying the identification problem; https://en.wikipedia.org/wiki/Deinodon"
+    ],
+    "unsure": [
+      "The teeth cannot distinguish Gorgosaurus from Daspletosaurus. The approximately 77-million-year date is the Wikipedia API infobox estimate, not a precisely dated individual fossil.",
+      "Compared all claims, glossary meanings and all three quiz answers against the independently fetched Deinodon API article and its revision text; Aublysodon's API article supplies the history of the remaining naming teeth. No particular hunting method is established."
+    ]
+  },
+  "diplotomodon": {
+    "checked": true,
+    "fixes": [
+      "About 70 to 66 million years ago -> Late Cretaceous; exact age uncertain, with the unknown rock layer now stated in the chapter. The source lists two possible marine formations rather than a secure horizon; https://en.wikipedia.org/wiki/Diplotomodon",
+      "One tooth cannot show it was a different dinosaur -> this tooth cannot show a separate kind of dinosaur. The problem is this tooth's lack of distinguishing evidence, not a rule that single teeth can never identify dinosaurs; https://en.wikipedia.org/wiki/Diplotomodon"
+    ],
+    "unsure": [
+      "The precise formation and exact age are uncertain. A tyrannosauroid relationship is possible, not established.",
+      "Compared all sections, facts and quiz answers with the Diplotomodon API article, including the broad, flattened, uncurved tooth, Mullica Hill locality and initial marine-reptile interpretation. Glossary meanings agree with the fossil explanation at https://www.nhm.ac.uk/discover/what-is-a-fossil.html and the Cretaceous chronology described by https://www.nhm.ac.uk/discover/dino-directory/triceratops.html."
+    ]
+  },
+  "prodeinodon": {
+    "checked": true,
+    "fixes": [
+      "Scientists cannot say it belonged to a tyrannosaur -> scientists are unsure whether it belonged to a tyrannosaur, expressing uncertain placement without implying that tyrannosaur identity has been disproved; https://en.wikipedia.org/wiki/Prodeinodon and https://open-paleo.org/genus/prodeinodon/"
+    ],
+    "unsure": [
+      "The original tooth does not securely identify a dinosaur kind or establish membership in the tyrannosaur family. Chinese finds assigned this name probably represent different animals.",
+      "Wikipedia and Open Paleo differ in their narrower Early Cretaceous age assignments; retained Early Cretaceous rather than imposing the job's very precise numerical lead.",
+      "Compared every section, fact, glossary meaning and quiz answer with the independently fetched API article and Open Paleo record. Wikipedia's detailed species account supports the Chinese broken teeth and tibia, despite its overgeneralized opening statement about tooth-only remains. Shinbone means the tibia between knee and ankle."
+    ]
+  },
+  "nedoceratops": {
+    "checked": true,
+    "fixes": [
+      "A horn rises above each eye, though one is broken -> the horns above its eyes include rebuilt parts, acknowledging reconstruction rather than suggesting the other horn is intact; https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0016196",
+      "Young adult Triceratops -> adult Triceratops, avoiding unnecessary certainty about growth stage in a disputed interpretation; https://en.wikipedia.org/wiki/Nedoceratops and https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0016196",
+      "Horns and frill mark a different dinosaur -> researchers use those features to keep Nedoceratops separate, making the competing interpretation explicit; https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0016196",
+      "Frill: a wide piece of bone behind the head -> a bony shield behind a horned dinosaur's head, avoiding the implication that the frill consists of only one bone; https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0016196"
+    ],
+    "unsure": [
+      "Whether this single skull represents a distinct genus or an unusual Triceratops remains disputed. Injury may explain some frill holes, not necessarily every opening.",
+      "Compared all claims and quiz answers with the Nedoceratops API article, its 67-to-66-million-year infobox and Farke's full anatomical account. The latter confirms the low nose swelling, upright brow horns, missing or rebuilt horn portions and Wyoming locality. Plant eating is a family-based inference, consistent with https://www.nhm.ac.uk/discover/dino-directory/triceratops.html; exact food plants are unknown. Skull and frill definitions match the anatomy."
+    ]
+  },
+  "ojoceratops": {
+    "checked": true,
+    "fixes": [
+      "Frill: a wide piece of bone behind the head -> a bony shield behind a horned dinosaur's head, making the anatomical meaning clearer without treating the whole frill as one bone; https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0016196 and https://open-paleo.org/genus/ojoceratops/"
+    ],
+    "unsure": [
+      "Its distinction from Triceratops is disputed. Retained the broad end-Cretaceous date because the sources give differing numerical precision.",
+      "Compared all claims, quiz answers and glossary meanings with the Ojoceratops API article and Open Paleo's specimen description. These support the left frill bone, squared end, curved outer border, wide base and New Mexico Ojo Alamo locality. Four-footed plant eating agrees with the comparative museum account at https://www.nhm.ac.uk/discover/dino-directory/triceratops.html. Arc is used in its ordinary geometric sense."
+    ]
+  },
+  "titanoceratops": {
+    "checked": true,
+    "fixes": [
+      "Most of its frill is not real fossil bone -> most of the display's frill is not fossil bone, distinguishing a museum reconstruction from the living animal; https://en.wikipedia.org/wiki/Titanoceratops",
+      "About 73 to 74 million years old -> late Cretaceous, with the lost dig site making exact dating difficult. The API article itself gives conflicting ages and the quarry cannot securely establish a formation; https://en.wikipedia.org/wiki/Titanoceratops and https://pmc.ncbi.nlm.nih.gov/articles/PMC7278894/",
+      "An especially big, old Pentaceratops -> researchers place this large adult in Pentaceratops instead, preserving the alternative interpretation in fresh wording; https://pmc.ncbi.nlm.nih.gov/articles/PMC7278894/",
+      "Frill: a wide piece of bone behind the head -> a bony shield behind a horned dinosaur's head, avoiding an incorrect single-bone implication; https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0016196"
+    ],
+    "unsure": [
+      "Whether Titanoceratops is distinct from Pentaceratops remains disputed. Exact horizon, age and original frill outline are uncertain.",
+      "Compared every section, fact, glossary meaning and quiz answer with the Titanoceratops API article and the Fowler and Freedman Fowler study. The nearly nine-foot figure describes the reconstructed skull, not an intact fossil. Ribs and limb bones are listed in the specimen inventory. Plant eating remains explicitly inferred from horned relatives, consistent with https://www.nhm.ac.uk/discover/dino-directory/triceratops.html."
+    ]
+  },
+  "torosaurus": {
+    "checked": true,
+    "fixes": [
+      "Others found still-growing skulls -> other studies identify still-growing skulls, making the growth-stage interpretation an attributed research finding; https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0032623",
+      "Keeping two names separate -> Torosaurus as a separate kind of dinosaur, explaining the biological issue rather than just the labels; https://en.wikipedia.org/wiki/Torosaurus",
+      "Quiz answer: skulls of young Torosaurus -> skulls from still-growing Torosaurus, with an appropriately qualified explanation. The evidence includes subadults, not necessarily small juveniles; https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0032623",
+      "Frill: a wide piece of bone behind the head -> a bony shield behind a horned dinosaur's head, avoiding a single-bone implication; https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0032623"
+    ],
+    "unsure": [
+      "The adult-Triceratops interpretation is a published hypothesis, not a settled identity. The API article describes newer research as favoring a separate genus.",
+      "Compared all anatomy, dates, locations, diet, glossary meanings and quiz answers with the independently fetched Torosaurus API article and Longrich and Field study. The paired frill openings, brow and small nose horns, Canada and United States distribution, and approximate 68-to-66-million-year range are supported. The exact frill function remains uncertain."
+    ]
+  }
+}

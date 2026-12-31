@@ -1,0 +1,669 @@
+{
+  "melting": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A frozen cube keeps its shape when you move it to a plate.",
+          "As it starts melting, water runs into the low parts of the plate.",
+          "The water can flow because it is now a liquid.",
+          "The piece you can still pick up is the solid that has not melted yet."
+        ],
+        "s2": [
+          "Energy moves from warmer things nearby into the colder ice.",
+          "In ice, tiny pieces called molecules mostly stay in an orderly pattern.",
+          "When the ice melts, those molecules can move past one another.",
+          "The molecules are still water, even though they move differently."
+        ],
+        "s3": [
+          "Snow on a hillside can store water through the cold months.",
+          "When the snow melts, some of the water soaks into the ground.",
+          "Some flows downhill to feed streams and rivers.",
+          "That is one reason a stream can rise on a sunny spring day without rain."
+        ],
+        "s4": [
+          "Put equal pieces of ice on matching plates.",
+          "Set one plate in sunlight and one in shade.",
+          "Start them together so neither piece gets extra time to melt.",
+          "Watch which piece of ice shrinks faster.",
+          "The sunny plate may warm faster and pass more energy to its ice."
+        ],
+        "s5": [
+          "Melting need not be the last change.",
+          "Pour the water into a differently shaped tray and let it freeze.",
+          "As the water loses energy, its molecules settle into a solid pattern again.",
+          "The new ice fits the tray even though it came from a cube."
+        ]
+      },
+      "words": {"melting": "changing from a solid into a liquid", "liquid": "matter that flows and takes the shape of its container", "solid": "matter that usually keeps its shape", "molecules": "tiny groups of atoms joined together"},
+      "quiz": [
+        {"q": "Why does the puddle spread while the ice keeps its shape?", "choices": ["Water molecules can slide past one another in the puddle", "The puddle has turned into water vapor", "Water molecules are locked in place in the puddle"], "answer": 0, "why": "Liquid water flows because its molecules can move past one another."},
+        {"q": "Why start the two plates at the same time?", "choices": ["To keep both plates the same temperature", "To give both ice pieces the same time to melt", "To make both ice pieces melt at the same rate"], "answer": 1, "why": "Equal time makes the results easier to compare."},
+        {"q": "What could make a stream rise on a warm day without rain?", "choices": ["More water freezing upstream", "More water soaking into the soil", "More snow melting upstream"], "answer": 2, "why": "Water released from snow can run downhill into the stream."},
+        {"q": "What changes when you freeze meltwater in a new tray?", "choices": ["Its shape and state", "Its substance and state", "Its shape but not its state"], "answer": 0, "why": "The water becomes solid in a different shape, but it stays water."}
+      ],
+      "howWeKnow": [
+        "A heating graph shows that ice can melt without getting warmer during the change.",
+        "The United States Geological Survey describes how mountain snow supplies water to rivers."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax Chemistry 2e: Phase Transitions", "url": "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions"},
+        {"title": "USGS: Snowmelt Runoff and the Water Cycle", "url": "https://www.usgs.gov/water-science-school/science/snowmelt-runoff-and-water-cycle"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A patch of wet ice shows two phases of the same substance meeting at a boundary.",
+          "A phase is a form of matter with shared physical properties, such as solid ice or liquid water.",
+          "The crystal structure of ice holds molecules in a repeating arrangement.",
+          "In liquid water, molecules stay close but their neighbors can change as they move.",
+          "If more molecules leave the crystal than join it, the boundary moves and the ice shrinks."
+        ],
+        "s2": [
+          "At standard atmospheric pressure, the melting point of pure ice is about 0 degrees Celsius.",
+          "Below that point, heating typically raises the temperature of the solid.",
+          "While pure ice melts beside liquid water near equilibrium at constant pressure, the temperature stays near the melting point.",
+          "The added energy goes into disrupting the ordered structure rather than raising the temperature.",
+          "The energy absorbed per gram during that change is the latent heat of fusion.",
+          "At its melting point, one gram of pure ice takes about 334 joules to melt."
+        ],
+        "s3": [
+          "In mountain regions, a snowpack collects water in solid form throughout the cold season.",
+          "Warming and sunlight can supply energy to melt that snow in spring.",
+          "USGS river-flow graphs show spring peaks that vary between wetter and drier years.",
+          "Once water runs out of a snowpack, it can seep into soil or contribute to runoff.",
+          "That delay means snowfall and the river flow it helps supply can occur months apart."
+        ],
+        "s4": [
+          "Place equal ice pieces on a metal tray and a plastic tray that have reached the same room temperature.",
+          "Use ice pieces with similar flat faces so they have comparable contact with the trays.",
+          "Metal usually has higher thermal conductivity than plastic.",
+          "It can transfer energy from the tray into the ice faster, even though the trays begin equally warm.",
+          "Compare the ice left after the same time rather than the spread of the puddles."
+        ],
+        "s5": [
+          "At the melting point, water molecules can join the ice while others leave it.",
+          "If both changes occur equally fast, the mixture is in equilibrium.",
+          "A nearly insulated container can keep ice and liquid water together for hours by slowing energy transfer.",
+          "At its melting point, freezing water releases as much energy as the same mass absorbs when melting at the same pressure.",
+          "A freezer carries that energy away so more liquid can become ice."
+        ]
+      },
+      "words": {"phase": "a physically distinct form of matter", "crystal structure": "the repeating arrangement of particles in a crystal", "melting point": "the temperature where solid and liquid can coexist at a given pressure", "latent heat of fusion": "energy per unit mass absorbed during melting at the melting point", "thermal conductivity": "how readily a material transfers energy by conduction", "equilibrium": "a balance in which opposing changes occur at equal rates", "runoff": "water that flows across land toward streams or other bodies of water"},
+      "quiz": [
+        {"q": "A pure ice and water mixture stays near its melting point while receiving energy. What would you expect?", "choices": ["The ice fraction would grow", "The ice fraction would shrink", "The ice fraction would stay fixed"], "answer": 1, "why": "Energy can turn solid into liquid without raising the temperature of the mixture."},
+        {"q": "If you double the mass of pure ice at its melting point, what happens to the energy needed to melt it?", "choices": ["It stays the same", "It falls by half", "It doubles"], "answer": 2, "why": "Each gram takes the same amount of energy to change phase."},
+        {"q": "Why could ice melt faster on metal than on equally warm plastic?", "choices": ["Energy can move into the ice faster through metal", "Metal raises the melting point of the ice", "The ice starts warmer wherever it touches metal"], "answer": 0, "why": "The rate of transfer depends on conductivity as well as temperature."},
+        {"q": "Two mountain basins get equal snowfall, but one stays colder longer. What is a reasonable prediction?", "choices": ["That basin must have greater annual runoff", "That basin may release much of its meltwater later", "That basin must release its meltwater earlier"], "answer": 1, "why": "Cold conditions can keep water stored as snow for longer."},
+        {"q": "What would make a nearly balanced ice and water mixture gain solid ice?", "choices": ["Adding energy while keeping the pressure steady", "Insulating it more thoroughly", "Removing energy while keeping the pressure steady"], "answer": 2, "why": "Freezing releases energy, so carrying energy away favors an increase in the solid fraction."}
+      ],
+      "howWeKnow": [
+        "The OpenStax heating curve links the flat part of the temperature graph to energy absorbed during melting.",
+        "The United States Geological Survey connects seasonal snow storage in mountains to later water supplies downstream."
+      ],
+      "openQuestion": "How will warming winters change the timing of mountain snowmelt in different western North American river basins?",
+      "sources": [
+        {"title": "OpenStax Chemistry 2e: Phase Transitions", "url": "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions"},
+        {"title": "USGS: Snowmelt Runoff and the Water Cycle", "url": "https://www.usgs.gov/water-science-school/science/snowmelt-runoff-and-water-cycle"},
+        {"title": "Wikipedia: Melting", "url": "https://en.wikipedia.org/wiki/Melting"},
+        {"title": "OpenStax College Physics 2e: Conduction", "url": "https://openstax.org/books/college-physics-2e/pages/14-5-conduction"}
+      ]
+    }
+  },
+  "evaporation": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A wet streak on a plate can grow smaller even when nothing wipes it away.",
+          "Water leaves the streak from its surface, where the liquid touches the air.",
+          "It mixes with the air as an unseen gas called water vapor.",
+          "This escape is called evaporation."
+        ],
+        "s2": [
+          "The tiny molecules in water are always moving.",
+          "Some move fast enough to escape from the surface.",
+          "When water warms up, more molecules can escape each second.",
+          "Even cool water has some molecules that are moving fast enough to get away."
+        ],
+        "s3": [
+          "A breeze can carry damp air away from a wet towel.",
+          "Water usually leaves the towel faster if drier air takes its place.",
+          "Humidity tells how much water vapor is in the air.",
+          "When the air is already very damp, the towel tends to dry more slowly."
+        ],
+        "s4": [
+          "Put a teaspoon of water in a shallow dish.",
+          "Pour an equal amount into a narrow cup.",
+          "Leave both containers next to each other so they share the same air.",
+          "The dish exposes more water to the air, so it will usually dry sooner."
+        ],
+        "s5": [
+          "You may feel cooler when water dries on your skin.",
+          "That is because evaporation takes energy away from the wet surface.",
+          "The same kind of cooling happens when sweat dries.",
+          "On a very humid day, sweat can stay on your skin longer and cool you less."
+        ]
+      },
+      "words": {"surface": "the outside layer that touches the surroundings", "water vapor": "water in its gas form", "evaporation": "the change from liquid to gas at a liquid's surface", "molecules": "tiny groups of atoms joined together", "humidity": "how much water vapor the air contains"},
+      "quiz": [
+        {"q": "Which wet cloth will usually dry first if both are equally warm?", "choices": ["One in damp, still air", "One in dry, moving air", "One wrapped in a damp bag"], "answer": 1, "why": "Moving dry air replaces the damp air near the cloth."},
+        {"q": "Where does most of the water go when a drop dries on a plate?", "choices": ["Into the plate as liquid", "Under the plate as tiny drops", "Into the air as water vapor"], "answer": 2, "why": "Water can escape as an invisible gas from the exposed surface."},
+        {"q": "Why might the shallow dish dry first?", "choices": ["More water touches the air at once", "The dish holds less water at the start", "The water in the dish has to boil"], "answer": 0, "why": "A wider surface gives more molecules a chance to escape at the same time."},
+        {"q": "Why can drying water cool your skin?", "choices": ["The air stops moving", "The water takes energy away as it leaves", "The water has to freeze first"], "answer": 1, "why": "As liquid changes to vapor, it takes energy from its surroundings."}
+      ],
+      "howWeKnow": [
+        "An OpenStax diagram compares how many molecules can escape from warmer and cooler water.",
+        "The United States Geological Survey describes coolers that use drying water to take energy from air."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax Chemistry 2e: Phase Transitions", "url": "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions"},
+        {"title": "USGS: Evaporation and the Water Cycle", "url": "https://www.usgs.gov/water-science-school/science/evaporation-and-water-cycle"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A shrinking puddle can lose water to the atmosphere without reaching the boiling point.",
+          "Evaporation occurs where liquid meets air, while boiling produces bubbles of vapor within the liquid.",
+          "Pure water boils near 100 degrees Celsius at standard atmospheric pressure.",
+          "At that point, its vapor pressure matches the surrounding pressure, allowing vapor bubbles to grow inside.",
+          "Lowering the surrounding pressure lowers the boiling point, but even cool water can still evaporate."
+        ],
+        "s2": [
+          "Even at a steady temperature, the water molecules in a liquid have a range of kinetic energies.",
+          "Some near the surface move outward fast enough to overcome attractions to their neighbors.",
+          "Those attractions act between water molecules, so escaping does not split the molecules apart.",
+          "The molecules left behind have less kinetic energy on average, so the liquid can cool.",
+          "Energy supplied by sunlight or contact with warmer air can partly or fully offset that cooling."
+        ],
+        "s3": [
+          "Water vapor can return to liquid through condensation at the same surface where molecules escape.",
+          "Net evaporation is the loss left after subtracting those returns.",
+          "When relative humidity rises at the same temperature, the air contains more vapor.",
+          "Other things being equal, more vapor near the water favors more returns and reduces net evaporation.",
+          "Wind can speed net evaporation by replacing moist air just above a lake with drier air."
+        ],
+        "s4": [
+          "Put equal amounts of water in two identical dishes, and find a tight-fitting lid for one.",
+          "Leave them in the same room, cover only one, and keep both out of direct sunlight.",
+          "For each dish, weigh the same parts before and after the same interval, including the lid on the covered dish.",
+          "In a well-sealed dish, water can still evaporate, but the vapor stays inside and may condense.",
+          "Comparing mass changes tracks water lost to the room without needing to see the vapor."
+        ],
+        "s5": [
+          "The Great Lakes gain and lose ice cover as weather changes.",
+          "Covering part of a lake with ice leaves less liquid directly exposed to the air.",
+          "But the temperature of the open water and the moisture in the air also shape how fast it loses water.",
+          "A year with little ice does not necessarily have the largest total evaporation.",
+          "Researchers can compare ice maps and lake temperatures with weather conditions to test predictions about water loss."
+        ]
+      },
+      "words": {"vapor pressure": "pressure from a vapor when it is in balance with its liquid at a given temperature", "kinetic energy": "energy an object or particle has because it moves", "condensation": "the change from gas to liquid", "net evaporation": "the amount that evaporates minus the amount that condenses back", "relative humidity": "how close the air is to saturation with water vapor at its current temperature"},
+      "quiz": [
+        {"q": "Two identical dishes have equally warm water and equal airflow. Why might the one in drier air lose mass faster?", "choices": ["Drier air directly increases each liquid molecule's kinetic energy", "Fewer liquid molecules escape from the surface", "Fewer vapor molecules return to the water"], "answer": 2, "why": "Drier air near the surface gives fewer opportunities for condensation back into the liquid."},
+        {"q": "Why might a wet surface cool when no new energy reaches it?", "choices": ["Faster molecules are more likely to escape", "Slower molecules are more likely to escape", "All remaining molecules gain energy at the same rate"], "answer": 0, "why": "When faster molecules escape, the average kinetic energy of those remaining can fall."},
+        {"q": "Droplets appear inside the lid of a sealed dish, but its total mass stays the same. What does this suggest?", "choices": ["No water changed phase", "Water changed phase without leaving the dish", "Vapor left the dish and was replaced by air of equal mass"], "answer": 1, "why": "Water evaporated into the trapped air and some condensed on the lid."},
+        {"q": "Which explanation correctly identifies a limit of using satellite ice maps to estimate annual evaporation?", "choices": ["A winter ice map gives an exact total for the whole year", "Open water evaporates at the same rate in all weather", "Humidity, wind, and water temperature also affect water loss"], "answer": 2, "why": "Ice maps show the exposed area, but other measurements are needed to estimate how quickly that water evaporates."},
+        {"q": "Two identical pots of pure water are heated, one at sea level and one high in the mountains. How do their boiling temperatures compare?", "choices": ["The mountain pot boils at a lower temperature", "Both pots boil at the same temperature", "The mountain pot boils at a higher temperature"], "answer": 0, "why": "With lower air pressure in the mountains, the vapor pressure needed to sustain bubbles is reached at a lower temperature."}
+      ],
+      "howWeKnow": [
+        "OpenStax uses pressure curves and a closed-container model to distinguish boiling, evaporation, and condensation.",
+        "The Great Lakes Environmental Research Laboratory compares satellite ice maps with lake temperature observations and model results."
+      ],
+      "openQuestion": "How will changing ice seasons and winter weather together affect annual evaporation from each of the Great Lakes over coming decades?",
+      "sources": [
+        {"title": "OpenStax Chemistry 2e: Phase Transitions", "url": "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions"},
+        {"title": "Wikipedia: Evaporation", "url": "https://en.wikipedia.org/wiki/Evaporation"},
+        {"title": "NOAA Great Lakes Environmental Research Laboratory: Great Lakes Ice Cover", "url": "https://www.glerl.noaa.gov/data/ice/"}
+      ]
+    }
+  },
+  "gravity": {
+    "2": {
+      "sections": {
+        "s1": [
+          "When you release a resting ball, it starts to speed up toward Earth.",
+          "Gravity keeps pulling on the ball even while you are holding it.",
+          "Your hand pushes up, which keeps the ball from falling.",
+          "After you let go, your hand no longer balances that pull."
+        ],
+        "s2": [
+          "Mass tells how much matter an object has.",
+          "Earth pulls harder on an object with more mass at the same place.",
+          "But an object with more mass also takes more force to speed up.",
+          "Without air resistance, objects dropped together speed up alike."
+        ],
+        "s3": [
+          "Gravity acts far beyond the air around Earth.",
+          "It draws the Moon toward Earth all along its path.",
+          "The Moon is also moving sideways, so its path keeps bending instead of heading straight down.",
+          "We call this path an orbit."
+        ],
+        "s4": [
+          "Take two equal sheets of paper and crumple one into a ball.",
+          "Drop them together from the same height above the floor.",
+          "The flat sheet usually takes longer to land.",
+          "Crumpling changes how the paper meets the air, not its mass."
+        ],
+        "s5": [
+          "On the Moon, there is almost no air to slow a falling thing.",
+          "Astronaut David Scott tested this by dropping a hammer and a feather together.",
+          "They reached the ground together as far as observers could tell.",
+          "The Moon's gravity pulled both down despite their very different masses."
+        ]
+      },
+      "words": {"gravity": "the pull between things that have mass", "mass": "the amount of matter in an object", "air resistance": "the push of air against an object moving through it", "orbit": "a path one object follows around another in space"},
+      "quiz": [
+        {"q": "Why doesn't a ball fall while it rests on your hand?", "choices": ["Your hand pushes up against gravity", "Your hand blocks Earth's gravity", "The ball loses its weight whenever it stops moving"], "answer": 0, "why": "The support of your hand balances the downward pull."},
+        {"q": "What would the two paper shapes do if dropped together in a space with no air?", "choices": ["The flat paper would land first", "Both would land together", "The crumpled paper would land first"], "answer": 1, "why": "Without air resistance, the different shapes would not make one fall more slowly."},
+        {"q": "What causes the Moon's path to bend toward Earth?", "choices": ["The push of Earth's air", "The Moon's sideways motion by itself", "Earth's gravity"], "answer": 2, "why": "Earth's pull changes the direction of the Moon's motion."},
+        {"q": "Why was the Moon a useful place to drop a feather and hammer?", "choices": ["Almost no air could slow the feather", "There was no gravity to pull the hammer", "Both objects had the same mass there"], "answer": 0, "why": "The experiment showed how they fell without much air resistance."}
+      ],
+      "howWeKnow": [
+        "NASA's Apollo report compares when the hammer and feather landed after the astronaut released them.",
+        "Observations of planets show curved paths that gravity can explain."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "NASA: The Apollo 15 Hammer-Feather Drop", "url": "https://science.nasa.gov/resource/the-apollo-15-hammer-feather-drop/"},
+        {"title": "Wikipedia: Gravity", "url": "https://en.wikipedia.org/wiki/Gravity"},
+        {"title": "OpenStax College Physics 2e: Falling Objects", "url": "https://openstax.org/books/college-physics-2e/pages/2-7-falling-objects"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "When you catch a ball and hold it still, its acceleration becomes zero, but its weight remains.",
+          "Weight is the force of gravity on the object.",
+          "If you take the same ball to the Moon, its weight decreases but its mass stays the same.",
+          "At a given location, an object with twice the mass has twice the weight.",
+          "Twice the mass also takes twice the net force to produce the same acceleration."
+        ],
+        "s2": [
+          "In free fall, gravity is the only significant force acting on an object.",
+          "In Newton's model, doubling the falling mass doubles both the gravitational force and the resistance to acceleration.",
+          "As a result, free-fall acceleration is independent of the object's mass when the objects are at the same location.",
+          "Near Earth's surface this acceleration is about 9.8 meters per second squared.",
+          "Air drag acts against motion through air, so an ordinary falling object may accelerate less than that."
+        ],
+        "s3": [
+          "A satellite in orbit is in free fall even when its distance from Earth stays nearly constant.",
+          "It travels sideways fast enough that Earth's surface curves away as it falls.",
+          "Gravity bends the satellite's trajectory inward instead of letting it continue along a straight line.",
+          "Newton's inverse-square law predicts that Earth's pull becomes one quarter as strong at twice the distance from Earth's center.",
+          "That comparison assumes the same satellite and treats Earth as nearly spherical."
+        ],
+        "s4": [
+          "A fair test of the effect of shape can use two sheets cut to the same size.",
+          "Crumple one sheet and keep the other flat so their masses stay equal.",
+          "Release both from the same height, then repeat to check whether the order of landing is consistent.",
+          "A tumbling flat sheet changes the area it presents to the air, which can affect the result.",
+          "The Apollo 15 drop went further by comparing very different objects in a near vacuum."
+        ],
+        "s5": [
+          "NASA reports that the Apollo hammer had a mass of about 1.32 kilograms.",
+          "The feather was far lighter, and both were released about 1.6 meters above the Moon's surface.",
+          "Their landings appeared simultaneous within the limits of the demonstration.",
+          "At galaxy scales, stars often orbit faster than gravity from visible matter alone predicts.",
+          "Dark matter is unseen matter inferred from such gravitational effects, but its physical nature remains unknown."
+        ]
+      },
+      "words": {"acceleration": "how quickly velocity changes in speed or direction", "weight": "gravitational force on an object", "free fall": "motion under gravity alone", "drag": "force opposing motion through air or another fluid", "trajectory": "path followed by a moving object", "inverse-square law": "a relationship in which doubling distance reduces a quantity to one quarter", "dark matter": "unseen matter inferred from gravitational effects"},
+      "quiz": [
+        {"q": "At twice a satellite's original distance from Earth's center, what pull does Newton's law predict?", "choices": ["One half of the original pull", "One quarter of the original pull", "Twice the original pull"], "answer": 1, "why": "The force scales with the inverse of distance squared."},
+        {"q": "Two same-sized balls of unequal mass fall together in a vacuum. What explains their equal acceleration?", "choices": ["Gravity exerts the same force on both", "Both have the same weight because no air is present", "The ball with more mass gets more force but also resists acceleration more"], "answer": 2, "why": "Force and resistance to acceleration increase in proportion to mass."},
+        {"q": "If no forces acted on a moving satellite, what would happen next?", "choices": ["Travel straight in the direction it was moving", "Keep moving around the same orbit", "Drop toward Earth along a straight line"], "answer": 0, "why": "Without a net force, neither the satellite's speed nor its direction would change."},
+        {"q": "What does the same-mass paper comparison help you isolate?", "choices": ["The effect of distance from Earth's center", "The effect of shape on the air's push", "The effect of weight on gravitational force"], "answer": 1, "why": "Crumpling changes shape without changing mass, so it changes how the paper interacts with air."},
+        {"q": "What conclusion is best supported by the Apollo 15 drop?", "choices": ["There is no gravitational pull at the Moon's surface", "A feather and hammer always land together even in air", "In a near vacuum the different masses fell alike within the accuracy of the test"], "answer": 2, "why": "The visible landings agreed within the timing limits; they were not a claim of unlimited precision."}
+      ],
+      "howWeKnow": [
+        "NASA's drop report gives the release height, hammer mass, and limits of the landing comparison.",
+        "NASA describes unexpectedly fast stellar orbits as evidence that visible matter alone cannot explain a galaxy's gravity."
+      ],
+      "openQuestion": "What is dark matter made of, and what observations could distinguish one candidate from another?",
+      "sources": [
+        {"title": "NASA: The Apollo 15 Hammer-Feather Drop", "url": "https://science.nasa.gov/resource/the-apollo-15-hammer-feather-drop/"},
+        {"title": "Wikipedia: Gravity", "url": "https://en.wikipedia.org/wiki/Gravity"},
+        {"title": "OpenStax College Physics 2e: Falling Objects", "url": "https://openstax.org/books/college-physics-2e/pages/2-7-falling-objects"},
+        {"title": "NASA: Dark Matter", "url": "https://science.nasa.gov/dark-matter/"}
+      ]
+    }
+  },
+  "wedge-shaped-writing": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Uruk was a growing city in Mesopotamia, in what is now Iraq.",
+          "People there left some of the earliest known writing on clay.",
+          "These clay records are more than 5,000 years old.",
+          "A big city had many goods and workers to keep track of.",
+          "A clay record let people check a count without asking whoever had made it."
+        ],
+        "s2": [
+          "A writer could flatten soft clay into a tablet.",
+          "The writer used a stylus, often made from a reed, to press marks into it.",
+          "Turning the tool changed the direction of a mark.",
+          "Several short marks together could make a sign in the writing we call cuneiform."
+        ],
+        "s3": [
+          "Imagine someone counting jars that go into a storehouse.",
+          "One sign could tell what the goods were and other marks could show how many.",
+          "A record like that would help someone check what was handed out later.",
+          "Over time, writers also used signs for sounds, which helped them spell names."
+        ],
+        "s4": [
+          "A writing system and a spoken language are not the same thing.",
+          "People who spoke Sumerian used cuneiform.",
+          "People who spoke Akkadian used it too, adapting signs to fit their language.",
+          "People in China and Mesoamerica developed writing separately instead of borrowing these clay signs."
+        ],
+        "s5": [
+          "Clay can last long after a reed tool has rotted away.",
+          "Researchers study signs on many tablets to see which ones appear together.",
+          "A sign that keeps turning up beside numbers might tell what someone was counting.",
+          "A cracked tablet with missing signs can be much harder to understand."
+        ]
+      },
+      "words": {"tablet": "a flat piece of clay used as a writing surface", "stylus": "a tool for making written marks", "cuneiform": "a system of writing known for its wedge-shaped marks", "reed": "a plant with a tall, firm stem"},
+      "quiz": [
+        {"q": "Why might a storehouse worker keep a clay record?", "choices": ["To make the jars hold more", "To check quantities later", "To keep the goods dry"], "answer": 1, "why": "Written counts could be checked after the counting was done."},
+        {"q": "How could a writer make two short marks pointing different ways?", "choices": ["By adding a thicker layer of clay", "By letting the tablet dry before every mark", "By turning the stylus between presses"], "answer": 2, "why": "Changing the angle of the tool changes the direction of its mark."},
+        {"q": "Which change would help a writer record a person's name?", "choices": ["Using some signs for speech sounds", "Using only marks for how many", "Using only pictures of the goods in a storehouse"], "answer": 0, "why": "Signs for sounds can be combined to spell a name."},
+        {"q": "What does the use of cuneiform by Sumerian and Akkadian speakers show?", "choices": ["One language must have stopped being spoken first", "A writing system can serve more than one language", "The two languages must sound the same"], "answer": 1, "why": "Writers could adapt a way of writing to a different spoken language."}
+      ],
+      "howWeKnow": [
+        "Early tablets from Uruk preserve marks that researchers study as records of goods and work.",
+        "Later tablets show ways of using signs that help scholars tell the languages apart."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "University of Chicago Magazine: The Origins of Writing", "url": "https://magazine.uchicago.edu/1102/features/the_origins_of_writing.shtml"},
+        {"title": "Wikipedia: Cuneiform", "url": "https://en.wikipedia.org/wiki/Cuneiform"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Some of the earliest surviving clay records from Uruk date to around 3200 BCE.",
+          "Archaeologists call the early system proto-cuneiform to distinguish it from the later script with much more developed sound-based writing.",
+          "Uruk's growth meant that administrators needed to keep track of goods and work on a large scale.",
+          "Many early records combine number marks with signs identifying what was counted.",
+          "Their survival shows how people used writing, but it does not prove where the first experiments took place."
+        ],
+        "s2": [
+          "A writer could draw lines in damp clay or press a tool into it.",
+          "The angled end of a reed stylus could leave a broad head that narrowed into a tail.",
+          "Turning the stylus gave the writer wedges pointing in different directions.",
+          "Over time, combinations of such marks took the place of many more picture-like forms.",
+          "This change means a later sign may not look much like the thing it once depicted."
+        ],
+        "s3": [
+          "In an account of grain, a number gives the quantity while another sign can identify the goods.",
+          "A logogram represents a word rather than spelling all its sounds.",
+          "A syllabic sign represents a chunk of speech, which can help spell an unfamiliar name.",
+          "Around 2800 BCE, surviving tablets show clear signs of syllabic writing for Sumerian.",
+          "With signs for both words and sounds, writers could record much more than quantities and kinds of goods."
+        ],
+        "s4": [
+          "Akkadian speakers adapted signs already used to write Sumerian, even though their language sounded different.",
+          "A shared sign could carry the same meaning while standing for differently pronounced words in each language.",
+          "Cuneiform was later adapted to write Hittite, extending its use to yet another language.",
+          "Independent invention is different from adapting an existing script.",
+          "The early writing traditions of China and Mesoamerica did not descend from the Uruk tablets."
+        ],
+        "s5": [
+          "Some excavated clay envelopes held tokens that may have represented quantities of goods.",
+          "Marks on the outside of some envelopes could be read without breaking them open.",
+          "Comparing tokens, impressions, and tablet signs helps researchers test whether one system influenced another.",
+          "A close match can suggest a link, but an isolated resemblance is not conclusive.",
+          "Early lists dominated by numbers and object signs may not reveal the language spoken by their writers."
+        ]
+      },
+      "words": {"proto-cuneiform": "the early system of marks on clay that preceded mature cuneiform", "script": "the set of signs used in a writing system", "stylus": "a tool for pressing or drawing marks", "logogram": "a written sign that stands for a word", "syllabic sign": "a written sign that represents a syllable", "impressions": "marks made by pressing something into a soft surface"},
+      "quiz": [
+        {"q": "A tablet contains only amounts and grain signs. Why is its writer's spoken language hard to identify?", "choices": ["Numbers can be written only in one language", "Every grain sign must stand for a syllable", "The signs may give no clue to how the words were pronounced"], "answer": 2, "why": "A record can identify goods and quantities without spelling any speech sounds."},
+        {"q": "What find would best support a link between tokens and tablet signs?", "choices": ["A series of finds where related shapes consistently record the same kinds of quantities", "Two objects with one similar scratch but no readable context", "A set of tokens and tablets with unrelated signs found far apart"], "answer": 0, "why": "Repeated matches in both form and use are stronger evidence than one resemblance."},
+        {"q": "Why would syllabic signs help when a writer cannot find a word sign for a name?", "choices": ["They tell the reader how many people had that name", "They let the writer put together the sounds of the name", "They require making a new picture for each person"], "answer": 1, "why": "A writer can combine signs for parts of a spoken name."},
+        {"q": "Two texts have many matching wedge signs, but use different speech sounds. Which explanation fits?", "choices": ["The texts must be in exactly the same language", "The writers had to invent both sets of signs independently", "The writers adapted a shared script to different languages"], "answer": 2, "why": "A writing system can be borrowed and used with new pronunciations."},
+        {"q": "What can an early Uruk tablet establish about the invention of writing?", "choices": ["Writing was used there by about the tablet's date", "Nobody wrote elsewhere before the tablet was made", "Every later script originated there"], "answer": 0, "why": "A surviving tablet anchors a place and time, but cannot rule out missing evidence elsewhere."}
+      ],
+      "howWeKnow": [
+        "Excavated tablets anchor early writing at Uruk, where repeated signs and numbers reveal patterns of recordkeeping.",
+        "The University of Chicago exhibition compared early tablets with sealed clay envelopes used before mature cuneiform."
+      ],
+      "openQuestion": "How much of the earliest Uruk sign system grew out of token accounting, and how much came from other practices?",
+      "sources": [
+        {"title": "University of Chicago Magazine: The Origins of Writing", "url": "https://magazine.uchicago.edu/1102/features/the_origins_of_writing.shtml"},
+        {"title": "Wikipedia: Cuneiform", "url": "https://en.wikipedia.org/wiki/Cuneiform"}
+      ]
+    }
+  },
+  "life-along-the-nile": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Much of ancient Egypt lay along a river in northeastern Africa.",
+          "A united Egyptian kingdom formed more than 5,000 years ago.",
+          "The Nile brought water to land bordered by desert.",
+          "In ancient times, it usually spilled over its banks each year.",
+          "This flooding helped make nearby land good for farming."
+        ],
+        "s2": [
+          "As floodwater slowed, it dropped tiny grains of earth called silt.",
+          "Farmers could plant wheat in the soil left behind.",
+          "People also guided river water to fields where crops needed it.",
+          "Bakers turned grain into bread, and clay jars could hold food and drinks."
+        ],
+        "s3": [
+          "Egyptian rulers called pharaohs put many people to work on large projects.",
+          "Officials sometimes required farmers to work, even when they did not choose to.",
+          "Building at Giza took more than people who could move and shape stone.",
+          "Cooks fed workers, and craft workers made tools and other supplies."
+        ],
+        "s4": [
+          "People trained to read and write were called scribes.",
+          "They could keep written counts of grain and what people owed.",
+          "Egyptians carved hieroglyphs into stone for some important messages.",
+          "The signs often look like pictures, but many stand for sounds."
+        ],
+        "s5": [
+          "Archaeologists found remains of bakeries and grain storage buildings near the pyramids at Giza.",
+          "The buildings help explain how workers there could get enough to eat.",
+          "Stone writing gives other clues, such as the names of rulers.",
+          "Putting the clues together reveals parts of life that the huge pyramids alone cannot show."
+        ]
+      },
+      "words": {"silt": "tiny grains of earth that moving water can carry", "pharaohs": "rulers of ancient Egypt", "scribes": "workers trained in reading and writing", "hieroglyphs": "signs in a form of ancient Egyptian writing", "archaeologists": "people who study the past using objects and places people left behind"},
+      "quiz": [
+        {"q": "How did the Nile's floods help farms?", "choices": ["They kept grain dry inside jars", "They moved farms away from water", "They left silt on fields as the water went down"], "answer": 2, "why": "The river carried fine earth and dropped it where crops could grow."},
+        {"q": "What do bakeries near the Giza pyramids help explain?", "choices": ["How people fed the workers", "How workers carved signs in stone", "How builders worked out the slope of a pyramid"], "answer": 0, "why": "The bakeries are evidence that people prepared bread near the building site."},
+        {"q": "Why might an official ask a scribe to count grain?", "choices": ["To make the grain ripen faster", "To keep a record people could check later", "To use up the grain before it was stored"], "answer": 1, "why": "Writing down the count helped officials remember and check amounts."},
+        {"q": "Why aren't hieroglyphs simply a set of pictures?", "choices": ["Some signs represent sounds rather than the objects they show", "Every sign must look exactly like the object it names", "Each sign always represents a whole spoken sentence"], "answer": 0, "why": "A sign that looks like an object can be used for the sound in a word."}
+      ],
+      "howWeKnow": [
+        "Giza excavators used the remains of bakeries and grain stores to understand how workers were fed.",
+        "Surviving writing shows how hieroglyphs could record words and sounds."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Ancient Egypt Research Associates: Lost City of the Pyramids", "url": "https://aeraweb.org/projects/lost-city/"},
+        {"title": "Wikipedia: Ancient Egypt", "url": "https://en.wikipedia.org/wiki/Ancient_Egypt"},
+        {"title": "Wikipedia: Rosetta Stone", "url": "https://en.wikipedia.org/wiki/Rosetta_Stone"},
+        {"title": "Wikipedia: Corvee, Egypt section", "url": "https://en.wikipedia.org/wiki/Corv%C3%A9e#Egypt"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Ancient Egyptian civilization developed along the lower Nile in northeastern Africa.",
+          "A kingdom uniting Upper and Lower Egypt took shape around 3100 BCE, although the exact sequence is uncertain.",
+          "Upper Egypt was upstream to the south, and Lower Egypt included the river delta to the north.",
+          "Seasonal flooding brought water and sediment to the floodplain beside the river.",
+          "The pattern gave farmers a basis for planning, but the size of the flood could still vary."
+        ],
+        "s2": [
+          "As the river slowed over fields, some of the sediment it carried settled onto the land.",
+          "This helped renew the soil, while irrigation let people direct water to crops.",
+          "Farmers grew grains such as wheat and barley, which could be stored for later use.",
+          "A surplus could feed people doing jobs other than farming, including builders and potters.",
+          "Food preparation itself required labor, from making and storing flour to baking bread."
+        ],
+        "s3": [
+          "During the Old Kingdom, officials gathered taxes and directed work on major building projects such as those at Giza.",
+          "Some people were required to work, but that alone does not describe the lives or duties of everyone on site.",
+          "An excavated settlement near the pyramids contained workshops, bakeries, and large grain stores.",
+          "The excavators argue that during the flood season, boats could bring supplies close to the settlement.",
+          "Work at Giza therefore depended on moving and storing food and materials as well as moving stone."
+        ],
+        "s4": [
+          "Writing let officials keep accounts that could outlast a single harvest or delivery.",
+          "Scribes could record amounts owed, amounts collected, and goods sent on to other people.",
+          "Hieroglyphs could represent words or sounds, so recognizing the pictured object did not always reveal what a sign meant.",
+          "Egyptians used other scripts too, and one surviving stone displays the same decree in three scripts.",
+          "That decree dates to 196 BCE, long after the Old Kingdom pyramids were built."
+        ],
+        "s5": [
+          "On the Rosetta Stone, the decree survives in hieroglyphs, in Demotic, and in Greek.",
+          "Because scholars already read Greek, the Greek version gave them clues to the meaning of the Egyptian versions.",
+          "Matching names helped researchers test which Egyptian signs represented sounds.",
+          "This kind of decipherment lets written sources add details that objects by themselves may not provide.",
+          "Neither an official decree nor a single excavated settlement tells us how all Egyptians lived."
+        ]
+      },
+      "words": {"delta": "low land near a river's mouth where the river can split into channels", "floodplain": "low ground next to a river that can flood", "sediment": "loose particles carried and deposited by water or other moving material", "irrigation": "directing water to land to help crops grow", "surplus": "an amount left over beyond what is needed right away", "decree": "an official order or statement", "decipherment": "working out how to read writing that is not yet understood"},
+      "quiz": [
+        {"q": "If several Nile floods covered unusually little farmland, what could follow?", "choices": ["Less water would be available to some fields, putting the grain surplus at risk", "The exposed fields would automatically produce more grain", "Farmers would no longer need to manage water"], "answer": 0, "why": "Smaller floods could leave some fields with less water, reducing what they produced."},
+        {"q": "What does finding both grain stores and bakeries at Giza support better than finding a pyramid by itself?", "choices": ["An estimate of the pyramid's original height", "The idea that a system supplied food to people working nearby", "Proof that every worker had the same job"], "answer": 1, "why": "The stores and bakeries are direct clues to collecting grain and turning it into food."},
+        {"q": "Why did the Greek text on the Rosetta Stone help researchers more than an unrelated Greek inscription would?", "choices": ["It was written during construction at Giza", "It used the same individual signs as the Egyptian text", "It provided a readable version of the same message"], "answer": 2, "why": "Shared content let scholars compare names and other clues across versions."},
+        {"q": "Which find would most directly support the idea that boats reached the workers' settlement during floods?", "choices": ["A dated landing structure beside a channel linked to the Nile", "More stone flakes from a workshop on dry ground", "A later copy of the Rosetta Stone"], "answer": 0, "why": "A landing and connected channel from the right period would support the proposed route."},
+        {"q": "What is a reasonable limit when using a decree honoring a king to study ordinary households?", "choices": ["A decree cannot be evidence for its own time", "A decree gives an official message, not a complete view of home life", "A decree tells us how every family followed the rules"], "answer": 1, "why": "An official message supporting a ruler may leave out what happened in individual homes."}
+      ],
+      "howWeKnow": [
+        "Giza excavators connect grain stores, bakeries, and traces of old waterways to the problem of provisioning workers.",
+        "The Rosetta Stone let scholars cross-check unfamiliar Egyptian signs against a Greek version of the same decree."
+      ],
+      "openQuestion": "How did the waterways serving the Giza building settlement change between flood and low-water seasons during construction?",
+      "sources": [
+        {"title": "Ancient Egypt Research Associates: Lost City of the Pyramids", "url": "https://aeraweb.org/projects/lost-city/"},
+        {"title": "UNESCO: Memphis and its Necropolis", "url": "https://whc.unesco.org/en/list/86/"},
+        {"title": "Wikipedia: Ancient Egypt", "url": "https://en.wikipedia.org/wiki/Ancient_Egypt"},
+        {"title": "Wikipedia: Rosetta Stone", "url": "https://en.wikipedia.org/wiki/Rosetta_Stone"},
+        {"title": "Wikipedia: Corvee, Egypt section", "url": "https://en.wikipedia.org/wiki/Corv%C3%A9e#Egypt"}
+      ]
+    }
+  },
+  "shang-china": {
+    "2": {
+      "sections": {
+        "s1": [
+          "The Shang dynasty ruled part of northern China more than 3,000 years ago.",
+          "Its rulers held land near the Yellow River.",
+          "The royal family moved its main city more than once.",
+          "The ruins of its last capital lie near the modern city of Anyang."
+        ],
+        "s2": [
+          "Workers made bronze by mixing copper with other metals, often including tin.",
+          "They poured the liquid metal into a mold, which gave it shape as it cooled.",
+          "Some carefully decorated containers were made for ceremonies.",
+          "Their designs show how much skill went into making useful shapes look striking."
+        ],
+        "s3": [
+          "Shang rulers wanted guidance about harvests and other matters.",
+          "People applied heat to animal bones or turtle shells to make cracks.",
+          "They studied the cracks because they believed the marks could offer guidance.",
+          "Some oracle bones still have writing that records what people wanted to know."
+        ],
+        "s4": [
+          "The Zhou took power after the Shang.",
+          "But not everything people did changed when a new family began to rule.",
+          "Later people still used bronze vessels in ceremonies.",
+          "Written Chinese also continued, though many signs took on new shapes over time."
+        ],
+        "s5": [
+          "At the last Shang capital, researchers found the bases of buildings and pits holding inscribed bones.",
+          "The building remains can show where important activities took place.",
+          "The writing includes names that can be compared with lists of rulers.",
+          "Old stories also name an earlier Xia dynasty, but the evidence for it is less clear."
+        ]
+      },
+      "words": {"dynasty": "a series of rulers from the same family", "bronze": "a mixture of copper and another metal, such as tin", "mold": "a form that shapes a material as it hardens", "oracle bones": "pieces of bone or shell used in rituals to seek guidance"},
+      "quiz": [
+        {"q": "What gave a bronze vessel its shape as it cooled?", "choices": ["The clay or other material around it in the mold", "The place where it was later buried", "The food or drink poured into it later"], "answer": 0, "why": "Liquid metal filled a shaped space and hardened in that form."},
+        {"q": "Why can oracle bones help historians study Shang rulers?", "choices": ["The cracks give the location of every Shang city", "Some bones preserve writing from the rulers' own time", "All of them tell the life story of one ruler"], "answer": 1, "why": "The writing provides evidence about names and the questions people asked."},
+        {"q": "What do the building bases near Anyang help researchers understand?", "choices": ["What every family ate", "How all Shang signs were spoken", "How parts of the last capital were arranged"], "answer": 2, "why": "Building remains show where structures stood, even if walls are gone."},
+        {"q": "Which example shows that a practice can last after a change of rulers?", "choices": ["People continued to use bronze vessels in ceremonies", "The royal family moved its main city", "The bones developed cracks when heated"], "answer": 0, "why": "Ceremonial use of bronze did not end with the Shang dynasty."}
+      ],
+      "howWeKnow": [
+        "At Yin Xu, archaeologists found building remains and inscribed bones within the old capital.",
+        "Bronze vessels found in royal burials give researchers examples of Shang craft and ceremony."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "UNESCO: Yin Xu", "url": "https://whc.unesco.org/en/list/1114/"},
+        {"title": "Smithsonian National Museum of Asian Art: Shang Dynasty", "url": "https://asia-archive.si.edu/learn/for-educators/teaching-china-with-the-smithsonian/explore-by-dynasty/shang-dynasty-2/"},
+        {"title": "Wikipedia: Shang Dynasty", "url": "https://en.wikipedia.org/wiki/Shang_dynasty"},
+        {"title": "Wikipedia: Erlitou Culture", "url": "https://en.wikipedia.org/wiki/Erlitou_culture"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Historians place the start of the Shang dynasty around 1600 BCE, though the early history is less clearly documented.",
+          "The Shang ruled in northern China, with important settlements in the Yellow River region.",
+          "Yin Xu near modern Anyang was the last Shang capital, occupied by the court from about 1300 BCE.",
+          "Excavations uncovered more than 80 building foundations in the palace and shrine area.",
+          "The layout shows that the capital included spaces for the court and for ceremonies honoring royal ancestors."
+        ],
+        "s2": [
+          "Bronze is an alloy based on copper, and Shang vessels often contained tin and lead.",
+          "Casting let metalworkers make a vessel by pouring molten bronze into a shaped space in a mold.",
+          "A design prepared on the mold could become part of the finished vessel.",
+          "Some vessels held offerings in ceremonies honoring ancestors.",
+          "The materials and craft in these vessels suggest organized work, but the vessels alone cannot tell us who made them."
+        ],
+        "s3": [
+          "Shang rulers used divination to seek guidance through practices they believed could reveal answers.",
+          "For one kind of divination, heat applied to prepared bone or turtle shell produced cracks.",
+          "A specialist interpreted the pattern, and inscriptions sometimes preserved the question or a prediction.",
+          "Some questions concerned harvests, showing that food production mattered to the court.",
+          "The marks reveal what people asked and did, rather than proving that the cracks foretold events."
+        ],
+        "s4": [
+          "The Zhou replaced Shang rule around the middle of the eleventh century BCE.",
+          "A transfer of power did not mean that every older craft or tradition disappeared.",
+          "Bronze vessels continued to matter in Zhou ceremonies, and written records continued in changing forms.",
+          "Continuities in writing let historians compare early and later signs, even where their shapes differ.",
+          "Comparing objects and inscriptions can separate changes in politics from changes in everyday or ceremonial practice."
+        ],
+        "s5": [
+          "The tomb of Fu Hao at Yin Xu survived intact and preserved decorated objects from a royal burial.",
+          "From other parts of the site, excavators recovered oracle bones with records made in Shang times.",
+          "The names in those inscriptions give scholars a way to check details in histories compiled much later.",
+          "At Erlitou, large buildings show that a society could organize major construction before the late Shang.",
+          "Those buildings alone do not establish that their builders called their state Xia."
+        ]
+      },
+      "words": {"excavations": "careful digs that uncover and record remains of the past", "alloy": "a material made by combining a metal with other elements", "casting": "shaping a material by pouring it into a mold and letting it harden", "divination": "a practice used to seek hidden knowledge or guidance through signs", "inscriptions": "words or signs cut or pressed into a surface", "oracle bones": "bone or shell pieces used to seek answers by interpreting cracks"},
+      "quiz": [
+        {"q": "Why are Shang oracle bones especially useful for checking a later list of kings?", "choices": ["The cracks reveal every missing name", "The bones carry names recorded during Shang rule", "The later list is older than the bones"], "answer": 1, "why": "Writing made in the period gives researchers an independent comparison for later accounts."},
+        {"q": "If a row of signs records a question about the harvest, what does it most directly show?", "choices": ["The harvest was unusually poor", "A crack correctly predicted the crop yield", "The harvest was a concern someone chose to record"], "answer": 2, "why": "A question shows what people asked, but does not by itself show the outcome."},
+        {"q": "What would most directly strengthen a link between Erlitou and the Xia named in later histories?", "choices": ["A securely dated contemporary inscription connecting Erlitou's rulers to the name", "Another large building with no writing at the site", "A later bronze vase from a distant site with no place names"], "answer": 0, "why": "A written link from the relevant time would connect the archaeological site to the named polity."},
+        {"q": "Similar bronze vessels appear in late Shang and early Zhou ceremonial settings. What would that support?", "choices": ["The Shang still ruled every Zhou settlement", "Some ceremonial practices continued despite the change of rulers", "The vessels could only have been made in one workshop"], "answer": 1, "why": "The use of similar objects in similar settings suggests that some traditions continued."},
+        {"q": "Why can't Fu Hao's burial show how most Shang families lived?", "choices": ["A burial can never tell us anything about the living", "The objects show only how the Zhou lived", "An unusually rich royal burial does not represent most households"], "answer": 2, "why": "Evidence from a member of the royal family shows one part of Shang society, not all of it."}
+      ],
+      "howWeKnow": [
+        "The location of bone deposits and building foundations helps researchers connect written records with the Shang capital.",
+        "Objects from Fu Hao's intact tomb preserve an unusually clear group of finds from a single royal burial."
+      ],
+      "openQuestion": "Was Erlitou a center of the Xia described in later histories, or did it belong to a different state?",
+      "sources": [
+        {"title": "UNESCO: Yin Xu", "url": "https://whc.unesco.org/en/list/1114/"},
+        {"title": "Smithsonian National Museum of Asian Art: Shang Dynasty", "url": "https://asia-archive.si.edu/learn/for-educators/teaching-china-with-the-smithsonian/explore-by-dynasty/shang-dynasty-2/"},
+        {"title": "Wikipedia: Shang Dynasty", "url": "https://en.wikipedia.org/wiki/Shang_dynasty"},
+        {"title": "Wikipedia: Erlitou Culture", "url": "https://en.wikipedia.org/wiki/Erlitou_culture"}
+      ]
+    }
+  }
+}

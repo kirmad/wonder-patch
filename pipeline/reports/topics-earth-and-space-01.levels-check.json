@@ -1,0 +1,244 @@
+{
+  "digest": "68dc8a8a54d4173685937f488242cd33bd8356b85a57fe72f28c8287d81f8cee",
+  "entries": {
+    "weather": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Weather Fronts (UCAR Center for Science Education)",
+          "url": "https://scied.ucar.edu/learning-zone/how-weather-works/weather-fronts"
+        },
+        {
+          "title": "Clouds and How They Form (UCAR Center for Science Education)",
+          "url": "https://scied.ucar.edu/learning-zone/clouds/how-clouds-form"
+        },
+        {
+          "title": "Humidity (UCAR Center for Science Education)",
+          "url": "https://scied.ucar.edu/learning-zone/how-weather-works/humidity"
+        },
+        {
+          "title": "Clouds and Radiation (NASA Earth Observatory)",
+          "url": "https://science.nasa.gov/earth/earth-observatory/clouds-and-radiation/"
+        },
+        {
+          "title": "U.S. Climate Normals (NOAA NCEI)",
+          "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+        },
+        {
+          "title": "Warn-on-Forecast (NOAA National Severe Storms Laboratory)",
+          "url": "https://www.nssl.noaa.gov/projects/wof/"
+        }
+      ],
+      "fixes": [
+        "Expanded Level 3's rising-air explanation to connect decreasing pressure, expansion, and cooling, supported by UCAR's cloud-formation reference.",
+        "Added the cloud-formation source for that mechanism; independently confirmed cold-front symbols, possible dry frontal passages, and NOAA's 1991-2020 normals."
+      ],
+      "uncertain": [
+        "Exactly where storms will first develop remains a forecasting challenge; NSSL's Warn-on-Forecast describes probabilistic forecasts updated with new observations."
+      ],
+      "level1Differences": []
+    },
+    "clouds": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Clouds and How They Form (UCAR Center for Science Education)",
+          "url": "https://scied.ucar.edu/learning-zone/clouds/how-clouds-form"
+        },
+        {
+          "title": "Cloud Types (UCAR Center for Science Education)",
+          "url": "https://scied.ucar.edu/learning-zone/clouds/cloud-types"
+        },
+        {
+          "title": "Humidity (UCAR Center for Science Education)",
+          "url": "https://scied.ucar.edu/learning-zone/how-weather-works/humidity"
+        },
+        {
+          "title": "What Is Fog? (Met Office)",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/fog"
+        },
+        {
+          "title": "Clouds and Radiation (NASA Earth Observatory)",
+          "url": "https://science.nasa.gov/earth/earth-observatory/clouds-and-radiation/"
+        },
+        {
+          "title": "Precipitation and the Water Cycle (USGS)",
+          "url": "https://www.usgs.gov/water-science-school/science/precipitation-and-water-cycle"
+        },
+        {
+          "title": "Cirrus Cloud (Wikipedia introduction, independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Cirrus_cloud"
+        }
+      ],
+      "fixes": [
+        "Replaced the circular dew-point glossary explanation with plain wording about droplets persisting, and separated the constant-pressure and unchanged-vapor assumptions.",
+        "Changed the Level 3 reflection question from a merely bright cloud to an explicitly thick cloud, matching NASA's comparison.",
+        "Added independently read humidity and cirrus references; confirmed fog's meteorological visibility threshold is below 1,000 metres."
+      ],
+      "uncertain": [
+        "NASA's descriptive radiation reference does not establish a numerical future low-cloud feedback; the open question intentionally leaves its size unresolved.",
+        "The Met Office distinguishes the international 1,000-metre fog definition from narrower public-forecast usage; the lesson uses the former."
+      ],
+      "level1Differences": []
+    },
+    "rain": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Precipitation and the Water Cycle (USGS)",
+          "url": "https://www.usgs.gov/water-science-school/science/precipitation-and-water-cycle"
+        },
+        {
+          "title": "How We Measure Rainfall (Met Office)",
+          "url": "https://weather.metoffice.gov.uk/guides/observations/how-we-measure-rainfall"
+        },
+        {
+          "title": "Runoff: Surface and Overland Water Runoff (USGS)",
+          "url": "https://www.usgs.gov/water-science-school/science/runoff-surface-and-overland-water-runoff"
+        },
+        {
+          "title": "The Global Precipitation Measurement Mission (NASA)",
+          "url": "https://gpm.nasa.gov/missions/GPM"
+        },
+        {
+          "title": "Drizzle (National Weather Service Glossary)",
+          "url": "https://forecast.weather.gov/glossary.php?word=drizzle"
+        },
+        {
+          "title": "Wegener-Bergeron-Findeisen Process (Wikipedia introduction, independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Wegener%E2%80%93Bergeron%E2%80%93Findeisen_process"
+        },
+        {
+          "title": "Evapotranspiration and the Water Cycle (USGS)",
+          "url": "https://www.usgs.gov/water-science-school/science/evapotranspiration-and-water-cycle"
+        }
+      ],
+      "fixes": [
+        "Distinguished drizzle's small drops from rainfall intensity in both levels; added the NWS definition and its under-0.5-millimetre measurement at Level 3.",
+        "Clarified that rainfall depth describes collection without infiltration or surface flow, rather than actual puddle depth.",
+        "Expanded Level 3's cold-cloud mechanism to explain why liquid droplets can shrink while nearby ice grows, using the independently read mixed-phase process reference.",
+        "Revised the local-shower quiz distractors and specified matching initial soil moisture in the runoff comparison.",
+        "Verified the Met Office's 0.2-millimetre tipping increment, the rainfall-rate arithmetic, NASA's satellite measurements, and Level 1's plant water uptake."
+      ],
+      "uncertain": [
+        "USGS's 4-5-millimetre breakup example is retained as something some drops do, not a universal maximum raindrop size.",
+        "NASA's satellite rainfall products are estimates over areas lacking ground instruments; no exact accuracy for mountain showers is claimed."
+      ],
+      "level1Differences": [
+        "Level 1 words.drizzle calls drizzle 'Light rain that falls in tiny drops.' Revise this to describe very tiny falling water drops without defining intensity. The NWS Glossary classifies drizzle by droplets under 0.5 millimetres, not simply as light rainfall; Levels 2 and 3 now distinguish these ideas. Level 1 was not edited."
+      ]
+    },
+    "snow": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Snowflakes (Met Office)",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/snowflake"
+        },
+        {
+          "title": "Snow (Met Office)",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow"
+        },
+        {
+          "title": "Snowflake Science (Kenneth G. Libbrecht)",
+          "url": "https://www.snowcrystals.com/science/science.html"
+        },
+        {
+          "title": "The Snow Crystal Morphology Diagram (Kenneth G. Libbrecht)",
+          "url": "https://www.snowcrystals.com/morphology/morphology.html"
+        },
+        {
+          "title": "Snow Crystals (Kenneth G. Libbrecht, research abstract)",
+          "url": "https://arxiv.org/abs/1910.06389"
+        }
+      ],
+      "fixes": [
+        "Simplified Level 2's crystal description to tiny repeating building blocks rather than introducing unexplained molecules.",
+        "Explained hexagonal symmetry and ice-relative supersaturation in plainer words; aligned the glossary and deposition question with those explanations.",
+        "Replaced a generic evidence statement with Nakaya's controlled crystal-growth experiments in the 1930s, documented by Libbrecht.",
+        "Reframed the open question around the incomplete molecular explanation of temperature-dependent plate and column growth, explicitly identified in Libbrecht's discussion.",
+        "Added the morphology reference; checked the Met Office's typical 1-4-mile-per-hour fall-speed range and snow surviving slightly above-freezing air."
+      ],
+      "uncertain": [
+        "Libbrecht identifies an incomplete explanation of why different temperatures favor plates or columns; the lesson does not present that research problem as solved.",
+        "Crystal symmetry does not guarantee a symmetric aggregate; the lesson correctly avoids extending individual-crystal symmetry to every snowflake outline."
+      ],
+      "level1Differences": []
+    },
+    "wind": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wind (UCAR Center for Science Education)",
+          "url": "https://scied.ucar.edu/learning-zone/how-weather-works/wind"
+        },
+        {
+          "title": "Wind (Met Office)",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/wind"
+        },
+        {
+          "title": "How We Measure Wind (Met Office)",
+          "url": "https://weather.metoffice.gov.uk/guides/observations/how-we-measure-wind"
+        },
+        {
+          "title": "Beaufort Wind Scale (National Weather Service)",
+          "url": "https://www.weather.gov/mfl/beaufort"
+        },
+        {
+          "title": "Lightning Indoors (National Weather Service)",
+          "url": "https://www.weather.gov/safety/lightning-indoors"
+        },
+        {
+          "title": "A Separated Vortex Ring Underlies the Flight of the Dandelion (Cummins and colleagues, abstract via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41586-018-0604-2&format=json&resultType=core"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "The Met Office documents changes caused by measurement height, roughness, and nearby obstacles; the street-level gust question does not promise a universal forecast accuracy."
+      ],
+      "level1Differences": []
+    },
+    "thunderstorms": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Thunderstorm Basics (NOAA National Severe Storms Laboratory)",
+          "url": "https://www.nssl.noaa.gov/education/svrwx101/thunderstorms/"
+        },
+        {
+          "title": "Lightning Basics (NOAA National Severe Storms Laboratory)",
+          "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/"
+        },
+        {
+          "title": "Thunderstorms (UCAR Center for Science Education)",
+          "url": "https://scied.ucar.edu/learning-zone/storms/thunderstorms"
+        },
+        {
+          "title": "Lightning Indoors (National Weather Service)",
+          "url": "https://www.weather.gov/safety/lightning-indoors"
+        },
+        {
+          "title": "Lightning Safety (National Weather Service)",
+          "url": "https://www.weather.gov/safety/lightning-safety"
+        },
+        {
+          "title": "Lightning Tips (National Weather Service)",
+          "url": "https://www.weather.gov/safety/lightning-tips"
+        }
+      ],
+      "fixes": [
+        "Completed both levels' shelter guidance with the NWS instruction to remain sheltered at least 30 minutes after the last thunder.",
+        "Added avoiding plumbing and plugged-in devices at Level 2 and corded electrical contact at Level 3, following NWS indoor guidance.",
+        "Broadened the Level 2 lightning definition beyond an unspecified spark in the sky and clarified that balloon observations provide evidence about charge locations.",
+        "Replaced unrelated storm-weakening distractors with plausible misunderstandings about the supply of warm, moist air.",
+        "Confirmed UCAR's approximately 12-kilometre storm-cloud example, the ice-collision mechanism, and NSSL's approximate one-kilometre-per-three-second sound estimate."
+      ],
+      "uncertain": [
+        "NSSL describes continuing uncertainty about exactly how lightning begins; the final question preserves this unresolved issue.",
+        "A flash-to-thunder estimate concerns an earlier discharge, not the next strike; both levels retain immediate shelter advice regardless of rain or delay."
+      ],
+      "level1Differences": []
+    }
+  }
+}

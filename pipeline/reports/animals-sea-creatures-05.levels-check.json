@@ -1,0 +1,210 @@
+{
+  "digest": "6931b1a5beb5db4dcd7fe946157deb5f692acc9b388e529f32156041c182968a",
+  "entries": {
+    "brittle-star": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Brittle star (MediaWiki text extract)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Brittle_star&format=json"
+        },
+        {
+          "title": "Getting around when you're round: quantitative analysis of the locomotion of the blunt-spined brittle star, Ophiocoma echinata (abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1242%2Fjeb.068460&resultType=core&format=json"
+        },
+        {
+          "title": "WoRMS classification: Ophiuroidea",
+          "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/123084"
+        },
+        {
+          "title": "WoRMS immediate child taxa: Ophiuroidea",
+          "url": "https://www.marinespecies.org/rest/AphiaChildrenByAphiaID/123084?marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Replaced taxonomy-page citations with the WoRMS classification endpoint independently read. Ophiuroidea is a class, not a species; retained multiple orders and families.",
+        "Confirmed the locomotion abstract reports 56 cycles from 13 individuals on sand, coordinated arm movements, and changes of direction without disc rotation; retained the species-and-substrate limitation."
+      ],
+      "uncertain": [
+        "The cited movement experiment does not establish how all brittle stars move after arm loss or on rough substrates; the Level 3 question remains an investigation rather than a finding."
+      ],
+      "level1Differences": []
+    },
+    "sand-dollar": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Sand dollar (MediaWiki text extract)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Sand_dollar&format=json"
+        },
+        {
+          "title": "Predators induce cloning in echinoderm larvae (2008 abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscience.1151995&resultType=core&format=json"
+        },
+        {
+          "title": "WoRMS classification: Scutelloida",
+          "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/1572019"
+        },
+        {
+          "title": "WoRMS classification: Clypeasteroida",
+          "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/123100"
+        },
+        {
+          "title": "WoRMS immediate child taxa: Scutelloida",
+          "url": "https://www.marinespecies.org/rest/AphiaChildrenByAphiaID/1572019?marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Corrected Level 3 taxonomy and its evidence note: current WoRMS places the suborder Scutelloida within Echinolampadacea, not as an independent order.",
+        "Preserved the broad common-name scope, including some sea biscuits in Clypeasteroida; verified class Echinoidea and retained multiple orders and families.",
+        "Replaced taxonomy citations with the classification endpoints read and improved larval-settlement and petal-function quiz distractors.",
+        "Confirmed the 2008 abstract concerns Dendraster excentricus, predator-induced cloning, and smaller clones; retained the distinction between an observed size change and a suggested survival benefit."
+      ],
+      "uncertain": [
+        "The abstract suggests reduced detection by visual predators but does not demonstrate improved survival in the open ocean.",
+        "The sources read did not independently establish Level 1's age-ring method or six-to-ten-year lifespan across this broad group; those claims were not added to Levels 2 or 3."
+      ],
+      "level1Differences": []
+    },
+    "sea-cucumber": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Holothuroidea",
+          "url": "https://animaldiversity.org/accounts/Holothuroidea/"
+        },
+        {
+          "title": "Putting sea cucumbers on the map: projected holothurian bioturbation rates on a coral reef scale (2021 repository abstract)",
+          "url": "https://researchonline.jcu.edu.au/69819/"
+        },
+        {
+          "title": "Sea cucumber (MediaWiki text extract, relevant anatomy, ecology, development, and taxonomy passages)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Sea_cucumber&format=json"
+        },
+        {
+          "title": "WoRMS classification: Holothuroidea",
+          "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/123083"
+        },
+        {
+          "title": "University of California Museum of Paleontology: The Holothuroidea",
+          "url": "https://ucmp.berkeley.edu/echinodermata/holothuroidea.html"
+        },
+        {
+          "title": "Europe PMC research abstracts on apodid anatomy, including the 2021 Chiridota heheva genome preprint",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22respiratory%20trees%22%20%22Apodida%22&resultType=core&format=json&pageSize=4"
+        }
+      ],
+      "fixes": [
+        "Clarified that scattered ossicles do not form a continuous shell and that body-wall muscles provide much of the support, following Animal Diversity Web.",
+        "Added swimming exceptions to bottom-dwelling habits and identified the deep-living sea pig group as Elpidiidae rather than implying only the narrower familiar sea pigs.",
+        "Improved the respiratory-tree question's alternatives and replaced the taxonomy citation with the classification endpoint read.",
+        "Confirmed Holothuroidea is a class covering multiple orders and families. Confirmed the roughly 14 kilograms per animal per year was projected from 24-hour Holothuria atra feeding experiments at Heron Reef, not measured for a year."
+      ],
+      "uncertain": [
+        "Annual sediment turnover depends on extrapolation from short feeding experiments and habitat-specific counts; the cited study does not measure seasonal recovery after population restoration."
+      ],
+      "level1Differences": [
+        "Qualify 'Sea cucumbers breathe through their bottoms' as applying to many kinds, not the whole class. The Chiridota heheva preprint abstract explicitly identifies Apodida as lacking complex respiratory trees; Levels 2 and 3 already restrict the mechanism's scope.",
+        "Replace or explain 'clean the sand' as processing and reworking sediment. The Heron Reef study measures bioturbation and discusses aeration and organic-material cycling, not making sand universally clean."
+      ]
+    },
+    "blue-crab": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Chesapeake Bay Program: Blue Crab",
+          "url": "https://www.chesapeakebay.net/discover/field-guide/entry/blue-crab"
+        },
+        {
+          "title": "Virginia Institute of Marine Science: Blue Crab Winter Dredge Survey",
+          "url": "https://www.vims.edu/research/units/programs/bc_winter_dredge/"
+        },
+        {
+          "title": "WoRMS classification: Callinectes sapidus",
+          "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/107379"
+        }
+      ],
+      "fixes": [
+        "Improved overwintering, molting, swimming, habitat-sampling, and larval-transport quiz alternatives while retaining their answer positions.",
+        "Replaced the taxonomy citation with the endpoint independently read; confirmed Callinectes sapidus, Malacostraca, Decapoda, and Portunidae.",
+        "Confirmed three pairs of walking legs, rear swimming paddles, an approximately 23-centimeter maximum carapace, coastal larval transport, nursery settlement, and the winter survey's use of actual crab catches."
+      ],
+      "uncertain": [
+        "The sources read do not establish Level 1's precise 'about 25' lifetime molts; that number needs a growth-stage and sex-specific reference before being treated as universal."
+      ],
+      "level1Differences": [
+        "Revise both claw-color body sentences and the female-claw-tip quiz and explanation. Chesapeake Bay Program describes blue claws with red tips in mature females, not orange female claws with purple tips or red tips as the male distinction.",
+        "Extend the native-range wording north of the United States: Chesapeake Bay Program gives Nova Scotia to Argentina.",
+        "Qualify the claim that a blue crab lives three or four years. Chesapeake Bay Program lists up to three years and says few survive longer, rather than presenting four years as typical."
+      ]
+    },
+    "japanese-spider-crab": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Georgia Aquarium: Japanese Spider Crab",
+          "url": "https://www.georgiaaquarium.org/animal/japanese-spider-crab/"
+        },
+        {
+          "title": "Influence of Temperature on Survival and Growth of Larvae of the Giant Spider Crab Macrocheira kaempferi (1993 abstract)",
+          "url": "https://www.jstage.jst.go.jp/article/suisan1932/59/3/59_3_419/_article/-char/en"
+        },
+        {
+          "title": "Japanese spider crab (MediaWiki text extract)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Japanese_spider_crab&format=json"
+        },
+        {
+          "title": "Animal Diversity Web: Macrocheira kaempferi",
+          "url": "https://animaldiversity.org/accounts/Macrocheira_kaempferi/"
+        },
+        {
+          "title": "WoRMS classification: Macrocheira kaempferi",
+          "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/346131"
+        }
+      ],
+      "fixes": [
+        "Restricted shell decoration to young crabs and noted that most adults do not decorate, following Animal Diversity Web; added that source to both levels.",
+        "Removed the unsupported emphasis on background matching. Revised the related quizzes to address disguised outlines and a controlled comparison of decorated and undecorated young.",
+        "Used the independently read WoRMS classification endpoint to confirm Macrocheira kaempferi, Malacostraca, Decapoda, and Macrocheiridae rather than Georgia Aquarium's older Majidae assignment.",
+        "Confirmed claw-tip span near 3.7 meters, recorded depths near 50 to 600 meters, and the laboratory finding of slower development at lower tolerated temperatures with an overall rearing optimum of 15 to 18 degrees Celsius."
+      ],
+      "uncertain": [
+        "Institutional summaries disagree in how broadly they describe shell decoration; Animal Diversity Web explicitly distinguishes juveniles from most adults.",
+        "Animal Diversity Web treats the Taiwan occurrence as possibly exceptional, whereas Wikipedia describes outlying populations; retained only 'some records' rather than claiming an established resident population.",
+        "The temperature experiment establishes laboratory responses, not an ocean-wide optimum or the joint effects of temperature and food."
+      ],
+      "level1Differences": [
+        "Qualify the 100-year lifespan explicitly as unconfirmed. Animal Diversity Web says longevity is poorly known and the often-repeated 100-year claim may be conjecture.",
+        "Qualify the shell-decoration sentences and camouflage quiz as describing young crabs, not adults generally; Animal Diversity Web says many juveniles decorate but most adults do not.",
+        "Describe Taiwan as an outlying record rather than necessarily a normal part of the resident range, reflecting the uncertainty documented by Animal Diversity Web."
+      ]
+    },
+    "coconut-crab": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A Mighty Claw: Pinching Force of the Coconut Crab, the Largest Terrestrial Crustacean (2016 full article)",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0166108"
+        },
+        {
+          "title": "Coconut crab (MediaWiki text extract)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Coconut_crab&format=json"
+        },
+        {
+          "title": "WoRMS classification: Birgus latro",
+          "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/208668"
+        }
+      ],
+      "fixes": [
+        "Improved the shell-independence and damp-burrow quiz alternatives and replaced the taxonomy citation with the endpoint independently read.",
+        "Confirmed Birgus latro, Malacostraca, Decapoda, and Coenobitidae, preserving its identity as a terrestrial hermit crab.",
+        "Confirmed the study measured left-claw force in 29 wild Okinawa crabs, with an observed maximum of 1,765.2 newtons; retained the distinction between that measurement and the roughly 3,300-newton prediction for an untested four-kilogram crab.",
+        "Confirmed air breathing, juvenile shell use, a roughly three-to-four-week planktonic period, and food detection through airborne odors."
+      ],
+      "uncertain": [
+        "The four-kilogram force estimate extrapolates beyond the study's heaviest measured crab, 2.12 kilograms; the study does not establish that force as a measured species record or show the same relationship on every island."
+      ],
+      "level1Differences": []
+    }
+  }
+}

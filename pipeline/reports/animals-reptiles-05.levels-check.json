@@ -1,0 +1,130 @@
+{
+  "digest": "580b427c9994e59f61d0470e09a983d6897b218b302c755c366bdabdc4dbc811",
+  "entries": {
+    "common-garter-snake": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Thamnophis sirtalis, biology and classification",
+          "url": "https://animaldiversity.org/accounts/Thamnophis_sirtalis/"
+        },
+        {
+          "title": "Ontario Nature: Eastern Gartersnake",
+          "url": "https://www.ontarionature.org/programs/community-science/reptile-amphibian-atlas/eastern-gartersnake/"
+        },
+        {
+          "title": "Robinson and colleagues, 2024: Where Does All the Poison Go?, abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1007%2Fs10886-024-01517-7&resultType=core&format=json"
+        },
+        {
+          "title": "GBIF species match: Thamnophis sirtalis",
+          "url": "https://api.gbif.org/v1/species/match?name=Thamnophis%20sirtalis&strict=true"
+        },
+        {
+          "title": "Massachusetts General Laws, Chapter 2, Section 57: Official reptile",
+          "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleI/Chapter2/Section57"
+        }
+      ],
+      "fixes": [
+        "Replaced the Level 3 stillness discussion with camouflage and escape into water, defenses explicitly described by Animal Diversity Web; updated its comparison question accordingly.",
+        "Replaced unread source citations with the independently read GBIF species record. Animal Diversity Web verifies Reptilia, Squamata and Colubridae; GBIF confirms the accepted species name and family."
+      ],
+      "uncertain": [
+        "The 2024 toxin-removal study was checked through its abstract, not its full methods. Faster removal applies to the tested resistant populations, and its benefit for repeated feeding in the wild remains a question."
+      ],
+      "level1Differences": []
+    },
+    "western-diamondback-rattlesnake": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Crotalus atrox, biology and classification",
+          "url": "https://animaldiversity.org/accounts/Crotalus_atrox/"
+        },
+        {
+          "title": "Arizona-Sonora Desert Museum: Western Diamondback Rattlesnake",
+          "url": "https://www.desertmuseum.org/kids/oz/long-fact-sheets/Diamondback%20Rattlesnake.php"
+        },
+        {
+          "title": "Gracheva and colleagues: Molecular basis of infrared detection by snakes, full text",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2855400/"
+        },
+        {
+          "title": "GBIF species match: Crotalus atrox",
+          "url": "https://api.gbif.org/v1/species/match?name=Crotalus%20atrox&strict=true"
+        }
+      ],
+      "fixes": [
+        "Broadened the Mexican range in both levels: Animal Diversity Web explicitly describes occurrence into central Mexico.",
+        "Added the nerve-signaling step between warming of the pit membrane and heat detection, supported by Gracheva and colleagues.",
+        "Made the venom definitions distinguish a harmful injected mixture from an arbitrary substance delivered through a bite.",
+        "Replaced an unread taxonomy citation with the independently read GBIF record. Animal Diversity Web verifies Reptilia, Squamata and Viperidae; GBIF confirms the accepted species name and family."
+      ],
+      "uncertain": [
+        "Maternal attendance accounts differ: the older Animal Diversity Web page describes at most a day, while the Desert Museum describes about a week or until the first shed. Retained conditional wording and explicit attribution rather than a universal duration.",
+        "The sources read list lizards as prey but do not establish Level 1's age-specific claim that young snakes often eat them; that frequency needs a juvenile-diet reference."
+      ],
+      "level1Differences": [
+        "Level 1 habitat should not restrict the Mexican range to northern Mexico. Animal Diversity Web states that the species extends into central Mexico."
+      ]
+    },
+    "green-tree-python": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Smithsonian's National Zoo: Green Tree Python",
+          "url": "https://nationalzoo.si.edu/animals/green-tree-python"
+        },
+        {
+          "title": "Animal Diversity Web: Morelia viridis, older broad species account",
+          "url": "https://animaldiversity.org/accounts/Morelia_viridis/"
+        },
+        {
+          "title": "Oregon Zoo: Green Tree Python",
+          "url": "https://www.oregonzoo.org/animals/green-tree-python"
+        },
+        {
+          "title": "Wilson and colleagues: Adaptive significance of ontogenetic colour change in a tropical python, full text",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2373822/"
+        },
+        {
+          "title": "Natusch and colleagues: Species delimitation and systematics of the green pythons, abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.ympev.2019.106640&resultType=core&format=json"
+        },
+        {
+          "title": "The Reptile Database: Morelia azurea",
+          "url": "https://reptile-database.reptarium.cz/species?genus=Morelia&species=azurea"
+        },
+        {
+          "title": "The Reptile Database: Morelia viridis",
+          "url": "https://reptile-database.reptarium.cz/species?genus=Morelia&species=viridis"
+        },
+        {
+          "title": "GBIF species match: Morelia viridis",
+          "url": "https://api.gbif.org/v1/species/match?name=Morelia%20viridis&strict=true"
+        },
+        {
+          "title": "GBIF species match: Morelia azurea",
+          "url": "https://api.gbif.org/v1/species/match?name=Morelia%20azurea&strict=true"
+        }
+      ],
+      "fixes": [
+        "Removed unsupported attribution of egg-care observations and incubation measurements to the Smithsonian's own snakes. The university account explicitly describes coiling observations in captivity; the Smithsonian supplies a general 45-to-56-day incubation account.",
+        "Identified camouflage comparisons as bird-vision model predictions, not direct measurements of birds finding or catching snakes, following Wilson and colleagues.",
+        "Clarified that the species study compared body features as well as DNA, and improved tail-grip quiz distractors without changing the answer keys.",
+        "Added the university account for captive egg-care evidence and Oregon Zoo for constriction. Retained the broad two-species scope and scientific name multiple: the Reptile Database and GBIF recognize Morelia viridis and Morelia azurea in Pythonidae."
+      ],
+      "uncertain": [
+        "Wild nesting behavior is not established by captive observations. The reviewed sources do not justify an up-to-date worldwide claim that no wild nest has ever been reported.",
+        "Wilson and colleagues measured 27 green and four yellow wild Australian snakes, but only two captive red snakes. Their red-color comparison cannot establish habitat choices of wild red northern pythons.",
+        "The 2020 species study was verified through its abstract and the current Reptile Database accounts, not the full paper. Older broad-species accounts must not be used to assign every observation to both currently recognized species."
+      ],
+      "level1Differences": [
+        "Clarify the broad common-name scope: the Reptile Database and Natusch study distinguish southern Morelia viridis from northern Morelia azurea. Level 1's combined geography and red youngsters span both species.",
+        "Replace or qualify the unsupported clutch range of 1 to 25 eggs. The Smithsonian gives 5 to 35, the university account gives 6 to 32, and Oregon Zoo gives 10 to 30; these differing accounts do not establish universal wild limits.",
+        "Date and attribute, or soften, the statement that scientists have not reported a wild nest. The older university account describes gaps in wild reproductive knowledge, but that does not verify the statement as current.",
+        "Give a direct reference for the five-to-ten-day color-change figure or describe variable timing instead. Animal Diversity Web reports changes taking from overnight to several months."
+      ]
+    }
+  }
+}

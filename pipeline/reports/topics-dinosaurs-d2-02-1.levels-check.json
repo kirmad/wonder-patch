@@ -1,0 +1,104 @@
+{
+  "digest": "88d7c2bb1f128140b448d4f236b9ededd4b69668e6043dd5ff073309732dbc8a",
+  "entries": {
+    "abditosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Abditosaurus (Wikipedia; read through the MediaWiki API)",
+          "url": "https://en.wikipedia.org/wiki/Abditosaurus"
+        },
+        {
+          "title": "Universitat Autonoma de Barcelona: The skeleton of Abditosaurus kuehnei is the most complete titanosaur fossil discovered so far in Europe",
+          "url": "https://www.eurekalert.org/news-releases/942634"
+        },
+        {
+          "title": "Vila and colleagues: A titanosaurian sauropod with Gondwanan affinities in the latest Cretaceous of Europe",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41559-021-01651-5&resultType=core&format=json"
+        }
+      ],
+      "fixes": [
+        "Added relationship uncertainty at both levels: Wikipedia describes later analyses placing Abditosaurus differently from the original study, consistent with Level 1.",
+        "Corrected the first explanation of bone tissue so it means the material bones are made of, not only their interior.",
+        "Replaced a weak size-quiz distractor while retaining the source-supported answer about smaller European island titanosaurs."
+      ],
+      "uncertain": [
+        "The university announcement supports estimated dimensions of 17.5 meters and 14,000 kilograms, not measurements of a complete animal.",
+        "The original research abstract proposes immigration during a sea-level fall; the precise route remains hypothetical.",
+        "The closest relatives remain analysis-dependent; the original African and South American grouping is presented as that study's result."
+      ],
+      "level1Differences": []
+    },
+    "abrosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Abrosaurus (Wikipedia; read through the MediaWiki API)",
+          "url": "https://en.wikipedia.org/wiki/Abrosaurus"
+        },
+        {
+          "title": "Moore and colleagues: Cranial anatomy of Bellusaurus and comparisons with other sauropods",
+          "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC5985764/ascii"
+        }
+      ],
+      "fixes": [
+        "Reworded the Level 2 head-shape description.",
+        "Added Level 3 evidence about tooth-edge bumps, defining denticles at first use and in the glossary.",
+        "Used the skull study's observation that denticles are more strongly developed in some lower teeth to explain why one isolated tooth is insufficient."
+      ],
+      "uncertain": [
+        "Wikipedia reports a nearly complete name-bearing skull but insufficient published descriptions of the referred skull and skeleton; full-body proportions remain uncertain.",
+        "The roughly nine-meter length and 168-to-161-million-year range are approximate secondary-source estimates, not direct measurements of a complete skeleton or a precise date for the individual.",
+        "Its exact family-tree position remains unresolved; a possible early macronarian placement is not treated as settled."
+      ],
+      "level1Differences": []
+    },
+    "adamantisaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Adamantisaurus (Wikipedia; read through the MediaWiki API)",
+          "url": "https://en.wikipedia.org/wiki/Adamantisaurus"
+        },
+        {
+          "title": "Santucci and Bertini: A new titanosaur from western Sao Paulo State, Upper Cretaceous Bauru Group, south-east Brazil",
+          "url": "https://api.crossref.org/works/10.1111/j.1475-4983.2005.00527.x"
+        }
+      ],
+      "fixes": [
+        "Replaced irrelevant Level 2 length-quiz distractors with alternatives about specimen association and bone order; the correct answer remains the missing skeleton."
+      ],
+      "uncertain": [
+        "The original abstract confirms six articulated front-tail vertebrae and two chevrons, expanded neural-spine ends, and concave joint surfaces, but reports equivocal relationship results.",
+        "The original description's tentative Campanian-Maastrichtian age is attributed to that publication rather than treated as a settled date.",
+        "Wikipedia reports competing length estimates of about 13 and 18 meters; neither is a complete-body measurement, and feeding anatomy is inferred from relatives."
+      ],
+      "level1Differences": []
+    },
+    "aegyptosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Aegyptosaurus (Wikipedia; read through the MediaWiki API)",
+          "url": "https://en.wikipedia.org/wiki/Aegyptosaurus"
+        },
+        {
+          "title": "Smith and colleagues: A giant sauropod dinosaur from an Upper Cretaceous mangrove deposit in Egypt",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscience.1060561&resultType=core&format=json"
+        },
+        {
+          "title": "El Atfy and colleagues: Vegetation and climate change at the southern margin of the Neo-Tethys during the Cenomanian (Late Cretaceous): Evidence from Egypt",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A36716334&resultType=core&format=json"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "Wikipedia supports the partial shoulder, limb, and three-tail-vertebra inventory, naming in 1932, and loss of the original specimen in 1944; missing anatomy cannot be checked on those bones.",
+        "The 15-meter length is a comparative estimate, and about 95 million years is an approximate age.",
+        "The mangrove study concerns Paralititan in other Bahariya deposits, not direct evidence of Aegyptosaurus's preferred habitat.",
+        "The vegetation study supports regional conifers and flowering plants, not the dinosaur's selected foods; fragmentary assignments outside Egypt remain insecure."
+      ],
+      "level1Differences": []
+    }
+  }
+}

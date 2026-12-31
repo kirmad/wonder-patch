@@ -1,0 +1,757 @@
+{
+  "oceans": {
+    "2": {
+      "sections": {
+        "s1": [
+          "On a globe, start in the Pacific west of South America.",
+          "Follow the coast south until you can go around the tip.",
+          "Now you can reach the Atlantic without leaving the water.",
+          "The names change along the way, but no wall separates the water."
+        ],
+        "s2": [
+          "The ocean spreads across about seven tenths of Earth's surface.",
+          "A map divides this connected water into five named oceans.",
+          "The Pacific covers more area than any of the others.",
+          "All five contain salts dissolved in the water, too small to see."
+        ],
+        "s3": [
+          "A current is water moving along a path through the ocean.",
+          "Wind drags surface water along as it blows over it.",
+          "At equal saltiness, cold water can sink because it is heavier for its size.",
+          "Currents can move warmth away from one region and toward another."
+        ],
+        "s4": [
+          "On a globe, look for water ringing Antarctica.",
+          "That belt of water belongs to the Southern Ocean.",
+          "Trace a route north from there into the Indian Ocean.",
+          "The route shows how water can pass from one named ocean to another."
+        ],
+        "s5": [
+          "The seafloor is the ground beneath the ocean.",
+          "It has mountains and valleys, even where the surface looks flat.",
+          "A ship can send sound downward and listen for an echo.",
+          "An echo from deeper ground takes longer to return."
+        ]
+      },
+      "words": {
+        "current": "Water moving along a path.",
+        "dissolved": "Mixed into water so the separate grains are no longer visible.",
+        "seafloor": "The ground beneath the ocean."
+      },
+      "quiz": [
+        {"q":"Which route shows that the Pacific and Atlantic are connected?","choices":["Across the widest part of South America","Through open water south of South America","Around a loop entirely within the Pacific"],"answer":1,"why":"The southern route lets you reach both oceans without crossing land."},
+        {"q":"What would a steady wind over the ocean move most directly?","choices":["Water at the surface","Water just above the deepest floor","Water trapped inside seafloor rock"],"answer":0,"why":"The wind touches the surface and drags water along there."},
+        {"q":"What does a longer echo time suggest when the sound speed stays the same?","choices":["The floor is shallower","The floor is at the same depth","The floor is deeper"],"answer":2,"why":"The sound travels farther down and back."},
+        {"q":"What could happen where a warm current reaches a cooler region?","choices":["It could carry warmth into the region","It could cool the region by removing warmth","It could leave temperatures unchanged because currents cannot carry heat"],"answer":0,"why":"The moving water brings some of its warmth with it."}
+      ],
+      "howWeKnow": [
+        "Maps show where the ocean connects around the edges of continents.",
+        "Ships time sound echoes to work out how far away the seafloor lies."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"How Many Oceans Are There? (NOAA)","url":"https://oceanservice.noaa.gov/facts/howmanyoceans.html"},
+        {"title":"What Is the Largest Ocean Basin on Earth? (NOAA)","url":"https://oceanservice.noaa.gov/facts/biggestocean.html"},
+        {"title":"What Is a Current? (NOAA)","url":"https://oceanservice.noaa.gov/facts/current.html"},
+        {"title":"Thermohaline Circulation (NOAA)","url":"https://oceanservice.noaa.gov/education/tutorial_currents/05conveyor1.html"},
+        {"title":"What Is Sonar? (NOAA)","url":"https://oceanservice.noaa.gov/facts/sonar.html"},
+        {"title":"How Much of the Ocean Has Been Explored? (NOAA)","url":"https://oceanservice.noaa.gov/facts/exploration.html"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "The connected ocean covers about 71 percent of Earth's surface.",
+          "Land separates some stretches of ocean without cutting them off entirely.",
+          "An open-water route connects the Pacific and Atlantic south of South America.",
+          "The Southern Ocean surrounds Antarctica.",
+          "Its waters connect to the Atlantic, Indian, and Pacific oceans."
+        ],
+        "s2": [
+          "Salinity measures how much dissolved salt seawater contains.",
+          "Seawater contains salts even when it looks clear.",
+          "Density measures how much mass is packed into a given volume.",
+          "At the same temperature, saltier seawater is usually denser.",
+          "At the same salinity, colder seawater is usually denser."
+        ],
+        "s3": [
+          "A current is a flow of water that follows a path.",
+          "Wind transfers motion to water at the surface.",
+          "Water that becomes denser than the water beneath it can sink.",
+          "Differences in density therefore help drive currents even far below the surface.",
+          "By moving warm water, currents carry heat from one part of the ocean to another."
+        ],
+        "s4": [
+          "Ocean depth averages about 3,680 meters.",
+          "Below roughly 200 meters, only a little sunlight usually penetrates.",
+          "Below about 1,000 meters, sunlight does not reach the water.",
+          "A camera at that depth needs another light source to show the surrounding terrain.",
+          "Sonar uses sound to locate surfaces or objects, even in darkness."
+        ],
+        "s5": [
+          "Ships measure depth using the time it takes a sound pulse to return from the seafloor.",
+          "Repeating the measurement across a wider area builds a map.",
+          "Maps based on satellites provide a broad picture of the seafloor.",
+          "Shipboard sonar can reveal smaller features missing from that picture.",
+          "As of April 2026, modern high-resolution mapping covered 28.7 percent of the global seafloor."
+        ]
+      },
+      "words": {
+        "salinity": "A measure of how much salt water contains.",
+        "density": "How much mass fits in a given amount of space.",
+        "current": "A flow of water along a path.",
+        "sonar": "A way to locate surfaces or objects using sound."
+      },
+      "quiz": [
+        {"q":"Which route would best demonstrate that land does not completely separate two named oceans?","choices":["A route that crosses a continent","A loop entirely within the Pacific","A route from the Pacific into the Atlantic around South America"],"answer":2,"why":"That route stays in connected seawater while crossing between named oceans."},
+        {"q":"Two seawater samples have the same temperature. Which should be denser?","choices":["The saltier sample","The less salty sample","Neither, because temperature alone sets density"],"answer":0,"why":"When temperature is held constant, extra salt increases seawater density."},
+        {"q":"What happens if surface water becomes denser than the water immediately underneath?","choices":["It tends to stay on top indefinitely","It tends to sink","It stops moving at all depths"],"answer":1,"why":"Denser water can sink below less dense water."},
+        {"q":"Which method could measure the width of a seafloor ridge without lighting it?","choices":["Recording currents over its highest point","Sampling seawater at several depths","Measuring echo times across the ridge"],"answer":2,"why":"Sonar locates surfaces with sound instead of light."},
+        {"q":"A new sonar map shows a small ridge absent from the satellite map. What is the best explanation?","choices":["The older map could not resolve the ridge","Lower tides during the survey made the ridge taller","The ridge must have formed since the first map"],"answer":0,"why":"A map with less detail can miss a feature that was already there."}
+      ],
+      "howWeKnow": [
+        "NOAA compares broad satellite-derived maps with detailed depth measurements made by shipboard sonar.",
+        "NOAA reports how little light reaches different depths, explaining why sunlight cannot illuminate the deep seafloor."
+      ],
+      "openQuestion": "How many small undersea mountains remain uncharted in areas without detailed sonar maps?",
+      "sources": [
+        {"title":"How Many Oceans Are There? (NOAA)","url":"https://oceanservice.noaa.gov/facts/howmanyoceans.html"},
+        {"title":"What Is a Current? (NOAA)","url":"https://oceanservice.noaa.gov/facts/current.html"},
+        {"title":"Thermohaline Circulation (NOAA)","url":"https://oceanservice.noaa.gov/education/tutorial_currents/05conveyor1.html"},
+        {"title":"What Is Sonar? (NOAA)","url":"https://oceanservice.noaa.gov/facts/sonar.html"},
+        {"title":"How Much of the Ocean Has Been Explored? (NOAA)","url":"https://oceanservice.noaa.gov/facts/exploration.html"},
+        {"title":"How Far Does Light Travel in the Ocean? (NOAA Ocean Exploration)","url":"https://oceanexplorer.noaa.gov/ocean-fact/light/"}
+      ]
+    }
+  },
+  "water-underground": {
+    "2": {
+      "sections": {
+        "s1": [
+          "After rain, a puddle may shrink as water slips into the soil.",
+          "Some of that water goes deeper than plant roots.",
+          "A pore is a small space between grains of soil or rock.",
+          "Water can travel downward by passing through pores that join up."
+        ],
+        "s2": [
+          "Underground, water can collect in pores and cracks.",
+          "Groundwater fills these spaces in the soaked part of the ground.",
+          "The upper edge of that soaked ground is called the water table.",
+          "Ground above that edge can be damp without all its spaces filling."
+        ],
+        "s3": [
+          "Recharge happens when more water reaches the soaked ground from above.",
+          "Recharge can raise the water table.",
+          "During dry times, less rain may reach the soaked ground.",
+          "The water table can drop when more water leaves than comes in."
+        ],
+        "s4": [
+          "Imagine a jar packed with pebbles.",
+          "Seen from the side, the pebbles leave space for water.",
+          "Adding water fills spaces from the bottom upward.",
+          "The top of the filled part models the water table."
+        ],
+        "s5": [
+          "Groundwater can flow out by itself at a spring.",
+          "Springs often form where soaked ground meets the open air.",
+          "People also bring groundwater up through wells.",
+          "Some water pumped from a well has been underground for thousands of years."
+        ]
+      },
+      "words": {
+        "pore": "A tiny gap between grains of soil or rock.",
+        "groundwater": "Water that fills spaces in soaked ground.",
+        "water table": "The top of the zone where the ground's spaces are filled with water.",
+        "recharge": "Water entering the soaked ground from above.",
+        "spring": "A place where groundwater flows naturally out of the ground."
+      },
+      "quiz": [
+        {"q":"What helps rain move deeper through soil?","choices":["Gaps that connect to one another","Gaps that are all sealed off","A solid layer with no openings"],"answer":0,"why":"Water can keep moving only where it has a path."},
+        {"q":"What could happen if more water enters soaked ground than leaves it?","choices":["Its water table would have to fall","Its water table could rise","Its water table would always stay put"],"answer":1,"why":"The added water can fill more of the open spaces."},
+        {"q":"Which jar best models ground with room for water to move?","choices":["A jar filled with a single tight plug","A jar with sealed bubbles inside solid glass","A jar of pebbles with gaps between them"],"answer":2,"why":"Water can move through the connected spaces between the pebbles."},
+        {"q":"Which sight is the best clue that groundwater is coming out naturally?","choices":["Rain collecting in a puddle","A trickle emerging from cracks on a dry day","A hose running beside a well"],"answer":1,"why":"Water flowing from cracks without rain or a pump may come from a spring."}
+      ],
+      "howWeKnow": [
+        "USGS diagrams show how water can fill the gaps in soil and rock.",
+        "Scientists use clues in well water to estimate how long it stayed underground."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"Groundwater (Wikipedia)","url":"https://en.wikipedia.org/wiki/Groundwater"},
+        {"title":"Groundwater: What Is Groundwater? (USGS)","url":"https://www.usgs.gov/water-science-school/science/groundwater-what-groundwater"},
+        {"title":"Groundwater Age (USGS)","url":"https://www.usgs.gov/mission-areas/water-resources/science/groundwater-age"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Infiltration happens when water enters soil from the surface.",
+          "Gravity can draw that water deeper through connected openings.",
+          "Plant roots can take up some water before it travels far.",
+          "A pore is a small gap between grains of soil or rock.",
+          "Even solid-looking rock can offer paths through cracks."
+        ],
+        "s2": [
+          "Groundwater fills openings in the saturated zone, the part of the ground with no air left in those spaces.",
+          "The water table is the upper boundary of that zone where no sealing layer confines it.",
+          "Above the water table, pores can hold both air and water.",
+          "An aquifer is a layer of rock or loose material that can supply useful amounts of water.",
+          "An aquifer's ability to supply water depends partly on how well its openings connect."
+        ],
+        "s3": [
+          "Recharge is the addition of water that reaches an aquifer.",
+          "Heavy rain does not guarantee heavy recharge because some water runs off.",
+          "A layer with poorly connected openings can slow groundwater movement.",
+          "Groundwater can move about 30 centimeters a day through an aquifer.",
+          "In some aquifers, the water moves only about 30 centimeters in a year or less."
+        ],
+        "s4": [
+          "Wells give scientists access to water they otherwise could not see.",
+          "In an unpumped shallow well without a sealing layer, the water level can show the water table.",
+          "Repeated readings can show whether that level rises or falls.",
+          "A water sample can contain water that entered the ground at several different times.",
+          "A tracer is a substance that gives clues about where water came from or when it entered the ground."
+        ],
+        "s5": [
+          "New recharge often replaces shallow groundwater faster than deep groundwater.",
+          "An aquifer with little recharge can hold water for thousands of years.",
+          "Old groundwater is not necessarily cleaner than young groundwater.",
+          "While underground, water can pick up substances from the rock it passes through.",
+          "Age estimates help scientists decide which sources of contamination to investigate."
+        ]
+      },
+      "words": {
+        "infiltration": "Water soaking into the ground from the surface.",
+        "pore": "A small space between grains.",
+        "saturated zone": "Ground whose openings are filled with water.",
+        "water table": "The upper boundary of the saturated zone in ground without a sealing layer above it.",
+        "aquifer": "Underground material that can supply usable amounts of water.",
+        "recharge": "Water added to an aquifer.",
+        "tracer": "A substance that offers clues about water's origin, path, or age."
+      },
+      "quiz": [
+        {"q":"Two rocks hold equal amounts of water. Which is likely to supply a well more readily?","choices":["The rock with many connected openings","The rock with isolated openings","Both equally, because only the amount stored matters"],"answer":0,"why":"Connected openings let water flow toward the well."},
+        {"q":"Most rain from a storm flows directly into a nearby stream. What does that imply about recharge from this storm?","choices":["All the rain still reached the aquifer","The water table must have risen immediately","Rainfall alone overstates how much water could have reached the aquifer"],"answer":2,"why":"Rain that runs off immediately is not the same as water that soaks down to the aquifer."},
+        {"q":"Which evidence would best show that a local water table rose after a wet season?","choices":["One measurement of annual rainfall","Readings from the same shallow well before and after the season","A comparison of the depths of two different wells"],"answer":1,"why":"Repeated measurements at one suitable well show how the water level there changed."},
+        {"q":"Which water is likelier to be old if the rocks are otherwise similar?","choices":["Water in a shallow layer that receives steady recharge","Water from a spring responding rapidly to rain","Water in an aquifer with very little recharge"],"answer":2,"why":"Where replacement is slow, water can remain underground much longer."},
+        {"q":"Why should scientists avoid treating a well sample as if all of it entered the ground on one day?","choices":["A well can draw together water from different paths and times","A well sample contains only the latest rainfall","All tracers disappear as soon as water reaches a well"],"answer":0,"why":"A single sample can combine groundwater of several ages."}
+      ],
+      "howWeKnow": [
+        "USGS uses observations of groundwater levels to describe the position of the water table.",
+        "Tracers in sampled water help researchers estimate groundwater ages and recognize mixtures of older and younger water."
+      ],
+      "openQuestion": "How will longer dry spells and more intense storms together change recharge in aquifers that people depend on?",
+      "sources": [
+        {"title":"Groundwater (Wikipedia)","url":"https://en.wikipedia.org/wiki/Groundwater"},
+        {"title":"Groundwater: What Is Groundwater? (USGS)","url":"https://www.usgs.gov/water-science-school/science/groundwater-what-groundwater"},
+        {"title":"Groundwater Age (USGS)","url":"https://www.usgs.gov/mission-areas/water-resources/science/groundwater-age"},
+        {"title":"Groundwater Wells (USGS)","url":"https://www.usgs.gov/water-science-school/science/groundwater-wells"}
+      ]
+    }
+  },
+  "waterfalls": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Find a photograph showing the full height of Yosemite Falls.",
+          "Start where the stream reaches the upper rock edge.",
+          "Trace the route down to the lower part of the valley.",
+          "The water drops in stages instead of falling the whole way at once."
+        ],
+        "s2": [
+          "A ledge is a rock edge that sticks out like a step.",
+          "Gravity pulls the stream down as it passes over the ledge.",
+          "The falling water can dig out a plunge pool below.",
+          "Water can then leave the pool and continue down the stream."
+        ],
+        "s3": [
+          "Erosion is the wearing away of rock or soil.",
+          "Moving water can carry grains that scrape the rock.",
+          "At some falls, weaker rock wears away beneath a tougher layer.",
+          "The upper layer can break when enough rock below it is gone."
+        ],
+        "s4": [
+          "Use pictures to compare the same waterfall in two seasons.",
+          "More melting snow can send more water over the edge.",
+          "The extra flow can make the falling sheet wider.",
+          "If visiting with an adult, watch from marked paths and obey barriers."
+        ],
+        "s5": [
+          "A waterfall can retreat upstream as its ledge breaks away.",
+          "The water still flows downhill after the edge shifts.",
+          "Over time, the falling water starts wearing rock at the new edge.",
+          "A broken ledge may leave large blocks beneath the fall."
+        ]
+      },
+      "words": {
+        "ledge": "A rock edge that sticks out like a shelf.",
+        "plunge pool": "A hollow filled with water at the base of a fall.",
+        "erosion": "The wearing away and removal of rock or soil.",
+        "retreat": "Move back from an earlier position."
+      },
+      "quiz": [
+        {"q":"Where might rock wear away fastest at a waterfall with a tough top and a weaker base?","choices":["On the toughest part of the top","In the weaker rock below the top","On a dry ridge above the stream"],"answer":1,"why":"Moving water can wear away the weaker layer before the tougher one."},
+        {"q":"Which observation would best show that a waterfall has retreated?","choices":["The stream is louder after rain","The pool is larger on a wet day","The rock edge is farther upstream in a later map"],"answer":2,"why":"The mapped edge shows where the fall begins, not just how much water flows."},
+        {"q":"What might extra snowmelt do to Yosemite Falls?","choices":["Send more water over its edges","Stop water below the first drop","Move the top edge downstream immediately"],"answer":0,"why":"Melting snow adds water to the stream that feeds the falls."},
+        {"q":"Where is a plunge pool most likely to develop?","choices":["Just upstream of the ledge","Where the falling water hits the bottom","High on the dry side of the valley"],"answer":1,"why":"The falling water and the grains it carries can wear out a hollow where they strike."}
+      ],
+      "howWeKnow": [
+        "Park Service observations at Yosemite record which months usually have the strongest flow.",
+        "Geographers use worn hollows and broken rocks to explain how falling water can reshape a ledge."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"Waterfall (Wikipedia)","url":"https://en.wikipedia.org/wiki/Waterfall"},
+        {"title":"Waterfalls (National Park Service)","url":"https://www.nps.gov/yose/planyourvisit/waterfalls.htm"},
+        {"title":"Water Safety at Yosemite (National Park Service)","url":"https://www.nps.gov/yose/planyourvisit/watersafety.htm"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Yosemite Falls is a series of drops on the way to the valley floor.",
+          "Upper Yosemite Fall drops about 436 meters.",
+          "The middle cascades, or connected steep steps, account for about 206 meters of the descent.",
+          "Lower Yosemite Fall drops about 98 meters.",
+          "The separate heights show why the total height does not describe one uninterrupted fall."
+        ],
+        "s2": [
+          "Bedrock is the solid rock beneath loose material such as soil.",
+          "A stream drops wherever its bed crosses a very steep step.",
+          "A plunge pool is a basin worn into the streambed at the foot of a waterfall.",
+          "Sediment is loose material such as sand or gravel carried by the stream.",
+          "Moving sediment can scrape rock where the water lands."
+        ],
+        "s3": [
+          "Erosion wears away rock and carries pieces away.",
+          "A softer rock layer below a ledge can erode faster than the rock above.",
+          "Undercutting removes rock from beneath a ledge and leaves part of it unsupported.",
+          "A section of the unsupported ledge can eventually fall.",
+          "The new edge is then farther upstream, even though the stream still flows downhill."
+        ],
+        "s4": [
+          "Runoff is water that moves over the land after rain or snowmelt.",
+          "At Yosemite Falls, strong seasonal runoff usually arrives from April through June.",
+          "Changes in runoff can alter the width of the falling water without changing the cliff.",
+          "Comparing photos taken from the same viewpoint helps separate water changes from rock changes.",
+          "Use existing photographs or observe from a designated viewpoint without approaching the edge."
+        ],
+        "s5": [
+          "A single collapse can move a waterfall's edge more than a long quiet period does.",
+          "Large blocks at the base may be clues to earlier collapses.",
+          "A hollow below a projecting ledge is evidence of possible undercutting.",
+          "A single photo cannot show the average speed of upstream retreat.",
+          "Repeated surveys can test whether the edge moved steadily or in sudden jumps."
+        ]
+      },
+      "words": {
+        "cascades": "A series of steep steps down which water flows.",
+        "bedrock": "Solid rock beneath soil or other loose material.",
+        "plunge pool": "A basin worn into rock or other material where falling water lands.",
+        "sediment": "Loose material, such as grains or pebbles, that water can carry.",
+        "erosion": "The wearing away and removal of material.",
+        "undercutting": "Wearing away the support beneath an edge.",
+        "runoff": "Water from rain or melting snow that flows across land."
+      },
+      "quiz": [
+        {"q":"Why would counting only Upper Yosemite Fall underestimate the full descent?","choices":["The middle and lower sections also drop","The upper section changes rocks every season","The pool's width counts as part of the height"],"answer":0,"why":"The stream descends through all three sections."},
+        {"q":"Which stream would usually scrape a plunge pool more effectively if the flow and rock type were the same?","choices":["A stream carrying no grains","A stream carrying hard sand grains","Both equally, because sediment cannot affect erosion"],"answer":1,"why":"Grains carried by the water can act like abrasive tools against the rock."},
+        {"q":"A tough ledge sticks out above a deep hollow in weaker rock. What change is most likely if the hollow grows?","choices":["The upper rock is more likely to collapse","The stream must reverse direction","The ledge gains more support"],"answer":0,"why":"Wearing away more material underneath leaves less support for the ledge."},
+        {"q":"A spring photo shows wider falling water, but the rock edge lines up with a late-summer photo. What changed?","choices":["The rock edge retreated","The drop became taller","The flow probably increased"],"answer":2,"why":"A wider sheet with the same rock edge is consistent with more water rather than a moved cliff."},
+        {"q":"Which evidence would best test whether a fall retreated during one collapse instead of gradually?","choices":["One survey before years of erosion and one long after","A dated series of rock-edge surveys spanning the collapse","A recent survey of the sizes of rocks below the fall"],"answer":1,"why":"Timed surveys show whether the edge position changed suddenly."}
+      ],
+      "howWeKnow": [
+        "The National Park Service reports the heights of Yosemite Falls' separate drops and the months of stronger seasonal flow.",
+        "Geographers use features such as scooped-out rock and fallen blocks to infer erosion and ledge collapse."
+      ],
+      "openQuestion": "How will changes in snowmelt and storm flows affect the timing of future ledge collapses at snow-fed waterfalls?",
+      "sources": [
+        {"title":"Waterfall (Wikipedia)","url":"https://en.wikipedia.org/wiki/Waterfall"},
+        {"title":"Waterfalls (National Park Service)","url":"https://www.nps.gov/yose/planyourvisit/waterfalls.htm"},
+        {"title":"Water Safety at Yosemite (National Park Service)","url":"https://www.nps.gov/yose/planyourvisit/watersafety.htm"}
+      ]
+    }
+  },
+  "tides": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Find two pictures of the same beach taken hours apart.",
+          "Pick a rock that appears in both pictures.",
+          "More of the rock may show when the water is lower.",
+          "A lasting rise or fall may come from the tide, not a passing wave."
+        ],
+        "s2": [
+          "Gravity is the pull that objects such as Earth and the Moon exert.",
+          "The Moon pulls a little harder on Earth's nearer side.",
+          "This difference helps make ocean water rise and fall in a repeating pattern.",
+          "The Sun's pull also affects how much the sea level changes."
+        ],
+        "s3": [
+          "At high tide, the water reaches a peak before it falls.",
+          "At low tide, the water reaches a low point before it rises.",
+          "The height difference between those two points is the tidal range.",
+          "That difference is usually larger around a new or full Moon."
+        ],
+        "s4": [
+          "A tide gauge is a tool that records water height at one place.",
+          "A record over several hours can show the water climbing or falling.",
+          "On its graph, look for a peak between two lower points.",
+          "A graph shows the pattern better than a single beach picture."
+        ],
+        "s5": [
+          "Many shores have two high tides and two low tides most days.",
+          "Other shores often have just one high and one low.",
+          "Land gets in the way as the tide moves through the ocean.",
+          "The shape of the coast helps make the pattern different from place to place."
+        ]
+      },
+      "words": {
+        "gravity": "The pull that objects exert on each other.",
+        "high tide": "A peak in the repeating rise and fall of the sea.",
+        "low tide": "A low point in the repeating rise and fall of the sea.",
+        "tidal range": "The height difference between a high tide and the neighboring low tide.",
+        "tide gauge": "An instrument that tracks water height in one place."
+      },
+      "quiz": [
+        {"q":"Which clue best separates a rising tide from a passing wave?","choices":["One splash reaches a tall rock","The average waterline climbs for several hours","White foam appears for a moment"],"answer":1,"why":"A rising tide changes the usual water level for much longer than a wave does."},
+        {"q":"When is the tidal range usually larger at the same shore?","choices":["Around a full Moon","Around a half-lit Moon","It always stays the same"],"answer":0,"why":"Around a full Moon, the Sun and Moon work together to increase the range."},
+        {"q":"What would best show when high tide occurred at a pier?","choices":["The deepest point on a map of the harbor","The daily rainfall total","The time of a peak on the pier's tide graph"],"answer":2,"why":"The graph shows when the water reached its highest point in that cycle."},
+        {"q":"Why might a tide chart for one harbor not work for another?","choices":["Each harbor has a different Moon phase on the same night","Different shore shapes can change local tides","A harbor's tide timing depends mostly on local rainfall"],"answer":1,"why":"The water follows different paths around differently shaped coasts."}
+      ],
+      "howWeKnow": [
+        "NOAA tide gauges make repeated water height readings at fixed places along the coast.",
+        "Records from different shores show that daily patterns are not the same everywhere."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"Gravity, Inertia, and the Two Bulges (NOAA)","url":"https://oceanservice.noaa.gov/education/tutorial_tides/tides03_gravity.html"},
+        {"title":"Tidal Variations (NOAA)","url":"https://oceanservice.noaa.gov/education/tutorial_tides/tides06_variations.html"},
+        {"title":"Tidal Cycles (NOAA)","url":"https://oceanservice.noaa.gov/education/tutorial_tides/tides07_cycles.html"},
+        {"title":"What Is a Tide Gauge? (NOAA)","url":"https://oceanservice.noaa.gov/facts/tide-gauge.html"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Tides are repeating changes in sea level that become easy to see along a shore.",
+          "A single photo shows the level only at the instant the picture was taken.",
+          "A tide gauge is an instrument that records water height at a fixed site.",
+          "NOAA describes gauges that record the water level every six minutes.",
+          "The resulting graph can reveal peaks and troughs that one image would miss."
+        ],
+        "s2": [
+          "Gravity is the attraction between objects that have mass.",
+          "The Moon's gravity pulls harder on the near side of Earth than on the far side.",
+          "That difference in pull helps create a pattern with two opposite bulges in a simplified ocean model.",
+          "Earth's rotation helps explain why many coasts pass through two high tides in a cycle.",
+          "Continents interrupt the movement of tidal water, so the simplified pattern does not fit every shore."
+        ],
+        "s3": [
+          "Tidal range is the difference in height between a high tide and the neighboring low tide.",
+          "A spring tide is a tide with a larger than usual range around a new or full Moon.",
+          "At those phases, the Sun, Earth, and Moon line up closely enough for their tidal effects to reinforce one another.",
+          "A neap tide is a tide with a smaller than usual range around either quarter Moon.",
+          "At those phases, the Sun and Moon pull from roughly right angles as seen from Earth.",
+          "A lunar month normally includes two sets of each kind."
+        ],
+        "s4": [
+          "Many coasts have two highs and two lows in a daily tidal pattern.",
+          "Successive high tides can reach noticeably different heights on the same shore.",
+          "In parts of the Gulf of Mexico, one high and one low are common instead.",
+          "The shapes of coastlines and ocean basins help explain why the patterns differ.",
+          "A graph from a nearby station is better evidence of local timing than a simple picture of tidal bulges."
+        ],
+        "s5": [
+          "A forecast tide describes the expected repeating rise and fall at a site.",
+          "Strong winds can push the actual water level above that prediction.",
+          "If average sea level rises, ordinary high tides can reach farther onto low land.",
+          "This can lead to coastal flooding even on a sunny day.",
+          "Long gauge records can help show whether unusually high water levels are becoming more frequent."
+        ]
+      },
+      "words": {
+        "tide gauge": "An instrument that records the height of water at a fixed place.",
+        "gravity": "The attraction between objects that have mass.",
+        "tidal range": "The height difference between a high tide and a neighboring low tide.",
+        "spring tide": "A tide with a larger range near a new or full Moon.",
+        "neap tide": "A tide with a smaller range near a quarter Moon."
+      },
+      "quiz": [
+        {"q":"Two photos show the same waterline several hours apart. What would show whether the tide fell and rose between them?","choices":["The Moon's shape in one photo","A tide gauge record spanning both photos","The height of the largest wave in either photo"],"answer":1,"why":"Readings between the photos could show a low point even if both endpoints match."},
+        {"q":"What change is expected at one shore as the Moon goes from full to the following quarter phase?","choices":["High tides disappear","Tidal range usually grows","Tidal range usually shrinks"],"answer":2,"why":"The solar and lunar effects reinforce each other less at a quarter Moon."},
+        {"q":"A simplified model predicts two daily highs, but a station usually records one. Which evidence should guide a local prediction?","choices":["Repeated records from the station","The simplified model alone","A single observation from a distant coast"],"answer":0,"why":"Repeated local measurements capture effects of coastlines and basins that the simplified model misses."},
+        {"q":"The measured water level rises above the forecast just as strong winds start blowing toward land. What best explains the difference?","choices":["The harbor floor slowly sank over many years","Wind piled water against the shore","The Moon's phase made the forecast tide higher"],"answer":1,"why":"Wind can add to the water height expected from tides alone."},
+        {"q":"If average sea level rises but the tidal range stays similar, what can happen to a low road by the shore?","choices":["High tides can reach it more often","High tides can reach it only if the range shrinks","Its flooding risk must stay the same"],"answer":0,"why":"An unchanged rise above a higher starting level can carry water onto previously dry land."}
+      ],
+      "howWeKnow": [
+        "Frequent gauge readings reveal how the number and height of daily peaks vary from coast to coast.",
+        "Comparisons with tide forecasts help identify unusually high readings that the repeating tidal pattern alone cannot explain."
+      ],
+      "openQuestion": "How often will high tides flood particular low-lying streets as local sea level and storm patterns change?",
+      "sources": [
+        {"title":"Gravity, Inertia, and the Two Bulges (NOAA)","url":"https://oceanservice.noaa.gov/education/tutorial_tides/tides03_gravity.html"},
+        {"title":"Tidal Variations (NOAA)","url":"https://oceanservice.noaa.gov/education/tutorial_tides/tides06_variations.html"},
+        {"title":"Tidal Cycles (NOAA)","url":"https://oceanservice.noaa.gov/education/tutorial_tides/tides07_cycles.html"},
+        {"title":"What Is a Tide Gauge? (NOAA)","url":"https://oceanservice.noaa.gov/facts/tide-gauge.html"},
+        {"title":"What Is High Tide Flooding? (NOAA)","url":"https://oceanservice.noaa.gov/facts/high-tide-flooding.html"}
+      ]
+    }
+  },
+  "watersheds": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Find a place on a map where two small streams meet.",
+          "A tributary is a stream that joins another stream or river.",
+          "Trace each tributary downhill toward the meeting place.",
+          "Rain that reaches either stream can continue downstream along the same route."
+        ],
+        "s2": [
+          "A watershed is the land that drains toward one chosen place.",
+          "The outlet is the point where water leaves the area you are studying.",
+          "Plants or soil can hold some of the rain before it reaches a stream.",
+          "A watershed shows where water can drain, not where every drop must end up."
+        ],
+        "s3": [
+          "Water flowing over the ground after rain or snowmelt is called runoff.",
+          "Water often soaks into soil more easily than it soaks through pavement.",
+          "From pavement, water can run quickly into drains that lead to streams.",
+          "With more water arriving quickly, the stream may rise faster after rain."
+        ],
+        "s4": [
+          "A ridge is a long stretch of high land.",
+          "On a map, follow the slopes down from each side of a ridge.",
+          "The streams on opposite sides may lead to different rivers.",
+          "The ridge then marks part of the boundary between two watersheds."
+        ],
+        "s5": [
+          "Choose an outlet just before a creek joins a bigger river.",
+          "Its watershed includes the slopes that send water into that creek.",
+          "Now choose a new outlet farther down the bigger river.",
+          "The creek's whole watershed can be part of the new, larger one."
+        ]
+      },
+      "words": {
+        "tributary": "A smaller stream or river that flows into another one.",
+        "watershed": "Land that drains toward the same chosen place.",
+        "outlet": "The point where water leaves the area that drains to it.",
+        "runoff": "Water from rain or melting snow that flows across the land.",
+        "ridge": "A long stretch of high ground."
+      },
+      "quiz": [
+        {"q":"Two creeks join above a bridge. Which land might drain to the bridge?","choices":["Land on both creek systems","Only land below the bridge","Only land beside the wider creek"],"answer":0,"why":"Water from either creek can enter the shared channel upstream of the bridge."},
+        {"q":"If rain lands on opposite sides of a ridge, where might it go?","choices":["Uphill toward the ridge top","Into different streams","Always to the same nearby creek"],"answer":1,"why":"Each side can slope toward a different stream."},
+        {"q":"Which change is most likely to send rainwater to a creek faster?","choices":["Replacing pavement with a garden","Leaving more space for rain to soak in","Replacing soil with a parking lot connected to storm drains"],"answer":2,"why":"Pavement blocks much of the soaking, and storm drains can carry water to the creek."},
+        {"q":"Which land belongs to a watershed measured at a river mouth?","choices":["Land draining into the river and its tributaries","Only land draining straight into the main river","All nearby land, even if it drains into other rivers"],"answer":0,"why":"Water from tributaries also passes through the river mouth, so their watersheds count too."}
+      ],
+      "howWeKnow": [
+        "Maps of streams and high ground help show where rainwater is likely to drain.",
+        "USGS stations record stream height often enough to track changes after rain."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"Drainage Basin (Wikipedia)","url":"https://en.wikipedia.org/wiki/Drainage_basin"},
+        {"title":"Watersheds and Drainage Basins (USGS)","url":"https://www.usgs.gov/water-science-school/science/watersheds-and-drainage-basins"},
+        {"title":"Runoff: Surface and Overland Water Runoff (USGS)","url":"https://www.usgs.gov/water-science-school/science/runoff-surface-and-overland-water-runoff"},
+        {"title":"Streamgaging Basics (USGS)","url":"https://www.usgs.gov/mission-areas/water-resources/science/streamgaging-basics"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A watershed is the area of land whose surface streams drain to a selected point.",
+          "That point is called the outlet because water leaves the area there.",
+          "A tributary is a stream that joins another stream or river.",
+          "If two tributaries meet above the outlet, their drainage areas both count.",
+          "Moving the outlet farther downstream can add whole tributary watersheds."
+        ],
+        "s2": [
+          "A drainage divide is a line of high ground separating land that drains in different directions.",
+          "Rain on opposite sides of a divide may reach different rivers.",
+          "A divide can cross low hills as well as tall ridges.",
+          "Maps showing land height help researchers trace the slopes that feed each stream.",
+          "Some rainwater enters streams only after traveling through the ground."
+        ],
+        "s3": [
+          "Runoff is water that flows across land after rain or snowmelt.",
+          "Loose soil can let some rainfall soak in instead of running off.",
+          "An impervious surface, such as asphalt, lets little water soak through.",
+          "Storm drains can carry runoff from paved surfaces quickly into streams.",
+          "A stream can rise rapidly when runoff from many paved areas arrives close together."
+        ],
+        "s4": [
+          "A streamgage is a monitoring station where equipment can record water height.",
+          "A typical USGS station records the height about every 15 minutes.",
+          "Discharge is the volume of water passing a point per unit of time.",
+          "Scientists can report discharge in cubic meters per second.",
+          "Field measurements at different water heights help scientists estimate discharge from each station's height readings."
+        ],
+        "s5": [
+          "Two watersheds receiving similar rainfall can send different amounts of water past their outlets.",
+          "Plants can slow runoff and give water more time to soak into the soil.",
+          "Soil already wet from an earlier storm may absorb less water during the next storm.",
+          "Water stored in ponds or reservoirs may reach the outlet later.",
+          "Comparing many storms helps scientists separate land effects from differences between individual storms."
+        ]
+      },
+      "words": {
+        "watershed": "Land whose surface streams drain to a chosen point.",
+        "outlet": "The chosen point where water leaves a watershed.",
+        "tributary": "A stream or river that feeds into another.",
+        "drainage divide": "High ground separating land that drains to different places.",
+        "runoff": "Rainwater or snowmelt flowing over land.",
+        "impervious surface": "A surface that lets little water soak through.",
+        "discharge": "The volume of water flowing past a point in a set time."
+      },
+      "quiz": [
+        {"q":"An outlet moves from just below a meeting of streams to just above it on the main stream. What changes?","choices":["The tributary's watershed drops out of the mapped area","The mapped area gains the tributary's watershed","The mapped area must stay the same"],"answer":0,"why":"The tributary enters below the new outlet, so it no longer sends water through that point."},
+        {"q":"Which map feature offers the strongest clue that two nearby slopes drain to different streams?","choices":["A shaded patch of forest spanning both slopes","A ridge with land sloping away on both sides","A wide stream below where both slopes meet"],"answer":1,"why":"A drainage divide separates downhill routes to different outlets."},
+        {"q":"If new pavement drains straight to a stream, what would you expect after a storm like earlier ones?","choices":["A later rise because more water soaks through asphalt","No possible change because the same amount of rain fell","A faster rise because more runoff arrives quickly"],"answer":2,"why":"Paving and drains can shorten the time rainwater takes to reach a stream."},
+        {"q":"Why might equal increases in water height mean different increases in discharge at two streamgages?","choices":["All rivers have the same channel shape","Different channel shapes can link height and flow differently","Height records always give discharge without field measurements"],"answer":1,"why":"A rise in a wide channel can represent a different change in flow than the same rise in a narrow one."},
+        {"q":"Which comparison would best test whether planting more vegetation can slow runoff?","choices":["Compare rainfall and stream records for many similar storms before and after planting","Compare annual rainfall totals before and after planting","Compare a light rain before planting with a much larger storm afterward"],"answer":0,"why":"Matching storm conditions helps isolate the effect of the new vegetation."}
+      ],
+      "howWeKnow": [
+        "USGS uses the slopes and stream network above an outlet to map its drainage area.",
+        "Field measurements relate water height to discharge, allowing frequent gage readings to track a storm's effect on flow."
+      ],
+      "openQuestion": "How much could restoring streamside vegetation reduce peak flows during future extreme storms in heavily paved watersheds?",
+      "sources": [
+        {"title":"Drainage Basin (Wikipedia)","url":"https://en.wikipedia.org/wiki/Drainage_basin"},
+        {"title":"Watersheds and Drainage Basins (USGS)","url":"https://www.usgs.gov/water-science-school/science/watersheds-and-drainage-basins"},
+        {"title":"Runoff: Surface and Overland Water Runoff (USGS)","url":"https://www.usgs.gov/water-science-school/science/runoff-surface-and-overland-water-runoff"},
+        {"title":"Streamgaging Basics (USGS)","url":"https://www.usgs.gov/mission-areas/water-resources/science/streamgaging-basics"}
+      ]
+    }
+  },
+  "the-sun": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Find Earth and the Sun on a map of the solar system.",
+          "Earth travels around the Sun in a path called an orbit.",
+          "The Sun is our nearest star, but it is still very far away.",
+          "Sunlight spends about eight minutes on the way from the Sun to Earth."
+        ],
+        "s2": [
+          "The Sun is a star that makes its own light.",
+          "It shines because energy is released deep inside it.",
+          "Its light reaches Earth's surface and helps warm it.",
+          "Plants use some of that light to make sugars they need to grow."
+        ],
+        "s3": [
+          "The Sun rotates, which means it spins around its center.",
+          "The Sun is not solid, so different parts can spin at different speeds.",
+          "The equator is a line around the middle of the Sun.",
+          "The Sun spins faster near its equator than near its poles."
+        ],
+        "s4": [
+          "Never look directly at the Sun to search for spots.",
+          "Use NASA photos to look for dark sunspots instead.",
+          "Sunspots look darker because they are cooler than the surface around them.",
+          "Photos from different days can show spots shifting as the Sun turns."
+        ],
+        "s5": [
+          "A photo may show lots of spots or none at all.",
+          "A single picture cannot show the pattern over many years.",
+          "Scientists count the spots in many pictures to see how the numbers change.",
+          "The number tends to rise and fall in a cycle lasting about eleven years."
+        ]
+      },
+      "words": {
+        "orbit": "A path one object follows around another in space.",
+        "rotates": "Spins around its own center.",
+        "equator": "An imaginary line around the middle between the poles.",
+        "sunspots": "Cooler patches that look darker than the nearby surface.",
+        "cycle": "A series of changes that repeats."
+      },
+      "quiz": [
+        {"q":"If a planet were farther from the Sun than Earth is, how long would sunlight take to reach it?","choices":["Longer than it takes to reach Earth","Less time than it takes to reach Earth","The same time because all sunlight moves at the same speed"],"answer":0,"why":"At the same speed, light takes more time to travel farther."},
+        {"q":"If two lasting marks start turning with the Sun, which should complete a turn first?","choices":["A mark nearer a pole","A mark near the equator","Both marks should finish together"],"answer":1,"why":"The Sun's middle spins faster than the parts near its poles."},
+        {"q":"Which evidence best shows that sunspot numbers rise and fall in a long cycle?","choices":["A photograph with a single dark sunspot","One count of all visible sunspots today","Regular sunspot counts collected over decades"],"answer":2,"why":"Many years of counts show whether the changes repeat."},
+        {"q":"Why can a sunspot look dark even though it is very hot?","choices":["It is cooler than the bright area around it","It has no light of its own at all","It is always on the night side of the Sun"],"answer":0,"why":"A hot patch can look dark next to an even hotter, brighter surface."}
+      ],
+      "howWeKnow": [
+        "Repeated solar photographs show sunspots shifting as the Sun turns.",
+        "NASA uses long records of sunspot counts to track the rising and falling pattern."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"Sun (Wikipedia)","url":"https://en.wikipedia.org/wiki/Sun"},
+        {"title":"Sun Facts (NASA)","url":"https://science.nasa.gov/sun/facts/"},
+        {"title":"Sunspots (NASA)","url":"https://science.nasa.gov/sun/sunspots/"},
+        {"title":"Eclipse Safety (NASA)","url":"https://science.nasa.gov/eclipses/safety/"},
+        {"title":"Photosynthesis (Wikipedia)","url":"https://en.wikipedia.org/wiki/Photosynthesis"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "The Sun is the only star in our solar system.",
+          "Earth orbits it at an average distance of about 150 million kilometers.",
+          "Light takes a little over eight minutes to travel that average distance.",
+          "A solar image therefore shows the Sun as it was shortly before the light arrived.",
+          "The Sun formed about 4.6 billion years ago."
+        ],
+        "s2": [
+          "Most material in the Sun is plasma, a gas containing freely moving electrically charged particles.",
+          "The core, or central region, reaches about 15 million degrees Celsius.",
+          "An atom's center is called its nucleus.",
+          "During fusion, hydrogen nuclei join to form helium.",
+          "These reactions release energy that travels outward through the Sun.",
+          "The photosphere is the visible layer from which most of the light we see escapes."
+        ],
+        "s3": [
+          "Differential rotation means that different parts of the Sun spin at different rates.",
+          "Measured against distant stars, a turn near the Sun's equator takes about 26 Earth days.",
+          "Near the poles, it takes about 34 Earth days.",
+          "From orbiting Earth, a full turn appears to take longer.",
+          "Unlike parts of a rigid ball, the Sun's moving plasma can slip past neighboring regions.",
+          "Repeated images let researchers compare the motion of features at different distances from the equator."
+        ],
+        "s4": [
+          "Use images from a solar observatory to study the Sun without looking at it directly.",
+          "Sunspots are patches on the photosphere that look dark because they are cooler than their surroundings.",
+          "Strong magnetic fields in these patches can slow the upward flow of heat.",
+          "Sunspot counts rise and fall during the solar cycle, a repeating pattern of activity.",
+          "The cycle averages about 11 years, so several years of climbing counts do not imply a permanent increase."
+        ],
+        "s5": [
+          "The corona is the Sun's outer atmosphere.",
+          "The photosphere is about 5,500 degrees Celsius.",
+          "Parts of the corona reach temperatures above one million degrees Celsius.",
+          "This hotter layer lies farther from the core, where the Sun releases its energy.",
+          "NASA's Parker Solar Probe takes measurements close to the Sun to investigate how its outer atmosphere gains energy."
+        ]
+      },
+      "words": {
+        "plasma": "A gas with freely moving particles that carry electric charge.",
+        "fusion": "The joining of small atomic centers into a larger one, releasing energy in the Sun.",
+        "photosphere": "The visible layer from which most of the Sun's visible light escapes.",
+        "differential rotation": "Spinning at different speeds in different parts of the same object.",
+        "sunspots": "Relatively cool patches that look dark against the Sun's visible layer.",
+        "solar cycle": "A roughly 11-year rise and fall in solar activity.",
+        "corona": "The outermost part of the Sun's atmosphere."
+      },
+      "quiz": [
+        {"q":"Two cameras watch the same change on the Sun. One is on Earth, and one is much closer to the Sun. What should happen?","choices":["Both record it at the same time because light has a constant speed","The closer camera records it first","The Earth camera records it first because it sees more of the Sun"],"answer":1,"why":"The light carrying the change has less distance to travel to the closer camera."},
+        {"q":"How would two long-lived features travel if one were near the equator and one near a pole?","choices":["The polar feature would return first","They would finish a turn together","The equatorial feature would return first"],"answer":2,"why":"The Sun completes a turn more quickly near its equator than near its poles."},
+        {"q":"If magnetic fields slow the rise of hot plasma in one patch, what should an image of the visible layer show there?","choices":["A darker patch than the area around it","A brighter patch because more heat reaches it","No difference because temperature does not affect brightness"],"answer":0,"why":"Reducing the upward heat flow keeps the patch cooler and less bright than nearby material."},
+        {"q":"Sunspot counts rise for four years. Which evidence would best test if this is part of a recurring pattern?","choices":["A sharper photo from the fourth year","Counts spanning several decades","One measurement of the largest spot"],"answer":1,"why":"A long record can show whether the counts have risen and fallen repeatedly."},
+        {"q":"What observation conflicts with a model in which all the Sun's outer layers get steadily cooler with distance?","choices":["The core is hotter than the photosphere","Sunspots are cooler than nearby patches","The corona is much hotter than the photosphere below it"],"answer":2,"why":"The temperature is higher in that more distant layer, not lower."}
+      ],
+      "howWeKnow": [
+        "Teams compare sunspot counts across many years to track changes in solar activity.",
+        "NASA's Parker Solar Probe makes measurements near the Sun to test explanations for the hot outer atmosphere."
+      ],
+      "openQuestion": "How much do waves and changes in magnetic fields each contribute to heating different parts of the corona?",
+      "sources": [
+        {"title":"Sun (Wikipedia)","url":"https://en.wikipedia.org/wiki/Sun"},
+        {"title":"Sun Facts (NASA)","url":"https://science.nasa.gov/sun/facts/"},
+        {"title":"Sunspots (NASA)","url":"https://science.nasa.gov/sun/sunspots/"},
+        {"title":"Eclipse Safety (NASA)","url":"https://science.nasa.gov/eclipses/safety/"},
+        {"title":"Parker Solar Probe (NASA)","url":"https://science.nasa.gov/mission/parker-solar-probe/"}
+      ]
+    }
+  }
+}

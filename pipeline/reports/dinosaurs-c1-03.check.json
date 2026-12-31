@@ -1,0 +1,87 @@
+{
+  "allosaurus": {
+    "checked": true,
+    "fixes": [
+      "balance: stay steady without falling -> keep the body steady without falling; expands the definition to five or more words while retaining its meaning. Source: https://en.wikipedia.org/wiki/Allosaurus (English Wikipedia extracts API, description and introduction)."
+    ],
+    "unsure": [
+      "Group hunting remains disputed; the text correctly leaves it unknown. The Stegosaurus prey claim remains qualified, consistent with fossil evidence of interactions.",
+      "The 156-143 million-year range and roughly eight-meter adult length match the fetched article. These are approximate fossil-based estimates, not exact boundaries or a size for every individual."
+    ]
+  },
+  "giganotosaurus": {
+    "checked": true,
+    "fixes": [
+      "Wikipedia-only source list -> adds the 2026 rock-dating paper supporting the revised Early Cretaceous setting. The existing 111-106 million-year range is retained, not replaced with the older Late Cretaceous dates. Sources: https://en.wikipedia.org/wiki/Giganotosaurus (English Wikipedia extracts API); https://doi.org/10.1016/j.gr.2026.06.020 (publication metadata fetched through Crossref; numerical dating evidence checked against the indexed paper abstract at https://www.sciencedirect.com/science/article/pii/S1342937X26002005)."
+    ],
+    "unsure": [
+      "The age range describes the revised geological setting, not a measured lifespan for the genus. The publisher's full page was unavailable; the current Wikipedia API text, indexed abstract, and Crossref publication record were checked.",
+      "The most complete skeleton is incomplete, and size estimates vary. A separate jaw may represent a larger individual; the text correctly does not assert an exact maximum.",
+      "Young long-necked dinosaurs are proposed prey, not proven meals. Both the text and quiz retain may or might."
+    ]
+  },
+  "carnotaurus": {
+    "checked": true,
+    "fixes": [
+      "Scientists think its long legs helped it run fast. -> Its leg bones suggest it may have run fast.; keeps the quiz explanation as tentative as the lesson. Source: https://en.wikipedia.org/wiki/Carnotaurus (English Wikipedia extracts API, locomotion discussion)."
+    ],
+    "unsure": [
+      "Horns used for pushing and rapid running are interpretations, not observed behaviors. Their exact use and top speed remain unknown.",
+      "The fetched article gives approximately 69-66 million years and 7.5-8 meters for the known skeleton. The eight-meter figure is an estimate, not a demonstrated maximum for the species.",
+      "Skin impressions directly support small scales and larger bumps; their arrangement should not be turned into uniform rows in later illustrations."
+    ]
+  },
+  "parasaurolophus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Low calls are a well-supported interpretation of crest anatomy, not a recovered recording. The fetched Sandia report describes reconstructed sounds and missing soft tissues; the lesson and quiz correctly preserve uncertainty. Sources: https://en.wikipedia.org/wiki/Parasaurolophus (English Wikipedia extracts API); https://newsreleases.sandia.gov/scientists-use-digital-paleontology-to-produce-voice-of-parasaurolophus-dinosaur/.",
+      "The lesson's 77-73 million-year range rounds Wikipedia's 76.5-73 million years. More than nine meters is supported, but not every individual reached that length."
+    ]
+  },
+  "iguanodon": {
+    "checked": true,
+    "fixes": [
+      "The smallest finger could bend to grip things. -> Its outer finger could curl to grip things.; the flexible fifth finger was elongated, not necessarily the smallest. Source: https://en.wikipedia.org/wiki/Iguanodon (English Wikipedia extracts API, description and feeding).",
+      "Iguanodon may have used that small finger to gather plants. -> That flexible finger may have helped it gather plants.; removes the misleading size description while retaining the qualified feeding inference. Source: https://en.wikipedia.org/wiki/Iguanodon.",
+      "grip: hold on tight -> hold something firmly without letting go; uses a fuller, simple definition. Source: https://en.wikipedia.org/wiki/Iguanodon (flexible finger and object manipulation).",
+      "Trace your hand and draw a spike beside your thumb. -> Trace your hand and turn your thumb into a spike.; the spike was the modified thumb, not an extra part next to it. Source: https://en.wikipedia.org/wiki/Iguanodon (thumb-spike discussion)."
+    ],
+    "unsure": [
+      "Thumb-spike defense and plant gathering with the fifth finger remain interpretations. The text correctly uses might and may.",
+      "The current article supports approximately 130-120 million years, an estimated maximum near 11 meters, secure Belgian, German, and Spanish finds, and possible English material. The job's narrower date lead is not treated as authoritative."
+    ]
+  },
+  "maiasaura": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Adult feeding of nestlings and the length of nest care are inferred from fossils, not directly observed. The qualified wording is retained. Sources: https://en.wikipedia.org/wiki/Maiasaura (English Wikipedia extracts API); https://www.nps.gov/articles/mesozoic-egg-mountain-dawson-2014.htm.",
+      "The approximately 77-million-year date and seven-and-a-half-meter length are supported by the fetched National Park Service article. Wikipedia gives a much broader formation-level age range and a larger maximum length; neither invalidates these specific approximate examples.",
+      "The fetched Wikipedia text includes Alberta as well as Montana, supporting Canada and the United States. The nesting evidence discussed here is specifically from Montana."
+    ]
+  },
+  "edmontosaurus": {
+    "checked": true,
+    "fixes": [
+      "It may have fed on plants like ferns. -> It may have gathered food close to the ground.; uses the feeding-height and tooth-wear evidence instead of an unverified example plant. Source: https://en.wikipedia.org/wiki/Edmontosaurus (English Wikipedia extracts API, diet and feeding).",
+      "One fossil even shows a soft bump on its head. -> One fossil even preserves part of its toothless bill.; removes an overconfident identification of the soft-crested specimen. The 2025 reanalysis excludes assignment to either established Edmontosaurus species; the bill evidence comes from a different specimen. Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC13549238/ (abstract and introduction); https://en.wikipedia.org/wiki/Edmontosaurus (skull and soft-tissue discussions).",
+      "Wikipedia-only source list -> adds the fetched 2025 reanalysis explaining the removed crest attribution. Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC13549238/."
+    ],
+    "unsure": [
+      "The exact mix of food plants remains unknown and probably varied across places and seasons.",
+      "The approximately 73-66 million-year range covers the genus's different species. Twelve meters is a supported size example, not an asserted upper limit."
+    ]
+  },
+  "pachycephalosaurus": {
+    "checked": true,
+    "fixes": [
+      "Scientists have found fewer bones from the rest of its body. -> Much of its body shape remains a careful guess.; avoids implying that a well-described body skeleton supports the reconstruction. Source: https://en.wikipedia.org/wiki/Pachycephalosaurus (English Wikipedia extracts API, introduction and description)."
+    ],
+    "unsure": [
+      "Body size is uncertain: Wikipedia gives a 4.5-meter estimate, while the fetched Natural History Museum page lists three meters. The lesson explicitly presents four and a half meters as one estimate. Sources: https://en.wikipedia.org/wiki/Pachycephalosaurus; https://www.nhm.ac.uk/discover/dino-directory/pachycephalosaurus.",
+      "Leaves, fruit, and seeds are proposed foods, and some researchers suggest meat too. Dome use remains disputed. The lesson and quiz correctly use may and might rather than presenting these hypotheses as observations.",
+      "The approximately 69-66 million-year range, two-legged movement, and Canadian and United States fossil localities are supported by the fetched Natural History Museum page."
+    ]
+  }
+}

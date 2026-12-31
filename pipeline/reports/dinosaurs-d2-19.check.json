@@ -1,0 +1,93 @@
+{
+  "tromerosaurus": {
+    "checked": true,
+    "fixes": [
+      "A skull presented simply as baseball-bat length -> explicitly a computer-rebuilt skull in the summary, section, fact label and quiz; the 0.9-meter length belongs to the digital reconstruction, not an intact fossil. Source: English Wikipedia API, https://en.wikipedia.org/wiki/Tromerosaurus.",
+      "Scientists still debate its family placement -> different tests placed it on different family branches; the describing study reports conflicting analytical results, not necessarily an ongoing dispute among researchers. Sources: https://www.scilove.app/article/10.1080/02724634.2026.2728669 and https://en.wikipedia.org/wiki/Tromerosaurus.",
+      "Draw a head shaped like a baking spoon -> draw a long skull beside a baseball bat; removes an unsupported shape comparison. Source: https://en.wikipedia.org/wiki/Tromerosaurus.",
+      "Skull defined only by head shape and snout defined as any projecting facial part -> brain-protecting head bones and a forward-projecting nose-and-mouth region. Sources: English Wikipedia API, https://en.wikipedia.org/wiki/Skull and https://en.wikipedia.org/wiki/Snout."
+    ],
+    "unsure": [
+      "The roughly 77-million-year age is rounded from Wikipedia's 76.72-76.35-million-year fossil range, fetched through the revisions API. Open Paleo provides only the broader Campanian interval, not an independent precise age: https://open-paleo.org/genus/tromerosaurus/.",
+      "The closest family branch remains uncertain: parsimony favors Albertosaurinae, whereas the describing paper's Bayesian analysis favors Tyrannosaurinae. Specific prey and total body length are not established in the fetched sources; the page does not invent them."
+    ]
+  },
+  "xiongguanlong": {
+    "checked": true,
+    "fixes": [
+      "Thigh defined only as above the knee -> the leg region between hip and knee. Source: English Wikipedia API, https://en.wikipedia.org/wiki/Thigh.",
+      "Snout defined as any projecting facial part -> a forward-projecting nose-and-mouth region. Source: English Wikipedia API, https://en.wikipedia.org/wiki/Snout."
+    ],
+    "unsure": [
+      "Five meters is an estimate, not the length of a complete skeleton. The exact age and prey remain uncertain; Early Cretaceous and inferred meat eating remain appropriately qualified. Sources: the Wikipedia API article and original description, https://pmc.ncbi.nlm.nih.gov/articles/PMC2842666/."
+    ]
+  },
+  "eucnemesaurus": {
+    "checked": true,
+    "fixes": [
+      "A piece or trace of ancient life -> a preserved piece or trace of ancient life; preservation distinguishes a fossil from an arbitrary piece of something old. Source: English Wikipedia API, https://en.wikipedia.org/wiki/Fossil."
+    ],
+    "unsure": [
+      "The 8-meter estimate is secondary: https://open-paleo.org/genus/eucnemesaurus/ attributes it to Paul (2024). It applies to E. fortis, not automatically to E. entaxonis, whose robust foot supports the locomotion inference in https://api.figshare.com/v2/articles/1568194. The text keeps those claims separate and qualified.",
+      "Open Paleo flags a possible recent reassessment of Aliwalia, unlike Wikipedia's account. The page describes the historical reassignment without claiming that all classification questions are settled. Exact foods and complete body shape remain unknown."
+    ]
+  },
+  "glacialisaurus": {
+    "checked": true,
+    "fixes": [
+      "Pickup-truck length -> small-bus length; the original comparison undersells the upper end of the published 20-25-foot estimate. Source: Field Museum release, https://www.eurekalert.org/news-releases/915160.",
+      "6-8 meters (20-25 feet) -> 6-8 meters (20-26 feet); makes the rounded unit conversion consistent while preserving an approximate estimate. Sources: https://www.eurekalert.org/news-releases/915160 and https://en.wikipedia.org/wiki/Glacialisaurus.",
+      "Ankle defined by bending at a leg's end -> the foot-leg joint; skeleton defined only by shape -> the inner supporting frame of bones. Sources: English Wikipedia API, https://en.wikipedia.org/wiki/Ankle and https://en.wikipedia.org/wiki/Skeleton.",
+      "Bend your ankle -> draw and locate an ankle; keeps the activity usable without requiring a particular movement. Anatomical reference: https://en.wikipedia.org/wiki/Ankle."
+    ],
+    "unsure": [
+      "Age estimates differ: Wikipedia gives 186-182 million years in its introduction but 194-188 million years in its environment section; the museum release says about 190 million years. The page retains the explicitly approximate museum age.",
+      "Body length is inferred from very limited bones; Wikipedia gives 6.2 meters, while the museum release gives 20-25 feet. No teeth are included in the described specimens, so the diet remains an inference."
+    ]
+  },
+  "irisosaurus": {
+    "checked": true,
+    "fixes": [
+      "Slender: thin for its size -> long and thin for its size; adds the length component and meets the five-word minimum. Source: the slender, elongated limb descriptions in https://pmc.ncbi.nlm.nih.gov/articles/PMC7335049/.",
+      "Jaw defined as a general part of the head -> a bony mouth part holding teeth. Sources: English Wikipedia API, https://en.wikipedia.org/wiki/Jaw, and the maxilla and dentary descriptions in https://pmc.ncbi.nlm.nih.gov/articles/PMC7335049/."
+    ],
+    "unsure": [
+      "The 5.7-meter length is a secondary estimate at https://open-paleo.org/genus/irisosaurus/, attributed there to Jones (2026), rather than a measured complete skeleton. The page labels length as estimated and the van comparison as tentative. Exact foods remain unknown."
+    ]
+  },
+  "issi": {
+    "checked": true,
+    "fixes": [
+      "Its full name means cold bone -> Issi saaneq means cold bone; supplies the full name before the quiz asks about it. Sources: English Wikipedia API, https://en.wikipedia.org/wiki/Issi, and https://www.fct.unl.pt/en/news/2021/11/new-species-214-million-years-old-dinosaur-found-greenland.",
+      "Skull defined only by head shape -> brain-protecting head bones. Source: English Wikipedia API, https://en.wikipedia.org/wiki/Skull.",
+      "Scan described vaguely as a machine-made picture -> an image revealing hidden internal parts. Sources: English Wikipedia API, https://en.wikipedia.org/wiki/CT_scan, and the NOVA University Lisbon account of micro-CT imaging through sediment."
+    ],
+    "unsure": [
+      "One animal is a possible subadult rather than a small juvenile; neither skull establishes full adult body size. Sources: https://en.wikipedia.org/wiki/Issi and https://www.fct.unl.pt/en/news/2021/11/new-species-214-million-years-old-dinosaur-found-greenland. The university account supports approximately 214 million years ago, not the job lead's 225 million years."
+    ]
+  },
+  "jingshanosaurus": {
+    "checked": true,
+    "fixes": [
+      "Long skull narrowing toward the snout -> a skull long from snout to back; removes an unnecessary taper claim while retaining the well-supported elongated shape. Sources: the Wikipedia API article and Zhang and colleagues' skull redescription, https://ivpp.cas.cn/sourcedb/zw/klt/kycg/gswxyj/202312/P020231012351292062356.pdf.",
+      "Unfetched Open Paleo citation -> the directly read Zhang and colleagues skull study, which explicitly describes holotype LFGT-ZLJ0113 as approximately 9 meters long and lists 38 tail vertebrae. Source: https://ivpp.cas.cn/sourcedb/zw/klt/kycg/gswxyj/202312/P020231012351292062356.pdf.",
+      "Skeleton defined only by shape and snout as any projecting facial part -> an inner frame of bones and a forward-projecting nose-and-mouth region. Sources: English Wikipedia API, https://en.wikipedia.org/wiki/Skeleton and https://en.wikipedia.org/wiki/Snout."
+    ],
+    "unsure": [
+      "Wikipedia and the Natural History Museum give a 5-meter general length, whereas the primary skull study explicitly gives about 9 meters for the named holotype. The page deliberately retains the specimen-specific 9-meter statement rather than presenting it as an agreed maximum: https://www.nhm.ac.uk/discover/dino-directory/jingshanosaurus.html and the Zhang study.",
+      "Its precise family relationships and particular food plants remain uncertain."
+    ]
+  },
+  "kholumolumo": {
+    "checked": true,
+    "fixes": [
+      "Large adults may have been bus-length -> it may have been bus-length; avoids claiming a verified adult growth stage. Sources: English Wikipedia API, https://en.wikipedia.org/wiki/Kholumolumo, and https://open-paleo.org/genus/kholumolumo/.",
+      "Up to about 9 meters for large adults -> estimated length about 9 meters; removes an unsupported upper limit because Wikipedia says upwards of 9 meters and no complete skeleton is known. Sources: https://en.wikipedia.org/wiki/Kholumolumo and https://open-paleo.org/genus/kholumolumo/.",
+      "Skeleton defined only by body shape -> the inner frame of bones. Source: English Wikipedia API, https://en.wikipedia.org/wiki/Skeleton."
+    ],
+    "unsure": [
+      "The approximately 210-million-year estimate is supported by Open Paleo's locality discussion of the describing paper; the broader Norian interval alone would not justify an exact age.",
+      "Walking on two legs, plant eating and full body size remain inferences. The page avoids the job lead's Melanorosauridae assignment because the fetched sources instead place it among early massopodans, with finer relationships uncertain."
+    ]
+  }
+}

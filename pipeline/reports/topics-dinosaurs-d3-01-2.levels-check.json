@@ -1,0 +1,100 @@
+{
+  "digest": "a3ebc561262247f3296ec6ffc642bbac95272a297f6a7c9a0da08199f1fa55b8",
+  "entries": {
+    "aragosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Dinopolis: Nueva clasificacion, nueva edad y nuevos fosiles de Aragosaurus",
+          "url": "https://www.dinopolis.com/prensa/nueva-clasificacion-nueva-edad-y-nuevos-fosiles-de-aragosaurus-el-primer-dinosaurio-espanol"
+        },
+        {
+          "title": "Canudo and colleagues: New information about the stratigraphic position and age of Aragosaurus ischiaticus",
+          "url": "https://www.cambridge.org/core/journals/geological-magazine/article/new-information-about-the-stratigraphic-position-and-age-of-the-sauropod-aragosaurus-ischiaticus-from-the-early-cretaceous-of-the-iberian-peninsula/0570C4A4D967E3876686D62274497DCA"
+        }
+      ],
+      "fixes": [
+        "Clarified Macronaria at its first Level 3 occurrence using plain-language sauropod anatomy; the Dinopolis research account supports this classification.",
+        "Dated the competing interpretations and clarified their sequence: Canudo's mapping study appeared online in 2011, before the 2014 account supporting the older fossil-bed placement."
+      ],
+      "uncertain": [
+        "The sources disagree about the fossil-bearing formation: the 2014 Dinopolis account favors Villar del Arzobispo near the Jurassic-Cretaceous boundary, while Canudo's field mapping favors younger El Castellar beds. Neither is presented as an uncontested age.",
+        "The approximately 17-meter length is a reconstruction reported by Dinopolis, not a measurement of a complete skeleton. Its account excludes the previously attributed tooth, so tooth shape and particular foods remain unconfirmed."
+      ],
+      "level1Differences": []
+    },
+    "archaeodontosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Buffetaut: A new sauropod dinosaur with prosauropod-like teeth from the Middle Jurassic of Madagascar",
+          "url": "https://hal.science/hal-00178566v1"
+        },
+        {
+          "title": "Archaeodontosaurus: Wikipedia article read through the MediaWiki extracts API",
+          "url": "https://en.wikipedia.org/wiki/Archaeodontosaurus"
+        }
+      ],
+      "fixes": [
+        "Qualified the sauropod identification at both levels instead of assuming it throughout; Buffetaut describes a sauropod, while the independently read overview calls that assignment probable, consistent with Level 1's caution.",
+        "Replaced the unsupported microwear digression with limits of the actual jaw and tooth evidence; revised the associated Level 3 question to reason about losing serration evidence.",
+        "Made the inference of multiple Middle Jurassic sauropod forms explicitly tentative, matching Buffetaut's abstract.",
+        "Revised selected Level 2 distractors to test anatomical comparisons and plausible tooth functions rather than obviously unrelated alternatives."
+      ],
+      "uncertain": [
+        "The known jaw combines a deep front with serrated, tongue-side-convex teeth. Buffetaut supports mosaic evolution but does not establish a secure detailed family-tree position.",
+        "Cutting plant material is presented as a possible function, not an observed diet. Different tooth forms across Bathonian material do not prove that the animals lived together at one site and moment."
+      ],
+      "level1Differences": []
+    },
+    "argyrosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Mannion and Otero: A reappraisal of Argyrosaurus superbus, with a description of a new titanosaur genus; abstract via OpenAlex",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1080/02724634.2012.660898?select=title,abstract_inverted_index,locations"
+        },
+        {
+          "title": "Argyrosaurus: Wikipedia article and references read through MediaWiki APIs",
+          "url": "https://en.wikipedia.org/wiki/Argyrosaurus"
+        }
+      ],
+      "fixes": [
+        "Reworded the Level 3 wrist-bone question to distinguish a mistaken bone identification from a specimen merely missing wrist bones. Mannion and Otero explicitly base the early-branching suggestion on probable carpals."
+      ],
+      "uncertain": [
+        "Mannion and Otero confirm five distinguishing traits, reject the referred specimens, and separate Elaltitan; they leave the precise titanosaur relationships and wrist-bone identification uncertain.",
+        "The later Lago Colhue Huapi assignment was checked in the Wikipedia account, which cites a subsequent regional study. That study's publisher blocked access, so its detailed dating evidence was not independently inspected; the levels retain broad Late Cretaceous wording rather than an exact numerical age.",
+        "The secure material is the defining front limb. Whole-body proportions and particular foods cannot be measured or identified directly from it."
+      ],
+      "level1Differences": []
+    },
+    "arrudatitan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Santucci and de Arruda-Campos: Original description of Aeolosaurus maximus; abstract via OpenAlex",
+          "url": "https://api.openalex.org/works/https://doi.org/10.11646/zootaxa.3085.1.1?select=title,abstract_inverted_index,locations"
+        },
+        {
+          "title": "Silva and colleagues: Reassessment of Aeolosaurus maximus; abstract via OpenAlex",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1080/08912963.2021.1920016?select=title,abstract_inverted_index,locations"
+        },
+        {
+          "title": "Arrudatitan: Wikipedia article and references read through MediaWiki APIs",
+          "url": "https://en.wikipedia.org/wiki/Arrudatitan"
+        }
+      ],
+      "fixes": [
+        "Corrected Level 3 nomenclature: maximus is the species epithet that remained unchanged, not the complete species name. The two naming-study abstracts document the genus transfer.",
+        "Replaced implausible Level 2 tail-comparison distractors with misconceptions about weighting anatomy and discovery location."
+      ],
+      "uncertain": [
+        "The 2021 reassessment supports a distinct genus but explicitly leaves its relationship to the Argentine Aeolosaurus species uncertain.",
+        "The approximate 15-meter reconstruction and 1.55-meter femur figure were checked against the Wikipedia account. The accessible primary abstracts do not provide the femur measurement table, so its exact measurement precision was not independently assessed.",
+        "The original description uses regional microfossil age proposals rather than a direct numerical date for the skeleton. The levels appropriately retain a broad Late Cretaceous age."
+      ],
+      "level1Differences": []
+    }
+  }
+}

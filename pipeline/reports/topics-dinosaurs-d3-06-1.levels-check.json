@@ -1,0 +1,107 @@
+{
+  "digest": "e9ef0b61e78d738e63d9fa0df8ff3b731f41b5341aa691074e2c4eaae7becd65",
+  "entries": {
+    "chakisaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Chakisaurus: specimens, anatomy, and classification (Wikipedia, read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Chakisaurus"
+        },
+        {
+          "title": "Albian zircon U-Pb crystallization ages from tuff beds in the Candeleros and Huincul formations, Neuquen Basin, Argentina (research abstract, OpenAlex)",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.gr.2026.06.020"
+        }
+      ],
+      "fixes": [
+        "Added the ash-bed date's reported uncertainty of 2.2 million years; the independently read abstract gives 106.8 plus or minus 2.2 million years for Huincul.",
+        "Replaced the adult-tail retention question with an unresolved movement question, avoiding an unsupported assumption about growth-related loss of the curve.",
+        "Reworked two Level 2 quiz choice sets to use more relevant competing interpretations."
+      ],
+      "uncertain": [
+        "The new zircon result dates one Huincul ash bed, not the skeleton directly; the revised Early Cretaceous assignment remains an inference from geological context.",
+        "A downward tail base and two-legged running are anatomical interpretations; the missing skull, exact tail function, and running speed remain unknown."
+      ],
+      "level1Differences": []
+    },
+    "charonosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Charonosaurus: skull, size estimates, and Jiayin bonebed (English Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Charonosaurus"
+        },
+        {
+          "title": "Charonosaurus: elongated slender forearm bones and pollen dating (German Wikipedia, read through MediaWiki)",
+          "url": "https://de.wikipedia.org/wiki/Charonosaurus"
+        },
+        {
+          "title": "The Maastrichtian (Late Cretaceous) lambeosaurine dinosaur Charonosaurus jiayinensis from north-eastern China (Godefroit, Zan and Jin, 2001)",
+          "url": "https://biblio.naturalsciences.be/rbins-publications/bulletin-of-the-royal-belgian-institute-of-natural-sciences-earth-sciences/71-2001/bulletin71-article4.pdf"
+        }
+      ],
+      "fixes": [
+        "Qualified the near-end-Cretaceous dating at both levels because the primary study treats the late Maastrichtian pollen correlation as tentative.",
+        "Explained Maastrichtian in plain words and made the inferred late survival conditional on the dating.",
+        "Added an independently read reference explicitly supporting the elongated, slender forearm bones.",
+        "Improved distractors in the body-length and mixed-age bonebed questions while preserving the answer positions."
+      ],
+      "uncertain": [
+        "The skull roof supports a backward-projecting crest reconstruction, but neither the complete crest nor its internal air passages is preserved.",
+        "Whole-body lengths vary among reconstructions: the English reference gives about 10 meters and the German reference about 13 meters; neither is a direct whole-skeleton measurement.",
+        "Aligned, separated bones support current transport; a mixed-age concentration alone cannot establish herd behavior."
+      ],
+      "level1Differences": [
+        "Qualify s4's near-end-Cretaceous wording and the 'Very late Cretaceous' fact as probable rather than settled. The 2001 primary study, pages 121-122, assigns a Maastrichtian age but says late Maastrichtian depends on confirming pollen correlations with North America."
+      ]
+    },
+    "choyrodon": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A new iguanodontian (Dinosauria: Ornithopoda) from the Early Cretaceous of Mongolia (2018 primary study, full text through Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6078070/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Added a plain-language explanation of blood-vessel channels reaching outer bone tissue as evidence of continued growth, following the primary study's histology results.",
+        "Changed the single skull-opening 'entry' to multiple entries: the study recoded all associated characters, including two entries in one matrix.",
+        "Replaced weak maturity-question distractors with plausible but less direct anatomical evidence."
+      ],
+      "uncertain": [
+        "The histological evidence comes from specimen MPC-D 100/803; it supports a growing subadult, not a fully mature individual.",
+        "The primary study favors a distinct species but cannot completely rule out a growth-related relationship with Altirhinus without comparable mature specimens.",
+        "Adult closure of the antorbital opening is unconfirmed; the Eolambia relationship is analysis-dependent rather than established across every tree."
+      ],
+      "level1Differences": []
+    },
+    "claosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Claosaurus agilis: revised diagnosis and plaster reconstruction limits (Prieto-Marquez, 2011 taxonomic treatment through Zenodo)",
+          "url": "https://zenodo.org/records/5294866"
+        },
+        {
+          "title": "Claosaurus: discovery, classification, and incomplete remains (Wikipedia, read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Claosaurus"
+        },
+        {
+          "title": "Niobrara Formation: marine chalk deposition (Wikipedia, read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Niobrara_Formation"
+        }
+      ],
+      "fixes": [
+        "Made the incomplete edge and inferred position of the hip crest's lowest point explicit, matching the diagnostic treatment's preservation caveat.",
+        "Added the microscopic mineral-plate origin of the chalk to explain the marine burial setting.",
+        "Replaced implausible quiz distractors with competing anatomical, reconstruction, and burial interpretations."
+      ],
+      "uncertain": [
+        "The 2011 treatment calls the fossil-bearing beds Late Coniacian, whereas the encyclopedia gives Santonian-Campanian; retained only the shared, supported Late Cretaceous age.",
+        "The plaster-restored hip tip cannot establish its original length; the preserved crest and upper arm provide the stronger diagnostic evidence.",
+        "The incomplete skeleton limits adult size and feeding reconstructions; marine burial does not demonstrate aquatic feeding."
+      ],
+      "level1Differences": []
+    }
+  }
+}

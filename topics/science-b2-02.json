@@ -1,0 +1,461 @@
+[
+  {
+    "id": "genes",
+    "name": "Genes and Their Jobs",
+    "subject": "science",
+    "group": "science-biology",
+    "emoji": "🧬",
+    "wiki": "Gene",
+    "summary": "Genes are parts of DNA that help cells work.",
+    "sections": {
+      "s1": [
+        "Picture a long strand called DNA inside a cell.",
+        "A gene is one part of that long strand.",
+        "Not every stretch of DNA belongs to a gene."
+      ],
+      "s2": [
+        "Cells use many genes to make things called proteins.",
+        "Different proteins do different jobs in your body.",
+        "For example, some proteins help your muscles pull."
+      ],
+      "s3": [
+        "Grass and ladybugs both have genes in their cells.",
+        "Many genes can help shape one trait.",
+        "For example, lots of genes help shape your height.",
+        "Food and health also affect how tall you grow."
+      ],
+      "s4": [
+        "Draw a long wavy line to stand for DNA.",
+        "Color two short stretches to show two genes.",
+        "Leave space between them for DNA outside those genes."
+      ],
+      "s5": [
+        "Some genes help cells do jobs without making proteins.",
+        "Some DNA outside genes helps control when genes work."
+      ]
+    },
+    "facts": [
+      {"label": "Cell jobs", "value": "Some proteins help muscles pull when you move."},
+      {"label": "Working together", "value": "Many genes help shape a person's height."}
+    ],
+    "words": {
+      "DNA": "Material that carries instructions inside cells",
+      "gene": "A stretch of DNA that helps a cell work",
+      "trait": "A feature of a living thing"
+    },
+    "quiz": [
+      {"q": "What is a gene part of?", "choices": ["A strand of DNA", "A strand of hair", "A muscle protein"], "answer": 0, "why": "A gene is a stretch along a DNA strand."},
+      {"q": "What do cells use many genes to make?", "choices": ["Air", "Sunlight", "Proteins"], "answer": 2, "why": "Many genes carry instructions for making proteins."},
+      {"q": "What helps shape how tall you grow?", "choices": ["Only one gene", "Many genes", "No genes at all"], "answer": 1, "why": "Many genes help shape a trait like height."}
+    ],
+    "tryIt": "Draw a wavy DNA strand and color two genes.",
+    "related": ["inherited-traits", "different-gene-versions", "growing-from-one-cell"],
+    "sources": [
+      {"title": "Wikipedia: Gene", "url": "https://en.wikipedia.org/wiki/Gene"},
+      {"title": "National Human Genome Research Institute: Gene", "url": "https://www.genome.gov/genetics-glossary/Gene"},
+      {"title": "MedlinePlus Genetics: Is Height Determined by Genetics?", "url": "https://medlineplus.gov/genetics/understanding/traits/height/"},
+      {"title": "MedlinePlus Genetics: ACTA1 Gene", "url": "https://medlineplus.gov/genetics/gene/acta1/"}
+    ]
+  },
+  {
+    "id": "inherited-traits",
+    "name": "How Traits Are Inherited",
+    "subject": "science",
+    "group": "science-biology",
+    "emoji": "🌱",
+    "wiki": "Heredity",
+    "summary": "Genes from parent plants help shape their young plants.",
+    "sections": {
+      "s1": [
+        "Picture two pea plants from seeds on one parent.",
+        "Both grow pods, but their flowers can differ.",
+        "One plant might bloom purple and the other white."
+      ],
+      "s2": [
+        "Inside each seed, a tiny plant carries inherited genes.",
+        "Those genes help shape traits like flower color.",
+        "Pea seeds can come from one parent or two.",
+        "Related plants can receive different versions of a gene."
+      ],
+      "s3": [
+        "Some differences come from a plant's surroundings instead.",
+        "A leaf can wilt when it needs more water.",
+        "The plant does not inherit that wilt from a parent."
+      ],
+      "s4": [
+        "Draw a parent pea plant with two young plants.",
+        "Give both young plants pods and different flower colors.",
+        "Point to one way the young plants look alike."
+      ],
+      "s5": [
+        "With practice, a dog can learn to sit on cue.",
+        "The dog does not inherit that trick from its parents."
+      ]
+    },
+    "facts": [
+      {"label": "Family likeness", "value": "Related pea plants can have the same flower color."},
+      {"label": "Family differences", "value": "Related pea plants can have different flower colors too."}
+    ],
+    "words": {
+      "traits": "Features of a living thing, like flower color",
+      "inherit": "Get a feature through genes from a parent",
+      "wilt": "Droop instead of standing up or staying firm"
+    },
+    "quiz": [
+      {"q": "What holds a tiny pea plant with inherited genes?", "choices": ["The pot", "The seed", "The rain"], "answer": 1, "why": "The tiny plant inside a seed carries inherited genes."},
+      {"q": "What can make a pea leaf wilt?", "choices": ["A flower turning purple", "A dog sitting down", "Not having enough water"], "answer": 2, "why": "A leaf can droop when it needs water."},
+      {"q": "Which action does the dog learn by practice?", "choices": ["Sitting on cue", "Growing taller", "Growing fur"], "answer": 0, "why": "The dog learns the trick instead of inheriting it."}
+    ],
+    "tryIt": "Draw two related pea plants with different flower colors.",
+    "related": ["genes", "different-gene-versions"],
+    "sources": [
+      {"title": "Wikipedia: Heredity", "url": "https://en.wikipedia.org/wiki/Heredity"},
+      {"title": "National Human Genome Research Institute: Inherited", "url": "https://www.genome.gov/genetics-glossary/Inherited"},
+      {"title": "OpenStax Biology 2e: Mendel's Experiments and the Laws of Probability", "url": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability"},
+      {"title": "University of Minnesota Extension: Watering Established Trees and Shrubs", "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/watering-established-trees-and-shrubs"},
+      {"title": "OpenStax Biology 2e: Behavioral Biology", "url": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior"}
+    ]
+  },
+  {
+    "id": "different-gene-versions",
+    "name": "Different Versions of a Gene",
+    "subject": "science",
+    "group": "science-biology",
+    "emoji": "🟣",
+    "wiki": "Allele",
+    "summary": "Two versions of one gene help explain pea flower colors.",
+    "sections": {
+      "s1": [
+        "Picture a purple pea flower beside a white one.",
+        "One gene helps explain the difference between these flowers.",
+        "A version of a gene is called an allele."
+      ],
+      "s2": [
+        "A pea plant gets two copies of this gene.",
+        "The two copies can match or be different.",
+        "In these peas, one purple version gives purple flowers."
+      ],
+      "s3": [
+        "Look again at the purple and white flowers.",
+        "The purple plant can carry either one or two purple versions.",
+        "The white plant has two copies of the white version."
+      ],
+      "s4": [
+        "Draw two circles for the two copies of the gene.",
+        "Color one purple and leave the other one white.",
+        "Draw a purple flower beside this pair of circles."
+      ],
+      "s5": [
+        "Here, scientists call the purple version dominant over white.",
+        "That does not mean purple is stronger or better.",
+        "It does not tell us which version is more common."
+      ]
+    },
+    "facts": [
+      {"label": "One of each", "value": "One purple version and one white version give purple flowers."},
+      {"label": "Hidden version", "value": "A purple-flowered plant can carry the white version too."}
+    ],
+    "words": {
+      "allele": "One version of a gene",
+      "dominant": "Describes an allele whose effect hides another allele's effect"
+    },
+    "quiz": [
+      {"q": "What is one version of a gene called?", "choices": ["A pod", "A petal", "An allele"], "answer": 2, "why": "Allele is the word for one gene version."},
+      {"q": "What color shows with one copy of each version?", "choices": ["Purple", "White", "Green"], "answer": 0, "why": "One purple version is enough for purple flowers."},
+      {"q": "How many white versions does the white plant have?", "choices": ["One", "Two", "None"], "answer": 1, "why": "White flowers appear with two copies of that version."}
+    ],
+    "tryIt": "Draw two white circles and the flower they predict.",
+    "related": ["genes", "inherited-traits"],
+    "sources": [
+      {"title": "Wikipedia: Allele", "url": "https://en.wikipedia.org/wiki/Allele"},
+      {"title": "OpenStax Biology 2e: Mendel's Experiments and the Laws of Probability", "url": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability"},
+      {"title": "National Human Genome Research Institute: Dominant Traits and Alleles", "url": "https://www.genome.gov/genetics-glossary/Dominant-Traits-and-Alleles"}
+    ]
+  },
+  {
+    "id": "growing-from-one-cell",
+    "name": "Growing from One Cell",
+    "subject": "science",
+    "group": "science-biology",
+    "emoji": "🐟",
+    "wiki": "Embryo",
+    "summary": "A zebrafish starts as one cell and grows body parts.",
+    "sections": {
+      "s1": [
+        "Picture a zebrafish egg right after two cells join.",
+        "An egg cell and a sperm cell make one cell.",
+        "That first cell has no eyes or tail."
+      ],
+      "s2": [
+        "The cell splits into two cells.",
+        "Those two cells split again to make four.",
+        "More cell divisions make a little mound of cells."
+      ],
+      "s3": [
+        "An embryo is a plant or animal developing early.",
+        "The zebrafish embryo grows inside the clear egg covering.",
+        "As it grows, you can spot eyes and a tail."
+      ],
+      "s4": [
+        "Draw one round cell, then two cells beside it.",
+        "Next draw four cells, then a mound of many cells.",
+        "Many more cell divisions happen before body parts appear.",
+        "Finally, draw a fish with a tail.",
+        "Point to where you first see a tail."
+      ],
+      "s5": [
+        "The first cell is not a tiny finished fish.",
+        "As the embryo grows, its cells take on different jobs.",
+        "Some become part of the eyes, and others become muscle."
+      ]
+    },
+    "facts": [
+      {"label": "First split", "value": "One starting cell divides to make two cells."},
+      {"label": "Clear view", "value": "The clear egg covering lets you see the embryo."}
+    ],
+    "words": {
+      "embryo": "A plant or animal at an early stage of growth",
+      "mound": "A small pile with a rounded top"
+    },
+    "quiz": [
+      {"q": "How many cells are there after the first split?", "choices": ["One", "Four", "Two"], "answer": 2, "why": "The first cell splits to make two cells."},
+      {"q": "Does the starting cell have eyes or a tail?", "choices": ["No eyes or tail yet", "Only a tail", "Both eyes and a tail"], "answer": 0, "why": "Eyes and a tail form later during development."},
+      {"q": "Where does the zebrafish embryo first grow?", "choices": ["Outside the egg", "Inside the egg covering", "Under an adult fish's fin"], "answer": 1, "why": "The embryo develops inside the clear egg covering."}
+    ],
+    "tryIt": "Sketch one, two, then four cells in a row.",
+    "related": ["genes", "inherited-traits"],
+    "sources": [
+      {"title": "Wikipedia: Embryo", "url": "https://en.wikipedia.org/wiki/Embryo"},
+      {"title": "Zebrafish Information Network: Stages of Embryonic Development", "url": "https://zfin.org/zf_info/zfbook/stages/stages.html"},
+      {"title": "Zebrafish Information Network: Drawings of Embryo Stages", "url": "https://zfin.org/zf_info/zfbook/stages/figs/fig1.html"},
+      {"title": "Zebrafish Information Network: Cleavage Stages", "url": "https://zfin.org/zf_info/zfbook/stages/cleave_stgs.html"},
+      {"title": "Zebrafish Information Network: Segmentation Period", "url": "https://zfin.org/zf_info/zfbook/stages/seg.html"}
+    ]
+  },
+  {
+    "id": "science-names-for-species",
+    "name": "Two-Part Science Names",
+    "subject": "science",
+    "group": "science-biology",
+    "emoji": "🏷️",
+    "wiki": "Binomial nomenclature",
+    "summary": "A species has a science name with two parts.",
+    "sections": {
+      "s1": [
+        "Look at the two words Homo sapiens.",
+        "Together they name the species we belong to.",
+        "Human is a common name for our species."
+      ],
+      "s2": [
+        "The first word names a group called a genus.",
+        "Homo is the name of our genus.",
+        "The second word helps pick out the species in it."
+      ],
+      "s3": [
+        "Plants have two-part science names too.",
+        "One plant called annual phlox is Phlox drummondii.",
+        "People may use other common names in different places."
+      ],
+      "s4": [
+        "Write Homo sapiens and Phlox drummondii on paper.",
+        "Circle the first word in each name.",
+        "Look for the capital letter in each circle."
+      ],
+      "s5": [
+        "The second word does not start with a capital.",
+        "That word alone is not the full science name.",
+        "A common name like human is not the same.",
+        "Scientists use both words to know which species they mean."
+      ]
+    },
+    "facts": [
+      {"label": "First word", "value": "The genus name starts with a capital letter."},
+      {"label": "Second word", "value": "The next word starts with a small letter."}
+    ],
+    "words": {
+      "genus": "A group that can hold several related species",
+      "species": "A group of living things scientists identify using several clues"
+    },
+    "quiz": [
+      {"q": "What is the full science name for humans?", "choices": ["Homo", "Homo sapiens", "sapiens"], "answer": 1, "why": "Both words together make the full science name."},
+      {"q": "Which word names the genus of annual phlox?", "choices": ["Phlox", "drummondii", "annual"], "answer": 0, "why": "Phlox is the first word in its science name."},
+      {"q": "What starts with a capital letter in each name?", "choices": ["Neither word", "The second word", "The first word"], "answer": 2, "why": "The first word starts with a capital letter."}
+    ],
+    "tryIt": "Say Homo sapiens and tap once for each word.",
+    "related": ["what-is-a-species", "living-branches"],
+    "sources": [
+      {"title": "Wikipedia: Binomial nomenclature", "url": "https://en.wikipedia.org/wiki/Binomial_nomenclature"},
+      {"title": "OpenStax Biology 2e: Organizing Life on Earth", "url": "https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth"}
+    ]
+  },
+  {
+    "id": "living-branches",
+    "name": "The Big Branches of Life",
+    "subject": "science",
+    "group": "science-biology",
+    "emoji": "🌳",
+    "wiki": "Three-domain system",
+    "summary": "A branching tree shows how big groups of life connect.",
+    "sections": {
+      "s1": [
+        "Imagine a tree drawn to show life's big groups.",
+        "One common map sorts life with cells into three groups.",
+        "On this map, each big group is a domain."
+      ],
+      "s2": [
+        "The groups are Bacteria, Archaea, and Eukarya.",
+        "Bacteria and Archaea mostly live as single cells.",
+        "Cells in Eukarya usually keep DNA inside a nucleus."
+      ],
+      "s3": [
+        "Oak trees and rabbits both belong to Eukarya.",
+        "Mushrooms fit on that same big branch too.",
+        "Bacteria and Archaea are not plants or animals."
+      ],
+      "s4": [
+        "Draw a trunk with a branch labeled Bacteria.",
+        "Fork the trunk into branches for Archaea and Eukarya.",
+        "Draw a mushroom on the branch that says Eukarya."
+      ],
+      "s5": [
+        "Some trees draw Archaea and Eukarya as separate branches.",
+        "Many scientists now put Eukarya inside the Archaea branch.",
+        "Scientists compare DNA to learn where the branches join."
+      ]
+    },
+    "facts": [
+      {"label": "Same big group", "value": "A rabbit and an oak both belong to Eukarya."},
+      {"label": "Changing map", "value": "New clues can change how scientists draw the branches."}
+    ],
+    "words": {
+      "domain": "One of the biggest groups on this life map",
+      "nucleus": "A part of a cell that holds most DNA"
+    },
+    "quiz": [
+      {"q": "How many big groups are on this common map?", "choices": ["Two", "Four", "Three"], "answer": 2, "why": "This map names three big groups of life."},
+      {"q": "Where does a mushroom fit on the map?", "choices": ["Eukarya", "Bacteria", "Archaea"], "answer": 0, "why": "Mushrooms share the Eukarya branch with oaks and rabbits."},
+      {"q": "What do scientists compare to study the branch joins?", "choices": ["Shadows", "DNA", "Drawn labels"], "answer": 1, "why": "DNA gives scientists clues about how groups are related."}
+    ],
+    "tryIt": "Write Eukarya above drawings of a rabbit and mushroom.",
+    "related": ["reading-family-trees-of-life", "what-is-a-species", "science-names-for-species"],
+    "sources": [
+      {"title": "Wikipedia: Three-domain system", "url": "https://en.wikipedia.org/wiki/Three-domain_system"},
+      {"title": "OpenStax Biology 2e: Organizing Life on Earth", "url": "https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth"}
+    ]
+  },
+  {
+    "id": "what-is-a-species",
+    "name": "What Is a Species?",
+    "subject": "science",
+    "group": "science-biology",
+    "emoji": "🕷️",
+    "wiki": "Species",
+    "summary": "Scientists use several clues to sort life into species.",
+    "sections": {
+      "s1": [
+        "Think of two spiders with different spots.",
+        "They can still belong to the same species.",
+        "Happy-face spiders have many patterns on their backs."
+      ],
+      "s2": [
+        "Scientists group living things into species using several clues.",
+        "Scientists often ask which ones can have young together.",
+        "They may compare body parts and DNA too."
+      ],
+      "s3": [
+        "Happy-face spiders with different patterns can have young together.",
+        "Pollen from one oak species sometimes helps another make seeds.",
+        "That can make those oaks hard to sort."
+      ],
+      "s4": [
+        "Look at two spider pictures with a grown-up.",
+        "Compare their body shapes as well as their patterns.",
+        "Can you tell their species for sure from looks alone?",
+        "Looks alone do not give a sure answer."
+      ],
+      "s5": [
+        "One rule does not work for all living things.",
+        "Many bacteria make new cells without a partner.",
+        "Scientists use other clues to sort those living things."
+      ]
+    },
+    "facts": [
+      {"label": "Many patterns", "value": "One spider species can have many patterns."},
+      {"label": "More clues", "value": "DNA can help scientists decide how to group life."}
+    ],
+    "words": {
+      "species": "A group of living things scientists identify using several clues",
+      "pollen": "Tiny grains that help plants make seeds"
+    },
+    "quiz": [
+      {"q": "Can two spiders of one species have different patterns?", "choices": ["Yes", "No", "Only in drawings"], "answer": 0, "why": "Happy-face spiders can have young despite their different patterns."},
+      {"q": "What else can scientists check besides body parts?", "choices": ["A drawing's size", "DNA", "The color of a label"], "answer": 1, "why": "DNA gives another clue when looks are not enough."},
+      {"q": "What can many bacteria do without a partner?", "choices": ["Make pollen", "Grow spider spots", "Make new cells"], "answer": 2, "why": "Many bacteria make new cells on their own."}
+    ],
+    "tryIt": "Compare the shapes and patterns in two spider pictures.",
+    "related": ["science-names-for-species", "reading-family-trees-of-life", "living-branches"],
+    "sources": [
+      {"title": "Wikipedia: Species", "url": "https://en.wikipedia.org/wiki/Species"},
+      {"title": "UC Berkeley Understanding Evolution: Defining a Species", "url": "https://evolution.berkeley.edu/evolution-101/speciation/defining-a-species/"}
+    ]
+  },
+  {
+    "id": "reading-family-trees-of-life",
+    "name": "Reading the Tree of Life",
+    "subject": "science",
+    "group": "science-biology",
+    "emoji": "🌿",
+    "wiki": "Phylogenetic tree",
+    "summary": "A tree of life shows which living things share ancestors.",
+    "sections": {
+      "s1": [
+        "Picture a family tree with branches for animal groups.",
+        "The ends of the branches are called tips.",
+        "One tip might show frogs and another might show lizards."
+      ],
+      "s2": [
+        "Follow two branches back until they meet.",
+        "That meeting place is called a branch point.",
+        "It marks where scientists think their shared ancestor belongs."
+      ],
+      "s3": [
+        "A lizard may look more like a frog than a rabbit.",
+        "Yet the lizard and rabbit are closer relatives.",
+        "Their branches join at a more recent ancestor.",
+        "The frog shares an older ancestor with both."
+      ],
+      "s4": [
+        "Draw a fork with a lizard and rabbit at its tips.",
+        "Add a frog branch below that first fork.",
+        "Trace from each tip back to a meeting place."
+      ],
+      "s5": [
+        "You can turn a fork without changing its connections.",
+        "The same groups still share the same ancestor.",
+        "A top or right tip is not better.",
+        "Its place does not mean it changed more over time."
+      ]
+    },
+    "facts": [
+      {"label": "Follow the lines", "value": "Two branches meet at a shared ancestor."},
+      {"label": "No top spot", "value": "A tip's place does not rank the group."}
+    ],
+    "words": {
+      "ancestor": "A living thing from long ago that later groups came from",
+      "branch point": "A place where branches meet on a tree drawing"
+    },
+    "quiz": [
+      {"q": "What does a branch point show?", "choices": ["A leaf", "A shared ancestor", "The biggest animal"], "answer": 1, "why": "It marks an ancestor shared by both groups."},
+      {"q": "Which pair shares the more recent ancestor here?", "choices": ["Frog and rabbit", "Frog and lizard", "Rabbit and lizard"], "answer": 2, "why": "Rabbits and lizards share a more recent ancestor."},
+      {"q": "What changes when a fork turns without breaking its connections?", "choices": ["Where the tips sit", "Which ancestor they share", "Which group is better"], "answer": 0, "why": "The tips move, but they share the same ancestor."}
+    ],
+    "tryIt": "Draw a forked branch and circle its meeting point.",
+    "related": ["living-branches", "what-is-a-species", "science-names-for-species"],
+    "sources": [
+      {"title": "Wikipedia: Phylogenetic tree", "url": "https://en.wikipedia.org/wiki/Phylogenetic_tree"},
+      {"title": "UC Berkeley Understanding Evolution: Reading Trees", "url": "https://evolution.berkeley.edu/phylogenetic-systematics/reading-trees-a-quick-review/"},
+      {"title": "OpenStax Biology 2e: Organizing Life on Earth", "url": "https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth"},
+      {"title": "UC Berkeley Understanding Evolution: Trees, Not Ladders", "url": "https://evolution.berkeley.edu/evolution-101/the-history-of-life-looking-at-the-patterns/trees-not-ladders/"}
+    ]
+  }
+]

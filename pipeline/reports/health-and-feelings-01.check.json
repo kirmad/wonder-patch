@@ -1,0 +1,69 @@
+{
+  "bones": {
+    "checked": true,
+    "fixes": [
+      "The bones that form your head -> Bones around your brain and face; makes the glossary meaning more precise. Source: https://en.wikipedia.org/wiki/Human_skeleton (English article fetched through the Wikipedia extracts API).",
+      "Head-injury citation -> MedlinePlus: Fractures, which directly supports X-ray checks and casts during healing. Source: https://medlineplus.gov/fractures.html. Compared the remaining support, protection, joints, growth, spine, glossary, and all three quiz answers with https://en.wikipedia.org/wiki/Human_skeleton; compared calcium and each named food with https://medlineplus.gov/calcium.html."
+    ],
+    "unsure": []
+  },
+  "muscles": {
+    "checked": true,
+    "fixes": [
+      "Your heart is a muscle that keeps pumping blood. -> Your heart has muscle that keeps pumping blood.; describes a muscular organ without equating it with one muscle. Changed the matching quiz question to ask which body part pumps blood. Sources: https://en.wikipedia.org/wiki/Heart and https://en.wikipedia.org/wiki/Muscular_system (both fetched through the English Wikipedia extracts API).",
+      "Sources covering muscle interactions only -> Added rehabilitation and chewing-muscle sources. Sources: https://medlineplus.gov/rehabilitation.html and https://en.wikipedia.org/wiki/Muscles_of_mastication (fetched through the English Wikipedia extracts API). Compared movement, tendons, posture, cardiac activity, and the glossary with https://en.wikipedia.org/wiki/Muscular_system; compared elbow bending, straightening, and the corresponding quiz answers with https://openstax.org/books/anatomy-and-physiology-2e/pages/11-1-interactions-of-skeletal-muscles-their-fascicle-arrangement-and-their-lever-systems."
+    ],
+    "unsure": []
+  },
+  "the-heart": {
+    "checked": true,
+    "fixes": [
+      "Feeling a pulse is not a health test. -> This activity does not tell you how healthy you are.; limits the reassurance to this optional activity instead of denying the clinical use of pulse examinations. Sources: https://en.wikipedia.org/wiki/Heart (English Wikipedia extracts API) and https://www.nhlbi.nih.gov/health/heart/heart-beats.",
+      "Tubes that carry blood -> Tubes that carry blood around your body; keeps the glossary concrete and within the requested word range. Source: https://www.nhlbi.nih.gov/health/heart/blood-flow.",
+      "Blood-flow source alone -> Added heart-beat and sleep sources for wrist pulse, activity-related changes, and continued cardiac work during sleep. Sources: https://www.nhlbi.nih.gov/health/heart/heart-beats and https://www.nhlbi.nih.gov/health/sleep/why-sleep-important. Compared location, four chambers, valves, the full lung-heart-body route, oxygen, and all three quiz answers with https://en.wikipedia.org/wiki/Heart and https://www.nhlbi.nih.gov/health/heart/blood-flow."
+    ],
+    "unsure": []
+  },
+  "lungs": {
+    "checked": true,
+    "fixes": [
+      "A gas your body lets go when you breathe out -> A waste gas your body makes and breathes out; clarifies carbon dioxide rather than defining it by an action shared with other gases. Source: https://www.nhlbi.nih.gov/health/lungs.",
+      "General lung sources -> Added the detailed respiratory-system source for nose, mouth, windpipe, and branching airways. Source: https://www.nhlbi.nih.gov/health/lungs/respiratory-system. Compared lung location, the diaphragm, oxygen and carbon dioxide exchange, glossary meanings, and all three quiz answers with https://en.wikipedia.org/wiki/Lung (English Wikipedia extracts API) and https://www.nhlbi.nih.gov/health/lungs. Compared smoke avoidance, breathing difficulty, and inhalers with https://medlineplus.gov/asthmainchildren.html."
+    ],
+    "unsure": []
+  },
+  "the-brain": {
+    "checked": true,
+    "fixes": [
+      "Brain sources without direct sleep-memory, hearing, or face-recognition references -> Added https://www.nhlbi.nih.gov/health/sleep/why-sleep-important, https://www.nidcd.nih.gov/health/how-do-we-hear, and https://en.wikipedia.org/wiki/Face_perception (English Wikipedia extracts API). These directly support remembering after sleep, ear signals becoming recognizable sounds, and brain activity during familiar-face recognition. Compared the remaining thinking, movement, sensory messages, memory, glossary meanings, and quiz answers with https://en.wikipedia.org/wiki/Brain (English Wikipedia extracts API); compared protective head bones with https://en.wikipedia.org/wiki/Human_skeleton, bicycle helmets and head-injury care with https://medlineplus.gov/ency/article/000028.htm, and breathing control with https://www.nhlbi.nih.gov/health/lungs. Retained the independently supported child-facing wording."
+    ],
+    "unsure": []
+  },
+  "digestion": {
+    "checked": true,
+    "fixes": [
+      "Here, most nutrients from food pass into the blood. -> Here, most nutrients pass through the walls into your body.; avoids implying every nutrient uses the direct blood route, since the lymph system takes up fats. Changed quiz three and its explanation to test the absorption site without specifying the route. Source: https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works.",
+      "The leftover waste leaves when you use the toilet. -> Leftover waste then leaves your body as poop.; identifies digestive waste without assuming everyone uses a toilet. Source for stool formation and elimination: https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works.",
+      "A part of plant foods that helps waste move along -> Material in plant foods that helps waste move along; keeps the fiber definition simple without suggesting one particular plant part. Added the source for fiber, beans, pears, and water: https://www.niddk.nih.gov/health-information/digestive-diseases/constipation-children/eating-diet-nutrition. Compared the food route, chewing, stomach mixing, saliva, water absorption, glossary meanings, and quiz answers with https://en.wikipedia.org/wiki/Human_digestive_system (English Wikipedia extracts API) and the NIDDK digestive-system page; the Wikipedia article also supports relative intestine lengths."
+    ],
+    "unsure": []
+  },
+  "skin": {
+    "checked": true,
+    "fixes": [
+      "Something your body makes that gives skin color -> A natural coloring made inside your body; makes melanin's glossary meaning more concrete. Sources: https://en.wikipedia.org/wiki/Human_skin (English Wikipedia extracts API) and https://medlineplus.gov/ency/anatomyvideos/000125.htm.",
+      "Tiny parts that carry messages through your body -> Parts that carry messages between brain and body; clarifies the role of nerves without calling whole nerves tiny. Sources: https://en.wikipedia.org/wiki/Skin and https://en.wikipedia.org/wiki/Brain (English Wikipedia extracts API).",
+      "Two skin sources -> Added human-skin, sweating, hygiene, and sun-protection references: https://en.wikipedia.org/wiki/Human_skin, https://medlineplus.gov/ency/article/003218.htm, https://en.wikipedia.org/wiki/Perspiration, https://medlineplus.gov/germsandhygiene.html, and https://www.cancer.gov/about-cancer/causes-prevention/risk/sunlight. Compared covering, flexibility, protective barriers, touch and temperature, layers, color variation, cooling as sweat evaporates, handwashing, hats, protection across skin tones, and all three quiz answers with these sources and https://en.wikipedia.org/wiki/Skin (English Wikipedia extracts API)."
+    ],
+    "unsure": []
+  },
+  "teeth": {
+    "checked": true,
+    "fixes": [
+      "Adult teeth usually grow in where baby teeth were. -> Many adult teeth replace the baby teeth. Others grow farther back, behind the baby teeth.; includes permanent molars that do not replace baby teeth. Sources: https://en.wikipedia.org/wiki/Human_tooth and https://en.wikipedia.org/wiki/Permanent_teeth (English Wikipedia extracts API), plus https://www.mouthhealthy.org/all-topics-a-z/eruption-charts.",
+      "Brushing advice without toothpaste guidance -> Added Use fluoride toothpaste with help from a grown-up.; supplies standard prevention advice without medical dosing. Sources: https://www.mouthhealthy.org/all-topics-a-z/brushing-your-teeth and https://www.nidcr.nih.gov/health-info/childrens-oral-health/tooth-decay-process.",
+      "Original tooth sources -> Added the human-tooth, permanent-teeth, and NIDCR pages. Compared tooth shapes and functions, gums, replacement, glossary meanings, and quiz answers with https://en.wikipedia.org/wiki/Human_tooth; compared teeth not being bones and the usual twenty baby teeth with https://en.wikipedia.org/wiki/Tooth (both English Wikipedia extracts API). Compared differing childhood schedules with https://www.mouthhealthy.org/all-topics-a-z/eruption-charts and brushing frequency, surfaces, adult help, and dental care with the ADA brushing page and NIDCR tooth-decay page."
+    ],
+    "unsure": []
+  }
+}

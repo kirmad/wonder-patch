@@ -1,0 +1,264 @@
+{
+  "artificial-intelligence": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Artificial intelligence, or AI, lets computers handle tasks such as recognizing pictures or speech.",
+          "One kind can look at a photo and guess what it shows.",
+          "Another can turn spoken words into writing.",
+          "A tool built for one job may not know how to do another."
+        ],
+        "s2": [
+          "Imagine searching through hundreds of photos for pictures of your cat.",
+          "A photo tool could look for clues and suggest which pictures show a cat.",
+          "Each guess about a new photo is a prediction.",
+          "You can check the suggested pictures instead of opening every photo first.",
+          "The tool might find other cats too."
+        ],
+        "s3": [
+          "For this training job, people collect pictures both with and without cats.",
+          "People give each picture a label that tells whether it shows a cat.",
+          "The computer makes guesses and checks them against the labels.",
+          "It changes how it guesses when training shows it has made mistakes.",
+          "It can then look for the patterns it learned in a new picture."
+        ],
+        "s4": [
+          "If most cats in the examples sit on rugs, the tool might learn the wrong clue.",
+          "It could guess that a rug with no cat shows a cat.",
+          "A cat under a blanket might not show enough clues for the tool.",
+          "Ask a trusted adult to help check an important answer before using it."
+        ],
+        "s5": [
+          "People can save some labeled photos for a test instead of using them for training.",
+          "They compare the tool's guesses with the labels on those photos.",
+          "Testing with dim pictures can reveal mistakes that sunny pictures miss.",
+          "If the tool struggles in dim light, people can try training it with more varied photos.",
+          "They can check for improvement with another set of photos."
+        ]
+      },
+      "words": {
+        "prediction": "A guess based on clues",
+        "training": "Helping a computer tool learn from examples",
+        "label": "A name or tag that gives the known answer for an example"
+      },
+      "quiz": [
+        {"q": "Which picture might fool a tool that learned to look for rugs?", "choices": ["A rug with no cat", "A cat sitting on a rug", "A bare floor with no cat"], "answer": 0, "why": "The tool might mistake the rug for a clue that a cat is there."},
+        {"q": "What tells the computer whether its training guess is right?", "choices": ["The order of the photos", "The label for that photo", "The number of photos in the folder"], "answer": 1, "why": "The label gives the answer that the training guess is checked against."},
+        {"q": "Which test best shows whether the tool can handle dim photos?", "choices": ["Rerun its original training photos", "Show it new photos taken only in sunlight", "Show it new dim photos with known answers"], "answer": 2, "why": "New photos taken in dim light let people check the tool under that condition."},
+        {"q": "What should you do before using an important AI answer?", "choices": ["Check it with a trusted adult", "Ask the tool to say it more clearly", "Trust it if the tool sounds sure"], "answer": 0, "why": "A clear or confident answer can still be wrong."}
+      ],
+      "howWeKnow": [
+        "Google's learning guide shows how computers compare guesses with labels during training.",
+        "TensorFlow compared flower guesses with known answers on photos kept outside its training set."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Artificial intelligence", "url": "https://en.wikipedia.org/wiki/Artificial_intelligence"},
+        {"title": "Google for Developers: Supervised Learning", "url": "https://developers.google.com/machine-learning/intro-to-ml/supervised"},
+        {"title": "Google for Developers: Training, validation, and test sets", "url": "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets"},
+        {"title": "TensorFlow: Image classification", "url": "https://www.tensorflow.org/tutorials/images/classification"},
+        {"title": "NIST: AI Risks and Trustworthiness", "url": "https://airc.nist.gov/airmf-resources/airmf/3-sec-characteristics/"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Artificial intelligence covers many ways of getting computers to perform tasks such as recognizing speech or sorting pictures.",
+          "Machine learning is one approach where a computer adjusts how it handles a task by using examples.",
+          "The model is the set of learned rules or numbers that the computer uses to make its guesses.",
+          "A photo model might learn that certain shapes often appear in pictures of cats.",
+          "That same model is not automatically useful for turning speech into text."
+        ],
+        "s2": [
+          "Image classification means choosing which category a picture belongs in.",
+          "To help sort pet photos, a model might choose between pictures with cats and pictures without cats.",
+          "A label is the known category attached to an example.",
+          "For this job, the label would tell the computer whether a picture contains a cat.",
+          "Choosing a category for the whole photo does not tell you where the cat is."
+        ],
+        "s3": [
+          "Training is the process of adjusting a model using examples.",
+          "The computer represents each photo as a grid of color values.",
+          "The model uses those values to produce a score for each category.",
+          "The training procedure measures how far the scores are from the labeled answer.",
+          "It adjusts the model's numbers to try to reduce that error.",
+          "After training, the model can score a new picture without being told the label."
+        ],
+        "s4": [
+          "Overfitting happens when a model learns details of its practice examples that do not help on new ones.",
+          "A model could lean on a rug pattern if that rug appears behind nearly every cat in practice pictures.",
+          "It could then miss cats seen against unfamiliar backgrounds.",
+          "A separate set of labeled pictures can reveal gaps that scores on practice pictures hide.",
+          "When people rely on a tool's answer, they need a way to check errors that matter."
+        ],
+        "s5": [
+          "One TensorFlow demonstration used about 3,700 flower photos.",
+          "It kept 20 percent for validation, meaning checks that guide choices while developing a model.",
+          "The first model got about 60 percent of those set-aside pictures right.",
+          "Its scores on the training pictures kept rising.",
+          "That gap was evidence of overfitting in this example.",
+          "A final test should use fresh pictures that did not guide those development choices.",
+          "A check with pictures from different cameras might reveal weaknesses that a single collection misses.",
+          "Researchers still need ways to judge how well models will work when future pictures differ from today's tests."
+        ]
+      },
+      "words": {
+        "machine learning": "Using examples to adjust how a computer handles a task",
+        "model": "A set of learned rules or numbers used to make guesses",
+        "classification": "Choosing a category for an example",
+        "label": "The known category attached to a picture or other example",
+        "training": "Adjusting a model using examples",
+        "overfitting": "Learning details of practice examples that make guesses on new examples worse",
+        "validation": "Checking a model during development to guide choices about it"
+      },
+      "quiz": [
+        {"q": "A tool labels a picture as containing a cat. What evidence would you still need to find the cat in the picture?", "choices": ["A mark showing which part of the picture contains the cat", "The overall score for the cat category", "The number of photos used to train the tool"], "answer": 0, "why": "A category score describes the whole picture and does not point to a location."},
+        {"q": "A model does well on practice photos but poorly on new photos of similar scenes. Which explanation best fits?", "choices": ["The model works equally well in both sets", "The model relied on details that were mostly useful for the practice photos", "The new photos must all have been labeled incorrectly"], "answer": 1, "why": "The gap suggests that some patterns learned in training do not carry over to fresh examples."},
+        {"q": "Most cat photos in training show a rug. Which test best checks whether the rug is misleading the model?", "choices": ["Test new photos where every cat is on the rug", "Test new photos that all show cats on different rugs", "Test new photos with and without cats, both with and without rugs"], "answer": 2, "why": "Varying the rug separately from the cat shows whether the model relies on the wrong clue."},
+        {"q": "Two models get the same overall score, but one misses many more cats in dim photos. Why does that matter?", "choices": ["The overall score can hide a weakness under conditions people might encounter", "The two models must have been tested on different photos", "The model that misses more cats must have had fewer training photos"], "answer": 0, "why": "Looking at one kind of photo separately can reveal a problem hidden in the combined total."},
+        {"q": "A team repeatedly changes its model based on scores from one photo set. What would give stronger evidence that the final model works?", "choices": ["Report the best score from any training round", "Check it once on a fresh labeled set that matches how people will use it", "Keep adjusting until all the photos in the familiar set are right"], "answer": 1, "why": "A fresh set provides a check that did not guide the team's adjustments."}
+      ],
+      "howWeKnow": [
+        "TensorFlow plotted scores from training photos beside scores from held-back photos, revealing a gap in its flower demonstration.",
+        "NIST explains why tests should reflect the conditions a tool will encounter in use."
+      ],
+      "openQuestion": "How can researchers estimate how often a photo model will fail on images from cameras and settings they cannot test yet?",
+      "sources": [
+        {"title": "Wikipedia: Artificial intelligence", "url": "https://en.wikipedia.org/wiki/Artificial_intelligence"},
+        {"title": "Google for Developers: Supervised Learning", "url": "https://developers.google.com/machine-learning/intro-to-ml/supervised"},
+        {"title": "Google for Developers: Training, validation, and test sets", "url": "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets"},
+        {"title": "TensorFlow: Image classification", "url": "https://www.tensorflow.org/tutorials/images/classification"},
+        {"title": "NIST: AI Risks and Trustworthiness", "url": "https://airc.nist.gov/airmf-resources/airmf/3-sec-characteristics/"}
+      ]
+    }
+  },
+  "printing-a-shape-in-layers": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Think of a stack of paper circles that get smaller toward the top.",
+          "Each layer is one thin piece of the tower.",
+          "A 3D printer builds a shape by adding one thin piece over another.",
+          "Changing the outline of each layer lets the printer build a shape that narrows."
+        ],
+        "s2": [
+          "Imagine you designed a stand to hold a name card.",
+          "You can print a prototype to see whether your design works.",
+          "You might find that the slot is too narrow for the card.",
+          "You can change the computer plan before making another stand."
+        ],
+        "s3": [
+          "A computer program divides the design into thin slices.",
+          "Each slice tells the printer where to put material at that height.",
+          "In some printers, soft plastic comes out through a small opening called a nozzle.",
+          "The plastic sticks to the layer below it and becomes firmer as it cools.",
+          "The printer repeats the process until it reaches the top."
+        ],
+        "s4": [
+          "The nozzle can still be hot when the printing stops.",
+          "Moving parts are another reason to keep hands away.",
+          "Some printers put tiny particles into the air.",
+          "A trained adult should follow safety instructions and provide suitable airflow before you watch.",
+          "Keeping your distance does not replace proper airflow."
+        ],
+        "s5": [
+          "Thin layers can make the steps on a sloping surface less noticeable.",
+          "Thinner layers mean more layers are needed to reach the same height.",
+          "That usually takes longer to print.",
+          "Designers can decide whether a smoother shape is worth the extra time."
+        ]
+      },
+      "words": {
+        "layer": "One thin part of a stack or printed shape",
+        "prototype": "A trial version made to check how a design works",
+        "nozzle": "A tip with an opening that lets material out"
+      },
+      "quiz": [
+        {"q": "What change would make a round print narrower near the top?", "choices": ["Make the upper layers smaller around", "Make the lower layers smaller around", "Keep every layer the same width"], "answer": 0, "why": "Smaller layers near the top make that part of the stack narrower."},
+        {"q": "What should you change if the card will not fit in the prototype's slot because it is too narrow?", "choices": ["Make the stand heavier", "Make the slot wider in the plan", "Print the same plan again"], "answer": 1, "why": "A wider slot gives the card more room."},
+        {"q": "What can happen when you print the same sloping shape with thinner layers?", "choices": ["It needs fewer layers and gets bumpier", "It needs the same number of layers and gets taller", "It needs more layers and can look smoother"], "answer": 2, "why": "Thinner layers make smaller steps along the slope, but it takes more of them to reach the top."},
+        {"q": "The printer has just stopped. Which statement explains why an adult should check it before you approach?", "choices": ["Parts can still be hot", "Stopped parts always cool right away", "Only moving parts need safety checks"], "answer": 0, "why": "Stopping the printer does not instantly cool its hot parts."}
+      ],
+      "howWeKnow": [
+        "Prusa's printer guide compares how layer thickness changes print time and visible steps.",
+        "University of Illinois safety guidance identifies hot parts and particles released by some printers."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: 3D printing", "url": "https://en.wikipedia.org/wiki/3D_printing"},
+        {"title": "Prusa Knowledge Base: Layers and perimeters", "url": "https://help.prusa3d.com/article/layers-and-perimeters_1748"},
+        {"title": "University of Illinois: 3D Printer Safety", "url": "https://www.drs.illinois.edu/Page/SafetyLibrary/3DPrinterSafety"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Additive manufacturing means building an object by adding material rather than cutting it from a larger block.",
+          "In 3D printing, each layer adds a thin piece of the finished shape.",
+          "The outline of a layer can differ from the outline below it.",
+          "A dome can be built from a stack of progressively smaller round layers.",
+          "Not all printers deposit hot plastic; some use light to turn liquid into a solid layer."
+        ],
+        "s2": [
+          "A prototype is a trial version of a design made so people can check how it works.",
+          "A designer might print a small clip to see how it fits the edge of a box.",
+          "If the clip fits too loosely, the designer can narrow its opening in the computer model.",
+          "Printing the revised design gives the designer a new fit to compare.",
+          "A clip that fits on the first try might still break when bent repeatedly."
+        ],
+        "s3": [
+          "A slicer is software that splits a digital shape into layers and writes instructions for the printer.",
+          "Those instructions guide where the printer puts material in each layer.",
+          "In a common plastic printer, filament is the solid strand that feeds into the heated print head.",
+          "The nozzle is the tip that lays down softened plastic through a small opening.",
+          "The newly laid plastic can bond to the lines it touches.",
+          "As it cools, the plastic becomes firmer."
+        ],
+        "s4": [
+          "A stopped print head may still be hot enough to burn skin.",
+          "Guards help keep fingers away from parts that move.",
+          "Heated plastic can release tiny particles into the air.",
+          "A guard that blocks fingers does not necessarily keep those particles out of the room.",
+          "A trained adult should set up suitable airflow and show learners where to watch.",
+          "The setup may need an enclosure with suitable filters or an exhaust system."
+        ],
+        "s5": [
+          "Layer height is the vertical thickness of one printed layer.",
+          "If every layer is 0.10 millimeters thick, a 10-millimeter stack contains 100 layers.",
+          "Using layers half as thick would double the layer count for that same height.",
+          "Thinner layers can make a slope look less stepped, but they usually take longer to print.",
+          "Anisotropy means a property, such as strength, can differ by direction.",
+          "A NIST benchmark study published in 2020 tested strength in different directions in printed polycarbonate, a type of plastic.",
+          "The study identified gaps in the plastic and weak bonds as contributors to lower strength when pulled."
+        ]
+      },
+      "words": {
+        "additive manufacturing": "Making a part by building up material",
+        "prototype": "A trial version used to check how a design works",
+        "slicer": "A program that turns a 3D design into layer instructions",
+        "filament": "A strand of solid material fed into a printer",
+        "nozzle": "The tip that lets softened printing material out",
+        "layer height": "The thickness of one layer measured from bottom to top",
+        "anisotropy": "A difference in a property depending on the direction it is measured"
+      },
+      "quiz": [
+        {"q": "A printed clip fits a box but snaps after several uses. Which conclusion does that result support?", "choices": ["The fit test did not establish that the clip could withstand repeated bending", "The opening must be too wide", "A better fit alone will prevent the clip from snapping"], "answer": 0, "why": "Fitting the box and holding up to repeated motion are two different requirements."},
+        {"q": "If you halve the layer height without changing the shape, what should you expect on a sloping surface?", "choices": ["Fewer, larger steps", "More, smaller steps", "The same steps at the same heights"], "answer": 1, "why": "More layers are needed to reach the same height, and each layer makes a smaller step."},
+        {"q": "What comparison would best test whether a print's strength depends on the layer direction?", "choices": ["Pull two differently shaped samples in the same direction", "Pull samples made from two different plastics in the same direction", "Pull matching samples in different directions relative to their layers"], "answer": 2, "why": "Matching the samples helps isolate the effect of the direction of the pull."},
+        {"q": "A printer has a guard around its moving parts. Which statement best explains what safety checks are still needed?", "choices": ["Keeping fingers out does not necessarily keep airborne particles out of the room", "A finger guard always captures every particle released by heated plastic", "Clear-looking room air cannot contain particles too small to see"], "answer": 0, "why": "A physical barrier and a way to manage airborne particles solve different problems."},
+        {"q": "A slicer uses the same round outline for every layer of a planned dome. What shape will it build instead?", "choices": ["A dome with a narrower base", "A cylinder with sides that stay the same width", "A cone with a pointed top"], "answer": 1, "why": "The layers must get smaller near the top to form the curved dome."}
+      ],
+      "howWeKnow": [
+        "NIST researchers pulled printed samples to measure strength by direction and used X-ray imaging to look for internal gaps.",
+        "Prusa's technical guide describes how changing layer height affects visible steps and print time."
+      ],
+      "openQuestion": "How can engineers reliably predict strength across layer bonds for unfamiliar shapes, materials, and printer settings without breaking test parts?",
+      "sources": [
+        {"title": "Wikipedia: 3D printing", "url": "https://en.wikipedia.org/wiki/3D_printing"},
+        {"title": "Prusa Knowledge Base: Layers and perimeters", "url": "https://help.prusa3d.com/article/layers-and-perimeters_1748"},
+        {"title": "University of Illinois: 3D Printer Safety", "url": "https://www.drs.illinois.edu/Page/SafetyLibrary/3DPrinterSafety"},
+        {"title": "NIST: Benchmark Physical Property Measurements for Material Extrusion Additive Manufacturing of Polycarbonate", "url": "https://www.nist.gov/publications/amb2018-03-benchmark-physical-property-measurements-material-extrusion-additive"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,509 @@
+{
+  "ocean-salinity": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A river can carry enough fresh water to change the sea near its mouth.",
+          "As the river water spreads, it mixes with seawater.",
+          "The water near the mouth can be less salty than water farther offshore.",
+          "The size of that fresher patch can change as the river's flow changes."
+        ],
+        "s2": [
+          "Salinity tells us how much dissolved salt is in a given amount of water.",
+          "Dissolved salt is spread throughout the water, not sitting at the bottom like sand.",
+          "An average kilogram of seawater contains roughly 35 grams of dissolved salts.",
+          "Two samples can have the same mass but hold different amounts of salt."
+        ],
+        "s3": [
+          "Evaporation happens when liquid water escapes into the air as a gas.",
+          "When seawater evaporates, the salts stay in the water left behind.",
+          "That smaller amount of water is now saltier.",
+          "Rain works the other way because it adds fresh water to the mix."
+        ],
+        "s4": [
+          "A salinity map uses colors to compare how salty different areas are.",
+          "The key tells you whether a color stands for higher or lower salinity.",
+          "Dry regions may show saltier surface water than rainy regions.",
+          "A map of the surface does not show whether deeper water is just as salty."
+        ],
+        "s5": [
+          "Sea ice can change salinity even when no rain falls.",
+          "As the ice forms, it pushes much of the salt into nearby water.",
+          "When the ice melts, the water it adds is usually fresher than the surrounding sea.",
+          "Freezing and melting can therefore change the saltiness in opposite directions."
+        ]
+      },
+      "words": {
+        "salinity": "A measure of how salty water is.",
+        "dissolved": "Mixed into a liquid so that separate bits are no longer visible.",
+        "evaporation": "The change from liquid water into a gas."
+      },
+      "quiz": [
+        {"q": "Where would you look first for fresher seawater after a river floods?", "choices": ["Near the river mouth", "Far offshore", "Near the seafloor at the river mouth"], "answer": 0, "why": "The fresh river water enters near the surface at the river mouth."},
+        {"q": "What happens to seawater left behind by evaporation?", "choices": ["It loses most of its salt to the air.", "It gets saltier.", "It keeps the same saltiness."], "answer": 1, "why": "The water decreases but the dissolved salts stay behind."},
+        {"q": "Which change could make surface water less salty?", "choices": ["More seawater evaporates.", "New sea ice forms.", "Sea ice melts."], "answer": 2, "why": "Melting sea ice usually adds water that is fresher than the seawater around it."},
+        {"q": "What would help you learn whether a salty surface patch extends downward?", "choices": ["A closer map of surface salinity", "Salinity readings below the surface", "Temperature readings below the surface"], "answer": 1, "why": "Salinity readings at several depths show how far down the salty water extends."}
+      ],
+      "howWeKnow": [
+        "NASA compared surface salinity maps with patterns of rain and evaporation.",
+        "Argo floats take readings as they rise, helping scientists find salinity at different depths."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "NASA Ocean Salinity Science", "url": "https://salinity.oceansciences.org/science.htm"},
+        {"title": "NOAA: Why Is the Ocean Salty?", "url": "https://oceanservice.noaa.gov/facts/whysalty.html"},
+        {"title": "Argo: How Do Floats Work?", "url": "https://argo.ucsd.edu/about/how-do-floats-work/"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Ocean surface maps show belts of relatively salty water away from the rainy equator.",
+          "Near a river mouth, incoming river water can create a much smaller patch of fresher seawater.",
+          "At equal temperatures and pressures, fresher seawater has lower density, meaning less mass in the same space.",
+          "That difference can keep fresh river water nearer the surface than saltier water.",
+          "Currents can carry the fresher water away from the river mouth."
+        ],
+        "s2": [
+          "Salinity measures the amount of dissolved salts in a given mass of seawater.",
+          "A kilogram of typical seawater contains about 35 grams of dissolved salts.",
+          "Much of the dissolved material consists of ions, which are particles with an electric charge.",
+          "Sodium and chloride are the most abundant ions in seawater.",
+          "These charged particles carry electric current through the water."
+        ],
+        "s3": [
+          "Evaporation turns liquid water into vapor at the surface.",
+          "The salts left behind make up a larger share of the remaining seawater.",
+          "Precipitation, water that falls as rain or snow, adds fresh water to the ocean.",
+          "This addition causes dilution, a drop in the amount of dissolved salt per kilogram of seawater.",
+          "A region can grow saltier when evaporation removes more water than precipitation supplies.",
+          "Ocean currents can also change local salinity by moving water into or out of the region."
+        ],
+        "s4": [
+          "Satellites can map salinity near the ocean surface across wide areas.",
+          "Argo floats estimate it below the surface using conductivity, a measure of how easily electricity passes through water.",
+          "Scientists account for temperature because it also changes conductivity.",
+          "The calculation also accounts for pressure, which increases with depth.",
+          "A standard Argo float collects measurements while rising from about 2,000 meters roughly every ten days.",
+          "Those readings show whether a surface pattern continues deeper."
+        ],
+        "s5": [
+          "When new sea ice forms, most of the dissolved salt stays out of the ice crystals.",
+          "That leaves extra salt in the water nearby.",
+          "The resulting dense water can sink if the water below it is less dense.",
+          "Melting sea ice usually freshens the water at the surface instead.",
+          "A fresher surface can be harder to mix downward into denser water."
+        ]
+      },
+      "words": {
+        "density": "Mass packed into a given volume.",
+        "salinity": "The abundance of dissolved salts in water.",
+        "ions": "Particles that carry an electric charge.",
+        "evaporation": "A change from liquid to vapor at a liquid's surface.",
+        "precipitation": "Water that falls from clouds, such as rain or snow.",
+        "dilution": "A drop in concentration when more liquid is added.",
+        "conductivity": "How readily a material carries electric current."
+      },
+      "quiz": [
+        {"q": "If a current carries a river's fresh surface water offshore, what pattern would you expect?", "choices": ["A low-salinity patch extending away from the mouth", "A high-salinity patch forming along the current", "A low-salinity patch staying entirely inside the river"], "answer": 0, "why": "The current moves relatively fresh water into the sea, where it lowers local surface salinity."},
+        {"q": "Two regions get equal rain, but one loses more water to evaporation. With no other differences, which tends to be saltier?", "choices": ["The region with less evaporation", "The region with more evaporation", "Neither, because rainfall is equal"], "answer": 1, "why": "More evaporation leaves less water to hold the remaining salts."},
+        {"q": "What evidence best tests whether a fresh surface layer extends 100 meters down?", "choices": ["A rain map from the previous day", "A sharper satellite map of the surface", "Float readings from near the surface down past 100 meters"], "answer": 2, "why": "Readings across depths show how far down the fresher water reaches."},
+        {"q": "Why might two samples with the same conductivity have different salinities?", "choices": ["Conductivity depends only on the mass of each sample.", "The samples can be at different temperatures.", "The samples must contain identical amounts of salt per kilogram."], "answer": 1, "why": "Temperature affects conductivity independently of salt concentration."},
+        {"q": "How might new sea ice help surface water sink?", "choices": ["It leaves salt behind, making nearby water denser.", "It dilutes nearby water, making it denser.", "It takes dissolved salts out of nearby water, making it denser."], "answer": 0, "why": "Salt left behind can raise the water's density above that of the water below."}
+      ],
+      "howWeKnow": [
+        "Comparing surface salinity maps with rain and evaporation patterns helps explain why some regions are saltier than others.",
+        "Argo float measurements of conductivity, temperature, and pressure let researchers estimate salinity across depths."
+      ],
+      "openQuestion": "How much of the long-term salinity change in different ocean regions comes from changing rainfall rather than shifting currents?",
+      "sources": [
+        {"title": "NASA Ocean Salinity Science", "url": "https://salinity.oceansciences.org/science.htm"},
+        {"title": "NOAA: Why Is the Ocean Salty?", "url": "https://oceanservice.noaa.gov/facts/whysalty.html"},
+        {"title": "Argo: How Do Floats Work?", "url": "https://argo.ucsd.edu/about/how-do-floats-work/"}
+      ]
+    }
+  },
+  "nebulae": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Find the three belt stars on a map of Orion.",
+          "Look just below them for the Orion Nebula.",
+          "Under dark skies, this patch may look fuzzy without a telescope.",
+          "A telescope can reveal stars inside the fuzzy patch."
+        ],
+        "s2": [
+          "A nebula is a cloud of gas in space.",
+          "Some of these clouds also hold tiny solid grains called dust.",
+          "Nearby stars can light up parts of a cloud.",
+          "Thick dust can block starlight and make other parts look dark."
+        ],
+        "s3": [
+          "In clouds like Orion's, gravity pulls some clumps of gas closer together.",
+          "New stars can grow inside those clumps.",
+          "Other clouds form after a star like the Sun grows old.",
+          "Gas shed by the aging star can spread into space around it."
+        ],
+        "s4": [
+          "In pictures of Orion, look for bright young stars inside a wide cloud.",
+          "In pictures of the Ring Nebula, look at the rim around the middle.",
+          "Close views show small dark knots along the ring's inner edge.",
+          "Those knots are places where the gas is packed more tightly."
+        ],
+        "s5": [
+          "The Ring Nebula belongs to a group called planetary nebulae.",
+          "Despite that name, the ring was not made by a planet.",
+          "It surrounds what is left of an old star.",
+          "Light from that hot leftover star makes the surrounding gas glow."
+        ]
+      },
+      "words": {
+        "nebula": "A space cloud made of gas and sometimes dust.",
+        "dust": "Tiny grains of solid material.",
+        "gravity": "The pull that draws matter together.",
+        "planetary nebulae": "Glowing clouds made from gas shed by certain aging stars."
+      },
+      "quiz": [
+        {"q": "Why can part of a nebula look dark near bright stars?", "choices": ["The cloud makes the stars cooler.", "Dust can get in the way of starlight.", "All the gas turns into stars."], "answer": 1, "why": "Thick dust can hide light from stars behind it."},
+        {"q": "How can a clump inside Orion become a place where a star grows?", "choices": ["Gravity draws the gas inward.", "Starlight spreads the gas farther apart.", "The gas drifts away from the clump."], "answer": 0, "why": "Gravity can pack gas closely enough for a young star to begin forming."},
+        {"q": "What explains the glow around the old star in the Ring Nebula?", "choices": ["Dust reflects light from distant stars.", "Young stars are forming all along the rim.", "Light from the hot leftover star energizes the gas."], "answer": 2, "why": "The exposed hot star lights up material that the old star shed."},
+        {"q": "Which detail in a close view of the Ring Nebula points to tightly packed gas?", "choices": ["Small dark knots along the inner edge", "The smooth sky far from the ring", "The bright leftover star in the middle"], "answer": 0, "why": "The dark knots are dense patches of gas along the ring."}
+      ],
+      "howWeKnow": [
+        "Hubble pictures of Orion show young stars and dusty material surrounding some of them.",
+        "Detailed Hubble pictures let scientists see dark knots along the Ring Nebula's inner edge."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "NASA Hubble: Messier 42, the Orion Nebula", "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-42/"},
+        {"title": "NASA Hubble: Messier 57, the Ring Nebula", "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-57/"},
+        {"title": "NASA: Stars", "url": "https://science.nasa.gov/universe/stars/"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A nebula is a space cloud containing gas and sometimes solid dust grains.",
+          "The Orion Nebula lies just below Orion's belt on a sky map.",
+          "A light-year is the distance light travels in one year.",
+          "Orion's cloud is roughly 1,500 light-years away.",
+          "Four massive young stars in a group called the Trapezium help shape the cloud's bright center."
+        ],
+        "s2": [
+          "A cloud can glow when energetic starlight gives energy to its gas.",
+          "Gas releases some of that energy as light.",
+          "Different elements give off light at different wavelengths, the distances between neighboring wave peaks.",
+          "Observing particular wavelengths lets astronomers distinguish light from gases such as hydrogen and oxygen.",
+          "Thick dust can hide parts of a nebula at visible wavelengths.",
+          "Infrared light, which has longer wavelengths than visible light, can reveal features behind some of that dust."
+        ],
+        "s3": [
+          "In a cold cloud, a dense pocket of gas can collapse under its own gravity.",
+          "That collapsing pocket may feed a new star.",
+          "Young stars can also change the clouds they formed in.",
+          "Ultraviolet light, which has shorter wavelengths than visible light, pours out from Orion's hottest young stars.",
+          "That radiation is helping carve a hollow in the Orion Nebula.",
+          "It can also disrupt the growth of nearby smaller stars."
+        ],
+        "s4": [
+          "Hubble combined hundreds of separate images to build a detailed picture of Orion.",
+          "Images taken at different wavelengths can reveal different parts of the same cloud.",
+          "Astronomers also assign colors to distinguish features that human eyes would not see that way.",
+          "In a Hubble image of the Ring Nebula, deep blue represents light from helium near the center.",
+          "Dark knots along the inner rim mark denser material."
+        ],
+        "s5": [
+          "A planetary nebula forms from gas cast off by an aging star like the Sun.",
+          "The leftover hot core lights up the surrounding gas.",
+          "The Ring Nebula appears to have a bright loop when viewed from Earth.",
+          "Hubble observations indicate an elongated inner structure seen almost end-on.",
+          "That structure passes through a wider ring of material.",
+          "A picture alone can make a cloud look flatter than it really is."
+        ]
+      },
+      "words": {
+        "nebula": "A cloud of gas and sometimes dust in space.",
+        "light-year": "The distance light travels in one year.",
+        "wavelengths": "Distances between successive peaks of waves.",
+        "infrared light": "Light with wavelengths longer than those our eyes can see.",
+        "ultraviolet light": "Light with wavelengths shorter than those our eyes can see.",
+        "planetary nebula": "A glowing cloud of gas shed by an aging star like the Sun."
+      },
+      "quiz": [
+        {"q": "Which observation would best test whether Orion's dark patches hide young stars?", "choices": ["Map the positions of the belt stars.", "Take another wide view in visible light only.", "Image the patches in infrared as well as visible light."], "answer": 2, "why": "Infrared observations can reveal stars hidden by dust in a visible-light image."},
+        {"q": "Why compare Orion images made at different wavelengths?", "choices": ["Different wavelengths reveal different gas and dust features.", "Different wavelengths show the cloud at different ages.", "Every wavelength reveals the same material equally well."], "answer": 0, "why": "Gases emit at particular wavelengths, and dust blocks some wavelengths more effectively than others."},
+        {"q": "If you viewed the Ring Nebula from the side, which feature might be easier to recognize?", "choices": ["A completely flat disk with no gas beyond it", "An elongated inner structure", "A spherical shell with no elongated center"], "answer": 1, "why": "A side view would show more of the length hidden by our nearly end-on view."},
+        {"q": "What would you predict for a young star's nearby cloud if the star emits strong ultraviolet light?", "choices": ["The cloud would have to become a planetary nebula.", "Dust would completely protect the cloud from change.", "Some gas near the star could be cleared away."], "answer": 2, "why": "Energetic radiation from young stars can hollow out parts of the surrounding cloud."},
+        {"q": "Which clue favors a planetary nebula over an active star-forming cloud?", "choices": ["Expanding gas from an old star surrounds its exposed core.", "Many embedded young stars sit inside dense dusty clumps.", "Cold gas is collapsing inward to feed new stars."], "answer": 0, "why": "A planetary nebula forms from gas expelled late in a star's life, not from gas gathering to build stars."}
+      ],
+      "howWeKnow": [
+        "Hubble's Orion mosaic combines images at several wavelengths to reveal structures a single exposure would miss.",
+        "Hubble's Ring Nebula images helped astronomers infer an elongated structure crossing the broad ring."
+      ],
+      "openQuestion": "How much planet-building material can disks around young Orion stars retain under ultraviolet light from their massive neighbors?",
+      "sources": [
+        {"title": "NASA Hubble: Messier 42, the Orion Nebula", "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-42/"},
+        {"title": "NASA Hubble: Messier 57, the Ring Nebula", "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-57/"},
+        {"title": "NASA: Stars", "url": "https://science.nasa.gov/universe/stars/"}
+      ]
+    }
+  },
+  "protostars": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A star can begin in a cold cloud of gas and dust.",
+          "Some parts of the cloud hold more gas than others.",
+          "A crowded clump can begin to shrink under its own gravity.",
+          "The young object growing inside may be hidden by thick dust."
+        ],
+        "s2": [
+          "Gravity draws more material toward the center of the clump.",
+          "As the material gathers, the center heats up.",
+          "A hot, growing object at this stage is called a protostar.",
+          "It can shine from the heat released as gas falls inward."
+        ],
+        "s3": [
+          "Some of the falling material swings around the young object instead of dropping straight in.",
+          "The circling material can settle into a flattened disk.",
+          "Gas can move inward from the disk and add to the young object's mass.",
+          "It becomes a main sequence star when steady hydrogen fusion begins in its center.",
+          "In hydrogen fusion, the centers of hydrogen atoms join in steps that make helium."
+        ],
+        "s4": [
+          "Find L1527 in a picture from the Webb telescope.",
+          "It records infrared light, a kind of light our eyes cannot see.",
+          "A dark stripe crosses the narrow middle of the picture.",
+          "We see the disk from its side, so it looks like a stripe.",
+          "Dust in the disk hides the protostar itself."
+        ],
+        "s5": [
+          "Not all the gas around a protostar ends up inside it.",
+          "Some gas shoots away in opposite directions.",
+          "The outgoing gas pushes through the surrounding cloud and clears out spaces.",
+          "In L1527, light from the middle makes the walls of these spaces visible."
+        ]
+      },
+      "words": {
+        "protostar": "A young object still gathering material on its way to becoming a star.",
+        "gravity": "The pull that draws matter together.",
+        "disk": "A flattened ring or layer of material around a central object.",
+        "infrared light": "Light our eyes cannot see, just beyond red in the range of light."
+      },
+      "quiz": [
+        {"q": "Why can a protostar shine before steady hydrogen fusion begins?", "choices": ["Its disk turns into a star first.", "It must already be using helium as fuel.", "Gas falling inward releases heat."], "answer": 2, "why": "Gravity draws in material, and some energy from the fall becomes heat."},
+        {"q": "Which view makes a flat disk look narrowest?", "choices": ["Looking down onto its broad face", "Looking straight at its edge", "Looking up at its broad underside"], "answer": 1, "why": "From the edge, you see the disk's thin side."},
+        {"q": "How can a disk help a protostar grow?", "choices": ["Some gas from the disk flows inward.", "The disk blocks gas from reaching the center.", "The disk turns the center's gas into dust."], "answer": 0, "why": "The disk supplies material that can become part of the protostar."},
+        {"q": "What can gas rushing away from a protostar do to its cloud?", "choices": ["Make the whole cloud collapse at once", "Clear spaces in the cloud", "Keep all the cloud's gas in place"], "answer": 1, "why": "The outgoing gas pushes aside material in its path."}
+      ],
+      "howWeKnow": [
+        "Webb's infrared pictures show a dark stripe where dusty material hides the young object.",
+        "Two kinds of infrared images show how outgoing gas affects the cloud around L1527."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "NASA: Webb Catches Fiery Hourglass as New Star Forms", "url": "https://science.nasa.gov/missions/webb/nasas-webb-catches-fiery-hourglass-as-new-star-forms/"},
+        {"title": "NASA: Webb Captures Celestial Fireworks Around Forming Star", "url": "https://science.nasa.gov/missions/webb/nasas-webb-captures-celestial-fireworks-around-forming-star/"},
+        {"title": "NASA: Stars", "url": "https://science.nasa.gov/universe/stars/"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Many stars begin in molecular clouds, cold regions of gas and dust where atoms are often joined into molecules.",
+          "A cloud can contain pockets that are denser than their surroundings.",
+          "If gravity overcomes the pressure inside a dense pocket, the pocket can collapse.",
+          "One such cloud, L1527, lies about 460 light-years away in Taurus.",
+          "Astronomers estimate that the young object inside L1527 is about 100,000 years old."
+        ],
+        "s2": [
+          "A protostar is the growing central object that forms when material gathers during the collapse.",
+          "Gravity speeds up gas falling toward the center.",
+          "As falling gas slows near the protostar, some of its energy of motion becomes heat.",
+          "The hot material can radiate that energy as light.",
+          "This glow does not require a steady supply of energy from joining atoms at the center."
+        ],
+        "s3": [
+          "Gas that is already circling the center can spin faster as it falls inward.",
+          "Much of the circling material settles into a flattened layer called a disk.",
+          "Accretion is growth as more material joins an object.",
+          "Gas flowing inward through the disk helps build the protostar by accretion.",
+          "Nuclear fusion joins the centers of atoms and can release energy.",
+          "Steady hydrogen fusion at the center marks the start of the main sequence."
+        ],
+        "s4": [
+          "Infrared light has longer wavelengths, or distances between wave peaks, than visible light.",
+          "Webb observed L1527 in two ranges of infrared light.",
+          "A narrow dark stripe crosses the waist of the bright hourglass shape.",
+          "The stripe is the dusty disk seen edge-on, meaning we look at its thin side.",
+          "The near-infrared image mainly shows light reflected from dust around the disk.",
+          "The mid-infrared image reveals light given off by material that the outgoing gas has disturbed."
+        ],
+        "s5": [
+          "An outflow is a stream of material moving away from a young star or its immediate surroundings.",
+          "In L1527, outflows travel in opposite directions above and below the disk.",
+          "Where they hit slower material, they can push some of it aside.",
+          "This leaves hollows in the surrounding cloud.",
+          "Light from the center can reach the dusty walls of the hollows.",
+          "The two lit hollows give the near-infrared image its hourglass shape."
+        ]
+      },
+      "words": {
+        "molecular clouds": "Cold clouds of gas and dust where many atoms are joined into molecules.",
+        "protostar": "A growing object that forms during the collapse of a cloud.",
+        "disk": "A flattened layer of material circling an object.",
+        "accretion": "Growth by gathering more matter.",
+        "nuclear fusion": "The joining of atomic centers to make heavier ones.",
+        "infrared light": "Light with wavelengths longer than those our eyes can see.",
+        "outflow": "A stream of material moving away from its source."
+      },
+      "quiz": [
+        {"q": "What might happen if the gas pressure in a dense pocket becomes too weak to hold off gravity?", "choices": ["The pocket can contract and form a protostar.", "The pocket must spread farther apart.", "The pocket starts steady hydrogen fusion everywhere at once."], "answer": 0, "why": "When inward gravity overcomes pressure support, gas can collect toward the center."},
+        {"q": "How would the disk probably look if Webb could view it face-on instead of edge-on?", "choices": ["Thinner than the stripe", "Broader and more nearly circular", "Exactly like the same narrow stripe"], "answer": 1, "why": "A face-on view shows more of the disk's broad surface."},
+        {"q": "If the disk supplies much less gas for a long time, what change would you predict for the protostar?", "choices": ["Its accretion speeds up.", "Its growth stays the same regardless of the disk.", "Its growth by accretion slows down."], "answer": 2, "why": "The protostar receives less material when less gas moves in from the disk."},
+        {"q": "Which observation best supports the idea that streams carved the hourglass in L1527?", "choices": ["Dust hides the middle of the disk.", "Disturbed material traces hollows on opposite sides of the disk.", "The cloud lies in the constellation Taurus."], "answer": 1, "why": "The disturbed material marks paths where the oppositely directed outflows push into the cloud."},
+        {"q": "Why is a bright glow alone not enough to conclude that a star has reached the main sequence?", "choices": ["Infalling gas can produce a glow before steady hydrogen fusion.", "Any bright glow must come from steady hydrogen fusion.", "A main sequence star cannot shine through gas."], "answer": 0, "why": "Heat from accretion can make a young object luminous without steady hydrogen fusion at its center."}
+      ],
+      "howWeKnow": [
+        "The near-infrared Webb image shows reflected light along hollow walls and a dark disk between them.",
+        "Webb's mid-infrared view adds evidence of material energized where outflows hit the surrounding cloud."
+      ],
+      "openQuestion": "When do outflows like L1527's help nearby clumps form stars, and when do they disperse those clumps instead?",
+      "sources": [
+        {"title": "NASA: Webb Catches Fiery Hourglass as New Star Forms", "url": "https://science.nasa.gov/missions/webb/nasas-webb-catches-fiery-hourglass-as-new-star-forms/"},
+        {"title": "NASA: Webb Captures Celestial Fireworks Around Forming Star", "url": "https://science.nasa.gov/missions/webb/nasas-webb-captures-celestial-fireworks-around-forming-star/"},
+        {"title": "NASA: Stars", "url": "https://science.nasa.gov/universe/stars/"}
+      ]
+    }
+  },
+  "main-sequence-stars": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Sunlight on a wall or sidewalk is light from a nearby star.",
+          "You can notice the light without looking at the Sun itself.",
+          "The Sun is partway through a long stage called the main sequence.",
+          "In this stage, a star gets its energy by changing hydrogen into helium deep inside."
+        ],
+        "s2": [
+          "The middle of the star is called its core.",
+          "The core gets hot enough for the centers of hydrogen atoms to join.",
+          "This process, called fusion, makes helium through a series of steps.",
+          "Fusion releases energy without needing oxygen the way a flame does."
+        ],
+        "s3": [
+          "Gravity pulls the star's gas inward.",
+          "The hot gas presses outward, balancing that pull.",
+          "Fusion helps keep the inside hot while the star gives off energy.",
+          "The main sequence ends when the core no longer has enough hydrogen for steady fusion."
+        ],
+        "s4": [
+          "Find the core in a drawing that shows the layers inside the Sun.",
+          "Energy starts its trip outward from there.",
+          "Farther from the center, rising hot material carries some energy toward the surface.",
+          "The Sun's surface sends energy into space as light."
+        ],
+        "s5": [
+          "A star with more mass contains more matter.",
+          "Very massive stars generally use up their core fuel much faster than small stars.",
+          "Despite having more fuel to start, those massive stars leave the main sequence sooner.",
+          "The Sun is about 4.6 billion years old and still has hydrogen in its core."
+        ]
+      },
+      "words": {
+        "main sequence": "The long stage when a star steadily turns hydrogen into helium at its center.",
+        "core": "The central region of a star.",
+        "fusion": "The process of joining the centers of atoms.",
+        "mass": "How much matter an object contains."
+      },
+      "quiz": [
+        {"q": "What keeps a main sequence star from being squeezed smaller by its own gravity?", "choices": ["Light from nearby stars", "Outward pressure from its hot interior", "The weight of its outer layers"], "answer": 1, "why": "Pressure in the hot star balances the inward pull of gravity."},
+        {"q": "Where does the Sun make most of the energy that eventually reaches its surface?", "choices": ["In its core", "Just below its surface", "Above its surface"], "answer": 0, "why": "The Sun's core is where hydrogen fusion supplies energy."},
+        {"q": "Why can a very massive star leave the main sequence before a smaller one?", "choices": ["It makes no helium.", "It cannot fuse hydrogen at first.", "It uses its core fuel much faster."], "answer": 2, "why": "Using fuel faster can outweigh starting with a larger supply."},
+        {"q": "What change ends a star's main sequence stage?", "choices": ["The surface stops giving off any light.", "The core runs too low on hydrogen to keep fusing it steadily.", "The star begins to make helium in its core."], "answer": 1, "why": "The stage lasts only as long as steady hydrogen fusion continues in the core."}
+      ],
+      "howWeKnow": [
+        "When astronomers compare stars by temperature and light output, most stars fall along one band.",
+        "The Sun appears in that band alongside other stars that fuse hydrogen in their cores."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "NASA: Stars", "url": "https://science.nasa.gov/universe/stars/"},
+        {"title": "NASA: Star Types", "url": "https://science.nasa.gov/universe/stars/types/"},
+        {"title": "NASA: Sun Facts", "url": "https://science.nasa.gov/sun/facts/"},
+        {"title": "CSIRO: The Hertzsprung-Russell Diagram", "url": "https://www.atnf.csiro.au/outreach/education/senior/astrophysics/stellarevolution_hrintro.html"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Astronomers compare stars by plotting their surface temperatures against their luminosity, the energy each star gives off per second.",
+          "This plot is called a Hertzsprung-Russell diagram.",
+          "The main sequence is the band where stars steadily turning hydrogen into helium at their centers fall.",
+          "Stars at the hotter end of this band generally give off more energy per second.",
+          "The Sun falls within this band."
+        ],
+        "s2": [
+          "The core is the central region of a star.",
+          "The Sun's core reaches about 15 million degrees Celsius.",
+          "At such temperatures, hydrogen nuclei, the centers of hydrogen atoms, can join through a series of reactions.",
+          "This joining process is called nuclear fusion.",
+          "The reactions turn hydrogen into helium.",
+          "Some mass is converted into energy in the process."
+        ],
+        "s3": [
+          "Gravity pulls stellar material toward the center.",
+          "Higher pressure deeper inside the star produces an outward force.",
+          "The balance of those forces is called hydrostatic equilibrium.",
+          "Fusion replaces energy that the star loses to space.",
+          "The main sequence ends when steady hydrogen fusion stops in the core.",
+          "In a star like the Sun, hydrogen fusion can then take place in a layer surrounding the core."
+        ],
+        "s4": [
+          "Inside the Sun, energy from fusion travels outward first mostly as radiation, energy carried by light.",
+          "Light repeatedly interacts with the dense material rather than crossing the interior in a straight line.",
+          "Farther out, rising warmer material and sinking cooler material transfer energy in a process called convection.",
+          "That moving material carries heat toward the visible surface.",
+          "The surface radiates energy into space."
+        ],
+        "s5": [
+          "Mass is the amount of matter a star contains.",
+          "In general, a main sequence star with more mass has a greater luminosity.",
+          "Much more massive stars can exhaust their core hydrogen in only a few million years.",
+          "Lower-mass stars can last far longer because they use their fuel much more slowly.",
+          "Models predict the Sun has about five billion more years before it becomes a red giant.",
+          "Some low-mass stars measured in pairs turn out larger than standard models predict.",
+          "Magnetic activity, changes linked to a star's magnetic field, could account for some of that mismatch.",
+          "Dark surface spots may also bias sizes inferred from eclipses, when one star passes in front of another."
+        ]
+      },
+      "words": {
+        "luminosity": "The total energy a star gives off per second.",
+        "Hertzsprung-Russell diagram": "A plot comparing stars by surface temperature and luminosity.",
+        "core": "A star's central region.",
+        "nuclear fusion": "The joining of atomic nuclei to make heavier ones.",
+        "hydrostatic equilibrium": "A balance between inward gravity and the outward force from differences in pressure.",
+        "convection": "Heat transfer by the motion of a fluid, such as hot gas rising and cooler gas sinking."
+      },
+      "quiz": [
+        {"q": "Two main sequence stars have different surface temperatures. Which is likely to have greater luminosity?", "choices": ["The cooler star", "The hotter star", "Neither, because all main sequence stars give off equal energy"], "answer": 1, "why": "Along the main sequence, stars with hotter surfaces generally give off more energy each second."},
+        {"q": "If a star with more fuel leaves the main sequence first, what can explain that result?", "choices": ["It uses its core fuel at a much faster rate.", "It uses its core fuel more slowly.", "It keeps all its hydrogen unchanged."], "answer": 0, "why": "A larger supply still runs out sooner if the star consumes it much faster."},
+        {"q": "Which observation would best distinguish convection from energy transfer by light alone?", "choices": ["The surface releases visible light.", "The core produces energy.", "Warm gas rises while cooler gas sinks."], "answer": 2, "why": "Convection transfers energy through the bulk motion of material."},
+        {"q": "A Sun-like star still shines after it stops fusing hydrogen in its core. Which conclusion makes sense?", "choices": ["Shining proves the star is still on the main sequence.", "Fusion outside the core can help power the star after it leaves the main sequence.", "The only possible energy source is starlight that the surface reflects."], "answer": 1, "why": "A shell around the core can fuse hydrogen even after steady core hydrogen fusion has ended."},
+        {"q": "What evidence would best test whether magnetic activity helps explain unexpectedly large low-mass stars?", "choices": ["Compare activity and measured sizes among stars with similar masses and ages.", "Measure only the luminosities of very massive stars.", "Compare the apparent brightness of stars without checking their distances."], "answer": 0, "why": "Comparing similar stars makes it easier to see whether size differs with magnetic activity."}
+      ],
+      "howWeKnow": [
+        "Measured surface temperatures and luminosities cluster in bands and groups when astronomers plot them.",
+        "Timing brightness changes as paired stars eclipse each other helps researchers estimate their sizes and test models."
+      ],
+      "openQuestion": "How much of the low-mass star size mismatch reflects changed heat transport rather than measurement bias from dark surface spots?",
+      "sources": [
+        {"title": "NASA: Stars", "url": "https://science.nasa.gov/universe/stars/"},
+        {"title": "NASA: Star Types", "url": "https://science.nasa.gov/universe/stars/types/"},
+        {"title": "NASA: Sun Facts", "url": "https://science.nasa.gov/sun/facts/"},
+        {"title": "CSIRO: The Hertzsprung-Russell Diagram", "url": "https://www.atnf.csiro.au/outreach/education/senior/astrophysics/stellarevolution_hrintro.html"},
+        {"title": "Morales et al.: The Effect of Magnetic Activity on Low-Mass Stars in Eclipsing Binaries", "url": "https://arxiv.org/abs/1005.5720"}
+      ]
+    }
+  }
+}

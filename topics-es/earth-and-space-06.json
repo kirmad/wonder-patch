@@ -1,0 +1,364 @@
+{
+  "watersheds": {
+    "name": "Las cuencas",
+    "summary": "La lluvia puede tomar distintos caminos hacia un río.",
+    "sections": {
+      "s1": [
+        "Busca dos colinas y un lago en un mapa.",
+        "Traza un arroyo desde cada colina hacia el lago.",
+        "Los dos arroyos pueden unirse antes de llegar al lago."
+      ],
+      "s2": [
+        "Una cuenca es tierra que desagua hacia un lugar.",
+        "La salida es donde un arroyo deja su cuenca.",
+        "La desembocadura de un río puede ser la salida."
+      ],
+      "s3": [
+        "Tras la lluvia, algo de agua baja hacia los arroyos.",
+        "Más lluvia puede hacer subir el agua de esos arroyos.",
+        "Otra parte del agua entra en el suelo."
+      ],
+      "s4": [
+        "Busca una cresta en un mapa.",
+        "Una cresta es una franja larga de terreno alto.",
+        "La lluvia de lados opuestos puede llegar a distintos ríos."
+      ],
+      "s5": [
+        "Una cuenca grande puede contener muchas más pequeñas.",
+        "Sigue dos arroyos hasta que se unan a un río.",
+        "Cada arroyo tiene su propia zona de tierra que desagua allí."
+      ]
+    },
+    "facts": [
+      {"label": "Otro nombre", "value": "Una cuenca también se llama cuenca de drenaje."},
+      {"label": "Después de la nieve", "value": "La nieve derretida también puede alimentar un arroyo."}
+    ],
+    "words": {
+      "salida": "Lugar donde un arroyo deja su cuenca.",
+      "cresta": "Una franja larga de terreno alto."
+    },
+    "quiz": [
+      {"q": "¿Por dónde sale un río de su cuenca?", "choices": ["Por cualquier cima", "Por su salida", "Por cada curva"], "why": "El río sale por la salida de su cuenca."},
+      {"q": "¿Qué puede separar tierras que desaguan en distintos ríos?", "choices": ["Una cresta", "Un charco", "La desembocadura de un río"], "why": "La lluvia puede bajar por lados opuestos de una cresta."},
+      {"q": "¿Qué puede caber dentro de una cuenca grande?", "choices": ["Solo un arroyo", "Solo una colina", "Muchas cuencas más pequeñas"], "why": "Las cuencas pequeñas pueden desaguar en el mismo río."}
+    ],
+    "tryIt": "Dibuja dos arroyos que se unen y síguelos hasta un lago."
+  },
+  "the-sun": {
+    "name": "El Sol",
+    "summary": "Nuestra estrella más cercana da luz y calor a la Tierra.",
+    "sections": {
+      "s1": [
+        "Busca la Tierra en un mapa de los planetas.",
+        "El Sol está en el centro de ese vecindario.",
+        "La Tierra y los demás planetas viajan a su alrededor."
+      ],
+      "s2": [
+        "El Sol es una estrella, no un planeta.",
+        "Es una enorme bola de material brillante.",
+        "Su luz ayuda a las plantas a fabricar su alimento."
+      ],
+      "s3": [
+        "El Sol gira, pero no como una bola sólida.",
+        "Gira más rápido por el medio que cerca de los polos.",
+        "Pueden aparecer y desaparecer zonas oscuras llamadas manchas solares."
+      ],
+      "s4": [
+        "Nunca mires directamente al Sol.",
+        "Pide a alguien adulto una foto de manchas solares de la NASA.",
+        "Busca manchas solares, más oscuras que las zonas cercanas.",
+        "Algunas imágenes no muestran ninguna mancha solar."
+      ],
+      "s5": [
+        "La luz del Sol tarda unos ocho minutos en llegar.",
+        "Hasta nuestra estrella más cercana está así de lejos."
+      ]
+    },
+    "facts": [
+      {"label": "Ancho", "value": "El Sol es unas 109 veces más ancho que la Tierra."},
+      {"label": "Lunas", "value": "El Sol no tiene lunas propias."}
+    ],
+    "words": {
+      "manchas solares": "Zonas oscuras más frías que las partes cercanas."
+    },
+    "quiz": [
+      {"q": "¿Qué clase de astro es el Sol?", "choices": ["Una luna", "Un planeta", "Una estrella"], "why": "El Sol es la estrella más cercana a la Tierra."},
+      {"q": "¿Qué puede aparecer y desaparecer en el Sol?", "choices": ["Manchas solares", "Gotas de lluvia", "Copos de nieve"], "why": "Las zonas oscuras del Sol se llaman manchas solares."},
+      {"q": "¿Cuánto tarda la luz solar en llegar a la Tierra?", "choices": ["Unos ocho días", "Unos ocho minutos", "Unas ocho horas"], "why": "La luz solar tarda unos ocho minutos en llegar."}
+    ],
+    "tryIt": "Cuenta las manchas solares señaladas en una foto de la NASA."
+  },
+  "mercury": {
+    "name": "Mercurio",
+    "summary": "Mercurio se calienta al sol y se enfría de noche.",
+    "sections": {
+      "s1": [
+        "Empieza en el Sol, en un mapa de planetas.",
+        "Mercurio es el primer planeta que encuentras.",
+        "Es el planeta más pequeño de nuestro sistema solar."
+      ],
+      "s2": [
+        "Mercurio tiene una superficie dura y rocosa.",
+        "Un cráter es un hueco con forma de tazón.",
+        "El choque de una roca espacial puede formar uno."
+      ],
+      "s3": [
+        "El suelo se calienta mucho bajo la luz solar.",
+        "Después del atardecer, el suelo puede enfriarse mucho.",
+        "Mercurio casi no tiene gas que conserve el calor."
+      ],
+      "s4": [
+        "Mira una imagen tomada por una nave espacial.",
+        "Observa cuántos huecos redondos puedes encontrar.",
+        "Algunos tienen rayas brillantes que se extienden alrededor."
+      ],
+      "s5": [
+        "Algunos huecos profundos cerca de los polos nunca reciben sol.",
+        "El hielo de agua puede permanecer congelado en esas sombras.",
+        "Venus es más caliente, aunque Mercurio está más cerca del Sol."
+      ]
+    },
+    "facts": [
+      {"label": "Año", "value": "Mercurio tarda unos 88 días terrestres en rodear el Sol."},
+      {"label": "Lunas", "value": "Ninguna luna viaja alrededor de este pequeño planeta."}
+    ],
+    "words": {
+      "cráter": "Un hueco en el suelo con forma de tazón.",
+      "polos": "Los lugares más al norte y al sur del planeta."
+    },
+    "quiz": [
+      {"q": "¿Qué puede pasar al suelo de Mercurio después del atardecer?", "choices": ["Se enfría mucho", "Se convierte en agua", "Se calienta más"], "why": "Hay muy poco gas que conserve el calor de Mercurio."},
+      {"q": "¿Dónde puede permanecer congelado el hielo en Mercurio?", "choices": ["En las rocas más soleadas", "En sombras profundas", "En nubes espesas"], "why": "Algunos huecos profundos permanecen oscuros y fríos."},
+      {"q": "¿Qué planeta es más caliente que Mercurio?", "choices": ["La Tierra", "Marte", "Venus"], "why": "Venus es más caliente, aunque está más lejos."}
+    ],
+    "tryIt": "Dibuja un cráter gris con rayas brillantes alrededor."
+  },
+  "venus": {
+    "name": "Venus",
+    "summary": "Una capa espesa de gas hace muy caliente a Venus.",
+    "sections": {
+      "s1": [
+        "Busca Venus entre Mercurio y la Tierra en un mapa.",
+        "Venus es el segundo planeta desde el Sol.",
+        "Es casi tan ancho como la Tierra."
+      ],
+      "s2": [
+        "Una atmósfera es el gas que rodea un planeta.",
+        "Venus tiene una atmósfera mucho más espesa que la Tierra.",
+        "La mayor parte de ese gas es dióxido de carbono."
+      ],
+      "s3": [
+        "La luz solar calienta el suelo rocoso de Venus.",
+        "El gas espeso dificulta que el calor escape.",
+        "Eso mantiene a Venus más caliente que Mercurio."
+      ],
+      "s4": [
+        "Busca una foto espacial que muestre las nubes de Venus.",
+        "Busca formas arremolinadas en la capa de nubes.",
+        "Algunas fotos usan colores añadidos para mostrar detalles.",
+        "Las nubes ocultan el suelo rocoso que está debajo."
+      ],
+      "s5": [
+        "Venus gira en sentido contrario a la Tierra.",
+        "Una vuelta completa tarda más que su año.",
+        "Su año es un viaje alrededor del Sol."
+      ]
+    },
+    "facts": [
+      {"label": "El planeta más caliente", "value": "Venus es tan caliente que puede derretir un metal llamado plomo."},
+      {"label": "Lunas", "value": "Como Mercurio, Venus no tiene lunas."}
+    ],
+    "words": {
+      "atmósfera": "La capa de gas que rodea un planeta.",
+      "dióxido de carbono": "Un gas que ayuda a conservar el calor."
+    },
+    "quiz": [
+      {"q": "¿Qué ayuda a mantener Venus más caliente que Mercurio?", "choices": ["Sus colinas rocosas", "Su propia luz", "Su atmósfera espesa"], "why": "El gas espeso hace que el calor escape más lentamente."},
+      {"q": "¿Qué oculta el suelo de Venus en fotos espaciales?", "choices": ["Las nubes", "Los ríos", "Los anillos de hielo"], "why": "Las nubes ocultan el suelo rocoso de Venus."},
+      {"q": "¿Qué planeta es casi tan ancho como Venus?", "choices": ["Mercurio", "La Tierra", "Júpiter"], "why": "La Tierra y Venus tienen casi el mismo ancho."}
+    ],
+    "tryIt": "Dibuja Venus y oculta su suelo con nubes arremolinadas."
+  },
+  "earth": {
+    "name": "La Tierra",
+    "summary": "La Tierra es nuestro hogar de roca, agua y aire.",
+    "sections": {
+      "s1": [
+        "Busca nuestro hogar en un mapa de los planetas.",
+        "La Tierra es el tercer planeta desde el Sol.",
+        "Una foto espacial muestra su forma redonda."
+      ],
+      "s2": [
+        "La Tierra tiene suelo firme y enormes océanos.",
+        "El agua oceánica cubre más Tierra que el suelo.",
+        "Una capa delgada de aire envuelve nuestro planeta.",
+        "Llamamos atmósfera a esa capa."
+      ],
+      "s3": [
+        "La Tierra gira aproximadamente una vez cada día.",
+        "En tu parte es de día cuando mira al Sol.",
+        "Oscurece cuando tu parte gira y deja de mirarlo."
+      ],
+      "s4": [
+        "Busca el océano azul en una foto espacial.",
+        "Busca partes de tierra de color café o verde.",
+        "En algunas fotos, un borde azul rodea la Tierra.",
+        "Ese brillo muestra parte de nuestra capa de aire."
+      ],
+      "s5": [
+        "La Tierra es el único mundo donde conocemos vida.",
+        "Los seres vivos habitan desde el suelo hasta aguas profundas."
+      ]
+    },
+    "facts": [
+      {"label": "Luna", "value": "La Tierra tiene una luna y no tiene anillos."},
+      {"label": "Año", "value": "Una vuelta alrededor del Sol tarda unos 365 días."}
+    ],
+    "words": {
+      "atmósfera": "El aire que rodea nuestro planeta."
+    },
+    "quiz": [
+      {"q": "¿Qué cubre más parte de la Tierra que el suelo?", "choices": ["El hielo", "El agua del océano", "La arena seca"], "why": "El océano cubre más de la mitad de la Tierra."},
+      {"q": "¿Qué puede mostrar un borde azul alrededor de la Tierra?", "choices": ["Un anillo de rocas", "Un río gigante", "Una capa de aire"], "why": "El borde puede mostrar parte de la atmósfera terrestre."},
+      {"q": "¿Cuándo es de día en tu parte de la Tierra?", "choices": ["Cuando mira al Sol", "Cuando deja de mirar al Sol", "Cuando la Tierra deja de girar"], "why": "El Sol ilumina el lado que mira hacia él."}
+    ],
+    "tryIt": "Señala tierra y océano en una foto tomada desde el espacio."
+  },
+  "mars": {
+    "name": "Marte",
+    "summary": "El polvo da al rocoso Marte un aspecto rojizo.",
+    "sections": {
+      "s1": [
+        "Busca Marte justo después de la Tierra en un mapa.",
+        "Es el cuarto planeta desde el Sol.",
+        "Marte tiene apenas la mitad del ancho de la Tierra."
+      ],
+      "s2": [
+        "Marte es un mundo frío y rocoso con suelo polvoriento.",
+        "Su polvo tiene un color rojizo por minerales de hierro.",
+        "El color viene de un cambio parecido a la oxidación."
+      ],
+      "s3": [
+        "El viento levanta polvo del suelo en Marte.",
+        "Algunas tormentas de polvo ocultan gran parte del planeta.",
+        "El polvo puede tardar meses en asentarse de nuevo."
+      ],
+      "s4": [
+        "Mira una foto tomada por un róver en Marte.",
+        "Un róver recorre el suelo sobre ruedas y toma fotos.",
+        "Busca colores café y dorado, además del rojo."
+      ],
+      "s5": [
+        "Hace mucho tiempo, algunos lugares de Marte tuvieron lagos.",
+        "La gente de ciencia todavía busca señales de vida pasada allí.",
+        "Aún no sabemos si algo vivió allí."
+      ]
+    },
+    "facts": [
+      {"label": "Lunas", "value": "Dos lunas pequeñas viajan alrededor de Marte."},
+      {"label": "Día", "value": "Un día en Marte dura un poco más que el nuestro."}
+    ],
+    "words": {
+      "minerales": "Materiales naturales que forman las rocas o el polvo.",
+      "róver": "Una máquina con ruedas que recorre lugares para explorarlos."
+    },
+    "quiz": [
+      {"q": "¿Qué ayuda a dar a Marte su color rojizo?", "choices": ["Océanos rojos", "Plantas rojas", "Minerales de hierro en el polvo"], "why": "Los minerales de hierro dan color rojizo al polvo."},
+      {"q": "¿Qué levanta el polvo del suelo en Marte?", "choices": ["El viento", "La lluvia", "Las olas"], "why": "El viento puede levantar suficiente polvo para ocultar el suelo."},
+      {"q": "¿Qué sabemos sobre la vida pasada en Marte?", "choices": ["Había peces en sus lagos", "No sabemos si existió", "Los róveres encontraron bosques antiguos"], "why": "La gente de ciencia todavía busca señales de vida."}
+    ],
+    "tryIt": "Dibuja un paisaje de Marte con rojo, café y dorado."
+  },
+  "jupiter": {
+    "name": "Júpiter",
+    "summary": "Una tormenta gigante gira entre las franjas de Júpiter.",
+    "sections": {
+      "s1": [
+        "Busca justo después de Marte en un mapa de planetas.",
+        "Júpiter es el quinto planeta desde el Sol.",
+        "Ningún planeta de nuestro sistema solar es más grande."
+      ],
+      "s2": [
+        "Júpiter es un gigante gaseoso sin una superficie sólida.",
+        "Sus nubes se extienden en franjas por el planeta.",
+        "Los vientos llevan franjas vecinas en diferentes direcciones."
+      ],
+      "s3": [
+        "Los huracanes terrestres y las tormentas de Júpiter tienen vientos giratorios.",
+        "La gente vio la Gran Mancha Roja hace más de 100 años.",
+        "Los huracanes terrestres terminan mucho antes de ese tiempo.",
+        "La Gran Mancha Roja todavía gira hoy."
+      ],
+      "s4": [
+        "Busca franjas en una foto espacial de Júpiter.",
+        "Encuentra el óvalo rojizo entre las franjas.",
+        "Ese óvalo es la tormenta Gran Mancha Roja."
+      ],
+      "s5": [
+        "Júpiter gira una vez en unas diez horas.",
+        "Eso es menos de medio día terrestre.",
+        "Hasta el gigante Júpiter tiene anillos tenues alrededor."
+      ]
+    },
+    "facts": [
+      {"label": "Ancho", "value": "Júpiter es unas once veces más ancho que la Tierra."},
+      {"label": "Año", "value": "Una vuelta al Sol tarda unos doce años terrestres."}
+    ],
+    "words": {
+      "gigante gaseoso": "Un planeta enorme con gas afuera y líquido muy adentro.",
+      "óvalo": "Una forma parecida a un círculo estirado."
+    },
+    "quiz": [
+      {"q": "¿Qué es la Gran Mancha Roja?", "choices": ["Un lago", "Una tormenta gigante", "Una colina rocosa"], "why": "La mancha es un gran remolino de nubes de tormenta."},
+      {"q": "¿Qué tormenta ya giraba hace más de 100 años?", "choices": ["La Gran Mancha Roja de Júpiter", "Un huracán típico de la Tierra", "Una tormenta de polvo de Marte"], "why": "La gente vio la mancha hace mucho y todavía gira."},
+      {"q": "¿Qué forma las franjas que vemos en Júpiter?", "choices": ["Acantilados rocosos", "Valles de ríos", "Nubes"], "why": "Las bandas de nubes rodean el gran planeta."}
+    ],
+    "tryIt": "Dibuja las franjas de Júpiter alrededor de un gran óvalo rojo."
+  },
+  "saturn": {
+    "name": "Saturno",
+    "summary": "Saturno lleva anillos hechos de hielo y roca.",
+    "sections": {
+      "s1": [
+        "Busca Saturno justo después de Júpiter en un mapa.",
+        "Es el sexto planeta desde el Sol.",
+        "Solo Júpiter es más grande que Saturno."
+      ],
+      "s2": [
+        "Saturno no tiene suelo duro para pararse.",
+        "Sus anillos parecen bandas planas alrededor del planeta.",
+        "No son una sola lámina sólida.",
+        "Los anillos son principalmente de hielo, con algo de roca."
+      ],
+      "s3": [
+        "Cada pedazo sigue su propio camino alrededor de Saturno.",
+        "Llamamos órbita a un camino como ese.",
+        "Los pedazos más cercanos a Saturno viajan más rápido."
+      ],
+      "s4": [
+        "Busca una foto espacial que muestre varios anillos.",
+        "Busca un espacio oscuro entre las bandas brillantes.",
+        "Algunos espacios tienen menos pedazos que las bandas brillantes."
+      ],
+      "s5": [
+        "Algunos pedazos de los anillos son diminutos, como granos de polvo.",
+        "Otros pedazos pueden ser tan grandes como casas.",
+        "Juntos forman anillos mucho más anchos que Saturno."
+      ]
+    },
+    "facts": [
+      {"label": "Ancho", "value": "Saturno es unas nueve veces más ancho que la Tierra."},
+      {"label": "Año", "value": "Saturno tarda casi 30 años terrestres en rodear el Sol."}
+    ],
+    "words": {
+      "órbita": "Un camino que rodea algo en el espacio.",
+      "espacio": "Un lugar vacío entre dos cosas."
+    },
+    "quiz": [
+      {"q": "¿De qué están hechos principalmente los anillos de Saturno?", "choices": ["Nubes de vapor", "Una sola lámina sólida", "Pedazos de hielo"], "why": "Muchos pedazos de hielo viajan juntos alrededor de Saturno."},
+      {"q": "¿Qué puedes ver entre las bandas brillantes de los anillos?", "choices": ["Un espacio oscuro", "Un lago azul", "Una colina alta"], "why": "Algunos lugares entre las bandas brillantes tienen menos pedazos."},
+      {"q": "¿Qué tamaño pueden tener algunos pedazos de los anillos?", "choices": ["Tan grandes como la Tierra", "Tan grandes como casas", "Solo tan grandes como el polvo"], "why": "Algunos pedazos son diminutos, pero otros son como casas."}
+    ],
+    "tryIt": "Dibuja filas de puntos alrededor de un círculo para representar los anillos."
+  }
+}

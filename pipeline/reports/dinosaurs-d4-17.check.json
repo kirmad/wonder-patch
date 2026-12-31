@@ -1,0 +1,82 @@
+{
+  "gobihadros": {
+    "checked": true,
+    "fixes": [
+      "Up to three teeth in one tooth spot -> up to three working teeth in some lower jaw positions; revised summary, opening, quiz and activity to distinguish functional teeth from replacement teeth. The original paper also records up to two replacement teeth per position: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0208480"
+    ],
+    "unsure": [
+      "Exact food plants remain unknown; plant eating is presented as an inference. Checked every retained claim, glossary entry and quiz answer against the English Wikipedia API extract and the original description: https://en.wikipedia.org/wiki/Gobihadros ; https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0208480"
+    ]
+  },
+  "gongshuilong": {
+    "checked": true,
+    "fixes": [
+      "The end of its tail rose like a sail -> tall bones gave the tail a sail-like shape, keeping the summary tied to the preserved spines rather than implying preserved soft tissue: https://en.wikipedia.org/wiki/Gongshuilong",
+      "One long sentence about a building site in southern China -> two short sentences, with Ganzhou stated explicitly; the API extract verifies the construction discovery, location, two left dentaries, tail morphology, Maastrichtian age and estimated seven-meter length: https://en.wikipedia.org/wiki/Gongshuilong",
+      "Unreachable Jiangxi discovery link -> original research DOI identified in the Wikipedia API external links: https://doi.org/10.1080/14772019.2026.2635569"
+    ],
+    "unsure": [
+      "The sail's function is unknown and diet is inferred from relatives. Every retained claim, glossary entry and quiz answer was compared with the English Wikipedia API extract: https://en.wikipedia.org/wiki/Gongshuilong",
+      "The Jiangxi announcement failed over HTTP and HTTPS, and the original paper returned HTTP 403. The original paper was not independently read; its DOI is retained as a research reference, not claimed as independently verified evidence."
+    ]
+  },
+  "hadrosaurus": {
+    "checked": true,
+    "fixes": [
+      "First dinosaur skeleton on display -> first dinosaur skeleton assembled for display; revised the quiz and explanation to avoid extending the mounted-skeleton first to every earlier display of dinosaur remains: https://libguides.library.drexel.edu/c.php?g=1480748&p=11035027",
+      "Bits of the skull, but not all of it -> only small pieces of the skull; shortened the sentence and clarified the extent of the missing head in the quiz explanation: https://en.wikipedia.org/wiki/Hadrosaurus"
+    ],
+    "unsure": [
+      "Exact head shape remains uncertain because the specimen lacks most skull bones. Four-footed movement remains qualified. Every retained claim, age range, glossary entry and quiz answer was compared with the English Wikipedia API extract; Drexel independently verifies the 1868 Philadelphia mounted display: https://en.wikipedia.org/wiki/Hadrosaurus ; https://libguides.library.drexel.edu/c.php?g=1480748&p=11035027"
+    ]
+  },
+  "hesperonyx": {
+    "checked": true,
+    "fixes": [
+      "One foot bone was especially short -> the fossils include a lower leg bone; replaced a detail not verified in the accessible sources with the documented tibia: https://en.wikipedia.org/wiki/Hesperonyx",
+      "Added the accessible RTP interview with the researchers as evidence for plant eating and two-legged movement, as well as the discovery setting and three-to-four-meter estimate: https://www.rtp.pt/noticias/cultura/hesperonyx-martinhotomasorum-a-pata-esquerda-que-deu-a-lourinha-uma-nova-especie-de-dinossauro-do-jurassico_n1558486"
+    ],
+    "unsure": [
+      "The NOVA-hosted original paper timed out. Every retained claim, glossary entry and quiz answer was instead compared with the English Wikipedia API extract and the researcher interview. No skull is listed among the known remains; head shape and exact food plants remain unknown: https://en.wikipedia.org/wiki/Hesperonyx ; https://www.rtp.pt/noticias/cultura/hesperonyx-martinhotomasorum-a-pata-esquerda-que-deu-a-lourinha-uma-nova-especie-de-dinossauro-do-jurassico_n1558486"
+    ]
+  },
+  "hippodraco": {
+    "checked": true,
+    "fixes": [
+      "Long head that looked like a horse's -> long skull, a bit like a horse's; shortened the opening and made the comparison explicitly approximate: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0014075",
+      "Tooth tops shaped like shields -> lower jaw teeth with shield-shaped sides; revised the quiz and explanation because the description concerns the outline of dentary tooth crowns, not the shape of the chewing surface: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0014075"
+    ],
+    "unsure": [
+      "The original description explicitly calls the growth stage ambiguous: the large eye socket suggests, but does not prove, immaturity. The text correctly keeps this qualified and gives no adult size. Every retained claim, glossary entry and quiz answer was compared with the English Wikipedia API extract and original paper; no disputed numerical age was introduced: https://en.wikipedia.org/wiki/Hippodraco ; https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0014075"
+    ]
+  },
+  "huallasaurus": {
+    "checked": true,
+    "fixes": [
+      "Hip, tail and shoulder inventory -> verified hip and backbone bones, followed by a simple explanation of comparing bones. CONICET documents the ilium and comparisons; Wikipedia describes examined vertebrae: https://bicyt.conicet.gov.ar/fichas/produccion/en/11937419 ; https://en.wikipedia.org/wiki/Huallasaurus",
+      "Named: 2022 -> New genus name: 2022; the species was already named under Kritosaurus in 1984: https://en.wikipedia.org/wiki/Huallasaurus",
+      "Removed the unreachable Paleofile inventory reference; retained Wikipedia and the accessible CONICET research abstract: https://bicyt.conicet.gov.ar/fichas/produccion/en/11937419"
+    ],
+    "unsure": [
+      "Exact food plants remain unknown. Published analyses differ on its closest relationships, so no narrow subgroup claim was added. Every retained claim, glossary entry and quiz answer was compared with the English Wikipedia API extract and CONICET abstract: https://en.wikipedia.org/wiki/Huallasaurus ; https://bicyt.conicet.gov.ar/fichas/produccion/en/11937419"
+    ]
+  },
+  "huehuecanauhtlus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "No correction was needed. Every claim, rounded 86-to-84-million-year age range, glossary entry and quiz answer was compared with the English Wikipedia API extract. The indexed UNAM abstract independently confirms tall caudal neural spines; the direct UNAM fetch failed: https://en.wikipedia.org/wiki/Huehuecanauhtlus ; https://produccion.siia.unam.mx/Publicaciones/ProdCientif/PublicacionFrw.aspx?scopus=0&id=287594",
+      "Exact diet remains uncertain and is presented as an inference. The two fragmentary individuals do not preserve a complete skull."
+    ]
+  },
+  "hypselospinus": {
+    "checked": true,
+    "fixes": [
+      "Scientists first thought these bones belonged to a kind of Iguanodon -> Scientists first grouped these bones with a dinosaur called Iguanodon; shortened the sentence while retaining the historical classification: https://en.wikipedia.org/wiki/Hypselospinus"
+    ],
+    "unsure": [
+      "Every retained claim, six-meter estimate, glossary entry and quiz answer was compared with the English Wikipedia API extract and the scientific treatment. The treatment documents tall backward-leaning dorsal and anterior caudal spines and loss of elongated spines farther along the tail: https://en.wikipedia.org/wiki/Hypselospinus ; https://tb.plazi.org/GgServer/xhtml/03F9879B3254FF90FC71F912FCC67A0A",
+      "The inspected treatment labels the relevant referred material Hypselospinus cf. fittoni, reflecting some identification uncertainty. Exact food plants and the outer covering of the spines are not established by these bones."
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "oxalaia": {
+    "checked": true,
+    "fixes": [
+      "Others think those differences happen among individuals of one kind. -> Others think Spinosaurus jaws could vary this much. Simplified the competing explanation without declaring either name correct; https://en.wikipedia.org/wiki/Oxalaia, English text fetched through the Wikipedia API. Also directly compared the anatomy with https://www.scielo.br/j/aabc/a/4gBcsdPPQJKCYcJ3BYwyZgq/?lang=en and https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0187070."
+    ],
+    "unsure": [
+      "Whether Oxalaia warrants a separate genus from Spinosaurus remains debated. The article reports the 2020 synonym proposal and later studies supporting differences; the child text leaves this unresolved.",
+      "Fish eating is an inference from jaw and tooth form, not a directly preserved meal of Oxalaia."
+    ]
+  },
+  "apatodon": {
+    "checked": true,
+    "fixes": [
+      "It may come from Late Jurassic rocks in Colorado. / The first report didn't give an exact place or age. -> Its exact place and age remain uncertain today. Possibly the Late Jurassic -> Exact age unknown. Wikipedia's lead gives Colorado and the Morrison Formation, but its history section is tentative; Open Paleo explains that the early locality record only names the Rocky Mountain region and has a much broader age attribution. Removed the unsupported preference for Colorado and the Late Jurassic rather than inventing a precise age; https://en.wikipedia.org/wiki/Apatodon, English text fetched through the API, and https://open-paleo.org/genus/apatodon/.",
+      "The bone was worn, and no other pieces were found. -> The worn bone left few clues about its owner. Kept the documented erosion without making an absolute claim about all other discoveries; https://en.wikipedia.org/wiki/Apatodon and https://open-paleo.org/genus/apatodon/.",
+      "Two source entries -> Added the Natural History Museum's Allosaurus page for the retained statement that Allosaurus ate meat; https://www.nhm.ac.uk/discover/dino-directory/allosaurus.html. The proposed Apatodon-Allosaurus identification remains explicitly unconfirmed."
+    ],
+    "unsure": [
+      "The fossil's exact locality, age, dinosaur relationships, and diet cannot be established from the available record. The original paper's scanned PDF was fetched but yielded no readable extracted text; its wording was not independently confirmed from that scan.",
+      "The lost specimen prevents testing the suggested Allosaurus identification. The page does not teach that guess as a fact."
+    ]
+  },
+  "betasuchus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "The specimen's exact quarry level is unknown, so no exact numerical age is supplied; https://en.wikipedia.org/wiki/Betasuchus, English text fetched through the API.",
+      "Researchers have disagreed about its relatives and whether its name is diagnostic; newer studies favor abelisaurid relationships, while the child text fairly retains uncertainty; https://en.wikipedia.org/wiki/Betasuchus.",
+      "Meat eating is a qualified inference from its probable relatives; the thigh bone provides no direct evidence of particular prey."
+    ]
+  },
+  "coeluroides": {
+    "checked": true,
+    "fixes": [
+      "Coeluroides got its name from just three tail bones. -> Scientists named Coeluroides after studying three fossil tail bones. Reworded the matching quiz explanation to distinguish the basis for naming from the word's literal meaning; https://en.wikipedia.org/wiki/Coeluroides, English text fetched through the API, and Novas and colleagues (2004), printed pages 82-83: https://pdfs.semanticscholar.org/76ad/66ba5a640885c8618ddca6e6d7574800b174.pdf.",
+      "Three tail bones -> Three tail bones, some incomplete. The review describes incomplete elements, including an isolated neural arch, rather than three complete bones; Novas and colleagues (2004), printed pages 82-83, same PDF.",
+      "Others think another named dinosaur might share these features. -> Others think Ornithomimoides might be the same dinosaur kind. Made the tentative competing identification concrete without presenting it as settled; https://en.wikipedia.org/wiki/Coeluroides."
+    ],
+    "unsure": [
+      "The 2004 review provisionally accepts a distinct taxon, whereas the API article also reports a later possible synonymy with Ornithomimoides. The name and closest relationships remain uncertain.",
+      "The tail bones do not establish its exact diet or complete appearance."
+    ]
+  },
+  "compsosuchus": {
+    "checked": true,
+    "fixes": [
+      "Compsosuchus is known from just one neck bone. / It was the second bone down from the skull. -> One main neck bone gave Compsosuchus its name. / A small piece of another neck bone joined it. Updated the fossil-clue fact accordingly. The specimen includes an axis with a fused atlantal intercentrum, not solely an isolated axis; Novas and colleagues (2004), printed page 78: https://pdfs.semanticscholar.org/76ad/66ba5a640885c8618ddca6e6d7574800b174.pdf.",
+      "Scientists call this particular neck bone the axis. -> The main bone, the axis, was second below the skull. Preserved the position needed by the first quiz while explaining the joined specimen; same review, printed page 78, and https://en.wikipedia.org/wiki/Compsosuchus, English text fetched through the API.",
+      "It probably ate meat, like its closest known relatives. -> Its neck bone resembles bones from some meat eaters. / That makes eating meat likely, but not certain. Avoided implying that its closest relatives are settled; the API article reports changing placements, and the 2004 review identifies similarities with abelisaurid neck bones.",
+      "Unavailable 2024 DOI source -> Replaced with the directly read 2004 anatomical review: https://pdfs.semanticscholar.org/76ad/66ba5a640885c8618ddca6e6d7574800b174.pdf. The DOI landing page returned HTTP 403, and the alternate download returned an HTML challenge rather than a PDF; no inaccessible text was treated as verified."
+    ],
+    "unsure": [
+      "The available bone does not clearly distinguish a separate dinosaur kind. Its precise relatives and diet remain uncertain; the child text states those limits.",
+      "The 2024 review's full text could not be read at the attempted publisher URLs. The Wikipedia API article reports its placement as an indeterminate abelisaurid; detailed anatomical claims were checked against the accessible 2004 primary review instead."
+    ]
+  },
+  "cristatusaurus": {
+    "checked": true,
+    "fixes": [
+      "A thin crest ran along the top of its snout. -> Its snout had a narrow ridge called a crest. Also independently rephrased the matching quiz explanation. Retained the anatomical meaning in simpler original wording; https://en.wikipedia.org/wiki/Cristatusaurus, English text fetched through the API, and https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0187070.",
+      "Some bits of teeth have tiny bumps along their edges. -> The tooth edges have tiny points, like a small saw. Described the fine serrations more accurately than rounded bumps; https://en.wikipedia.org/wiki/Cristatusaurus describes preserved partial tooth crowns with fine serrations, and https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0187070 corroborates serrated teeth."
+    ],
+    "unsure": [
+      "Whether Cristatusaurus is distinct from Suchomimus remains unresolved. Age-related differences and the limited overlapping fossil material complicate comparison.",
+      "The age is approximate. Fish catching is inferred from anatomy, not proof of how often this animal ate fish."
+    ]
+  },
+  "dryptosauroides": {
+    "checked": true,
+    "fixes": [
+      "Scientists can't use these bones to name a separate kind. -> The bones don't clearly show a separate dinosaur kind. Distinguished an already published name from evidence sufficient to recognize a distinct taxon; https://en.wikipedia.org/wiki/Dryptosauroides, English text fetched through the API, and Novas and colleagues (2004), printed page 81: https://pdfs.semanticscholar.org/76ad/66ba5a640885c8618ddca6e6d7574800b174.pdf.",
+      "What does its tail resemble? / Other meat eaters' tails -> What do these tail bones look like? / Bones from other meat eaters. Tested the preserved bones rather than implying that the whole tail is known; same sources.",
+      "Line up six buttons on paper to make a tail. -> Draw six connected circles to stand for tail bones. Kept the verified six-element activity without requiring loose small objects; the six type vertebrae are documented by https://en.wikipedia.org/wiki/Dryptosauroides and Novas and colleagues (2004), printed page 81, same PDF."
+    ],
+    "unsure": [
+      "Other neck and rib material was referred to Dryptosauroides, but its assignment is uncertain. The page's six bones describe the original type series, not every historically assigned fragment.",
+      "The bones do not establish a separate species, the complete tail length, or particular prey."
+    ]
+  },
+  "ornithomimoides": {
+    "checked": true,
+    "fixes": [
+      "A vertebra can come from the back or the tail. / Scientists now think these bones come from the tail. -> Scientists first placed each vertebra in the back. / Later studies place these bones in the tail instead. Explained the actual reassessment rather than offering an incomplete list of vertebral positions; Novas and colleagues (2004), printed page 81 and appendix on page 102: https://pdfs.semanticscholar.org/76ad/66ba5a640885c8618ddca6e6d7574800b174.pdf.",
+      "Scientists don't know what this dinosaur ate. -> These bones don't show exactly what their owners ate. Avoided implying that both poorly diagnostic fossil sets establish one identifiable animal; same review, printed page 81.",
+      "Three source entries -> Removed the unverified 2024 DOI citation while retaining https://en.wikipedia.org/wiki/Ornithomimoides, read through the English Wikipedia API, and the directly read 2004 anatomical review. The publisher DOI returned HTTP 403 and an alternate download yielded an HTML challenge, not readable full text."
+    ],
+    "unsure": [
+      "The API article still labels some bones dorsal and reverses the association of the larger and smaller sets relative to the 2004 review. The page gives neither disputed species-to-size assignment nor specimen count, and explicitly follows the review's tail reinterpretation.",
+      "The sparse, isolated remains do not clearly support a separate genus or reveal exact meals. A complete appearance cannot be reconstructed confidently.",
+      "The 2024 review's full text was inaccessible at the attempted URLs; no detailed claim is attributed to that unread text."
+    ]
+  }
+}

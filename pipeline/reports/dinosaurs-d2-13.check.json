@@ -1,0 +1,103 @@
+{
+  "laquintasaura": {
+    "checked": true,
+    "fixes": [
+      "It was about as long as a small dog. -> Some were about as long as a small dog., avoiding an implied adult size limit when the one-meter estimate comes from a growing individual: https://en.wikipedia.org/wiki/Laquintasaura ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4132680/",
+      "Royal Society news link, which returned HTTP 502 -> freely readable original description, directly supporting the tooth shape, locality, dating, size estimate and incomplete skeletons: https://pmc.ncbi.nlm.nih.gov/articles/PMC4132680/"
+    ],
+    "unsure": [
+      "Compared the complete English Wikipedia API extract with the original description. Triangular teeth, pointed tooth edges, two-legged reconstruction, western Venezuelan locality and loose remains from several individuals agree with these sources. The tooth-edge, Venezuela and mostly-plants quiz answers agree with the text; the armored and skeletons glossary definitions are appropriate.",
+      "The 200.91 +/- 0.55 million-year result is a maximum depositional age, not an exact lifespan. About 201 million years is retained as a rounded earliest-Jurassic estimate: https://pmc.ncbi.nlm.nih.gov/articles/PMC4132680/",
+      "Membership in the armored dinosaur group is disputed; the assigned pipeline group is not proof of body armor. The lesson appropriately says it may belong there. Plant eating, possible insects and possible group living are interpretations, not observed meals or behavior: https://en.wikipedia.org/wiki/Laquintasaura",
+      "One meter is an estimate based on a thighbone; some fragmentary remains indicate larger individuals. The small-dog comparison is approximate."
+    ]
+  },
+  "minotaurasaurus": {
+    "checked": true,
+    "fixes": [
+      "The exact spot where the first skull came from is unclear. -> The first skull's exact finding place is still unknown., keeping the uncertain provenance explicit in simpler wording: https://en.wikipedia.org/wiki/Minotaurasaurus"
+    ],
+    "unsure": [
+      "Compared the complete English Wikipedia API extract and the Open Paleo record. Skull bumps, tapering rear horns, the 30-centimeter skull, neck half-ring, two skulls and limited other bones support the anatomy, ruler comparison and all three quiz answers. Ankylosaur and skull glossary meanings are accurate: https://en.wikipedia.org/wiki/Minotaurasaurus ; https://open-paleo.org/genus/minotaurasaurus/",
+      "The first skull's collecting locality is unknown. A referred skull with neck material from Ukhaa Tolgod supports a Mongolian Gobi locality and a Djadokhta Formation assignment, but the latter depends on accepting that referral.",
+      "About 75 to 71 million years follows the approximate formation age in Wikipedia, not a direct date on the first skull. Open Paleo lists a broader Campanian interval. Both support Late Cretaceous.",
+      "At least 4.2 meters is a reconstructed length for an immature animal, not a complete skeleton measurement or an adult maximum. The car comparison is approximate.",
+      "Some studies merge this dinosaur with Tarchia; others distinguish it. The lesson preserves that disagreement. Plant eating and protective use of neck armor are reasonable interpretations; particular foods and behavior remain unknown."
+    ]
+  },
+  "dracovenator": {
+    "checked": true,
+    "fixes": [
+      "jaw: a bone that helps the mouth open or holds teeth -> an upper or lower mouth part that can hold teeth, including the fixed upper jaw and avoiding the implication that every jaw is a single bone: https://en.wikipedia.org/wiki/Dracovenator"
+    ],
+    "unsure": [
+      "Compared the complete English Wikipedia API extract. Its name translates to dragon hunter; preserved jaw parts include teeth and an upper-jaw bend. Eastern Cape sandstone, partial skull material and Early Jurassic age agree with the lesson. All three quiz answers match the evidence, and sandstone means rock formed from sand grains: https://en.wikipedia.org/wiki/Dracovenator",
+      "About 201 to 199 million years and 5.5 to 6.5 meters are approximate estimates. No complete skeleton establishes its body length; the big-van comparison is approximate.",
+      "Meat eating and two-legged walking are reconstructions informed by teeth and relatives. Its actual prey is not established. The possible juvenile referral is not presented as certain.",
+      "The linked original-description PDF was reachable, but the fetch tool returned raw PDF data rather than readable prose; anatomical checking here relies on the separately read Wikipedia API article, not a claimed reading of that PDF: https://wiredspace.wits.ac.za/bitstreams/1f243d0f-3396-472c-9506-946b06a64bfb/download"
+    ]
+  },
+  "gojirasaurus": {
+    "checked": true,
+    "fixes": [
+      "A thick shinbone and a hip bone look like dinosaur bones. -> A thick shinbone and a hip bone belong to a dinosaur., distinguishing confidently identified dinosaur elements from the disputed association of other bones: https://en.wikipedia.org/wiki/Gojirasaurus"
+    ],
+    "unsure": [
+      "Compared the complete English Wikipedia API extract. It supports Quay County in New Mexico, approximately 212 million years, scattered partial remains, a robust shinbone and a hip bone, a possibly unrelated tooth, and possible crocodile-line material. The shinbone, scattered-bones and New Mexico quiz answers are correct; shinbone and scattered glossary meanings are suitable: https://en.wikipedia.org/wiki/Gojirasaurus",
+      "Whether all the named material belongs to one species remains uncertain. Some bones may belong to Shuvosaurus, a crocodile-line reptile. The lesson correctly avoids treating the tooth as direct proof of this dinosaur's diet.",
+      "About 5.5 to 6 meters is a reconstruction from incomplete remains of an immature animal; the van comparison is approximate. Meat eating and two-legged walking follow its likely theropod relationships.",
+      "The original review PDF was reachable, but the fetch tool returned raw PDF data. No claim is made to have read its full prose; the complete Wikipedia API article provides the readable comparison source: https://www.elritolibrary.org/uploads/3/4/9/5/34957501/a_critical_re-evaluation_of_the_late_triassic_dino.pdf"
+    ]
+  },
+  "huaxiagnathus": {
+    "checked": true,
+    "fixes": [
+      "The largest known one was about as long as a bed. / Largest known length -> One young dinosaur was about as long as a bed. / Length of one young animal, retaining the 1.8-meter specimen measurement without declaring it the largest under disputed adult referrals: https://en.wikipedia.org/wiki/Huaxiagnathus",
+      "Each hand was about as long as its arm. -> Each hand matched the upper arm and forearm together., specifying the combined humerus-and-radius comparison rather than the ambiguous whole arm: https://en.wikipedia.org/wiki/Huaxiagnathus",
+      "Neither known dinosaur had finished growing. / generic closest-cousins debate -> both small skeletons represent growing dinosaurs, some researchers link them to larger fossils, other researchers disagree, and adult size is uncertain. This accounts for the proposed Sinotyrannus connection without presenting it as consensus: https://en.wikipedia.org/wiki/Huaxiagnathus ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11970238/",
+      "Nearly all the bones were there except the tail tip. -> The skeleton was nearly whole, without its tail tip., avoiding an unnecessary claim that every other individual bone was present: https://en.wikipedia.org/wiki/Huaxiagnathus",
+      "Added the 2025 National Science Review study and the cited Cau-Paterna paper to document competing relationship hypotheses: https://pmc.ncbi.nlm.nih.gov/articles/PMC11970238/ ; https://doi.org/10.3301/IJG.2025.10"
+    ],
+    "unsure": [
+      "Compared the complete English Wikipedia API extract and the 2025 National Science Review study. Two-legged anatomy, the two larger hand claws, unidentified digested bones, northeastern Chinese locality and nearly complete skeleton support the retained claims and all quiz answers. Claws and skeleton glossary meanings are appropriate.",
+      "The proposed adult connection to Sinotyrannus is reported in the Wikipedia article's account of Cau and Paterna (2025); the accessed journal abstract does not independently detail that connection. Qiu and colleagues (2025) support a different family arrangement. The child-facing text deliberately leaves both adult size and family relationships unresolved.",
+      "About 125 million years is an approximate Yixian age used in Wikipedia and the 2025 National Science Review paper, not a precise date for either individual. The 1.8-meter length applies to one immature specimen, and the bed comparison is approximate.",
+      "The original-description PDF was reachable but returned raw PDF data rather than readable prose; its anatomical details were checked against the Wikipedia API text. The identity of the swallowed animal remains unknown: https://dinonews.net/rubriq/docs/2004_huaxiagnathus_hwang.pdf"
+    ]
+  },
+  "kaijiangosaurus": {
+    "checked": true,
+    "fixes": [
+      "Middle Jurassic, roughly 170 million years ago -> Middle Jurassic, removing a numerical age not established by the readable sources. Wikipedia describes Bathonian-Callovian strata, while Open Paleo supplies a much broader interval rather than a fossil-specific date: https://en.wikipedia.org/wiki/Kaijiangosaurus ; https://open-paleo.org/genus/kaijiangosaurus/"
+    ],
+    "unsure": [
+      "Compared the complete English Wikipedia API extract and Open Paleo record. They support Sichuan, neck vertebrae as the naming material, uncertain referral of other bones and unresolved classification. Wikipedia describes neck bones narrowed in the middle and some approximately as wide as long, supporting both anatomy sentences, the first quiz answer and drawing activity. All quiz answers agree with the text; theropods and skull glossary meanings are accurate.",
+      "About five meters is a rough published reconstruction summarized by Wikipedia, not a measured complete skeleton. The car comparison is approximate: https://en.wikipedia.org/wiki/Kaijiangosaurus",
+      "The exact age is unresolved in the sources checked; the retained Middle Jurassic designation follows Wikipedia rather than asserting the broad Open Paleo range as this animal's lifespan.",
+      "Meat eating and two-legged walking follow its theropod anatomy and relationships. Specific prey is unknown, and some material may belong to another named dinosaur."
+    ]
+  },
+  "lucianovenator": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Compared the complete English Wikipedia API extract, the original-description abstract and Open Paleo record. Northwestern Argentina, Late Triassic age, joined neck/back bones, partial hips and diagnostic neck pits and ridges are supported. The progressively deeper pits toward the neck base support the shoulders quiz answer; all other quiz answers and both glossary definitions agree with the evidence: https://en.wikipedia.org/wiki/Lucianovenator ; https://www.ameghiniana.org.ar/index.php/ameghiniana/article/view/3065 ; https://open-paleo.org/genus/lucianovenator/",
+      "About 210 to 202 million years follows Wikipedia's approximate late Norian-Rhaetian estimate. The original abstract gives stages, not those exact numerical endpoints; Open Paleo lists a broader stage interval.",
+      "About four meters is an estimate reported by Open Paleo and attributed there to Paul (2024); the cited book was not directly accessed. The lesson already says one estimate and rough length, and the car comparison is approximate.",
+      "Family placement differs among studies. Two-legged walking and meat eating are reconstructions from its theropod relationships; exact prey is unknown."
+    ]
+  },
+  "migmanychion": {
+    "checked": true,
+    "fixes": [
+      "Added the fetched Phys.org discovery report to support the approximate 121-million-year age and incomplete hand-and-arm fossil: https://phys.org/news/2023-06-newly-theropod-dinosaur-strange.html"
+    ],
+    "unsure": [
+      "Compared the complete English Wikipedia API extract, Open Paleo record and Phys.org report. The claw-mixture name, complete left hand, three differently proportioned claws, partial arm, rib fragments, slab/counterslab preservation, Inner Mongolia locality and uncertain nearby hip/leg association are supported. All three quiz answers match the evidence; slabs and ribs glossary meanings are accurate: https://en.wikipedia.org/wiki/Migmanychion ; https://open-paleo.org/genus/migmanychion/ ; https://phys.org/news/2023-06-newly-theropod-dinosaur-strange.html",
+      "About 121 million years is a rounded locality age supported by the fetched reporting. Open Paleo cites a 121.23 +/- 0.74 million-year bed date, but its linked primary dating paper returned HTTP 403: https://doi.org/10.1111/1755-6724.14348",
+      "About two meters is a rough reconstruction reported by Open Paleo and attributed there to Jones (2026), not a whole-skeleton measurement; that book was not directly accessed. The door comparison is approximate, and the lesson correctly says may and rough estimate.",
+      "Two-legged walking follows its maniraptoran relationships. Exact diet, claw use and closest relatives remain uncertain; the lesson does not convert the secondary database's carnivore label into a definite dietary claim.",
+      "The original-description ScienceDirect page returned an error. Readable comparison sources were the full Wikipedia API text, the database record and the independently fetched discovery report, not a claimed reading of the unavailable paper."
+    ]
+  }
+}

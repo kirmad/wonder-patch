@@ -1,0 +1,173 @@
+{
+  "digest": "33db3340e5669134bd81217405406909e7a6140c44694bc4e839e26521ed4fd2",
+  "entries": {
+    "raccoon": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Procyon lotor",
+          "url": "https://animaldiversity.org/accounts/Procyon_lotor/"
+        },
+        {
+          "title": "Wikipedia: Raccoon, read through MediaWiki",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Raccoon&format=json"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Procyon lotor",
+          "url": "https://api.gbif.org/v1/species/match?name=Procyon%20lotor&strict=true"
+        }
+      ],
+      "fixes": [
+        "Made Level 3's native range explicitly North American, including Central America, consistent with the independently read Wikipedia account. Did not propagate ADW's older statement extending this species into northern South America.",
+        "Retained ADW's Virginia travel measurements with their local-study scope and strengthened the corresponding evidence question's distractors."
+      ],
+      "uncertain": [],
+      "level1Differences": [
+        "Clarify 'They leave the den after a few weeks' rather than suggesting very early independence. Wikipedia describes exploring outside and beginning solid food around six to nine weeks; ADW describes continued maternal care through the first winter."
+      ]
+    },
+    "chimpanzee": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Pan troglodytes",
+          "url": "https://animaldiversity.org/accounts/Pan_troglodytes/"
+        },
+        {
+          "title": "Musgrave and colleagues: Tool transfers are a form of teaching among chimpanzees",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5057084/fullTextXML"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Pan troglodytes",
+          "url": "https://api.gbif.org/v1/species/match?name=Pan%20troglodytes&strict=true"
+        }
+      ],
+      "fixes": [
+        "Replaced Crossref metadata links in both levels with the independently read research article available through Europe PMC.",
+        "Reworded the first-use explanation of fission-fusion grouping and clarified that neighboring trees can contribute branches to one nest, as described by ADW.",
+        "Reworked reasoning-question distractors and explained the specific benefit of receiving a prepared probe without implying immediate mastery. The study measured tool use before and after transfers."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "bornean-orangutan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Pongo pygmaeus",
+          "url": "https://animaldiversity.org/accounts/Pongo_pygmaeus/"
+        },
+        {
+          "title": "Ancrenaz and colleagues: Coming down from the trees: Is terrestrial activity in Bornean orangutans natural or disturbance driven?",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3923384/fullTextXML"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Pongo pygmaeus",
+          "url": "https://api.gbif.org/v1/species/match?name=Pongo%20pygmaeus&strict=true"
+        }
+      ],
+      "fixes": [
+        "Replaced Crossref metadata links with the independently read camera-trap paper. Its 16-site analysis supports ground travel in disturbed and primary forests, not just descent caused by logging.",
+        "Improved quiz distractors and connected the Level 2 camera question to the observed range of forest conditions rather than unrelated habitats."
+      ],
+      "uncertain": [
+        "ADW gives differing summaries of weaning, including a 36-84 month range and narrative references to four and six years. Retained the qualified statement that nursing lasts years rather than assigning one fixed age.",
+        "The camera study does not establish a universal safe gap-crossing distance. Its discussion explicitly identifies limits to movement across open spaces as needing further investigation."
+      ],
+      "level1Differences": []
+    },
+    "ring-tailed-lemur": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Lemur catta",
+          "url": "https://animaldiversity.org/accounts/Lemur_catta/"
+        },
+        {
+          "title": "Smithsonian's National Zoo: Ring-tailed lemur",
+          "url": "https://nationalzoo.si.edu/animals/ring-tailed-lemur"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Lemur catta",
+          "url": "https://api.gbif.org/v1/species/match?name=Lemur%20catta&strict=true"
+        }
+      ],
+      "fixes": [
+        "Replaced the tail-balance claim with the Smithsonian's directly supported explanation that upright tails help traveling group members stay together; updated the related Level 2 quiz.",
+        "Improved distractors in questions about tamarind, infant transport, and an opposable big toe while preserving the answer keys."
+      ],
+      "uncertain": [],
+      "level1Differences": [
+        "Qualify 'Happy lemurs purr like cats.' The Smithsonian identifies a soft purr specifically as an infant contact call, not as evidence of happiness in lemurs generally.",
+        "Replace the broad leadership claim and its quiz explanation with a specific description of female dominance. The Smithsonian supports preferential access to food and mates; this does not establish that females lead every group activity."
+      ]
+    },
+    "north-american-beaver": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Castor canadensis",
+          "url": "https://animaldiversity.org/accounts/Castor_canadensis/"
+        },
+        {
+          "title": "Yellowstone National Park: Beaver",
+          "url": "https://www.nps.gov/yell/learn/nature/beaver.htm"
+        },
+        {
+          "title": "Alaska Department of Fish and Game: Beaver",
+          "url": "https://www.adfg.alaska.gov/index.cfm?adfg=beaver.main"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Castor canadensis",
+          "url": "https://api.gbif.org/v1/species/match?name=Castor%20canadensis&strict=true"
+        }
+      ],
+      "fixes": [
+        "Added Alaska's wildlife account and used it to substantiate bank dens along rivers too large or swift to dam, replacing the previous Yellowstone-specific attribution.",
+        "Broadened the newborn swimming statement to the first few days because the independently read accounts disagree on an exact day.",
+        "Described the 2024 Yellowstone result as 121 surveyed colonies and added the park's warning that aerial visibility affects counts.",
+        "Replaced the unverified Yellowstone-specific stream-slope claim with Alaska's supported explanation that adequate existing water depth can make a dam unnecessary.",
+        "Aligned both evidence summaries with sources actually read and strengthened quiz distractors."
+      ],
+      "uncertain": [
+        "ADW reports swimming within 24 hours, whereas Alaska Fish and Game reports swimming at four days. The revised wording preserves early swimming without choosing an unsupported universal deadline."
+      ],
+      "level1Differences": [
+        "Revise 'A mother usually has four or five each year.' Alaska Fish and Game gives two to four kits on average; ADW gives a one-to-four range. Avoid presenting four or five as the general norm.",
+        "Qualify the implication that all beavers build dams. Alaska Fish and Game describes bank dens on large or swift rivers and dams only where water depth needs increasing."
+      ]
+    },
+    "european-hedgehog": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Erinaceus europaeus",
+          "url": "https://animaldiversity.org/accounts/Erinaceus_europaeus/"
+        },
+        {
+          "title": "British Hedgehog Preservation Society: Hibernation",
+          "url": "https://www.britishhedgehogs.org.uk/hibernation-2/"
+        },
+        {
+          "title": "European Nucleotide Archive Taxonomy: Erinaceus europaeus",
+          "url": "https://www.ebi.ac.uk/ena/taxonomy/rest/tax-id/9365"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Erinaceus europaeus",
+          "url": "https://api.gbif.org/v1/species/match?name=Erinaceus%20europaeus&strict=true"
+        }
+      ],
+      "fixes": [
+        "Reworded the first-use hibernaculum definition and improved quiz distractors while preserving the distinction between ordinary rest and physiological hibernation.",
+        "Retained the BHPS-supported temperature change from about 35 degrees Celsius to 10 degrees Celsius or lower, without turning it into a universal fixed temperature."
+      ],
+      "uncertain": [
+        "Taxonomy sources differ in order names: GBIF and ADW list Erinaceomorpha, while ENA explicitly places this species in Eulipotyphla. Retained Eulipotyphla with ENA support rather than silently treating all sources as identical."
+      ],
+      "level1Differences": [
+        "Qualify the exact '11 days old' rolling milestone. ADW places learning to roll into a ball around two to three weeks; the reviewed evidence does not justify a universal exact day.",
+        "Revise the glossary definition of hibernation as resting deeply through winter. BHPS explicitly distinguishes hibernation from sleep and describes reduced body temperature, slower heart rate, and periodic waking."
+      ]
+    }
+  }
+}

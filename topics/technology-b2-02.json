@@ -1,0 +1,443 @@
+[
+  {
+    "id": "feedback-in-machines",
+    "name": "Machines That Check What Happened",
+    "subject": "technology",
+    "group": "technology-robotics",
+    "emoji": "↪️",
+    "wiki": "Feedback",
+    "summary": "A robot can check its path and fix its turn.",
+    "sections": {
+      "s1": [
+        "Picture two little robots following a dark line.",
+        "One checks the line as it rolls.",
+        "The other makes the same turns each time."
+      ],
+      "s2": [
+        "Both robots aim to follow the line.",
+        "Both robots slip when they reach a smooth spot.",
+        "Now both point away from the line."
+      ],
+      "s3": [
+        "The first robot uses a sensor to find the line.",
+        "A fresh reading shows where the line is now.",
+        "The robot uses that reading to steer back.",
+        "Using this reading to correct its path is feedback."
+      ],
+      "s4": [
+        "The second robot makes its next planned turn.",
+        "It does not check where the line is.",
+        "Repeating a turn is not the same as checking."
+      ],
+      "s5": [
+        "After steering, the first robot checks the line again.",
+        "This helps it find out if the turn worked.",
+        "Robot makers can test this on a curvy path."
+      ]
+    },
+    "facts": [
+      {"label": "Fresh information", "value": "The sensor tells the robot where the line is now."},
+      {"label": "Another check", "value": "The robot can take another reading after it turns."}
+    ],
+    "words": {
+      "sensor": "A part that notices something and sends a reading",
+      "feedback": "Information about a result used to guide the next step"
+    },
+    "quiz": [
+      {"q": "Why do both robots point away?", "choices": ["They slip", "The line moves", "They stop"], "answer": 0, "why": "Both robots slip on the smooth spot."},
+      {"q": "How does the first robot find the line?", "choices": ["It makes a fixed turn", "It follows a sound", "It uses a sensor"], "answer": 2, "why": "The sensor finds where the line is now."},
+      {"q": "What does the first robot do after steering?", "choices": ["It erases the line", "It checks the line again", "It switches off"], "answer": 1, "why": "Another check helps it see if the turn worked."}
+    ],
+    "tryIt": "Draw a path and steer your finger back after drifting.",
+    "related": ["factory-robots", "smart-windows"],
+    "sources": [
+      {"title": "Wikipedia: Feedback", "url": "https://en.wikipedia.org/wiki/Feedback"}
+    ]
+  },
+  {
+    "id": "factory-robots",
+    "name": "Robots on a Factory Line",
+    "subject": "technology",
+    "group": "technology-robotics",
+    "emoji": "🏭",
+    "wiki": "Industrial robot",
+    "summary": "A robot arm can carry parts along a factory line.",
+    "sections": {
+      "s1": [
+        "A factory line has several places to work.",
+        "Each place has its own job.",
+        "A robot arm reaches between two of these places."
+      ],
+      "s2": [
+        "A small part waits at the first station.",
+        "The robot picks it up there.",
+        "It sets the part in a tray at the next station."
+      ],
+      "s3": [
+        "The robot follows steps that people set.",
+        "Its gripper closes around the part.",
+        "The arm swings, and the gripper opens above the tray.",
+        "The arm can place parts close to the same spot."
+      ],
+      "s4": [
+        "Doing one job well does not teach it every job.",
+        "A moving arm can hit someone nearby.",
+        "A safety fence helps keep people beyond its reach.",
+        "Workers also check that safety controls work."
+      ],
+      "s5": [
+        "A new part might need a different gripper.",
+        "Workers test new tools before they use them."
+      ]
+    },
+    "facts": [
+      {"label": "The route", "value": "The robot carries parts between two work stations."},
+      {"label": "Safety fence", "value": "A fence can keep people away from moving parts."}
+    ],
+    "words": {
+      "station": "A place for one step of a job",
+      "gripper": "A robot part that holds things"
+    },
+    "quiz": [
+      {"q": "Where does the robot put the part?", "choices": ["On the floor", "In a tray", "On a fence"], "answer": 1, "why": "The tray waits at the next station."},
+      {"q": "What holds the part as the arm swings?", "choices": ["The gripper", "The tray", "The fence"], "answer": 0, "why": "The gripper closes around the part to carry it."},
+      {"q": "What helps keep people beyond the arm's reach?", "choices": ["A new tray", "A bigger part", "A safety fence"], "answer": 2, "why": "The fence helps keep people away from the moving arm."}
+    ],
+    "tryIt": "Draw two stations and trace a part's path between them.",
+    "related": ["feedback-in-machines", "robotic-prostheses"],
+    "sources": [
+      {"title": "Wikipedia: Industrial robot", "url": "https://en.wikipedia.org/wiki/Industrial_robot"},
+      {"title": "CDC NIOSH: Robotics in the Workplace: An Overview", "url": "https://www.cdc.gov/niosh/robotics/about/index.html"}
+    ]
+  },
+  {
+    "id": "robotic-prostheses",
+    "name": "Prosthetic Limbs That Respond to Signals",
+    "subject": "technology",
+    "group": "technology-robotics",
+    "emoji": "🦾",
+    "wiki": "Prosthesis",
+    "summary": "Some powered hands move when a person tightens a muscle.",
+    "sections": {
+      "s1": [
+        "A prosthesis can take the place of a hand.",
+        "Some people use one to help hold things."
+      ],
+      "s2": [
+        "One kind of powered hand has fingers that move.",
+        "The fingers can close around a cup.",
+        "A battery gives the hand power to move."
+      ],
+      "s3": [
+        "Picture four steps, with arrows from one to the next.",
+        "First, a muscle tightens, with tiny electrical signals.",
+        "Next, a sensor against the skin detects those signals.",
+        "A chip reads them, then a motor moves the fingers."
+      ],
+      "s4": [
+        "Not every prosthesis needs a battery or motor.",
+        "Some tools use a cable pulled by shoulder movement.",
+        "Different people choose tools that suit their own lives.",
+        "Some people choose not to use one."
+      ],
+      "s5": [
+        "Designers look for ways to make powered hands lighter.",
+        "People who use the tools can tell designers what helps.",
+        "Ask a trusted grown-up about tools you need."
+      ]
+    },
+    "facts": [
+      {"label": "Power to move", "value": "The signal guides the hand, but the battery powers it."},
+      {"label": "Without a battery", "value": "Some tools move when the person pulls a cable."}
+    ],
+    "words": {
+      "prosthesis": "A tool that takes the place of a body part",
+      "signal": "A bit of information that something sends",
+      "motor": "A device that uses energy to make parts move"
+    },
+    "quiz": [
+      {"q": "What picks up the muscle signal?", "choices": ["The cup", "The fingers", "The sensor"], "answer": 2, "why": "A sensor against the skin picks up the signal."},
+      {"q": "What part moves the powered fingers?", "choices": ["The motor", "The cable", "The cup"], "answer": 0, "why": "The chip reads the signal, and the motor moves."},
+      {"q": "Does every prosthesis need a motor?", "choices": ["Yes, always", "No, some do not", "Only if it is new"], "answer": 1, "why": "Some tools work with a cable instead."}
+    ],
+    "tryIt": "Draw arrows linking a muscle, sensor, chip, and moving hand.",
+    "related": ["factory-robots", "elastomers"],
+    "sources": [
+      {"title": "Wikipedia: Prosthesis", "url": "https://en.wikipedia.org/wiki/Prosthesis"},
+      {"title": "PLOS ONE: A novel gel liner system with embedded electrodes for use with upper limb myoelectric prostheses", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6005573/"},
+      {"title": "Leeds Teaching Hospitals NHS Trust: Multi-grip Prosthetic Hands and Digit", "url": "https://www.leedsth.nhs.uk/patients/resources/multi-grip-prosthetic-hands-digit/"},
+      {"title": "University Hospitals Dorset NHS: One Handed Techniques", "url": "https://www.uhd.nhs.uk/uploads/about/docs/our_publications/patient_information_leaflets/dpc/one_handed_techniques_571-22.pdf"}
+    ]
+  },
+  {
+    "id": "polymers",
+    "name": "Polymers: Materials Made of Long Chains",
+    "subject": "technology",
+    "group": "technology-engineered-materials",
+    "emoji": "🔗",
+    "wiki": "Polymer",
+    "summary": "Tiny repeating bits join up to make long polymer chains.",
+    "sections": {
+      "s1": [
+        "Picture a long string of tiny beads.",
+        "A polymer chain has repeating pieces, like that string.",
+        "Real polymer chains are too small to see by eye."
+      ],
+      "s2": [
+        "Some polymer materials bend as easily as thin wrapping.",
+        "Others stay stiff, like a thick plastic pipe."
+      ],
+      "s3": [
+        "Some chains have branches like tiny side roads.",
+        "Branches can keep chains from packing close together.",
+        "In one kind of plastic, this makes bending easier.",
+        "In that plastic, straighter chains pack closer and feel stiffer."
+      ],
+      "s4": [
+        "Not all polymers are plastics we throw away.",
+        "Cotton contains a natural polymer called cellulose.",
+        "Its fibers are useful for making cloth."
+      ],
+      "s5": [
+        "Material makers can change the shape of polymer chains.",
+        "They can make soft wraps or stiff pipes."
+      ]
+    },
+    "facts": [
+      {"label": "Repeating pieces", "value": "Many small pieces join to make each long chain."},
+      {"label": "Found in nature", "value": "Cellulose helps make up the fibers in cotton."}
+    ],
+    "words": {
+      "polymer": "A material made of long chains of repeating pieces",
+      "cellulose": "A natural polymer found in plants"
+    },
+    "quiz": [
+      {"q": "What makes up a polymer chain?", "choices": ["Repeating tiny pieces", "Whole cotton shirts", "Little drops of water"], "answer": 0, "why": "Many tiny pieces repeat along the chain."},
+      {"q": "What can keep chains from packing close together?", "choices": ["Their color", "Their branches", "Their name"], "answer": 1, "why": "Side branches can get in the way."},
+      {"q": "Where can you find cellulose in nature?", "choices": ["In a glass window", "In a metal spoon", "In cotton"], "answer": 2, "why": "Cotton contains a natural polymer called cellulose."}
+    ],
+    "tryIt": "Draw two rows of dots and add branches to one.",
+    "related": ["elastomers", "composite-materials"],
+    "sources": [
+      {"title": "Wikipedia: Polymer", "url": "https://en.wikipedia.org/wiki/Polymer"},
+      {"title": "Chemistry LibreTexts: Polymer Structure and Properties", "url": "https://chem.libretexts.org/Courses/Duke_University/CHEM_210D%3A_Modern_Applications_of_Chemistry/3%3A_Textbook-_Modern_Applications_of_Chemistry/11%3A_Applications_in_Polymer_and_Biological_Chemistry/11.06%3A_Synthetic_Polymers/11.6.07%3A_Polymer_Structure_and_Properties"}
+    ]
+  },
+  {
+    "id": "composite-materials",
+    "name": "Combining Materials for a Job",
+    "subject": "technology",
+    "group": "technology-engineered-materials",
+    "emoji": "🚲",
+    "wiki": "Composite material",
+    "summary": "Two materials can work together in a light bike frame.",
+    "sections": {
+      "s1": [
+        "Some bike frames use a material called a composite.",
+        "A composite brings different materials together for one job."
+      ],
+      "s2": [
+        "A bike frame holds the bike together.",
+        "The frame needs to stay stiff without weighing much.",
+        "Thin carbon fibers help make this kind of frame stiff."
+      ],
+      "s3": [
+        "A cutaway picture shows the wall of a frame tube.",
+        "Look for thin fibers inside the solid resin.",
+        "The resin surrounds the fibers and holds them in place.",
+        "The fibers and resin stay two different materials."
+      ],
+      "s4": [
+        "Joining materials does not make a new chemical element.",
+        "The fibers and resin still do different jobs.",
+        "Not every bike frame uses this pair of materials."
+      ],
+      "s5": [
+        "Designers can lay fibers in different directions.",
+        "They choose directions that help the frame resist bending."
+      ]
+    },
+    "facts": [
+      {"label": "Fibers", "value": "Carbon fibers can help make a light, stiff frame."},
+      {"label": "Around the fibers", "value": "The resin fills spaces and holds the fibers together."}
+    ],
+    "words": {
+      "composite": "A material whose different parts stay separate and work together",
+      "cutaway": "A picture that shows the inside of something",
+      "resin": "A material that can harden around the fibers"
+    },
+    "quiz": [
+      {"q": "What does the cutaway picture show?", "choices": ["A bike trail", "An inflated tire", "The wall of a frame tube"], "answer": 2, "why": "The picture shows what is inside the tube wall."},
+      {"q": "What holds the fibers in place?", "choices": ["The resin", "The wheels", "The pedals"], "answer": 0, "why": "The resin surrounds the fibers and keeps them together."},
+      {"q": "What happens when the materials join?", "choices": ["They turn into one element", "They stay different materials", "The fibers disappear"], "answer": 1, "why": "The fibers and resin still do different jobs."}
+    ],
+    "tryIt": "Draw a tube wall with fibers inside the shaded resin.",
+    "related": ["polymers", "elastomers"],
+    "sources": [
+      {"title": "Wikipedia: Composite material", "url": "https://en.wikipedia.org/wiki/Composite_material"}
+    ]
+  },
+  {
+    "id": "elastomers",
+    "name": "Rubbery Materials That Recover Their Shape",
+    "subject": "technology",
+    "group": "technology-engineered-materials",
+    "emoji": "🟣",
+    "wiki": "Elastomer",
+    "summary": "A rubbery ring can squash and then round out again.",
+    "sections": {
+      "s1": [
+        "Picture two rings with the same size and shape.",
+        "One ring is rubbery, and the other is hard plastic.",
+        "The rubbery ring uses a material called an elastomer."
+      ],
+      "s2": [
+        "The rubbery ring squashes when you press it gently.",
+        "The hard plastic ring barely changes shape.",
+        "When you let go, the rubbery ring rounds out again."
+      ],
+      "s3": [
+        "An elastomer has long chains that can change shape.",
+        "Links between chains help hold the material together.",
+        "When you stretch it, the chains straighten a little.",
+        "When you let go, the chains curl up again."
+      ],
+      "s4": [
+        "A rubbery ring squashes between two parts.",
+        "There it can help stop water from leaking.",
+        "Pull too hard, and rubbery material can still tear."
+      ],
+      "s5": [
+        "Makers can test different rubbery materials for a seal.",
+        "They check which material fits the gap and lasts."
+      ]
+    },
+    "facts": [
+      {"label": "Same shape", "value": "Two rings can act differently if their materials differ."},
+      {"label": "A tight fit", "value": "A rubbery seal helps stop water leaking past a lid."}
+    ],
+    "words": {
+      "elastomer": "A rubbery material that can return to its shape",
+      "seal": "A part that helps close a gap"
+    },
+    "quiz": [
+      {"q": "Which ring squashes under a gentle press?", "choices": ["The hard plastic ring", "The rubbery ring", "Neither ring"], "answer": 1, "why": "The rubbery material changes shape more easily."},
+      {"q": "What do the chains do during a stretch?", "choices": ["They turn hard", "They curl tighter", "They straighten a little"], "answer": 2, "why": "Stretching straightens the long chains a little."},
+      {"q": "Why put a rubbery ring in a gap?", "choices": ["To help stop leaks", "To make a sound", "To change the color"], "answer": 0, "why": "A rubbery ring can fit snugly in the gap."}
+    ],
+    "tryIt": "Ask a grown-up for a soft, clean eraser. Gently press it, then watch its shape return.",
+    "related": ["polymers", "shape-memory-alloys"],
+    "sources": [
+      {"title": "Wikipedia: Elastomer", "url": "https://en.wikipedia.org/wiki/Elastomer"},
+      {"title": "Wikipedia: O-ring", "url": "https://en.wikipedia.org/wiki/O-ring"}
+    ]
+  },
+  {
+    "id": "shape-memory-alloys",
+    "name": "Metal That Returns to a Chosen Shape",
+    "subject": "technology",
+    "group": "technology-engineered-materials",
+    "emoji": "➰",
+    "wiki": "Shape-memory alloy",
+    "summary": "A special metal wire can curl back when it warms.",
+    "sections": {
+      "s1": [
+        "An alloy mixes a metal with other elements.",
+        "An element is a basic substance, like iron.",
+        "Some alloys can return to a shape people choose."
+      ],
+      "s2": [
+        "Picture a wire trained to curl into a loop.",
+        "In the next picture, someone gently straightens it while cool.",
+        "In the last picture, warmth brings back the loop."
+      ],
+      "s3": [
+        "Tiny bits inside the metal change how they line up.",
+        "When the wire gets warm enough, their pattern changes.",
+        "That change brings back the trained shape."
+      ],
+      "s4": [
+        "An ordinary wire bent out of shape stays bent.",
+        "Use drawings to explore the idea without hot metal."
+      ],
+      "s5": [
+        "Engineers tested these alloys on airplane wings.",
+        "In one test, a warming alloy lifted a small fin."
+      ]
+    },
+    "facts": [
+      {"label": "Chosen shape", "value": "People can train special wire to return to a loop."},
+      {"label": "Still solid", "value": "The special wire changes shape without melting."}
+    ],
+    "words": {
+      "alloy": "A mix of metals, or metal with other elements",
+      "trained shape": "The shape a special metal returns to with heat"
+    },
+    "quiz": [
+      {"q": "What shape do people choose for this wire?", "choices": ["A square", "A zigzag", "A loop"], "answer": 2, "why": "The wire is trained to curl into a loop."},
+      {"q": "What brings back the wire's loop?", "choices": ["Warmth", "A bright color", "A loud sound"], "answer": 0, "why": "The wire curls back when it gets warm enough."},
+      {"q": "What can the alloy lift on a wing?", "choices": ["A whole airplane", "A small fin", "A wheel"], "answer": 1, "why": "In the test, a warming alloy lifted a fin."}
+    ],
+    "tryIt": "Draw three boxes showing the loop, straight wire, and loop.",
+    "related": ["elastomers", "smart-windows"],
+    "sources": [
+      {"title": "Wikipedia: Shape-memory alloy", "url": "https://en.wikipedia.org/wiki/Shape-memory_alloy"},
+      {"title": "NASA: Memory Metals are Shaping the Evolution of Aviation", "url": "https://www.nasa.gov/aeronautics/memory-metals-are-shaping-the-evolution-of-aviation/"}
+    ]
+  },
+  {
+    "id": "smart-windows",
+    "name": "Windows That Can Change Their Tint",
+    "subject": "technology",
+    "group": "technology-engineered-materials",
+    "emoji": "🪟",
+    "wiki": "Smart glass",
+    "summary": "A smart window can grow darker without closing a shade.",
+    "sections": {
+      "s1": [
+        "Picture a clear pane beside a sunny desk.",
+        "Now picture the same pane with a dark tint.",
+        "This kind stays see-through when its tint grows darker."
+      ],
+      "s2": [
+        "The clear setting lets more daylight reach the desk.",
+        "The darker setting can soften the bright glare.",
+        "It can also keep out some of the sun's heat."
+      ],
+      "s3": [
+        "A switch can control one kind of smart window.",
+        "Electricity changes how much light passes through a thin layer.",
+        "Another kind changes tint when it gets warm."
+      ],
+      "s4": [
+        "Pick the clearer setting when you want more daylight.",
+        "The darker setting helps when sunlight feels too bright.",
+        "Changing tint does not mean the window makes electricity."
+      ],
+      "s5": [
+        "Scientists tested windows that changed tint and made electricity.",
+        "Those windows made electricity using energy from sunlight."
+      ]
+    },
+    "facts": [
+      {"label": "Same glass", "value": "One pane can have a clear and a darker setting."},
+      {"label": "Different designs", "value": "Some panes change with electricity, while others change with warmth."}
+    ],
+    "words": {
+      "pane": "A sheet of glass in a window",
+      "tint": "A coloring that can make glass look darker",
+      "glare": "Bright light that makes it hard to see"
+    },
+    "quiz": [
+      {"q": "Which setting lets in more daylight?", "choices": ["The darker setting", "The clear setting", "Both let in the same amount"], "answer": 1, "why": "More light passes through the pane when it is clear."},
+      {"q": "Besides electricity, what can change some panes?", "choices": ["A loud sound", "A raindrop", "Warmth"], "answer": 2, "why": "Some smart windows change tint as they warm up."},
+      {"q": "Does every window that changes tint make electricity?", "choices": ["No, changing tint is a different job", "Yes, every one does", "Only if the window opens"], "answer": 0, "why": "A pane can change tint without making any electricity."}
+    ],
+    "tryIt": "Draw the same window twice and shade just one pane.",
+    "related": ["shape-memory-alloys", "feedback-in-machines"],
+    "sources": [
+      {"title": "Wikipedia: Smart glass", "url": "https://en.wikipedia.org/wiki/Smart_glass"},
+      {"title": "U.S. Department of Energy: Powering Up With a Smart Window", "url": "https://www.energy.gov/science/bes/articles/powering-smart-window"}
+    ]
+  }
+]

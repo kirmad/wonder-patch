@@ -1,0 +1,105 @@
+{
+  "digest": "924d0a3efce4c4ac751e28c380042c44357230e31f25651b1e47463c10a0551a",
+  "entries": {
+    "iberospinus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Mateus and Estraviz-Lopez (2022): original Iberospinus description, anatomy, scans, and geological setting",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0262614"
+        },
+        {
+          "title": "Iberospinus: discovery, classification, and later interpretations (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Iberospinus"
+        }
+      ],
+      "fixes": [
+        "Limited the straight jaw-edge description to the preserved fragment and added its documented 90-millimetre extent from the 2022 description.",
+        "Separated the dentary definition from its measurement and revised a reasoning question's distractors to distinguish anatomical clues from proof of swimming."
+      ],
+      "uncertain": [
+        "The original description supports possible adaptations toward water use, not a measured swimming ability or an observed hunting method; fish diet remains inferred.",
+        "Retained family-level classification without asserting a settled subfamily: the independently read Wikipedia account documents differing phylogenetic results."
+      ],
+      "level1Differences": []
+    },
+    "ichthyovenator": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Allain and colleagues (2012): original Ichthyovenator study abstract (Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1007%2Fs00114-012-0911-7&resultType=core&format=json"
+        },
+        {
+          "title": "Ichthyovenator: anatomy, discovery history, measurements, and cited research (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Ichthyovenator"
+        }
+      ],
+      "fixes": [
+        "Added an accessible spinosaurid family explanation and matching glossary term at Level 2.",
+        "Replaced the indirect spine-height ratio with the documented 54.6-centimetre measurement reported in Wikipedia's account of the original description.",
+        "Removed the unsubstantiated implication that its teeth held fish without crushing them; retained the supported inference about gripping prey."
+      ],
+      "uncertain": [
+        "The original abstract confirms a distinctive sail supported by partially articulated bones; the covering and purpose of the sail remain uncertain.",
+        "Swimming assistance from the tail is a hypothesis, not a demonstrated performance measurement.",
+        "Wikipedia traces the additional teeth to a 2014 conference report; tooth shape supports possible fish capture, not an exclusive fish diet."
+      ],
+      "level1Differences": []
+    },
+    "ilokelesia": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Coria and Salgado (1998): original Ilokelesia description abstract (CONICET)",
+          "url": "https://bicyt.conicet.gov.ar/fichas/produccion/685151"
+        },
+        {
+          "title": "Ilokelesia: discovery, anatomy, classification, and size estimates (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Ilokelesia"
+        },
+        {
+          "title": "Albian zircon U-Pb crystallization ages from tuff beds in the Candeleros and Huincul formations, Neuquen Basin, Argentina (2026 abstract via OpenAlex)",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.gr.2026.06.020"
+        }
+      ],
+      "fixes": [
+        "Made the revised Early Cretaceous interpretation explicit at Level 2 while retaining the distinction between dating an ash layer and dating the fossil horizon.",
+        "Explained Albian on first use and in the Level 3 glossary; independently confirmed the Huincul ash age of 106.8 million years with 2.2 million years of reported uncertainty.",
+        "Clarified carnivore and family explanations, improved quiz distractors, and replaced the unneeded fossil-database citation with the independently read Wikipedia account."
+      ],
+      "uncertain": [
+        "The 2026 study interprets Huincul as Albian, but its abstract does not directly date the specific Ilokelesia-bearing horizon at Aguada Grande.",
+        "The incomplete skeleton supports anatomical comparisons, not a directly measurable full body length; the nearby Huinculsaurus find does not establish feeding or an encounter."
+      ],
+      "level1Differences": [
+        "Revise or qualify 'early in the Late Cretaceous' in section s4 and the When fact. The independently read 2026 zircon-dating abstract reports a Huincul ash age of 106.8 plus or minus 2.2 million years and interprets the formation as Albian, within the Early Cretaceous. Explain that this revises the formation's age interpretation without directly dating the particular Ilokelesia horizon."
+      ]
+    },
+    "indosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Indosaurus: discovery, preserved skull traits, missing holotype, and taxonomic uncertainty (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Indosaurus"
+        },
+        {
+          "title": "Novas, Agnolin, and Bandyopadhyay (2004): Cretaceous theropods from India, review abstract (Museo Argentino de Ciencias Naturales)",
+          "url": "https://revista.macn.gob.ar/index.php/RevMus/article/view/74"
+        }
+      ],
+      "fixes": [
+        "Added an accessible abelisaurid family explanation and glossary term at Level 2, consistent with the museum review's classification.",
+        "Used past-tense and description-based wording for the missing skull fragment instead of implying it can currently be examined.",
+        "Removed an earlier undefined use of formation so its Level 3 explanation now accompanies its first appearance.",
+        "Improved comparison and evidence-question distractors and added the independently read museum review to both levels."
+      ],
+      "uncertain": [
+        "The original specimen is missing. Wikipedia reports doubts about the name's diagnostic reliability, and the museum review finds insufficient information to resolve possible synonymy with Indosuchus.",
+        "Walking posture and diet are inferred from relatives; no securely identified legs or preserved meal are established by the named skull fragment.",
+        "The approximately 69-to-66-million-year age is a contextual range, not a direct date measured from the skull."
+      ],
+      "level1Differences": []
+    }
+  }
+}

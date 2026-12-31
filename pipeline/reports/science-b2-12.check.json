@@ -1,0 +1,71 @@
+{
+  "wavelength": {
+    "checked": true,
+    "fixes": [
+      "The space between neighboring rings shows one wavelength. -> Measure outward between neighboring rings to find one wavelength. This specifies measurement along the wave's travel direction, not diagonally between rings; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Wavelength",
+      "The distance from one wave crest to the next -> The space between neighboring crests or neighboring troughs. Both matching-point measurements are valid; https://oceanservice.noaa.gov/education/tutorial_currents/media/supp_cur03a.html",
+      "Sources without a direct wave-height reference -> Added NOAA's wave anatomy reference. Compared the summary, all sections, facts, glossary, drawing activity, and all three quiz keys and explanations with Wikipedia, NOAA, and NASA; crest-to-trough height is distinct from wavelength; https://science.nasa.gov/ems/02_anatomy/"
+    ],
+    "unsure": []
+  },
+  "wave-interference": {
+    "checked": true,
+    "fixes": [
+      "For matching ripples, the surface is flat right there. -> At that moment, the water reaches its usual level there. Equal opposing displacements cancel at a point; this does not establish a flat surrounding surface or permanent cancellation; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Wave%20interference",
+      "Yes, away from that flat spot / A flat spot does not erase the other ripples. -> Yes, away from that meeting spot / Cancellation at one spot does not erase the other ripples. Kept quiz wording consistent with local cancellation. Compared the summary, all sections, facts, glossary, overlay activity, and all three quiz keys and explanations against superposition and constructive/destructive interference; https://openstax.org/books/physics/pages/13-3-wave-interaction-superposition-and-interference"
+    ],
+    "unsure": []
+  },
+  "wave-diffraction": {
+    "checked": true,
+    "fixes": [
+      "Sources without a direct supporting diffraction explainer -> Added NASA: Wave Behaviors. Compared the summary, all sections, facts, glossary, pictured ripple-tank activity, and all three quiz keys and explanations with Wikipedia's Diffraction API extract, NASA, and OpenStax. Confirmed edge/gap spreading, sound and light examples, wavelength-sized gaps, and the distinction from refraction; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Diffraction ; https://science.nasa.gov/ems/03_behaviors/ ; https://openstax.org/books/physics/pages/13-3-wave-interaction-superposition-and-interference"
+    ],
+    "unsure": []
+  },
+  "doppler-effect": {
+    "checked": true,
+    "fixes": [
+      "Imagine an ambulance playing one steady siren note. -> Imagine a passing ambulance while you stand still. Its siren keeps making one steady note. Made the stationary listener explicit while preserving the constant emitted note; https://openstax.org/books/physics/pages/14-3-doppler-effect-and-sonic-booms",
+      "Implicit observer assumptions -> Explicit stationary observer. Compared the summary, all sections, facts, glossary, drawing activity, and all three quiz keys and explanations with the fetched sources. Confirmed front/back spacing, unchanged sound speed in still air, received frequency and pitch, pitch versus loudness, Christian Doppler's name, and the light-wave extension; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Doppler%20effect"
+    ],
+    "unsure": []
+  },
+  "electromagnetic-spectrum": {
+    "checked": true,
+    "fixes": [
+      "Being invisible does not make a wave harmful. -> Invisible waves are not all harmful. Avoided suggesting that every invisible wave is harmless; https://science.nasa.gov/ems/01_intro/",
+      "Sunburn statement without adult-help guidance -> Added: Ask a trusted grown-up about staying safe in sunlight. Added EPA's sun-safety reference; https://www.epa.gov/sunsafety/sun-safety-tips",
+      "General spectrum sources only -> Added NASA's Visible Light and Infrared Waves references. Compared the summary, all sections, facts, glossary, spectrum-strip activity, and all three quiz keys and explanations with fetched sources. Confirmed red/infrared and violet/ultraviolet ordering, radio versus gamma wavelengths, the small visible band, infrared detection, and ultraviolet sunburn; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Electromagnetic%20spectrum ; https://science.nasa.gov/ems/09_visiblelight/ ; https://science.nasa.gov/ems/07_infraredwaves/"
+    ],
+    "unsure": []
+  },
+  "conduction-of-heat": {
+    "checked": true,
+    "fixes": [
+      "Their handles stick out of the same warm bowl. -> Their scoops rest in the same warm water. Made the shared heat source and spoon contact clear; updated the first quiz question from in the bowl to in warm water; https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer",
+      "Heat moving through material or between things that touch -> Heat passed between touching particles or touching objects. Distinguished conduction from heat carried by bulk fluid motion; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Thermal%20conduction",
+      "Ambiguous spoon setup -> Explicit shared warm-water contact. Compared the summary, all sections, facts, glossary, room-temperature touch activity, and all three quiz keys and explanations. Confirmed heat-flow direction, stationary solid conduction, metal/wood behavior, insulating handles, and equal initial temperatures despite different touch sensations; https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer"
+    ],
+    "unsure": []
+  },
+  "convection": {
+    "checked": true,
+    "fixes": [
+      "Picture water slowly warming in a pot. -> Picture a pot of water warming from below. Supplied the heating location needed for the next claim about bottom water warming first; https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer",
+      "A cupful weighs less warm than it does cool. -> Compare equal spoonfuls of warm and cool tap water. The warmer spoonful usually weighs a little less. Compared equal volumes rather than implying the same water loses mass when heated; retained usually to avoid treating water's density behavior as universal; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Convection",
+      "Unclear mass-versus-volume comparison -> Explicit equal-volume comparison. Compared the summary, all sections, facts, glossary, circulation drawing, and all three quiz keys and explanations with the fetched sources. Confirmed buoyant warmer-fluid rise, cooler-fluid sinking, air as a fluid, room circulation, and heat carriage in multiple directions; https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer"
+    ],
+    "unsure": []
+  },
+  "thermal-radiation": {
+    "checked": true,
+    "fixes": [
+      "Conduction needs material, while convection needs flowing air or liquid. -> Conduction needs material, while convection needs moving liquid or gas. Included gases other than air; https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer",
+      "Waves that things send out because of their temperature -> Light waves sent out because something has a temperature. Identified thermal radiation as electromagnetic rather than arbitrary waves; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Thermal%20radiation",
+      "A kind of light our eyes cannot see -> Invisible light with wavelengths longer than visible red. Distinguished infrared from other invisible light; added NASA's Infrared Waves reference; https://science.nasa.gov/ems/07_infraredwaves/",
+      "Broad glossary meanings -> More specific radiation and infrared meanings. Compared the summary, all sections, facts, glossary, Sun-to-Earth drawing, and all three quiz keys and explanations with fetched sources. Confirmed vacuum travel, solar energy absorption and warming, human infrared emission, and thermal imaging without visible light; https://science.nasa.gov/ems/02_anatomy/ ; https://science.nasa.gov/ems/07_infraredwaves/"
+    ],
+    "unsure": []
+  }
+}

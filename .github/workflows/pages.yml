@@ -1,0 +1,100 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Check syntax
+        run: |
+          for f in *.js; do node --check "$f"; done
+          for f in js/*.js scripts/{build,topics,topic-assets}.mjs; do node --check "$f"; done
+
+      - name: Check data and photos
+        run: |
+          node <<'EOF'
+          const fs = require('node:fs');
+          const vm = require('node:vm');
+          const window = {};
+          vm.runInNewContext(fs.readFileSync('data.js', 'utf8'), { window });
+          const animals = window.CRITTERS;
+          const credits = JSON.parse(fs.readFileSync('images/credits.json', 'utf8'));
+          const errors = [];
+          if (!Array.isArray(animals) || !animals.length) throw new Error('data.js has no animals');
+          for (const { id, photo } of animals) {
+            if (!photo) {
+              console.log(`::warning::${id} has no photo`);
+              continue;
+            }
+            const file = fs.statSync(photo.src, { throwIfNoEntry: false });
+            if (!/^images\/[^/]+$/.test(photo.src) || !file?.isFile() || !file.size) errors.push(`${id}: missing photo ${photo.src}`);
+            if (credits[id]?.src !== photo.src) errors.push(`${id}: no matching entry in images/credits.json`);
+            if (!photo.artist || !photo.license || (!photo.source && photo.kind !== 'illustration')) errors.push(`${id}: incomplete photo credit`);
+            if (/^cc[ -]by/i.test(photo.license) && !photo.licenseUrl) errors.push(`${id}: missing licence link`);
+          }
+          if (errors.length) {
+            console.error(errors.join('\n'));
+            process.exit(1);
+          }
+          console.log(`${animals.length} animals checked`);
+          EOF
+          node scripts/topic-assets.mjs
+
+      # Blocking fetch makes the build use only committed photos.
+      - name: Check content and that data.js is up to date
+        run: |
+          node --import 'data:text/javascript,globalThis.fetch=async()=>{throw Object.assign(new Error("offline"),{fatal:true})}' scripts/build.mjs --offline
+          node scripts/spanish.mjs
+          node scripts/topics.mjs
+          node scripts/levels.mjs
+          git diff --exit-code --stat -- data.js data-es.js topics.js images
+          test -z "$(git status --porcelain -- levels-index.js levels-data topics-data)" || {
+            git status --short -- levels-index.js levels-data topics-data
+            exit 1
+          }
+
+      - name: Collect site files
+        run: |
+          mkdir _site
+          cp -R *.html *.css *.js images LICENSE LICENSE-CONTENT.md _site/
+          cp -R levels-data js css _site/
+          node scripts/topic-assets.mjs _site
+          if [ -d media ]; then cp -R media _site/; fi
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    # Stay offline until the site has its own domain.
+    if: vars.SITE_DOMAIN != ''
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

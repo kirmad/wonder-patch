@@ -1,0 +1,80 @@
+{
+  "simple-machines": {
+    "checked": true,
+    "fixes": [
+      "\"Small tools can change how you push or pull.\" -> \"Simple machines change how you push or pull.\" Simple machines are not defined by small size. Source: https://en.wikipedia.org/wiki/Simple_machine (English Wikipedia API text fetched).",
+      "\"On a smooth ramp, you can push less hard.\" -> \"On a gentle, smooth ramp, you can push less hard.\" A gentle slope and low friction support the comparison with a straight lift. Sources: https://en.wikipedia.org/wiki/Inclined_plane ; https://openstax.org/books/physics/pages/9-3-simple-machines",
+      "Force meaning \"A push or a pull\" -> \"A push or pull on something\", keeping the meaning concrete and within the sentence-length guidance. Source: https://openstax.org/books/physics/pages/9-3-simple-machines",
+      "Source list without a body-energy reference -> added https://en.wikipedia.org/wiki/Food_energy after fetching its English Wikipedia API text. It supports the body supplying energy for muscular activity. The machine examples, energy and force meanings, force-distance trade, energy conservation, and all three quiz answers were compared with the fetched sources."
+    ],
+    "unsure": []
+  },
+  "levers": {
+    "checked": true,
+    "fixes": [
+      "\"The board tips around a point called a pivot.\" -> \"The board tips around a pivot in its middle.\" and \"A pivot is the point the board turns around.\" Establishing the starting position makes the later pivot comparison definite. Source: https://en.wikipedia.org/wiki/Lever (English Wikipedia API text fetched, force and lever-arm sections).",
+      "\"When you push one end, the other end rises.\" -> \"When you push one end down, the other end rises.\" This specifies the input direction. Source: https://en.wikipedia.org/wiki/Lever",
+      "\"But your hand moves farther than the toy.\" -> \"For the same lift, your hand moves farther than the toy.\" This states the shared lifting task when comparing travel distances. Sources: https://en.wikipedia.org/wiki/Lever ; https://openstax.org/books/physics/pages/9-3-simple-machines",
+      "Pivot glossary wording and the first quiz explanation -> consistent, original explanations of the turning point. The wheelbarrow example, unequal-weight balance, both glossary meanings, and all three quiz answers were also checked against https://en.wikipedia.org/wiki/Lever and https://openstax.org/books/physics/pages/9-3-simple-machines ."
+    ],
+    "unsure": []
+  },
+  "pulleys": {
+    "checked": true,
+    "fixes": [
+      "\"Pull down on the rope, and the flag rises.\" -> \"Pull down on the rope's side away from the flag.\" and \"The flag rises on its side of the pole.\" Pulling the flag's own side downward does not raise it. Sources: https://en.wikipedia.org/wiki/Pulley (English Wikipedia API text fetched) ; https://openstax.org/books/physics/pages/9-3-simple-machines",
+      "\"Draw a tall pole and a rope over it.\" -> draw a pulley on the pole, then a rope over its wheel. The diagram now includes the machine rather than just a rope rubbing over a pole. Sources: https://en.wikipedia.org/wiki/Pulley ; https://openstax.org/books/physics/pages/9-3-simple-machines",
+      "\"Which way does the flag move if you pull down?\" -> \"Which way does the flag move in our example?\" The answer now refers to the specified rope side. Source: https://openstax.org/books/physics/pages/9-3-simple-machines",
+      "Implicit sourcing of examples -> verified flags, blinds, and cranes against https://openstax.org/books/physics/pages/9-3-simple-machines . Compared grooves, fixed and moving pulleys, supporting rope sections, the force-distance trade, both glossary meanings, and all three quiz answers with that source and https://en.wikipedia.org/wiki/Pulley ."
+    ],
+    "unsure": []
+  },
+  "wheels-and-axles": {
+    "checked": true,
+    "fixes": [
+      "Axle meaning \"A rod at the center of a turning part\" -> \"A rod at the center of a wheel or gear\", specifying the supported parts. Source: https://en.wikipedia.org/wiki/Axle (English Wikipedia API text fetched).",
+      "Source list without a reference for stationary versus rotating vehicle axles -> added https://en.wikipedia.org/wiki/Axle after independently checking both arrangements. Also compared the doorknob, force advantage, unequal edge travel, shared rotation, wagon observations, and all three quiz answers with https://en.wikipedia.org/wiki/Wheel_and_axle (English Wikipedia API text fetched) and https://openstax.org/books/physics/pages/9-3-simple-machines ."
+    ],
+    "unsure": []
+  },
+  "ramps": {
+    "checked": true,
+    "fixes": [
+      "\"Rolling it up a smooth ramp takes a gentler push.\" -> \"Rolling it up a gentle, smooth ramp takes a gentler push.\" A smooth surface alone does not adequately specify the low-effort comparison. Sources: https://en.wikipedia.org/wiki/Inclined_plane (English Wikipedia API text fetched, slope and frictionless-plane sections) ; https://openstax.org/books/physics/pages/9-3-simple-machines",
+      "\"A ramp can give wheelchairs a smooth way in.\" -> \"People using wheelchairs can enter along a ramp.\" The matching quiz explanation now uses the same person-centered wording. Source: https://en.wikipedia.org/wiki/Inclined_plane",
+      "Implicit sourcing of observations -> compared the flat sloping shape, slope meaning, loading and access examples, toy-ramp activity, same-height distance comparison, and all three quiz answers with https://en.wikipedia.org/wiki/Inclined_plane and https://openstax.org/books/physics/pages/9-3-simple-machines . No dates or numerical measurements appear."
+    ],
+    "unsure": []
+  },
+  "wedges": {
+    "checked": true,
+    "fixes": [
+      "Doorstop explanation based only on filling a gap -> added \"Its rubber grips the floor and door.\" and \"This grip between touching surfaces is called friction.\" The second quiz explanation now mentions grip. A wedge-shaped doorstop holds largely because of friction, not merely occupied space. Source: https://en.wikipedia.org/wiki/Wedge_(mechanical_device) (English Wikipedia API text fetched, holding-objects section).",
+      "Wedge meaning \"A tool that gets thicker from one end\" -> \"A sloping tool with a thin end and a thick end\"; snug meaning -> \"Fitting tightly into a small space\". These make the geometry concrete and preserve short wording. Source: https://en.wikipedia.org/wiki/Wedge_(mechanical_device)",
+      "No friction glossary entry -> added \"A force that resists sliding between touching surfaces\" and https://en.wikipedia.org/wiki/Friction after fetching its English Wikipedia API text.",
+      "\"A knife has a sharp edge that acts as a wedge.\" -> \"A knife's sharp blade also works as a wedge.\" The shorter wording preserves the verified cutting example. Compared thin-end entry, holding, separating, moving-wedge versus stationary-ramp examples, all glossary meanings, and all three quiz answers with https://en.wikipedia.org/wiki/Wedge_(mechanical_device) and https://openstax.org/books/physics/pages/9-3-simple-machines . The activity remains observation of a loose rubber doorstop, not handling a sharp tool."
+    ],
+    "unsure": []
+  },
+  "screws": {
+    "checked": true,
+    "fixes": [
+      "\"That curling shape is a spiral.\" -> \"The raised line climbs as it circles around.\" Replaced spiral-based thread wording throughout, including the first quiz explanation, and removed the spiral glossary entry. Threads follow a helix around a cylinder; the replacement describes that shape without another difficult term. Source: https://en.wikipedia.org/wiki/Screw_mechanism (English Wikipedia API text fetched).",
+      "\"It goes deeper into wood as it turns.\" -> \"Turn it one way, and it goes into wood.\" and \"Turn it the other way, and it comes out.\" The original omitted the reverse direction. Source: https://en.wikipedia.org/wiki/Screw_mechanism",
+      "\"Find a lid from a plastic jar.\" -> \"Ask a grown-up for a clean plastic jar lid.\" Added \"Leave sharp screws for grown-ups to handle.\" and specified a clean lid in the activity. This keeps the observation with a clean lid rather than inviting children to handle sharp screws.",
+      "\"That tube is a shape called a cylinder.\" -> \"The tube has a cylinder's round shape.\" Cylinder meaning -> \"A shape with two matching round ends and straight sides\"; threads meaning -> \"Raised lines that climb around a screw or lid\". Sources: https://en.wikipedia.org/wiki/Cylinder (English Wikipedia API text fetched) ; https://en.wikipedia.org/wiki/Screw_mechanism",
+      "Source list without a cylinder reference -> added https://en.wikipedia.org/wiki/Cylinder . Compared jar-lid engagement, turn-to-straight motion, wood fastening, the wrapped-ramp model, both remaining glossary meanings, and all three quiz answers with https://en.wikipedia.org/wiki/Screw_mechanism and https://openstax.org/books/physics/pages/9-3-simple-machines ."
+    ],
+    "unsure": []
+  },
+  "gears": {
+    "checked": true,
+    "fixes": [
+      "\"Two wheels that mesh edge to edge turn opposite ways.\" -> \"Picture two flat gears touching at their outer edges.\" and \"They turn in opposite directions as their teeth push.\" Restricted the example to external, side-by-side gears rather than implying every gear arrangement reverses direction. The turns fact and direction quiz now refer to this example. Source: https://en.wikipedia.org/wiki/Gear (English Wikipedia API text fetched, introduction and internal/external gear sections).",
+      "\"A small gear usually has fewer teeth.\" -> \"Picture two matching gears, one small and one big.\" and \"The smaller gear has fewer teeth than the bigger gear.\" The speed comparison now explicitly concerns a matching meshing pair; unrelated gears need not have the same tooth size. Source: https://en.wikipedia.org/wiki/Gear",
+      "\"The bigger gear makes fewer turns in that time.\" -> \"When they mesh, the bigger gear makes fewer turns.\" This ties the tooth-count and speed comparison to engagement. Source: https://en.wikipedia.org/wiki/Gear",
+      "Source list with only a general gear article -> added https://en.wikipedia.org/wiki/Mechanical_watch after fetching its English Wikipedia API text to verify gears moving timepiece hands. Compared toy examples, tooth engagement, both glossary meanings, the greater-tooth-count speed relationship, and all three quiz answers with the fetched gear article. The activity remains a picture observation with fingers kept away from movable gears."
+    ],
+    "unsure": []
+  }
+}

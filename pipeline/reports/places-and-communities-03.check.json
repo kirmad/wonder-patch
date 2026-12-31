@@ -1,0 +1,65 @@
+{
+  "globes": {
+    "checked": true,
+    "fixes": [
+      "A globe is a round model of Earth. -> An Earth globe is a small, round model. / Other globes show stars or different worlds. Distinguishes Earth globes from celestial and other planetary globes; the same source supports land, oceans, cities, raised relief, and the contrast with flat-map distortion: https://en.wikipedia.org/wiki/Globe",
+      "model: a copy that shows what something is like -> an object that shows what something is like; surface: the outside of something -> the outer part of an object. Keeps the meanings concrete without implying an exact copy, and uses five or more words per definition: https://en.wikipedia.org/wiki/Globe"
+    ],
+    "unsure": []
+  },
+  "north-south-east-and-west": {
+    "checked": true,
+    "fixes": [
+      "Turn the map so both gates are in the same direction. -> Find the gate's symbol on your map. / Turn your map until its gate points toward the real gate. Separates the map symbol from the actual landmark and shortens the instruction. Read alongside the preceding instruction to locate yourself on the map. Ordnance Survey describes locating yourself before rotating the map to align visible landmarks: https://www.ordnancesurvey.co.uk/documents/resources/map-reading.pdf ; north need not be at the top: https://en.wikipedia.org/wiki/Map_orientation",
+      "Face the swings and then turn the other way. -> Stay in place and face the swings. / Turn around, without walking to another spot. Makes the fixed position explicit so the following east/west statement remains true. Checked the four direction names, abbreviations, opposite pairs, and northeast against https://en.wikipedia.org/wiki/Cardinal_direction",
+      "opposite: going the other way -> pointing the other way from something. Defines the directional use in a longer, concrete phrase: https://en.wikipedia.org/wiki/Cardinal_direction"
+    ],
+    "unsure": []
+  },
+  "map-scale": {
+    "checked": true,
+    "fixes": [
+      "Picture a small map of your classroom. -> Picture a classroom map drawn to one scale. Makes the consistent-scale assumption explicit before comparing straight distances. Checked scale-bar meaning, the distance and scale definitions, and the classroom comparison against the source's treatment of small-area scale drawings: https://en.wikipedia.org/wiki/Scale_(map)"
+    ],
+    "unsure": []
+  },
+  "map-keys-and-symbols": {
+    "checked": true,
+    "fixes": [
+      "Quiz distractor On the map's border -> Inside a shoe; also shortened the chair distractor. A key can appear at the border, so the former choice was not reliably wrong. Checked the key/legend meaning, picture/color/line symbols, variable symbol choices, glossary, and picture-key activity against https://en.wikipedia.org/wiki/Map_symbol",
+      "Single general source for map symbols -> added a National Park Service example with green parkland, patterned trail lines, and picnic symbols: https://www.nps.gov/cuva/planyourvisit/trail-maps.htm"
+    ],
+    "unsure": []
+  },
+  "comparing-island-sizes": {
+    "checked": true,
+    "fixes": [
+      "For a fair comparison, use outlines at the same scale. / Matching scales let you compare how much space shapes fill. -> Explain that flat maps can stretch land areas differently; use equal-area maps with matching scales. Updated the sections, quiz question and explanation, and source list. The activity now uses cutouts from one equal-area map to avoid mismatched map scales. Removed reliance on scale-bar matching, since distance scale varies across large maps. Matching nominal distance scales alone do not guarantee comparable areas: https://en.wikipedia.org/wiki/Scale_(map) and https://en.wikipedia.org/wiki/Map_projection",
+      "Greenland is the world's largest island. -> Greenland is the largest island when continents are counted separately. Added the Australia example to explain that convention. Checked Greenland > Borneo > Madagascar against the ranking table fetched separately through the Wikipedia parse API, because plain-text extracts omit its rows: https://en.wikipedia.org/wiki/List_of_islands_by_area and https://en.wikipedia.org/wiki/Island",
+      "Single island-ranking source for the three-country fact -> added Wikipedia: Borneo after independently checking that Brunei, Indonesia, and Malaysia share the island: https://en.wikipedia.org/wiki/Borneo"
+    ],
+    "unsure": []
+  },
+  "firefighters": {
+    "checked": true,
+    "fixes": [
+      "Sound-only smoke-alarm explanation -> retained the sound explanation and added Some alarms use flashing lights to warn people, too. Includes alarms for people with hearing loss and adds the supporting source: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/"
+    ],
+    "unsure": []
+  },
+  "librarians": {
+    "checked": true,
+    "fixes": [
+      "Who can suggest a story about something you like? -> Whose job includes helping people find library stories? Asks about a job responsibility rather than implying other people cannot suggest stories. Checked school/public libraries, borrowing, catalogs, reference help, recordings, story programs, and reading clubs against https://en.wikipedia.org/wiki/Librarian and https://www.onetonline.org/link/summary/25-4022.00"
+    ],
+    "unsure": []
+  },
+  "nurses": {
+    "checked": true,
+    "fixes": [
+      "Where might a nurse work during a school day? -> Which workplace appears in this nurse story? Anchors the answer to the text rather than ruling out possible nursing work in other settings. What might a nurse ask a patient? -> Which question helps a nurse learn about pain? Specifies the clinical purpose because nurses can also ask ordinary questions. Checked workplaces, listening and assessment, patient education, team communication, records, and glossary meanings against https://en.wikipedia.org/wiki/Nursing and https://www.onetonline.org/link/summary/29-1141.00",
+      "patients: people getting health care -> people who are getting health care. Keeps the definition simple and at least five words long: https://en.wikipedia.org/wiki/Nursing"
+    ],
+    "unsure": []
+  }
+}

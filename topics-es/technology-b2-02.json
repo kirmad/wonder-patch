@@ -1,0 +1,363 @@
+{
+  "feedback-in-machines": {
+    "name": "Máquinas que revisan lo que pasó",
+    "summary": "Un robot puede revisar su camino y corregir su giro.",
+    "sections": {
+      "s1": [
+        "Imagina dos pequeños robots que siguen una línea oscura.",
+        "Uno revisa la línea mientras avanza.",
+        "El otro hace los mismos giros cada vez."
+      ],
+      "s2": [
+        "Los dos robots buscan seguir la línea.",
+        "Ambos resbalan al llegar a una parte lisa.",
+        "Ahora los dos apuntan lejos de la línea."
+      ],
+      "s3": [
+        "El primer robot usa un sensor para encontrar la línea.",
+        "Una nueva lectura muestra dónde está la línea ahora.",
+        "El robot usa esa lectura para regresar al camino.",
+        "Usar esa lectura para corregir su camino es retroalimentación."
+      ],
+      "s4": [
+        "El segundo robot hace su siguiente giro planeado.",
+        "No revisa dónde está la línea.",
+        "Repetir un giro no es lo mismo que revisar."
+      ],
+      "s5": [
+        "Después de girar, el primer robot revisa la línea otra vez.",
+        "Así descubre si el giro funcionó.",
+        "Quienes hacen robots pueden probar esto en un camino curvo."
+      ]
+    },
+    "facts": [
+      {"label": "Información nueva", "value": "El sensor indica al robot dónde está la línea ahora."},
+      {"label": "Otra revisión", "value": "El robot puede tomar otra lectura después de girar."}
+    ],
+    "words": {
+      "sensor": "Una pieza que detecta algo y envía una lectura",
+      "retroalimentación": "Información sobre un resultado que guía el siguiente paso"
+    },
+    "quiz": [
+      {"q": "¿Por qué ambos robots apuntan hacia otro lado?", "choices": ["Resbalan", "La línea se mueve", "Se detienen"], "why": "Ambos robots resbalan en la parte lisa."},
+      {"q": "¿Cómo encuentra la línea el primer robot?", "choices": ["Hace un giro fijo", "Sigue un sonido", "Usa un sensor"], "why": "El sensor encuentra dónde está la línea ahora."},
+      {"q": "¿Qué hace el primer robot después de girar?", "choices": ["Borra la línea", "Revisa la línea otra vez", "Se apaga"], "why": "Otra revisión le ayuda a saber si funcionó el giro."}
+    ],
+    "tryIt": "Dibuja un camino y regresa tu dedo si se desvía."
+  },
+  "factory-robots": {
+    "name": "Robots en una línea de fábrica",
+    "summary": "Un brazo robótico puede llevar piezas por una línea de fábrica.",
+    "sections": {
+      "s1": [
+        "Una línea de fábrica tiene varios lugares de trabajo.",
+        "Cada lugar tiene su propia tarea.",
+        "Un brazo robótico alcanza dos de estos lugares."
+      ],
+      "s2": [
+        "Una pieza pequeña espera en la primera estación.",
+        "El robot la recoge allí.",
+        "Deja la pieza en una bandeja en la siguiente estación."
+      ],
+      "s3": [
+        "El robot sigue los pasos que indican las personas.",
+        "Su pinza se cierra alrededor de la pieza.",
+        "El brazo gira y la pinza abre sobre la bandeja.",
+        "El brazo puede colocar piezas casi en el mismo sitio."
+      ],
+      "s4": [
+        "Hacer bien una tarea no le enseña todas las demás.",
+        "Un brazo en movimiento puede golpear a alguien cercano.",
+        "Una cerca de seguridad ayuda a mantener alejadas a las personas.",
+        "Los trabajadores también revisan que funcionen los controles de seguridad."
+      ],
+      "s5": [
+        "Una pieza nueva podría necesitar una pinza diferente.",
+        "Los trabajadores prueban herramientas nuevas antes de usarlas."
+      ]
+    },
+    "facts": [
+      {"label": "El recorrido", "value": "El robot lleva piezas entre dos estaciones de trabajo."},
+      {"label": "Cerca de seguridad", "value": "Una cerca puede alejar a las personas de piezas móviles."}
+    ],
+    "words": {
+      "estación": "Un lugar para hacer un paso de una tarea",
+      "pinza": "Una pieza del robot que sostiene cosas"
+    },
+    "quiz": [
+      {"q": "¿Dónde pone la pieza el robot?", "choices": ["En el piso", "En una bandeja", "En una cerca"], "why": "La bandeja espera en la siguiente estación."},
+      {"q": "¿Qué sostiene la pieza mientras gira el brazo?", "choices": ["La pinza", "La bandeja", "La cerca"], "why": "La pinza se cierra alrededor de la pieza para llevarla."},
+      {"q": "¿Qué ayuda a mantener a las personas lejos del brazo?", "choices": ["Una bandeja nueva", "Una pieza más grande", "Una cerca de seguridad"], "why": "La cerca ayuda a alejar a las personas del brazo móvil."}
+    ],
+    "tryIt": "Dibuja dos estaciones y traza el camino de una pieza."
+  },
+  "robotic-prostheses": {
+    "name": "Prótesis de extremidades que responden a señales",
+    "summary": "Algunas manos con motor se mueven cuando una persona contrae un músculo.",
+    "sections": {
+      "s1": [
+        "Una prótesis puede ocupar el lugar de una mano.",
+        "Algunas personas usan una para ayudarles a sostener cosas."
+      ],
+      "s2": [
+        "Un tipo de mano con motor tiene dedos móviles.",
+        "Los dedos pueden cerrarse alrededor de una taza.",
+        "Una batería da energía a la mano para moverse."
+      ],
+      "s3": [
+        "Imagina cuatro pasos unidos por flechas.",
+        "Primero, un músculo se contrae y produce diminutas señales eléctricas.",
+        "Luego, un sensor sobre la piel detecta cada señal.",
+        "Un chip las lee y un motor mueve los dedos."
+      ],
+      "s4": [
+        "No toda prótesis necesita una batería o un motor.",
+        "Algunas herramientas usan un cable que mueve el hombro.",
+        "Cada persona elige herramientas que se ajustan a su vida.",
+        "Algunas personas eligen no usar una."
+      ],
+      "s5": [
+        "Los diseñadores buscan maneras de hacer más ligeras estas manos.",
+        "Quienes usan las herramientas pueden decirles qué les ayuda.",
+        "Pregunta a una persona adulta de confianza sobre tus herramientas."
+      ]
+    },
+    "facts": [
+      {"label": "Energía para moverse", "value": "La señal guía la mano, pero la batería da energía."},
+      {"label": "Sin batería", "value": "Algunas herramientas se mueven cuando la persona jala un cable."}
+    ],
+    "words": {
+      "prótesis": "Una herramienta que ocupa el lugar de una parte del cuerpo",
+      "señal": "Un dato que algo envía",
+      "motor": "Un aparato que usa energía para mover piezas"
+    },
+    "quiz": [
+      {"q": "¿Qué detecta la señal del músculo?", "choices": ["La taza", "Los dedos", "El sensor"], "why": "Un sensor sobre la piel detecta la señal."},
+      {"q": "¿Qué pieza mueve los dedos de la mano?", "choices": ["El motor", "El cable", "La taza"], "why": "El chip lee la señal y el motor se mueve."},
+      {"q": "¿Toda prótesis necesita un motor?", "choices": ["Sí, siempre", "No, algunas no", "Solo si es nueva"], "why": "Algunas herramientas funcionan con un cable en su lugar."}
+    ],
+    "tryIt": "Dibuja flechas que unan músculo, sensor, chip y mano móvil."
+  },
+  "polymers": {
+    "name": "Polímeros: materiales de cadenas largas",
+    "summary": "Pequeñas piezas repetidas se unen y forman largas cadenas de polímero.",
+    "sections": {
+      "s1": [
+        "Imagina un largo collar de cuentas diminutas.",
+        "Una cadena de polímero tiene piezas repetidas, como ese collar.",
+        "Las cadenas reales de polímero son demasiado pequeñas para verlas."
+      ],
+      "s2": [
+        "Algunos materiales de polímero se doblan como una envoltura delgada.",
+        "Otros son rígidos, como un tubo grueso de plástico."
+      ],
+      "s3": [
+        "Algunas cadenas tienen ramas como pequeños caminos laterales.",
+        "Las ramas pueden impedir que las cadenas se junten mucho.",
+        "En un tipo de plástico, esto facilita que se doble.",
+        "En ese plástico, las cadenas más rectas se juntan y endurecen."
+      ],
+      "s4": [
+        "No todos los polímeros son plásticos que desechamos.",
+        "El algodón contiene un polímero natural llamado celulosa.",
+        "Sus fibras sirven para fabricar tela."
+      ],
+      "s5": [
+        "Quienes fabrican materiales pueden cambiar la forma de las cadenas.",
+        "Pueden hacer envolturas suaves o tubos rígidos."
+      ]
+    },
+    "facts": [
+      {"label": "Piezas repetidas", "value": "Muchas piezas pequeñas se unen para formar cada cadena larga."},
+      {"label": "En la naturaleza", "value": "La celulosa forma parte de las fibras del algodón."}
+    ],
+    "words": {
+      "polímero": "Un material hecho de cadenas largas de piezas repetidas",
+      "celulosa": "Un polímero natural que se encuentra en las plantas"
+    },
+    "quiz": [
+      {"q": "¿Qué forma una cadena de polímero?", "choices": ["Piezas diminutas repetidas", "Camisas enteras de algodón", "Pequeñas gotas de agua"], "why": "Muchas piezas diminutas se repiten a lo largo de la cadena."},
+      {"q": "¿Qué puede impedir que las cadenas se junten mucho?", "choices": ["Su color", "Sus ramas", "Su nombre"], "why": "Las ramas laterales pueden estorbar."},
+      {"q": "¿Dónde encuentras celulosa en la naturaleza?", "choices": ["En una ventana de vidrio", "En una cuchara de metal", "En el algodón"], "why": "El algodón contiene un polímero natural llamado celulosa."}
+    ],
+    "tryIt": "Dibuja dos filas de puntos y añade ramas a una."
+  },
+  "composite-materials": {
+    "name": "Combinar materiales para una tarea",
+    "summary": "Dos materiales pueden trabajar juntos en un cuadro ligero de bicicleta.",
+    "sections": {
+      "s1": [
+        "Algunos cuadros de bicicleta usan un material llamado compuesto.",
+        "Un compuesto reúne distintos materiales para una tarea."
+      ],
+      "s2": [
+        "El cuadro mantiene unida la bicicleta.",
+        "Debe mantenerse rígido sin pesar mucho.",
+        "Unas fibras delgadas de carbono ayudan a darle rigidez."
+      ],
+      "s3": [
+        "Un dibujo en corte muestra la pared de un tubo.",
+        "Busca las fibras delgadas dentro de la resina sólida.",
+        "La resina rodea las fibras y las sostiene en su lugar.",
+        "Las fibras y la resina siguen siendo dos materiales distintos."
+      ],
+      "s4": [
+        "Unir materiales no crea un nuevo elemento químico.",
+        "Las fibras y la resina siguen haciendo distintas tareas.",
+        "No todos los cuadros de bicicleta usan estos dos materiales."
+      ],
+      "s5": [
+        "Los diseñadores pueden colocar fibras en distintas direcciones.",
+        "Eligen direcciones que ayudan al cuadro a resistir dobleces."
+      ]
+    },
+    "facts": [
+      {"label": "Fibras", "value": "Las fibras de carbono ayudan a crear un cuadro ligero y rígido."},
+      {"label": "Alrededor de las fibras", "value": "La resina llena espacios y mantiene unidas las fibras."}
+    ],
+    "words": {
+      "compuesto": "Un material con partes distintas que permanecen separadas y trabajan juntas",
+      "corte": "Un dibujo que muestra el interior de algo",
+      "resina": "Un material que puede endurecerse alrededor de las fibras"
+    },
+    "quiz": [
+      {"q": "¿Qué muestra el dibujo en corte?", "choices": ["Un camino para bicicletas", "Una llanta inflada", "La pared de un tubo del cuadro"], "why": "El dibujo muestra el interior de la pared del tubo."},
+      {"q": "¿Qué sostiene las fibras en su lugar?", "choices": ["La resina", "Las ruedas", "Los pedales"], "why": "La resina rodea las fibras y las mantiene juntas."},
+      {"q": "¿Qué pasa cuando se unen los materiales?", "choices": ["Se vuelven un solo elemento", "Siguen siendo materiales distintos", "Las fibras desaparecen"], "why": "Las fibras y la resina siguen haciendo distintas tareas."}
+    ],
+    "tryIt": "Dibuja una pared de tubo con fibras dentro de resina sombreada."
+  },
+  "elastomers": {
+    "name": "Materiales gomosos que recuperan su forma",
+    "summary": "Un aro gomoso puede aplastarse y luego redondearse otra vez.",
+    "sections": {
+      "s1": [
+        "Imagina dos aros del mismo tamaño y forma.",
+        "Un aro es gomoso y el otro es plástico duro.",
+        "El aro gomoso usa un material llamado elastómero."
+      ],
+      "s2": [
+        "El aro gomoso se aplasta si lo presionas suavemente.",
+        "El aro de plástico duro casi no cambia de forma.",
+        "Cuando lo sueltas, el aro gomoso vuelve a redondearse."
+      ],
+      "s3": [
+        "Un elastómero tiene cadenas largas que pueden cambiar de forma.",
+        "Las uniones entre cadenas ayudan a mantener unido el material.",
+        "Al estirarlo, las cadenas se enderezan un poco.",
+        "Al soltarlo, las cadenas vuelven a enrollarse."
+      ],
+      "s4": [
+        "Un aro gomoso se aplasta entre dos piezas.",
+        "Allí puede ayudar a impedir que se escape agua.",
+        "Si jalas muy fuerte, el material gomoso puede romperse."
+      ],
+      "s5": [
+        "Los fabricantes pueden probar distintos materiales gomosos para un sello.",
+        "Revisan cuál material encaja en el espacio y dura más."
+      ]
+    },
+    "facts": [
+      {"label": "Misma forma", "value": "Dos aros pueden actuar distinto si sus materiales son diferentes."},
+      {"label": "Ajuste apretado", "value": "Un sello gomoso ayuda a impedir que escape agua por una tapa."}
+    ],
+    "words": {
+      "elastómero": "Un material gomoso que puede recuperar su forma",
+      "sello": "Una pieza que ayuda a cerrar un espacio"
+    },
+    "quiz": [
+      {"q": "¿Qué aro se aplasta con una presión suave?", "choices": ["El aro de plástico duro", "El aro gomoso", "Ninguno de los dos"], "why": "El material gomoso cambia de forma más fácilmente."},
+      {"q": "¿Qué hacen las cadenas al estirarse?", "choices": ["Se endurecen", "Se enrollan más", "Se enderezan un poco"], "why": "Al estirar el material, las cadenas se enderezan un poco."},
+      {"q": "¿Por qué poner un aro gomoso en un espacio?", "choices": ["Para ayudar a detener fugas", "Para hacer un sonido", "Para cambiar el color"], "why": "Un aro gomoso puede ajustarse bien al espacio."}
+    ],
+    "tryIt": "Pide una goma de borrar limpia y suave a una persona adulta. Presiónala suavemente y observa cómo recupera su forma."
+  },
+  "shape-memory-alloys": {
+    "name": "Metal que recupera una forma elegida",
+    "summary": "Un alambre especial puede volver a enrollarse al calentarse.",
+    "sections": {
+      "s1": [
+        "Una aleación mezcla un metal con otros elementos.",
+        "Un elemento es una sustancia básica, como el hierro.",
+        "Algunas aleaciones recuperan una forma que eligen las personas."
+      ],
+      "s2": [
+        "Imagina un alambre entrenado para formar un aro.",
+        "En el siguiente dibujo, alguien lo endereza suavemente mientras está frío.",
+        "En el último dibujo, el calor hace regresar el aro."
+      ],
+      "s3": [
+        "Pequeñas partes dentro del metal cambian su manera de ordenarse.",
+        "Cuando el alambre se calienta bastante, cambia su organización.",
+        "Ese cambio hace que recupere su forma entrenada."
+      ],
+      "s4": [
+        "Un alambre común permanece doblado cuando pierde su forma.",
+        "Usa dibujos para explorar la idea sin metal caliente."
+      ],
+      "s5": [
+        "Los ingenieros probaron estas aleaciones en alas de avión.",
+        "En una prueba, una aleación caliente levantó una aleta pequeña."
+      ]
+    },
+    "facts": [
+      {"label": "Forma elegida", "value": "Las personas pueden entrenar alambre especial para recuperar un aro."},
+      {"label": "Sigue sólido", "value": "El alambre especial cambia de forma sin derretirse."}
+    ],
+    "words": {
+      "aleación": "Una mezcla de metales, o de metal con otros elementos",
+      "forma entrenada": "La forma que recupera un metal especial con calor"
+    },
+    "quiz": [
+      {"q": "¿Qué forma eligen las personas para este alambre?", "choices": ["Un cuadrado", "Un zigzag", "Un aro"], "why": "El alambre está entrenado para enrollarse y formar un aro."},
+      {"q": "¿Qué hace que regrese el aro de alambre?", "choices": ["El calor", "Un color brillante", "Un sonido fuerte"], "why": "El alambre vuelve a enrollarse cuando se calienta lo suficiente."},
+      {"q": "¿Qué puede levantar la aleación en un ala?", "choices": ["Un avión entero", "Una aleta pequeña", "Una rueda"], "why": "En la prueba, una aleación caliente levantó una aleta."}
+    ],
+    "tryIt": "Dibuja tres cuadros con el aro, el alambre recto y el aro."
+  },
+  "smart-windows": {
+    "name": "Ventanas que pueden cambiar de tono",
+    "summary": "Una ventana inteligente puede oscurecerse sin cerrar una cortina.",
+    "sections": {
+      "s1": [
+        "Imagina un vidrio transparente junto a un escritorio soleado.",
+        "Ahora imagina el mismo vidrio con un tono oscuro.",
+        "Este tipo sigue siendo transparente cuando su tono se oscurece."
+      ],
+      "s2": [
+        "El modo claro deja pasar más luz al escritorio.",
+        "El modo oscuro puede suavizar el resplandor brillante.",
+        "También puede dejar afuera parte del calor del sol."
+      ],
+      "s3": [
+        "Un interruptor puede controlar un tipo de ventana inteligente.",
+        "La electricidad cambia cuánta luz pasa por una capa delgada.",
+        "Otro tipo cambia de tono cuando se calienta."
+      ],
+      "s4": [
+        "Elige el modo más claro si quieres más luz natural.",
+        "El modo oscuro ayuda cuando la luz solar molesta.",
+        "Cambiar de tono no significa que la ventana produzca electricidad."
+      ],
+      "s5": [
+        "Científicos probaron ventanas que cambiaban de tono y producían electricidad.",
+        "Esas ventanas producían electricidad con energía de la luz solar."
+      ]
+    },
+    "facts": [
+      {"label": "El mismo vidrio", "value": "Un vidrio puede tener un modo claro y otro oscuro."},
+      {"label": "Distintos diseños", "value": "Algunos vidrios cambian con electricidad y otros con calor."}
+    ],
+    "words": {
+      "vidrio": "Una lámina de cristal en una ventana",
+      "tono": "Una coloración que puede hacer que el vidrio parezca más oscuro",
+      "resplandor": "Una luz brillante que dificulta ver"
+    },
+    "quiz": [
+      {"q": "¿Qué modo deja pasar más luz natural?", "choices": ["El modo oscuro", "El modo claro", "Ambos dejan pasar lo mismo"], "why": "Pasa más luz por el vidrio cuando está claro."},
+      {"q": "Además de la electricidad, ¿qué puede cambiar algunos vidrios?", "choices": ["Un sonido fuerte", "Una gota de lluvia", "El calor"], "why": "Algunas ventanas inteligentes cambian de tono al calentarse."},
+      {"q": "¿Toda ventana que cambia de tono produce electricidad?", "choices": ["No, cambiar de tono es otra tarea", "Sí, todas lo hacen", "Solo si la ventana se abre"], "why": "Un vidrio puede cambiar de tono sin producir electricidad."}
+    ],
+    "tryIt": "Dibuja dos veces la misma ventana y sombrea solo un vidrio."
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "digest": "49ed7bf195367db7cc1b03683e60711e95401c3cbe16b93a700a3c5f75fe1ec0",
+  "entries": {
+    "commersons-dolphin": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Commerson's dolphin",
+          "url": "https://animaldiversity.org/accounts/Cephalorhynchus_commersonii/"
+        },
+        {
+          "title": "WoRMS: accepted Cephalorhynchus commersonii classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Cephalorhynchus%20commersonii?like=false&marine_only=true"
+        },
+        {
+          "title": "WoRMS: accepted Commerson's dolphin subspecies",
+          "url": "https://www.marinespecies.org/rest/AphiaChildrenByAphiaID/254976?marine_only=true"
+        },
+        {
+          "title": "Wikipedia: Commerson's dolphin, resolved MediaWiki extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Commerson%27s+dolphin%7CHeaviside%27s+dolphin%7CHector%27s+dolphin%7CNorthern+right+whale+dolphin%7CSouthern+right+whale+dolphin"
+        }
+      ],
+      "fixes": [
+        "Added a Level 2 explanation of why age affects color-based identification, consistent with ADW's calf and regional descriptions.",
+        "Replaced weak quiz distractors, distinguished bow waves from water movement behind a boat, and made the evidence description refer to the species account actually read.",
+        "Confirmed the species-wide scope and both accepted subspecies in WoRMS; retained Mammalia, Cetartiodactyla, and Delphinidae."
+      ],
+      "uncertain": [
+        "ADW calls wild nursing duration unknown but elsewhere gives about nine months; retained the conservative unknown-duration wording.",
+        "The 53-animal diet sample describes Tierra del Fuego, not Kerguelen. Seasonal diet changes near Kerguelen and a feeding advantage from rolling remain unresolved in the references read."
+      ],
+      "level1Differences": []
+    },
+    "chilean-dolphin": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Chilean dolphin",
+          "url": "https://animaldiversity.org/accounts/Cephalorhynchus_eutropia/"
+        },
+        {
+          "title": "Perez et al. (2024): Mapping the Future: Revealing Habitat Preferences and Patterns of the Endangered Chilean Dolphin in Seno Skyring, Patagonia",
+          "url": "https://doi.org/10.3390/biology13070514"
+        },
+        {
+          "title": "WoRMS: accepted Cephalorhynchus eutropia classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Cephalorhynchus%20eutropia?like=false&marine_only=true"
+        },
+        {
+          "title": "Wikipedia: Chilean dolphin, MediaWiki extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Commerson%27s+dolphin%7CChilean+dolphin%7CHeaviside%27s+dolphin%7CHector%27s+dolphin%7CNorthern+right+whale+dolphin%7CSouthern+right+whale+dolphin"
+        }
+      ],
+      "fixes": [
+        "Changed the six-kilometer statement to describe modeled local occurrence rather than measured movements or a species-wide travel limit, following the 2024 study.",
+        "Improved photographic-evidence and uncertain-identification quiz distractors without changing the supported answer keys.",
+        "Confirmed the Chile-endemic species scope and all four science fields against ADW and WoRMS."
+      ],
+      "uncertain": [
+        "The Seno Skyring study explicitly cannot distinguish direct attraction to salmon farms from coincident habitat preferences; retained correlation-versus-causation cautions.",
+        "A sighting near a hatchery does not establish salmon consumption. ADW describes salmon feeding as possible and says longevity is undetermined."
+      ],
+      "level1Differences": [
+        "Qualify the claim that dolphins usually stay within 500 meters of shore as a generalization, not a rule for every population. The 2024 Seno Skyring study models higher occurrence within six kilometers; these different summaries do not establish a universal shore-distance boundary."
+      ]
+    },
+    "heavisides-dolphin": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Heaviside's dolphin",
+          "url": "https://animaldiversity.org/accounts/Cephalorhynchus_heavisidii/"
+        },
+        {
+          "title": "Martin et al. (2018): Heaviside's dolphins relax acoustic crypsis to increase communication range, complete abstract via Europe PMC",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1098/rspb.2018.1178&format=json&resultType=core"
+        },
+        {
+          "title": "Gopal et al. (2019): Patterns of geographic variation between mitochondrial and nuclear markers in Heaviside's dolphins, complete abstract via Europe PMC",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1111/1749-4877.12380&format=json&resultType=core"
+        },
+        {
+          "title": "Wikipedia: Heaviside's dolphin, MediaWiki extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Heaviside%27s+dolphin"
+        },
+        {
+          "title": "WoRMS: accepted Cephalorhynchus heavisidii classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Cephalorhynchus%20heavisidii?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Replaced the precise 1.74-meter average with an approximate adult length because published size summaries conflict.",
+        "Removed the firm ten-to-eleven-month pregnancy statement: ADW gives that duration, while the other account describes gestation as unknown.",
+        "Added the genetic study's verified sampling scope: 395 skin samples, seven sites, and 1,650 kilometers between South Africa and Namibia; defined DNA before using it.",
+        "Explained kilohertz, strengthened quiz distractors, and replaced blocked publisher links with the complete research abstracts actually read.",
+        "Confirmed the accepted species name, class, order, and family directly in WoRMS."
+      ],
+      "uncertain": [
+        "The 2018 acoustic and 2019 genetic papers were verified through complete Europe PMC abstracts after publisher access returned HTTP 403; the acoustic full-text API also failed. The quantitative study claims retained are explicitly present in those abstracts.",
+        "The acoustic study models a communication advantage and documents click contexts; it does not demonstrate how dolphins change calls when killer whales approach.",
+        "Size and pregnancy summaries disagree across sources. No alternative precise maximum length or established pregnancy duration is asserted."
+      ],
+      "level1Differences": [
+        "Review the strict 'up to 1.7 meters' size label. Wikipedia gives that maximum, but ADW instead reports a 1.74-meter average. Use an approximate length or verify primary measurements before presenting a firm maximum."
+      ]
+    },
+    "hectors-dolphin": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "New Zealand Department of Conservation: Hector's dolphin",
+          "url": "https://www.doc.govt.nz/nature/native-animals/marine-mammals/dolphins/hectors-dolphin/"
+        },
+        {
+          "title": "New Zealand Department of Conservation: Maui dolphin",
+          "url": "https://www.doc.govt.nz/nature/native-animals/marine-mammals/dolphins/maui-dolphin/"
+        },
+        {
+          "title": "Animal Diversity Web: Hector's dolphin",
+          "url": "https://animaldiversity.org/accounts/Cephalorhynchus_hectori/"
+        },
+        {
+          "title": "Wikipedia: Hector's dolphin, MediaWiki extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Hector%27s+dolphin"
+        },
+        {
+          "title": "WoRMS: accepted Cephalorhynchus hectori classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Cephalorhynchus%20hectori?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Defined DNA before discussing inherited differences and identified the 48-to-64 estimate as the conservation agency's public-summary figure.",
+        "Reworded the unresolved breeding question so it does not assume interbreeding has already been demonstrated; the encyclopedia reports visiting South Island dolphins but no evidence of interbreeding.",
+        "Improved quiz distractors about group membership, regional diets, and identification; added the independently read reference supporting fishing restrictions and subspecies mixing.",
+        "Retained both subspecies within the species-wide page and verified all science fields directly in WoRMS."
+      ],
+      "uncertain": [
+        "The retrieved DOC summary gives 48 to 64 Maui dolphins older than one year but does not state the survey year or statistical interval definition. No census year or confidence level was invented.",
+        "Interbreeding between the two subspecies remains unconfirmed in the reference read; the open question asks about a possible future recovery contribution."
+      ],
+      "level1Differences": [
+        "Replace 'Scientists counted only about 48 Maui dolphins in 2023' with an appropriately dated population estimate and its age scope. DOC reports 48 to 64 animals older than one year, not a count of all ages; the encyclopedia describes 2023 as the estimate's publication year."
+      ]
+    },
+    "northern-right-whale-dolphin": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Northern right whale dolphin",
+          "url": "https://www.fisheries.noaa.gov/species/northern-right-whale-dolphin"
+        },
+        {
+          "title": "Wikipedia: Northern right whale dolphin, MediaWiki extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Northern+right+whale+dolphin"
+        },
+        {
+          "title": "WoRMS: accepted Lissodelphis borealis classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Lissodelphis%20borealis?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Corrected continental shelf to mean a shallow submerged continental margin rather than just its outer edge.",
+        "Strengthened identification, breathing, recovery, and survey-visibility quiz choices; made the visibility question hold the dolphins' presence in the survey area constant.",
+        "Confirmed NOAA's six-minute dive duration, approximate ten-year maturity, minimum two-year birth interval, and seasonal distribution summary; verified all science fields in WoRMS."
+      ],
+      "uncertain": [
+        "Seasonal movements are a broad pattern rather than a demonstrated route for every individual. The references do not separate the effects of prey movement and temperature.",
+        "NOAA lists Cetacea as the order, while WoRMS uses Cetartiodactyla. The science object consistently follows the directly verified WoRMS rank convention."
+      ],
+      "level1Differences": []
+    },
+    "southern-right-whale-dolphin": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Southern right whale dolphin",
+          "url": "https://animaldiversity.org/accounts/Lissodelphis_peronii/"
+        },
+        {
+          "title": "NOAA Fisheries: Northern right whale dolphin, including comparison with its southern relative",
+          "url": "https://www.fisheries.noaa.gov/species/northern-right-whale-dolphin"
+        },
+        {
+          "title": "Wikipedia: Southern right whale dolphin, MediaWiki extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Southern+right+whale+dolphin"
+        },
+        {
+          "title": "WoRMS: accepted Lissodelphis peronii classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Lissodelphis%20peronii?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Made the circumpolar range explicit across three ocean basins and clarified the dorsal-fin definition.",
+        "Qualified ADW's 8-to-19-degree Celsius summary because the independently read encyclopedia reports sightings outside it; the interval is not a physiological or geographic limit.",
+        "Replaced implausible quiz distractors and strengthened choices about incomplete sightings, birth timing, and mixed-species counts.",
+        "Confirmed the species scope and all science fields directly in WoRMS."
+      ],
+      "uncertain": [
+        "Prey associated with the 200-to-1,000-meter mesopelagic layer does not prove that dolphins captured it at those depths; the references leave actual hunting depths poorly resolved.",
+        "Calf sightings in winter or early spring do not establish an exact birth season. Water-temperature summaries also differ between accounts and should not be treated as hard limits."
+      ],
+      "level1Differences": []
+    }
+  }
+}

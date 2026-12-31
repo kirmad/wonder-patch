@@ -1,0 +1,379 @@
+{
+  "wavelength": {
+    "name": "Medir la distancia entre las crestas",
+    "summary": "Mide de una cresta hasta la siguiente.",
+    "sections": {
+      "s1": [
+        "Imagina una ola con una fila de montículos redondos.",
+        "La cima de cada montículo es una cresta.",
+        "La parte baja entre crestas es un valle."
+      ],
+      "s2": [
+        "Una longitud de onda va de cresta a cresta.",
+        "Mide en línea recta, no siguiendo la línea ondulada.",
+        "La altura de la ola va del valle a la cresta."
+      ],
+      "s3": [
+        "Busca filas de ondas pequeñas en un estanque.",
+        "Desde arriba, sus crestas pueden parecer anillos.",
+        "Mide hacia afuera entre anillos vecinos para encontrar una longitud de onda."
+      ],
+      "s4": [
+        "Dibuja montículos con espacios iguales entre ellos.",
+        "Marca las cimas de dos montículos vecinos.",
+        "Usa una regla para medir en línea recta entre las marcas."
+      ],
+      "s5": [
+        "Dibuja montículos más altos sin cambiar los espacios.",
+        "La ola gana altura, pero conserva su longitud de onda.",
+        "Dos olas pueden tener igual longitud de onda y distinta altura."
+      ]
+    },
+    "facts": [
+      {"label": "Otra forma de medir", "value": "La distancia entre valles vecinos también da una longitud de onda."},
+      {"label": "Más que agua", "value": "Las ondas sonoras y luminosas también tienen longitudes de onda."}
+    ],
+    "words": {
+      "cresta": "La parte más alta de una onda",
+      "valle": "La parte más baja de una onda",
+      "longitud de onda": "La distancia entre crestas vecinas o valles vecinos"
+    },
+    "quiz": [
+      {"q": "¿Qué dos puntos marcan una longitud de onda?", "choices": ["Dos crestas vecinas", "Una cresta y el siguiente valle", "Dos crestas con otra entre ellas"], "why": "Una longitud de onda va de una cresta a su vecina."},
+      {"q": "¿Qué medida sube desde el valle hasta la cresta?", "choices": ["La longitud de onda", "La velocidad de la onda", "La altura de la ola"], "why": "La altura indica cuánto sube la cresta."},
+      {"q": "¿Qué queda igual si solo crecen los montículos?", "choices": ["La altura de la ola", "La longitud de onda", "La altura de la cresta"], "why": "Los espacios entre las crestas no cambian."}
+    ],
+    "tryIt": "Dibuja tres crestas y mide entre dos vecinas."
+  },
+  "wave-interference": {
+    "name": "Cuando las ondas se encuentran",
+    "summary": "Las ondas del agua pueden formar montículos más altos.",
+    "sections": {
+      "s1": [
+        "Imagina dos gotas que caen en un charco quieto.",
+        "Cada gota envía anillos por el agua.",
+        "Pronto los anillos de ambas gotas se cruzan."
+      ],
+      "s2": [
+        "Una cresta es una parte alta de una onda.",
+        "Dos crestas forman un montículo más alto al encontrarse.",
+        "Un valle es una parte baja de una onda.",
+        "Una cresta y un valle igual de profundo pueden anularse."
+      ],
+      "s3": [
+        "Llamamos interferencia a esos cambios donde se cruzan las ondas.",
+        "Podrías ver ondas cruzadas de dos gotas de lluvia.",
+        "Las ondas sonoras pueden cruzarse y cambiar lo que escuchas."
+      ],
+      "s4": [
+        "Dibuja ondas iguales vistas desde arriba en dos hojas.",
+        "Usa anillos continuos para crestas y punteados para valles.",
+        "Junta las hojas frente a una ventana iluminada.",
+        "Desliza una hoja y busca dos anillos continuos cruzados."
+      ],
+      "s5": [
+        "Ahora busca un anillo continuo cruzado con uno punteado.",
+        "En ese momento, el agua alcanza allí su nivel habitual.",
+        "Las ondas no desaparecen de todo el charco."
+      ]
+    },
+    "facts": [
+      {"label": "Dos puntos altos", "value": "Dos crestas juntas pueden levantar más el agua."},
+      {"label": "Dos puntos bajos", "value": "Dos valles juntos pueden formar una parte más profunda."}
+    ],
+    "words": {
+      "cresta": "La parte alta de una onda",
+      "valle": "La parte baja de una onda",
+      "interferencia": "Lo que sucede cuando las ondas se cruzan y combinan"
+    },
+    "quiz": [
+      {"q": "¿Qué pasa donde se encuentran dos crestas?", "choices": ["El agua queda más plana", "El agua forma un montículo más alto", "El agua forma una parte más profunda"], "why": "Ambas crestas levantan el agua en el mismo lugar."},
+      {"q": "¿Qué puede anular una cresta en un punto?", "choices": ["Un valle igual de profundo", "Otra cresta", "Un valle menos profundo"], "why": "Los cambios iguales hacia arriba y abajo pueden equilibrarse."},
+      {"q": "¿Pueden seguir moviéndose ondas en otras partes del charco?", "choices": ["Solo después de secarse el charco", "No, todas dejan de moverse", "Sí, lejos del lugar donde se encontraron"], "why": "La anulación en un punto no borra las demás ondas."}
+    ],
+    "tryIt": "Desliza un dibujo de ondas sobre otro y busca cruces."
+  },
+  "wave-diffraction": {
+    "name": "Ondas que se extienden alrededor de bordes",
+    "summary": "Las ondas pueden extenderse después de cruzar una abertura.",
+    "sections": {
+      "s1": [
+        "Imagina una bandeja poco profunda con agua, vista desde arriba.",
+        "Los científicos llaman cubeta de ondas a esta bandeja.",
+        "Adentro, dos barreras dejan una pequeña abertura entre ellas."
+      ],
+      "s2": [
+        "Imagina ondas rectas que avanzan hacia las dos barreras.",
+        "Algunas ondas pasan por la abertura y se extienden.",
+        "Esa expansión al pasar los bordes se llama difracción."
+      ],
+      "s3": [
+        "Las ondas sonoras también pueden extenderse alrededor de bordes.",
+        "Alguien habla en la habitación junto a una puerta abierta.",
+        "Su voz puede llegarte alrededor del borde de la puerta."
+      ],
+      "s4": [
+        "Dibuja dos barreras en una bandeja, dejando una abertura.",
+        "Dibuja líneas rectas de ondas a un lado.",
+        "Dibuja líneas curvas que se abren al otro lado.",
+        "Traza un camino por la abertura hacia un lado."
+      ],
+      "s5": [
+        "Las ondas pueden extenderse en agua de igual profundidad.",
+        "También pueden doblarse al entrar en otro material.",
+        "Esa forma de doblarse tiene otro nombre: refracción."
+      ]
+    },
+    "facts": [
+      {"label": "Tamaño de la abertura", "value": "Una abertura de aproximadamente una longitud de onda extiende mucho las ondas."},
+      {"label": "Otras ondas", "value": "Las ondas de luz también pueden extenderse alrededor de bordes."}
+    ],
+    "words": {
+      "cubeta de ondas": "Una bandeja poco profunda para observar ondas de agua",
+      "difracción": "La expansión de ondas tras un borde o una abertura",
+      "refracción": "El cambio de dirección de ondas al cambiar su velocidad en otro material"
+    },
+    "quiz": [
+      {"q": "¿Qué pueden hacer las ondas al cruzar una abertura?", "choices": ["Siempre detenerse allí", "Convertirse en sonido", "Extenderse hacia los lados"], "why": "La difracción permite que las ondas se abran después."},
+      {"q": "¿Qué otras ondas pueden extenderse alrededor de una puerta?", "choices": ["Las ondas sonoras", "Las ondas de un estanque", "Las olas del océano"], "why": "El sonido puede llegar a tus oídos alrededor de la puerta."},
+      {"q": "¿Cómo llamamos al cambio de dirección al entrar en otro material?", "choices": ["Reflexión", "Refracción", "Difracción"], "why": "La refracción puede ocurrir cuando las ondas entran en otro material."}
+    ],
+    "tryIt": "Dibuja ondas que se abren después de cruzar una abertura."
+  },
+  "doppler-effect": {
+    "name": "Por qué cambia el tono de una sirena",
+    "summary": "Una sirena al pasar puede sonar aguda y luego grave.",
+    "sections": {
+      "s1": [
+        "Imagina una ambulancia que pasa mientras permaneces quieto.",
+        "Su sirena sigue produciendo una misma nota constante.",
+        "La nota suena más aguda cuando la ambulancia se acerca.",
+        "Suena más grave cuando la ambulancia se aleja."
+      ],
+      "s2": [
+        "Delante de la sirena en movimiento, las crestas se juntan.",
+        "Detrás de la sirena en movimiento, las crestas están más separadas.",
+        "Todas las crestas avanzan igual de rápido por el aire quieto.",
+        "Al estar más juntas, pasan más crestas por ti cada segundo."
+      ],
+      "s3": [
+        "Llamamos efecto Doppler a este cambio debido al movimiento.",
+        "Puedes escucharlo cuando pasa un tren tocando su bocina.",
+        "La bocina misma puede seguir produciendo la misma nota."
+      ],
+      "s4": [
+        "Dibuja una ambulancia con una flecha hacia adelante.",
+        "Dibuja líneas juntas delante y líneas separadas detrás.",
+        "Señala el lado donde la nota suena más grave."
+      ],
+      "s5": [
+        "El tono indica qué tan agudo o grave es un sonido.",
+        "Más crestas por segundo hacen que el tono suene más agudo.",
+        "La intensidad sonora indica qué tan fuerte o suave se oye.",
+        "Puedes tararear una nota aguda muy suavemente."
+      ]
+    },
+    "facts": [
+      {"label": "Nombre", "value": "El nombre viene de un científico llamado Christian Doppler."},
+      {"label": "Más que sonido", "value": "El movimiento también puede cambiar las ondas de luz."}
+    ],
+    "words": {
+      "tono": "Qué tan agudo o grave parece un sonido",
+      "efecto Doppler": "Un cambio en la frecuencia con que te llegan ondas debido al movimiento"
+    },
+    "quiz": [
+      {"q": "¿Dónde están más juntas las crestas de la sirena?", "choices": ["Delante de ella", "Detrás de ella", "Están igual de separadas en todas partes"], "why": "Las crestas se juntan delante de la sirena."},
+      {"q": "¿Cómo suena la nota cuando la sirena se aleja?", "choices": ["Más aguda", "Más grave", "Siempre igual"], "why": "Detrás de la sirena en movimiento, las ondas están más separadas."},
+      {"q": "¿Puede una nota aguda sonar también suave?", "choices": ["No, las notas agudas siempre suenan fuerte", "Solo si se convierte en una nota grave", "Sí, intenta tararear una suavemente"], "why": "El tono y la intensidad describen aspectos distintos del sonido."}
+    ],
+    "tryIt": "Dibuja líneas de ondas juntas delante de una ambulancia de juguete."
+  },
+  "electromagnetic-spectrum": {
+    "name": "La luz más allá de lo visible",
+    "summary": "Un arcoíris muestra solo la parte visible de la luz solar.",
+    "sections": {
+      "s1": [
+        "La luz solar puede formar un arcoíris entre gotas de lluvia.",
+        "Llamamos luz visible a los colores que podemos ver.",
+        "Otros tipos de luz nos llegan sin que podamos verlos."
+      ],
+      "s2": [
+        "Un espectro ordena las ondas de luz por su longitud.",
+        "Junto al rojo están las ondas más largas llamadas infrarrojo.",
+        "Junto al violeta están las ondas más cortas llamadas ultravioleta."
+      ],
+      "s3": [
+        "Una radio puede captar ondas que no puedes ver.",
+        "Esas ondas de radio son más largas que la luz visible.",
+        "Algunas cámaras pueden captar la luz infrarroja invisible."
+      ],
+      "s4": [
+        "Dibuja una franja de arcoíris, del rojo al violeta.",
+        "Marca un espacio para infrarrojo junto al extremo rojo.",
+        "Marca un espacio para ultravioleta junto al extremo violeta."
+      ],
+      "s5": [
+        "Las ondas invisibles no son todas dañinas.",
+        "Las ondas de radio pueden llevar música a una radio.",
+        "Demasiada luz ultravioleta del Sol puede quemar tu piel.",
+        "Pregunta a un adulto de confianza cómo protegerte del Sol."
+      ]
+    },
+    "facts": [
+      {"label": "Parte visible", "value": "La luz visible forma solo una pequeña parte del espectro."},
+      {"label": "Extremos lejanos", "value": "Las ondas de radio son más largas que los rayos gamma."}
+    ],
+    "words": {
+      "espectro": "Un conjunto de ondas ordenadas según su longitud",
+      "infrarrojo": "Luz invisible con ondas más largas que la luz roja visible",
+      "ultravioleta": "Luz invisible con ondas más cortas que la luz violeta visible"
+    },
+    "quiz": [
+      {"q": "¿Qué tipo de luz pueden ver nuestros ojos?", "choices": ["Ultravioleta", "Luz visible", "Infrarrojo"], "why": "La luz visible es la parte que nuestros ojos ven."},
+      {"q": "¿Qué franja va junto al rojo en tu dibujo?", "choices": ["Ultravioleta", "Violeta", "Infrarrojo"], "why": "El infrarrojo tiene ondas más largas que el rojo visible."},
+      {"q": "¿Qué luz del Sol puede quemar tu piel?", "choices": ["Ultravioleta", "Infrarrojo", "Violeta visible"], "why": "Demasiada luz ultravioleta del Sol puede quemar la piel."}
+    ],
+    "tryIt": "Dibuja una franja de arcoíris con espacio en ambos extremos."
+  },
+  "conduction-of-heat": {
+    "name": "El calor viaja por un sólido",
+    "summary": "El calor viaja más rápido por metal que por madera.",
+    "sections": {
+      "s1": [
+        "Imagina una cuchara de metal y otra de madera.",
+        "Sus partes hondas descansan en la misma agua tibia.",
+        "El mango de metal suele calentarse primero."
+      ],
+      "s2": [
+        "El calor pasa de partes más calientes a partes más frías.",
+        "Viaja desde la parte honda hacia el mango de la cuchara.",
+        "Esta forma de viajar del calor se llama conducción.",
+        "La cuchara permanece quieta mientras la energía viaja por ella."
+      ],
+      "s3": [
+        "El metal suele pasar el calor más rápido que la madera.",
+        "Algunas ollas tienen mangos de madera por esa razón.",
+        "La madera retrasa el calor, pero también puede calentarse."
+      ],
+      "s4": [
+        "Dibuja dos cucharas sobre una mesa dentro de casa.",
+        "Escribe metal en un mango y madera en el otro.",
+        "Imagina que ambos mangos empiezan a la misma temperatura fresca.",
+        "Señala el mango que toma calor más rápido de tu mano."
+      ],
+      "s5": [
+        "El metal toma calor de tu mano tibia más rápido.",
+        "Eso hace que el mango de metal se sienta más frío.",
+        "Los dos mangos pueden empezar a la misma temperatura."
+      ]
+    },
+    "facts": [
+      {"label": "Dirección", "value": "El calor pasa de un lugar más caliente a uno más frío."},
+      {"label": "Al tocarse", "value": "La conducción puede pasar calor entre cosas que se tocan."}
+    ],
+    "words": {
+      "conducción": "El paso de calor entre partículas u objetos que se tocan",
+      "temperatura": "Una medida de qué tan caliente o frío está algo"
+    },
+    "quiz": [
+      {"q": "¿Qué mango suele calentarse primero en agua tibia?", "choices": ["El mango de madera", "Ambos se calientan igual de rápido", "El mango de metal"], "why": "El metal suele transportar el calor más rápido que la madera."},
+      {"q": "¿Debe moverse la cuchara para que haya conducción?", "choices": ["No, puede permanecer quieta", "Sí, tiene que sacudirse", "Sí, tiene que girar"], "why": "La energía viaja por la cuchara mientras permanece quieta."},
+      {"q": "¿Pueden ambos mangos empezar a la misma temperatura?", "choices": ["No, el metal debe empezar más frío", "Sí, aunque el metal se sienta más frío", "No, la madera debe empezar más fría"], "why": "El metal se siente más frío porque toma calor más rápido."}
+    ],
+    "tryIt": "Compara cómo se sienten cucharas de metal y madera a temperatura ambiente."
+  },
+  "convection": {
+    "name": "El calor viaja en fluidos en movimiento",
+    "summary": "El agua y el aire pueden transportar calor al moverse.",
+    "sections": {
+      "s1": [
+        "Imagina una olla de agua calentándose desde abajo.",
+        "El agua cercana al fondo se calienta primero.",
+        "Esa agua más tibia puede subir entre el agua más fría."
+      ],
+      "s2": [
+        "El agua suele expandirse un poco al calentarse.",
+        "Compara cucharadas iguales de agua tibia y fría del grifo.",
+        "La cucharada más tibia suele pesar un poco menos.",
+        "El agua más tibia puede subir mientras baja la más fría."
+      ],
+      "s3": [
+        "El aire y el agua pueden fluir y transportar calor.",
+        "El aire es un gas, pero sigue siendo un fluido.",
+        "Llamamos convección a esta forma de transportar calor.",
+        "Sobre suelo tibio, el aire más caliente puede subir entre aire frío."
+      ],
+      "s4": [
+        "Dibuja una olla con una zona tibia en el fondo.",
+        "Dibuja desde allí una flecha hacia arriba para el agua tibia.",
+        "Añade flechas hacia un lado y abajo donde el agua se enfría.",
+        "Dibuja una flecha de regreso a la zona tibia."
+      ],
+      "s5": [
+        "Sigue todo el recorrido con tu dedo.",
+        "En tu dibujo, es el agua más tibia la que sube.",
+        "El agua al moverse lleva calor también hacia los lados y abajo."
+      ]
+    },
+    "facts": [
+      {"label": "Fluidos", "value": "Los líquidos y gases son fluidos porque pueden fluir."},
+      {"label": "Aire en movimiento", "value": "La convección ayuda a mover aire tibio dentro de una habitación."}
+    ],
+    "words": {
+      "convección": "Calor transportado por un líquido o gas en movimiento",
+      "fluido": "Un líquido o gas que puede fluir"
+    },
+    "quiz": [
+      {"q": "¿Qué puede subir en la olla de agua?", "choices": ["El agua más fría", "El agua más tibia", "El fondo de la olla"], "why": "El agua más tibia puede subir entre el agua más fría."},
+      {"q": "¿Qué otro fluido puede llevar calor al moverse?", "choices": ["Una cuchara de madera", "Una roca sólida", "El aire"], "why": "El aire puede fluir y llevar calor como el agua."},
+      {"q": "¿En qué direcciones puede llevar calor el agua en movimiento?", "choices": ["Arriba, a los lados y abajo", "Solo hacia arriba", "Solo hacia abajo"], "why": "El calor puede viajar adonde lo lleve el agua en movimiento."}
+    ],
+    "tryIt": "Dibuja y sigue un circuito de flechas dentro de una olla dibujada."
+  },
+  "thermal-radiation": {
+    "name": "El calor puede cruzar el espacio vacío",
+    "summary": "La luz del Sol lleva energía por el espacio vacío.",
+    "sections": {
+      "s1": [
+        "La luz solar puede calentar el suelo en un día soleado.",
+        "El Sol no toca el suelo terrestre.",
+        "Su luz lleva energía hasta la Tierra."
+      ],
+      "s2": [
+        "El Sol caliente emite ondas llamadas radiación térmica.",
+        "Estas ondas no necesitan aire ni agua para viajar.",
+        "La conducción necesita material; la convección necesita líquido o gas en movimiento.",
+        "La radiación puede llevar energía incluso por el espacio vacío."
+      ],
+      "s3": [
+        "La luz solar trae luz visible y ondas invisibles.",
+        "El suelo absorbe parte de la energía de esas ondas.",
+        "Esa energía puede hacer que el suelo se caliente."
+      ],
+      "s4": [
+        "Dibuja el Sol y la Tierra alejados en papel.",
+        "Dibuja una flecha del Sol a través del espacio.",
+        "Traza cómo llega la luz al suelo de la Tierra."
+      ],
+      "s5": [
+        "Tu cuerpo emite ondas invisibles llamadas luz infrarroja.",
+        "Una cámara especial puede captar estas ondas de infrarrojo.",
+        "Puede formar una imagen incluso en la oscuridad."
+      ]
+    },
+    "facts": [
+      {"label": "Espacio vacío", "value": "La radiación lleva energía donde no hay aire."},
+      {"label": "Brillo invisible", "value": "Un objeto tibio puede emitir infrarrojo sin brillar visiblemente."}
+    ],
+    "words": {
+      "radiación térmica": "Ondas de luz emitidas por algo debido a su temperatura",
+      "infrarrojo": "Luz invisible con ondas más largas que la luz roja visible"
+    },
+    "quiz": [
+      {"q": "¿Qué lleva energía desde el Sol por el espacio?", "choices": ["Ondas de luz", "Aire en movimiento", "Un camino sólido"], "why": "La luz lleva energía sin necesitar algo por donde viajar."},
+      {"q": "¿Qué puede pasar cuando el suelo absorbe luz solar?", "choices": ["Siempre se enfría", "Se convierte en luz", "Puede calentarse"], "why": "Parte de la energía de la luz pasa al suelo."},
+      {"q": "¿Qué ondas invisibles emite tu cuerpo?", "choices": ["Luz visible", "Infrarrojo", "Ondas de agua"], "why": "Una cámara especial puede detectar el infrarrojo de tu cuerpo."}
+    ],
+    "tryIt": "Traza en un dibujo la luz del Sol hasta la Tierra."
+  }
+}

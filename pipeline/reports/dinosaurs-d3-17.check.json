@@ -1,0 +1,91 @@
+{
+  "oohkotokia": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Whether Oohkotokia is distinct from Scolosaurus remains disputed. The fetched Wikipedia API text describes both interpretations; the child text already states this uncertainty.",
+      "Diet is inferred from relatives; particular food plants are unknown. Compared all sections, facts, glossary meanings and quiz answers with https://en.wikipedia.org/wiki/Oohkotokia, fetched through the English Wikipedia extracts API."
+    ]
+  },
+  "patagopelta": {
+    "checked": true,
+    "fixes": [
+      "JavaScript-only CONICET source link -> directly fetched researcher summary and metadata at https://api.figshare.com/v2/articles/31113027. The 2026 study supports southern parankylosaur relatives, multiple individuals and a neck-armor type specimen; https://en.wikipedia.org/wiki/Patagopelta, fetched through the English Wikipedia extracts API, supports the ridges, small size, thigh bones, tooth, location and name meaning."
+    ],
+    "unsure": [
+      "Not every newly referred fossil certainly belongs to Patagopelta. Its detailed relationships remain open to revision; no unqualified nodosaurid label or newly reconstructed tail is added.",
+      "Plant eating and armor protection are reasonable interpretations, not direct observations of behavior. All text, facts, glossary meanings and quiz answers were compared with the fetched sources."
+    ]
+  },
+  "pawpawsaurus": {
+    "checked": true,
+    "fixes": [
+      "Tiny pieces of bone / little bones -> pieces of bone, removing an unsupported size claim; https://en.wikipedia.org/wiki/Pawpawsaurus, fetched through the English Wikipedia extracts API.",
+      "A little over 100 million years ago -> about 100 million years ago, matching the research paper's approximate age; https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0150845.",
+      "The only fossil / one skull -> its known skull / a skull. The research paper also mentions comparison with juvenile material from the formation, so an exhaustive fossil-count claim is unnecessary; https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0150845.",
+      "Could see the shape of its inner ear -> mapped spaces that once held its inner ear. Updated the linked quiz to distinguish scan-based reconstruction from preserved soft tissue; https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0150845."
+    ],
+    "unsure": [
+      "Smell-assisted food finding is an inference, and the back armor is unknown. All remaining claims, facts, glossary meanings and quiz answers were compared with the fetched Wikipedia article and CT research paper."
+    ]
+  },
+  "peloroplites": {
+    "checked": true,
+    "fixes": [
+      "Wider, squarer beak than Sauropelta -> wider beak than Silvisaurus. The anatomical description compares beak width with Silvisaurus and describes a broad inverted-U notch, not a simple square. Removed square-beak wording from the summary, quiz and activity; https://en.wikipedia.org/wiki/Peloroplites, fetched through the English Wikipedia extracts API.",
+      "98 to 93 million years ago / Late Cretaceous -> Cretaceous without a precise numerical range. The fetched Wikipedia article gives 98.2–93 million years, while the Smithsonian account gives about 112 million years; avoid presenting the conflicting estimates as settled; https://en.wikipedia.org/wiki/Peloroplites and https://www.smithsonianmag.com/science-nature/peloroplites-thats-one-big-ankylosaur-16565527/.",
+      "Not sharp or pointy -> having a rounded end, not a sharp point, giving a concrete five-to-twelve-word glossary explanation consistent with the short, blunt skull horns described in the fetched Wikipedia article.",
+      "Unreadable JSTOR source page -> fetched Smithsonian fossil account supporting large size, partial skull, body bones and Utah locality; https://www.smithsonianmag.com/science-nature/peloroplites-thats-one-big-ankylosaur-16565527/."
+    ],
+    "unsure": [
+      "The precise age needs resolution using modern locality-specific dating. The child text retains only the Cretaceous period, supported by both fetched sources.",
+      "Length estimates vary: about 5–5.5 meters in the original description and 6 meters in a later estimate, supporting the retained approximate 5–6-meter fact.",
+      "Tough plant feeding is inferred from teeth and jaw anatomy. All remaining sections, facts, glossary meanings and quiz answers were checked against the fetched sources."
+    ]
+  },
+  "platypelta": {
+    "checked": true,
+    "fixes": [
+      "Euoplocephalus, a close cousin -> Euoplocephalus, a related dinosaur, avoiding implying that its status as a separate genus is universally accepted; https://en.wikipedia.org/wiki/Platypelta, fetched through the English Wikipedia extracts API.",
+      "Some think the differences show how the dinosaur changed with age -> earlier studies linked those differences to changes with age, correctly placing the cited 2013 interpretation before the 2018 naming; https://en.wikipedia.org/wiki/Platypelta."
+    ],
+    "unsure": [
+      "The original specimen's differences have competing taxonomic and growth-related interpretations.",
+      "Group living is unknown; beak use and armor protection are inferred. Checked all sections, facts, glossary meanings and quiz answers against the fetched API article, including plates over 25 centimeters, the rounded beak, Alberta locality, approximate age and missing tail."
+    ]
+  },
+  "propanoplosaurus": {
+    "checked": true,
+    "fixes": [
+      "Quiz asks an unqualified age and answers it had just hatched -> quiz asks what scientists think and answers a newly hatched baby, retaining the hatchling interpretation as an inference; https://en.wikipedia.org/wiki/Propanoplosaurus, fetched through the English Wikipedia extracts API, and https://www.smithsonianmag.com/science-nature/marylands-adorable-baby-ankylosaur-75040611/."
+    ],
+    "unsure": [
+      "The hatchling interpretation does not establish an exact number of days since hatching.",
+      "The preserved fossil is about 13 centimeters, not the baby's complete body length; the original fact label already makes that distinction. Adult appearance and size remain unknown.",
+      "The approximately 112-million-year age is supported by the fetched Smithsonian account rather than replacing it with the job's unverified 115-million-year lead. All text, facts, glossary meanings and quiz answers were compared with the fetched sources."
+    ]
+  },
+  "sarcolestes": {
+    "checked": true,
+    "fixes": [
+      "A bone in the mouth that holds teeth -> one of the bones that holds the teeth, avoiding the suggestion that a jaw bone sits inside the mouth; meaning checked against the lower-jaw anatomy in https://en.wikipedia.org/wiki/Sarcolestes, fetched through the English Wikipedia extracts API."
+    ],
+    "unsure": [
+      "Its exact placement among armored dinosaurs, and whether its fragmentary material adequately diagnoses a separate genus, remain debated.",
+      "The rounded 165–162-million-year range agrees with the fetched Open Paleo range of 165.3–161.5 million years; it is not an exact lifespan for the genus. https://open-paleo.org/genus/sarcolestes/.",
+      "Diet is interpreted from limited jaw and tooth evidence. All sections, facts, glossary meanings and quiz answers were compared with the fetched Wikipedia and Open Paleo records, including the left jaw, fused armor, one whole tooth and two tooth tips."
+    ]
+  },
+  "sauropelta": {
+    "checked": true,
+    "fixes": [
+      "108.5 million years -> about 109 million years, retaining the sourced estimate with child-friendly rounding; https://en.wikipedia.org/wiki/Sauropelta, fetched through the English Wikipedia extracts API.",
+      "Unretrievable AMNH image-catalog citation -> removed from sources rather than implying it was independently read. The fetched Wikipedia article separately identifies the armor-preserving specimen AMNH 3036 and supports the retained claim."
+    ],
+    "unsure": [
+      "Defensive use of the spikes is a functional interpretation, so the text retains may.",
+      "The skull-front statement concerns formally described material; the fetched Wikipedia article also mentions an undescribed complete skull reported only in an abstract.",
+      "Compared all sections, facts, glossary meanings and quiz answers with the fetched API article, including the nearly half-length tail, four-legged plant eating, leaf-shaped teeth, hip shield, Montana and Wyoming occurrences, name meaning and armor preserved in place."
+    ]
+  }
+}

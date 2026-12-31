@@ -1,0 +1,72 @@
+{
+  "pycnonemosaurus": {
+    "checked": true,
+    "fixes": [
+      "Scientists compare those bones with bones from its relatives. -> No complete skeleton of Pycnonemosaurus has been found. Makes the incomplete evidence explicit; https://en.wikipedia.org/wiki/Pycnonemosaurus (English API extract) and https://mapress.com/zt/article/view/zootaxa.4276.1.1."
+    ],
+    "unsure": [
+      "Nine meters is an estimate from incomplete remains, not a measured complete skeleton. The exact diet is unknown. The retained wording marks these limits; https://en.wikipedia.org/wiki/Pycnonemosaurus (English API extract)."
+    ]
+  },
+  "quilmesaurus": {
+    "checked": true,
+    "fixes": [
+      "These bones may belong to a kind we already know. -> Scientists cannot tell if these bones mark a separate kind. Lack of diagnostic features does not establish a match to another named dinosaur; https://revista.macn.gob.ar/index.php/RevMus/article/view/367 and https://en.wikipedia.org/wiki/Quilmesaurus (English API extract).",
+      "https://revista.macn.gov.ar/index.php/RevMus/article/view/367 -> https://revista.macn.gob.ar/index.php/RevMus/article/view/367. The museum journal's .gob.ar address successfully supplies the cited study."
+    ],
+    "unsure": [
+      "Whether Quilmesaurus is a distinct, diagnosable kind remains uncertain. The right tibia, partial right femur, hooked crest, Quilmes name origin, Late Cretaceous age, and Rio Negro locality agree with the fetched English Wikipedia API extract and museum study."
+    ]
+  },
+  "rahiolisaurus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Seven differently sized right shinbones support at least seven individuals and an inferred range of ages; they do not establish group living. The retained text distinguishes this inference from observation. Checked the dates, village name, locality, hip and thigh material, slender limbs, meat-eating family, glossary, and all quiz answers against https://en.wikipedia.org/wiki/Rahiolisaurus (English API extract). The linked Springer chapter could not be retrieved."
+    ]
+  },
+  "rinconraptor": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "The complete tail and usual prey are unknown. Seven meters is an estimate using the first tail vertebra compared with Aerosteon, not a measured skeleton. Ten tail centra, partial humerus and tibia, humeral ridge, town name, Argentina locality, and Santonian age agree with the fetched English Wikipedia API extract and the original paper's Systematic Paleontology, Description, and Body length estimation sections: https://palaeo-electronica.org/content/2026/5975-new-megaraptorid-from-patagonia. The paper also supports the tentative longer-tail statement. About 85 million years is appropriately rounded."
+    ]
+  },
+  "riojavenatrix": {
+    "checked": true,
+    "fixes": [
+      "A bone from the hip of Riojavenatrix had a triangle-shaped end. -> Riojavenatrix had a hip bone with a triangle-shaped end. Shortened the summary without changing the triangular pubic-boot claim, supported by the original paper's indexed abstract at https://riunet.upv.es/entities/publication/35206b98-a465-48c3-a284-cc71007aca19.",
+      "the parts of faces that stick out around the nose and mouth -> the parts of animal faces around noses and mouths. Simplified the snouts glossary definition while retaining its anatomical meaning; https://en.wikipedia.org/wiki/Riojavenatrix (English API extract) establishes that skull shape is inferred from relatives rather than preserved here."
+    ],
+    "unsure": [
+      "No skull or direct meal evidence is described for this individual, so its long snout and fish diet remain inferences. The retained text marks both as tentative. The fetched English Wikipedia API extract confirms the partial backbone, hip and hindlimb material, former Baryonyx assignment, La Rioja locality, and spinosaurid classification. The approximately 120-million-year age is also supported by the University of the Basque Country's indexed research announcement: https://www.ehu.eus/en/web/campusa-magazine/-/upv-ehu-researchers-discover-a-new-species-of-carnivorous-dinosaur-in-la-rioja. Direct publisher and university page retrieval failed; their research abstract and announcement were available through search."
+    ]
+  },
+  "riparovenator": {
+    "checked": true,
+    "fixes": [
+      "Scientists also found pieces from two skulls there. The two skulls might come from the same kind. -> They named another dinosaur from there Ceratosuchops. Some scientists think both names may describe one kind. Clarifies that the comparison concerns two named dinosaurs, not two skulls both assigned to Riparovenator; https://cdn.southampton.ac.uk/news/2021/09/new-spinosaurid-dinosaurs.page and https://en.wikipedia.org/wiki/Riparovenator (English API extract, including the 2022 alternative interpretation)."
+    ],
+    "unsure": [
+      "Ceratosuchops and Riparovenator may or may not be separate kinds. Diet, hunting behavior, and swimming are not directly demonstrated by these fossils. The retained may/probably/unknown wording is appropriate. The university account and English Wikipedia API extract support the riverbank name meaning, beach discovery, snout and tail material, family, river habitat, Isle of Wight locality, and approximately 125-million-year age."
+    ]
+  },
+  "rugops": {
+    "checked": true,
+    "fixes": [
+      "They do not agree about what covered the pits. -> We do not know exactly what covered the pits. States the uncertainty without implying that present-day scientists are necessarily split into opposing camps; https://en.wikipedia.org/wiki/Rugops (English API extract, Skull section, contrasting the 2004 and 2018 interpretations)."
+    ],
+    "unsure": [
+      "Scavenging is a hypothesis, not a demonstrated diet; the text correctly says may. Skin and scales are inferred from bone texture. The university researcher's page supports the Niger locality, approximately 95-million-year age, protective facial covering, and tentative scavenging: https://paulsereno.uchicago.edu/exhibits_casts/african_dinosaurs/rugops/. The English Wikipedia API extract confirms two rows of seven nasal depressions, partial skull evidence, family, and name meaning. It notes uncertainty in the formation's exact age; about 95 million years is a commonly used estimate, not an exact date."
+    ]
+  },
+  "saltriovenator": {
+    "checked": true,
+    "fixes": [
+      "https://europepmc.org/articles/PMC6304160 -> https://pmc.ncbi.nlm.nih.gov/articles/PMC6304160/. Replaced the inaccessible mirror with the successfully fetched PubMed Central copy of the same original PeerJ paper."
+    ],
+    "unsure": [
+      "The sea transport history and feeding traces are scientific interpretations; seven to eight meters is an estimate from fragmentary remains. The retained text labels these appropriately. Checked the tooth, manual claw, land-dwelling interpretation, bipedal meat-eating classification, quarry and Saltrio locality, marine bone marks, glossary, and quiz answers against the English Wikipedia API extract and original paper at https://pmc.ncbi.nlm.nih.gov/articles/PMC6304160/. The paper uses approximately 198 million years, supporting the retained rounded age despite the Wikipedia extract using approximately 199 million years."
+    ]
+  }
+}

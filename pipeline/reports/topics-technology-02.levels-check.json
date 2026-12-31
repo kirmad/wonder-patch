@@ -1,0 +1,243 @@
+{
+  "digest": "9dc7e483c10c32c92914f09f376ed315257c8045279dd0f123cf261a007c7e11",
+  "entries": {
+    "keyboards": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Computer Keyboard",
+          "url": "https://en.wikipedia.org/wiki/Computer_keyboard"
+        },
+        {
+          "title": "QMK: How a Keyboard Matrix Works",
+          "url": "https://raw.githubusercontent.com/qmk/qmk_firmware/master/docs/how_a_matrix_works.md"
+        },
+        {
+          "title": "W3C: Understanding Keyboard",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html"
+        },
+        {
+          "title": "W3C: Understanding Focus Visible",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html"
+        },
+        {
+          "title": "MDN: Element keyup Event",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/API/Element/keyup_event"
+        },
+        {
+          "title": "MDN: The Anchor Element",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/a"
+        }
+      ],
+      "fixes": [
+        "Changed the Enter-key example from a generic control to a link: MDN documents Enter activation for focused links, whereas W3C does not require every control to use Enter.",
+        "Replaced physically changing key labels in a release-event distractor with competing predictions about character movement; MDN confirms release events report when keys are released.",
+        "Added direct evidence for visible focus, release events, and link activation; updated howWeKnow and cited the independently read QMK source document.",
+        "QMK's row-column diagrams support the sixteen-position, eight-wire example and the diode explanation; no numerical correction was needed."
+      ],
+      "uncertain": [
+        "The sources describe one-handed keyboards but do not establish an optimal adjustable layout for children after extended practice; the open question proposes a study."
+      ],
+      "level1Differences": []
+    },
+    "touchscreens": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Touchscreen",
+          "url": "https://en.wikipedia.org/wiki/Touchscreen"
+        },
+        {
+          "title": "Wikipedia: Capacitive Sensing",
+          "url": "https://en.wikipedia.org/wiki/Capacitive_sensing"
+        },
+        {
+          "title": "Wikipedia: Capacitance",
+          "url": "https://en.wikipedia.org/wiki/Capacitance"
+        },
+        {
+          "title": "Wikipedia: Resistive Touchscreen",
+          "url": "https://en.wikipedia.org/wiki/Resistive_touchscreen"
+        },
+        {
+          "title": "W3C: Understanding Target Size (Minimum)",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html"
+        },
+        {
+          "title": "W3C: Understanding Pointer Gestures",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/pointer-gestures.html"
+        }
+      ],
+      "fixes": [
+        "Reworded the Level 3 opening so sensor first appears in its own plain-language explanation rather than appearing unexplained one sentence earlier.",
+        "Added the capacitance reference and W3C's explicit example of zoom buttons replacing a pinch/spread gesture; revised howWeKnow to reflect this evidence.",
+        "Removed unexplained touch-filtering jargon from the open question while retaining a testable accessibility research question.",
+        "Verified that 24 by 24 CSS pixels is a pointer-target baseline with exceptions, not a universal physical touchscreen size or a guarantee of easy tapping."
+      ],
+      "uncertain": [
+        "Capacitive glove response depends on the implementation, so the existing conditional wording is retained.",
+        "W3C explains minimum target dimensions and spacing but does not establish one best spacing for all hand tremors."
+      ],
+      "level1Differences": []
+    },
+    "saving-digital-information": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Computer Data Storage",
+          "url": "https://en.wikipedia.org/wiki/Computer_data_storage"
+        },
+        {
+          "title": "Wikipedia: Flash Memory",
+          "url": "https://en.wikipedia.org/wiki/Flash_memory"
+        },
+        {
+          "title": "Wikipedia: Hard Disk Drive",
+          "url": "https://en.wikipedia.org/wiki/Hard_disk_drive"
+        },
+        {
+          "title": "NIST: Byte",
+          "url": "https://csrc.nist.gov/glossary/term/byte"
+        },
+        {
+          "title": "NIST: The NIST Definition of Cloud Computing",
+          "url": "https://csrc.nist.gov/pubs/sp/800/145/final"
+        },
+        {
+          "title": "Wikipedia: File Synchronization",
+          "url": "https://en.wikipedia.org/wiki/File_synchronization"
+        },
+        {
+          "title": "Wikipedia: Backup",
+          "url": "https://en.wikipedia.org/wiki/Backup"
+        },
+        {
+          "title": "Google Drive Help: Use Google Drive for Desktop",
+          "url": "https://support.google.com/drive/answer/10838124?hl=en"
+        },
+        {
+          "title": "Microsoft Support: Delete Files or Folders in OneDrive",
+          "url": "https://support.microsoft.com/en-us/office/delete-files-or-folders-in-onedrive-21fe345a-e488-4fa7-932b-f053c1bebe8a"
+        }
+      ],
+      "fixes": [
+        "Added direct references for flash charge storage, rotating magnetic disks, backups, offline synchronization, and conflicting edits rather than relying on NIST's cloud definition for all these claims.",
+        "Updated Level 3 howWeKnow to identify the mechanism references, synchronization evidence, and Microsoft's advice to preserve a local file outside the synced folder.",
+        "NIST's eight-bit byte definition supports 256 patterns and doubling to 512 with nine bits; all associated quiz keys were correct.",
+        "Retained the distinction between synchronization and a separate recoverable backup; Microsoft's guidance describes keeping a copy outside the OneDrive folder and possible recovery from its recycle bin."
+      ],
+      "uncertain": [
+        "Offline availability, automatic saving, conflict handling, and deletion recovery vary by service; the text uses conditional examples rather than promising these features.",
+        "The references do not establish which status messages best help families distinguish synchronized files from recoverable backups."
+      ],
+      "level1Differences": []
+    },
+    "programs": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Computer Program",
+          "url": "https://en.wikipedia.org/wiki/Computer_program"
+        },
+        {
+          "title": "Wikipedia: Software Testing",
+          "url": "https://en.wikipedia.org/wiki/Software_testing"
+        },
+        {
+          "title": "IBM: Fortran",
+          "url": "https://www.ibm.com/history/fortran"
+        }
+      ],
+      "fixes": [
+        "Split the Fortran sentence into a dated release statement and a separate explanation of its purpose; IBM confirms the first compiler's 1957 release.",
+        "Replaced the arithmetic-only repeat question with a prediction about a movement loop missing an edge check, so the item tests program behavior.",
+        "Replaced unrelated midair-jump distractors with competing rules about when jumps are allowed.",
+        "The software-testing reference supports expected-versus-actual results, boundary cases, and the limitation that passing selected tests cannot establish correctness for all inputs."
+      ],
+      "uncertain": [
+        "The references do not prescribe an optimal mix of automated testing and user sessions for every new learning app; the final question remains context-dependent."
+      ],
+      "level1Differences": []
+    },
+    "the-internet": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Internet",
+          "url": "https://en.wikipedia.org/wiki/Internet"
+        },
+        {
+          "title": "RFC 791: Internet Protocol",
+          "url": "https://www.rfc-editor.org/rfc/rfc791.html"
+        },
+        {
+          "title": "ITU: Facts and Figures 2024, Internet Use",
+          "url": "https://www.itu.int/itu-d/reports/statistics/2024/11/10/ff24-internet-use/"
+        },
+        {
+          "title": "Wikipedia: Wi-Fi",
+          "url": "https://en.wikipedia.org/wiki/Wi-Fi"
+        },
+        {
+          "title": "Wikipedia: Network Delay",
+          "url": "https://en.wikipedia.org/wiki/Network_delay"
+        },
+        {
+          "title": "Wikipedia: Digital Divide",
+          "url": "https://en.wikipedia.org/wiki/Digital_divide"
+        }
+      ],
+      "fixes": [
+        "Replaced unrelated routing and network-interconnection distractors with plausible misconceptions about broken links and communication media.",
+        "Added direct references for local Wi-Fi connections, network delay, and unequal access instead of treating the IPv4 specification as evidence for every networking claim.",
+        "ITU confirms the stated 2024 estimates of 68 percent online and approximately 2.6 billion offline; retained their year and estimate wording.",
+        "RFC 791 supports destination-based forwarding and discarded datagrams; the text appropriately avoids promising delivery or automatic recovery on every network."
+      ],
+      "uncertain": [
+        "The rounded ITU figures describe 2024, not current 2026 internet use.",
+        "The best balance of prices and reliability for a particular rural community requires local evidence; no universal answer is claimed."
+      ],
+      "level1Differences": []
+    },
+    "web-pages-and-links": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: World Wide Web",
+          "url": "https://en.wikipedia.org/wiki/World_Wide_Web"
+        },
+        {
+          "title": "MDN: How the Web Works",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works"
+        },
+        {
+          "title": "MDN: The Anchor Element",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/a"
+        },
+        {
+          "title": "MDN: URI Fragment",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/URI/Reference/Fragment"
+        },
+        {
+          "title": "MDN: 404 Not Found",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/404"
+        },
+        {
+          "title": "W3C: Understanding Link Purpose (In Context)",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible release-fee distractors with misconceptions about website costs and content creation.",
+        "Added MDN's dedicated fragment reference for same-resource navigation.",
+        "Verified the 1989 proposal, working browser and server by the end of 1990, and royalty-free release in 1993 against the independently read web history.",
+        "MDN confirms that 404 does not establish whether a resource moved or was removed; W3C supports meaningful link names and explains the value of link lists without surrounding text."
+      ],
+      "uncertain": [
+        "The attempted CERN history URLs returned 404; the historical statements were checked against Wikipedia's World Wide Web article instead, and inaccessible pages are not cited.",
+        "The references do not establish which link-naming approach works best after automatic translation; the open question proposes further investigation."
+      ],
+      "level1Differences": []
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "digest": "b9a425695ad65e90557951d89e03426668b199076d0df66902e79a65a40b5069",
+  "entries": {
+    "abydosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Chure and colleagues: original Abydosaurus description, anatomy, and geochronology",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2841758/fullTextXML"
+        },
+        {
+          "title": "National Park Service: New Dinosaur Rears Its Head in Dinosaur National Monument",
+          "url": "https://www.nps.gov/dino/learn/news/new-dinosaur.htm"
+        },
+        {
+          "title": "Wikipedia: Abydosaurus, independently read through the MediaWiki extracts API",
+          "url": "https://en.wikipedia.org/wiki/Abydosaurus"
+        }
+      ],
+      "fixes": [
+        "Corrected both levels' dating explanation: Chure and colleagues dated detrital zircon grains beneath the bone bed, not the deposition of the mudstone itself. Their 104.46 +/- 0.95 million-year result supplies a maximum burial age; revised the dating quiz and evidence statements accordingly.",
+        "Attributed the juvenile identification to the discovery team and added the original paper's caution that the holotype's maturity could not be established. Removed a quiz explanation that treated immaturity as certain.",
+        "Defined formation at its first occurrence in Level 3 and added the approximate dating uncertainty.",
+        "Replaced the Level 3 minimum-individual-count question's anatomically impossible distractor with competing fossil finds. The original paper identifies skull remains from four individuals."
+      ],
+      "uncertain": [
+        "The NPS announcement identifies the recovered animals as juveniles, whereas the technical paper says the holotype was not a young juvenile and could not be confirmed as fully mature. Neither an exact adult body size nor an exact burial date is established.",
+        "The proposed connection between narrower tooth crowns and faster tooth replacement remains a hypothesis in the original paper, not a demonstrated feeding mechanism."
+      ],
+      "level1Differences": [
+        "Qualify s5's statement that the site's bones came from young dinosaurs. The NPS announcement reports juveniles, but Chure and colleagues explicitly could not determine whether the holotype was fully mature. Attribute the claim or explain this limitation.",
+        "Qualify the When fact's 'around 104 million years ago': Chure and colleagues obtained 104.46 +/- 0.95 million years from detrital zircon below the fossils, establishing a maximum age rather than directly dating the dinosaur's burial."
+      ]
+    },
+    "agustinia": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Bellardini and Cerda: bone histology and the supposed dermal armor of Agustinia, research abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A27942797&format=json&resultType=core"
+        },
+        {
+          "title": "Open Paleo: Bellardini and colleagues' Agustinia redescription and quarry placement",
+          "url": "https://open-paleo.org/reference/bellardini2022b/"
+        },
+        {
+          "title": "Wikipedia: Agustinia, independently read through the MediaWiki extracts API",
+          "url": "https://en.wikipedia.org/wiki/Agustinia"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible armor-question distractors with alternatives about fragment shape, association, and matching rib structure. Bellardini and Cerda support identification using both overall shape and microscopic tissue.",
+        "Replaced a question containing unsupported quarry-position assertions with a reasoning question about what additional anatomy would strengthen the tentative hip identification.",
+        "Removed an unsupported distractor asserting that the preserved leg bones came from both sides, and replaced a family-tree distractor with a plausible conflict between external shape and internal evidence."
+      ],
+      "uncertain": [
+        "Bellardini and Cerda could not securely identify the poorly preserved type 2 fragment; its assignment to the pelvic girdle remains tentative.",
+        "The 2022 redescription and later analysis summarized in the Agustinia article support rebbachisaurid relationships, but exact placement remains unsettled. The Albian quarry placement was checked in Open Paleo's cited redescription summary.",
+        "Diet is inferred from sauropod relationships; the known skeleton does not preserve teeth establishing its particular foods or feeding height."
+      ],
+      "level1Differences": []
+    },
+    "amanzia": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Schwarz and colleagues: Amanzia redescription, published abstract through Crossref",
+          "url": "https://api.crossref.org/works/10.1186/s00015-020-00355-5"
+        },
+        {
+          "title": "Wikipedia: Amanzia, independently read through the MediaWiki extracts API",
+          "url": "https://en.wikipedia.org/wiki/Amanzia"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible Level 2 tooth-history distractors with alternative explanations of the association mistake documented in the Amanzia article.",
+        "Reworked the Level 3 anatomical-comparison question to contrast repeated differences with size and preservation effects. The published abstract identifies differences across tail, shoulder, and limb bones.",
+        "Replaced the minimum-count question's double-counted-largest-animal distractor and improved the family-tree question's alternatives while preserving their correct answer positions."
+      ],
+      "uncertain": [
+        "The published abstract supports at least four individuals and an estimated length no greater than about 10 meters; neither is an exact count or a directly measured complete body length.",
+        "The original phylogenetic analysis allowed either a position next to Neosauropoda or membership in Turiasauria. The open question appropriately preserves that uncertainty rather than adopting the Wikipedia introduction's unqualified turiasaurian label.",
+        "The associated theropod tooth's exact identification remains uncertain. The publisher's article page presented a JavaScript challenge, so research details were checked in its published abstract via Crossref and discovery history in the independently fetched article."
+      ],
+      "level1Differences": []
+    },
+    "amargatitanis": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Amargatitanis, independently read through the MediaWiki extracts API",
+          "url": "https://en.wikipedia.org/wiki/Amargatitanis"
+        },
+        {
+          "title": "Bajpai and colleagues: Fossils of the oldest diplodocoid dinosaur suggest India was a major centre for neosauropod radiation",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10403599/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Replaced an implausible Level 2 thigh-bone comparison question with a test comparing corresponding end widths across sauropods.",
+        "Reworked Level 3 distractors about remodeling to test the difference between surviving marks and a complete growth record, without implying automatic replacement lines or arbitrary two-year marks.",
+        "Replaced a question's implausible skeleton-completeness assertions with a reasoning question about field evidence for associating separately collected bones."
+      ],
+      "uncertain": [
+        "The cited article summarizes 19 femoral growth marks and six closely spaced outer marks as evidence of maturity. The 2021 histology publisher exposed metadata rather than the study text, so these details were independently checked in the Amargatitanis article, not the full primary paper.",
+        "The approximately 1.3 length-to-height ratio applies to the body of a middle tail vertebra, as verified in Bajpai and colleagues; it is not a measurement of the entire tail bone including its projections.",
+        "The article summarizes conflicting dicraeosaurid and weakly supported rebbachisaurid placements. Neither a secure narrower classification nor a feeding height follows from the known hind limb."
+      ],
+      "level1Differences": []
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "feedback-in-machines": {
+    "checked": true,
+    "fixes": [
+      "Two little robots start along a dark line. -> Picture two little robots following a dark line. The slipping robots are an imagined example, not a reported experiment; feedback and open-loop operation checked against the English Wikipedia Feedback API text: https://en.wikipedia.org/w/api.php?action=query&format=json&prop=extracts&explaintext=1&titles=Feedback",
+      "Using a new reading to adjust is feedback. -> Using this reading to correct its path is feedback. The definition now connects the measurement to the robot's own result, rather than suggesting that any new input is feedback; https://en.wikipedia.org/wiki/Feedback",
+      "Information about what happened that helps guide the next step -> Information about a result used to guide the next step. Clarified the glossary consistently with the measured-result control loop; https://en.wikipedia.org/wiki/Feedback"
+    ],
+    "unsure": []
+  },
+  "factory-robots": {
+    "checked": true,
+    "fixes": [
+      "The arm can put each part in the same spot. -> The arm can place parts close to the same spot. Avoided suggesting perfect positioning; checked pick-and-place tasks, grippers, programming, accuracy and repeatability against the English Wikipedia Industrial robot API text: https://en.wikipedia.org/w/api.php?action=query&format=json&prop=extracts&explaintext=1&titles=Industrial_robot",
+      "A safety fence can keep people beyond its reach. -> A safety fence helps keep people beyond its reach. Added workers checking safety controls, and changed the quiz explanation to helps keep. A fence is a precaution, not a complete safety guarantee; https://www.cdc.gov/niosh/robotics/about/index.html",
+      "OSHA source that returned HTTP 403 -> accessible CDC NIOSH Robotics in the Workplace overview. Independently checked separation of traditional robots from workers and hazards from moving robots; https://www.cdc.gov/niosh/robotics/about/index.html"
+    ],
+    "unsure": []
+  },
+  "robotic-prostheses": {
+    "checked": true,
+    "fixes": [
+      "A muscle tightens and makes a tiny electrical signal -> a muscle tightens, with tiny electrical signals. Updated sensor and chip sentences consistently, avoiding an unnecessary claim about contraction causing the electrical activity. Checked surface electrodes and signal detection against https://pmc.ncbi.nlm.nih.gov/articles/PMC6005573/ and https://www.leedsth.nhs.uk/patients/resources/multi-grip-prosthetic-hands-digit/",
+      "A part that makes something move -> A device that uses energy to make parts move. Distinguished a motor from other moving parts; battery power and finger motors checked against https://www.leedsth.nhs.uk/patients/resources/multi-grip-prosthetic-hands-digit/",
+      "No personal-help guidance -> Ask a trusted grown-up about tools you need. Kept choices individual rather than recommending a device; the hospital describes assessment and different tools or ways of doing tasks: https://www.leedsth.nhs.uk/patients/resources/multi-grip-prosthetic-hands-digit/",
+      "Only Wikipedia and a technical liner paper listed -> added NHS patient sources for practical choices, powered hands and choosing whether to use a prosthesis. Body-powered cables and passive devices also checked against the English Wikipedia Prosthesis API text: https://en.wikipedia.org/w/api.php?action=query&format=json&prop=extracts&explaintext=1&titles=Prosthesis ; the Dorset leaflet's search excerpt explicitly discusses choosing whether to use one: https://www.uhd.nhs.uk/uploads/about/docs/our_publications/patient_information_leaflets/dpc/one_handed_techniques_571-22.pdf"
+    ],
+    "unsure": []
+  },
+  "polymers": {
+    "checked": true,
+    "fixes": [
+      "Straighter chains can pack closer and make stiffer plastic. -> In that plastic, straighter chains pack closer and feel stiffer. Kept the branching comparison within the preceding example, rather than making it a universal rule for polymers; https://chem.libretexts.org/Courses/Duke_University/CHEM_210D%3A_Modern_Applications_of_Chemistry/3%3A_Textbook-_Modern_Applications_of_Chemistry/11%3A_Applications_in_Polymer_and_Biological_Chemistry/11.06%3A_Synthetic_Polymers/11.6.07%3A_Polymer_Structure_and_Properties",
+      "A cotton shirt can last through many washes. -> Its fibers are useful for making cloth. Replaced an unqualified clothing-durability example with the documented use of cellulose fibers. Repeating units, natural polymers, cotton and cellulose checked against the English Wikipedia Polymer API text: https://en.wikipedia.org/w/api.php?action=query&format=json&prop=extracts&explaintext=1&titles=Polymer"
+    ],
+    "unsure": []
+  },
+  "composite-materials": {
+    "checked": true,
+    "fixes": [
+      "A material made of different materials working together -> A material whose different parts stay separate and work together. The glossary now includes the defining distinction from a homogeneous mixture. Checked carbon-fiber bicycle frames, resin holding fibers, separate constituents, and directional stiffness against the English Wikipedia Composite material API text: https://en.wikipedia.org/w/api.php?action=query&format=json&prop=extracts&explaintext=1&titles=Composite_material"
+    ],
+    "unsure": []
+  },
+  "elastomers": {
+    "checked": true,
+    "fixes": [
+      "Chains change shape, with no explanation of what holds them together -> added Links between chains help hold the material together. Checked linked chains, stretching and return to coiled shapes against the English Wikipedia Elastomer API text: https://en.wikipedia.org/w/api.php?action=query&format=json&prop=extracts&explaintext=1&titles=Elastomer",
+      "A rubbery ring can squeeze into a small gap. -> A rubbery ring squashes between two parts. Distinguished useful compression from extrusion into a gap, which can damage a seal; checked seal operation and material selection and added https://en.wikipedia.org/wiki/O-ring using its English Wikipedia API text.",
+      "A rubbery seal can help keep water inside a lid. -> A rubbery seal helps stop water leaking past a lid. Corrected the location of the water and described sealing at the joint; https://en.wikipedia.org/wiki/O-ring",
+      "Gently press a clean eraser and watch when you release. -> Ask a grown-up for a soft, clean eraser. Gently press it, then watch its shape return. Specified a soft example and gentle adult-assisted handling, consistent with the reversible-deformation demonstration; https://en.wikipedia.org/wiki/Elastomer"
+    ],
+    "unsure": []
+  },
+  "shape-memory-alloys": {
+    "checked": true,
+    "fixes": [
+      "An alloy is a mix that includes a metal / a mix of a metal and another material -> An alloy mixes a metal with other elements / a mix of metals, or metal with other elements. Added a short explanation of element. Checked trained shapes, cold deformation and solid-state thermal recovery against the English Wikipedia Shape-memory alloy API text: https://en.wikipedia.org/w/api.php?action=query&format=json&prop=extracts&explaintext=1&titles=Shape-memory_alloy and https://www.nasa.gov/aeronautics/memory-metals-are-shaping-the-evolution-of-aviation/",
+      "An ordinary bent wire does not do this. -> An ordinary wire bent out of shape stays bent. Clarified that the comparison concerns a lasting bend, not ordinary elastic flexing; https://en.wikipedia.org/wiki/Shape-memory_alloy",
+      "Engineers use the shape change to lift a fin. -> In the test, a warming alloy lifted a fin. Matched the quiz explanation to the documented aviation test rather than implying universal current use; https://www.nasa.gov/aeronautics/memory-metals-are-shaping-the-evolution-of-aviation/"
+    ],
+    "unsure": []
+  },
+  "smart-windows": {
+    "checked": true,
+    "fixes": [
+      "You can still see outside through this darker pane. -> This kind stays see-through when its tint grows darker. Scoped visibility to the illustrated tinting design; some other smart glass becomes opaque. Electrical and temperature-responsive designs, light transmission, glare and heat checked against the English Wikipedia Smart glass API text: https://en.wikipedia.org/w/api.php?action=query&format=json&prop=extracts&explaintext=1&titles=Smart_glass",
+      "Scientists test windows that change tint and make electricity / These designs get their power from sunlight. -> Scientists tested windows that changed tint and made electricity / Those windows made electricity using energy from sunlight. Used past tense for the documented experiment and distinguished electricity generation from operating power; https://www.energy.gov/science/bes/articles/powering-smart-window",
+      "A shade that can make glass look darker -> A coloring that can make glass look darker. Avoided confusing tint with a separate window shade; https://en.wikipedia.org/wiki/Smart_glass"
+    ],
+    "unsure": []
+  }
+}

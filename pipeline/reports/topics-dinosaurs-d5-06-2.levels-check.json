@@ -1,0 +1,94 @@
+{
+  "digest": "e2c1a6ec4c5a4aedbded7ea24dd64511af94fe0e1ccf4f79e8c35d1771d5788b",
+  "entries": {
+    "analong": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Analong: specimen inventory, discovery, and environment (Wikipedia, read through MediaWiki)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Analong&format=json"
+        },
+        {
+          "title": "Ren and colleagues: Analong original description abstract (OpenAlex)",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1080/08912963.2020.1747450"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "The original description supports tail projections ending at vertebra ten rather than fifteen, and forelimb angles of about 45 versus 60 degrees. Feeding reach and particular food plants remain inferences because the known skeleton lacks a skull."
+      ],
+      "level1Differences": []
+    },
+    "choconsaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Choconsaurus: discovery and skeletal features (Wikipedia, read through MediaWiki)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Choconsaurus&format=json"
+        },
+        {
+          "title": "Simón, Salgado, and Calvo: original Choconsaurus description abstract (OpenAlex)",
+          "url": "https://api.openalex.org/works?filter=doi:https%3A%2F%2Fdoi.org%2F10.5710%2FAMGH.01.08.2017.3051&select=id,title,abstract_inverted_index,locations"
+        },
+        {
+          "title": "Choconsaurus original publication metadata (Crossref)",
+          "url": "https://api.crossref.org/works/10.5710/AMGH.01.08.2017.3051"
+        }
+      ],
+      "fixes": [
+        "Moved the plain-language definition of Cenomanian before its first use in Level 3."
+      ],
+      "uncertain": [
+        "Wikipedia currently calls the animal Early Cretaceous and its layer Albian. The original paper's abstract instead explicitly assigns the Huincul rocks to the upper Cenomanian, supporting the Late Cretaceous date retained at all three levels.",
+        "Titanosaur placement is presented as the original authors' result rather than an unchanging relationship. Effects of the extra back-bone contacts on movement remain an open question."
+      ],
+      "level1Differences": []
+    },
+    "cienciargentina": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Cienciargentina: specimen inventories, naming, and shared locality (Wikipedia, read through MediaWiki)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Cienciargentina&format=json"
+        },
+        {
+          "title": "Simón and Salgado: 2025 Cienciargentina original study abstract (CONICET)",
+          "url": "https://bicyt.conicet.gov.ar/fichas/produccion/12820527"
+        }
+      ],
+      "fixes": [
+        "Explained hind legs at first mention in Level 2 while specifying that bones, not necessarily complete legs, are preserved.",
+        "Defined Cenomanian and Turonian separately before using them to describe the formation's age in Level 3."
+      ],
+      "uncertain": [
+        "The CONICET abstract explicitly supports a Late Cretaceous age, an upper Cenomanian-Turonian formation, posterior tail-bone proportions of five or higher, and an upward-directed femoral head. Its age and Neuquén locality take precedence over conflicting Early Cretaceous and Río Negro wording on Wikipedia.",
+        "Different specimen sizes alone do not establish different ages or herding. The absence of jaws and teeth in the reported inventories limits feeding reconstructions."
+      ],
+      "level1Differences": []
+    },
+    "comahuesaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Carballido and colleagues: original Comahuesaurus description, specimen list, and measurement table (Museo Paleontológico Egidio Feruglio)",
+          "url": "https://staff.mef.org.ar/images/investigadores/jose_luis_carballido/Papers/Carballido_et_al_2012_Comahuesaurus.pdf"
+        },
+        {
+          "title": "Comahuesaurus: discovery, classification, and fossil inventory (Wikipedia, read through MediaWiki)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Comahuesaurus&format=json"
+        }
+      ],
+      "fixes": [
+        "Replaced the precise count of 37 tail bones with dozens at both levels because the original paper's referred-material list states 35 while Wikipedia states 37.",
+        "Kept the distinction between bones accumulated from several individuals and the number of bones in one animal's tail."
+      ],
+      "uncertain": [
+        "The exact tail-bone total needs reconciliation between the primary specimen list and Wikipedia; neither 35 nor 37 is asserted as settled in the revised levels.",
+        "The original paper supports a debris-flow interpretation in an intermittent river bed, three complete right femurs, and a 67.5-centimeter right humerus in Table 3. Transport distance and whether the animals lived together remain unresolved."
+      ],
+      "level1Differences": [
+        "Review the opening sentence, fossil-find fact, and first quiz item and explanation, which all assert 37 tail bones. Carballido and colleagues' original paper lists 35 caudal vertebrae under Referred material on pages 633-634, whereas Wikipedia gives 37. Use dozens until the count is reconciled; do not imply the deposit represents one complete tail."
+      ]
+    }
+  }
+}

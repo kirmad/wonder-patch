@@ -1,0 +1,79 @@
+{
+  "unenlagia": {
+    "checked": true,
+    "fixes": [
+      "Mapuche language -> Mapudungun, the Mapuche people's language: identify the language more precisely; https://en.wikipedia.org/wiki/Unenlagia (English Wikipedia text fetched through the API)."
+    ],
+    "unsure": [
+      "Shoulder movement and closest relatives remain disputed; the text correctly leaves both unsettled. Its skull and teeth remain unknown. https://en.wikipedia.org/wiki/Unenlagia",
+      "About 89 million years is an approximation, not an exact fossil date. Wikipedia places the type fossil in the Coniacian; the museum gives a broader 94-86 million-year range. https://en.wikipedia.org/wiki/Unenlagia ; https://www.nhm.ac.uk/discover/dino-directory/unenlagia.html"
+    ]
+  },
+  "unquillosaurus": {
+    "checked": true,
+    "fixes": [
+      "Scientists cannot tell what it ate -> its exact meals remain unknown: distinguish unknown particular foods from broader dietary inference; https://en.wikipedia.org/wiki/Unquillosaurus",
+      "revista.macn.gov.ar article URL -> revista.macn.gob.ar article URL: replace the failed museum link with the fetched original research abstract, which confirms the approximately 51-centimeter pubis, backward orientation, Salta provenance and Maastrichtian age; https://revista.macn.gob.ar/index.php/RevMus/article/view/73"
+    ],
+    "unsure": [
+      "One main hip bone cannot settle its exact relationships or meals. The 2004 paper and later studies favor different placements; no fixed family assignment is presented. https://en.wikipedia.org/wiki/Unquillosaurus ; https://revista.macn.gob.ar/index.php/RevMus/article/view/73"
+    ]
+  },
+  "sciurumimus": {
+    "checked": true,
+    "fixes": [
+      "It had a big head and short arms -> the young dinosaur had those features: restrict observed body proportions to the only known, very young specimen rather than imply known adult proportions; https://pmc.ncbi.nlm.nih.gov/articles/PMC3406838/",
+      "Europe PMC source link -> accessible PMC full-text research link: directly checked the fossil's location, feather-like strands, curved teeth, articulated skeleton and evidence of youth; https://pmc.ncbi.nlm.nih.gov/articles/PMC3406838/"
+    ],
+    "unsure": [
+      "Adult size and precise relationships remain unknown or disputed. Small-animal feeding is an inference from the young animal's teeth, not a preserved meal. https://en.wikipedia.org/wiki/Sciurumimus ; https://pmc.ncbi.nlm.nih.gov/articles/PMC3406838/"
+    ]
+  },
+  "shaochilong": {
+    "checked": true,
+    "fixes": [
+      "Open Paleo summary of Kellermann and colleagues -> the original PLOS ONE study: directly verified its recovery of Shaochilong within Tyrannosauroidea, while retaining the text's qualified account of competing classifications; https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0311096"
+    ],
+    "unsure": [
+      "Its placement remains disputed between the traditional carcharodontosaurid interpretation and newer tyrannosauroid results. https://en.wikipedia.org/wiki/Shaochilong ; https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0311096",
+      "The revised fossil-site assignment supports Early Cretaceous rather than the older Late Cretaceous attribution; exact age and whether all referred bones represent one animal remain uncertain. https://en.wikipedia.org/wiki/Shaochilong ; https://open-paleo.org/genus/shaochilong/"
+    ]
+  },
+  "shidaisaurus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Exact prey is unknown. The neck projection, preserved skull and teeth, resemblance to Sinraptor, missing limbs and tail, Yunnan provenance, Middle Jurassic age, glossary meanings and all three quiz answers agree with the fetched accounts. https://en.wikipedia.org/wiki/Shidaisaurus (English Wikipedia text fetched through the API) ; https://open-paleo.org/genus/shidaisaurus/"
+    ]
+  },
+  "siamotyrannus": {
+    "checked": true,
+    "fixes": [
+      "Probably ate meat like dinosaurs with similar hips -> its relatives suggest meat eating: hip resemblance alone is not adequate dietary evidence; https://en.wikipedia.org/wiki/Siamotyrannus ; https://open-paleo.org/genus/siamotyrannus/",
+      "Family tree shows how living things are related -> chart showing relationships among living and extinct animals: explicitly include the extinct animals discussed here; https://en.wikipedia.org/wiki/Siamotyrannus",
+      "Wikipedia alone in the source list -> add the fetched fossil and classification account for independent corroboration of the partial skeleton, locality and changing classification; https://open-paleo.org/genus/siamotyrannus/"
+    ],
+    "unsure": [
+      "Exact family placement remains unsettled. The two upright hip ridges are a proposed distinguishing feature, not proof of its relationships; the main specimen lacks a skull. https://en.wikipedia.org/wiki/Siamotyrannus"
+    ]
+  },
+  "siats": {
+    "checked": true,
+    "fixes": [
+      "Some tail bones had a triangle-like shape -> no skull was found with these bones: the published triangular feature concerns a cross section, not the shape of an entire tail bone; omit this misleading simplification. https://en.wikipedia.org/wiki/Siats",
+      "How long was the Siats that scientists found? -> how long do scientists think this Siats was?: retain about ten meters as an estimate and make that uncertainty explicit in both question and explanation; https://en.wikipedia.org/wiki/Siats ; https://www.eurekalert.org/news-releases/744582"
+    ],
+    "unsure": [
+      "Full adult size and precise relationships remain uncertain. Unfused backbone parts support the statement that the known individual was still growing. https://en.wikipedia.org/wiki/Siats",
+      "Published numerical ages vary: the 2013 museum release says approximately 100 million years, while the fetched Wikipedia text says approximately 94.5 million years. The content appropriately uses only the broad early Late Cretaceous placement. https://www.eurekalert.org/news-releases/744582 ; https://en.wikipedia.org/wiki/Siats"
+    ]
+  },
+  "spectrovenator": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Its weaker bite is an anatomical inference, not a direct measurement; 'may not have bitten as hard' correctly signals uncertainty. Exact prey is unknown. https://en.wikipedia.org/wiki/Spectrovenator",
+      "The primary journal landing page was inaccessible. The independently fetched English Wikipedia API text and its research citation support the discovery beneath Tapuiasaurus, name meaning, skull holes, vertical jaw grooves, preserved bones, Early Cretaceous age, Brazilian locality, glossary meanings and all three quiz answers. https://en.wikipedia.org/wiki/Spectrovenator"
+    ]
+  }
+}

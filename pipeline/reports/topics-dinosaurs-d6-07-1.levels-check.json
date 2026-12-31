@@ -1,0 +1,105 @@
+{
+  "digest": "22ad109c344c2a57a2157d834883dbf0c1e915262e50dcbc7e1e42c63cce4fee",
+  "entries": {
+    "atlantosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Atlantosaurus (Wikipedia, read through MediaWiki API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Atlantosaurus&prop=text&format=json"
+        },
+        {
+          "title": "The Morrison Formation (National Park Service)",
+          "url": "https://www.nps.gov/subjects/fossils/the-morrison-formation.htm"
+        }
+      ],
+      "fixes": [
+        "Reworded Level 3 howWeKnow to identify published accounts as the evidence consulted, rather than imply direct examination of Marsh's original description."
+      ],
+      "uncertain": [
+        "The Wikipedia account describes fragmentary sacral vertebrae joined to ilia and treats Atlantosaurus montanus as a nomen dubium; a proposed match with Apatosaurus is not established.",
+        "The National Park Service's approximately 157-150 million-year range dates the Morrison Formation as a whole, not this individual animal."
+      ],
+      "level1Differences": [
+        "Clarify the glossary definition of hollows to include pockets opening into a surface, not only spaces inside an object. The Wikipedia account identifies the relevant features as pleurocoels in the sides of the vertebrae."
+      ]
+    },
+    "australotitan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australotitan (Wikipedia, read through MediaWiki API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Australotitan&prop=text&format=json"
+        },
+        {
+          "title": "Hocknull and colleagues (2021), original description of Australotitan",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8191491/fullTextXML"
+        },
+        {
+          "title": "Beeston and colleagues (2024), reappraisal of Winton Formation sauropods",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11011616/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Qualified the age in both levels: Hocknull and colleagues infer a regional maximum depositional age around 93-96 million years, not a direct date for Cooper.",
+        "Tied Cooper's reconstructed femur length explicitly to Table 7, approximately 1.89 metres; retained approximately 2.15 metres as an estimate for the different individual EMF164.",
+        "Changed the Level 3 measurement question from recalling a specimen assignment to explaining the consequence of mixing individuals.",
+        "Improved a Level 2 quiz distractor and its explanation to contrast shared anatomical details with shared formation or size.",
+        "Replaced the unread CAMD and UCL citations with the independently read original paper and 2024 review."
+      ],
+      "uncertain": [
+        "Hocknull and colleagues give approximately 1.886-1.888 metres in Table 7 but later describe the larger specimen as approximately 200 millimetres longer than Cooper's approximately 1.95-metre reconstructed femur. The revised sentence specifies the table rather than merging these estimates.",
+        "Regional zircon ages constrain maximum depositional age; recycling and uncertain correlations prevent a precise age for Cooper.",
+        "Beeston and colleagues suggest probable synonymy with Diamantinasaurus but conservatively assign Cooper to Diamantinasauria without a secure species identification. Both levels retain that uncertainty and avoid asserting a settled titanosaur classification."
+      ],
+      "level1Differences": [
+        "Qualify 'lived around 95 million years ago' in section s4 and the When fact. Hocknull and colleagues favour an approximately 95-96 million-year maximum depositional age while explicitly leaving the actual age unresolved; it is not a direct date for Cooper."
+      ]
+    },
+    "bothriospondylus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Bothriospondylus (Wikipedia, read through MediaWiki API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Bothriospondylus&prop=text&format=json"
+        },
+        {
+          "title": "Mannion (2010), revision of Bothriospondylus (Crossref abstract)",
+          "url": "https://api.crossref.org/works/10.1111/j.1475-4983.2009.00919.x"
+        }
+      ],
+      "fixes": [
+        "Clarified at first appearance that a genus can contain one or more closely related species.",
+        "Reworded Level 2 howWeKnow around the naming fossils and comparative evidence without suggesting direct consultation of Owen's original description."
+      ],
+      "uncertain": [
+        "Mannion's abstract finds the original identifying features widespread among sauropods and the historical referrals taxonomically mixed. The English material does not securely diagnose a separate genus.",
+        "The Wikipedia account describes eroded material and uncertain finer classification; neither level assigns it confidently to a sauropod family or transfers Madagascar dates to the English fossils."
+      ],
+      "level1Differences": []
+    },
+    "bruhathkayosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Bruhathkayosaurus (Wikipedia, read through MediaWiki API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Bruhathkayosaurus&prop=text&format=json"
+        },
+        {
+          "title": "Pal and Ayyasami (2022), The lost titan of Cauvery (Crossref abstract)",
+          "url": "https://api.crossref.org/works/10.1111/gto.12390"
+        }
+      ],
+      "fixes": [
+        "Replaced weak Level 2 distractors with alternatives involving fossil association, preserved views, missing bone ends and body proportions; retained one correct answer per item.",
+        "Improved the Level 3 scaling question's distractors and explanation to distinguish changed biological proportions from accurate unit conversion or print scale.",
+        "Reworded Level 3 howWeKnow to attribute the two-metre measurement to published accounts rather than imply direct consultation of the 1987 description."
+      ],
+      "uncertain": [
+        "Pal and Ayyasami's abstract confirms that the fossils disintegrated before reaching the repository. The surviving photographs cannot replace re-examination or repeat measurement.",
+        "The Wikipedia account reports competing identifications of the two-metre element and cites a 2024 review finding that the additional photographs did not resolve its identity or species validity. Sauropod diet and posture remain conditional, and neither level presents speculative whole-body size estimates as measurements."
+      ],
+      "level1Differences": []
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "gargoyleosaurus": {
+    "checked": true,
+    "fixes": [
+      "About 3 to 3.5 meters (10 to 11.5 feet) -> About 3 to 4 meters (10 to 13 feet), allowing for the museum's four-meter estimate alongside the smaller published estimates summarized by Wikipedia: https://www.nhm.ac.uk/discover/dino-directory/gargoyleosaurus.html ; https://en.wikipedia.org/wiki/Gargoyleosaurus",
+      "Two sources -> three sources, adding the Natural History Museum entry to support plant eating and the additional length estimate: https://www.nhm.ac.uk/discover/dino-directory/gargoyleosaurus.html"
+    ],
+    "unsure": [
+      "Length is an estimate, so the small-car comparison is approximate. Wikipedia gives 3 to 3.5 meters; the Natural History Museum gives 4 meters.",
+      "Its closest relatives remain disputed. The broader ankylosaur description avoids presenting one family assignment as settled: https://en.wikipedia.org/wiki/Gargoyleosaurus",
+      "The 154 to 150 million-year range is approximate and follows the Wikipedia API infobox. The museum lists a different range; its dates are not used here. Both sources identify the Late Jurassic.",
+      "Exact foods and the protective use of the neck armor are inferences, not direct observations. Joined neck plates are confirmed in the original anatomical study: https://pmc.ncbi.nlm.nih.gov/articles/PMC3828194/"
+    ]
+  },
+  "gobisaurus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "The fossil-bearing rock has conflicting Cretaceous age assignments. The page correctly avoids a numerical date: https://en.wikipedia.org/wiki/Gobisaurus",
+      "Tail remains described under Zhongyuansaurus only belong to Gobisaurus if the proposed synonymy is correct. The page appropriately treats that link as uncertain: https://en.wikipedia.org/wiki/Gobisaurus",
+      "The skull measures about 46 centimeters long and 45 centimeters wide; the backpack comparison is approximate. These measurements, oval eye openings, naming history, location, family and herbivory agree with the Wikipedia API text: https://en.wikipedia.org/wiki/Gobisaurus",
+      "The precise plants eaten are unknown. The cited Jinyunpelta study independently compares Gobisaurus skull and beak anatomy but does not identify its meals: https://pmc.ncbi.nlm.nih.gov/articles/PMC5829254/"
+    ]
+  },
+  "hoplitosaurus": {
+    "checked": true,
+    "fixes": [
+      "Early Cretaceous, about 130 million years ago -> Early Cretaceous, removing an exact-looking number that conflicts with the Barremian assignment in the article text and Smithsonian specimen record: https://en.wikipedia.org/wiki/Hoplitosaurus ; https://www.si.edu/object/nmnhpaleobiology_3448868"
+    ],
+    "unsure": [
+      "Wikipedia's infobox gives 130 million years, while its text and the Smithsonian record identify the Barremian. A more precise numerical age is not established by the sources checked.",
+      "The Smithsonian page returned HTTP 403 to a direct fetch; its indexed collection metadata was available through web search. The full English Wikipedia text was separately read through the API.",
+      "The 1.2-meter hip height is a historical estimate attributed to Gilmore, not a complete skeleton measurement. Mailboxes vary in height, so the comparison deliberately says some mailboxes: https://en.wikipedia.org/wiki/Hoplitosaurus",
+      "Closest relatives and exact foods remain uncertain. The partial specimen includes ribs, tail vertebrae, limb bones and armor, but no skull; these support all three quiz answers: https://en.wikipedia.org/wiki/Hoplitosaurus"
+    ]
+  },
+  "hungarosaurus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "About 85 million years is an approximate Santonian age, and 4 to 4.8 meters is an adult length estimate. The car comparison is approximate. Location, mine, limb proportions, partial skull and more than a hundred armor pieces in the type specimen agree with the Wikipedia API text: https://en.wikipedia.org/wiki/Hungarosaurus",
+      "Soft, low-growing food is an inference from tooth wear and body form, not a list of identified plant species. The wording and ground-level quiz answer preserve this uncertainty: https://pmc.ncbi.nlm.nih.gov/articles/PMC9718793/"
+    ]
+  },
+  "hylaeosaurus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Five meters is one published length estimate, not a directly measured complete animal; other estimates differ. The pickup-truck comparison is approximate: https://en.wikipedia.org/wiki/Hylaeosaurus ; https://www.nhm.ac.uk/discover/dino-directory/hylaeosaurus.html",
+      "The precise arrangement of its spines and its closest relatives remain uncertain. The preserved shoulder-region spines curve backward, supporting the qualified wording, quiz and drawing activity: https://en.wikipedia.org/wiki/Hylaeosaurus",
+      "About 137 million years is approximate. The Wikipedia text also mentions about 136 million years, while the museum gives a broader range. All support the Early Cretaceous.",
+      "Plant eating is supported, but low feeding and protective use of the spines remain reconstructions. The best specimen preserves the front skeleton with most of the head missing, as the page states: https://en.wikipedia.org/wiki/Hylaeosaurus ; https://www.nhm.ac.uk/discover/dino-directory/hylaeosaurus.html"
+    ]
+  },
+  "invictarx": {
+    "checked": true,
+    "fixes": [
+      "Its strong armor inspired its name, which means unbeatable fort. -> Its name compares its armor to a strong fort., retaining the original name's armor-and-fortress connection without suggesting that its armor was literally unbeatable: https://pmc.ncbi.nlm.nih.gov/articles/PMC6110256/"
+    ],
+    "unsure": [
+      "Roughly 79 million years is approximate. Wikipedia gives 78.5 million years, while the original description identifies the lower Campanian and explains limits on the formation's dating: https://en.wikipedia.org/wiki/Invictarx ; https://pmc.ncbi.nlm.nih.gov/articles/PMC6110256/",
+      "A joined shield over the hips is probable, not completely preserved in place. The original paper explicitly cautions that armor placement may change with further discoveries: https://pmc.ncbi.nlm.nih.gov/articles/PMC6110256/",
+      "The three specimens are incomplete and lack skulls. Their fragments do not establish full body length or particular foods. The original description confirms three partial skeletons, rib fragments and pitted armor, supporting the factual claims and quiz answers: https://pmc.ncbi.nlm.nih.gov/articles/PMC6110256/"
+    ]
+  },
+  "jakapil": {
+    "checked": true,
+    "fixes": [
+      "Patagonia, in southern Argentina -> northern Patagonia, in Argentina, identifying the fossil locality more precisely: https://pmc.ncbi.nlm.nih.gov/articles/PMC9372066/",
+      "A whole lower jaw -> nearly all the left lower jaw, following the original specimen inventory rather than Wikipedia's complete-lower-jaw summary: https://pmc.ncbi.nlm.nih.gov/articles/PMC9372066/",
+      "Quiz asks which whole part was found and says the whole lower jaw -> quiz asks which part was nearly all found and identifies the left lower jaw, matching the corrected fossil description: https://pmc.ncbi.nlm.nih.gov/articles/PMC9372066/"
+    ],
+    "unsure": [
+      "The original 2022 description assigns a Late Cretaceous age. The 2026 rock-dating study supports an Early Cretaceous age for the Candeleros Formation, but does not directly date this individual. The page properly describes this as newer evidence rather than giving a precise lifespan: https://bicyt.conicet.gov.ar/fichas/produccion/13239992",
+      "The original specimen is a subadult estimated below 1.5 meters. Adult size is unknown, and the bathtub comparison is approximate: https://pmc.ncbi.nlm.nih.gov/articles/PMC9372066/",
+      "Two-legged walking and tough-plant feeding are interpretations of limb proportions and tooth wear. The original paper supports the qualified wording and walking quiz answer: https://pmc.ncbi.nlm.nih.gov/articles/PMC9372066/",
+      "Its exact family relationships remain disputed. The Wikipedia API text describes competing classifications; the page does not impose a narrower family assignment: https://en.wikipedia.org/wiki/Jakapil"
+    ]
+  },
+  "jinyunpelta": {
+    "checked": true,
+    "fixes": [
+      "One partial skeleton had a whole skull. -> One partial skeleton had most of its skull., following the original description of an almost complete skull with missing rear portions: https://pmc.ncbi.nlm.nih.gov/articles/PMC5829254/",
+      "A different skeleton held the complete tail club. -> Another skeleton held nearly all of the tail club., following the original description of an almost completely preserved club: https://pmc.ncbi.nlm.nih.gov/articles/PMC5829254/",
+      "Skull quiz explanation says a whole skull -> explanation says most of its skull, matching the corrected preservation claim: https://pmc.ncbi.nlm.nih.gov/articles/PMC5829254/"
+    ],
+    "unsure": [
+      "About 100 million years is approximate; the original paper discusses formation dates spanning approximately 105.9 to 96 million years. The oldest-club wording correctly says one of the oldest rather than claiming an unqualified current record: https://pmc.ncbi.nlm.nih.gov/articles/PMC5829254/",
+      "The paper measures the club tip at 43.1 centimeters wide, supporting the rounded 43-centimeter fact and approximate large-pizza comparison. Its roughly six-sided outline and interlocking tail bones support the first two quiz answers: https://pmc.ncbi.nlm.nih.gov/articles/PMC5829254/",
+      "The broad toothless beak is preserved, but exact foods and defensive tail-swinging behavior are inferred. The page explicitly leaves defensive use uncertain: https://pmc.ncbi.nlm.nih.gov/articles/PMC5829254/"
+    ]
+  }
+}

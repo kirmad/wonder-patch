@@ -1,0 +1,105 @@
+{
+  "digest": "bef27e94f9a7e73230104f02d8731767121495fd6c26452e671e466c8d1d2573",
+  "entries": {
+    "aquilarhinus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Strange new species of duck-billed dinosaur identified (Taylor & Francis discovery report)",
+          "url": "https://e3.eurekalert.org/news-releases/897580"
+        },
+        {
+          "title": "Aquilarhinus (Wikipedia reference extract)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Aquilarhinus&format=json"
+        }
+      ],
+      "fixes": [
+        "Changed the feeding-diversity claim from demonstration to inference: the discovery report reconstructs scooping from jaw anatomy rather than direct dietary remains.",
+        "Replaced the hand-bone inventory with skull material documented in the accessible discovery report; the independent references read did not establish the hand detail.",
+        "Reworked several quiz distractors around burial processes and comparative anatomy, preserving the evidence-based answers and varied answer positions.",
+        "Replaced the unread Wikipedia summary endpoint with the reference extract independently retrieved for this check."
+      ],
+      "uncertain": [
+        "Scooping aquatic plants and an ancestral simple nose crest remain hypotheses, not direct observations of feeding or ancestry.",
+        "The original paper and its institutional repository were inaccessible with HTTP 403 responses; the publisher's detailed discovery report and Wikipedia extract were read instead.",
+        "The accessible references do not independently confirm Level 1's hand-bone inventory or its approximately 5-meter total length."
+      ],
+      "level1Differences": [
+        "Level 1's 5-meter estimate and van comparison need a supporting skeletal reconstruction or removal. Neither independently read reference supplies a total-length estimate, so these details remain unverified rather than disproven."
+      ]
+    },
+    "aralosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Aralosaurus fossil, classification, and setting (Wikipedia reference extract)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Aralosaurus&format=json"
+        }
+      ],
+      "fixes": [
+        "Separated the Level 3 definition of crest from the description of the preserved hollow structure, keeping one new idea per sentence.",
+        "Reworked quiz distractors to emphasize the broken crest base and the value of multiple skull features.",
+        "Cited the independently retrieved reference extract, which supports the 2004 reassessment, basal lambeosaurine placement, hollow nasal structure, and floodplain-estuarine setting.",
+        "Confirmed that about 84 million years is an appropriate rounded expression of the source's approximately 83.6-million-year age."
+      ],
+      "uncertain": [
+        "Only the crest base survives, so its original outline, passage length, and acoustic effects cannot be reconstructed securely."
+      ],
+      "level1Differences": [
+        "Qualify Level 1's 6.5-meter length and school-bus comparison as an estimate for the known individual, not a secure adult size. The reference attributes 6.5 meters to the original reconstruction and notes unfused skull sutures suggesting immaturity."
+      ]
+    },
+    "xixiasaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Xixiasaurus fossil, teeth, and rock setting (Wikipedia reference extract)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Xixiasaurus&format=json"
+        }
+      ],
+      "fixes": [
+        "Added the source's evidence of possible immaturity so the 1.5-meter reconstruction is not mistaken for an established adult size.",
+        "Added an alternative dietary mechanism: smooth-edged teeth could accompany swallowing animal food with less cutting, as discussed in research summarized by the reference.",
+        "Retained cautious dietary wording rather than the reference introduction's overly categorical suggestion that losing serrations removes the ability to slice meat.",
+        "Improved the body-length quiz distractors and cited the reference extract independently read.",
+        "Confirmed the 22-tooth maxillary count, preserved sockets, partial right forelimb, troodontid classification, and uncertain formation age."
+      ],
+      "uncertain": [
+        "Tooth form does not settle whether Xixiasaurus ate mostly plants or included animal food.",
+        "The formation's precise age and the animal's closest relationships within Troodontidae remain disputed.",
+        "The only known specimen may be immature; its reconstructed length does not establish maximum adult size."
+      ],
+      "level1Differences": []
+    },
+    "yi": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Yi fossil, anatomy, and age (Wikipedia reference extract)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Yi_(dinosaur)&format=json"
+        },
+        {
+          "title": "Aerodynamics Show Membrane-Winged Theropods Were a Poor Gliding Dead-end (Dececchi and colleagues, iScience, 2020)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7756141/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Replaced categorical exclusion from the bird lineage with uncertainty about scansoriopterygid branching, explicitly discussed in the original flight study.",
+        "Qualified the Level 2 membrane patches as an interpretation. The study reports negligible fluorescence from the proposed membranes and discusses preservation limits.",
+        "Specified that imaging revealed feather filaments rather than suggesting it recovered a clearer complete membrane.",
+        "Made the 42-percent denominator explicit: styliform rod plus upper arm bone plus longer forearm bone, matching the study's humerus-plus-ulna-plus-styliform comparison.",
+        "Revised the powered-flight explanation to distinguish muscle power for sustained wingbeats from support during descent.",
+        "Improved the wing-outline quiz and replaced the unread summary endpoint with the independently retrieved extract."
+      ],
+      "uncertain": [
+        "The single fossil does not establish the complete membrane outline, attachment points, or material properties.",
+        "Poor gliding and unlikely powered flight are model-based conclusions sensitive to assumed body mass, wing area, and muscle performance.",
+        "The original study discusses alternative branching positions near birds; a precise position should not be presented as settled."
+      ],
+      "level1Differences": [
+        "Qualify Level 1's 380-gram and two-apples comparison as one reconstruction. Dececchi and colleagues test Yi at 380, 450, and 700 grams, demonstrating substantial mass uncertainty rather than a uniquely established weight.",
+        "Replace Level 1's unqualified 'bits of wing skin' with patches interpreted as wing membrane. The flight study found little fluorescence from these patches and discussed preservation and interpretation limits, although it favored a membrane-supported wing."
+      ]
+    }
+  }
+}

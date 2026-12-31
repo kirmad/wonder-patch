@@ -1,0 +1,156 @@
+{
+  "digest": "b0944f58404ca613c55280247a6024956a30f038167f456e91c62a6533a60843",
+  "entries": {
+    "genes": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NHGRI: Gene",
+          "url": "https://www.genome.gov/genetics-glossary/Gene"
+        },
+        {
+          "title": "NHGRI: The Human Genome Project",
+          "url": "https://www.genome.gov/human-genome-project"
+        },
+        {
+          "title": "MedlinePlus Genetics: How do genes direct the production of proteins?",
+          "url": "https://medlineplus.gov/genetics/understanding/howgeneswork/makingprotein/"
+        },
+        {
+          "title": "MedlinePlus Genetics: What is noncoding DNA?",
+          "url": "https://medlineplus.gov/genetics/understanding/basics/noncodingdna/"
+        },
+        {
+          "title": "MedlinePlus Genetics: Is height determined by genetics?",
+          "url": "https://medlineplus.gov/genetics/understanding/traits/height/"
+        },
+        {
+          "title": "MedlinePlus Genetics: ACTA1 gene",
+          "url": "https://medlineplus.gov/genetics/gene/acta1/"
+        }
+      ],
+      "fixes": [
+        "Replaced the unnecessarily precise 19,900 protein-coding gene estimate with about 20,000, matching NHGRI's Gene reference.",
+        "Added NHGRI's Human Genome Project reference for the 1990-2003 dates and sequencing evidence, and ACTA1 for the muscle-protein example.",
+        "Scoped the letter-insertion activity to a protein-coding RNA region so the three-letter reading-frame explanation applies (MedlinePlus protein production).",
+        "Replaced implausible quiz distractors with misconceptions about copying, translation, and control DNA; retained the independently checked answer keys (MedlinePlus protein production and noncoding DNA)."
+      ],
+      "uncertain": [
+        "The human protein-coding gene count is approximate. MedlinePlus describes incomplete knowledge of height-associated genes and DNA control regions, supporting an unresolved mechanism question without claiming all height variants act in bones."
+      ],
+      "level1Differences": []
+    },
+    "inherited-traits": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e: Mendel's Experiments and the Laws of Probability",
+          "url": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability"
+        },
+        {
+          "title": "OpenStax Biology 2e: Pollination and Fertilization",
+          "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+        },
+        {
+          "title": "OpenStax Biology 2e: Passive Transport",
+          "url": "https://openstax.org/books/biology-2e/pages/5-2-passive-transport"
+        },
+        {
+          "title": "OpenStax Biology 2e: Behavioral Biology",
+          "url": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior"
+        },
+        {
+          "title": "University of Minnesota Extension: Watering established trees and shrubs",
+          "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/watering-established-trees-and-shrubs"
+        },
+        {
+          "title": "Europe PMC: Metabolism and Signalling in Pea (Pisum sativum) Leaves Exposed to Drought and Subsequent Recovery (2025 abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3Apea+AND+TITLE_ABS%3Adrought+AND+TITLE_ABS%3Arecovery%29+AND+FIRST_PDATE%3A%5B2020-01-01+TO+2026-12-30%5D&format=json&resultType=core&pageSize=3"
+        }
+      ],
+      "fixes": [
+        "Clarified that sperm and egg cells join, pollen supplies sperm, and an ovule contains the egg; an ovule is not itself a gamete (OpenStax Pollination and Fertilization).",
+        "Strengthened the light-comparison activity by holding soil and temperature constant as well as water. Changed the quiz's shorter-in-dim-light example to a neutral growth difference rather than suggesting a universal height response.",
+        "Added direct references for turgor pressure, plant fertilization, and learned behavior, and updated the Extension citation to its observed redirect destination.",
+        "Replaced weak quiz distractors while preserving the correct distinctions between inherited copies, reversible water loss, and self-fertilization (OpenStax and Minnesota Extension)."
+      ],
+      "uncertain": [
+        "The 2025 pea drought-recovery abstract identifies molecular networks, but does not settle which inherited differences explain recovery across soils and repeated dry spells. The Level 3 question remains a research direction, not a reported result."
+      ],
+      "level1Differences": []
+    },
+    "different-gene-versions": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e: Mendel's Experiments and the Laws of Probability",
+          "url": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability"
+        },
+        {
+          "title": "PLOS One: Identification of Mendel's White Flower Character",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0013230"
+        }
+      ],
+      "fixes": [
+        "Scoped the Level 2 dominance explanation explicitly to the pea example and replaced a weak frequency distractor. Dominance concerns an allele pair's phenotype, not population frequency (OpenStax)."
+      ],
+      "uncertain": [
+        "The PLOS study identified two white-flower A alleles and mutations in A2, but did not determine every white-flower cause or the precise historical origin of white peas. The question about independent origins in unsampled populations remains appropriately unresolved."
+      ],
+      "level1Differences": []
+    },
+    "growing-from-one-cell": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Embryo (MediaWiki article extract)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Embryo&format=json"
+        },
+        {
+          "title": "ZFIN: Zygote Period Description",
+          "url": "https://zfin.org/zf_info/zfbook/stages/zygote.html"
+        },
+        {
+          "title": "ZFIN: Cleavage Period Description",
+          "url": "https://zfin.org/zf_info/zfbook/stages/cleave_stgs.html"
+        },
+        {
+          "title": "ZFIN: Drawings of Zebrafish Developmental Stages",
+          "url": "https://zfin.org/zf_info/zfbook/stages/figs/fig1.html"
+        },
+        {
+          "title": "ZFIN: Gastrula Period Description",
+          "url": "https://zfin.org/zf_info/zfbook/stages/gast.html"
+        },
+        {
+          "title": "ZFIN: Segmentation Period Description",
+          "url": "https://zfin.org/zf_info/zfbook/stages/seg.html"
+        },
+        {
+          "title": "ZFIN: Developmental Timing at Different Temperatures",
+          "url": "https://zfin.org/zf_info/zfbook/stages/figs/fig2.html"
+        },
+        {
+          "title": "ZFIN: Rate of Somite Formation",
+          "url": "https://zfin.org/zf_info/zfbook/stages/figs/fig18.html"
+        },
+        {
+          "title": "ZFIN: Hatching Period Description",
+          "url": "https://zfin.org/zf_info/zfbook/stages/hatch.html"
+        }
+      ],
+      "fixes": [
+        "Replaced the literal four-squares description with a two-by-two cell arrangement and explained that early blastomeres remain connected to the yolk (ZFIN Cleavage).",
+        "Made the third-day hatching statement explicitly conditional on 28.5 degrees Celsius (ZFIN Hatching and developmental-temperature captions).",
+        "Added references for the zygote description and the plant-and-animal scope of embryo, and replaced implausible quiz distractors.",
+        "Retained independently verified measurements: about 18 somites at 18 hours and two more per hour around that stage at 28.5 degrees Celsius; observed 20-somite times of about 23.5 hours at 25 degrees and 14.5 hours at 33 degrees (ZFIN Figures 18 and 2)."
+      ],
+      "uncertain": [
+        "ZFIN documents variable hatching within a clutch and warns that hatching is not a reliable staging marker. It does not establish the causes of all timing differences, so the final question does not present a settled explanation."
+      ],
+      "level1Differences": [
+        "Clarify the Level 1 tryIt instruction, 'Sketch one, two, then four cells in a row.' If 'in a row' describes the cells rather than successive drawings, it misrepresents zebrafish cleavage. Show the four-cell cap in a two-by-two arrangement above undivided yolk, and clarify the s4 drawings accordingly. ZFIN Cleavage describes perpendicular first and second division planes and incomplete separation from yolk. Level 1 was left unchanged."
+      ]
+    }
+  }
+}

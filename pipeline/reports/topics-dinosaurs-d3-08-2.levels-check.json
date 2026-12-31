@@ -1,0 +1,100 @@
+{
+  "digest": "75d661c4571096da1f049c4bd9a3439446085a149ded257167745539db534e44",
+  "entries": {
+    "eocarcharia": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Eocarcharia: Wikipedia article independently read through the MediaWiki extracts API",
+          "url": "https://en.wikipedia.org/wiki/Eocarcharia"
+        },
+        {
+          "title": "Cau and Paterna (2025): Beyond the Stromer's Riddle, full text",
+          "url": "https://www.italianjournalofgeosciences.it/297/article-1220/beyond-the-stromer-s-riddle-the-impact-of-lumping-and-splitting-hypotheses-on-the-systematics-of-the-giant-predatory-dinosaurs-from-northern-africa.html"
+        }
+      ],
+      "fixes": [
+        "Corrected the scope of the 2025 analysis: Cau and Paterna compared a postorbital-and-skull-roof unit against the referred maxilla, not each isolated skull bone independently.",
+        "Presented the 12-by-9-millimeter contact measurements as reported postorbital measurements rather than measurements securely tied to the holotype alone; the Wikipedia anatomy account describes several postorbitals.",
+        "Explained the dawn-shark name and distinguished a proposed spinosaurid relationship from an established classification.",
+        "Included interlocking bone contacts alongside thickness in the proposed head-contact mechanism, as summarized in the independently read anatomy account; revised the related reasoning question.",
+        "Replaced weak quiz distractors with burial and fossil-association alternatives while preserving answer positions."
+      ],
+      "uncertain": [
+        "Cau and Paterna recover the name-bearing skull group as a baryonychine spinosaurid, whereas other analyses summarized in Wikipedia give different placements; the association of the separate maxilla remains disputed.",
+        "The brow's use and the animal's particular prey remain unknown; resistance to impacts is not direct evidence of head-contact behavior."
+      ],
+      "level1Differences": []
+    },
+    "erectopus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Erectopus: Wikipedia history, anatomy and classification account independently read through the MediaWiki extracts API",
+          "url": "https://en.wikipedia.org/wiki/Erectopus"
+        }
+      ],
+      "fixes": [
+        "Clarified that the early Albian lies at the beginning of the final Early Cretaceous interval.",
+        "Revised quiz alternatives to distinguish original fossil material from casts and shared burial from shared habitat.",
+        "Verified the half-femur second metatarsal proportion, ankle proportions, 1882 naming, 2005 reassessment, recovered maxilla, casts and lectotype against the independently read account."
+      ],
+      "uncertain": [
+        "The classification account supports an allosauroid interpretation but describes its more precise placement as tentative.",
+        "The Romanian tooth is not secure evidence of Erectopus there; the source considers a carcharodontosaurid identity more likely.",
+        "The anatomical details were checked against the public article's summary of Allain's study, not against an independently read copy of the original paper."
+      ],
+      "level1Differences": []
+    },
+    "fosterovenator": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Fosterovenator: Wikipedia specimen and discovery account independently read through the MediaWiki extracts and wikitext APIs",
+          "url": "https://en.wikipedia.org/wiki/Fosterovenator"
+        }
+      ],
+      "fixes": [
+        "Removed the unverified claim that a broad knee ridge identifies the animal; replaced it with the documented joined shin-and-ankle specimen and comparative anatomy.",
+        "Replaced the unused ridge glossary entry with specimen and explained it in the sections.",
+        "Kept the Elaphrosaurus comparison scoped to the known leg material rather than claiming it specifically for the holotype tibia.",
+        "Added the proposed ceratosaur relationship with an explicit uncertainty statement; the independently read source reports questioned ceratosaur affinities, particularly for the larger specimen.",
+        "Verified the 1879 collection, 2014 naming, nearly complete right tibia with fused astragalus and separate 27.5-centimeter fibula; strengthened quiz distractors without changing answer positions."
+      ],
+      "uncertain": [
+        "The larger fibula may belong to a different dinosaur; the juvenile interpretation of the holotype is probable rather than certain.",
+        "The publisher page for Dalman's original description returned an access-block page, and its alternate institutional PDF timed out. The independently read Wikipedia account supports the retained specimen details but does not establish the diagnostic knee-ridge claim.",
+        "Diet cannot be established from the known lower-leg material alone."
+      ],
+      "level1Differences": [
+        "Review the summary and s1 claim that a wide ridge near the knee identifies Fosterovenator. This is a source-verification gap, not a demonstrated anatomical error: the independently read Wikipedia account documents the joined tibia and astragalus but does not establish that ridge's diagnostic value. Verify it in Dalman's description or replace the ridge-led introduction with the documented joined lower-leg bones; Level 1 was left unchanged."
+      ]
+    },
+    "fukuiraptor": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Fukui Prefectural Dinosaur Museum: Dinosaurs named after Fukui Prefecture",
+          "url": "https://www.dinosaur.pref.fukui.jp/en/dinosaurs.html"
+        },
+        {
+          "title": "Fukuiraptor: Wikipedia fossil and classification account independently read through the MediaWiki extracts API",
+          "url": "https://en.wikipedia.org/wiki/Fukuiraptor"
+        }
+      ],
+      "fixes": [
+        "Corrected serrations from notches to the small cutting points along a tooth edge, in both the first explanation and glossary.",
+        "Clarified that unguals are finger-end bones supporting the outer claw covering.",
+        "Replaced weak Level 2 quiz alternatives with misconceptions about growth, bone position and fossil association.",
+        "Verified the 2000 naming and approximately 4.2-meter immature specimen against the museum and fossil account; retained a distinction between the partial fossil skeleton and a complete reconstruction.",
+        "Retained current megaraptoran classification and uncertainty about its wider relationships rather than treating the museum's older Allosaurus relationship as settled."
+      ],
+      "uncertain": [
+        "Megaraptoran family-tree placement remains disputed; the independently read fossil account describes competing analyses.",
+        "The holotype's estimated length does not establish maximum adult size, and the isolated Sebayashi tooth is weaker evidence than the Kitadani skeleton.",
+        "Gripping prey is a possible hand-claw function, not an observed behavior; no particular prey species is established by the sources read."
+      ],
+      "level1Differences": []
+    }
+  }
+}

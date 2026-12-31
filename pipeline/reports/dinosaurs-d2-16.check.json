@@ -1,0 +1,87 @@
+{
+  "huanansaurus": {
+    "checked": true,
+    "fixes": [
+      "Builders found Huanansaurus bones -> Huanansaurus bones turned up, because the source identifies a railway construction site without identifying the individual finders as builders: https://pmc.ncbi.nlm.nih.gov/articles/PMC4489096/ .",
+      "About 2.6 meters and a big-couch comparison -> removed the poorly corroborated length and comparison; replaced them with preserved neck bones and the first fossil's known material. The original paper describes a partial skeleton, nearly complete skull, seven neck vertebrae, and both hands, but gives no whole-body length: https://pmc.ncbi.nlm.nih.gov/articles/PMC4489096/ . The removed estimate appeared at https://open-paleo.org/genus/huanansaurus/ but was not independently confirmed.",
+      "One fossil holds almost the whole skull -> explicitly identified this as the first described fossil, without suggesting it is the only known specimen. Compared the discovery, jaw direction, hand claws, inferred feathers, age, location, all three quiz answers, and skull/jaw meanings with the Wikipedia API text and the original description: https://en.wikipedia.org/wiki/Huanansaurus ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4489096/ .",
+      "Jaw means a bone that shapes the mouth -> an upper or lower bony part of the mouth, avoiding the implication that every jaw is a single bone; the description identifies several lower-jaw bones: https://pmc.ncbi.nlm.nih.gov/articles/PMC4489096/ ."
+    ],
+    "unsure": [
+      "Whole-body length remains insufficiently corroborated for this page. Feathers are inferred from relatives, not preserved in the first described specimen; its exact diet remains unknown. The child-facing text distinguishes these inferences and unknowns."
+    ]
+  },
+  "jiangxisaurus": {
+    "checked": true,
+    "fixes": [
+      "Skull fossil about pencil length -> explicitly called it incomplete; Skull fossil length -> Preserved skull length. The Wikipedia API text gives an incomplete 150-millimeter skull, a possible subadult, three fingers, and the stated finger proportions: https://en.wikipedia.org/wiki/Jiangxisaurus .",
+      "Scilit citation link -> the original paper's DOI verified from the Wikipedia API citation, rather than a guessed link: https://doi.org/10.1111/1755-6724.12098 .",
+      "Jaw and skeleton glossary wording -> clarified a jaw as a bony mouth part and a skeleton as the body's bone framework. Compared the name, red sandstone, southern Chinese location, Maastrichtian age range, anatomy, and all quiz answers against the Wikipedia API article; the possible plant-heavy diet also agrees with the comparative discussion in https://doi.org/10.1371/journal.pone.0080557 ."
+    ],
+    "unsure": [
+      "The 15-centimeter measurement describes preserved skull material, not the whole dinosaur. Growth stage and a plant-heavy diet remain interpretations. The original paper's publisher was not accessible; anatomical details were checked against the required Wikipedia API text, with the diet additionally compared against the open Nankangia paper."
+    ]
+  },
+  "leptorhynchos": {
+    "checked": true,
+    "fixes": [
+      "A hard mouth like a bird has -> a hard covering over an animal's jaws, distinguishing a beak from the entire mouth. The sources describe a toothless lower jaw and beak: https://en.wikipedia.org/wiki/Leptorhynchos_gaddisi ; https://news.yale.edu/2013/04/29/deep-texas-plant-eating-feathered-dinosaur-reemerges .",
+      "The jaw alone cannot tell us exactly what it ate -> We cannot tell its exact meals from this jaw, keeping the sentence within the requested length. Added Yale's account as a fetched source for the possible plant diet and Texas discovery. Compared the name meaning, 1.75-meter estimate and conversion, spoon-shaped jaw, fused jaw bones, tentative maturity, coastal setting, glossary meanings, and all quiz answers with the Wikipedia API article: https://en.wikipedia.org/wiki/Leptorhynchos_gaddisi ."
+    ],
+    "unsure": [
+      "Other bones and fossils outside Texas have disputed assignments. Jaw fusion supports, but does not prove, maturity. Whole-body length is an estimate based on sparse remains; the precise diet is unknown. The text retains these qualifications and does not present Canadian finds as confirmed."
+    ]
+  },
+  "machairasaurus": {
+    "checked": true,
+    "fixes": [
+      "They bent just a little, not like deep hooks -> They curved gently rather than forming deep hooks, preserving the weak-curvature distinction in original wording. Skeleton glossary -> the bones that form a body's frame. Compared the 1.5-meter estimate and conversion, two-legged posture, Chinese locality, Late Cretaceous age, complete hand versus partial skeletons, and all quiz answers against the Wikipedia API text: https://en.wikipedia.org/wiki/Machairasaurus .",
+      "Retained tentative plant diet and possible branch-pulling rather than presenting hand use as proven. The original paper's indexed abstract confirms short robust fingers and slender weakly curved claws: https://researchportal.bath.ac.uk/en/publications/a-new-oviraptorid-dinosauria-theropoda-from-the-upper-cretaceous-/ ."
+    ],
+    "unsure": [
+      "Pulling branches is a hypothesis, not a directly observed behavior. The exact diet and hand use remain unknown. The Bath page rejected direct retrieval, so its abstract was checked through fetched search results alongside the full Wikipedia API text."
+    ]
+  },
+  "microvenator": {
+    "checked": true,
+    "fixes": [
+      "Those gaps suggest the dinosaur was still young -> Those bones suggest the dinosaur was still young, avoiding an implication that open sutures are missing bones. The museum abstract specifically identifies unfused neurocentral sutures as evidence of youth: https://digitallibrary.amnh.org/server/api/core/items/ff215505-e30c-4219-b0fc-cf39f946e8de .",
+      "The young dinosaur was about as long as a broom -> This dinosaur was probably about as long as a broom, retaining uncertainty; clarified the name-meaning quiz explanation without implying a known diet. Compared the 1.3-meter estimate and conversion, Montana locality, preserved skull/jaw and hindlimbs, name meaning, age clue, all quiz answers, and glossary meanings against the Wikipedia API article and museum abstract: https://en.wikipedia.org/wiki/Microvenator ; https://digitallibrary.amnh.org/server/api/core/items/ff215505-e30c-4219-b0fc-cf39f946e8de . The additional Wikipedia API wikitext request confirmed its approximately 110-million-year fossil range."
+    ],
+    "unsure": [
+      "The specimen is probably juvenile; adult size and exact diet remain uncertain. The approximately 110-million-year date is the Wikipedia fossil-range estimate, not a precise date for the individual."
+    ]
+  },
+  "nankangia": {
+    "checked": true,
+    "fixes": [
+      "About 2.5 meters and two kids' bikes -> removed the insufficiently corroborated whole-body estimate and comparison; substituted its beaked-dinosaur group and directly preserved jaw, hip, leg, and tail material. The primary description documents these remains but does not establish that total length: https://doi.org/10.1371/journal.pone.0080557 . The removed size source, https://open-paleo.org/genus/nankangia/ , also labels feathers direct evidence and misexpands the museum abbreviation, contrary to the primary description.",
+      "We do not know which plants it ate -> Scientists are still unsure about its exact meals, avoiding an implication that a plant diet is certain. The original authors infer possible greater herbivory from jaw shape: https://doi.org/10.1371/journal.pone.0080557 .",
+      "Skeleton glossary -> the bones that form a body's frame. Compared the name, farmer donation, single partial skeleton, jaw-tip shape, near-equal thigh/shin lengths, age qualification, location, shin meaning, and all quiz answers against the primary description and Wikipedia API text: https://doi.org/10.1371/journal.pone.0080557 ; https://en.wikipedia.org/wiki/Nankangia ."
+    ],
+    "unsure": [
+      "Diet is inferred from anatomy; no particular food is established. The Maastrichtian assignment remains probable. A defensible independent basis for the removed 2.5-meter estimate was not retrieved."
+    ]
+  },
+  "nemegtomaia": {
+    "checked": true,
+    "fixes": [
+      "It was likely about as long as a door is tall -> Its likely length matched a door's height, shortening the comparison to the requested sentence range without changing the approximate two-meter estimate. Compared the estimate and conversion, 72-to-70-million-year age, Mongolia locality, toothless beak, rounded crest, three fingers, enlarged first claw, glossary meanings, and all quiz answers with the Wikipedia API text: https://en.wikipedia.org/wiki/Nemegtomaia .",
+      "Retained the distinction between an observed skeleton above broken eggs and inferred egg care or feather covering. Independently fetched the primary paper, which confirms collection in one block to preserve the positions of bones and eggs: https://pmc.ncbi.nlm.nih.gov/articles/PMC3275628/ ."
+    ],
+    "unsure": [
+      "The precise diet is unknown. Egg care and feather covering are interpretations of the fossil context and related dinosaurs. The total length is an estimate from relatives, not a complete measured skeleton."
+    ]
+  },
+  "oksoko": {
+    "checked": true,
+    "fixes": [
+      "A third finger was tiny and barely moved -> Tiny third-finger bones were probably hidden inside each hand. The primary description says the reduced digit did not extend past the hand bones and the hand probably looked two-fingered: https://pmc.ncbi.nlm.nih.gov/articles/PMC7657903/ .",
+      "Draw two long fingers and one tiny third finger -> Draw a dinosaur hand showing only two fingers; updated the first quiz explanation to avoid depicting an exposed third finger: https://pmc.ncbi.nlm.nih.gov/articles/PMC7657903/ .",
+      "Compared the dome-shaped crest, two functional fingers, grouped crouching juveniles, whole-skeleton coverage across specimens, growth marks, unknown hand use, glossary meanings, and all quiz answers with the primary description and Wikipedia API text: https://pmc.ncbi.nlm.nih.gov/articles/PMC7657903/ ; https://en.wikipedia.org/wiki/Oksoko_avarsan . The approximately two-meter estimate and parrot-like beak were additionally checked against https://www.bbc.com/news/uk-scotland-edinburgh-east-fife-54448253 ."
+    ],
+    "unsure": [
+      "The hidden third digit's external appearance is inferred from its bones. Juvenile group behavior is supported by associated resting skeletons, not direct observation. Exact hand use is unknown. The primary paper places the fossils in the lower Maastrichtian; the displayed 72-to-66-million-year interval is a broad stage range. The BBC article contains an inconsistent 100-million-year statement, which was not used."
+    ]
+  }
+}

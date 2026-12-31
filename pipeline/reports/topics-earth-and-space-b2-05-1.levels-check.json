@@ -1,0 +1,132 @@
+{
+  "digest": "532aaff04dc5c212bfcee2c699184e9dc934373e433cb50a66f76e78368d8213",
+  "entries": {
+    "black-holes": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Black Hole Basics (NASA)",
+          "url": "https://science.nasa.gov/universe/black-holes/"
+        },
+        {
+          "title": "Black Hole Anatomy (NASA)",
+          "url": "https://science.nasa.gov/universe/black-holes/anatomy/"
+        },
+        {
+          "title": "Watch stars move around the Milky Way's supermassive black hole in deepest images yet (ESO)",
+          "url": "https://www.eso.org/public/news/eso2119/"
+        },
+        {
+          "title": "Astronomers reveal first image of the black hole at the heart of our galaxy (ESO)",
+          "url": "https://www.eso.org/public/news/eso2208-eht-mw/"
+        },
+        {
+          "title": "Observation of Gravitational Waves from a Binary Black Hole Merger (LIGO and Virgo)",
+          "url": "https://arxiv.org/abs/1602.03837"
+        }
+      ],
+      "fixes": [
+        "Added NASA's Basics reference for the equal-mass, distant-gravity comparison; Anatomy supports accretion, lensing, and the distinction between shadow and horizon.",
+        "Identified general relativity explicitly as Einstein's theory at its first appearance and replaced 'small central mass' with 'compact central object' in the reasoning quiz.",
+        "Replaced the galaxy-scale shadow distractor and another horizon-size distractor with alternatives about the disk and ring."
+      ],
+      "uncertain": [
+        "Sagittarius A*'s precise spin remains an open measurement question here: ESO's 2021 stellar-orbit report gives a mass of 4.30 million solar masses, but no spin determination."
+      ],
+      "level1Differences": []
+    },
+    "accretion-disks": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "ALMA Captures the Birthplace of a Magnetized Protostellar Jet for the First Time",
+          "url": "https://www.almaobservatory.org/en/audiences/alma-captures-the-birthplace-of-a-magnetized-protostellar-jet-for-the-first-time/"
+        },
+        {
+          "title": "Enhanced Angular Momentum Transport in Accretion Disks (Steven A. Balbus)",
+          "url": "https://arxiv.org/abs/astro-ph/0306208"
+        },
+        {
+          "title": "Black Hole Anatomy (NASA)",
+          "url": "https://science.nasa.gov/universe/black-holes/anatomy/"
+        },
+        {
+          "title": "Astronomers reveal first image of the black hole at the heart of our galaxy (ESO)",
+          "url": "https://www.eso.org/public/news/eso2208-eht-mw/"
+        }
+      ],
+      "fixes": [
+        "Added a Level 2 heating explanation and separated the Level 3 gravitational-energy, heating, and radiation steps into individual sentences.",
+        "Replaced disk-flipping and disappearing-horizon quiz distractors with misconceptions about disk shape and equal-mass surroundings."
+      ],
+      "uncertain": [
+        "ALMA reports an HH 211 jet speed above 100 kilometers per second and an inferred launch radius of 0.02 astronomical units, correctly expressed here as two percent of the Earth-Sun distance.",
+        "That launch radius depends on interpreting measured motion through energy and angular-momentum conservation; it is not a directly resolved photograph of the launch point.",
+        "A result for HH 211 does not establish how much angular momentum jets remove at every stage of star formation; the Level 3 question retains that uncertainty."
+      ],
+      "level1Differences": []
+    },
+    "binary-stars": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Types of Binary Stars (CSIRO Australia Telescope National Facility)",
+          "url": "https://www.atnf.csiro.au/resources/education/senior-astrophysics/binary-variable/binary-types/"
+        },
+        {
+          "title": "Measuring Stellar Masses (OpenStax Astronomy 2e)",
+          "url": "https://openstax.org/books/astronomy-2e/pages/18-2-measuring-stellar-masses"
+        },
+        {
+          "title": "Mizar Binary Star (NASA Astronomy Picture of the Day, February 19, 1997)",
+          "url": "https://science.nasa.gov/image-article/apod-1997-february-19-mizar-binary-star/"
+        }
+      ],
+      "fixes": [
+        "Corrected the Level 3 eclipse-depth explanation: the blocked surface area and its brightness, related to temperature, matter rather than unequal total stellar light alone (CSIRO).",
+        "Specified equal mass for the Level 2 shared-circle drawing and a circular model with stars on opposite sides for the Level 3 drawing.",
+        "Added OpenStax's mass and center-of-mass discussion to support unequal orbital sizes and inverse mass-distance comparisons."
+      ],
+      "uncertain": [
+        "Companion detection is incomplete when spectral lines are faint or orbital motion is mostly across our view; CSIRO documents these limitations, supporting the unresolved survey-completeness question."
+      ],
+      "level1Differences": []
+    },
+    "open-star-clusters": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Open cluster (Wikipedia; read through the MediaWiki extracts API)",
+          "url": "https://en.wikipedia.org/wiki/Open_cluster"
+        },
+        {
+          "title": "Messier 45 (NASA Hubble)",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-45/"
+        },
+        {
+          "title": "The W in Cassiopeia (NASA Astronomy Picture of the Day, March 18, 2016)",
+          "url": "https://science.nasa.gov/image-article/apod-2016-march-18-the-w-in-cassiopeia/"
+        },
+        {
+          "title": "Is the nearest star cluster to the Sun being destroyed? (ESA)",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/is-the-nearest-star-cluster-to-the-sun-being-destroyed"
+        },
+        {
+          "title": "The 800pc long tidal tails of the Hyades star cluster: Possible discovery of candidate epicyclic overdensities from an open star cluster (Jerabkova and colleagues)",
+          "url": "https://arxiv.org/abs/2103.12080"
+        }
+      ],
+      "fixes": [
+        "Reworded the Level 3 contrast between total Pleiades membership and naked-eye visibility to avoid closely echoing NASA's phrasing.",
+        "Added the independently read open-cluster reference for shared cloud origins, similar ages, and gravitational disruption.",
+        "Replaced stopped-motion, changed-membership, and vanished-gravity distractors with alternatives about stellar paths, light production, and cluster retention."
+      ],
+      "uncertain": [
+        "Kept the Pleiades distance approximate at 445 light-years, as in NASA's reference, rather than presenting it as exact.",
+        "The Hyades trails consist of candidate former members identified using Gaia data and models; their reported combined extent is thousands of light-years.",
+        "A massive-clump encounter can reproduce the Hyades tail imbalance in simulations, but ESA and the research abstract do not establish that such a clump exists or identify its composition."
+      ],
+      "level1Differences": []
+    }
+  }
+}

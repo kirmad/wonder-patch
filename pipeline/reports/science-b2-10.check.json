@@ -1,0 +1,64 @@
+{
+  "carbon-dioxide-in-drinks": {
+    "checked": true,
+    "fixes": [
+      "Dissolved means pieces too small to see -> separate molecules spread through water, not little bubbles; added a simple introduction to molecules. Sources: https://en.wikipedia.org/wiki/Carbonated_water and https://en.wikipedia.org/wiki/Solvation (read through the Wikipedia API).",
+      "Pressure means how hard something pushes -> push on each bit of surface, preserving the force-per-area distinction. Source: https://en.wikipedia.org/wiki/Pressure (read through the Wikipedia API).",
+      "Two source links -> added the fetched Solvation and Pressure references supporting the revised glossary."
+    ],
+    "unsure": []
+  },
+  "emulsions": {
+    "checked": true,
+    "fixes": [
+      "Tiny drops help oil and water stay mixed -> shaking spreads oil drops through watery vinegar; droplets describe the mixture, while an emulsifier helps stabilize it. Source: https://en.wikipedia.org/wiki/Emulsion (read through the Wikipedia API).",
+      "Any liquid drops in another liquid -> drops of liquids that do not dissolve together, in both the section and glossary. Source: https://en.wikipedia.org/wiki/Emulsion (read through the Wikipedia API).",
+      "Dissolved sugar is much smaller bits -> separate molecules spread through water, unlike liquid droplets. Sources: https://en.wikipedia.org/wiki/Solvation (read through the Wikipedia API) and the fetched ACS search result for https://www.acs.org/middleschoolchemistry/lessonplans/chapter5/lesson4.html.",
+      "Shake an unspecified bottled dressing -> shake oil and vinegar in a closed bottle with a grown-up, avoiding the assumption that an already stabilized dressing separates. Source: https://en.wikipedia.org/wiki/Emulsion (read through the Wikipedia API).",
+      "One source link -> added fetched Solvation and Vinegar references for the particle distinction and vinegar's watery composition."
+    ],
+    "unsure": []
+  },
+  "soap-and-grease": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "measuring-speed": {
+    "checked": true,
+    "fixes": [
+      "The farther car is faster -> faster over the whole trip; the equal-time quiz now also says faster overall. These comparisons establish average speed, not speed at every moment. Source: https://en.wikipedia.org/wiki/Speed (read through the Wikipedia API)."
+    ],
+    "unsure": []
+  },
+  "velocity-and-direction": {
+    "checked": true,
+    "fixes": [
+      "What matches for runners moving opposite ways? -> explicitly equally fast runners, so the question itself supplies the condition for equal speeds. Source: https://en.wikipedia.org/wiki/Velocity (read through the Wikipedia API)."
+    ],
+    "unsure": []
+  },
+  "acceleration": {
+    "checked": true,
+    "fixes": [
+      "Watch it speed up while you push -> begin with a still toy car on a flat floor and push it to start rolling; a continuing push need not keep increasing speed. Sources: https://en.wikipedia.org/wiki/Acceleration (read through the Wikipedia API) and https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-motion-newtons-first-law/.",
+      "The car slows after pushing stops, without a cause -> rubbing at the wheels helps slow it, in the activity and quiz explanation. Removing a push alone does not require slowing. Source: https://en.wikipedia.org/wiki/Rolling_resistance (read through the Wikipedia API).",
+      "One source link -> added the fetched Rolling resistance and NASA first-law references supporting the activity."
+    ],
+    "unsure": []
+  },
+  "frames-of-reference": {
+    "checked": true,
+    "fixes": [
+      "The same bag can seem still or moving -> a bag moves with a bus but rests beside its passenger; relative motion is not merely an illusion. Source: https://en.wikipedia.org/wiki/Frame_of_reference (read through the Wikipedia API)."
+    ],
+    "unsure": []
+  },
+  "mass-and-weight": {
+    "checked": true,
+    "fixes": [
+      "An astronaut feels less pull from a bag -> an astronaut finds the bag easier to lift, clarifying gravitational weight rather than suggesting reduced mass or inertia. Sources: https://en.wikipedia.org/wiki/Weight (read through the Wikipedia API), https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-weight/ and https://science.nasa.gov/moon/facts/."
+    ],
+    "unsure": []
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "digest": "1d9957f00c94b6e9199992bf19abb362124ac0fe734f32492a1fc15182b31b01",
+  "entries": {
+    "saltasaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Saltasaurus, Natural History Museum",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/saltasaurus.html"
+        },
+        {
+          "title": "Saltasaurus: discovery, measurements and osteoderms, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Saltasaurus"
+        }
+      ],
+      "fixes": [
+        "Expanded the rounded Level 3 length range to 6-13 meters: Wikipedia reports Powell's 6 meters and Henderson's 12.8 meters; the museum gives 12 meters.",
+        "Changed the 12-centimeter plate dimension from 'across' to 'long' and added the roughly seven-millimeter ossicle measurement reported in Wikipedia.",
+        "Qualified skin flexibility as an inference, avoided assigning differences between published lengths solely to missing-part reconstructions, and stated the approximately 66-million-year Cretaceous endpoint directly."
+      ],
+      "uncertain": [
+        "Published body lengths are estimates, not complete-skeleton measurements; both references support retaining size uncertainty.",
+        "The sources establish bony skin but do not settle the complete armor layout or demonstrate that protection was its main function."
+      ],
+      "level1Differences": []
+    },
+    "sarmientosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A Basal Titanosaur from the Early Late Cretaceous of Patagonia and the Evolution of the Sauropod Skull, PLOS ONE",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0151661"
+        },
+        {
+          "title": "Scientists Unveil Sarmientosaurus, a New Titanosaurian Dinosaur from Argentina, Carnegie Museum of Natural History",
+          "url": "https://carnegiemnh.org/press/scientists-unveil-sarmientosaurus-a-new-titanosaurian-dinosaur-from-argentina/"
+        }
+      ],
+      "fixes": [
+        "Separated the hearing inference from the preceding description of balance canals: another inner-ear passage supplies the hearing evidence, rather than the turning-sensitive canals themselves."
+      ],
+      "uncertain": [
+        "The study's 46-degree tooth-row slope assumes approximately horizontal lateral semicircular canals; it does not demonstrate every living head position or habitual feeding height.",
+        "The approximately 95-million-year date agrees with the museum account; the original paper discusses a broader Cenomanian-Turonian rock-unit age.",
+        "The nearly complete skull does not directly measure visual performance; the text correctly limits the large orbit to evidence for space for a large eye."
+      ],
+      "level1Differences": []
+    },
+    "turiasaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A Giant European Dinosaur and a New Sauropod Clade, original Science abstract via Crossref",
+          "url": "https://api.crossref.org/works/10.1126/science.1132885"
+        },
+        {
+          "title": "Turiasaurus: size estimates and fossil material, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Turiasaurus"
+        },
+        {
+          "title": "Mierasaurus: age, locality and turiasaur relationships, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mierasaurus"
+        },
+        {
+          "title": "Turiasaurus: rock-unit ages and specimen record, Open Paleo",
+          "url": "https://open-paleo.org/genus/turiasaurus/"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "The original abstract directly reports a 1,790-millimeter humerus, equivalent to 1.79 meters; total lengths of 25-30 meters remain reconstructed estimates.",
+        "The 2006 abstract described the formation as Jurassic-Cretaceous boundary deposits; the current references place the material in the Late Jurassic, consistent with all three levels.",
+        "A related turiasaur in Utah supports a wider geographic distribution, not a demonstrated migration route or a Utah occurrence of Turiasaurus itself.",
+        "The fossils do not establish usual feeding height or complete adult neck and tail lengths."
+      ],
+      "level1Differences": []
+    },
+    "abdarainurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Abdarainurus: fossil inventory and alternative phylogenetic results, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Abdarainurus"
+        },
+        {
+          "title": "Averianov and Lopatin (2020): classification and rock-unit reference notes, Open Paleo",
+          "url": "https://open-paleo.org/reference/averianov2020a/"
+        },
+        {
+          "title": "Abdarainurus: disputed placement and tail anatomy, Open Paleo",
+          "url": "https://open-paleo.org/genus/abdarainurus/"
+        }
+      ],
+      "fixes": [
+        "Removed the assumption that all analyses place Abdarainurus inside Titanosauria: Wikipedia and Open Paleo both describe an equal-weighting result outside that branch.",
+        "Updated the Level 3 classification quiz and unresolved question to allow either position among sauropods.",
+        "Defined chevrons by their position beneath the tail without implying every preserved chevron projected from a joint; Open Paleo notes some were fused with vertebral bodies.",
+        "Softened the proposed feeding evidence to clues from teeth, rather than implying teeth would establish how it handled tough versus soft plants."
+      ],
+      "uncertain": [
+        "The tail-only inventory supports nine caudal vertebrae and several chevrons, not a measured total body or tail length.",
+        "Classification changes with analytical treatment of skeletal features; titanosaur membership and closest relatives remain uncertain.",
+        "Open Paleo assigns a broad Campanian interval, but its original-description notes give no stage for the fossil bed; a precise age is not established by the sources read.",
+        "Plant eating is inferred from sauropod relationships because the known material lacks teeth and jaws."
+      ],
+      "level1Differences": []
+    }
+  }
+}

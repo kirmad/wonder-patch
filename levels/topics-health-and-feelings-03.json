@@ -1,0 +1,743 @@
+{
+  "food-allergies": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Your immune system helps protect you from germs.",
+          "Sometimes it reacts to part of a food as though it were dangerous.",
+          "That reaction is called a food allergy.",
+          "A food that is safe for one person can be an allergen for someone else."
+        ],
+        "s2": [
+          "An allergic reaction can make skin itch or lips swell.",
+          "Trouble breathing after eating is an emergency.",
+          "Even a tiny amount of an allergen can cause a reaction in some people.",
+          "Looking at a snack cannot tell you whether it contains that tiny amount."
+        ],
+        "s3": [
+          "Cross-contact happens when a little of one food gets onto another food by accident.",
+          "A spoon can carry food from one dish to the next.",
+          "Separate, clean serving tools help prevent this mix-up.",
+          "You can enjoy lunch together without trading snacks."
+        ],
+        "s4": [
+          "An adult can read the ingredient label to check what is in a packaged snack.",
+          "An adult can also ask how food was prepared.",
+          "Get an adult right away if someone feels sick after eating.",
+          "An adult should follow the person's emergency care plan for a suspected allergic reaction.",
+          "If breathing is difficult, emergency help is needed right away."
+        ],
+        "s5": [
+          "Think of an adult you could ask for help at lunch.",
+          "Practice asking whether a snack is safe before you try it.",
+          "If the adult cannot check it, wait for a snack they know is safe.",
+          "Invite a friend to share a joke instead of sharing food."
+        ]
+      },
+      "words": {
+        "immune system": "The body's defenses against germs",
+        "food allergy": "A mistaken response by the body's defenses to part of a food",
+        "allergen": "Something that can trigger an allergic reaction",
+        "cross-contact": "Accidental transfer of an allergen to another food"
+      },
+      "quiz": [
+        {"q":"Two dishes share a serving spoon. Why might that matter?","choices":["It matters only if both dishes contain the same allergen","A little food can move between the dishes","It matters only if you can see food on the spoon"],"answer":1,"why":"A serving spoon can carry an allergen even when it looks clean."},
+        {"q":"What helps most when an adult checks a packaged snack?","choices":["Reading the ingredient label","Choosing a familiar package color","Looking at the picture on the front"],"answer":0,"why":"The ingredient label gives information that the picture and colors do not."},
+        {"q":"What should you do if a friend has trouble breathing after eating?","choices":["Wait to see if they feel better","Offer a different snack","Get an adult for emergency help immediately"],"answer":2,"why":"Trouble breathing needs emergency help right away."},
+        {"q":"How can you include a friend when their snack needs to stay separate?","choices":["Ask them to sit away from the group","Talk or play a word game together","Pass everyone's snacks around in one bowl"],"answer":1,"why":"Friends can take part without needing to share food."}
+      ],
+      "howWeKnow": [
+        "FDA inspectors check food packages for missing allergen information.",
+        "Food Allergy Research and Education describes studies measuring peanut protein left after cleaning."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"FDA: Food Allergies","url":"https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies"},
+        {"title":"Food Allergy Research and Education: Avoiding Cross-Contact","url":"https://www.foodallergy.org/resources/avoiding-cross-contact"},
+        {"title":"Food Allergy Research and Education: Food Allergy and Anaphylaxis Emergency Care Plan","url":"https://www.foodallergy.org/resources/food-allergy-anaphylaxis-emergency-care-plan"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "The immune system is the network that helps defend the body against germs.",
+          "A food allergy occurs when those defenses react to a part of food that is usually harmless.",
+          "A protein is a type of molecule found in food and in living things.",
+          "The part of a food that triggers an allergy is usually a protein.",
+          "An allergen is a substance that sets off an allergic reaction in someone sensitive to it."
+        ],
+        "s2": [
+          "Hives are raised, itchy patches that can appear during a reaction.",
+          "A reaction may also cause swelling around the lips.",
+          "Anaphylaxis is a severe allergic reaction that can become life-threatening.",
+          "Trouble breathing can be a sign of a severe reaction.",
+          "The amount of allergen needed to trigger symptoms can differ from person to person."
+        ],
+        "s3": [
+          "Cross-contact is the accidental transfer of an allergen from one food to another.",
+          "A shared cutting board can move traces of a food protein into a dish.",
+          "Those traces can be too small to see.",
+          "Scraping off visible crumbs does not reliably remove the traces.",
+          "Separating clean tools from used ones helps stop the transfer before it happens."
+        ],
+        "s4": [
+          "An adult can check whether a packaged food lists a known allergen.",
+          "United States rules require special labeling for nine major allergens on foods covered by those rules.",
+          "Sesame joined that list on January 1, 2023.",
+          "A label alone cannot explain how an unpackaged meal was prepared.",
+          "An adult can ask the kitchen staff about shared equipment before a meal.",
+          "An adult should follow the person's emergency care plan for a suspected allergic reaction.",
+          "If someone has trouble breathing after eating, alert an adult and get emergency help immediately."
+        ],
+        "s5": [
+          "Imagine two snacks with the same recipe but different preparation areas.",
+          "One is cut on a board just used for a food containing the allergen.",
+          "The other is cut on a clean board with clean tools.",
+          "Explain why the recipe alone does not describe the risk from both snacks.",
+          "Practice asking a trusted adult about preparation before trying an unfamiliar food."
+        ]
+      },
+      "words": {
+        "immune system":"The network that helps protect the body from germs",
+        "protein":"A kind of molecule found in food and living things",
+        "allergen":"A substance that triggers an allergic reaction",
+        "hives":"Raised, itchy patches on the skin",
+        "anaphylaxis":"A severe allergic reaction that can become life-threatening",
+        "cross-contact":"Accidental transfer of an allergen from one food to another"
+      },
+      "quiz":[
+        {"q":"Which preparation detail best explains a peanut reaction to a snack whose recipe contains no peanut?","choices":["An unopened flour bag stood beside a sealed peanut jar","The cook heated the snack longer than usual","A shared utensil carried peanut protein"],"answer":2,"why":"Cross-contact can add an allergen that was never in the recipe."},
+        {"q":"Why should a friend not use someone else's mild reaction to predict their own?","choices":["People can respond differently to the same allergen","All reactions depend only on the size of the meal","The same food always causes the same symptoms"],"answer":0,"why":"Both the amount that triggers symptoms and the symptoms themselves can vary."},
+        {"q":"Two snacks look alike, but one lists sesame. Which evidence should guide an adult checking for sesame?","choices":["The size of each snack","The ingredient information","The color of each snack"],"answer":1,"why":"Appearance cannot reveal small ingredients; the label directly reports them."},
+        {"q":"Which change best reduces cross-contact when serving two dishes?","choices":["Serve one dish first, then reuse its spoon for the other","Use the same spoon but wipe it on a napkin","Give each dish its own clean serving tool"],"answer":2,"why":"Separate tools prevent food traces from traveling between dishes."},
+        {"q":"Why ask kitchen staff about equipment as well as ingredients?","choices":["An allergen can transfer during preparation","Equipment determines every ingredient in a recipe","Asking about equipment replaces the need to check ingredients"],"answer":0,"why":"A safe ingredient list and safe handling answer different questions."}
+      ],
+      "howWeKnow":[
+        "The FDA samples foods and inspects facilities to check labels and see how manufacturers prevent cross-contact.",
+        "Food Allergy Research and Education summarizes studies that compared how well cleaning methods removed detectable peanut protein."
+      ],
+      "openQuestion":"How well can measurements of tiny allergen amounts predict reactions in people whose sensitivity differs?",
+      "sources":[
+        {"title":"FDA: Food Allergies","url":"https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies"},
+        {"title":"Food Allergy Research and Education: Avoiding Cross-Contact","url":"https://www.foodallergy.org/resources/avoiding-cross-contact"},
+        {"title":"Food Allergy Research and Education: Food Allergy and Anaphylaxis Emergency Care Plan","url":"https://www.foodallergy.org/resources/food-allergy-anaphylaxis-emergency-care-plan"}
+      ]
+    }
+  },
+  "moving-our-bodies": {
+    "2": {
+      "sections": {
+        "s1":[
+          "Physical activity means moving your body in ways that use energy.",
+          "Dancing, wheeling, and playing tag can all be physical activity.",
+          "Effort means how hard a movement feels to you.",
+          "The same game can take different effort for different people."
+        ],
+        "s2":[
+          "Moving steadily can make your breathing and heartbeat quicker.",
+          "Working muscles need more oxygen, a gas your body takes from the air.",
+          "Your blood carries oxygen from your lungs to your muscles.",
+          "Games that make muscles work against a push or pull can help them grow stronger."
+        ],
+        "s3":[
+          "Different games give your body different ways to practice moving.",
+          "Steady dancing can get your heart beating faster.",
+          "Pushing against a ball uses muscles in a different way.",
+          "Short turns and breaks can make a game easier to enjoy."
+        ],
+        "s4":[
+          "A trusted adult can help find a space where everyone has room.",
+          "An adaptation is a change that helps someone take part.",
+          "A lower target might let more players reach it.",
+          "Ask players which changes would make the game work for them."
+        ],
+        "s5":[
+          "Choose a movement you can do comfortably.",
+          "Try passing a soft ball from a seat or while standing.",
+          "Move the target closer if the first spot makes the game hard to play.",
+          "Take a break whenever you need one."
+        ]
+      },
+      "words":{
+        "physical activity":"Body movement that uses energy",
+        "effort":"How hard a movement feels",
+        "oxygen":"A gas from the air that the body needs",
+        "adaptation":"A change that helps someone participate"
+      },
+      "quiz":[
+        {"q":"Why does working harder during an active game usually make you breathe faster?","choices":["Working muscles need more oxygen","Your lungs need less air with each breath","Your muscles have finished using the oxygen in your blood"],"answer":0,"why":"Your body takes in more oxygen when muscles work harder."},
+        {"q":"One player cannot reach the target. What change could help?","choices":["Make each turn shorter without moving the target","Move the target farther away","Bring the target closer or lower"],"answer":2,"why":"Changing the target can make the same game reachable."},
+        {"q":"Which choice is most likely to make your heartbeat speed up?","choices":["Watching someone dance","Dancing steadily at a comfortable pace that takes some effort","Picking the next song while resting"],"answer":1,"why":"Steady movement can make the heart work harder."},
+        {"q":"Why might friends choose different speeds in the same game?","choices":["Players should always pick a speed by age","The speed that looks fastest is usually easiest","The same speed can feel harder for one person than another"],"answer":2,"why":"Effort depends on the person as well as the movement."}
+      ],
+      "howWeKnow":[
+        "United States health guidelines draw on studies of activity and children's fitness and bone health.",
+        "Disabled young people and families helped shape British guidance about ways to be active."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"U.S. Office of Disease Prevention and Health Promotion: Top 10 Things to Know","url":"https://odphp.health.gov/our-work/nutrition-physical-activity/physical-activity-guidelines/current-guidelines/top-10-things-know"},
+        {"title":"National Heart, Lung, and Blood Institute: Types of Physical Activity","url":"https://www.nhlbi.nih.gov/health/heart/physical-activity/types"},
+        {"title":"National Heart, Lung, and Blood Institute: Benefits of Physical Activity","url":"https://www.nhlbi.nih.gov/health/heart/physical-activity/benefits"},
+        {"title":"UK Chief Medical Officers: Physical Activity for Disabled Children and Young People","url":"https://www.gov.uk/government/publications/physical-activity-guidelines-disabled-children-and-disabled-young-people/physical-activity-for-disabled-children-and-disabled-young-people-text-of-the-infographic"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1":[
+          "Physical activity is body movement that uses energy.",
+          "Aerobic activity uses large muscles and makes breathing and heartbeat faster.",
+          "Dancing or wheeling at a steady pace can be aerobic activity.",
+          "Intensity means how hard your body is working during an activity.",
+          "The intensity of the same route or game can differ from person to person."
+        ],
+        "s2":[
+          "Working muscles need a greater supply of oxygen.",
+          "A faster heartbeat helps deliver more oxygen-rich blood to those muscles.",
+          "Resistance is a force your muscles work against during a movement.",
+          "Repeated work against resistance can build strength over time.",
+          "Activities that load the bones, such as hopping, can help build stronger bones."
+        ],
+        "s3":[
+          "Moderate intensity is effort that raises breathing without making conversation too hard.",
+          "If you can talk but singing is difficult, the effort may be moderate for you.",
+          "At vigorous intensity, the effort may make it difficult to say more than a few words without pausing.",
+          "General United States guidance for ages 6 through 17 recommends at least 60 minutes of moderate or vigorous activity daily.",
+          "Most of that activity should be aerobic.",
+          "That broad recommendation is not a test of what each person can do.",
+          "Short periods of movement can be a practical way to fit activity into the day."
+        ],
+        "s4":[
+          "An adaptation is a change in how an activity works so that someone can take part.",
+          "A coach can offer ways to play from a seated position.",
+          "A player can help decide whether a lighter ball would make passing easier.",
+          "A wider path can give people using mobility aids more room to turn.",
+          "A trusted adult can help make space for breaks without taking someone out of the game."
+        ],
+        "s5":[
+          "Pick a movement you can start and stop comfortably.",
+          "Notice how easily you can speak during the movement without trying to push yourself.",
+          "Change the pace if the effort stops feeling comfortable.",
+          "If you change a game for a group, ask each player how the change worked.",
+          "A change that helps one player might not solve a different player's difficulty."
+        ]
+      },
+      "words":{
+        "physical activity":"Body movement that uses energy",
+        "aerobic activity":"Movement that keeps breathing and heartbeat faster for a while",
+        "intensity":"How hard the body is working",
+        "resistance":"A force that muscles work against",
+        "adaptation":"A change that makes an activity usable for someone"
+      },
+      "quiz":[
+        {"q":"Two friends wheel the same route, but one can chat more easily. What can you infer?","choices":["Their effort levels may differ","Their muscles must be using the same amount of oxygen","The route counts as movement for only one friend"],"answer":0,"why":"The same route can place different demands on different bodies."},
+        {"q":"Why might an active game combine steady movement with activities that work against resistance?","choices":["Strength work removes the need for aerobic activity","Each type challenges the body in a different way","Steady movement alone gives every muscle enough strength training"],"answer":1,"why":"Steady activity challenges the heart and lungs, while resistance challenges muscles to produce force."},
+        {"q":"One player has trouble turning near the target. Which change best addresses that barrier?","choices":["Use a brighter target","Lengthen the time allowed for each turn","Clear more space around the target"],"answer":2,"why":"Extra space directly changes how much room the player has to turn."},
+        {"q":"Why might offering short rounds improve participation?","choices":["Players can pause and return when they are ready","Short rounds guarantee the same effort for everyone","Players no longer need an accessible playing area"],"answer":0,"why":"Short rounds create natural breaks while leaving a chance to rejoin."},
+        {"q":"Which evidence would best show whether a changed rule made a game more accessible?","choices":["How popular the original game was","Whether players facing barriers can take more meaningful turns","How quickly the coach can explain the rule"],"answer":1,"why":"Participation measures whether the barrier changed for the players it affected."}
+      ],
+      "howWeKnow":[
+        "United States guideline writers reviewed research on young people's fitness, bone health, and other outcomes when setting activity guidance.",
+        "NIH guidance describes changes in speaking during movement as a practical clue to activity intensity.",
+        "British guidance for disabled young people was developed with input from young people, parents, and carers."
+      ],
+      "openQuestion":"Which changes to school games help the widest range of children stay active and feel included over a whole school year?",
+      "sources":[
+        {"title":"U.S. Office of Disease Prevention and Health Promotion: Top 10 Things to Know","url":"https://odphp.health.gov/our-work/nutrition-physical-activity/physical-activity-guidelines/current-guidelines/top-10-things-know"},
+        {"title":"National Heart, Lung, and Blood Institute: Types of Physical Activity","url":"https://www.nhlbi.nih.gov/health/heart/physical-activity/types"},
+        {"title":"National Heart, Lung, and Blood Institute: Benefits of Physical Activity","url":"https://www.nhlbi.nih.gov/health/heart/physical-activity/benefits"},
+        {"title":"NHS: Physical Activity Guidelines for Children and Young People","url":"https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-children-and-young-people/"},
+        {"title":"UK Chief Medical Officers: Physical Activity for Disabled Children and Young People","url":"https://www.gov.uk/government/publications/physical-activity-guidelines-disabled-children-and-disabled-young-people/physical-activity-for-disabled-children-and-disabled-young-people-text-of-the-infographic"}
+      ]
+    }
+  },
+  "sleep-and-rest": {
+    "2": {
+      "sections":{
+        "s1":[
+          "Quiet rest is a chance to slow down while you stay awake.",
+          "Sleep is different because your brain changes how it works.",
+          "During a night, your brain moves through several sleep stages.",
+          "The stages repeat in an order called a sleep cycle."
+        ],
+        "s2":[
+          "Deep sleep is a stage when brain activity shows a slower pattern.",
+          "Sleep gives your body time for work that supports growth.",
+          "Sleep also helps your brain hold on to things you learned.",
+          "After too little sleep, paying attention in class can be harder."
+        ],
+        "s3":[
+          "A bedtime routine is a set of steps you repeat before sleep.",
+          "A quiet story can help you wind down after a busy day.",
+          "Bright light near bedtime can send your brain a signal to stay awake.",
+          "A familiar bedtime can help your body get ready around the same time each night."
+        ],
+        "s4":[
+          "Tell a trusted adult if falling asleep often feels hard.",
+          "You can also tell them when you often feel tired after a night's sleep.",
+          "An adult can help look for noise or light that makes settling difficult.",
+          "If the problem keeps happening, an adult can ask a health professional for help."
+        ],
+        "s5":[
+          "Choose one quiet activity you might enjoy before bed.",
+          "Try fitting it in at a familiar time with a trusted adult.",
+          "Notice whether it helps you feel ready for sleep.",
+          "You do not have to fix a difficult night by yourself."
+        ]
+      },
+      "words":{
+        "sleep stages":"Different patterns of brain activity during sleep",
+        "sleep cycle":"A sequence of sleep stages that repeats",
+        "deep sleep":"A sleep stage with a slower pattern of brain activity",
+        "bedtime routine":"Steps you do regularly before going to sleep"
+      },
+      "quiz":[
+        {"q":"What best distinguishes sleep from quiet rest?","choices":["Sleep always starts when you close your eyes","Sleep has repeating stages that waking rest does not","Stillness by itself shows that you are asleep"],"answer":1,"why":"The brain moves through distinct stages once you are asleep."},
+        {"q":"Which change is most likely after a night with too little sleep?","choices":["It takes more effort to keep your attention on a lesson","It is easier to stay focused because you rested in bed","Your attention stays just as steady because the lesson is the same"],"answer":0,"why":"Too little sleep can make it harder to stay focused."},
+        {"q":"Which change might make it easier to settle before bed?","choices":["Switching on a brighter screen","Moving bedtime by several hours each night","Choosing a quiet story in softer light"],"answer":2,"why":"Quiet time gives you a chance to wind down, and softer light sends a weaker wake-up signal."},
+        {"q":"What is a useful next step if you often wake up tired?","choices":["Only count the hours you spent in your room","Tell a trusted adult what has been happening","Assume the tiredness means you did something wrong"],"answer":1,"why":"An adult can help look at what is happening and find support."}
+      ],
+      "howWeKnow":[
+        "Sleep researchers use sensors to track brain activity and eye movements.",
+        "Studies show that getting enough sleep helps people pay attention and learn."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"National Heart, Lung, and Blood Institute: Stages of Sleep","url":"https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep"},
+        {"title":"National Heart, Lung, and Blood Institute: How Sleep Affects Your Health","url":"https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects"},
+        {"title":"National Heart, Lung, and Blood Institute: Healthy Sleep Habits","url":"https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits"}
+      ]
+    },
+    "3": {
+      "sections":{
+        "s1":[
+          "Being still does not show whether someone is asleep.",
+          "A sleep stage is a period of sleep with a recognizable pattern of brain activity.",
+          "Rapid eye movement sleep, or REM sleep, is a phase when the eyes often move under closed lids.",
+          "Non-REM sleep is the group of stages outside REM sleep.",
+          "A sleep cycle is one round of non-REM and REM sleep.",
+          "A cycle generally repeats about every 80 to 100 minutes, though timing varies."
+        ],
+        "s2":[
+          "Deep sleep is a non-REM stage with a slow pattern in recordings of brain activity.",
+          "Deep sleep tends to take up more time early in the night.",
+          "During deep sleep, the body releases a chemical signal that supports growth.",
+          "REM sleep usually takes up more time later in the night.",
+          "Getting enough sleep also helps the brain hold on to newly learned information."
+        ],
+        "s3":[
+          "A regular sleep schedule gives your body a predictable time to wind down.",
+          "Bright light in the evening can signal that it is still time to be awake.",
+          "A quieter activity can make the change from a busy day to bedtime easier.",
+          "A dim night light is an option if darkness makes it harder to settle.",
+          "A quiet break during the day is useful, but it does not replace a night's sleep."
+        ],
+        "s4":[
+          "If you regularly wake tired, tell a trusted adult how often it happens.",
+          "Time in bed does not always equal time asleep.",
+          "Remembering a stretch of wakefulness can help explain why time in bed is misleading.",
+          "Brief awakenings can happen between sleep cycles without signaling a problem.",
+          "A health professional can help when sleep problems keep affecting your day."
+        ],
+        "s5":[
+          "Pick one bedtime habit you would like to keep steady on school nights.",
+          "For a few mornings, note how alert you feel when you get up.",
+          "A single tired morning does not prove that the habit failed.",
+          "Illness or a noisy night could also affect how alert you feel.",
+          "Share repeated trouble sleeping with an adult rather than trying to diagnose it yourself."
+        ]
+      },
+      "words":{
+        "sleep stage":"A period of sleep with a recognizable brain activity pattern",
+        "non-REM sleep":"The group of sleep stages outside REM sleep",
+        "REM sleep":"A sleep phase often marked by quick eye movements",
+        "sleep cycle":"One round of non-REM and REM sleep",
+        "deep sleep":"A non-REM stage with a slow pattern of brain activity"
+      },
+      "quiz":[
+        {"q":"Two people lie equally still. Why might sensors classify one as awake and the other as asleep?","choices":["The person who lay down first must have entered a sleep stage first","Closed eyes are enough to tell who is asleep","Brain activity can differ even when body movement looks the same"],"answer":2,"why":"Sleep stages are identified by patterns that stillness alone cannot show."},
+        {"q":"What might shortening the end of a typical night cut into more than shortening the beginning?","choices":["REM sleep, which usually takes up more time later","Deep sleep, which tends to take up more time early","Both in exactly the same amounts every night"],"answer":0,"why":"The mix of stages changes over the course of the night."},
+        {"q":"Why might two people who spent nine hours in bed feel differently rested?","choices":["The number of hours in bed measures alertness directly","One person may have spent more of that time awake","Being in bed guarantees the same amount of each stage"],"answer":1,"why":"Time in bed includes any time spent waiting to fall asleep or awake during the night."},
+        {"q":"A new bedtime habit is followed by one sleepy morning. What can you conclude?","choices":["The habit has permanently changed the sleep cycle","The habit definitely made sleep worse","One morning is not enough to separate the habit's effect from other causes"],"answer":2,"why":"A single observation cannot rule out other explanations, such as noise or illness."},
+        {"q":"Why might reading in dim light help more with settling than the same reading under bright light?","choices":["Brighter light can send a stronger wakefulness signal","Reading can never be relaxing under a lamp","Dimness guarantees that REM sleep begins first"],"answer":0,"why":"Brightness can affect the body's timing signals even when the activity stays the same."}
+      ],
+      "howWeKnow":[
+        "In sleep studies, sensors record brain activity and eye movements so researchers can distinguish stages across the night.",
+        "The National Heart, Lung, and Blood Institute summarizes studies connecting sleep with learning and sustained attention."
+      ],
+      "openQuestion":"How do different sleep stages work together to help children remember different kinds of learning?",
+      "sources":[
+        {"title":"National Heart, Lung, and Blood Institute: Stages of Sleep","url":"https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep"},
+        {"title":"National Heart, Lung, and Blood Institute: How Sleep Affects Your Health","url":"https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects"},
+        {"title":"National Heart, Lung, and Blood Institute: Healthy Sleep Habits","url":"https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits"}
+      ]
+    }
+  },
+  "the-bodys-daily-clock": {
+    "2": {
+      "sections":{
+        "s1":[
+          "Your body clock keeps time inside you.",
+          "A daily rhythm is a pattern that repeats about every 24 hours.",
+          "Feeling sleepy near the same time each evening can be part of that pattern.",
+          "Plants also have repeating daily patterns."
+        ],
+        "s2":[
+          "A timing cue is a signal that helps the body clock match the day.",
+          "Light reaching your eyes is an important timing cue.",
+          "Light during the day helps your body tell day from night.",
+          "Bright light late in the evening can make it harder to feel ready for sleep."
+        ],
+        "s3":[
+          "Meals at familiar times can give parts of your body another clue about time.",
+          "People do not all eat and sleep on the same schedule.",
+          "After traveling far east or west, local time may not match your body clock yet.",
+          "That mismatch can make you feel sleepy during the day."
+        ],
+        "s4":[
+          "Ask a trusted adult to help you spot things that repeat in your day.",
+          "You might notice daylight, breakfast, or the time you start to settle down.",
+          "If you often feel sleepy when you want to be awake, tell the adult.",
+          "They can help you think about your schedule or find more help if needed."
+        ],
+        "s5":[
+          "Notice the brightness in a room near breakfast and again before bed.",
+          "Ask whether the light comes from windows or lamps.",
+          "Think about which time gives a stronger light signal.",
+          "One day of noticing can show a difference in light, not measure your body clock."
+        ]
+      },
+      "words":{
+        "body clock":"The system inside the body that keeps daily time",
+        "daily rhythm":"A pattern that returns about once a day",
+        "timing cue":"A signal that helps the body clock match the day"
+      },
+      "quiz":[
+        {"q":"Which change would most directly change the light signal your eyes receive before bed?","choices":["Eating breakfast earlier","Turning a bright lamp down","Moving a book to another shelf"],"answer":1,"why":"Dimming the lamp changes how much light reaches your eyes."},
+        {"q":"Why might someone feel sleepy at lunchtime after traveling across several time zones?","choices":["Lunch always resets the clock at once","Air travel stops the body clock","Their body clock may still be closer to the old schedule"],"answer":2,"why":"The local day changes faster than the body clock can adjust."},
+        {"q":"Which observation best fits a daily rhythm?","choices":["Feeling ready to sleep around the same time on several days","Feeling sleepy once during a long ride","Feeling hungry at two unrelated times on one day"],"answer":0,"why":"A daily rhythm is a pattern that returns roughly once a day."},
+        {"q":"Why compare the room near breakfast and bedtime?","choices":["Two observations prove exactly when you will sleep","The comparison shows how a timing cue can differ across the day","The comparison shows that windows set meal times"],"answer":1,"why":"Looking at two times can show how much the light signal changes."}
+      ],
+      "howWeKnow":[
+        "Scientists change light and dark schedules for research animals and watch what daily behaviors change.",
+        "They also track changes in signals inside cells to learn how living clocks keep time."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"National Institute of General Medical Sciences: Circadian Rhythms","url":"https://www.nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms"},
+        {"title":"National Heart, Lung, and Blood Institute: Healthy Sleep Habits","url":"https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits"}
+      ]
+    },
+    "3": {
+      "sections":{
+        "s1":[
+          "A circadian rhythm is a pattern in a living thing that repeats about every 24 hours.",
+          "A biological clock is the internal system that keeps time for such patterns.",
+          "The suprachiasmatic nucleus is a group of brain cells that coordinates the body's daily timing.",
+          "Many organs also keep time with clocks of their own.",
+          "The brain's main clock helps keep these local clocks in step."
+        ],
+        "s2":[
+          "A timing cue is a signal from the surroundings that helps set a biological clock.",
+          "Light reaching the eyes is the strongest outside timing cue for the human daily clock.",
+          "Melatonin is a chemical message linked to the body's preparation for sleep.",
+          "The brain's main clock helps control when the body makes more melatonin.",
+          "Bright light late in the evening can shift the timing of the sleep and wake pattern."
+        ],
+        "s3":[
+          "Meal timing can also influence some daily patterns in the body.",
+          "Jet lag is the mismatch between internal time and local time after crossing time zones.",
+          "Someone can feel sleepy during the destination's daytime while their body is still on an older schedule.",
+          "A night work schedule can also put daylight and desired sleep at odds.",
+          "These mismatches show why the time on a wall clock cannot tell exactly how alert someone will feel."
+        ],
+        "s4":[
+          "A trusted adult can help you describe a pattern of sleepiness that keeps repeating.",
+          "A few days of notes can distinguish a recurring pattern from a single late night.",
+          "Include when you usually go to bed so the notes give a clearer picture.",
+          "Repeated tiredness does not by itself prove that the internal clock is out of step.",
+          "If sleepiness often disrupts your day, an adult can help you talk with a health professional."
+        ],
+        "s5":[
+          "Compare the available light during your usual morning and evening activities.",
+          "Find out which parts of the light pattern come from electric lights rather than the sun.",
+          "Predict which part of your day usually gives the strongest light cue.",
+          "A single observation cannot show whether your internal clock shifted.",
+          "You can observe your usual routine without changing when you sleep."
+        ]
+      },
+      "words":{
+        "circadian rhythm":"A biological pattern that repeats about every 24 hours",
+        "biological clock":"A living thing's internal timekeeping system",
+        "suprachiasmatic nucleus":"The group of brain cells that coordinates daily timing in the body",
+        "timing cue":"An outside signal that helps set an internal clock",
+        "melatonin":"A chemical message connected to preparing for sleep",
+        "jet lag":"A mismatch between body time and local time after crossing time zones"
+      },
+      "quiz":[
+        {"q":"Why might morning sunlight at a destination not immediately end jet lag?","choices":["Only meal timing can shift an internal clock after travel","The body's timing can take time to catch up with the new light schedule","Sunlight changes alertness but cannot affect daily timing"],"answer":1,"why":"Travel changes the schedule of local cues before the internal clock has adjusted."},
+        {"q":"Which observation would best support a claim that a clock responds to light schedules?","choices":["An animal moves once when a door opens","Two different animals sleep different amounts","Daily behavior shifts repeatedly after researchers shift the light schedule"],"answer":2,"why":"A repeatable shift after a planned cue change is stronger evidence than an isolated observation."},
+        {"q":"Why might two people with the same bedtime feel ready for sleep at different times?","choices":["Their light exposure and internal timing may differ","A shared bedtime guarantees identical melatonin timing","Timing cues affect only people who travel"],"answer":0,"why":"The same clock time does not mean two bodies have received the same light cues."},
+        {"q":"Why does one evening of sleepy feelings not prove that the internal clock shifted?","choices":["Only morning sleepiness can ever reflect the internal clock","Other factors, such as how much sleep someone got, can cause sleepiness","The clock cannot shift unless someone travels to another time zone"],"answer":1,"why":"One observation cannot separate timing from other explanations for feeling sleepy."},
+        {"q":"If organ clocks take timing cues from meals as well as the brain, what might changing meal times alone do?","choices":["It must reset every clock to the same time immediately","It would have no possible effect unless daylight also changed","It could shift some daily patterns more than others"],"answer":2,"why":"Different parts of the body can respond to different combinations of timing cues."}
+      ],
+      "howWeKnow":[
+        "Researchers shift light and dark schedules in model organisms, then look for changes in behavior or signals inside cells.",
+        "Studies of fruit flies and other organisms help researchers work out how clock proteins affect daily patterns."
+      ],
+      "openQuestion":"How do light and meal timing interact to keep different human organs in step when a person's schedule changes?",
+      "sources":[
+        {"title":"National Institute of General Medical Sciences: Circadian Rhythms","url":"https://www.nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms"},
+        {"title":"National Heart, Lung, and Blood Institute: Healthy Sleep Habits","url":"https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits"}
+      ]
+    }
+  },
+  "washing-hands": {
+    "2": {
+      "sections":{
+        "s1":[
+          "Soap helps loosen dirt and oils that hold germs on your skin.",
+          "When you scrub, you rub your hands together to work soap over the skin.",
+          "Take at least 20 seconds so you have time to reach the folds and edges.",
+          "Rinse under clean running water to carry the loosened dirt and germs away."
+        ],
+        "s2":[
+          "Germs can move from your hands to other people or objects.",
+          "Some are too small to see, even when your hands look clean.",
+          "Washing before you eat helps stop germs from moving onto your food.",
+          "Washing does not stop every illness, but it makes some kinds less likely to spread."
+        ],
+        "s3":[
+          "Start by wetting your hands before adding soap.",
+          "Rub the palms, backs, and spaces between your fingers.",
+          "Clean around your thumbs and under your nails too.",
+          "After rinsing, dry your hands with a clean towel."
+        ],
+        "s4":[
+          "Ask an adult for help if you cannot reach the sink or the soap.",
+          "An adult can help you find a timer or a short song.",
+          "The timer helps you leave enough time for surfaces you might miss.",
+          "Tell an adult if a sink is out of soap so they can replace it."
+        ],
+        "s5":[
+          "Choose a time when washing helps, such as right after using the toilet.",
+          "As you wash, notice where your fingers and thumbs touch the soap.",
+          "If you missed the backs of your hands, rub soap there before rinsing.",
+          "Bubbles can show where soap reached, but they cannot tell you how many germs remain."
+        ]
+      },
+      "words":{
+        "germs":"Tiny things, such as bacteria and viruses, that can cause illness",
+        "scrub":"Rub a surface to loosen what is on it",
+        "rinse":"Use water to wash away soap and loosened dirt",
+        "palms":"The inner surfaces of your hands"
+      },
+      "quiz":[
+        {"q":"Why use soap instead of just splashing water on your hands?","choices":["Soap helps loosen material that can hold germs","Soap makes handwashing work without rubbing","Soap makes invisible germs easy to see"],"answer":0,"why":"Soap helps lift dirt and oils so water can carry them away."},
+        {"q":"Why wash before touching a sandwich even if your hands look clean?","choices":["Washing only helps if you touched the sandwich first","Some germs are too small to see","Only hands with visible dirt can leave germs on food"],"answer":1,"why":"Hands can carry germs that you cannot see."},
+        {"q":"A person soaps only their palms. What would improve the wash?","choices":["Spend longer rubbing only the palms","Rinse immediately","Rub soap across the backs and between the fingers too"],"answer":2,"why":"Germs can be on surfaces other than the palms."},
+        {"q":"What does a timer help you check?","choices":["Whether you gave yourself enough time to scrub","Whether every germ is gone","Whether soap reached every spot without rubbing"],"answer":0,"why":"It measures time, not the places you covered or the germs left behind."}
+      ],
+      "howWeKnow":[
+        "Researchers compared groups offered handwashing lessons or supplies with groups that were not.",
+        "Across school and daycare studies, groups offered help often had fewer bouts of diarrhea."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"Minnesota Department of Health: How Washing Hands with Soap and Water Works","url":"https://www.health.state.mn.us/people/handhygiene/wash/howsoap.html"},
+        {"title":"NHS: How to Wash Your Hands","url":"https://www.nhs.uk/live-well/best-way-to-wash-your-hands/"},
+        {"title":"Cochrane review abstract via Europe PMC: Hand-Washing Promotion for Preventing Diarrhoea","url":"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1002/14651858.CD004265.pub4&resultType=core&format=json"}
+      ]
+    },
+    "3": {
+      "sections":{
+        "s1":[
+          "A microorganism is a living thing too small to see clearly without magnification, such as a bacterium.",
+          "Hands can carry microorganisms and viruses without looking dirty.",
+          "Some of them stick to oils or dirt on the skin.",
+          "Soap helps break up oily material so water can carry it away.",
+          "Friction is the rubbing force that helps lift material from the skin as your hands move against each other."
+        ],
+        "s2":[
+          "Transmission means the spread of something that can cause illness from one place or person to another.",
+          "Germs on a hand can transfer to a shared object.",
+          "From there, they can travel to the next person who touches the object.",
+          "Handwashing can interrupt that chain before germs move from hands to food or faces.",
+          "Researchers combined results from nine school or daycare trials in high-income countries.",
+          "Together, these trials included 4,664 participants.",
+          "Handwashing programs reduced the rate of diarrhea episodes by about 30 percent on average."
+        ],
+        "s3":[
+          "Scrubbing for at least 20 seconds gives you time to work soap over the whole hand.",
+          "Coverage means how much of the hand gets washed.",
+          "Time alone does not guarantee coverage if you keep rubbing only the same spot.",
+          "Running water carries away material loosened by soap and rubbing.",
+          "A clean towel dries the skin after rinsing."
+        ],
+        "s4":[
+          "An adult can check that soap and water are within reach of everyone who needs them.",
+          "A reminder cannot replace a working sink and a supply of soap.",
+          "A comparison group is a group used to judge what might happen without a program.",
+          "Researchers compared groups given handwashing support with groups not given that extra support.",
+          "Those trials measured short-term results, so they cannot show how long the benefit lasts."
+        ],
+        "s5":[
+          "Choose an ordinary handwash to notice your own coverage.",
+          "Check whether soap touches the backs of your hands and the sides of your thumbs.",
+          "Keep rubbing until you have covered the spots that were missed.",
+          "Seeing lather is a clue about where soap went, not a count of what remains.",
+          "Use the observation to adjust your next wash, not to judge anyone else's hands."
+        ]
+      },
+      "words":{
+        "microorganism":"A living thing too small to see clearly without magnification",
+        "friction":"A force produced when surfaces rub against each other",
+        "transmission":"The spread of something that can cause illness",
+        "coverage":"How much of a surface is reached",
+        "comparison group":"A group used to see what happens without the program being studied"
+      },
+      "quiz":[
+        {"q":"Two people scrub for 20 seconds, but only one rubs around their thumbs. Why might the results differ?","choices":["Lather on the palms cleans the thumbs without rubbing them","The hands have different soap coverage","Equal washing times should produce equally clean hands"],"answer":1,"why":"Spending enough time helps, but soap and rubbing still need to reach each surface."},
+        {"q":"Why add a comparison group to a study of handwashing reminders?","choices":["To guarantee the groups will have equal illness rates","To replace counting illnesses in the reminder group","To check whether illness also changes without the reminders"],"answer":2,"why":"Illness might change across a season or for another reason even with no program."},
+        {"q":"Why might washing after using the toilet protect someone who never enters that bathroom?","choices":["It can reduce transfer onto shared objects touched later","It prevents the other person from bringing germs into the room","It keeps all nearby surfaces permanently clean"],"answer":0,"why":"Cleaning hands earlier removes some of what could otherwise travel between people and objects."},
+        {"q":"What evidence is missing if all the trials ended after short follow-ups?","choices":["Whether the studies included groups for comparison","Whether the benefit continues over a longer period","Whether the studies measured any illnesses at all"],"answer":1,"why":"Short follow-up shows what happened during the study, not whether it lasted."},
+        {"q":"What would visible lather on your thumbs let you conclude?","choices":["Your thumbs have no germs left","The rinse will not be needed","Soap reached your thumbs, but the lather does not measure germ removal"],"answer":2,"why":"Lather is a clue to coverage, not a measurement of remaining germs."}
+      ],
+      "howWeKnow":[
+        "A Cochrane review compared randomized trials, where chance assigned people or whole groups to receive handwashing support or not.",
+        "The review combined school and daycare results for diarrhea, but found no evidence from those trials about long-term effects."
+      ],
+      "openQuestion":"Which ways of keeping soap available and reminding students to wash sustain the biggest improvements over several school years?",
+      "sources":[
+        {"title":"Minnesota Department of Health: How Washing Hands with Soap and Water Works","url":"https://www.health.state.mn.us/people/handhygiene/wash/howsoap.html"},
+        {"title":"NHS: How to Wash Your Hands","url":"https://www.nhs.uk/live-well/best-way-to-wash-your-hands/"},
+        {"title":"Cochrane review abstract via Europe PMC: Hand-Washing Promotion for Preventing Diarrhoea","url":"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1002/14651858.CD004265.pub4&resultType=core&format=json"}
+      ]
+    }
+  },
+  "brushing-teeth": {
+    "2": {
+      "sections":{
+        "s1":[
+          "Bristles are the small strands on a toothbrush that sweep along your teeth.",
+          "Soft bristles can clean without scraping your gums as much.",
+          "Short, gentle strokes help you clean near the gums.",
+          "A brush only cleans the places its bristles can reach."
+        ],
+        "s2":[
+          "Plaque is a sticky layer of tiny living things on teeth.",
+          "Some of those tiny living things make acid when they use sugar.",
+          "The acid can weaken enamel, the hard outer layer of a tooth.",
+          "Over time, weakened enamel can break down and leave a hole called a cavity."
+        ],
+        "s3":[
+          "Fluoride toothpaste helps enamel regain minerals from saliva, the fluid in your mouth.",
+          "Brushing twice a day helps clear plaque from surfaces it keeps collecting on.",
+          "Spend about two minutes brushing so you have time for different surfaces.",
+          "Include the sides facing your tongue and the tops you chew with."
+        ],
+        "s4":[
+          "A trusted adult can help you reach teeth far back in your mouth.",
+          "A dentist can show you how to clean near the gums without pressing hard.",
+          "Ask which tool can reach between teeth when the bristles cannot.",
+          "Tell an adult if a tooth hurts so they can help you get it checked."
+        ],
+        "s5":[
+          "Draw a few teeth from the side and from above.",
+          "Point out the surfaces that face your tongue, your cheek, and your food.",
+          "At your next brushing, follow a path that includes each kind of surface.",
+          "Ask for help if there is a spot you often miss."
+        ]
+      },
+      "words":{
+        "bristles":"The small strands on a brush",
+        "plaque":"A sticky layer of tiny living things that collects on teeth",
+        "enamel":"The hard outside layer of a tooth",
+        "fluoride":"A mineral that helps protect the outside of teeth",
+        "cavity":"A hole in a tooth caused by decay"
+      },
+      "quiz":[
+        {"q":"Why does brushing only the chewing tops leave part of the job unfinished?","choices":["The tops cannot collect any plaque","Bristles remove plaque only where they reach","Toothpaste works only on the tongue side"],"answer":1,"why":"Plaque can collect on the outer and inner sides too."},
+        {"q":"How does fluoride toothpaste help enamel?","choices":["It helps restore lost minerals","It moves food out from between teeth without brushing","It fills a hole that has already formed"],"answer":0,"why":"Fluoride helps strengthen enamel that has started to lose minerals."},
+        {"q":"Which change best helps someone who keeps missing their back teeth?","choices":["Brush longer only at the front","Press harder at the front","Ask an adult to show or help reach those spots"],"answer":2,"why":"Cleaning a missed spot requires reaching it, not changing pressure somewhere else."},
+        {"q":"Why clean between teeth as well as brushing?","choices":["Brushing makes every space wider","Some spaces are too narrow for toothbrush bristles","Plaque can only form between teeth"],"answer":1,"why":"Between-teeth cleaning reaches places the brush may miss."}
+      ],
+      "howWeKnow":[
+        "Dental studies measure plaque before and after brushing to see how much the brush removes.",
+        "Dental research shows enamel loses minerals to acid and can regain some with fluoride."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"American Dental Association: Toothbrushes","url":"https://www.ada.org/resources/ada-library/oral-health-topics/toothbrushes"},
+        {"title":"American Dental Association: Brushing Your Teeth","url":"https://www.mouthhealthy.org/all-topics-a-z/brushing-your-teeth"},
+        {"title":"National Institute of Dental and Craniofacial Research: Tooth Decay","url":"https://www.nidcr.nih.gov/health-info/tooth-decay"}
+      ]
+    },
+    "3": {
+      "sections":{
+        "s1":[
+          "Plaque is a sticky layer of bacteria that builds up on teeth.",
+          "Plaque is a kind of biofilm, a group of tiny living things attached to a surface in a shared coating.",
+          "A brush breaks up plaque by rubbing against it.",
+          "Soft bristles reduce the risk of scraping the gums.",
+          "Even a good brush cannot reach every narrow space between two teeth."
+        ],
+        "s2":[
+          "Some bacteria in plaque turn sugars and starches into acids.",
+          "Enamel is the hard outer layer of a tooth.",
+          "When acids act on enamel, some of its minerals dissolve.",
+          "Remineralization means replacing minerals that the enamel has lost.",
+          "Saliva, the fluid in your mouth, supplies minerals that help rebuild weakened enamel.",
+          "If teeth lose minerals faster than they are replaced, enamel can weaken over time.",
+          "A cavity is a hole that can form when decay breaks down the tooth surface."
+        ],
+        "s3":[
+          "Fluoride is a mineral that helps enamel regain minerals during early decay.",
+          "Fluoride toothpaste is one way to bring fluoride into contact with teeth.",
+          "Dental guidance recommends brushing for two minutes twice a day.",
+          "Following a steady path helps you use that time to reach the inner, outer, and chewing surfaces.",
+          "For the inside of front teeth, holding the brush upright can help its bristles reach the surface."
+        ],
+        "s4":[
+          "A trusted adult can help you notice places that you keep missing.",
+          "A dentist can show you how to aim the brush at the edge of the gums without pressing hard.",
+          "A dental professional can suggest a tool for cleaning between neighboring teeth.",
+          "A dentist can check for early mineral loss before there is a hole.",
+          "Brushing with fluoride can help early decay, but it cannot fill a cavity that has already formed."
+        ],
+        "s5":[
+          "Sketch a path that takes a brush to each kind of tooth surface.",
+          "Compare that path with the order you usually follow.",
+          "Notice whether the path includes the tongue side of your back teeth.",
+          "If you always miss a spot, try starting there next time.",
+          "A timer shows how long you brushed, not whether the brush reached every surface."
+        ]
+      },
+      "words":{
+        "plaque":"A sticky layer of bacteria that collects on teeth",
+        "biofilm":"A group of tiny living things attached to a surface in a shared coating",
+        "enamel":"The hard outer layer of a tooth",
+        "remineralization":"The replacement of minerals that enamel has lost",
+        "cavity":"A hole formed by tooth decay",
+        "fluoride":"A mineral that helps protect enamel and replace lost minerals"
+      },
+      "quiz":[
+        {"q":"Why can cutting down on repeated sugary drinks help protect enamel?","choices":["It lets brushing replace cleaning between teeth","It makes plaque easier to remove without brushing","It gives bacteria fewer chances to make acid"],"answer":2,"why":"Less frequent exposure to sugar can mean fewer times when bacterial acids dissolve minerals."},
+        {"q":"Why might a dentist treat early mineral loss differently from a formed cavity?","choices":["Early loss can sometimes be repaired before the surface breaks down","A cavity makes the enamel regain minerals faster","Early mineral loss means that brushing can no longer help"],"answer":0,"why":"Remineralization can help an intact surface, but it cannot replace tooth structure after a hole forms."},
+        {"q":"Two people brush for two minutes, but one skips the inside surfaces. Where would you predict more plaque remains?","choices":["On all surfaces in equal amounts","On the inside surfaces the brush missed","Only on the chewing surfaces they both brushed"],"answer":1,"why":"The same time does not mean the bristles reached the same areas."},
+        {"q":"A study finds less plaque immediately after a brushing method. What else would help show whether it prevents cavities?","choices":["More plaque readings taken at the same visit","A survey asking which method feels cleaner","Follow-up comparing new cavities over time"],"answer":2,"why":"Plaque removal is an immediate outcome; new cavities must be measured over a longer period."},
+        {"q":"Why might a dentist suggest a separate tool even when someone brushes carefully?","choices":["Some spaces are too narrow for toothbrush bristles","A brush cannot remove plaque from any outer surface","Separate tools remove the need to brush the backs of teeth"],"answer":0,"why":"Different tools can reach spaces the brush does not reach."}
+      ],
+      "howWeKnow":[
+        "The American Dental Association reviews studies measuring how much plaque different brushing methods and durations remove.",
+        "The national dental research institute describes how early decay can show up as a white spot where enamel lost minerals."
+      ],
+      "openQuestion":"Which ways of teaching brushing help children with different hand movements keep hard-to-reach surfaces cleaner over time?",
+      "sources":[
+        {"title":"American Dental Association: Toothbrushes","url":"https://www.ada.org/resources/ada-library/oral-health-topics/toothbrushes"},
+        {"title":"American Dental Association: Brushing Your Teeth","url":"https://www.mouthhealthy.org/all-topics-a-z/brushing-your-teeth"},
+        {"title":"National Institute of Dental and Craniofacial Research: Tooth Decay","url":"https://www.nidcr.nih.gov/health-info/tooth-decay"}
+      ]
+    }
+  }
+}

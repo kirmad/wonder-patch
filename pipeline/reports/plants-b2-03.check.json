@@ -1,0 +1,61 @@
+{
+  "garden-strawberry": {
+    "checked": true,
+    "fixes": [
+      "The plant makes white flowers with yellow centers. -> Flowers often have white petals around bright yellow centers. Flower colors vary among garden strawberry cultivars, so white is not universal. Source: https://plants.ces.ncsu.edu/plants/fragaria-x-ananassa/",
+      "Two listed sources -> Added the directly read NC State Extension profile for flower colors, three leaflets, low growth, runners, and container growing. The Strawberry Wikipedia API text independently supports the rose family, French garden-hybrid origin, swollen flower base, and seed-bearing dry fruits. Sources: https://plants.ces.ncsu.edu/plants/fragaria-x-ananassa/ ; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&redirects=1&titles=Strawberry"
+    ],
+    "unsure": []
+  },
+  "watermelon-plant": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "maize-plant": {
+    "checked": true,
+    "fixes": [
+      "A kernel can grow where that ovule sits. -> The ovule can become a seed inside a kernel. Clarified that the ovule develops into the seed, while the kernel is the fruit containing that seed; retained the distinction between pollen arrival and successful development. Sources: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&redirects=1&titles=Maize ; https://www.agry.purdue.edu/ext/corn/news/timeless/Silks.html"
+    ],
+    "unsure": []
+  },
+  "rice-plant": {
+    "checked": true,
+    "fixes": [
+      "Water in many paddies just covers the soil. -> Many paddies hold shallow water around the rice plants. Described shallow flooding without suggesting a mere film or that every rice field needs flooding; retained rain-watered upland rice. Source: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Rice",
+      "hull: the hard coat on the outside of a grain -> hull: a tough outer covering that protects a grain. Avoided confusing the hull with the separate seed coat inside brown rice. Source: https://www.fao.org/4/t0567e/T0567E07.htm",
+      "FAO gross nutrient composition source -> FAO rice grain structure and composition source. Linked the directly read chapter that explicitly distinguishes the protective hull, brown rice, seed coat, and inner grain layers. Sources: https://www.fao.org/4/t0567e/T0567E07.htm ; https://www.fao.org/4/t0567e/T0567E08.htm"
+    ],
+    "unsure": []
+  },
+  "moso-bamboo": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "english-lavender": {
+    "checked": true,
+    "fixes": [
+      "The shrub keeps its leaves through the winter. -> This shrub often keeps its leaves through winter. Kept its evergreen habit without promising winter leaf retention in every growing condition. Sources: https://plants.ces.ncsu.edu/plants/lavandula-angustifolia/ ; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&redirects=1&titles=Lavandula+angustifolia"
+    ],
+    "unsure": []
+  },
+  "florists-tulip": {
+    "checked": true,
+    "fixes": [
+      "After a cold spell, the plant can flower in spring. -> Winter cold helps these plants flower the next spring. Avoided implying that a brief cold spell necessarily supplies the chilling needed for flowering. Source: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&redirects=1&titles=Tulipa+gesneriana",
+      "Two listed sources -> Added the directly read Illinois planting guide for fall planting and the Bulb Wikipedia API article for the short stem, food-storing leaves, papery covering, and root-bearing base. Sources: https://extension.illinois.edu/flowers/planting-bulbs ; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Bulb"
+    ],
+    "unsure": []
+  },
+  "venus-flytrap": {
+    "checked": true,
+    "fixes": [
+      "Like other plants, the flytrap uses sunlight to make sugar. -> Like most plants, the flytrap uses sunlight to make sugar. Avoided implying that all plants photosynthesize. Source: https://www.fws.gov/species/venus-fly-trap-dionaea-muscipula",
+      "They grow in sunny, wet spots with poor soil. -> Their sunny, wet homes have soil with few nutrients. Explained that the soil is nutrient-poor, rather than vaguely bad soil. Sources: https://www.fws.gov/species/venus-fly-trap-dionaea-muscipula ; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&redirects=1&titles=Venus+flytrap",
+      "nutrients: things a plant needs to grow and stay healthy -> nutrients: substances living things need for growth and good health. Distinguished nutrients from other needs such as sunlight, consistent with the separate roles of photosynthesis and caught prey. Source: https://www.fws.gov/species/venus-fly-trap-dionaea-muscipula",
+      "Use a close-up picture to spot the trigger hairs. -> Find trigger hairs in pictures, and leave living traps alone. Made the picture-only activity explicit because triggering traps uses energy. Repeated touches, including two touches on one hair, and subsecond closure were checked against the Wikipedia API text. Source: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&redirects=1&titles=Venus+flytrap"
+    ],
+    "unsure": []
+  }
+}

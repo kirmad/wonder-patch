@@ -1,0 +1,489 @@
+{
+  "composite-materials": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A composite combines materials that still have separate jobs inside the finished part.",
+          "A bike frame can use thin carbon fibers held in resin, a material that hardens.",
+          "The fibers take much of the pull when the frame bends.",
+          "The resin helps the fibers work together instead of sliding past each other."
+        ],
+        "s2": [
+          "Pedaling and riding over bumps push and pull on different parts of the frame.",
+          "A stiff frame changes shape very little under those forces.",
+          "A lighter frame is easier to lift and carry.",
+          "Carbon fibers can help designers get both low weight and stiffness."
+        ],
+        "s3": [
+          "Makers can arrange sheets of fibers around a mold.",
+          "The resin fills spaces among the fibers and hardens around them.",
+          "A sheet resists stretching best along its fibers.",
+          "Turning the next sheet gives the tube support in another direction."
+        ],
+        "s4": [
+          "A frame that barely bends while you pedal can still suffer damage from a sharp hit.",
+          "A hit can make layers separate inside the tube wall.",
+          "That damage can be hard to see from outside.",
+          "After a hard crash, have a bike repair expert check the frame before riding again."
+        ],
+        "s5": [
+          "Designers can change the fiber direction without choosing a different kind of fiber.",
+          "They can place extra layers where forces are greatest.",
+          "Testing a frame in several directions helps reveal where it bends too much.",
+          "Those results can guide the next design."
+        ]
+      },
+      "words": {
+        "composite": "a material made of different parts that still do separate jobs",
+        "resin": "a material that hardens around the fibers",
+        "stiff": "hard to bend or stretch"
+      },
+      "quiz": [
+        {"q":"Which layout better supports pulls from two directions?","choices":["Fibers pointing only along the tube","Layers of fibers pointing in different directions","Fibers pointing only around the tube"],"answer":1,"why":"Each layer resists stretching best along its own fibers."},
+        {"q":"Why harden resin around bundles of fibers?","choices":["To make every layer equally stiff in all directions","To make the resin carry all pulling forces","To hold the fibers together so they share forces"],"answer":2,"why":"The hardened resin holds the bundles in place."},
+        {"q":"What change would make a frame stiffer under the same push?","choices":["It bends less","It bends more","It bends the same amount but feels lighter"],"answer":0,"why":"Stiffness describes how much a part resists changing shape under force."},
+        {"q":"Why might a frame need checking after a crash even if its paint looks fine?","choices":["Resin softens after every bump","Layers can separate under the surface","A hard hit always loosens every joint"],"answer":1,"why":"An impact can cause damage that is not easy to spot from outside."}
+      ],
+      "howWeKnow": [
+        "The fiber reference compares stiffness when forces act along or across the fibers.",
+        "The damage reference explains why surface checks can miss separated layers inside a part."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"Wikipedia: Composite material","url":"https://en.wikipedia.org/wiki/Composite_material"},
+        {"title":"Wikipedia: Carbon fiber reinforced polymer","url":"https://en.wikipedia.org/wiki/Carbon-fiber-reinforced_polymers"},
+        {"title":"Wikipedia: Delamination","url":"https://en.wikipedia.org/wiki/Delamination"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A composite brings different materials together without losing their separate identities.",
+          "In a carbon composite tube, the matrix is the continuous material surrounding the fibers.",
+          "A hardened resin can form that matrix.",
+          "The carbon fibers are the reinforcement, the part added to help carry forces.",
+          "The matrix passes forces between the fibers so they can carry a load together."
+        ],
+        "s2": [
+          "Stiffness is resistance to a change in shape under a force.",
+          "A frame designer wants enough stiffness without adding unnecessary mass.",
+          "A chain pulling on the frame can load it differently from a wheel hitting a bump.",
+          "Bending puts some parts of a tube wall in tension, meaning they are being pulled.",
+          "Fibers running along the tube can help carry that pull."
+        ],
+        "s3": [
+          "A laminate is a material built from layers bonded together.",
+          "A designer might label fibers along a tube as 0 degrees.",
+          "In that layout, fibers running around the tube are at 90 degrees to the first set.",
+          "A layer is generally stiffer along its fibers than across them.",
+          "Combining angles lets the finished part resist forces that act in more than one direction."
+        ],
+        "s4": [
+          "A sharp impact can cause delamination, which is separation between bonded layers.",
+          "Separated layers may no longer share forces as the designer intended.",
+          "A clean-looking surface does not rule out damage underneath.",
+          "A bending test on a new sample tells little about hidden damage in a particular crashed frame.",
+          "An inspection after a serious hit addresses a different question from a stiffness test."
+        ],
+        "s5": [
+          "Engineers can compare test strips with the same thickness but different fiber angles.",
+          "Keeping the thickness fixed makes it easier to tell what difference the angles make.",
+          "An impact test answers a different question from pulling a strip steadily.",
+          "A good test result for one direction does not establish strength in every direction.",
+          "Testing a whole frame can show whether promising results from flat samples carry over to a shaped part."
+        ]
+      },
+      "words": {
+        "matrix": "the material that surrounds the fibers and transfers forces",
+        "reinforcement": "material added to help carry a load",
+        "stiffness": "resistance to changing shape under force",
+        "tension": "pulling that tends to stretch a material",
+        "laminate": "a material made of bonded layers",
+        "delamination": "separation between layers that were bonded together"
+      },
+      "quiz": [
+        {"q":"Two identical strips differ only in fiber direction. Which should stretch least when pulled lengthwise?","choices":["The strip with fibers across its width","Both should stretch equally","The strip with fibers along its length"],"answer":2,"why":"Each strip resists stretching most along the direction of its fibers."},
+        {"q":"Which comparison best isolates the effect of changing a layer’s fiber angle?","choices":["Pull strips with equal thickness and resin but different fiber angles","Pull strips that differ in both angle and thickness","Impact one strip and pull a strip with a different angle"],"answer":0,"why":"Holding other factors steady makes it easier to attribute the result to fiber angle."},
+        {"q":"What is the strongest conclusion from a frame passing a steady bending test?","choices":["It can tolerate any sharp impact","It met the requirements of that bending test","It is equally stiff in every direction"],"answer":1,"why":"Different directions and impacts can stress a frame in ways that one bending test does not."},
+        {"q":"After an impact, why could a tube lose stiffness even if none of its carbon fibers broke?","choices":["Intact fibers must have become less stiff along their lengths","The impact must have rotated every fiber across the tube","Separated layers may no longer carry forces together"],"answer":2,"why":"The arrangement and bonding matter as well as the fibers themselves."},
+        {"q":"Why might a designer keep some fibers running around a tube instead of putting them all lengthwise?","choices":["The wall also faces forces across its length","Fibers around the tube resist lengthwise pulls better","Any two fiber directions make the tube equally stiff in all directions"],"answer":0,"why":"Adding a different direction helps a tube respond to loads beyond a lengthwise pull."}
+      ],
+      "howWeKnow": [
+        "The composite and carbon fiber references explain matrix support and stiffness differences between fiber directions.",
+        "Tests described in the delamination reference record force and movement as bonded layers pull apart."
+      ],
+      "openQuestion": "How can designers make a lightweight bike frame's hidden impact damage easier to detect without adding much mass?",
+      "sources": [
+        {"title":"Wikipedia: Composite material","url":"https://en.wikipedia.org/wiki/Composite_material"},
+        {"title":"Wikipedia: Carbon fiber reinforced polymer","url":"https://en.wikipedia.org/wiki/Carbon-fiber-reinforced_polymers"},
+        {"title":"Wikipedia: Delamination","url":"https://en.wikipedia.org/wiki/Delamination"}
+      ]
+    }
+  },
+  "elastomers": {
+    "2": {
+      "sections": {
+        "s1": [
+          "An elastomer is a rubbery material that can bounce back after a push or pull.",
+          "A ring made from it may squash under a gentle press.",
+          "A hard plastic ring the same size may barely change shape.",
+          "The two rings behave differently because of what they are made from."
+        ],
+        "s2": [
+          "A seal closes a path where water could leak out.",
+          "A rubbery ring can sit in a groove, a narrow dip in one part.",
+          "Putting the parts together squeezes the ring.",
+          "The squeezed ring presses back against the surfaces, leaving less room for water to pass."
+        ],
+        "s3": [
+          "The rubbery material contains tiny chains that curl and bend.",
+          "Pulling the ring straightens some of the bends in those chains.",
+          "A cross-link joins one chain to another.",
+          "These connections help keep chains from sliding far apart.",
+          "Many chains curl back when the pull stops."
+        ],
+        "s4": [
+          "A ring that is too thin might leave a gap open.",
+          "A ring that is too thick can make the parts hard to fit together.",
+          "A cut in the ring can give water a path through the seal.",
+          "Even a ring that still feels rubbery may need replacing if it leaks."
+        ],
+        "s5": [
+          "Makers can compare rings after each spends time squeezed in a lid.",
+          "A ring that stays flat after release may not press back as well next time.",
+          "Makers can also check whether water leaks when they close the lid again.",
+          "A ring that works once might not work as well after many uses."
+        ]
+      },
+      "words": {
+        "elastomer": "a rubbery material that can recover its shape",
+        "seal": "a part that blocks a gap to help prevent leaks",
+        "groove": "a narrow dip that can hold a part in place",
+        "cross-link": "a connection between two tiny chains"
+      },
+      "quiz": [
+        {"q":"Why can a rubbery ring help seal a lid?","choices":["It presses back against the parts when squeezed","It leaves a larger space around the lid","It stays flat as soon as the lid closes"],"answer":0,"why":"The ring pushes against both surfaces and fills space water could pass through."},
+        {"q":"Which replacement is most likely to seal a lid's groove correctly?","choices":["A thinner ring with the same hole size","A thicker ring that prevents the lid closing","A ring with the specified hole size and thickness"],"answer":2,"why":"The hole size and thickness both affect whether the ring fits and gets squeezed properly."},
+        {"q":"What happens to many chains as a rubbery ring stretches?","choices":["They break apart during every pull","Some bends straighten out","They become too stiff to move"],"answer":1,"why":"The pull draws out some bends without having to break the chains."},
+        {"q":"Which ring is a better starting choice for a lid used many times?","choices":["One that rounds out after repeated squeezes","One that stays flatter after each squeeze","One that seals once but tears when reopened"],"answer":0,"why":"Recovery gives the ring a better chance to press against the parts the next time."}
+      ],
+      "howWeKnow": [
+        "The elastomer reference explains what happens to tiny chains during stretching and release.",
+        "The O-ring reference shows why a seal needs both a groove and a suitable squeeze."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"Wikipedia: Elastomer","url":"https://en.wikipedia.org/wiki/Elastomer"},
+        {"title":"Wikipedia: O-ring","url":"https://en.wikipedia.org/wiki/O-ring"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "An elastomer is a rubbery material that can recover from large changes in shape.",
+          "It contains a polymer, a substance made of long molecules built from repeating units.",
+          "The long molecules can change their shapes when the material is pulled.",
+          "A hard plastic may also contain polymers, so the label alone does not predict how easily it bends.",
+          "Comparing two rings of the same dimensions helps separate differences in material from differences in shape."
+        ],
+        "s2": [
+          "An O-ring is a sealing loop with a circular profile across its rubber body.",
+          "A groove holds the ring in place between the parts.",
+          "Compression, or squeezing, flattens the ring against the surfaces.",
+          "The ring's push against those surfaces helps block leaks.",
+          "The ISO 3601-1 standard published in 2012 lists common O-ring sizes.",
+          "A size needs two measurements: the width of the hole and the thickness of the ring itself."
+        ],
+        "s3": [
+          "A cross-link is a connection between chains that helps stop them from sliding apart.",
+          "In many rubbers, cross-links tie chains into a loose network.",
+          "Stretching lines up more of the chain segments with the pull.",
+          "Once the pull stops, the moving segments can explore many more curled arrangements than straight ones.",
+          "As the network relaxes, the material draws back toward its earlier shape."
+        ],
+        "s4": [
+          "Compression set is the flattening that remains after a ring is released from a squeeze.",
+          "A ring with more permanent flattening may not press as firmly against both surfaces when reused.",
+          "How well a ring seals also depends on its fit in the groove.",
+          "Liquids touching the seal can weaken or swell some materials.",
+          "A short test in water does not establish how well the same ring will work in another liquid."
+        ],
+        "s5": [
+          "Engineers can compare two seal materials by giving rings of the same size the same squeeze.",
+          "They also match the temperature and how long each ring stays squeezed.",
+          "They can measure each ring's thickness again after the same recovery time.",
+          "One standard compression set test lets the sample recover for 30 minutes before that measurement.",
+          "A leak check after repeated closing tests whether recovery was enough for that joint.",
+          "Tracking leaks over many uses can reveal a difference that the first closure misses.",
+          "Testing at one temperature leaves open how the materials will behave when conditions change."
+        ]
+      },
+      "words": {
+        "elastomer": "a rubbery material that can recover after being stretched or squeezed",
+        "polymer": "a material with long molecules built from repeating units",
+        "O-ring": "a sealing loop with a circular profile across its body",
+        "compression": "a squeeze that changes a part's shape",
+        "cross-link": "a connection that ties one molecular chain to another",
+        "compression set": "the flattening left after a squeeze is removed"
+      },
+      "quiz": [
+        {"q":"Two rings fit the same groove. One stays flatter after being squeezed. What is the most likely concern when reusing it?","choices":["It will always press harder against the lid","It may press less firmly and allow a leak","Its round shape in the groove will prevent any leak"],"answer":1,"why":"Permanent flattening can lower contact with the faces that need to seal."},
+        {"q":"Which test best compares recovery in two seal materials?","choices":["Use matching rings and give them the same squeeze and recovery time","Squeeze the larger ring for longer","Change the groove and the material at the same time"],"answer":0,"why":"Matching sizes and conditions lets the material be the main difference."},
+        {"q":"What might a chain network do if its chains could slide freely past one another?","choices":["Return to its earlier shape more reliably","Recover just as well regardless of the change","Hold its earlier shape less reliably after a pull"],"answer":2,"why":"Cross-links help keep the network from rearranging permanently as the chains move."},
+        {"q":"Why can two rings with the same hole width seal differently in the same groove?","choices":["The thinner ring is squeezed more because it has less material","The thicker ring may be squeezed more when the parts close","Both rings get the same squeeze, but the thinner one covers more of the groove"],"answer":1,"why":"The ring's thickness helps determine how much the joined parts compress it."},
+        {"q":"A design passes its first leak check. Which evidence best supports using it in a lid opened daily?","choices":["Leak checks after many openings and closings","A photograph of the first closure","A second leak check without opening the lid"],"answer":0,"why":"Repeated closing can expose changes that are missed when a ring is squeezed only once."}
+      ],
+      "howWeKnow": [
+        "The elastomer reference explains recovery through moving chains returning to curled arrangements.",
+        "The O-ring reference connects sealing with fit, surface pressure, and resistance to the contained liquid.",
+        "The compression set reference describes thickness measurements after 30 minutes of recovery."
+      ],
+      "openQuestion": "Which chain networks would best keep a reusable seal springy through years of changing temperatures and repeated squeezing?",
+      "sources": [
+        {"title":"Wikipedia: Elastomer","url":"https://en.wikipedia.org/wiki/Elastomer"},
+        {"title":"Wikipedia: O-ring","url":"https://en.wikipedia.org/wiki/O-ring"},
+        {"title":"Wikipedia: Compression set","url":"https://en.wikipedia.org/wiki/Compression_set"}
+      ]
+    }
+  },
+  "shape-memory-alloys": {
+    "2": {
+      "sections": {
+        "s1": [
+          "An alloy is a metal mixed with one or more other elements.",
+          "Some alloys can return to a shape chosen by their makers.",
+          "The trained shape might be a loop in a piece of wire.",
+          "A wire like this can recover its loop even after a gentle bend while cool."
+        ],
+        "s2": [
+          "A wire can pull on another part as it returns to its trained shape.",
+          "This lets one material both move and provide the force for a small job.",
+          "It could pull a lever when its temperature rises.",
+          "An ordinary wire bent past its springy limit usually stays bent even when warmed."
+        ],
+        "s3": [
+          "Atoms are the tiny building blocks inside the wire.",
+          "In the cool wire, groups of atoms can shift their patterns during a bend.",
+          "When the wire gets warm enough, the atoms change back to a warmer pattern.",
+          "That change restores the loop without melting the metal."
+        ],
+        "s4": [
+          "The wire may not move much if it never gets warm enough.",
+          "A very large bend can damage it instead of making a change it can undo.",
+          "In this design, cooling alone does not straighten the loop again.",
+          "A spring can pull the wire back into position for another cycle."
+        ],
+        "s5": [
+          "NASA described a wing design that uses a tube made of a shape-memory alloy.",
+          "The tube twists as it warms and can turn a hinged part.",
+          "A lighter mover could be useful where space is limited.",
+          "Engineers still need to check how often the tube can move without losing performance."
+        ]
+      },
+      "words": {
+        "alloy": "a metal mixed with one or more other elements",
+        "trained shape": "the shape the metal recovers when warmed enough",
+        "atoms": "tiny building blocks of materials",
+        "cycle": "a set of changes that can happen again"
+      },
+      "quiz": [
+        {"q":"What happens if the straightened wire never gets warm enough to start changing?","choices":["It forms a tighter loop than the trained one","It probably stays straight","It forms its loop but cannot pull anything"],"answer":1,"why":"The wire needs enough warmth for the inner pattern to start changing back."},
+        {"q":"How can a spring help a part that pulls when its wire warms?","choices":["It can keep the wire from ever changing shape","It can make the wire hold more heat","It can bring the part back when the wire cools"],"answer":2,"why":"The cooling wire in this example does not reset the part on its own."},
+        {"q":"How does the wire recover its trained loop without melting?","choices":["Its solid metal changes its inner pattern and shape","Its surface melts while the center stays solid","Heat expands it without changing its inner pattern"],"answer":0,"why":"The change inside the solid wire restores the loop."},
+        {"q":"Which check best supports relying on the tube for a repeated job?","choices":["Whether an unloaded tube twists once when warmed","Whether it still twists under the intended load after many warmings and coolings","Whether the tube cools after its first movement"],"answer":1,"why":"One successful twist does not show whether the tube can keep doing its job over time."}
+      ],
+      "howWeKnow": [
+        "The alloy reference follows what happens inside the metal during bending and heating.",
+        "NASA describes how a trained tube twists to move part of an aircraft wing."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"Wikipedia: Shape-memory alloy","url":"https://en.wikipedia.org/wiki/Shape-memory_alloy"},
+        {"title":"NASA: Metal with Memory: Shaping the Future of Aviation","url":"https://www.nasa.gov/centers-and-facilities/armstrong/metal-with-memory-shaping-the-future-of-aviation/"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A shape-memory alloy is a metal mixture that can recover a chosen shape after being deformed.",
+          "Nitinol is a shape-memory alloy made from nickel and titanium.",
+          "A phase is one of the ways a material can be arranged inside.",
+          "In this metal, heating can change the solid from one phase to another.",
+          "That change restores a trained shape without turning the metal into a liquid."
+        ],
+        "s2": [
+          "An actuator is a device that turns an input into motion.",
+          "A trained alloy tube can act as an actuator by twisting when warmed.",
+          "The twist can move a small flap through a mechanical connection.",
+          "NASA reports that Boeing flight-tested such a flap mechanism on a 737-800 test aircraft in 2012.",
+          "A test on one flap does not establish that the design can move larger parts."
+        ],
+        "s3": [
+          "Martensite is the cooler arrangement of atoms in the wire used in this example.",
+          "A gentle bend can shift which directions some regions of martensite face.",
+          "Those regions can stay shifted after the force is removed.",
+          "Austenite is the warmer arrangement that brings back the trained shape.",
+          "The switch to austenite starts at one temperature and finishes at a higher one."
+        ],
+        "s4": [
+          "In a one-way system, cooling alone does not restore the bent shape.",
+          "A spring can deform the cooler alloy again to reset the mechanism.",
+          "Heating only partway through the change can leave some of the wire in its cooler phase.",
+          "Bending past the alloy's recoverable range can leave a permanent change.",
+          "For some shape-memory alloys, recoverable stretching can reach about 8 percent of the starting length."
+        ],
+        "s5": [
+          "Repeated use can change how far a trained part moves.",
+          "Engineers can measure its motion after many heating and cooling cycles.",
+          "A test without a load does not show whether a tube can still move a flap against air forces.",
+          "Cooling time also matters because the actuator may have to reset before moving again.",
+          "A useful aircraft design must trade off size, force, response time, and reliability."
+        ]
+      },
+      "words": {
+        "shape-memory alloy": "a metal mixture that can recover a set shape after being deformed",
+        "Nitinol": "a shape-memory alloy made from nickel and titanium",
+        "phase": "one internal arrangement a material can take",
+        "actuator": "a device that uses an input to make something move",
+        "martensite": "the cooler solid arrangement in this example",
+        "austenite": "the warmer solid arrangement that restores the trained shape"
+      },
+      "quiz": [
+        {"q":"A bent wire warms just past the start of its phase change. Why might it recover only part of its shape?","choices":["All regions must have changed phases at once, so the bend must be permanent","The wire has to cool before it can finish recovering its trained shape","Some regions may not have changed into austenite yet"],"answer":2,"why":"Starting the change does not mean every region has reached the warmer phase."},
+        {"q":"A one-way actuator moves a flap when heated. What would help return it after cooling?","choices":["A spring that pulls it back","A heat sink that cools the tube but does not pull on it","A stop that limits how far the tube can turn"],"answer":0,"why":"Cooling readies the alloy for bending again, but a separate force can provide the bend."},
+        {"q":"What evidence would best support using a tube to move a flap many times under air loads?","choices":["One large twist from an unloaded tube","Consistent motion under similar loads over many cycles","A test showing that a shorter tube weighs less"],"answer":1,"why":"Repeated tests under similar loads address both the force required and the effect of reuse."},
+        {"q":"Why can a wire that was bent too far stay partly bent even after enough heating?","choices":["Austenite only forms when the wire cools again","Any bend sets a new trained shape in the wire","Part of the bend can be permanent rather than a recoverable rearrangement"],"answer":2,"why":"A change beyond the recoverable range cannot all be undone by switching phases."},
+        {"q":"A tube moves far enough but takes too long before it can move again. Which measurement best helps diagnose the wait?","choices":["The time it takes the tube to cool enough to reset","The largest angle the tube reaches while hot","The greatest force the tube can apply at full twist"],"answer":0,"why":"The tube may need to cool before the mechanism can prepare for its next movement."}
+      ],
+      "howWeKnow": [
+        "The alloy reference compares atomic arrangements during heating and cooling and reports the recoverable stretch of some alloys.",
+        "NASA's account identifies a specific flight test and describes how a warming tube can produce a twist."
+      ],
+      "openQuestion": "What alloy and cooling design would let a compact wing actuator reset quickly without losing useful motion after many flights?",
+      "sources": [
+        {"title":"Wikipedia: Shape-memory alloy","url":"https://en.wikipedia.org/wiki/Shape-memory_alloy"},
+        {"title":"NASA: Metal with Memory: Shaping the Future of Aviation","url":"https://www.nasa.gov/centers-and-facilities/armstrong/metal-with-memory-shaping-the-future-of-aviation/"}
+      ]
+    }
+  },
+  "smart-windows": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A pane is a sheet of glass in a window.",
+          "Some smart panes have a tint that can grow darker or lighter.",
+          "The darker setting lets less daylight reach the room.",
+          "A tinted pane can still let you see outside."
+        ],
+        "s2": [
+          "Glare is bright light that makes it hard to see clearly.",
+          "Tint can cut glare on a desk or screen.",
+          "Some tinted settings also reduce heating from sunlight.",
+          "When the sky clouds over, a clearer setting can give you more light for reading."
+        ],
+        "s3": [
+          "One kind of smart pane uses electricity to change a thin layer.",
+          "The change makes the layer let a different amount of light through.",
+          "Another design depends on warmth rather than a switch.",
+          "A window that responds to warmth can change even when no one is at the controls."
+        ],
+        "s4": [
+          "Darkening a pane can help when the sun shines straight into the room.",
+          "A dark setting left on all day might make people switch on more lights.",
+          "Light and heat do not always change by the same amount.",
+          "Whether the room needs heating matters when choosing how much sunlight to let in."
+        ],
+        "s5": [
+          "A research team tested a material that darkened as it warmed.",
+          "When sunlight reached the darker material, it made more electricity than in its clearer state.",
+          "That result describes a test material, not every window that changes tint.",
+          "A larger window would still need checks for clear views and repeated use."
+        ]
+      },
+      "words": {
+        "pane": "a sheet of glass in a window",
+        "tint": "a color or shade that changes how dark glass looks",
+        "glare": "bright light that makes seeing harder"
+      },
+      "quiz": [
+        {"q":"Which setting would likely help if sunlight makes a screen hard to read?","choices":["A darker tint","A clearer tint","Keeping the clearest tint and moving closer to the glass"],"answer":0,"why":"A darker tint cuts the bright light coming through the window."},
+        {"q":"What might a warmth-sensitive pane do without anyone touching a switch?","choices":["Always stay at the same tint","Darken if the pane warms enough","Darken only when someone turns on a room light"],"answer":1,"why":"In that design, the pane's temperature can control the change."},
+        {"q":"Why might someone clear the tint on a cloudy day?","choices":["To make the same pane darker","To keep as much daylight out as possible","To let more daylight reach the room"],"answer":2,"why":"A clearer pane lets more of the available daylight through."},
+        {"q":"What can we conclude from one test material making electricity?","choices":["At least one test material could change tint and make electricity","A full-size window will last for years without further testing","The material will make the same power in every weather"],"answer":0,"why":"The result applies to the material and conditions the team tested."}
+      ],
+      "howWeKnow": [
+        "The smart glass reference describes switch-controlled windows and others that respond to warmth.",
+        "The Energy Department reports how one test material looked and made electricity at different temperatures."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"Wikipedia: Smart glass","url":"https://en.wikipedia.org/wiki/Smart_glass"},
+        {"title":"U.S. Department of Energy: Powering Up With a Smart Window","url":"https://www.energy.gov/science/bes/articles/powering-smart-window"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A smart window changes how much light it lets through without moving a shade across the glass.",
+          "Transmittance is the fraction of incoming light that passes through a material.",
+          "A darker setting has lower visible transmittance.",
+          "It may still allow a view if enough light passes through to show shapes clearly.",
+          "A view through tinted glass is not the same as privacy from glass that scatters light."
+        ],
+        "s2": [
+          "Glare is brightness that makes it hard to see a task clearly.",
+          "Dimming the glass can help when daylight reflects off a screen.",
+          "Infrared is light people cannot see that carries part of the energy in sunlight.",
+          "Reducing incoming infrared can help keep a room cooler in sunshine.",
+          "A visible tint alone does not tell you how much infrared the window blocks."
+        ],
+        "s3": [
+          "An electrochromic coating changes how it passes light when an electrical signal is applied.",
+          "In some designs, moving electric charge into the changing layer makes it absorb more light.",
+          "Reversing the signal can bring the coating back toward its clearer state.",
+          "Some older electrochromic panes needed up to 30 minutes to darken, depending on size.",
+          "A thermochromic material changes how it passes light as its temperature changes.",
+          "That kind can respond to a warm pane without waiting for a command from a switch."
+        ],
+        "s4": [
+          "A darker setting can save some cooling on a sunny afternoon.",
+          "If the setting makes the room too dim, people may use more electric light.",
+          "Sunlight that is unwanted in summer may be useful for warming a room in winter.",
+          "A warm pane can change tint even when the people inside want more daylight.",
+          "Records of lighting and heating or cooling use help judge the whole effect."
+        ],
+        "s5": [
+          "A photovoltaic material converts energy from light into electricity.",
+          "A 2018 study tested a material combining electricity generation with temperature-driven tint.",
+          "The material made more electric power in its warmer, darker state under illumination.",
+          "A small sample's power output does not show what a full window can produce over a year.",
+          "Outdoor tests would help show whether repeated changes affect a full pane's performance."
+        ]
+      },
+      "words": {
+        "transmittance": "the share of incoming light that passes through",
+        "glare": "brightness that makes it difficult to see clearly",
+        "infrared": "light beyond red that human eyes cannot see",
+        "electrochromic": "able to change how much light passes through in response to an electrical signal",
+        "thermochromic": "able to change how much light passes through as temperature changes",
+        "photovoltaic": "able to turn light energy into electricity"
+      },
+      "quiz": [
+        {"q":"Two panes look equally dark. What would establish which one lets less of the sun's infrared through?","choices":["Compare the color of each pane's frame","Measure infrared transmittance for each pane","Check whether the same letters are readable through both"],"answer":1,"why":"Visible appearance gives little direct evidence about light outside the visible range."},
+        {"q":"A clear pane needs twenty minutes to darken fully, but sunshine lasts five minutes. What is likely?","choices":["It may not finish darkening before clouds return","It will remain fully dark throughout the bright spell","It will complete a full dark-and-clear cycle during the bright spell"],"answer":0,"why":"The bright spell is shorter than the pane's measured switching time."},
+        {"q":"Which design could respond to a teacher's command for more daylight while the glass is still warm?","choices":["A fixed dark tint","A coating controlled only by the pane's temperature","An electrically controlled coating with a manual setting"],"answer":2,"why":"A manual electrical signal can change the tint without waiting for the pane to cool."},
+        {"q":"A school uses less air conditioning after installing tinting glass. What else should it check before claiming lower total energy use?","choices":["Whether the glass looks darker from the street","Whether lighting or heating energy rose enough to offset the savings","Whether every pane changes at the same speed"],"answer":1,"why":"Savings in cooling do not establish savings for the building if other uses rise."},
+        {"q":"Which evidence best supports a claim about yearly electricity from a power-making window?","choices":["Power measurements from a full-size pane across seasons","The darkest tint a sample can reach","A single sunny reading from a small sample"],"answer":0,"why":"Full-size measurements over varying conditions give a better picture of real yearly output."}
+      ],
+      "howWeKnow": [
+        "The smart glass reference distinguishes electrical switching from temperature-driven switching and gives a timing range for older models.",
+        "The Energy Department account compares the appearance and power output of the same research material in two temperature states."
+      ],
+      "openQuestion": "How can a power-making smart window keep switching reliably outdoors for years while still providing enough daylight indoors?",
+      "sources": [
+        {"title":"Wikipedia: Smart glass","url":"https://en.wikipedia.org/wiki/Smart_glass"},
+        {"title":"U.S. Department of Energy: Powering Up With a Smart Window","url":"https://www.energy.gov/science/bes/articles/powering-smart-window"}
+      ]
+    }
+  }
+}

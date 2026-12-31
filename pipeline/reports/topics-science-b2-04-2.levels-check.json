@@ -1,0 +1,123 @@
+{
+  "digest": "57bae77f8860b07a285663194e2f7eccb0e34ef0ada04b3d599aafe565aa3162",
+  "entries": {
+    "biomes": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NASA: Biome: Desert",
+          "url": "https://science.nasa.gov/kids/earth/mission-biomes/biodesert/"
+        },
+        {
+          "title": "NASA: Biome: Rainforest",
+          "url": "https://science.nasa.gov/kids/earth/mission-biomes/biorainforest/"
+        },
+        {
+          "title": "University of California Museum of Paleontology: The desert biome",
+          "url": "https://ucmp.berkeley.edu/exhibits/biomes/deserts.php"
+        },
+        {
+          "title": "Wikipedia: Biome",
+          "url": "https://en.wikipedia.org/wiki/Biome"
+        },
+        {
+          "title": "Wikipedia: Ecotone",
+          "url": "https://en.wikipedia.org/wiki/Ecotone"
+        }
+      ],
+      "fixes": [
+        "Named Cairo and Manaus as NASA's example sites so their climate figures are geographically scoped. Independently summed the monthly precipitation values to confirm 28 and 2,323 millimeters per year.",
+        "Reworked quiz distractors around common misconceptions about biome grouping, plant support, climate records, and graph scales. Changed the boundary question to distinguish a broad transition from an abrupt edge, both of which the ecotone reference allows."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "freshwater-wetlands": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "U.S. EPA: What is a Wetland?",
+          "url": "https://www.epa.gov/wetlands/what-wetland"
+        },
+        {
+          "title": "U.S. EPA: Classification and Types of Wetlands",
+          "url": "https://www.epa.gov/wetlands/classification-and-types-wetlands"
+        },
+        {
+          "title": "U.S. EPA: Why Are Wetlands Important?",
+          "url": "https://www.epa.gov/wetlands/why-are-wetlands-important"
+        },
+        {
+          "title": "Wikipedia: Wetland",
+          "url": "https://en.wikipedia.org/wiki/Wetland"
+        }
+      ],
+      "fixes": [
+        "Clarified that a long wet period can mean saturated soil rather than standing surface water, consistent with EPA's wetland definition. Used soil particles rather than grains in the saturation explanation and glossary.",
+        "Added why restricted oxygen matters to roots, extending the wetland reference's account of oxygen-poor waterlogged soils.",
+        "Improved distractors about drainage, seasonal evidence, and floodwater storage. Held other conditions constant in the faster-drainage prediction so its answer is supported."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "food-chains": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e: Ecology of Ecosystems",
+          "url": "https://openstax.org/books/biology-2e/pages/46-1-ecology-of-ecosystems"
+        },
+        {
+          "title": "OpenStax Biology 2e: Energy Flow through Ecosystems",
+          "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems"
+        },
+        {
+          "title": "Audubon: Black-capped Chickadee",
+          "url": "https://www.audubon.org/field-guide/bird/black-capped-chickadee"
+        }
+      ],
+      "fixes": [
+        "Identified the example bird as a black-capped chickadee, matching Audubon's species-specific evidence for caterpillars, seeds, and branch foraging.",
+        "Expanded Level 2's consumer explanation and glossary to include dead remains, consistent with OpenStax's treatment of consumers.",
+        "Made the Silver Springs comparison explicitly about annual energy incorporated into new tissue and added waste as a route that does not become new tissue. OpenStax explicitly reports approximately 14.48 percent transfer between the first two levels; the lesson retains about 14 percent, not a universal rule.",
+        "Replaced implausible quiz distractors with misconceptions about arrow direction, feeding steps, energy availability, and transfer efficiency. Confirmed OpenStax's Lake Ontario example has three transfers from green algae to Chinook salmon."
+      ],
+      "uncertain": [
+        "OpenStax 46.2 gives slightly inconsistent Silver Springs producer-energy totals in different passages. Its explicit transfer estimate supports the rounded comparison used here, but the lesson should not imply greater numerical precision."
+      ],
+      "level1Differences": []
+    },
+    "food-webs": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e: Ecology of Ecosystems",
+          "url": "https://openstax.org/books/biology-2e/pages/46-1-ecology-of-ecosystems"
+        },
+        {
+          "title": "Wikipedia: Food web",
+          "url": "https://en.wikipedia.org/wiki/Food_web"
+        },
+        {
+          "title": "Wikipedia: Trophic cascade",
+          "url": "https://en.wikipedia.org/wiki/Trophic_cascade"
+        },
+        {
+          "title": "Audubon: Black-capped Chickadee",
+          "url": "https://www.audubon.org/field-guide/bird/black-capped-chickadee"
+        }
+      ],
+      "fixes": [
+        "Named the black-capped chickadee when introducing the Level 2 bird example, matching the independently read diet account.",
+        "Replaced the seed-specific seasonal inference in Level 2 with an explicit distinction between combined plant-food totals and separate seed shares. Reworked its fourth quiz item to test that evidence limit. Audubon groups seeds and fruits in its summer and winter percentages.",
+        "Improved quiz distractors about alternative feeding paths, predator and prey roles, seasonal links, and feeding amounts. Retained the conditional indirect-effect example: the cascade reference distinguishes reduced leaf damage from demonstrated increases in total plant growth."
+      ],
+      "uncertain": [
+        "Audubon's figures establish a seasonal change in combined plant foods, not the separate seasonal proportions of seeds and fruits."
+      ],
+      "level1Differences": [
+        "Level 1 s5 and its winter-food quiz single out seeds as a larger share of winter meals. Audubon's cited account combines seeds and fruits when reporting no more than 10 percent in summer and up to 50 percent in winter. Revise this comparison and quiz to plant foods, or add independently verified seed-specific evidence. Identify the bird as a black-capped chickadee when attributing this seasonal pattern. Level 1 was not edited."
+      ]
+    }
+  }
+}

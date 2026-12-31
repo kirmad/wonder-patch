@@ -1,0 +1,81 @@
+{
+  "digest": "50fe84d339195ac1338521ef3c9b451227c270f4ae90d353c4b20a6277ef6d02",
+  "entries": {
+    "exoplanets": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NASA: What Is an Exoplanet?",
+          "url": "https://science.nasa.gov/exoplanets/planet-types/"
+        },
+        {
+          "title": "NASA: How We Find and Classify Exoplanets",
+          "url": "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/"
+        },
+        {
+          "title": "NASA: The Habitable Zone",
+          "url": "https://science.nasa.gov/exoplanets/habitable-zone/"
+        },
+        {
+          "title": "NASA Exoplanet Archive: Records for 51 Pegasi b and TRAPPIST-1 e",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select%20pl_name,disc_year,pl_orbper,pl_rade,pl_bmasse,pl_trandep,pl_trandur%20from%20pscomppars%20where%20pl_name%20in%20(%2751%20Peg%20b%27,%27TRAPPIST-1%20e%27)&format=csv"
+        },
+        {
+          "title": "NASA Exoplanet Archive: Planetary Systems and Composite Parameters Measurement Definitions",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/docs/API_PS_columns.html"
+        },
+        {
+          "title": "Rackham and de Wit: Toward Robust Corrections for Stellar Contamination in JWST Exoplanet Transmission Spectra",
+          "url": "https://doi.org/10.3847/1538-3881/ad5833"
+        }
+      ],
+      "fixes": [
+        "Made Level 2 atmospheric filtering conditional on the planet having an atmosphere; NASA's transit-spectroscopy account describes light passing through atmospheric gas, not evidence that every planet has gas.",
+        "Explained wavelength before its first use in Level 3 to make the radial-velocity mechanism accessible.",
+        "Replaced apparent dimness or brightness with energy emitted each second in the Level 3 habitable-zone comparison; NASA relates zone location to the star's own energy output.",
+        "Corrected NASA's classification-page title and cited the archive query independently read. The archive confirms discovery years 1995 and 2017, periods about 4.23 and 6.10 days, and TRAPPIST-1 e's radius and mass near 0.92 and 0.692 Earth units."
+      ],
+      "uncertain": [
+        "The archive's TRAPPIST-1 e mass and radius imply a mean density about 0.889 times Earth's, supporting the rocky interpretation without uniquely determining its interior or proving oceans or an atmosphere.",
+        "NASA's planet-types discussion presents competing explanations for the radius valley; the Level 3 gas-loss explanation remains a possibility and the open question remains unresolved.",
+        "Rackham and de Wit show that uneven stellar surfaces can contaminate atmospheric spectra; a possible absorption feature alone need not establish a planetary gas."
+      ],
+      "level1Differences": []
+    },
+    "finding-planets-by-starlight-dips": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NASA: What's a Transit?",
+          "url": "https://science.nasa.gov/exoplanets/whats-a-transit/"
+        },
+        {
+          "title": "NASA: How We Find and Classify Exoplanets",
+          "url": "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/"
+        },
+        {
+          "title": "NASA Exoplanet Archive: Records for 51 Pegasi b and TRAPPIST-1 e",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select%20pl_name,disc_year,pl_orbper,pl_rade,pl_bmasse,pl_trandep,pl_trandur%20from%20pscomppars%20where%20pl_name%20in%20(%2751%20Peg%20b%27,%27TRAPPIST-1%20e%27)&format=csv"
+        },
+        {
+          "title": "NASA Exoplanet Archive: Planetary Systems and Composite Parameters Measurement Definitions",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/docs/API_PS_columns.html"
+        },
+        {
+          "title": "Thompson and colleagues: Planetary Candidates Observed by Kepler. VIII. A Fully Automated Catalog With Measured Completeness and Reliability Based on Data Release 25",
+          "url": "https://arxiv.org/html/1710.06758"
+        }
+      ],
+      "fixes": [
+        "Made the absence of extra light explicit in the Level 3 transit-depth model, preserving the full-crossing and uniform-brightness assumptions. Thompson and colleagues discuss dilution by neighboring stars, as illustrated later in the chapter.",
+        "Replaced the old archive measurement-documentation citation with the current Planetary Systems and composite-parameters definitions, which specify transit depth in percent and orbital period in days.",
+        "Updated citation titles and linked the independently read archive query. Its depth of 0.5012 percent leaves 99.4988 percent of the light, supporting the rounded half-percent and 99.5-percent statements."
+      ],
+      "uncertain": [
+        "As Thompson and colleagues explain, repeating dips can arise from stellar eclipses or other false signals; timing alone does not confirm a planet. Their odd-even tests, image-position checks, and injected-transit recovery tests support the evidence descriptions.",
+        "The frequency of Earth-sized planets on roughly year-long orbits remains an inference with detection and false-alarm uncertainties; Thompson and colleagues document the sensitivity of such estimates to catalog completeness and reliability."
+      ],
+      "level1Differences": []
+    }
+  }
+}

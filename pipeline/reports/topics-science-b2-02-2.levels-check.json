@@ -1,0 +1,132 @@
+{
+  "digest": "c2d3e15b546e3b5d4192b3300317b19d8c241f0e5c554588dd7c0eded29ee9ae",
+  "entries": {
+    "science-names-for-species": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Binomial nomenclature",
+          "url": "https://en.wikipedia.org/wiki/Binomial_nomenclature"
+        },
+        {
+          "title": "OpenStax Biology 2e: Organizing Life on Earth",
+          "url": "https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth"
+        },
+        {
+          "title": "The World Checklist of Vascular Plants, a continuously updated resource for exploring global plant diversity (2021 abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41597-021-00997-6&format=json&resultType=core&pageSize=3"
+        }
+      ],
+      "fixes": [
+        "Separated the accepted-name definition from the checklist example so each Level 3 sentence introduces one idea; the WCVP abstract confirms that accepted species names are linked to synonyms.",
+        "Replaced weak Level 2 quiz distractors with confusions about genus and commemorative names; the binomial reference supports the unchanged answer.",
+        "Verified Homo sapiens, Phlox drummondii, the Thomas Drummond dedication, the 1753 plant publication, and the Fringilla domestica to Passer domesticus example against the independently read naming reference."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "living-branches": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Three-domain system",
+          "url": "https://en.wikipedia.org/wiki/Three-domain_system"
+        },
+        {
+          "title": "Towards a natural system of organisms: proposal for the domains Archaea, Bacteria, and Eucarya (1990 abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A2112744&format=json&resultType=core"
+        },
+        {
+          "title": "Inference and reconstruction of the heimdallarchaeial ancestry of eukaryotes (2023 abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-023-06186-2&format=json&resultType=core"
+        },
+        {
+          "title": "Wikipedia: Eukaryote",
+          "url": "https://en.wikipedia.org/wiki/Eukaryote"
+        },
+        {
+          "title": "Wikipedia: Ribosomal RNA",
+          "url": "https://en.wikipedia.org/wiki/Ribosomal_RNA"
+        },
+        {
+          "title": "OpenStax Biology 2e: Organizing Life on Earth",
+          "url": "https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth"
+        }
+      ],
+      "fixes": [
+        "Split the first Level 3 explanations of eukaryotes and the nucleus into separate sentences, following the cell distinctions in the eukaryote reference.",
+        "Added independently read references supporting ribosomal RNA comparisons and the bacterial origin of mitochondria.",
+        "Replaced several weak quiz distractors with misconceptions about nuclei, sampling, and host versus mitochondrial ancestry; answer positions remain varied."
+      ],
+      "uncertain": [
+        "The 1990 three-domain classification is a historical framework, not the only current evolutionary tree. The 2023 study places eukaryotes within Asgard and identifies Hodarchaeales as their sister lineage in its analyses; the open question concerns whether that precise placement survives broader sampling."
+      ],
+      "level1Differences": []
+    },
+    "what-is-a-species": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "UC Berkeley Understanding Evolution: Defining a species",
+          "url": "https://evolution.berkeley.edu/evolution-101/speciation/defining-a-species/"
+        },
+        {
+          "title": "Wikipedia: Species",
+          "url": "https://en.wikipedia.org/wiki/Species"
+        },
+        {
+          "title": "Colonization history and population genetics of the color-polymorphic Hawaiian happy-face spider Theridion grallator (Araneae, Theridiidae) (2012 abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22Colonization%20history%20and%20population%20genetics%22%20AND%20TITLE_ABS%3Agrallator&format=json&resultType=core"
+        },
+        {
+          "title": "Divergence and reticulation in the Mexican white oaks: ecological and phylogenomic evidence on species limits and phylogenetic networks in the Quercus laeta complex (Fagaceae) (2024 abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Faob%2Fmcae030&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Replaced the circular Level 2 species explanation with a shared-ancestry description consistent with the species reference.",
+        "Completed the Level 3 biological species concept with fertile offspring and reproductive isolation, as described in the species reference; defined fertility plainly.",
+        "Removed 'from two parents' from the asexual-reproduction definition: absence of reproductive-cell fusion is the distinction, not parent count.",
+        "Specified that the 2024 oak study compared 155 nuclear genes and added its finding that the six lineages were closer to other Mexican white oaks than to each other.",
+        "Reworded the oak open question to avoid implying that six genetic lineages automatically establish six formally recognized species; the study calls for further taxonomic work.",
+        "Improved quiz distractors while preserving source-supported answers about variation, reproductive barriers, and fossil evidence."
+      ],
+      "uncertain": [
+        "Species boundaries are not settled by appearance, a single cross, or genetic clustering alone. Berkeley discusses natural hybridization, and the 2024 oak abstract identifies six supported lineages while leaving further taxonomic study necessary.",
+        "The spider abstract supports one color-polymorphic species and population structure consistent with island ages; it does not establish a universal genetic cutoff for species."
+      ],
+      "level1Differences": []
+    },
+    "reading-family-trees-of-life": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "UC Berkeley Understanding Evolution: Reading trees: A quick review",
+          "url": "https://evolution.berkeley.edu/phylogenetic-systematics/reading-trees-a-quick-review/"
+        },
+        {
+          "title": "OpenStax Biology 2e: Organizing Life on Earth",
+          "url": "https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth"
+        },
+        {
+          "title": "OpenStax Biology 2e: Determining Evolutionary Relationships",
+          "url": "https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships"
+        },
+        {
+          "title": "Ancient gene linkages support ctenophores as sister to other animals (2023 abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-023-05936-6&format=json&resultType=core&pageSize=3"
+        }
+      ],
+      "fixes": [
+        "Separated the first chromosome definition from the study description to reduce Level 3 sentence density.",
+        "Added the study's contrasting evidence: shared rearranged gene groupings in sponges and other animal groups versus ancestral groupings retained by comb jellies and single-celled relatives.",
+        "Replaced an implausible whale-and-human quiz distractor with a functional-similarity misconception; the textbook supports the shared-bone-pattern answer.",
+        "Verified the rabbit-lizard relationship, node rotation, clade membership, and branch-length limits against the independently read university guide and textbook."
+      ],
+      "uncertain": [
+        "The 2023 chromosome study supports comb jellies as sister to other living animals. Its abstract also documents conflicting earlier evidence, so the lesson presents this as a testable inference rather than a final resolution of the earliest animal split."
+      ],
+      "level1Differences": []
+    }
+  }
+}

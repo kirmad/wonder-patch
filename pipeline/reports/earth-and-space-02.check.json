@@ -1,0 +1,66 @@
+{
+  "weather-forecasts": {
+    "checked": true,
+    "fixes": [
+      "New measurements may show a storm moving faster. -> New measurements may show a storm approaching faster. The linked quiz question now specifies an approaching rainy storm, and its explanation says the storm moves toward us. Faster movement alone does not establish earlier local rain; sources: https://en.wikipedia.org/wiki/Weather_forecasting ; https://www.weather.gov/about/models"
+    ],
+    "unsure": []
+  },
+  "seasons": {
+    "checked": true,
+    "fixes": [
+      "It keeps pointing the same way all year. -> Its direction stays almost unchanged throughout the year. Earth's axis keeps approximately the same direction, rather than an exactly fixed direction; sources: https://en.wikipedia.org/wiki/Season ; https://spaceplace.nasa.gov/seasons/en/",
+      "Earth's northern and southern halves. -> Here, the two halves north and south of the equator. The glossary now identifies the particular hemispheres used here without implying these are the only possible hemispheres; source: https://en.wikipedia.org/wiki/Season"
+    ],
+    "unsure": []
+  },
+  "spring": {
+    "checked": true,
+    "fixes": [
+      "Little knobs where leaves or flowers can grow. -> Small plant parts that grow into leaves or flowers. Buds contain developing growth rather than merely marking a location; source: https://en.wikipedia.org/wiki/Bud",
+      "Sources listing only Spring (season) and The Seasons -> Added Bud and Phenology to support the glossary and temperature-dependent flowering examples. Seasonal order, local variation, lingering snow, and opposite hemispheres also match the fetched topic text; sources: https://en.wikipedia.org/wiki/Spring_(season) ; https://en.wikipedia.org/wiki/Bud ; https://en.wikipedia.org/wiki/Phenology"
+    ],
+    "unsure": []
+  },
+  "summer": {
+    "checked": true,
+    "fixes": [
+      "Something you put on to protect your skin outdoors. -> A skin product that helps protect against the Sun's rays. The definition specifies sun protection without suggesting protection from every outdoor hazard. Seasonal order, opposite hemispheres, and delayed summer heat agree with the fetched seasonal sources; sources: https://www.cdc.gov/skin-cancer/sun-safety/index.html ; https://en.wikipedia.org/wiki/Summer ; https://spaceplace.nasa.gov/seasons/en/ ; https://www.weather.gov/cle/Seasons"
+    ],
+    "unsure": []
+  },
+  "autumn": {
+    "checked": true,
+    "fixes": [
+      "Many trees lose their leaves during autumn. -> In some places, many trees lose their leaves. Leaf fall is now explicitly local rather than an implied worldwide autumn pattern; sources: https://en.wikipedia.org/wiki/Autumn ; https://en.wikipedia.org/wiki/Evergreen",
+      "The green stuff that helps leaves use sunlight. -> The green material that helps leaves catch sunlight. Added a section sentence explaining that chlorophyll helps leaves make food using sunlight. Yellow pigments becoming visible and gradual evergreen leaf replacement also match the fetched sources; sources: https://en.wikipedia.org/wiki/Autumn_leaf_color ; https://en.wikipedia.org/wiki/Evergreen"
+    ],
+    "unsure": []
+  },
+  "winter": {
+    "checked": true,
+    "fixes": [
+      "Farther from the poles, daylight still comes each day. / Winter darkness does not last all day in most places. -> The sky can still grow lighter without a sunrise. / Away from polar areas, the Sun rises each day. The text now distinguishes no sunrise from complete darkness and makes the daily-sunrise boundary clearer; sources: https://en.wikipedia.org/wiki/Polar_night ; https://en.wikipedia.org/wiki/Winter",
+      "Daylight fact label -> Seasons fact label, matching its statement about opposite hemispheric seasons; sources: https://en.wikipedia.org/wiki/Winter ; https://spaceplace.nasa.gov/seasons/en/",
+      "Sources without a polar-night reference -> Added Polar night to support the polar daylight clarification; source: https://en.wikipedia.org/wiki/Polar_night"
+    ],
+    "unsure": []
+  },
+  "longest-and-shortest-days": {
+    "checked": true,
+    "fixes": [
+      "A daylight chart shows when sunlight lasts longest or shortest. -> A daylight chart compares daylight hours across the year. A daylight-duration chart measures the interval the Sun is above the horizon, not cloud-dependent sunshine; source: https://aa.usno.navy.mil/data/Dur_OneYear",
+      "A solstice marks a turn in the daylight year. / Around the other, those same places get their least. -> Earth reaches a solstice twice during each year. / The winter solstice brings those places their least daylight. Replaced an abstract metaphor and unclear reference while retaining the many-places qualification and opposite-hemisphere comparison; sources: https://en.wikipedia.org/wiki/Solstice ; https://www.weather.gov/cle/Seasons"
+    ],
+    "unsure": []
+  },
+  "nearly-equal-day-and-night": {
+    "checked": true,
+    "fixes": [
+      "Start with a daylight chart for your town. -> Choose a town far from Earth's poles. / Find its daylight chart with a grown-up. The activity no longer assumes a reader's polar hometown has roughly twelve daylight hours at an equinox. The daylight quiz question now also says In many places; sources: https://en.wikipedia.org/wiki/Equinox ; https://aa.usno.navy.mil/data/Dur_OneYear",
+      "Draw a line to mark twelve hours of daylight, with March and September under its ends -> Mark equally spaced daylight hours up the side, draw a twelve-hour reference line, label months along the bottom, and plot each chosen day's daylight above its month. These instructions provide a usable scale for the chart's hours-and-minutes data; source: https://aa.usno.navy.mil/data/Dur_OneYear",
+      "Explanation of unequal day and night mentioning only bent sunlight -> Retained refraction and added We also count daylight while only the Sun's edge shows. Both the Sun's visible disk and atmospheric refraction affect sunrise-to-sunset duration; sources: https://aa.usno.navy.mil/faq/equinoxes ; https://en.wikipedia.org/wiki/Equinox"
+    ],
+    "unsure": []
+  }
+}

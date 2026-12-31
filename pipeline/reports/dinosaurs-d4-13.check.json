@@ -1,0 +1,75 @@
+{
+  "patagosaurus": {
+    "checked": true,
+    "fixes": [
+      "Scientists found jaws from a young and an older Patagosaurus; the two jaws give clues about growth -> Scientists compare small and large jaws linked to Patagosaurus; differences may show growth. The older jaw's adult or subadult identification is an interpretation, not a certain age: https://en.wikipedia.org/wiki/Patagosaurus (English text fetched through the Wikipedia API). The fossil-clue fact and quiz explanation now preserve that uncertainty.",
+      "jaws: bones around the mouth that hold teeth -> bones that form the frame of the mouth. The definition no longer implies every jaw bears teeth: https://api.dictionaryapi.dev/api/v2/entries/en/jaw"
+    ],
+    "unsure": [
+      "Some referred bones may belong to another dinosaur; this uncertainty remains explicit. The older jaw may represent an adult or subadult: https://en.wikipedia.org/wiki/Patagosaurus",
+      "The Natural History Museum directory gives an older, conflicting age of 164-159 million years. The fetched Wikipedia article explicitly discusses newer dating near 178 million years, which is retained rather than adopting the directory's older chronology: https://www.nhm.ac.uk/discover/dino-directory/patagosaurus.html ; https://en.wikipedia.org/wiki/Patagosaurus"
+    ]
+  },
+  "pellegrinisaurus": {
+    "checked": true,
+    "fixes": [
+      "The ridges may have kept its tail from bending much -> Those ridges may have limited some tail movements. This avoids overstating the proposed reduction in movement from extra joints between vertebrae: https://en.wikipedia.org/wiki/Pellegrinisaurus (English text fetched through the Wikipedia API)."
+    ],
+    "unsure": [
+      "Restricted tail movement is an interpretation of the bones, not an observed behavior. The page keeps may and the limits of tail reconstruction. The source confirms 26 tail vertebrae, four back vertebrae, an incomplete right femur, the Late Cretaceous age, and the Pellegrini Lake locality: https://en.wikipedia.org/wiki/Pellegrinisaurus"
+    ]
+  },
+  "perijasaurus": {
+    "checked": true,
+    "fixes": [
+      "It stood a little taller than half a meter -> The bone was a little taller than half a meter. The measurement describes the approximately 55-centimeter vertebra, not the dinosaur's height: https://en.wikipedia.org/wiki/Perijasaurus (English text fetched through the Wikipedia API); https://news.umich.edu/new-long-necked-dinosaur-helps-rewrite-evolutionary-history-of-sauropods-in-south-america/ (institutional text retrieved through web search after direct access returned 403)."
+    ],
+    "unsure": [
+      "The single vertebra does not directly show neck length or exact food plants. Long-necked anatomy and plant eating are informed by its relationships; the forest interpretation uses the surrounding sediments. These distinctions remain explicit: https://en.wikipedia.org/wiki/Perijasaurus ; https://news.umich.edu/new-long-necked-dinosaur-helps-rewrite-evolutionary-history-of-sauropods-in-south-america/"
+    ]
+  },
+  "petrobrasaurus": {
+    "checked": true,
+    "fixes": [
+      "Its teeth do not show exactly which plants it ate -> Scientists do not know exactly which plants it ate. This states the knowledge limit without implying teeth cannot supply dietary clues: https://en.wikipedia.org/wiki/Petrobrasaurus (English text fetched through the Wikipedia API); https://doi.org/10.1344/105.000001648 (original description's abstract confirms teeth, neck and tail vertebrae, reddish clay, a disarticulated skeleton, and Coniacian-Santonian age)."
+    ],
+    "unsure": [
+      "Exact total length and exact food plants are not established by the partial skeleton. The broad Late Cretaceous date and more-than-80-million-years wording avoid false precision: https://doi.org/10.1344/105.000001648"
+    ]
+  },
+  "petrustitan": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Exact body size is uncertain from the incomplete material; estimates are not direct measurements of a complete skeleton. The API text confirms Maastrichtian Romania, reassignment from Magyarosaurus in 2025, and the left tibia and left fibula. These support the facts and all three quiz answers: https://en.wikipedia.org/wiki/Petrustitan (English text fetched through the Wikipedia API). The existing Open Paleo source was also compared through retrieved search text: https://open-paleo.org/genus/petrustitan/"
+    ]
+  },
+  "phosphatotitan": {
+    "checked": true,
+    "fixes": [
+      "The bones from the mine are cracked and crushed -> Some fossil bones broke or flattened before scientists studied them. This preserves the documented fossil damage in simpler original wording: https://en.wikipedia.org/wiki/Phosphatotitan (English text fetched through the Wikipedia API)."
+    ],
+    "unsure": [
+      "Smaller size relative to close giant relatives is an estimate based on incomplete bones; its cause is unsettled. Island dwarfism and environmental change are proposals, so neither is taught as fact. The hip and vertebral material, Moroccan mine, phosphate name, nearshore deposits, and South American similarities were compared with the API article and the University of Bath research abstract retrieved through web search after direct access returned 403: https://en.wikipedia.org/wiki/Phosphatotitan ; https://researchportal.bath.ac.uk/en/publications/a-titanosaurian-sauropod-with-south-american-affinities-lognkosau/"
+    ]
+  },
+  "phuwiangosaurus": {
+    "checked": true,
+    "fixes": [
+      "It likely used those teeth to pull off leaves -> Its teeth suggest that it ate plants. The fetched sources support plant eating and slender peg-like teeth, but do not establish this particular leaf-pulling action: https://en.wikipedia.org/wiki/Phuwiangosaurus (English text fetched through the Wikipedia API); https://open-paleo.org/genus/phuwiangosaurus/ (diet information retrieved through web search).",
+      "No known fossil shows how big it could get -> Scientists still do not know its largest adult size. This avoids implying no adult fossils exist: an adult partial skeleton is known, but the article reports no old individuals at maximum size: https://en.wikipedia.org/wiki/Phuwiangosaurus"
+    ],
+    "unsure": [
+      "Maximum adult size and exact food plants remain unknown. The source confirms Thailand, baby and older specimens, neck-bone length changes, peg-like teeth, and formation dating of 133.6-132.1 million years, supporting the rounded 134-132 million years in the facts: https://en.wikipedia.org/wiki/Phuwiangosaurus"
+    ]
+  },
+  "pilmatueia": {
+    "checked": true,
+    "fixes": [
+      "The bones do not show what it liked best -> Scientists do not know exactly which plants it ate. This replaces an unsupported claim about food preferences with the relevant limit on dietary evidence: https://en.wikipedia.org/wiki/Pilmatueia (English text fetched through the Wikipedia API)."
+    ],
+    "unsure": [
+      "Close relationships remain disputed: earlier studies place it among dicraeosaurids, while a 2025 analysis places it among diplodocids and discusses potentially mixed material. The page correctly avoids a settled family label. Forked vertebral spines, probable air spaces, ribs, Early Cretaceous age, and the Argentine locality were compared with the fetched API text: https://en.wikipedia.org/wiki/Pilmatueia ; the 2025 study's institutional record was also fetched: https://discovery.ucl.ac.uk/id/eprint/10211503/"
+    ]
+  }
+}

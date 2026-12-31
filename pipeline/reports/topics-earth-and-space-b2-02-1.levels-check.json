@@ -1,0 +1,103 @@
+{
+  "digest": "ac4a047773406b1e397b80d6c29c95ddebae1f72f452059433376c33a6efb016",
+  "entries": {
+    "shield-volcanoes": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Principal Types of Volcanoes (USGS)",
+          "url": "https://pubs.usgs.gov/gip/volc/types.html"
+        },
+        {
+          "title": "Shield volcano (Wikipedia, MediaWiki extract)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Shield_volcano&format=json"
+        }
+      ],
+      "fixes": [
+        "Made the Level 2 height question explicitly vertical and replaced an ambiguous shoreline measurement. USGS distinguishes summit elevation from the greater seafloor-to-summit rise.",
+        "Replaced weak quiz distractors and the line-thickness comparison with a same-rise slope comparison; retained varied answer positions and checked every key.",
+        "Reworded howWeKnow around the USGS descriptions and elevations actually read, rather than implying direct visual inspection of its diagrams. USGS supports the rounded 4,170-meter summit and greater-than-8,500-meter seafloor rise.",
+        "Compared both levels with Level 1, including its basalt and Olympus Mons facts; USGS and the independently read MediaWiki extract support those claims."
+      ],
+      "uncertain": [
+        "The sources describe possible summit and rift-zone vents but do not identify the next eruption's vents or flow paths; the Level 3 question leaves those predictions open."
+      ],
+      "level1Differences": []
+    },
+    "stratovolcanoes": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Principal Types of Volcanoes (USGS)",
+          "url": "https://pubs.usgs.gov/gip/volc/types.html"
+        },
+        {
+          "title": "Geologic Principles: Superposition and Original Horizontality (National Park Service)",
+          "url": "https://www.nps.gov/articles/geologic-principles-superposition-and-original-horizontality.htm"
+        }
+      ],
+      "fixes": [
+        "Clarified that tephra is solid volcanic material thrown into the air, matching the glossary and USGS descriptions of ejected fragments.",
+        "Improved quiz distractors without changing the correct answers. USGS describes both fragment deposits and lava flows during volcanic activity, supporting the distinction between deposit counts and eruption counts.",
+        "Reworded howWeKnow to describe the USGS text and NPS explanation actually read. NPS explicitly applies superposition to lava flows and ash beds, supporting relative order without calendar dates.",
+        "Checked the approximately 2,860-meter Shishaldin elevation against USGS's 9,372 feet, and compared both levels with Level 1's Fuji, Rainier, layering, and superposition claims."
+      ],
+      "uncertain": [
+        "Layer order alone cannot establish exact eruption dates or recover deposits absent from an exposure; the USGS erosion account and NPS relative-dating explanation support retaining those limits."
+      ],
+      "level1Differences": []
+    },
+    "volcanic-ash": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Volcanic Ash Fall: A Hard Rain of Abrasive Particles (USGS)",
+          "url": "https://pubs.usgs.gov/fs/fs027-00/"
+        },
+        {
+          "title": "Volcanic gases can be harmful to health, vegetation and infrastructure (USGS)",
+          "url": "https://www.usgs.gov/programs/VHP/volcanic-gases-can-be-harmful-health-vegetation-and-infrastructure"
+        }
+      ],
+      "fixes": [
+        "Clarified that over 18 kilometers describes the eruption column's height, rather than leaving the reference for an altitude ambiguous. USGS reports a column more than 60,000 feet high on May 18, 1980.",
+        "Added an independently read USGS reference supporting release of dissolved gases as rising magma experiences decreasing pressure.",
+        "Replaced implausible quiz distractors and made the wind-direction question compare equally distant towns east and west, avoiding alternative explanations based only on travel distance.",
+        "Verified the less-than-two-millimeter ash definition, submicrometer particles, rock/glass/mineral composition, abrasion, noncombustion origin, and typical downwind sorting; compared both levels with Level 1."
+      ],
+      "uncertain": [
+        "USGS describes downwind thinning and finer grains as typical patterns, not guarantees; conditional language and the unresolved future-fallout question are retained."
+      ],
+      "level1Differences": []
+    },
+    "atmosphere-layers": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Earth's Atmosphere: A Multi-layered Cake (NASA)",
+          "url": "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/"
+        },
+        {
+          "title": "TIMED Mission (NASA)",
+          "url": "https://science.nasa.gov/mission/timed/"
+        },
+        {
+          "title": "The Thermosphere (UCAR Center for Science Education)",
+          "url": "https://scied.ucar.edu/learning-zone/atmosphere/thermosphere"
+        }
+      ],
+      "fixes": [
+        "Refined the Level 3 thermosphere temperature trend: UCAR describes warming in its lower part and temperatures leveling off higher up, rather than continued warming throughout.",
+        "Added solar-radiation absorption as the thermosphere's heating mechanism, supported by UCAR, while preserving the distinction between high particle temperatures and sparse gas.",
+        "Changed the thermosphere glossary definition from a potentially ambiguous thin layer to a layer of very sparse gas, and added the independently read UCAR source.",
+        "Improved boundary and ozone-heating quiz distractors while preserving the correct answer positions.",
+        "Verified NASA's approximate 12- and 50-kilometer heights, minus-85-degree-Celsius upper-mesosphere average, conventional 100-kilometer space boundary, ISS location, and distant hydrogen observations; compared both levels with Level 1."
+      ],
+      "uncertain": [
+        "Layer heights vary, and the 100-kilometer convention is not a physical atmospheric edge. NASA describes hydrogen beyond the Moon using spacecraft observations, so the qualified wording is retained.",
+        "NASA identifies solar and human influences on the mesosphere and lower thermosphere as TIMED research topics; the open question requests an unresolved quantitative attribution, not an established numerical split."
+      ],
+      "level1Differences": []
+    }
+  }
+}

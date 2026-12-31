@@ -1,0 +1,102 @@
+{
+  "digest": "7b9e11e0731ff2b91736053e50519a9dd3626664c1cc69a6256b9cc7436a51b7",
+  "entries": {
+    "brachytrachelopan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Rauhut and colleagues (2005), discovery paper abstract (Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A15931221&resultType=core&format=json"
+        },
+        {
+          "title": "Brachytrachelopan (Wikipedia text API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Brachytrachelopan&format=json"
+        }
+      ],
+      "fixes": [
+        "Revised Level 2 feeding text and its quiz to avoid suggesting food directly beside the feet; the reviewed account reports an inferred feeding height of about 1 to 2 meters and limited upward neck bending.",
+        "Named and explained Dicraeosauridae in Level 3, consistent with Rauhut and colleagues' abstract and its roughly 40 percent neck-length comparison.",
+        "Linked the encyclopedia citations to the text API actually read."
+      ],
+      "uncertain": [
+        "Feeding height and neck movement are anatomical interpretations, not observed behavior; the reviewed evidence does not establish particular food plants or lateral movement limits.",
+        "Fusion supports maturity without establishing an exact age, and eight is the preserved neck-bone count rather than a demonstrated complete count."
+      ],
+      "level1Differences": []
+    },
+    "brasilotitan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Machado and colleagues (2013), A new titanosaur sauropod from the Late Cretaceous of Brazil (Zootaxa abstract)",
+          "url": "https://www.mapress.com/zt/article/view/30799"
+        },
+        {
+          "title": "Brasilotitan (Wikipedia text API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Brasilotitan&format=json"
+        }
+      ],
+      "fixes": [
+        "Removed the untested suggestion that the broad mouth gathered more leaves per bite; substituted the reported nearby tooth fragment and its uncertain association with the skeleton.",
+        "Identified the Presidente Prudente Formation as the alternative mentioned in the encyclopedia's account of a 2017 study, without treating reassignment as settled.",
+        "Linked the encyclopedia citations to the text API actually read."
+      ],
+      "uncertain": [
+        "The original description assigns the fossils to the Adamantina Formation, while the reviewed secondary account notes possible reassignment of some reported finds; retained only the secure Late Cretaceous age.",
+        "The complete jaw outline is reconstructed from the right dentary; exact food preferences and feeding mechanics remain unresolved.",
+        "The original paper regarded close relationships as difficult to establish; shared square jaws alone do not settle kinship."
+      ],
+      "level1Differences": []
+    },
+    "bravasaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Hechenleitner and colleagues (2020), Two Late Cretaceous sauropods reveal titanosaurian dispersal across South America (NCBI BioC full text)",
+          "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7591563/unicode"
+        },
+        {
+          "title": "Bravasaurus (Wikipedia text API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Bravasaurus&format=json"
+        }
+      ],
+      "fixes": [
+        "Corrected Level 3 jaw-joint anatomy: the primary description identifies a rounded medial surface and an elongated lateral surface, not two rounded surfaces.",
+        "Changed egg size to an estimated original diameter of about 13 to 14 centimeters, reflecting the paper's 130 to 140 millimeter reconstruction of compressed eggs.",
+        "Explained that the mass equation uses distances around the humerus and femur; identified the authors' 25 percent error allowance behind the rounded 2.2 to 3.6 metric ton range.",
+        "Reworded the scaling-equation definition and separated the pore definition from the observation about eggshell openings.",
+        "Replaced the blocked PMC webpage citation with the primary full text independently read through NCBI BioC."
+      ],
+      "uncertain": [
+        "Backbone fusion suggests the small main specimen may have reached adult size; it does not by itself prove growth had finished.",
+        "Eggshell comparisons support titanosaurian origin, but the reviewed study cannot identify Bravasaurus, Punatitan, or another species as the egg producer.",
+        "The mass range reflects an equation and an error allowance, not direct weighing or a measured range among individuals."
+      ],
+      "level1Differences": []
+    },
+    "brontomerus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Taylor, Wedel and Cifelli (2011), A new sauropod dinosaur from the Lower Cretaceous Cedar Mountain Formation, Utah, USA (Acta Palaeontologica Polonica abstract)",
+          "url": "https://www.app.pan.pl/article/item/app20100073.html"
+        },
+        {
+          "title": "Brontomerus (Wikipedia text API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Brontomerus&format=json"
+        }
+      ],
+      "fixes": [
+        "Added a plain-language sauropod explanation to Level 3 and separated the name's meaning from its proposed muscular significance.",
+        "Replaced a Level 3 vocabulary-recall question about protraction with a reasoning question about repeated skeletal evidence versus damage.",
+        "Linked the encyclopedia citations to the text API actually read; retained the original abstract's verified 55 percent front-lobe length and 52 percent height proportions."
+      ],
+      "uncertain": [
+        "The original authors diagnosed a distinct species from the juvenile ilium, but the reviewed encyclopedia reports D'Emic's 2012 challenge to its diagnostic value.",
+        "The large shoulder blade was referred only tentatively; nearby bones need not represent the same species.",
+        "Muscle attachments and possible movements are inferred from hip shape; missing thighbones and other functional elements prevent secure claims about speed or precise behavior."
+      ],
+      "level1Differences": []
+    }
+  }
+}

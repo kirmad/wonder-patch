@@ -1,0 +1,106 @@
+{
+  "digest": "9ca21b8891d895ef1eaa34d29edd59e9f77069128cf8310f5080137f32f5d10e",
+  "entries": {
+    "albertonykus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Albertonykus: Wikipedia article read through the MediaWiki extracts API",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Albertonykus%7CPatagonykus%7CAlbinykus%7CAlnashetri&format=json"
+        },
+        {
+          "title": "A Dinosaur That Ate Termites for Breakfast: Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/science-nature/a-dinosaur-that-ate-termites-for-breakfast-31656938/"
+        }
+      ],
+      "fixes": [
+        "Replaced the claim that arm shape left room for muscles with the narrower inference that it suggests strong muscles.",
+        "Added an explicit Level 3 comparison between force near the body and reach, connecting limb proportions to the Smithsonian feeding hypothesis.",
+        "Replaced the unsupported claim that proportions always matter more than absolute size with the documented method of comparing limb anatomy."
+      ],
+      "uncertain": [
+        "Termite-like wood borings and short digging limbs support a proposed feeding behavior, not a confirmed diet or a known frequency of termite feeding.",
+        "The approximately 68.5-million-year age applies to the principal bonebed; Wikipedia notes that two specimens came from elsewhere."
+      ],
+      "level1Differences": []
+    },
+    "patagonykus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Patagonykus: fossil locality, age, skeleton, and alternative classifications",
+          "url": "https://en.wikipedia.org/wiki/Patagonykus"
+        },
+        {
+          "title": "Anatomy of Patagonykus puertai: Novas 1997 abstract indexed by OpenAlex",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1080/02724634.1997.10010959"
+        }
+      ],
+      "fixes": [
+        "Replaced an implausible weight-estimation quiz item with a comparison of the usefulness of different fossil discoveries.",
+        "Changed the anatomy citation to the independently read indexed abstract after the publisher blocked access. It supports the robust humeral projection, developed olecranon, stout first claw, and vertebral comparisons.",
+        "Retained the broad alvarezsaur group wording because Wikipedia summarizes competing placements inside and outside Alvarezsauridae."
+      ],
+      "uncertain": [
+        "A developed olecranon supports a mechanical inference about force; neither source establishes routine log opening or a particular diet.",
+        "Wikipedia reports a 3.5-kilogram estimate, whereas Level 1 explicitly attributes its much larger 35-40-kilogram estimate to another study. The cited 2011 full text was inaccessible, so the larger figure was not independently confirmed or declared erroneous; Levels 2 and 3 appropriately avoid a settled numerical mass."
+      ],
+      "level1Differences": []
+    },
+    "albinykus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Albinykus: fossil locality, ankle fusion, and preserved posture",
+          "url": "https://en.wikipedia.org/wiki/Albinykus"
+        },
+        {
+          "title": "A small alvarezsaurid from the eastern Gobi Desert offers insight into evolutionary patterns in the Alvarezsauroidea: original abstract indexed by OpenAlex",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1080/02724634.2011.540053"
+        }
+      ],
+      "fixes": [
+        "Added an explained alvarezsaur classification to both levels and their glossaries.",
+        "Added the approximate 85-million-year age to Level 3, consistent with Wikipedia's Santonian range.",
+        "Replaced the unsupported directional detail about feet folding backward with the documented tucked-under position.",
+        "Changed the original-study citations to the independently read indexed abstract, which directly supports subadult shin histology, mass no greater than one kilogram, separate ankle fusions, and articulated posture."
+      ],
+      "uncertain": [
+        "The articulated skeleton establishes a folded posture, not whether the animal was asleep or how frequently it used that posture.",
+        "The mass estimate concerns a subadult individual; it is not a direct measurement of an adult or a demonstrated maximum for the species."
+      ],
+      "level1Differences": []
+    },
+    "alnashetri": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "CONICET: Un fosil patagonico de 95 millones de anos reescribe la historia evolutiva de un enigmatico grupo de dinosaurios",
+          "url": "https://www.conicet.gov.ar/nuevo-hallazgo-permite-reescribir-la-historia-de-un-enigmatico-grupo-de-dinosaurios-carnivoros/"
+        },
+        {
+          "title": "University of Minnesota: Tiny dinosaur, big impact",
+          "url": "https://www.eurekalert.org/news-releases/1117307"
+        },
+        {
+          "title": "Albian zircon U-Pb crystallization ages from tuff beds in the Candeleros and Huincul formations, Neuquen Basin, Argentina: Maniel and colleagues abstract indexed by OpenAlex",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.gr.2026.06.020"
+        }
+      ],
+      "fixes": [
+        "Explained alvarezsauroids in plain language at its first Level 3 appearance.",
+        "Added a Level 2 explanation that new ash dating suggests older rocks.",
+        "Specified the reported Candeleros ash age of 111.4 million years and its 1.1-million-year uncertainty in Level 3.",
+        "Narrowed the Early Cretaceous inference to the dated rocks rather than assigning an exact age to the skeleton.",
+        "Replaced trivial Level 2 quiz distractors with anatomical comparisons to the original hind-limb material.",
+        "Removed the unreadable Nature citation and cited the dating abstract actually read through OpenAlex; institutional accounts independently support the skeleton, hands, teeth, small size, and growth evidence."
+      ],
+      "uncertain": [
+        "The February 2026 institutional accounts give roughly 90 or 95 million years, while the later dating study reports 111.4 plus or minus 1.1 million years for a Candeleros ash bed. Its abstract does not establish the skeleton's precise position relative to that bed, so the skeleton retains a broad Cretaceous age.",
+        "CONICET describes slowed growth and a nearly adult individual of about one kilogram; the Minnesota release calls it adult and under two pounds. The levels retain approximate mass and the more cautious near-grown interpretation.",
+        "Relatively large teeth support possible feeding on small animals, but do not identify the usual prey or establish why this lineage became small."
+      ],
+      "level1Differences": []
+    }
+  }
+}

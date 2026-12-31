@@ -1,0 +1,70 @@
+{
+  "minimocursor": {
+    "checked": true,
+    "fixes": [
+      "lower jaw: the bottom bone that helps the mouth open and close -> the lower part of the mouth that holds teeth; avoids treating a dinosaur's lower jaw as one bone. Sources: https://en.wikipedia.org/wiki/Mandible and https://en.wikipedia.org/wiki/Minimocursor",
+      "Sources listing only Wikipedia and the original paper -> added an accessible discovery report corroborating the young animal's estimated 60-centimeter length, possible 2-meter adult length, name, age, and locality: https://www.abc.net.au/news/2023-07-27/new-dinosaur-species-discovered-in-thailand/102654444"
+    ],
+    "unsure": [
+      "The adult size is an estimate from larger remains, not a complete adult. The separate lower jaw is referred material, not part of the main skeleton. Exact foods remain unknown; posture and plant eating are cautious inferences. Compared the complete Wikipedia API extract with the ABC report. The original paper's site returned HTTP 403. Sources: https://en.wikipedia.org/wiki/Minimocursor and https://www.abc.net.au/news/2023-07-27/new-dinosaur-species-discovered-in-thailand/102654444"
+    ]
+  },
+  "nanosaurus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "The original fossils do not establish a reliable full length or confident matches with other skeletons. Kept the cautious anatomy, diet, and naming language rather than importing measurements from disputed assignments. Checked the 1877 naming, Garden Park locality, jaw impression, leg remains, Late Jurassic age, glossary, and all quiz answers against the Wikipedia API extract and the museum's account of the 2025 reassessment. Sources: https://en.wikipedia.org/wiki/Nanosaurus and https://www.nhm.ac.uk/press-office/press-releases/never-before-seen-new-dinosaur-species-to-be-displayed-at-the-na.html"
+    ]
+  },
+  "nevadadromeus": {
+    "checked": true,
+    "fixes": [
+      "Early in the Late Cretaceous, about 100 to 94 million years ago -> Early Late Cretaceous; rocks about 100 to 94 million years old. Identifies a broad geological age rather than implying the species lived throughout that interval. Source: https://www.sci.news/paleontology/nevadadromeus-schmitti-11362.html",
+      "Journal issue URL labelled research abstract -> exact research-paper DOI, https://doi.org/10.2181/036.050.0101. Paper identity and DOI verified in https://www.sci.news/paleontology/nevadadromeus-schmitti-11362.html"
+    ],
+    "unsure": [
+      "The 1.8-meter length is a secondary-source estimate from fragmentary remains, not a measured complete skeleton. Thigh features suggest thescelosaurine relationships, but the original researchers report weak statistical support. Exact foods remain unknown. Checked locality, age, name, preserved bones, missing skull, posture, glossary, and quiz answers against the Wikipedia API extract and the discovery report, which quotes the researchers' bone inventory. The publisher returned an unsuccessful-request page, so its full paper was not independently read. Sources: https://en.wikipedia.org/wiki/Nevadadromeus and https://www.sci.news/paleontology/nevadadromeus-schmitti-11362.html"
+    ]
+  },
+  "orodromeus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Burrowing is proposed, not demonstrated; retained the explicit uncertainty. Eggs once assigned to Orodromeus are now assigned to a different dinosaur; its precise identity is unnecessary here. Checked the complete Wikipedia API extract for the name, Egg Mountain locality, approximately 75-million-year age, original 2.5-meter size estimate, triangular teeth, low feeding, partial skeleton with skull, egg reassignment, and every quiz answer. Also compared glossary definitions with the Wikipedia Burrow and Skull API introductions. The cited Nature correction returned HTTP 406, so it was not independently read. Sources: https://en.wikipedia.org/wiki/Orodromeus, https://en.wikipedia.org/wiki/Burrow, and https://en.wikipedia.org/wiki/Skull"
+    ]
+  },
+  "pegomastax": {
+    "checked": true,
+    "fixes": [
+      "One long, pointed tooth sat near the front -> Long, pointed teeth sat near the mouth's front; changed the related diet sentences and quiz to plural. The preserved lower jaws and the discovery account support paired enlarged teeth, not just one tooth in the whole mouth. Sources: https://en.wikipedia.org/wiki/Pegomastax and https://news.uchicago.edu/story/dwarf-species-fanged-dinosaur-emerges-southern-africa"
+    ],
+    "unsure": [
+      "Only a partial skull is known. Whole-body length is estimated, the precise age within the Early Jurassic is uncertain, and the pointed teeth's function remains debated. No Pegomastax fossil demonstrates bristles; the page correctly distinguishes evidence from Tianyulong. Compared the Wikipedia API extract with the University of Chicago account for tooth wear, proposed defense, beak, red-rock discovery, approximately 7-centimeter skull, possible body length below 60 centimeters, age, locality, glossary, and quiz answers. Sources: https://en.wikipedia.org/wiki/Pegomastax and https://news.uchicago.edu/story/dwarf-species-fanged-dinosaur-emerges-southern-africa"
+    ]
+  },
+  "sanxiasaurus": {
+    "checked": true,
+    "fixes": [
+      "It may have stretched as long as a bathtub -> Its full body size is still uncertain; Estimated length: About 1.6 meters (5 feet) -> Known finds: One partial skeleton with 55 bones. Neither the Wikipedia API extract nor the retrieved scientific-description abstract substantiates that length. Sources: https://en.wikipedia.org/wiki/Sanxiasaurus and https://doi.org/10.1080/08912963.2019.1679129"
+    ],
+    "unsure": [
+      "The partial skeleton lacks a head, so its meals are not directly established by teeth. Retained plant eating and two-legged walking as qualified inferences from its anatomy and relatives. Used a broad Middle Jurassic age, not an exact 170-million-year date. Checked the 55-bone count, preserved limbs and tail, missing head, Laojun Village locality, Three Gorges name, thigh comparisons, glossary, and quiz against the Wikipedia API extract and the indexed abstract and text excerpts of the original description. The publisher returned HTTP 403; accessible scientific excerpts came from the indexed author-uploaded ResearchGate PDF. Sources: https://en.wikipedia.org/wiki/Sanxiasaurus and https://www.researchgate.net/profile/Ning-Li-205/publication/336950458_A_neornithischian_dinosaur_from_the_Middle_Jurassic_Xintiangou_Formation_of_Yunyang_Chongqing_China_the_earliest_record_in_Asia/links/62afbf7a23f3283e3af6b303/A-neornithischian-dinosaur-from-the-Middle-Jurassic-Xintiangou-Formation-of-Yunyang-Chongqing-China-the-earliest-record-in-Asia.pdf"
+    ]
+  },
+  "tianyulong": {
+    "checked": true,
+    "fixes": [
+      "Its tail made up more than half that length -> Its tail probably made up over half that length; updated the quiz question and explanation to identify the proportion as an estimate. The approximately 70-centimeter body and 44-centimeter tail lengths are reconstructed, and the first specimen lacks much of its tail. Source: https://en.wikipedia.org/wiki/Tianyulong"
+    ],
+    "unsure": [
+      "The privately collected fossils have uncertain original positions in the rocks. The approximately 158.5-million-year overlying rock date supports a Jurassic age, not an exact fossil date. Diet and the relationship between the strands and feathers remain uncertain. Checked museum naming, Liaoning locality, leg proportions, estimated size, tail proportion, preserved bristle locations, incomplete skeleton, glossary, and quiz using the complete Wikipedia API extract; the university account independently supports Tianyulong's preserved strands. The Nature description returned HTTP 406. Sources: https://en.wikipedia.org/wiki/Tianyulong and https://news.uchicago.edu/story/dwarf-species-fanged-dinosaur-emerges-southern-africa"
+    ]
+  },
+  "vectidromeus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Adult size is unknown, the roughly 125-million-year age is approximate, and proposed closest relatives differ between studies. Kept these uncertainties rather than presenting a settled dinosaur family. Compared the complete Wikipedia API extract with the University of Bath account for name, island locality, juvenile chicken-size comparison, single partial skeleton, preserved hips and tail, hip differences, likely two-legged plant eating, glossary, and every quiz answer. Sources: https://en.wikipedia.org/wiki/Vectidromeus and https://www.bath.ac.uk/announcements/isle-of-wight-fossil-shows-europe-had-different-herbivorous-dinosaurs-to-asia-and-america/"
+    ]
+  }
+}

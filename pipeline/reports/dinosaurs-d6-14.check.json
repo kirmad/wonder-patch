@@ -1,0 +1,92 @@
+{
+  "ozraptor": {
+    "checked": true,
+    "fixes": [
+      "The rock is about 169 million years old, from the Jurassic. -> The rock formed about 169 million years ago, during the Jurassic. Preserves the approximate age while using simple past tense; discovery, four students, turtle identification, left lower tibia, ridge, locality and quiz answers compared with https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Ozraptor",
+      "Unconsulted Academia.edu citation -> fetched Open Paleo genus record supporting the fragmentary specimen and doubtful identity: https://open-paleo.org/genus/ozraptor/"
+    ],
+    "unsure": [
+      "A single partial shinbone leaves its precise dinosaur relationships and separate identity uncertain. The withdrawn abelisauroid assignment is not presented as established.",
+      "Meat eating is an inference from theropod relationships, not direct evidence from a meal."
+    ]
+  },
+  "pterospondylus": {
+    "checked": true,
+    "fixes": [
+      "No one knows how the bone ended up there. -> This single bone is the only known Pterospondylus fossil. Replaces an unverified universal claim with the documented specimen count; turtle shell, incomplete back vertebra, Germany, Late Triassic and quiz answers checked against https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Pterospondylus and https://open-paleo.org/genus/pterospondylus/"
+    ],
+    "unsure": [
+      "The vertebra has no reliable distinguishing features, so it cannot firmly establish a separate dinosaur kind. Its exact relationships and actual meals remain unknown.",
+      "Sources differ over formation names; the page retains only the supported country and Late Triassic age, not an exact numerical date or a firm ceratosaur assignment."
+    ]
+  },
+  "rapator": {
+    "checked": true,
+    "fixes": [
+      "The original Rapator bone slowly turned into opal. -> Opal replaced the original Rapator bone over time. Clarifies fossil replacement; single left hand bone, seven-centimeter length, Lightning Ridge, approximate Cretaceous age and quiz answers checked against https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Rapator",
+      "opal: a mineral that can shine in many colors -> a natural material that sometimes shines with rainbow colors. Avoids a strict mineral classification and does not imply all opal shows rainbow flashes; added https://www.gia.edu/opal",
+      "Retained the balanced comparison with Australovenator after checking the indexed primary-paper abstract, which reports distinguishing hand-bone features: https://www.researchgate.net/profile/Matt-White-7/publication/303210113_Morphological_comparisons_of_metacarpal_I_for_Australovenator_wintonensis_and_Rapator_ornitholestoides_implications_for_their_taxonomic_relationships/links/573ef65008aea45ee844ef32/Morphological-comparisons-of-metacarpal-I-for-Australovenator-wintonensis-and-Rapator-ornitholestoides-implications-for-their-taxonomic-relationships.pdf"
+    ],
+    "unsure": [
+      "Authors disagree about whether the fragment reliably identifies a separate genus. No definite whole-body size or detailed diet is supplied.",
+      "The approximately 100-million-year age is deliberately rounded; older publications used different formation ages."
+    ]
+  },
+  "siamosaurus": {
+    "checked": true,
+    "fixes": [
+      "Scientists are unsure whether the teeth mark a separate kind. -> That makes a separate kind hard to identify. Connects the doubt directly to similar teeth in related dinosaurs; grooved, relatively straight teeth, wrinkled enamel, northeastern Thailand, Early Cretaceous, possible Chinese material and quiz answers checked against https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Siamosaurus",
+      "Retained the observed tooth features after independently comparing the 2019 primary-study abstract, which distinguishes wrinkled Siamosaurus-type enamel from another tooth form: https://li01.tci-thaijo.org/index.php/tnh/article/view/181194"
+    ],
+    "unsure": [
+      "The genus remains debated, including differing recent interpretations. Teeth do not establish its complete body size or securely identify the Chinese finds.",
+      "Fish catching is a plausible tooth-function inference, not proof of an exclusively fish diet."
+    ]
+  },
+  "sigilmassasaurus": {
+    "checked": true,
+    "fixes": [
+      "One stout neck bone / fossil neck bone / Short, broad neck bone -> broad backbone bone near the neck, with matching summary, facts and quiz corrections. The 2015 primary reappraisal identifies the naming specimen as an anterior back vertebra rather than a neck vertebra: https://pmc.ncbi.nlm.nih.gov/articles/PMC4614847/",
+      "The shape hints at strong muscles in the neck. -> Rough patches on other bones suggest strong neck muscles. Muscle attachment textures, not merely a short broad shape, support the cautious inference; https://pmc.ncbi.nlm.nih.gov/articles/PMC4614847/ and https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Sigilmassasaurus",
+      "Opening with the city-name explanation -> opening with the distinctive backbone fossil, followed by the supported Sijilmassa name origin; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Sigilmassasaurus",
+      "Blocked DOAJ mirror -> accessible full primary paper at https://pmc.ncbi.nlm.nih.gov/articles/PMC4614847/. Morocco, red sandstone, approximate age, inferred food, naming dispute and all quiz answers compared with the fetched Wikipedia API text and this paper. Sandstone glossary also checked against https://www.usgs.gov/faqs/what-are-sedimentary-rocks"
+    ],
+    "unsure": [
+      "Whether these fossils represent a separate genus or Spinosaurus remains disputed. The 2015 paper supports separation; the indexed abstract of the 2020 opposing paper supports synonymy: https://www.sciencedirect.com/science/article/abs/pii/S0195667120302068. Direct publisher retrieval failed, so its full text was not consulted.",
+      "Strong neck muscles and fish eating remain cautious inferences. Isolated bones make assignments and reconstructions difficult."
+    ]
+  },
+  "suchosaurus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "All retained claims, tooth ridges and curvature, crocodilian misidentification, English naming tooth, Early Cretaceous age, glossary and all three quiz answers were compared with https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Suchosaurus. No factual or wording correction was needed.",
+      "The Portuguese jaw reassignment to Baryonyx was independently checked in the fetched primary-paper abstract: https://www.cambridge.org/core/journals/geological-magazine/article/abs/spinosaurid-dinosaur-baryonyx-saurischia-theropoda-in-the-early-cretaceous-of-portugal/E2F9B7C099506CE2CD948E022FBDAD5E",
+      "The fossils lack reliable identifying differences. Their assignment to a separate kind, or to Baryonyx, is not settled; fish catching remains an inference."
+    ]
+  },
+  "szechuanosaurus": {
+    "checked": true,
+    "fixes": [
+      "That skeleton has no teeth to compare with the finds. -> Scientists later moved a skeleton to Yangchuanosaurus instead. Removes a specific absence claim not independently corroborated in the fetched sources; replacement is documented in https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Szechuanosaurus",
+      "Quiz asking what was missing from the partial skeleton -> quiz asking why identification is difficult, with its correct answer and explanation tied to the non-distinctive teeth; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Szechuanosaurus",
+      "General bibliography citation -> directly consulted genus record at https://open-paleo.org/genus/szechuanosaurus/. Independently compared isolated teeth and fragments, possible large size, meat-eating interpretation, China, Late Jurassic, glossary and quiz answers with this record and the Wikipedia API text."
+    ],
+    "unsure": [
+      "The naming teeth do not reliably distinguish a separate kind or establish exact body length. Reassigned skeletons cannot be used to fill in its appearance confidently.",
+      "The page avoids the unsupported precision of a single 160-million-year date and a firm allosaurid classification."
+    ]
+  },
+  "dolichosuchus": {
+    "checked": true,
+    "fixes": [
+      "The name Dolichosuchus means long crocodile, but the name misleads. -> Its name means long crocodile, despite its dinosaur links. Removes the unnecessary judgment while preserving the name meaning; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Dolichosuchus",
+      "The bone is too similar to show a separate kind. -> The poorly preserved bone cannot clearly show a separate kind. The primary review identifies poor preservation as the obstacle to genus-level identification: https://docslib.org/doc/10426685/a-review-of-european-triassic-theropods",
+      "even though it was a dinosaur -> but its bone suggests a dinosaur, in the name quiz explanation. Keeps the explanation consistent with the cautious main text; single tibia, German locality, Late Triassic age, theropod similarities and quiz answers checked against the fetched review and Wikipedia API text."
+    ],
+    "unsure": [
+      "The isolated, poorly preserved shinbone supports theropod affinities but does not reliably establish a separate genus. Its meals and full appearance are unknown.",
+      "The Late Triassic age is supported by the review; no precise 208-million-year date is asserted."
+    ]
+  }
+}

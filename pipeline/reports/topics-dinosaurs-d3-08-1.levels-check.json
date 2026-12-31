@@ -1,0 +1,106 @@
+{
+  "digest": "48700f3306220b65cb4c3728cb10461b77019dd99bac21d24a6b98626859f38e",
+  "entries": {
+    "dubreuillosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Dubreuillosaurus, discovery, anatomy and classification",
+          "url": "https://en.wikipedia.org/wiki/Dubreuillosaurus"
+        },
+        {
+          "title": "Wikipedia: Poekilopleuron, preserved skeleton and classification debate",
+          "url": "https://en.wikipedia.org/wiki/Poekilopleuron"
+        }
+      ],
+      "fixes": [
+        "Replaced the Level 3 quiz's assumed Poekilopleuron skull difference with a comparison of corresponding bones across growth stages. The Poekilopleuron specimen inventory includes limb and tail material, not a skull.",
+        "Made the proposed growth comparison use limb and tail bones, clarified that a genus can contain one species, and added the independently read Poekilopleuron reference.",
+        "Revised Level 2 fish-diet and hand-claw distractors to test relevant evidence and anatomical limits."
+      ],
+      "uncertain": [
+        "The Dubreuillosaurus reference reports Cau's 2024 proposal that it is a younger individual of Poekilopleuron; separate-genus status remains disputed.",
+        "Coastal burial is not direct evidence of fish eating, and the roughly five-meter estimate concerns a subadult rather than an established adult maximum."
+      ],
+      "level1Differences": [
+        "In s1, replace 'three times longer than tall' with 'three times as long as it was tall.' The independently read Dubreuillosaurus description gives a length-to-height ratio of about three, not a length exceeding the height by three additional heights."
+      ]
+    },
+    "duriavenator": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Duriavenator, discovery, jaw anatomy, feeding and geological age",
+          "url": "https://en.wikipedia.org/wiki/Duriavenator"
+        },
+        {
+          "title": "Benson 2008: A redescription of 'Megalosaurus' hesperis, publisher abstract",
+          "url": "https://doi.org/10.11646/zootaxa.1931.1.5"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "Grasping with the front teeth is a functional interpretation, not evidence identifying prey. The incomplete upper jaw also makes reconstructed tooth counts dependent on the relative used for comparison.",
+        "The publisher provides Benson's abstract publicly, not the full paper. The jaw diagnosis was checked against that abstract; discovery details, preserved tooth counts and ammonite dating were checked against the independently read Wikipedia account."
+      ],
+      "level1Differences": []
+    },
+    "elemgasem": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Elemgasem, specimen inventory, size and relationships",
+          "url": "https://en.wikipedia.org/wiki/Elemgasem"
+        },
+        {
+          "title": "Baiano and colleagues 2022: original Elemgasem description, abstract in CONICET",
+          "url": "https://bicyt.conicet.gov.ar/fichas/produccion/en/11952048"
+        },
+        {
+          "title": "CONICET: Descubren una nueva especie de dinosaurio depredador en Neuquen",
+          "url": "https://www.conicet.gov.ar/descubren-una-nueva-especie-de-dinosaurio-depredador-en-neuquen/"
+        },
+        {
+          "title": "Baiano and colleagues 2024: New information on paleopathologies in non-avian theropod dinosaurs",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10829224/"
+        }
+      ],
+      "fixes": [
+        "Distinguished the actual fusion of three middle tail vertebrae and a separate posterior pair from the single pair sampled for histology, as described in the 2024 primary study.",
+        "Specified that the sampled pair retained an approximately 1.5-millimeter internal gap and only partial marginal bone bridges; avoided implying fusion around the entire joint.",
+        "Replaced the unconfirmed wide-oval tail-end detail in Level 2 with the broader posterior-tail distinction supported by the original-description abstract.",
+        "Revised the recognition quiz to use the diagnostic rough fibula surface and distinguish that anatomy from the individual's joint disease.",
+        "Replaced inaccessible original-paper links with the original abstract, CONICET discovery account and accessible full pathology study actually read."
+      ],
+      "uncertain": [
+        "The original-description full text was inaccessible; its CONICET abstract verifies the rough fibula surface, deep outer ankle wall, unusual posterior tail morphology and incomplete growth, but not the exact tail-end outline.",
+        "Closest relationships within Brachyrostra remain unstable in the original analysis. Diet details and the full tail's movement are not established by this skull-less individual."
+      ],
+      "level1Differences": [
+        "Level 1 s1 specifies wide, oval tail-bone ends. Verify that exact outline against the full 2022 description or use broader wording about distinctive tail-bone shapes: the accessible CONICET abstract supports unusual posterior tail morphology but does not establish that precise comparison."
+      ]
+    },
+    "eoabelisaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Eoabelisaurus, revised age, anatomy and alternative classifications",
+          "url": "https://en.wikipedia.org/wiki/Eoabelisaurus"
+        },
+        {
+          "title": "Pol and Rauhut 2012: A Middle Jurassic abelisaurid from Patagonia and the early diversification of theropod dinosaurs",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3385738/"
+        }
+      ],
+      "fixes": [
+        "Replaced weak Level 2 skull-preservation and lake-burial distractors with alternatives about preservation, proportions and habitat inference.",
+        "Linked the original study to its accessible full text actually read."
+      ],
+      "uncertain": [
+        "The original paper assigned a Middle Jurassic age, but the independently read current synthesis reports later zircon dating of approximately 179-178 million years, in the Early Jurassic. Both levels and Level 1 already use the revised age.",
+        "Family placement remains disputed across analyses, so the broader ceratosaur classification is appropriate. The hand-first reduction sequence remains a hypothesis whose wider applicability is unresolved."
+      ],
+      "level1Differences": []
+    }
+  }
+}

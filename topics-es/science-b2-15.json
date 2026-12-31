@@ -1,0 +1,378 @@
+{
+  "fair-tests": {
+    "name": "Cómo hacer una prueba justa",
+    "summary": "Una prueba justa cambia una cosa a la vez.",
+    "sections": {
+      "s1": [
+        "Los molinillos de papel pueden girar al caer.",
+        "¿Las alas largas cambian el tiempo de caída?",
+        "Imagina dos molinillos con alas de distinto largo."
+      ],
+      "s2": [
+        "Usa el mismo tipo de papel para ambos.",
+        "Mantén iguales el ancho de las alas, el cuerpo y los dobleces.",
+        "Suelta ambos desde la misma altura, sin empujarlos.",
+        "Esa altura es una variable de control aquí.",
+        "Mantenerla igual ayuda a probar solo el largo de las alas."
+      ],
+      "s3": [
+        "Mide el tiempo desde que sueltas cada molinillo hasta que cae.",
+        "Repite las caídas para ver si el patrón continúa.",
+        "Un molinillo puede tardar más en la mayoría de las caídas."
+      ],
+      "s4": [
+        "Dibuja un molinillo con dos alas cortas.",
+        "Dibuja otro con dos alas más largas.",
+        "Marca la misma altura de salida junto a ambos."
+      ],
+      "s5": [
+        "Una prueba justa puede dar dos resultados diferentes.",
+        "Te ayuda a ver qué podría causar la diferencia."
+      ]
+    },
+    "facts": [
+      {"label": "Qué cambia", "value": "Cambiamos el largo de las alas a propósito."},
+      {"label": "Qué mides", "value": "Mides cuánto tarda en caer cada molinillo."}
+    ],
+    "words": {
+      "variable de control": "Algo que mantienes igual durante una prueba"
+    },
+    "quiz": [
+      {"q": "¿Qué cambiamos a propósito en esta prueba?", "choices": ["El largo de las alas", "El tipo de papel", "La altura de salida"], "why": "Cambiamos el largo de las alas y mantenemos lo demás igual."},
+      {"q": "¿Desde dónde sueltas los molinillos cada vez?", "choices": ["Más arriba para las alas largas", "Desde la misma altura cada vez", "Más abajo para las alas largas"], "why": "La altura de salida es igual para ambos."},
+      {"q": "¿Puede una prueba justa dar resultados diferentes?", "choices": ["No, ambos tiempos deben ser iguales", "Solo si cambias la altura", "Sí, ser justa no exige tiempos iguales"], "why": "Una prueba justa ayuda a explicar las diferencias."}
+    ],
+    "tryIt": "Traza una línea donde empiezan ambos molinillos."
+  },
+  "comparison-groups": {
+    "name": "Por qué una prueba necesita algo para comparar",
+    "summary": "Dos grupos de macetas pueden ayudar a responder una pregunta.",
+    "sections": {
+      "s1": [
+        "¿Ayuda la luz extra a crecer más a los frijoles?",
+        "Imagina dos grupos de macetas iguales con plantitas de frijol.",
+        "Las plantitas comienzan con tamaños más o menos iguales."
+      ],
+      "s2": [
+        "Da a ambos grupos la misma tierra y agua.",
+        "Ambos reciben la misma cantidad de luz del día.",
+        "Una persona adulta instala una lámpara fría para plantas.",
+        "Solo un grupo recibe horas extra bajo la lámpara.",
+        "Mantén ambos grupos a la misma temperatura.",
+        "El grupo sin lámpara es el grupo de control."
+      ],
+      "s3": [
+        "Quienes cultivan plantas pueden comparar el crecimiento de dos grupos.",
+        "Mide en centímetros la altura inicial de cada plantita.",
+        "Una semana después, revisa cuánto creció cada plantita."
+      ],
+      "s4": [
+        "Dibuja dos grupos de macetas en papel.",
+        "Dibuja una gota de agua junto a cada grupo.",
+        "Agrega una lámpara junto a un solo grupo."
+      ],
+      "s5": [
+        "Las plantas sin lámpara también pueden crecer más.",
+        "Una planta más alta no siempre está más sana.",
+        "Revisar ambos grupos ayuda a saber si importó la luz extra."
+      ]
+    },
+    "facts": [
+      {"label": "Cuidados básicos", "value": "Ambos grupos reciben tierra, agua y luz del día."},
+      {"label": "Luz extra", "value": "Solo un grupo tiene una lámpara."}
+    ],
+    "words": {
+      "grupo de control": "Aquí, las plantas sin luz extra de lámpara para comparar",
+      "plantitas": "Plantas jóvenes que crecieron de semillas"
+    },
+    "quiz": [
+      {"q": "¿Cuál es el grupo de control?", "choices": ["El grupo con lámpara", "El grupo sin lámpara", "Los dos grupos juntos"], "why": "Ese grupo no recibe la luz extra."},
+      {"q": "¿Qué plantas reciben agua en esta prueba?", "choices": ["Solo las plantas con lámpara", "Solo las plantas sin lámpara", "Las plantas de ambos grupos"], "why": "Ambos grupos necesitan los mismos cuidados básicos."},
+      {"q": "¿Qué revisas una semana después?", "choices": ["Cuánto creció cada plantita", "Qué ancho tiene cada maceta", "Qué tan brillante es la lámpara"], "why": "El crecimiento de ambos grupos ayuda a compararlos."}
+    ],
+    "tryIt": "Encierra el grupo de control en tu dibujo."
+  },
+  "repeated-measurements": {
+    "name": "Medir más de una vez",
+    "summary": "Medir de nuevo muestra cuánto coinciden tus lecturas.",
+    "sections": {
+      "s1": [
+        "¿Cuánto mide el borde corto de tu cuaderno?",
+        "Una lectura te da una sola respuesta.",
+        "No puede decirte si otra lectura coincidirá."
+      ],
+      "s2": [
+        "Alinea el cero de la regla con un extremo.",
+        "Lee la marca que está en el otro extremo.",
+        "Levanta la regla y vuelve a alinearla.",
+        "Usa la misma regla, borde y persona para leer."
+      ],
+      "s3": [
+        "Una persona puede medir una tabla dos veces.",
+        "Imagina tres lecturas: 20, 21 y 20 centímetros.",
+        "Dos lecturas coinciden, pero la tercera es diferente."
+      ],
+      "s4": [
+        "Mide tres veces el borde de tu cuaderno.",
+        "Vuelve a medir enseguida en el mismo lugar.",
+        "Anota las tres lecturas en centímetros.",
+        "Busca los números menor y mayor de tu lista."
+      ],
+      "s5": [
+        "La repetibilidad describe cuánto coinciden esas lecturas.",
+        "Hasta las lecturas iguales pueden estar equivocadas.",
+        "Eso pasa si empiezas en uno, no en cero."
+      ]
+    },
+    "facts": [
+      {"label": "Misma preparación", "value": "Usa una regla en el mismo borde del cuaderno."},
+      {"label": "Anota cada lectura", "value": "Un número no muestra cuánto coinciden las lecturas."}
+    ],
+    "words": {
+      "lectura": "Número que obtienes de una herramienta para medir",
+      "repetibilidad": "Cuánto coinciden las medidas al repetirlas de la misma manera"
+    },
+    "quiz": [
+      {"q": "¿Qué permanece igual cuando vuelves a medir?", "choices": ["Solo el número que anotas", "Solo el lugar donde escribes", "La regla, el borde y quien lee"], "why": "Las lecturas repetidas usan la misma preparación cada vez."},
+      {"q": "¿Qué lectura es diferente de las otras?", "choices": ["21 centímetros", "20 centímetros", "Las tres lecturas coinciden"], "why": "Las tres lecturas son 20, 21 y 20 centímetros."},
+      {"q": "¿Pueden estar equivocadas tres lecturas iguales?", "choices": ["No, tres lecturas iguales siempre prueban el largo", "Sí, el borde puede estar alineado con el uno", "Solo si mides tres cosas diferentes"], "why": "Empezar en uno causa el mismo error cada vez."}
+    ],
+    "tryIt": "Revisa si coinciden dos lecturas del borde de tu cuaderno."
+  },
+  "measurement-units": {
+    "name": "Los números necesitan unidades",
+    "summary": "Un número necesita una unidad para indicar un largo.",
+    "sections": {
+      "s1": [
+        "Imagina una tira de papel de un metro de largo.",
+        "Un metro es una unidad para medir longitud.",
+        "Un centímetro es una unidad más pequeña de longitud."
+      ],
+      "s2": [
+        "Un metro equivale a cien centímetros.",
+        "Escribe la longitud del papel como 100 centímetros.",
+        "Ahora escribe esa misma longitud como 1 metro."
+      ],
+      "s3": [
+        "Los centímetros sirven bien para medir un lápiz.",
+        "Los metros sirven bien para medir el ancho de un cuarto.",
+        "La unidad indica el tamaño de los pasos que cuentas."
+      ],
+      "s4": [
+        "Busca las letras cm en una regla.",
+        "Esas letras son la forma corta de escribir centímetros.",
+        "Escribe cm junto al largo de un lápiz en centímetros."
+      ],
+      "s5": [
+        "Cien es un número mayor que uno.",
+        "Pero la tira de papel no crece nada.",
+        "Se necesitan más pasos pequeños para cubrir la misma distancia."
+      ]
+    },
+    "facts": [
+      {"label": "Metro", "value": "La letra m representa el metro."},
+      {"label": "Centímetro", "value": "Las letras cm representan el centímetro."}
+    ],
+    "words": {
+      "unidad": "Tamaño acordado que se usa para medir algo",
+      "longitud": "Distancia que hay entre un extremo y el otro"
+    },
+    "quiz": [
+      {"q": "¿Cuántos centímetros equivalen a un metro?", "choices": ["Uno", "Cien", "Diez"], "why": "Cien centímetros forman un metro."},
+      {"q": "¿Qué te indican las letras cm?", "choices": ["La regla no tiene marcas", "La longitud está en metros", "La longitud está en centímetros"], "why": "Las letras cm representan los centímetros."},
+      {"q": "¿Qué es más largo, 100 centímetros o 1 metro?", "choices": ["Tienen la misma longitud", "100 centímetros es más largo", "1 metro es más largo"], "why": "Ambas medidas nombran la misma longitud."}
+    ],
+    "tryIt": "Encuentra las marcas de centímetros en una regla."
+  },
+  "measurement-uncertainty": {
+    "name": "¿Qué tan segura es una medida?",
+    "summary": "Las marcas de una regla ayudan a saber qué tan segura es tu medida.",
+    "sections": {
+      "s1": [
+        "Una tira de papel comienza en el cero de una regla.",
+        "Su otro extremo queda entre dos marcas.",
+        "Puedes hacer una estimación con las marcas cercanas."
+      ],
+      "s2": [
+        "Una regla solo tiene marcas de centímetros enteros.",
+        "El extremo parece quedar a mitad entre 6 y 7 centímetros.",
+        "Escribe su longitud como aproximadamente 6,5 centímetros."
+      ],
+      "s3": [
+        "Una segunda regla también tiene pequeñas marcas de milímetros.",
+        "Vuelve a alinear la misma tira con el cero.",
+        "El extremo queda entre 6,5 y 6,6 centímetros.",
+        "Parece quedar apenas después de la marca de 6,5.",
+        "Escribe que mide un poco más de 6,5 centímetros."
+      ],
+      "s4": [
+        "Alinea una tira de papel con el cero.",
+        "Mira desde arriba el otro extremo de la tira.",
+        "Escribe una estimación usando las marcas que ves."
+      ],
+      "s5": [
+        "La incertidumbre nos dice que una medida no es exacta.",
+        "Importan tanto tu regla como la manera de leerla.",
+        "Los dígitos extra por sí solos no mejoran una lectura.",
+        "Escribe solo los dígitos que tu lectura permita."
+      ]
+    },
+    "facts": [
+      {"label": "Marcas más cercanas", "value": "Un centímetro contiene diez milímetros."},
+      {"label": "Una lectura entre marcas", "value": "Puedes escribir aproximadamente antes de una longitud estimada."}
+    ],
+    "words": {
+      "estimación": "Respuesta basada en marcas cercanas u otras pistas",
+      "incertidumbre": "Cuánta duda hay sobre una medida"
+    },
+    "quiz": [
+      {"q": "¿Qué longitud escribes usando la primera regla?", "choices": ["Exactamente 7 centímetros", "Aproximadamente 6 centímetros", "Aproximadamente 6,5 centímetros"], "why": "El extremo parece quedar a mitad entre 6 y 7."},
+      {"q": "¿Qué marcas te ayudan a leer un espacio menor?", "choices": ["Las marcas de milímetros", "Solo las marcas de centímetros enteros", "Solo la marca de cero"], "why": "Las marcas de milímetros dividen un centímetro en pasos menores."},
+      {"q": "¿Más dígitos siempre mejoran una lectura?", "choices": ["Sí, más dígitos siempre ayudan", "No, la lectura debe permitir esos dígitos", "Sí, si escribes los dígitos más grandes"], "why": "Los dígitos extra por sí solos no mejoran una medida."}
+    ],
+    "tryIt": "Busca las marcas junto al extremo de una tira de papel."
+  },
+  "data-tables": {
+    "name": "Una tabla de observaciones",
+    "summary": "Una tabla ayuda a encontrar lo que observas.",
+    "sections": {
+      "s1": [
+        "Una tabla guarda observaciones en filas y columnas.",
+        "Las filas van de lado a lado y las columnas hacia abajo.",
+        "En nuestra tabla, cada columna tiene un nombre."
+      ],
+      "s2": [
+        "Imagina que observas un frijol durante varios días.",
+        "Nombra tres columnas: Fecha, Altura (cm) y Notas.",
+        "Las letras cm indican que debes usar centímetros.",
+        "Pon la fecha, altura y notas del día en una fila."
+      ],
+      "s3": [
+        "Un día descubres dos hojas nuevas.",
+        "Escribe dos hojas nuevas en la columna Notas.",
+        "Busca la fecha recorriendo esa misma fila."
+      ],
+      "s4": [
+        "Haz una tabla pequeña para una planta que observes.",
+        "En Notas, escribe lo que ves ese día.",
+        "Usa una fila nueva la próxima vez que observes."
+      ],
+      "s5": [
+        "Un día puedes ver cero hojas nuevas.",
+        "Una casilla en blanco no tiene nada escrito.",
+        "No dice cuántas hojas viste ese día."
+      ]
+    },
+    "facts": [
+      {"label": "Unidades", "value": "Las letras cm en Altura (cm) significan centímetros."},
+      {"label": "Una fila", "value": "Nuestra tabla usa una fila para las notas de cada día."}
+    ],
+    "words": {
+      "observaciones": "Cosas que notas o mides",
+      "filas": "Líneas de casillas que van de lado a lado",
+      "columnas": "Líneas de casillas que van hacia abajo"
+    },
+    "quiz": [
+      {"q": "¿Qué columna dice cuándo observaste la planta?", "choices": ["Fecha", "Altura (cm)", "Notas"], "why": "La fecha indica qué día observaste."},
+      {"q": "¿Dónde encuentras la unidad para la altura?", "choices": ["Dentro de la fecha", "En el título Altura (cm)", "Debajo de la nota sobre hojas"], "why": "El título incluye cm, que significa centímetros."},
+      {"q": "¿Qué te dice una casilla en blanco?", "choices": ["Viste cero hojas nuevas", "La planta dejó de crecer", "No se escribió nada en esa casilla"], "why": "Una casilla en blanco no es una cantidad."}
+    ],
+    "tryIt": "Dibuja tres columnas: Fecha, Altura (cm) y Notas."
+  },
+  "science-graphs": {
+    "name": "Mostrar cambios con una gráfica de líneas",
+    "summary": "Una gráfica de líneas muestra cambios con el tiempo.",
+    "sections": {
+      "s1": [
+        "Imagina estas tres lecturas de un termómetro al aire libre.",
+        "A las 8 de la mañana, marca 12 grados Celsius.",
+        "Al mediodía, marca 18 grados Celsius.",
+        "A las 4 de la tarde, marca 16 grados Celsius."
+      ],
+      "s2": [
+        "Una gráfica de líneas tiene dos ejes, como reglas marcadas.",
+        "Abajo va el tiempo, en pasos iguales.",
+        "A un lado va la temperatura en grados Celsius.",
+        "Pon un punto para cada hora y su temperatura."
+      ],
+      "s3": [
+        "Une los puntos en orden de tiempo.",
+        "La línea sube desde la mañana hasta el mediodía.",
+        "Baja desde el mediodía hasta la tarde."
+      ],
+      "s4": [
+        "Marca abajo 8 a. m., mediodía y 4 p. m., a espacios iguales.",
+        "Marca al lado las temperaturas del 12 al 18, igualmente espaciadas.",
+        "Escribe Tiempo abajo y Temperatura (grados Celsius) al lado.",
+        "Marca los tres puntos y únelos en orden.",
+        "Busca la hora debajo del punto más alto."
+      ],
+      "s5": [
+        "No hay un punto para las diez de la mañana.",
+        "La línea entre puntos no significa que medimos allí.",
+        "El aire puede no calentarse a un ritmo constante."
+      ]
+    },
+    "facts": [
+      {"label": "Eje de abajo", "value": "El eje de abajo muestra la hora del día."},
+      {"label": "Eje lateral", "value": "El eje lateral muestra la temperatura en grados Celsius."}
+    ],
+    "words": {
+      "gráfica de líneas": "Dibujo que usa puntos unidos para mostrar cambios",
+      "ejes": "Líneas marcadas abajo y al lado de una gráfica"
+    },
+    "quiz": [
+      {"q": "¿Qué lees en la parte de abajo?", "choices": ["La temperatura", "La hora del día", "La velocidad del viento"], "why": "Las marcas de abajo van de la mañana a la tarde."},
+      {"q": "¿Qué hora tiene la temperatura más alta registrada?", "choices": ["Las 8 de la mañana", "Las 4 de la tarde", "El mediodía"], "why": "El punto del mediodía está en 18 grados Celsius."},
+      {"q": "¿Hay un punto medido para las diez de la mañana?", "choices": ["No, la línea solo une los puntos cercanos", "Sí, se midió cada lugar de la línea", "Sí, el punto del mediodía también muestra las diez"], "why": "Solo hay puntos para tres horas medidas."}
+    ],
+    "tryIt": "Señala la parte de tu línea que baja."
+  },
+  "scientific-evidence": {
+    "name": "Usar evidencia para apoyar una idea",
+    "summary": "Lo que observas puede ayudarte a elegir entre ideas.",
+    "sections": {
+      "s1": [
+        "Ves un charco debajo de un vaso.",
+        "Una idea es que el vaso tiene una fuga.",
+        "Otra idea es que se forman gotas afuera del vaso frío."
+      ],
+      "s2": [
+        "Pon dos vasos iguales y secos uno junto al otro.",
+        "Llena uno con agua fría y otro con agua a temperatura ambiente.",
+        "Llénalos hasta la misma altura sin derramar agua.",
+        "Busca gotas en la parte exterior de cada vaso."
+      ],
+      "s3": [
+        "Imagina gotas pequeñas solo en los lados del vaso frío.",
+        "Esas gotas son evidencia para la idea del vaso frío.",
+        "El agua del aire puede formar gotas allí.",
+        "El agua que sale por una grieta apoya la idea de una fuga."
+      ],
+      "s4": [
+        "Mira la parte exterior de un vaso con bebida fría.",
+        "Fíjate dónde aparecen las primeras gotas.",
+        "¿Aparecen en los lados o debajo del vaso?",
+        "Puede que no se formen gotas si el aire está muy seco."
+      ],
+      "s5": [
+        "La evidencia puede apoyar una idea sin resolverla para siempre.",
+        "Un vaso puede tener una fuga y juntar gotas afuera.",
+        "Prueba con otros vasos para ver si el patrón continúa."
+      ]
+    },
+    "facts": [
+      {"label": "Dos ideas", "value": "Un charco puede tener más de una explicación."},
+      {"label": "Una pista", "value": "El lugar donde se forman las gotas puede ayudar."}
+    ],
+    "words": {
+      "evidencia": "Observaciones y medidas que ayudan a comprobar una idea"
+    },
+    "quiz": [
+      {"q": "¿Cuáles son dos ideas sobre el charco?", "choices": ["El vaso tiene una fuga o se forman gotas afuera", "El vaso es alto o bajo", "El vaso está lleno o vacío"], "why": "Cualquiera de las dos ideas podría explicar el agua debajo."},
+      {"q": "¿Qué apoya la idea del vaso frío?", "choices": ["Ambos vasos parecen del mismo tamaño", "Las gotas cubren solo los lados del vaso frío", "Ambos vasos están sobre la misma mesa"], "why": "La idea del vaso frío explica ese patrón."},
+      {"q": "¿Qué puedes hacer para revisar otra vez el patrón?", "choices": ["Elegir la idea que más te gusta", "Dejar de observar después de ver una gota", "Probar lo mismo con otros vasos"], "why": "Otros vasos pueden darte más evidencia."}
+    ],
+    "tryIt": "Busca gotas pequeñas afuera de un vaso con bebida fría."
+  }
+}

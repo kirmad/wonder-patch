@@ -1,0 +1,469 @@
+[
+  {
+    "id": "periodic-table",
+    "name": "The Periodic Table",
+    "subject": "science",
+    "group": "science-chemistry",
+    "emoji": "🔢",
+    "wiki": "Periodic table",
+    "summary": "This chart gives each element its own little box.",
+    "sections": {
+      "s1": [
+        "The periodic table looks like a wall of boxes.",
+        "Each box stands for one element, like gold.",
+        "A symbol is a short label for an element."
+      ],
+      "s2": [
+        "Each element has its own number of protons per atom.",
+        "The table lists elements from fewest protons to most.",
+        "The names do not go from A to Z."
+      ],
+      "s3": [
+        "The iron in a nail has the symbol Fe.",
+        "The aluminum in foil has the symbol Al.",
+        "You can find both symbols on the same chart."
+      ],
+      "s4": [
+        "Find He for helium on a periodic table.",
+        "Look straight down for Ne and then Ar.",
+        "That stack of boxes is part of a column.",
+        "Helium, neon, and argon are all gases at room temperature."
+      ],
+      "s5": [
+        "Long ago, some boxes on the chart stood empty.",
+        "Patterns helped scientists guess what belonged in those gaps."
+      ]
+    },
+    "facts": [
+      {"label": "First box", "value": "Every hydrogen atom has just one proton."},
+      {"label": "Across the chart", "value": "A row of boxes is called a period."}
+    ],
+    "words": {
+      "symbol": "One or two letters that stand for an element",
+      "protons": "Tiny pieces with positive charge inside an atom's center",
+      "column": "A line of boxes that goes up and down"
+    },
+    "quiz": [
+      {"q": "What puts the elements in order?", "choices": ["The number of protons", "The first letter", "The color of each element"], "answer": 0, "why": "Elements go from fewer protons to more protons."},
+      {"q": "Which symbol stands for iron on the table?", "choices": ["Al", "He", "Fe"], "answer": 2, "why": "The box for iron has the symbol Fe."},
+      {"q": "What do helium, neon, and argon share?", "choices": ["They have the same symbol", "They are gases at room temperature", "They sit in one row"], "answer": 1, "why": "All three are gases at room temperature."}
+    ],
+    "tryIt": "Trace the column from He down to Ar.",
+    "related": ["isotopes", "ions"],
+    "sources": [
+      {"title": "Wikipedia: Periodic table", "url": "https://en.wikipedia.org/wiki/Periodic_table"},
+      {"title": "IUPAC: Periodic Table of Elements", "url": "https://iupac.org/what-we-do/periodic-table-of-elements/"},
+      {"title": "OpenStax: The Periodic Table", "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table"},
+      {"title": "Royal Society of Chemistry: Helium", "url": "https://periodic-table.rsc.org/element/2/helium"},
+      {"title": "Royal Society of Chemistry: Neon", "url": "https://periodic-table.rsc.org/element/10/neon"},
+      {"title": "Royal Society of Chemistry: Argon", "url": "https://periodic-table.rsc.org/element/18/argon"},
+      {"title": "Royal Society of Chemistry: Iron", "url": "https://periodic-table.rsc.org/element/26/iron"},
+      {"title": "Royal Society of Chemistry: Aluminium", "url": "https://periodic-table.rsc.org/element/13/aluminium"}
+    ]
+  },
+  {
+    "id": "isotopes",
+    "name": "Same Element, Different Mass",
+    "subject": "science",
+    "group": "science-chemistry",
+    "emoji": "🔵",
+    "wiki": "Isotope",
+    "summary": "Two atoms of the same element can have different masses.",
+    "sections": {
+      "s1": [
+        "An atom has a tiny center called a nucleus.",
+        "The nucleus holds protons and usually holds neutrons too.",
+        "Every carbon atom has six protons in its nucleus."
+      ],
+      "s2": [
+        "Carbon atoms can have different numbers of neutrons.",
+        "An extra neutron makes a carbon atom heavier.",
+        "These forms of the same element are called isotopes."
+      ],
+      "s3": [
+        "Carbon atoms are part of every leaf.",
+        "A leaf contains both carbon-12 and carbon-13.",
+        "Carbon-12 has six neutrons, and carbon-13 has seven."
+      ],
+      "s4": [
+        "Draw two circles for the centers of two carbon atoms.",
+        "Put six red dots for protons in each circle.",
+        "Add six blue dots for neutrons in one circle.",
+        "Add seven blue dots to the other circle."
+      ],
+      "s5": [
+        "Some isotopes are radioactive, but others are not.",
+        "Carbon-14 is radioactive, but carbon-12 is not.",
+        "A radioactive nucleus can change and release radiation."
+      ]
+    },
+    "facts": [
+      {"label": "Carbon-14", "value": "Carbon-14 has six protons and eight neutrons."},
+      {"label": "Same box", "value": "All carbon isotopes share one periodic table box."}
+    ],
+    "words": {
+      "nucleus": "The tiny center of an atom",
+      "neutrons": "Tiny pieces in an atom's center with no charge",
+      "isotopes": "Forms of one element with different numbers of neutrons"
+    },
+    "quiz": [
+      {"q": "What makes one carbon isotope heavier than another?", "choices": ["Fewer protons", "More neutrons", "A bigger table box"], "answer": 1, "why": "Extra neutrons add mass without changing the element."},
+      {"q": "How many protons does each carbon atom have?", "choices": ["Six", "Seven", "Eight"], "answer": 0, "why": "All carbon atoms have six protons."},
+      {"q": "Which of these carbon isotopes is radioactive?", "choices": ["Carbon-12", "Both of them", "Carbon-14"], "answer": 2, "why": "Carbon-14 is radioactive, but carbon-12 is not."}
+    ],
+    "tryIt": "Count the blue dots in both carbon drawings.",
+    "related": ["periodic-table", "ions"],
+    "sources": [
+      {"title": "Wikipedia: Isotope", "url": "https://en.wikipedia.org/wiki/Isotope"},
+      {"title": "U.S. Department of Energy: DOE Explains Isotopes", "url": "https://www.energy.gov/science/doe-explainsisotopes"},
+      {"title": "U.S. Department of Energy: DOE Explains Radioactivity", "url": "https://www.energy.gov/science/doe-explainsradioactivity"},
+      {"title": "Plant Physiology: Two Categories of Carbon Isotope Ratios for Higher Plants", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC365873/"}
+    ]
+  },
+  {
+    "id": "molecules",
+    "name": "Molecules: Atoms Joined Together",
+    "subject": "science",
+    "group": "science-chemistry",
+    "emoji": "💧",
+    "wiki": "Molecule",
+    "summary": "Even a tiny drop holds many water molecules.",
+    "sections": {
+      "s1": [
+        "Atoms are too small to see with your eyes alone.",
+        "A molecule is a group of atoms joined together.",
+        "A bond helps hold those atoms together."
+      ],
+      "s2": [
+        "An oxygen molecule has two oxygen atoms joined together.",
+        "A water molecule has two hydrogen atoms and one oxygen.",
+        "A molecule can have one kind of atom or more."
+      ],
+      "s3": [
+        "You breathe in oxygen molecules with each breath.",
+        "Water molecules are in raindrops, snow, and ice.",
+        "Ice still has water molecules when it melts."
+      ],
+      "s4": [
+        "Draw two touching circles and label both O for oxygen.",
+        "For water, draw an O circle with two H neighbors.",
+        "Each H stands for one hydrogen atom.",
+        "Place both H circles so the model makes a V."
+      ],
+      "s5": [
+        "Some molecules have far more atoms than water does.",
+        "A sugar molecule can have dozens of atoms."
+      ]
+    },
+    "facts": [
+      {"label": "Oxygen shorthand", "value": "The 2 in O2 counts two oxygen atoms."},
+      {"label": "Water shorthand", "value": "In H2O, the 2 counts hydrogen atoms, not oxygen atoms."}
+    ],
+    "words": {
+      "molecule": "Two or more atoms held together by chemical bonds",
+      "bond": "An attraction that holds atoms or ions together"
+    },
+    "quiz": [
+      {"q": "Which atoms make up an oxygen molecule?", "choices": ["Two hydrogen atoms", "One hydrogen and one oxygen", "Two oxygen atoms"], "answer": 2, "why": "Both atoms in an oxygen molecule are oxygen."},
+      {"q": "How many hydrogen atoms are in one water molecule?", "choices": ["Two", "One", "Three"], "answer": 0, "why": "Each water molecule has two hydrogen atoms."},
+      {"q": "What molecules are still there when ice melts?", "choices": ["Sugar molecules", "Water molecules", "Only oxygen molecules"], "answer": 1, "why": "Melting ice does not change its water molecules."}
+    ],
+    "tryIt": "Point to the oxygen atoms in both models.",
+    "related": ["chemical-bonds", "chemical-compounds"],
+    "sources": [
+      {"title": "Wikipedia: Molecule", "url": "https://en.wikipedia.org/wiki/Molecule"},
+      {"title": "OpenStax: Writing and Balancing Chemical Equations", "url": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations"},
+      {"title": "OpenStax: Chemical Formulas", "url": "https://openstax.org/books/chemistry-2e/pages/2-4-chemical-formulas"},
+      {"title": "OpenStax: Molecular Structure and Polarity", "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity"},
+      {"title": "USGS: Water Density", "url": "https://www.usgs.gov/water-science-school/science/water-density"},
+      {"title": "NIH: How the Lungs Work", "url": "https://www.nhlbi.nih.gov/health/lungs"}
+    ]
+  },
+  {
+    "id": "chemical-compounds",
+    "name": "Compounds: Elements Chemically Joined",
+    "subject": "science",
+    "group": "science-chemistry",
+    "emoji": "🧂",
+    "wiki": "Chemical compound",
+    "summary": "Water is a compound made from two different elements.",
+    "sections": {
+      "s1": [
+        "Think of water and a pile of sand and salt.",
+        "A pile of sand and salt is a mixture.",
+        "Stirring those grains together makes no new substance.",
+        "Water is not a mixture of hydrogen and oxygen gases."
+      ],
+      "s2": [
+        "In a compound, different elements are joined by chemical bonds.",
+        "A water molecule has two hydrogen atoms and one oxygen.",
+        "Each water molecule has that same set of atoms."
+      ],
+      "s3": [
+        "The same compound is in ice and liquid water.",
+        "Melted ice still contains water molecules.",
+        "The main compound in table salt is sodium chloride."
+      ],
+      "s4": [
+        "Draw groups with two hydrogen dots and one oxygen dot.",
+        "Those matching groups stand for water molecules.",
+        "Then draw sand and salt grains in one pile.",
+        "You can draw more sand without changing the salt grains."
+      ],
+      "s5": [
+        "Some compounds do not come in separate molecules.",
+        "In a salt crystal, charged particles make a repeating pattern.",
+        "That pattern goes all through the crystal."
+      ]
+    },
+    "facts": [
+      {"label": "Salt pattern", "value": "The pattern has equal numbers of sodium and chloride ions."},
+      {"label": "Just one element", "value": "An oxygen molecule is not a compound."}
+    ],
+    "words": {
+      "compound": "A substance with different elements joined by chemical bonds",
+      "mixture": "Different substances together without becoming one new substance",
+      "crystal": "A solid whose particles follow a repeating pattern"
+    },
+    "quiz": [
+      {"q": "What do sand and salt make when stirred together?", "choices": ["A mixture", "Water molecules", "A new compound"], "answer": 0, "why": "Stirring does not turn those grains into another substance."},
+      {"q": "What stays the same in every water molecule?", "choices": ["Its place in the cup", "Its distance from other molecules", "Its set of atoms"], "answer": 2, "why": "Each has two hydrogen atoms and one oxygen atom."},
+      {"q": "What do charged particles make inside a salt crystal?", "choices": ["Little drops of water", "A repeating pattern", "Separate salt molecules"], "answer": 1, "why": "The pattern repeats throughout the crystal."}
+    ],
+    "tryIt": "Add more sand grains to your mixture drawing.",
+    "related": ["molecules", "ions", "chemical-bonds"],
+    "sources": [
+      {"title": "Wikipedia: Chemical compound", "url": "https://en.wikipedia.org/wiki/Chemical_compound"},
+      {"title": "OpenStax: Ionic and Molecular Compounds", "url": "https://openstax.org/books/chemistry-2e/pages/2-6-ionic-and-molecular-compounds"}
+    ]
+  },
+  {
+    "id": "chemical-bonds",
+    "name": "What Holds Atoms Together?",
+    "subject": "science",
+    "group": "science-chemistry",
+    "emoji": "🔗",
+    "wiki": "Chemical bond",
+    "summary": "A chemical bond is an attraction holding particles together.",
+    "sections": {
+      "s1": [
+        "Two hydrogen atoms can join to make a molecule.",
+        "A chemical bond holds those two atoms together.",
+        "A line can show a bond in a drawing."
+      ],
+      "s2": [
+        "In a hydrogen molecule, two atoms share two electrons.",
+        "Electrons are tiny parts of atoms with negative charge.",
+        "The two atom centers pull on the shared electrons."
+      ],
+      "s3": [
+        "Some bonds link charged particles called ions.",
+        "A salt crystal contains positive and negative ions.",
+        "The opposite charges pull toward each other."
+      ],
+      "s4": [
+        "Draw two H letters with two dots between them.",
+        "The dots show the electrons both hydrogen atoms share.",
+        "Then draw two circles labeled plus and minus.",
+        "Show how they attract with arrows toward each other."
+      ],
+      "s5": [
+        "A bond is not a stick between particles.",
+        "Those model lines help us picture what holds particles together."
+      ]
+    },
+    "facts": [
+      {"label": "Sharing", "value": "A bond with shared electrons is called a covalent bond."},
+      {"label": "Opposites", "value": "Attraction between oppositely charged ions forms an ionic bond."}
+    ],
+    "words": {
+      "chemical bond": "An attraction that holds atoms or ions together",
+      "electrons": "Tiny parts of atoms with a negative charge",
+      "attract": "Pull things closer to each other"
+    },
+    "quiz": [
+      {"q": "What do the atoms in a hydrogen molecule share?", "choices": ["Two protons", "Two electrons", "Two nuclei"], "answer": 1, "why": "Two shared electrons help hold the atoms together."},
+      {"q": "What happens between ions with opposite charges?", "choices": ["They push apart", "They do not pull or push", "They pull toward each other"], "answer": 2, "why": "A positive ion and a negative ion attract."},
+      {"q": "Is a bond really a tiny stick?", "choices": ["No, a line just shows the link", "Yes, every bond is a stick", "Yes, but only in salt"], "answer": 0, "why": "Sticks and lines are ways to model bonds."}
+    ],
+    "tryIt": "Point to the shared electrons in your hydrogen drawing.",
+    "related": ["molecules", "ions", "chemical-compounds"],
+    "sources": [
+      {"title": "Wikipedia: Chemical bond", "url": "https://en.wikipedia.org/wiki/Chemical_bond"},
+      {"title": "OpenStax: Ionic and Molecular Compounds", "url": "https://openstax.org/books/chemistry-2e/pages/2-6-ionic-and-molecular-compounds"}
+    ]
+  },
+  {
+    "id": "ions",
+    "name": "Ions: Particles with a Charge",
+    "subject": "science",
+    "group": "science-chemistry",
+    "emoji": "⚡",
+    "wiki": "Ion",
+    "summary": "An atom becomes an ion when it gains or loses electrons.",
+    "sections": {
+      "s1": [
+        "Protons have positive charge, and electrons have negative charge.",
+        "Equal numbers of protons and electrons balance each other.",
+        "With equal numbers, the atom has no overall charge."
+      ],
+      "s2": [
+        "Start with an atom that has no overall charge.",
+        "An atom that loses an electron becomes a positive ion.",
+        "An atom that gains an electron becomes a negative ion.",
+        "The nucleus stays the same in either case."
+      ],
+      "s3": [
+        "Table salt has both positive and negative ions.",
+        "Sodium ions are positive, and chloride ions are negative."
+      ],
+      "s4": [
+        "Draw a plus inside a circle and one dot outside.",
+        "The plus means proton, and the dot means electron.",
+        "This model shows a hydrogen atom before losing its electron.",
+        "Beside it, draw the same circle without the dot.",
+        "The second picture shows a positive ion."
+      ],
+      "s5": [
+        "An atom stays the same element when it becomes charged.",
+        "The number of protons tells you the element."
+      ]
+    },
+    "facts": [
+      {"label": "Sodium atom", "value": "An uncharged sodium atom has eleven electrons."},
+      {"label": "Sodium ion in salt", "value": "A sodium ion in salt has ten electrons."}
+    ],
+    "words": {
+      "charge": "An electric property that can be positive or negative",
+      "ion": "An atom or group of atoms with an overall charge",
+      "nucleus": "The tiny center of an atom"
+    },
+    "quiz": [
+      {"q": "What if an uncharged atom gains one electron?", "choices": ["It stays uncharged", "It becomes positive", "It becomes negative"], "answer": 2, "why": "The extra electron adds more negative charge."},
+      {"q": "Which part stays the same when an electron leaves?", "choices": ["The nucleus", "The number of electrons", "The overall charge"], "answer": 0, "why": "Losing an electron leaves the atom's center unchanged."},
+      {"q": "Which ion in table salt has a positive charge?", "choices": ["Chloride", "Sodium", "Neither one"], "answer": 1, "why": "Salt has positive sodium ions and negative chloride ions."}
+    ],
+    "tryIt": "Draw another copy of your atom with an extra dot.",
+    "related": ["chemical-bonds", "isotopes", "periodic-table"],
+    "sources": [
+      {"title": "Wikipedia: Ion", "url": "https://en.wikipedia.org/wiki/Ion"},
+      {"title": "OpenStax: Ionic and Molecular Compounds", "url": "https://openstax.org/books/chemistry-2e/pages/2-6-ionic-and-molecular-compounds"}
+    ]
+  },
+  {
+    "id": "chemical-reactions",
+    "name": "How Reactions Make New Substances",
+    "subject": "science",
+    "group": "science-chemistry",
+    "emoji": "🔄",
+    "wiki": "Chemical reaction",
+    "summary": "A chemical reaction changes substances by rearranging their atoms.",
+    "sections": {
+      "s1": [
+        "When iron rusts, a new substance forms.",
+        "That kind of change is a chemical reaction.",
+        "Melting ice makes liquid water, not a new substance."
+      ],
+      "s2": [
+        "In a reaction, atoms can change partners.",
+        "Old bonds can break, and new ones can form.",
+        "The new substances a reaction makes are called products."
+      ],
+      "s3": [
+        "Rust can spread across an iron fence outdoors.",
+        "Rust forms as damp iron reacts with oxygen.",
+        "Bending the fence changes its shape without making rust."
+      ],
+      "s4": [
+        "On paper, draw two H pairs and one O pair.",
+        "These stand for hydrogen molecules and an oxygen molecule.",
+        "Draw those dots again in two bent H-O-H groups.",
+        "Those new groups represent two molecules of water."
+      ],
+      "s5": [
+        "There are four H dots before and after.",
+        "Both O dots still appear in the new groups.",
+        "New substances can form without making new atoms."
+      ]
+    },
+    "facts": [
+      {"label": "At the start", "value": "Chemists call the starting substances in a reaction reactants."},
+      {"label": "Water model", "value": "Each new water molecule uses two H dots and one O."}
+    ],
+    "words": {
+      "chemical reaction": "A change that makes one or more new substances",
+      "products": "New substances made by a chemical reaction"
+    },
+    "quiz": [
+      {"q": "Which change makes a new substance?", "choices": ["Iron rusts", "Ice melts", "An iron fence bends"], "answer": 0, "why": "Rust is a new substance that forms on iron."},
+      {"q": "What do the H-O-H groups in your drawing show?", "choices": ["Hydrogen molecules", "Water molecules", "Oxygen molecules"], "answer": 1, "why": "Each group has the atoms of one water molecule."},
+      {"q": "How many H dots are there after the change?", "choices": ["Two", "Six", "Four"], "answer": 2, "why": "The same four H dots appear in new groups."}
+    ],
+    "tryIt": "Trace each H dot to its new group.",
+    "related": ["chemical-bonds", "molecules", "conservation-of-mass"],
+    "sources": [
+      {"title": "Wikipedia: Chemical reaction", "url": "https://en.wikipedia.org/wiki/Chemical_reaction"},
+      {"title": "OpenStax: Writing and Balancing Chemical Equations", "url": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations"},
+      {"title": "OpenStax: Physical and Chemical Properties", "url": "https://openstax.org/books/chemistry-2e/pages/1-3-physical-and-chemical-properties"},
+      {"title": "OpenStax: Molecular Structure and Polarity", "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity"}
+    ]
+  },
+  {
+    "id": "conservation-of-mass",
+    "name": "Where Did the Mass Go?",
+    "subject": "science",
+    "group": "science-chemistry",
+    "emoji": "⚖️",
+    "wiki": "Conservation of mass",
+    "summary": "In a closed box, a reaction changes substances, not total mass.",
+    "sections": {
+      "s1": [
+        "Mass tells you how much matter something contains.",
+        "A gas has mass, even when you cannot see it.",
+        "Gas that leaves a container takes mass with it."
+      ],
+      "s2": [
+        "A closed system keeps all its matter inside.",
+        "In a chemical reaction, the same atoms change groups.",
+        "For everyday chemical reactions, total mass stays the same."
+      ],
+      "s3": [
+        "With enough oxygen, methane can burn to make new substances.",
+        "The reaction makes carbon dioxide gas and water.",
+        "In our drawing, both products stay inside."
+      ],
+      "s4": [
+        "Draw two closed boxes on paper, showing before and after.",
+        "Label one methane molecule and two oxygen molecules inside the first.",
+        "Label one carbon dioxide molecule and two water molecules afterward.",
+        "Point to both products that stay in the box."
+      ],
+      "s5": [
+        "Now draw a gap in the second box.",
+        "Draw an arrow showing carbon dioxide escaping through it.",
+        "The box and what remains inside now have less mass.",
+        "The missing mass is out there in the air."
+      ]
+    },
+    "facts": [
+      {"label": "No way out", "value": "Matter cannot leave or enter a closed system."},
+      {"label": "What to count", "value": "Count the gas as well as what you see."}
+    ],
+    "words": {
+      "mass": "How much matter is in something",
+      "closed system": "A space that matter cannot enter or leave",
+      "products": "The substances a reaction makes"
+    },
+    "quiz": [
+      {"q": "What happens to total mass in the closed box?", "choices": ["It drops", "It stays the same", "It grows"], "answer": 1, "why": "The same matter stays inside the closed box."},
+      {"q": "Which two products stay in the closed box?", "choices": ["Methane and oxygen", "Methane and water", "Carbon dioxide and water"], "answer": 2, "why": "The reaction makes carbon dioxide and water."},
+      {"q": "Where does the missing mass go in the open drawing?", "choices": ["Into the air with the gas", "Into the box wall", "It is gone forever"], "answer": 0, "why": "Escaping carbon dioxide carries mass into the air."}
+    ],
+    "tryIt": "Trace the arrow that shows where the gas goes.",
+    "related": ["chemical-reactions", "molecules"],
+    "sources": [
+      {"title": "Wikipedia: Conservation of mass", "url": "https://en.wikipedia.org/wiki/Conservation_of_mass"},
+      {"title": "OpenStax: Writing and Balancing Chemical Equations", "url": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations"}
+    ]
+  }
+]

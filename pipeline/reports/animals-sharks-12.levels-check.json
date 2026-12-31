@@ -1,0 +1,211 @@
+{
+  "digest": "a7654e5295e9fef278222c5c8df04729b6f1a7029698294ead3be88a5be01c4c",
+  "entries": {
+    "japanese-angelshark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "World Register of Marine Species: Squatina japonica",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Squatina%20japonica?like=false&marine_only=true"
+        },
+        {
+          "title": "IUCN Red List: Japanese angelshark assessment",
+          "url": "https://www.iucnredlist.org/species/161558/134194013"
+        },
+        {
+          "title": "Wikipedia: Japanese angelshark",
+          "url": "https://en.wikipedia.org/wiki/Japanese_angelshark"
+        }
+      ],
+      "fixes": [
+        "Removed the unconfirmed alternative birth length of 30 centimeters; both levels now attribute about 22 centimeters to the species account.",
+        "Restricted the IUCN range wording to the Russia-to-Taiwan extent supported by its country list and replaced PDF citations with the independently read assessment page.",
+        "Improved reasoning-question distractors while retaining the distinction between a type specimen and a maximum-size record.",
+        "WoRMS independently confirms Squatina japonica, class Elasmobranchii, order Squatiniformes, and family Squatinidae; no classification change was needed."
+      ],
+      "uncertain": [
+        "The species account reports differing published maximum lengths of 1.5 to 2.5 meters; neither the type specimen nor the selected birth measurement resolves adult maximum size.",
+        "The earlier 30-centimeter birth estimate was not independently substantiated, rather than demonstrated to be false."
+      ],
+      "level1Differences": [
+        "Revise the apparent 300-meter depth ceiling: the independently read IUCN assessment lists a lower depth limit of 352 meters and an upper limit of 10 meters.",
+        "Clarify that the size field describes a reported large size, not a minimum adult length: the species account reports female reproductive maturity at about 80 centimeters."
+      ]
+    },
+    "longnose-sawshark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "World Register of Marine Species: Pristiophorus cirratus",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Pristiophorus%20cirratus?like=false&marine_only=true"
+        },
+        {
+          "title": "Fishes of Australia: Common Sawshark",
+          "url": "https://fishesofaustralia.net.au/home/species/2018"
+        },
+        {
+          "title": "Wikipedia: Longnose sawshark",
+          "url": "https://en.wikipedia.org/wiki/Longnose_sawshark"
+        }
+      ],
+      "fixes": [
+        "Replaced the claim that saw teeth lie flat around birth with the embryonic sequence summarized by Fishes of Australia: formation beneath the skin followed by outward rotation during development.",
+        "Added that developmental mechanism to Level 3 and tied howWeKnow to the embryological research summarized by the museum account.",
+        "Replaced a calculation-only quiz item with a comparison prediction and improved the prenatal-nutrition distractors.",
+        "Retained the museum account's explicitly attributed 40-630-meter depth range, three to 22 pups, and 31-34-centimeter birth lengths.",
+        "WoRMS independently confirms Pristiophorus cirratus, class Elasmobranchii, order Pristiophoriformes, and family Pristiophoridae."
+      ],
+      "uncertain": [
+        "Fishes of Australia presents sediment sifting as a proposed feeding mechanism, not a demonstrated explanation for every capture.",
+        "Depth and litter-size ranges differ between the museum account and Wikipedia; the levels identify the museum source rather than combining incompatible endpoints."
+      ],
+      "level1Differences": [
+        "Revise the claim that nose teeth remain folded until after birth, including its quiz explanation. Fishes of Australia summarizes research showing rotation into an outward position during embryonic development.",
+        "Qualify the definite sand-stirring feeding sequence as a hypothesis: the museum account says researchers suggest that the rostrum may sift the substrate.",
+        "Review the older 20-600-meter and six-to-19-pup ranges against the museum account's 40-630 meters and three to 22 pups. State the source and variation rather than treating the older endpoints as exhaustive.",
+        "Avoid implying a firm 15-year lifespan ceiling: Fishes of Australia says the species may live for more than 15 years."
+      ]
+    },
+    "japanese-sawshark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "World Register of Marine Species: Pristiophorus japonicus",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Pristiophorus%20japonicus?like=false&marine_only=true"
+        },
+        {
+          "title": "IUCN Red List: Japanese sawshark assessment",
+          "url": "https://www.iucnredlist.org/species/161634/124518986"
+        },
+        {
+          "title": "FishBase: Pristiophorus japonicus",
+          "url": "https://www.fishbase.se/summary/SpeciesSummary.php?ID=722&AT=No"
+        },
+        {
+          "title": "Wikipedia: Japanese sawshark",
+          "url": "https://en.wikipedia.org/wiki/Japanese_sawshark"
+        }
+      ],
+      "fixes": [
+        "Separated the species account's usual 50-800-meter depth range from the IUCN assessment page's recorded 10-1,240-meter extremes.",
+        "Removed the spring-shallow/autumn-deep timetable because the independently readable references did not substantiate it; retained temperature-related depth movement as a possibility.",
+        "Replaced the unverified 153-centimeter maximum assertion with an explicitly attributed FishBase report of 136 centimeters, without claiming that it is an absolute biological limit.",
+        "Added the FishBase-supported role of barbels in bottom searching, defined barbels where first introduced, and strengthened previously generic feeding material.",
+        "Updated source links, evidence statements, and weak quiz distractors.",
+        "WoRMS independently confirms Pristiophorus japonicus, class Elasmobranchii, order Pristiophoriformes, and family Pristiophoridae."
+      ],
+      "uncertain": [
+        "The earlier 153-centimeter figure could not be independently checked in the full IUCN narrative. The PDF endpoint did not yield a readable PDF, and an alternative assessment copy was blocked; the accessible IUCN page did verify depth limits.",
+        "FishBase and Wikipedia report 136 centimeters, but that documented size should not be treated as proof that larger individuals cannot occur.",
+        "The references do not establish gestation length or demonstrate temperature-driven depth tracks for individual sharks."
+      ],
+      "level1Differences": [
+        "Revise the statement presenting 800 meters as the deepest occurrence: the independently read IUCN assessment page lists records down to 1,240 meters.",
+        "The size field agrees with the 136-centimeter FishBase and Wikipedia reports, but should remain an attributed reported maximum rather than a settled biological ceiling."
+      ]
+    },
+    "sixgill-sawshark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "World Register of Marine Species: Pliotrema warreni",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Pliotrema%20warreni?like=false&marine_only=true"
+        },
+        {
+          "title": "Weigmann and colleagues, 2020: Revision of the sixgill sawsharks",
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0228791&type=manuscript"
+        },
+        {
+          "title": "FishBase: Pliotrema warreni",
+          "url": "https://www.fishbase.se/summary/Pliotrema-warreni.html"
+        }
+      ],
+      "fixes": [
+        "Used the primary 2020 revision to verify Warren's sawshark scope, South Africa/southern Mozambique range, diagnostic barbel position, historical-specimen comparisons, and the two additional named species.",
+        "Verified the usual 60-430-meter range through FishBase and the exceptional 915-meter and 10-25-meter records through the revision.",
+        "Removed species-specific electroreception assertions not substantiated by the references read; replaced them with a qualified saw-use hypothesis and the distinction between diet evidence and capture observations.",
+        "Removed the unsupported reported coastal-birth suggestion from the narrative while keeping birth-site use as an unresolved research question.",
+        "Replaced weak quiz options and an unrelated electric-sense glossary term with feeding-evidence material.",
+        "WoRMS independently confirms Pliotrema warreni, class Elasmobranchii, order Pristiophoriformes, and family Pristiophoridae."
+      ],
+      "uncertain": [
+        "FishBase's distribution text still includes Madagascar, whereas the primary 2020 revision assigns the examined Madagascar material to another species; the revision takes precedence.",
+        "The references read do not establish species-specific experimental support for electroreception or particular coastal birth sites. This lack of verification does not demonstrate that either is absent.",
+        "Five to seven pups and about 35 centimeters at birth are literature summaries in FishBase, not measurements newly established by the taxonomic revision."
+      ],
+      "level1Differences": [
+        "Update the 37-500-meter range: FishBase lists 10-915 meters overall and usually 60-430 meters; the revision documents exceptional shallow and deep captures.",
+        "Recheck the 1.36-meter maximum: the 2020 revision discusses reported Pliotrema warreni lengths up to 170 centimeters.",
+        "Qualify the definite saw-strike feeding sequence: FishBase describes use of the saw to subdue prey as probable.",
+        "Provide suitable evidence for the assertions about electric sensing, adults living deeper, and coastal births; the references independently read here do not establish those species-specific patterns.",
+        "Preserve the species scope as Warren's sawshark, not all six-gilled sawsharks: the 2020 revision recognizes three species with different diagnostic features and distributions."
+      ]
+    },
+    "bahamas-sawshark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "World Register of Marine Species: Pristiophorus schroederi",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Pristiophorus%20schroederi?like=false&marine_only=true"
+        },
+        {
+          "title": "IUCN Red List: Bahamas sawshark assessment",
+          "url": "https://www.iucnredlist.org/species/60226/124453528"
+        },
+        {
+          "title": "Wikipedia: Bahamas sawshark",
+          "url": "https://en.wikipedia.org/wiki/Bahamas_sawshark"
+        }
+      ],
+      "fixes": [
+        "Restricted geographic claims to original specimen locations reported in the species account and the Bahamas/United States records listed on the accessible IUCN page.",
+        "Verified 438-952-meter depth limits directly on the IUCN assessment page and replaced PDF links with that independently read page.",
+        "Clarified aplacental viviparity by explaining placenta in plain words at first mention.",
+        "Made the hypothetical 90-centimeter quiz answer refer to a larger confirmed length rather than the ambiguous minimum size the species can reach.",
+        "Replaced implausible distractors and improved questions distinguishing direct diet and litter observations from evidence about relatives.",
+        "WoRMS independently confirms Pristiophorus schroederi, class Elasmobranchii, order Pristiophoriformes, and family Pristiophoridae."
+      ],
+      "uncertain": [
+        "The usual diet and details of reproduction remain poorly documented; live birth and yolk nutrition are presented as expectations, not directly observed species-specific outcomes.",
+        "The 38.3-, 64.5-, and 80.5-centimeter original specimens and the 47-48-spine counts were checked in the species account, not by inspecting the original 1960 specimens or publication.",
+        "Few records do not distinguish biological rarity from limited deepwater sampling."
+      ],
+      "level1Differences": [
+        "Qualify the categorical live-birth and yolk-feeding statements to distinguish expected sawshark reproduction from documented observations of this species.",
+        "For precise recorded depth limits, use the IUCN page's 438-952 meters; Level 1's 400-1,000 meters is a rounded approximation rather than the actual recorded endpoints.",
+        "Do not interpret the rounded 80-centimeter size as a strict maximum: the species account lists an original specimen measuring 80.5 centimeters."
+      ]
+    },
+    "bignose-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "World Register of Marine Species: Carcharhinus altimus",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Carcharhinus%20altimus?like=false&marine_only=true"
+        },
+        {
+          "title": "Florida Museum: Bignose Shark",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/bignose-shark/"
+        },
+        {
+          "title": "Wikipedia: Bignose shark",
+          "url": "https://en.wikipedia.org/wiki/Bignose_shark"
+        }
+      ],
+      "fixes": [
+        "Replaced potentially misleading notched tooth edges with a plain description of the tiny points along serrated edges, consistent with Florida Museum.",
+        "Verified the nasal flaps, conspicuous interdorsal ridge, bottom-associated diet, yolk-sac placenta, and 70-90-centimeter birth sizes against the museum profile.",
+        "Independently checked the 1950 description, 1.3-meter immature type, approximately ten-month development, and reported 1,600-3,200-kilometer journeys in the species account.",
+        "Retained cautious language about nighttime upward movement: captures suggest it but do not track the same animals through day and night.",
+        "WoRMS independently confirms Carcharhinus altimus, class Elasmobranchii, order Carcharhiniformes, and family Carcharhinidae."
+      ],
+      "uncertain": [
+        "Litter-size ranges differ: Florida Museum reports three to 11, while the species account reports three to 15 with seven typical. The levels avoid asserting a universal upper limit.",
+        "Long journeys by individuals do not establish routine movement or interbreeding among every geographic population."
+      ],
+      "level1Differences": [
+        "Replace the description of a low interdorsal ridge: Florida Museum calls the ridge high and conspicuous, consistent with the species account."
+      ]
+    }
+  }
+}

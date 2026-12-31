@@ -1,0 +1,62 @@
+{
+  "sound": {
+    "checked": true,
+    "fixes": [
+      "General sound sources alone -> Added NIH NIDCD Taking Care of Your Voice for the humming activity and vibrating throat structures: https://www.nidcd.nih.gov/health/taking-care-your-voice. Independently compared the vibrating string, air-pressure waves, matter requirement, air/water/wood transmission, vacuum distinction, facts, glossary meanings, and all three quiz answers against Wikipedia Sound fetched through its English API and OpenStax: https://en.wikipedia.org/wiki/Sound; https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength. Checked matter and vacuum definitions with additional English Wikipedia API texts: https://en.wikipedia.org/wiki/Matter; https://en.wikipedia.org/wiki/Vacuum."
+    ],
+    "unsure": []
+  },
+  "vibrations": {
+    "checked": true,
+    "fixes": [
+      "Only a general resonance source for the ruler activity -> Added OpenStax's direct desktop-ruler demonstration: https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength. Independently compared the held and free ends, repeated motion, shrinking vibration, fading sound, drum and string examples, touch damping, glossary meanings, and all quiz answers with Wikipedia Vibration fetched through its English API, https://en.wikipedia.org/wiki/Vibration, and the damping explanation at https://openstax.org/books/physics/pages/14-4-sound-interference-and-resonance."
+    ],
+    "unsure": []
+  },
+  "high-and-low-sounds": {
+    "checked": true,
+    "fixes": [
+      "Faster/slower wiggles and a faster wiggle -> More/fewer wiggles each second. Made frequency explicit rather than inviting confusion with the speed or size of one movement; updated the section, fact, quiz question, and explanation together. https://en.wikipedia.org/wiki/Pitch_(music), read through the English Wikipedia API; https://www.phys.unsw.edu.au/jw/strings.html.",
+      "Equal tightness before the matching-string condition -> Matching strings with different lengths but equal tightness before the shorter-string result. Kept material and thickness controlled when comparing length. Independently verified guitar stopping, pitch versus loudness, high/low examples, glossary, and all quiz answers. https://www.phys.unsw.edu.au/jw/strings.html; https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength."
+    ],
+    "unsure": []
+  },
+  "loud-and-soft-sounds": {
+    "checked": true,
+    "fixes": [
+      "How strong or soft a sound seems -> How loud or soft a sound seems. Used the perceptual meaning directly without treating loudness as identical to physical intensity; updated text and glossary. Independently checked amplitude, distance, everyday comparisons, pitch independence, facts, and quiz answers against Wikipedia Sound intensity fetched through its English API, https://en.wikipedia.org/wiki/Sound_intensity, and https://openstax.org/books/physics/pages/14-2-sound-intensity-and-sound-level.",
+      "If noise hurts, move away -> Move away from loud noise before your ears hurt; ask a trusted grown-up for hearing protection help. Retained the warning that damage can happen without pain, and removed pain as the trigger for action. https://www.nidcd.nih.gov/health/noise-induced-hearing-loss.",
+      "Compare two gentle taps on paper -> Compare a turning page with a gentle speaking voice. Aligned the activity with the quiet-versus-louder comparison already taught, without inviting louder or painful tests. https://openstax.org/books/physics/pages/14-2-sound-intensity-and-sound-level; https://www.nidcd.nih.gov/health/noise-induced-hearing-loss."
+    ],
+    "unsure": []
+  },
+  "echoes": {
+    "checked": true,
+    "fixes": [
+      "A sound that bounces back after a short wait -> A repeated sound heard after it bounces back. Made the perceived repeat clearer while preserving the distinction from blended room reflections. https://en.wikipedia.org/wiki/Echo, read through the English Wikipedia API.",
+      "What soaks up some sound in a room? -> Which helps a room sound less echoey? Bare walls also absorb some sound, so the old distractor was not strictly false. Curtains and rugs remain answer 0. Added Wikipedia Reverberation in place of a general speed-of-sound reference; its English API text supports room absorption and trailing reflections. Independently checked the clap's return path, delay, hard-wall reflection, room comparison, facts, glossary, and all quiz answers. https://en.wikipedia.org/wiki/Echo; https://en.wikipedia.org/wiki/Reverberation."
+    ],
+    "unsure": []
+  },
+  "how-instruments-make-sound": {
+    "checked": true,
+    "fixes": [
+      "In Peru, players blow into a flute called a quena -> In the Andes, players use a flute called a quena; they blow across a notch at its top end. Clarified the blowing method and used the regional description verified in Wikipedia Quena, fetched through its English API. Updated the glossary to mention the notch. https://en.wikipedia.org/wiki/Quena.",
+      "Museum links that could not be retrieved -> Directly verified English Wikipedia API sources for koto and quena, plus UNSW's flute acoustics explanation. Retained the Grinnell gankogui source after retrieving its indexed text through web search; direct access returned 403. The excerpt explicitly confirms Ewe ensembles in Ghana, joined iron bells, a wooden beater, and the larger bell's lower pitch. Independently checked all instrument examples, vibrating strings/air/metal, facts, glossary meanings, and all quiz answers. https://en.wikipedia.org/wiki/Koto_(instrument); https://www.phys.unsw.edu.au/jw/strings.html; https://www.phys.unsw.edu.au/jw/flutes.v.clarinets.html; https://omeka-s.grinnell.edu/s/MusicalInstruments/item/966. Also read the required Wikipedia Musical acoustics text through its English API: https://en.wikipedia.org/wiki/Musical_acoustics."
+    ],
+    "unsure": []
+  },
+  "sound-under-water": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "how-fast-sound-travels": {
+    "checked": true,
+    "fixes": [
+      "A sturdy building / Go inside a building -> A closed building with plumbing or electricity, with trusted grown-up help. Sturdiness alone does not distinguish an appropriate lightning shelter from an open shelter. Updated the section, safety fact, quiz question, choices, and explanation consistently. https://www.weather.gov/safety/lightning-tips.",
+      "A potentially ambiguous building quiz -> Where is safer when you hear thunder?, with Inside a building with plumbing as answer 1. Preserved immediate shelter and the instruction never to wait outside counting. Independently verified flash-before-thunder timing, material and air-temperature effects, the rounded 340 meters per second value at room temperature, and the more-than-three 100-meter fields comparison; 343 rounds to about 340, and three such fields total 300 meters. Also checked glossary meanings and all quiz answers. Wikipedia Speed of sound read through its English API: https://en.wikipedia.org/wiki/Speed_of_sound; https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength."
+    ],
+    "unsure": []
+  }
+}

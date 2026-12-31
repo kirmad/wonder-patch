@@ -1,0 +1,177 @@
+{
+  "digest": "e5d75c6f278fb442f0d7471217b1414ecd05f7267f2eee4254be365976eb87ec",
+  "entries": {
+    "glaciers": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Yosemite Glaciers (National Park Service)",
+          "url": "https://www.nps.gov/yose/learn/nature/glaciers.htm"
+        },
+        {
+          "title": "How Glaciers Move (National Park Service)",
+          "url": "https://www.nps.gov/articles/howglaciersmove.htm"
+        },
+        {
+          "title": "Glacier (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Glacier"
+        }
+      ],
+      "fixes": [
+        "Made the Level 2 glacier definition explicit and clarified that a stake marks a measured position rather than remaining stationary relative to the ground.",
+        "Added the NPS distinction between ice-surface slope and the buried ground's slope; flowing ice can cross locally rising ground.",
+        "Added the NPS findings of no detected Lyell motion in 2012 and 2022 and Maclure motion of about 1.9 centimeters per day during the 2022 experiment; retained the verified 1872 and 2012 comparison.",
+        "Added the NPS attribution of accelerated melting mainly to human-caused warming and advised comparing late-summer photographs to reduce seasonal-snow confusion."
+      ],
+      "uncertain": [
+        "The NPS speed measurements are snapshots from specific experiments, not a continuous record or a measurement of present-day speed; future meltwater effects remain an open question."
+      ],
+      "level1Differences": [
+        "Clarify s2's statement that more snow gathers than melts: this describes glacier formation, not the continuing condition of every glacier. Wikipedia distinguishes formation from later mass loss, and NPS maps and photographs document Yosemite ice retreat since 1883. Level 1 was not edited."
+      ]
+    },
+    "islands": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "How Did the Hawaiian Islands Form? (NOAA)",
+          "url": "https://oceanservice.noaa.gov/facts/hawaii.html"
+        },
+        {
+          "title": "How Do Coral Reefs Form? (NOAA)",
+          "url": "https://oceanservice.noaa.gov/education/tutorial_corals/coral04_reefs.html"
+        },
+        {
+          "title": "Are Corals Animals or Plants? (NOAA)",
+          "url": "https://oceanservice.noaa.gov/facts/coral.html"
+        },
+        {
+          "title": "Island (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Island"
+        },
+        {
+          "title": "Coral island: introductory extract (Wikipedia API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&titles=Coral_island&format=json"
+        },
+        {
+          "title": "Cyclades, Isle Royale, and Theodore Roosevelt Island: introductory extracts (Wikipedia API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&titles=Cyclades%7CIsle_Royale%7CTheodore_Roosevelt_Island&format=json"
+        }
+      ],
+      "fixes": [
+        "Excluded continents explicitly from the Level 2 island definition, consistent with Wikipedia's distinction.",
+        "Removed the implication that every reef lagoon is shallow; NOAA describes barrier-reef lagoons that can be deep.",
+        "Distinguished a coral reef ring from islands built of sediment upon it, using NOAA's reef account and the Wikipedia coral-island extract.",
+        "Replaced unexplained magma with melted rock and improved quiz distractors and the Level 3 comparison of geological evidence.",
+        "Retained NOAA's verified 0.3 to 2 centimeters per year range specifically for massive corals, not for reef islands or all coral types."
+      ],
+      "uncertain": [
+        "Coral growth rates do not establish whether an individual reef island will remain above future seas; the Level 3 question makes no island-specific forecast."
+      ],
+      "level1Differences": []
+    },
+    "river-deltas": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "River Delta (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/River_delta"
+        },
+        {
+          "title": "Subsidence and Avulsion (river): introductory extracts (Wikipedia API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&titles=Subsidence%7CAvulsion_(river)%7CReef_island&format=json"
+        },
+        {
+          "title": "Nile Delta: introductory extract (Wikipedia API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&titles=Nile_Delta&format=json"
+        }
+      ],
+      "fixes": [
+        "Clarified that sediment is loose material and improved distractors for deposition and reduced sediment supply.",
+        "Added rising seas and sinking land so sediment delivery versus removal is not presented as the only control on exposed delta land; Wikipedia also identifies sediment compaction as a subsidence mechanism.",
+        "Clarified avulsion as diversion of some or all river flow, consistent with the independently read avulsion extract.",
+        "Verified the approximate 5,000-year Mississippi channel history, lake-delta grain sorting, river/wave/tide influences, and the matching Level 1 Nile and Mississippi examples."
+      ],
+      "uncertain": [
+        "Future Mississippi land gains depend on sediment delivery, land subsidence, and sea-level change; the open question is not a prediction."
+      ],
+      "level1Differences": []
+    },
+    "the-water-cycle": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Water Cycle (U.S. Geological Survey)",
+          "url": "https://www.usgs.gov/water-science-school/water-cycle"
+        },
+        {
+          "title": "Condensation and the Water Cycle (U.S. Geological Survey)",
+          "url": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle"
+        },
+        {
+          "title": "Evapotranspiration and the Water Cycle (U.S. Geological Survey)",
+          "url": "https://www.usgs.gov/water-science-school/science/evapotranspiration-and-water-cycle"
+        },
+        {
+          "title": "Snowmelt Runoff and the Water Cycle (U.S. Geological Survey)",
+          "url": "https://www.usgs.gov/water-science-school/science/snowmelt-runoff-and-water-cycle"
+        }
+      ],
+      "fixes": [
+        "Added plants' release of water vapor to Level 2, consistent with USGS observations of transpiration.",
+        "Replaced authority-focused Level 2 evidence statements with the USGS streamflow record and water collected around leaves.",
+        "Improved the puddle quiz's competing processes and added the independently read snowmelt and transpiration references.",
+        "Verified the approximately 96 percent ocean-water share, groundwater return to streams, condensation, snow storage, and the distinction between water amount and runoff timing."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "rivers": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "River (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/River"
+        },
+        {
+          "title": "How Streamflow Is Measured (U.S. Geological Survey)",
+          "url": "https://www.usgs.gov/water-science-school/science/how-streamflow-measured"
+        }
+      ],
+      "fixes": [
+        "Reworded the discharge example to identify the 6-square-meter flow area explicitly; multiplying by 2 meters per second correctly gives 12 cubic meters per second.",
+        "Replaced the confluence quiz's upstream-flow distractor with a plausible confusion between joining and branching channels.",
+        "Verified USGS 15-minute stage recording, paired stage/discharge measurements, and the need to update their relationship after channel changes; checked watershed, tributary, flooding, and meander claims against the river reference."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "lakes": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Lake (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Lake"
+        },
+        {
+          "title": "Great Salt Lake (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Great_Salt_Lake"
+        },
+        {
+          "title": "Water Cycle (U.S. Geological Survey)",
+          "url": "https://www.usgs.gov/water-science-school/water-cycle"
+        }
+      ],
+      "fixes": [
+        "Added groundwater exchange to the Level 3 lake water budget, as described in the lake and USGS references.",
+        "Improved quiz distractors for glacial basins, storage changes, volume estimation, salinity mixing, and shoreline slope.",
+        "Verified Great Salt Lake's approximate 1987 and July 2022 area estimates, the approximately 32-kilometer railroad causeway, and the salinity contrast associated with restricted mixing and uneven freshwater inflow.",
+        "Retained explicit historical dates and approximate units rather than presenting past lake areas as current measurements; checked the lack of a universal pond/lake size boundary."
+      ],
+      "uncertain": [
+        "The quoted lake areas are approximate historical estimates, not present-day dimensions; future salinity in either arm depends on inflows and water exchange."
+      ],
+      "level1Differences": []
+    }
+  }
+}

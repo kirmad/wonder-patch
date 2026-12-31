@@ -1,0 +1,95 @@
+{
+  "stellasaurus": {
+    "checked": true,
+    "fixes": [
+      "A tall horn that curved back -> a tall nose horn with only a slight backward curve; updated summary, section, fact, quiz explanation and activity together. The original study describes an upright, slightly recurved horncore: https://pmc.ncbi.nlm.nih.gov/articles/PMC7211873/",
+      "A wide shield of bone -> a bony sheet spreading behind the skull, avoiding an implied protective purpose; applied to all seven topics using the frill glossary. Anatomy and uncertain function: https://en.wikipedia.org/wiki/Ceratopsidae ; glossary cross-check: https://api.dictionaryapi.dev/api/v2/entries/en/frill",
+      "Inaccessible DOAJ landing page -> open full text of the same naming study: https://pmc.ncbi.nlm.nih.gov/articles/PMC7211873/"
+    ],
+    "unsure": [
+      "The fossils show bony horn cores, not the complete outer horn covering. Plant eating is inferred from relatives, and the precise use of the frill spikes remains uncertain.",
+      "About 75 million years is rounded from the article's approximately 75.2 million years; it is not an exact lifespan for the species."
+    ]
+  },
+  "stenopelix": {
+    "checked": true,
+    "fixes": [
+      "The skeleton left shapes pressed into rock -> much of its skeleton remains as hollow shapes in rock. This distinguishes bone impressions from footprints or deliberate pressing; many poorly preserved bones were removed during preparation: https://en.wikipedia.org/wiki/Stenopelix",
+      "Some scientists think it was an early horned dinosaur relative -> some studies place it among the earliest horned dinosaurs. Retained the missing-head caveat rather than asserting a settled family placement: https://en.wikipedia.org/wiki/Stenopelix ; https://www.app.pan.pl/article/item/app54-021.html",
+      "Blocked BioOne page -> the journal's accessible article page for the same Butler and Sullivan study: https://www.app.pan.pl/article/item/app54-021.html"
+    ],
+    "unsure": [
+      "Classification remains disputed: Butler and Sullivan found insufficient evidence for either horned dinosaurs or dome-headed dinosaurs, while later analyses summarized by Wikipedia favor an early horned dinosaur placement.",
+      "Diet is inferred, because the single partial skeleton lacks its skull and teeth. The age of about 140 million years is approximate."
+    ]
+  },
+  "terminocavus": {
+    "checked": true,
+    "fixes": [
+      "Frill as a wide shield of bone -> a bony sheet spreading behind the skull, describing anatomy without assuming defense: https://en.wikipedia.org/wiki/Ceratopsidae ; https://api.dictionaryapi.dev/api/v2/entries/en/frill"
+    ],
+    "unsure": [
+      "Compared the heart-shaped upper frill, narrow notch, paired rounded openings, cheek horn, partial remains and New Mexico origin with https://en.wikipedia.org/wiki/Terminocavus and https://pmc.ncbi.nlm.nih.gov/articles/PMC7278894/ . The shape describes part of the frill, not the complete skull.",
+      "About 75 million years is approximate. Plant eating is inferred from its family; the fossils do not establish which plants it ate."
+    ]
+  },
+  "turanoceratops": {
+    "checked": true,
+    "fixes": [
+      "Ferns might have been food -> the particular food plants are unknown, removing an unnecessary speculative menu: https://en.wikipedia.org/wiki/Turanoceratops",
+      "Jaw as a part of the mouth -> one of the mouth bones that can hold teeth, making the glossary anatomical rather than vague: https://api.dictionaryapi.dev/api/v2/entries/en/jaw ; the partial upper jaw and double-rooted teeth are also described in https://en.wikipedia.org/wiki/Turanoceratops"
+    ],
+    "unsure": [
+      "Its placement inside or immediately outside Ceratopsidae is disputed. Retained the plain-language disagreement rather than the naming study's categorical family assignment: https://en.wikipedia.org/wiki/Turanoceratops ; Sues and Averianov abstract retrieved through web search at https://link.springer.com/article/10.1007/s00114-009-0518-9 .",
+      "The fossils are fragmentary, and about 90 million years is approximate; no specific food plant is established."
+    ]
+  },
+  "utahceratops": {
+    "checked": true,
+    "fixes": [
+      "Blunt as not sharp or pointy -> having a rounded end rather than a sharp point, retaining the meaning in a five-to-twelve-word definition: https://api.dictionaryapi.dev/api/v2/entries/en/blunt",
+      "Frill as a wide shield of bone -> a bony sheet spreading behind the skull, avoiding an assumed defensive purpose: https://en.wikipedia.org/wiki/Ceratopsidae ; https://api.dictionaryapi.dev/api/v2/entries/en/frill"
+    ],
+    "unsure": [
+      "The short sideways horns and blunt tips describe the preserved bony cores; the complete outer coverings are not preserved. Multiple specimens support the unusual horn shape: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0012292 .",
+      "The approximately 76-million-year date rounds the study's 76.4-to-75.5-million-year range. Specific preferred plants are unknown. Four-legged plant eating and shearing teeth were checked against https://en.wikipedia.org/wiki/Utahceratops and https://en.wikipedia.org/wiki/Ceratopsidae ."
+    ]
+  },
+  "vagaceratops": {
+    "checked": true,
+    "fixes": [
+      "Ten hooks -> ten bony points, eight curving upward and forward; synchronized summary, section, fact, quiz, activity and the unknown-function sentence. This distinguishes the total number of rear projections from the eight forward-curled central ones: https://en.wikipedia.org/wiki/Vagaceratops ; comparison in https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0012292",
+      "The frill was wider than it was long; known mostly from three fossil skulls -> freshly phrased sideways spread and three skull fossils providing most clues, avoiding sentence patterns close to the source: https://en.wikipedia.org/wiki/Vagaceratops",
+      "Jagged as bumpy and uneven -> having an edge with uneven points; frill as shield -> a bony sheet behind the skull: https://api.dictionaryapi.dev/api/v2/entries/en/jagged ; https://api.dictionaryapi.dev/api/v2/entries/en/frill ; https://en.wikipedia.org/wiki/Ceratopsidae"
+    ],
+    "unsure": [
+      "Whether this dinosaur deserves its own genus or belongs within Chasmosaurus remains debated; retained that uncertainty.",
+      "The rounded age of about 76 million years follows Wikipedia's approximately 76.2-million-year infobox, fetched through the revisions API. Known fossils support Alberta, Canada; the unverified United States lead was not added.",
+      "Beak use is a feeding inference from anatomy and relatives, not a directly observed behavior. The exact role of the frill projections is uncertain."
+    ]
+  },
+  "wendiceratops": {
+    "checked": true,
+    "fixes": [
+      "Frill as a wide shield of bone -> a bony sheet spreading behind the skull, without assuming its purpose: https://en.wikipedia.org/wiki/Ceratopsidae ; https://api.dictionaryapi.dev/api/v2/entries/en/frill",
+      "Shinbones as bones at the front of the lower legs -> the larger bones between knees and ankles, distinguishing the tibiae from other leg bones. Juvenile tibiae and several individuals are documented in the naming study: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0130007 ; definition: https://api.dictionaryapi.dev/api/v2/entries/en/shinbone"
+    ],
+    "unsure": [
+      "The broken nose bone supports an upright horn, but its full profile and size are not preserved: https://en.wikipedia.org/wiki/Wendiceratops and the naming study.",
+      "Several individuals, including juveniles, occur together, but that alone does not establish their everyday herd behavior. About 79 million years rounds the study's 79.0-to-78.7-million-year estimate."
+    ]
+  },
+  "xenoceratops": {
+    "checked": true,
+    "fixes": [
+      "Two straight spikes pointed out and back; a knob beside each -> freshly phrased paired spikes jutting backward and outward with nearby knobs. Reworded the central frill strip description too, preserving the anatomy without following the source's sentence pattern: https://en.wikipedia.org/wiki/Xenoceratops",
+      "Possible large eye horns without explaining the missing face -> added that much of its face is absent from the fossils. The better eye-horn evidence comes from another skull provisionally referred to the genus: https://en.wikipedia.org/wiki/Xenoceratops",
+      "Frill as a wide shield of bone -> a bony sheet spreading behind the skull, avoiding an unsupported function: https://en.wikipedia.org/wiki/Ceratopsidae ; https://api.dictionaryapi.dev/api/v2/entries/en/frill"
+    ],
+    "unsure": [
+      "Large brow horns remain tentative because the additional skull is only provisionally assigned to Xenoceratops. The original partial skulls do not preserve much of the face.",
+      "The rounded age of about 80 million years matches the approximately 80.3-to-79.5-million-year range in Wikipedia's infobox, fetched through the revisions API. Specific food plants are unknown.",
+      "The 1958 discovery, museum reexamination and skull-fragment evidence were also compared with the research publisher's release: https://www.sciencedaily.com/releases/2012/11/121108074008.htm ."
+    ]
+  }
+}

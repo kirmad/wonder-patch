@@ -1,0 +1,96 @@
+{
+  "digest": "021f3595d1e4c52ab302c6aa915539341eaad99cc9355430ff1ce602a68f5950",
+  "entries": {
+    "archaeoceratops": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Archaeoceratops (Wikipedia, independently read through MediaWiki extracts API)",
+          "url": "https://en.wikipedia.org/wiki/Archaeoceratops"
+        }
+      ],
+      "fixes": [
+        "Improved two Level 3 reasoning questions by replacing weak alternatives with relevant anatomical and classification misconceptions."
+      ],
+      "uncertain": [
+        "The reference supports an approximately 90-centimeter, hornless early ceratopsian and the differing preservation of two skeletons. Two-legged movement and beak use remain reconstructions; the exact plants eaten are not established."
+      ],
+      "level1Differences": []
+    },
+    "bagaceratops": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Bagaceratops (Wikipedia, independently read through MediaWiki extracts API)",
+          "url": "https://en.wikipedia.org/wiki/Bagaceratops"
+        },
+        {
+          "title": "New protoceratopsid specimens improve the age correlation of the Upper Cretaceous Gobi Desert strata (Czepinski, 2020; journal abstract)",
+          "url": "https://www.app.pan.pl/article/item/app007012019.html"
+        }
+      ],
+      "fixes": [
+        "Restored explicit uncertainty about precise rock ages at both levels, consistent with the correlation study and Level 1.",
+        "Qualified the Chinese record as skulls assigned to Bagaceratops, reflecting the synonymy interpretation summarized in the reference.",
+        "Replaced weak quiz alternatives with misconceptions about growth, food processing, preserved joints, and age correlation."
+      ],
+      "uncertain": [
+        "The Chinese occurrence follows the assignment of Magnirostris material to Bagaceratops rather than an independent, undisputed genus identification.",
+        "The 2020 abstract favors an evolutionary transition for the unusual Uuden Sair specimen but also considers dispersal and other explanations; the open question appropriately remains unresolved."
+      ],
+      "level1Differences": []
+    },
+    "bisticeratops": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Bisticeratops (Wikipedia, independently read through MediaWiki extracts API)",
+          "url": "https://en.wikipedia.org/wiki/Bisticeratops"
+        },
+        {
+          "title": "HU professor helps name, describe new horned dinosaur from American Southwest (Harrisburg University, August 22, 2022)",
+          "url": "https://www.harrisburgu.edu/news/hu-professor-helps-name-describe-new-horned-dinosaur-from-american-southwest/"
+        }
+      ],
+      "fixes": [
+        "Described the sole skull as mostly complete with missing bones, matching both independently read accounts.",
+        "Removed an unsupported claim about how the brow-horn cast formed; the sources establish a cast, not its production process.",
+        "Added the institutionally supported age of about 74 million years to Level 3 and cited the university account at both levels.",
+        "Improved quiz alternatives concerning the cast, missing frill bone, body-length evidence, and identification."
+      ],
+      "uncertain": [
+        "Body length and proportions remain estimates from relatives because only the skull is known; Harrisburg University supports Level 1's approximate 5-to-6-meter estimate.",
+        "Bite size and placement suggest a tyrannosaurid, but the exact animal is uncertain. Healing supports survival after some bites, not after every mark.",
+        "The missing frill bones and single specimen leave adult frill outlines and individual variation unresolved."
+      ],
+      "level1Differences": []
+    },
+    "leptoceratops": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Leptoceratops (Wikipedia, independently read through MediaWiki extracts API)",
+          "url": "https://en.wikipedia.org/wiki/Leptoceratops"
+        },
+        {
+          "title": "Dental microwear reveals mammal-like chewing in the neoceratopsian dinosaur Leptoceratops gracilis (PeerJ; full text through NCBI BioC)",
+          "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC4941762/ascii"
+        }
+      ],
+      "fixes": [
+        "Specified that particles dragged across teeth produced scratches, as explained in the tooth-wear study.",
+        "Corrected the Level 3 motion sequence: the proposed stroke begins upward and backward, then becomes more directly backward.",
+        "Added the proposed smooth transfer between jaw muscle groups as a mechanism, explicitly labeled as an interpretation.",
+        "Clarified 100-times magnification as apparent linear enlargement, not an unspecified increase in surface area.",
+        "Replaced the open question with the study's unresolved issue of how widely related dinosaurs shared this chewing motion.",
+        "Improved quiz alternatives and supplied the primary study's actual title."
+      ],
+      "uncertain": [
+        "Quantitative microwear evidence comes chiefly from CMN 8889; other material provides qualitative support rather than a second full measurement sample.",
+        "The primary study notes disputed assignment of the isolated YPM teeth to Leptoceratops versus another leptoceratopsid. Those teeth do not independently establish a broader species sample.",
+        "Scratch paths constrain jaw movement, but they do not establish the preferred plant species or the full distribution of this chewing mechanism."
+      ],
+      "level1Differences": []
+    }
+  }
+}

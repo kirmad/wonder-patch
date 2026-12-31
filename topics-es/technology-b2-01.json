@@ -1,0 +1,349 @@
+{
+  "variables-in-code": {
+    "name": "Recordar valores con variables",
+    "summary": "Una variable ayuda a un juego a recordar tu puntaje.",
+    "sections": {
+      "s1": [
+        "En un juego, atrapas estrellas para ganar puntos.",
+        "El código usa una variable llamada score."
+      ],
+      "s2": [
+        "El juego empieza con tu puntaje en cero.",
+        "Cada estrella que atrapas suma un punto."
+      ],
+      "s3": [
+        "El valor es el número que representa el nombre.",
+        "Después de dos estrellas, el valor es dos.",
+        "El nombre score no cambia cuando cambian los puntos."
+      ],
+      "s4": [
+        "Atrapa solo una estrella en un juego nuevo.",
+        "Revisa que el puntaje pase de cero a uno."
+      ],
+      "s5": [
+        "Tu juego puede recordar más de una cosa.",
+        "Usa otra variable para contar llaves en vez de puntos."
+      ]
+    },
+    "facts": [
+      {"label": "Puntaje inicial", "value": "El puntaje es cero antes de atrapar estrellas."},
+      {"label": "Dos tareas", "value": "Distintas variables pueden contar puntos y llaves."}
+    ],
+    "words": {
+      "variable": "Un nombre en el código que representa un valor",
+      "valor": "Un número u otro dato"
+    },
+    "quiz": [
+      {"q": "¿Cómo se llama la variable de los puntos?", "choices": ["estrellas", "score", "llaves"], "why": "El juego usa score para nombrar el total de puntos."},
+      {"q": "¿Cuál es el puntaje después de dos estrellas?", "choices": ["Cero", "Uno", "Dos"], "why": "Cada una de las dos estrellas suma un punto."},
+      {"q": "¿Qué no cambia cuando cambian los puntos?", "choices": ["El nombre de la variable", "El total de puntos", "La cantidad de estrellas"], "why": "El nombre sigue siendo score cuando aumenta el número."}
+    ],
+    "tryIt": "Escribe score y marca tres estrellas imaginarias a su lado."
+  },
+  "coding-decisions": {
+    "name": "Cuando el código elige",
+    "summary": "El código puede buscar una llave antes de abrir una puerta.",
+    "sections": {
+      "s1": [
+        "Tu personaje se detiene ante una puerta cerrada.",
+        "El juego revisa si tu personaje tiene una llave."
+      ],
+      "s2": [
+        "Si el personaje tiene una llave, la puerta se abre.",
+        "Si no tiene llave, la puerta sigue cerrada."
+      ],
+      "s3": [
+        "Una condición es una regla que revisa el código.",
+        "Aquí, la regla pregunta si el personaje tiene llave.",
+        "El juego sigue la regla sin adivinar lo que quieres.",
+        "Dibuja dos flechas desde la pregunta, una por cada respuesta."
+      ],
+      "s4": [
+        "Prueba la misma puerta con llave y sin llave.",
+        "Revisa que la puerta solo se abra con llave."
+      ],
+      "s5": [
+        "Puedes agregar una pista cuando la puerta siga cerrada.",
+        "La pista puede mandar a tu personaje a buscar llaves."
+      ]
+    },
+    "facts": [
+      {"label": "Llave encontrada", "value": "El juego abre la puerta cuando tienes la llave."},
+      {"label": "Sin llave", "value": "La misma regla deja la puerta cerrada sin llave."}
+    ],
+    "words": {
+      "condición": "Una regla que el código revisa antes de elegir un paso"
+    },
+    "quiz": [
+      {"q": "¿Qué revisa el juego junto a la puerta?", "choices": ["Si llueve", "Si saltas", "Si tienes una llave"], "why": "La regla revisa si tu personaje tiene una llave."},
+      {"q": "¿Qué pasa si no tienes una llave?", "choices": ["La puerta sigue cerrada", "La puerta se abre", "La puerta se aleja"], "why": "El juego necesita la llave para abrir esta puerta."},
+      {"q": "¿Cómo elige el juego lo que pasa?", "choices": ["Adivina lo que quieres", "Revisa una regla", "Escoge al azar"], "why": "El juego revisa la condición en vez de adivinar."}
+    ],
+    "tryIt": "Dibuja ambas puertas: abierta con llave y cerrada sin ella."
+  },
+  "coding-loops": {
+    "name": "Bucles: hacer algo otra vez",
+    "summary": "Un bucle ayuda a un programa de dibujo a repetir movimientos.",
+    "sections": {
+      "s1": [
+        "Imagina un programa de dibujo con un lápiz móvil.",
+        "Un bucle le indica al lápiz repetir unos pasos."
+      ],
+      "s2": [
+        "El lápiz dibuja una línea mientras avanza hacia adelante.",
+        "Al final de la línea, gira hacia la derecha."
+      ],
+      "s3": [
+        "Indica al bucle que repita esos pasos cuatro veces.",
+        "El lápiz avanza la misma distancia cada vez.",
+        "Cada giro equivale a un cuarto de vuelta.",
+        "La cuarta línea termina donde empieza la primera.",
+        "Ahora el dibujo tiene cuatro lados y esquinas cuadradas."
+      ],
+      "s4": [
+        "Dale una regla de parada al bucle, salvo que deba continuar.",
+        "Aquí, repetir los pasos cuatro veces es la regla de parada."
+      ],
+      "s5": [
+        "En otros dibujos puedes repetir el bucle a propósito.",
+        "Una imagen animada puede repetirse hasta que la cierres."
+      ]
+    },
+    "facts": [
+      {"label": "Una vuelta", "value": "Cada vuelta de este bucle dibuja un lado."},
+      {"label": "Igual longitud", "value": "El lápiz avanza la misma distancia en cada lado."}
+    ],
+    "words": {
+      "bucle": "Una manera de hacer los mismos pasos otra vez",
+      "regla de parada": "Una regla que indica cuándo termina el bucle"
+    },
+    "quiz": [
+      {"q": "¿Cuántas veces se repite el bucle del cuadrado?", "choices": ["Cuatro veces", "Dos veces", "Seis veces"], "why": "El lápiz dibuja un lado en cada vuelta."},
+      {"q": "¿Qué hace justo después de dibujar cada línea?", "choices": ["Gira a la izquierda", "Retrocede", "Gira a la derecha"], "why": "El lápiz gira a la derecha en cada esquina."},
+      {"q": "¿Qué detiene el bucle que dibuja el cuadrado?", "choices": ["Un nuevo color de lápiz", "Terminar cuatro vueltas", "Dibujar la primera línea"], "why": "En cuatro vueltas se terminan todos los lados."}
+    ],
+    "tryIt": "Traza un cuadrado y di «avanza, gira» en cada lado."
+  },
+  "functions-in-code": {
+    "name": "Darles un nombre a varios pasos",
+    "summary": "Un grupo de pasos con nombre puede volver a dibujar cuadrados.",
+    "sections": {
+      "s1": [
+        "Puedes ponerles un nombre a varios pasos para dibujar.",
+        "En código, este grupo de pasos es una función."
+      ],
+      "s2": [
+        "Llama DibujaCuadrado a tu función y dale pasos.",
+        "Sus pasos dibujan cuatro lados de la misma longitud.",
+        "Después de cada lado, el lápiz gira a la derecha.",
+        "Cada giro equivale a un cuarto de vuelta.",
+        "Una entrada indica al lápiz qué longitud tiene cada lado."
+      ],
+      "s3": [
+        "Escribir esos pasos todavía no dibuja nada.",
+        "Para dibujar un cuadrado, el código debe llamar la función.",
+        "Una llamada usa su nombre y le da una longitud."
+      ],
+      "s4": [
+        "Prueba una llamada con una longitud de lado corta.",
+        "Revisa que los cuatro lados tengan esa longitud."
+      ],
+      "s5": [
+        "Llama otra vez a DibujaCuadrado con un lado más largo.",
+        "Ahora los mismos pasos hacen un cuadrado más grande."
+      ]
+    },
+    "facts": [
+      {"label": "Listos para usar", "value": "Los pasos esperan hasta que el código los llame."},
+      {"label": "Distintos tamaños", "value": "La misma función puede dibujar cuadrados pequeños y grandes."}
+    ],
+    "words": {
+      "función": "Un grupo de pasos que el código puede ejecutar otra vez",
+      "entrada": "Información que le das al código",
+      "llamada": "Una petición en el código para ejecutar una función"
+    },
+    "quiz": [
+      {"q": "¿Qué le indica la entrada a DibujaCuadrado?", "choices": ["Dónde está el papel", "Qué color usar", "Qué longitud tiene cada lado"], "why": "Esta entrada le indica al lápiz cuánto debe avanzar."},
+      {"q": "¿Cuándo se ejecutan por primera vez los pasos?", "choices": ["Cuando el código los llama", "Cuando los escribes", "Cuando el cuadrado está terminado"], "why": "Escribir los pasos los prepara, pero no los ejecuta."},
+      {"q": "¿Cómo puede DibujaCuadrado hacer un cuadrado más grande?", "choices": ["Usa un lado más corto", "Usa un lado más largo", "Usa un lado de igual longitud"], "why": "Con una entrada mayor, los mismos pasos dibujan lados más largos."}
+    ],
+    "tryIt": "Pídele a alguien que dibuje cuadrados con lados de dos longitudes."
+  },
+  "arrays-and-lists": {
+    "name": "Guardar una lista ordenada en código",
+    "summary": "Un juego puede guardar tus cosas en una lista ordenada.",
+    "sections": {
+      "s1": [
+        "Imagina tres objetos en la mochila de tu juego.",
+        "La lista tiene un mapa, una llave y un sombrero."
+      ],
+      "s2": [
+        "Un arreglo puede guardar objetos en orden.",
+        "Primero va el mapa, luego la llave y después el sombrero."
+      ],
+      "s3": [
+        "En código, un índice indica dónde está cada objeto.",
+        "Nuestro juego usa el cero para la primera posición.",
+        "Así, el mapa tiene cero, la llave uno y el sombrero dos."
+      ],
+      "s4": [
+        "Revisa cómo numera tu código la primera posición.",
+        "Algunos códigos empiezan en uno en lugar de cero."
+      ],
+      "s5": [
+        "Piensa qué pasa cuando dos objetos cambian de lugar.",
+        "Si el mapa y la llave cambian, la llave va primero."
+      ]
+    },
+    "facts": [
+      {"label": "Primer objeto", "value": "En este juego, el mapa empieza en el índice cero."},
+      {"label": "Numeración", "value": "La primera posición no siempre empieza con el uno."}
+    ],
+    "words": {
+      "arreglo": "Una forma de guardar objetos en posiciones numeradas",
+      "índice": "El número que indica la posición de un objeto"
+    },
+    "quiz": [
+      {"q": "¿Qué objeto está primero en la lista del juego?", "choices": ["El sombrero", "El mapa", "La llave"], "why": "El mapa va antes de la llave y el sombrero."},
+      {"q": "¿Qué número tiene la primera posición en este juego?", "choices": ["Cero", "Dos", "Uno"], "why": "Este juego empieza su numeración en cero."},
+      {"q": "¿Qué va primero si el mapa y la llave cambian?", "choices": ["El sombrero", "El mapa", "La llave"], "why": "La llave ocupa el lugar que tenía el mapa."}
+    ],
+    "tryIt": "Alinea tres crayones y numéralos empezando por el cero."
+  },
+  "debugging-code": {
+    "name": "Encontrar y corregir un error",
+    "summary": "La depuración ayuda a encontrar por qué falla un juego.",
+    "sections": {
+      "s1": [
+        "Tu personaje del juego necesita girar a la derecha.",
+        "Gira a la izquierda y choca contra una pared.",
+        "Ese giro equivocado es una pista de un error.",
+        "Buscar y corregir errores se llama depuración."
+      ],
+      "s2": [
+        "Sigue cada paso del personaje antes del choque.",
+        "El personaje llega a la esquina antes de girar a la izquierda."
+      ],
+      "s3": [
+        "Busca el paso que le indica cómo girar.",
+        "El código dice izquierda, pero necesita decir derecha.",
+        "Puede haber un error aunque todo esté bien escrito."
+      ],
+      "s4": [
+        "Cambia solo el giro de izquierda a derecha.",
+        "Empieza en el mismo lugar y prueba otra vez.",
+        "Revisa si ese único cambio evita el choque."
+      ],
+      "s5": [
+        "Prueba otro camino después de corregir el giro equivocado.",
+        "Esa prueba puede mostrar si otros giros aún funcionan."
+      ]
+    },
+    "facts": [
+      {"label": "Primera pista", "value": "El personaje llega a la esquina, pero gira a la izquierda."},
+      {"label": "Un cambio", "value": "Cambiar solo el giro te permite probar ese paso."}
+    ],
+    "words": {
+      "error": "Un problema que hace que el código haga algo equivocado",
+      "depuración": "Encontrar por qué falla el código y corregirlo"
+    },
+    "quiz": [
+      {"q": "¿Hacia dónde necesita girar el personaje?", "choices": ["A la izquierda", "Hacia atrás", "A la derecha"], "why": "El plan es girar a la derecha, pero el código dice izquierda."},
+      {"q": "¿Qué cambias primero para probar tu idea?", "choices": ["El lugar de inicio", "Solo el giro", "Todo el camino"], "why": "Cambiar solo el giro ayuda a comprobar esa idea."},
+      {"q": "¿Puede el código tener un error sin faltas de escritura?", "choices": ["Sí, un paso puede estar equivocado", "No, todos los errores son de escritura", "No, todos los pasos claros son correctos"], "why": "Izquierda está bien escrito, pero indica la dirección equivocada."}
+    ],
+    "tryIt": "Sigue un camino en papel y encierra un giro equivocado."
+  },
+  "robot-actuators": {
+    "name": "Piezas que hacen mover a los robots",
+    "summary": "Un actuador ayuda a un robot a mover una pieza.",
+    "sections": {
+      "s1": [
+        "Imagina un carrito robot que rueda sobre ruedas.",
+        "Un motor hace girar una rueda del carrito.",
+        "Ese motor es un tipo de actuador."
+      ],
+      "s2": [
+        "Un sensor puede detectar una pared adelante.",
+        "Los controles usan código para elegir la velocidad del motor.",
+        "Pueden usar la información del sensor para frenar el motor.",
+        "El sensor detecta la pared, pero el motor cambia el movimiento."
+      ],
+      "s3": [
+        "En un dibujo, pon flechas entre las piezas del robot.",
+        "Dibuja una flecha desde el sensor hasta los controles.",
+        "Sigue la orden «más despacio» desde los controles hasta el motor.",
+        "Entonces el motor hace girar la rueda más despacio."
+      ],
+      "s4": [
+        "Mantén los dedos lejos de las ruedas que puedan girar.",
+        "Usa un dibujo para explorar las piezas con seguridad."
+      ],
+      "s5": [
+        "Un brazo robótico también usa piezas que producen movimiento.",
+        "Un motor allí puede ayudar a levantar el brazo."
+      ]
+    },
+    "facts": [
+      {"label": "Detectar", "value": "Un sensor puede avisarle al robot sobre una pared."},
+      {"label": "Mover", "value": "Un motor usa energía para hacer girar una rueda."}
+    ],
+    "words": {
+      "actuador": "Una pieza que mueve algo en una máquina",
+      "sensor": "Una pieza que detecta algo y envía información",
+      "orden": "Una instrucción que indica a una máquina qué hacer"
+    },
+    "quiz": [
+      {"q": "¿Qué pieza puede detectar una pared adelante?", "choices": ["El sensor", "El motor", "La rueda"], "why": "El sensor detecta la pared y envía esa información."},
+      {"q": "¿Adónde va la orden «más despacio»?", "choices": ["A la pared", "Al sensor", "Al motor"], "why": "Los controles le indican al motor cambiar el movimiento de la rueda."},
+      {"q": "¿Qué pieza hace girar una rueda de este robot?", "choices": ["El sensor", "El motor", "La pared"], "why": "El motor hace que la rueda gire o vaya más despacio."}
+    ],
+    "tryIt": "Dibuja una rueda de robot y señala su motor."
+  },
+  "robot-end-effectors": {
+    "name": "Pinzas y otras herramientas de robots",
+    "summary": "La herramienta de un brazo robótico se adapta a su tarea.",
+    "sections": {
+      "s1": [
+        "Un brazo robótico puede tener una herramienta en la punta.",
+        "Esa herramienta se llama efector final."
+      ],
+      "s2": [
+        "Una pinza es una herramienta que sujeta cosas.",
+        "No necesita tener la forma de una mano."
+      ],
+      "s3": [
+        "Una ventosa puede levantar una lámina lisa de plástico.",
+        "El aire sale del espacio entre ventosa y lámina.",
+        "Su borde se ajusta a la lámina e impide entrar aire.",
+        "Entonces el aire de afuera empuja más fuerte que el interior.",
+        "Ese empuje mantiene la ventosa pegada a la lámina.",
+        "Una pinza suave puede doblarse alrededor de una fresa.",
+        "Si la sujeta con cuidado, puede evitar aplastar la fruta."
+      ],
+      "s4": [
+        "Mira la forma de lo que levanta el robot.",
+        "Piensa si puede doblarse o romperse con facilidad."
+      ],
+      "s5": [
+        "Algunos brazos robóticos pintan en vez de levantar cosas.",
+        "Una herramienta que rocía pintura sirve para esa tarea."
+      ]
+    },
+    "facts": [
+      {"label": "Lámina lisa", "value": "Una ventosa puede sujetar una lámina lisa de plástico."},
+      {"label": "Fruta suave", "value": "Una pinza suave puede sujetar una fresa sin apretar fuerte."}
+    ],
+    "words": {
+      "efector final": "Una herramienta en la punta de un brazo robótico",
+      "pinza": "Una herramienta robótica que agarra y sujeta cosas",
+      "ventosa": "Una copa que se pega por el empuje del aire exterior"
+    },
+    "quiz": [
+      {"q": "¿Dónde va un efector final?", "choices": ["Debajo de una rueda del robot", "Dentro de la batería del robot", "En la punta de un brazo robótico"], "why": "La herramienta de la punta hace el trabajo del robot."},
+      {"q": "¿Qué herramienta puede sujetar una fresa con cuidado?", "choices": ["Una pinza suave", "Un rociador de pintura", "Una rueda dura"], "why": "Una pinza suave puede doblarse alrededor de la fresa."},
+      {"q": "¿Qué puede levantar la ventosa en este ejemplo?", "choices": ["Un montón de arena", "Una lámina lisa de plástico", "Una bolsa de red abierta"], "why": "El borde de la ventosa se ajusta a la lámina lisa."}
+    ],
+    "tryIt": "Dibuja una herramienta robótica para levantar una fresa imaginaria."
+  }
+}

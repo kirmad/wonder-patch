@@ -1,0 +1,502 @@
+{
+  "electrical-insulators": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A lamp cord can hide two metal wires.",
+          "Each wire has its own layer of insulation, a covering that resists moving charge.",
+          "The cord can also have a tough outer jacket.",
+          "The inner coverings keep the metal wires from touching each other."
+        ],
+        "s2": [
+          "An electric current is a flow of electric charge.",
+          "A conductor lets charge move easily, so metal makes a useful path.",
+          "In most plastics, very few charges can travel freely.",
+          "That is why plastic can keep current from taking an unwanted path."
+        ],
+        "s3": [
+          "Glass or ceramic pieces can support overhead wires.",
+          "These pieces separate the wire from the metal tower.",
+          "The tower can hold the wire up without giving current an easy path down.",
+          "From far away, some of these supports look like rows of saucers."
+        ],
+        "s4": [
+          "Draw two metal lines side by side to stand for the wires inside a cord.",
+          "Give each line its own colored coat.",
+          "On your drawing, mark where the metal could touch if both coats were missing.",
+          "Use only your picture, and tell a trusted adult if you notice a damaged cord."
+        ],
+        "s5": [
+          "Even air usually acts as an insulator, a material that charge moves through poorly.",
+          "A wide enough gap can help prevent current from crossing between wires.",
+          "But during a thunderstorm, charge can cross a large gap in the air.",
+          "Lightning shows that an insulator does not block current under every condition."
+        ]
+      },
+      "words": {
+        "insulation": "Material used to keep charge from following an unwanted path",
+        "current": "Flow of electric charge",
+        "conductor": "Material that allows charge to move easily",
+        "insulator": "Material that electric charge moves through poorly"
+      },
+      "quiz": [
+        {"q": "Why can two coated wires rest side by side inside a cord?", "choices": ["Their coatings keep the metal apart.", "Their coatings carry charge between the wires.", "Their outer jacket alone separates the metal cores."], "answer": 0, "why": "The separate coatings keep the metal cores from making contact."},
+        {"q": "What job does a glass support do on a tower?", "choices": ["It gives current a path down the tower.", "It holds the line away from the tower's metal.", "It connects two metal wires so current can pass."], "answer": 1, "why": "Glass can hold the wire without conducting current easily."},
+        {"q": "What does lightning show about air?", "choices": ["Air carries current whenever wires are nearby.", "Air blocks current even during a storm.", "Air can carry current under some conditions."], "answer": 2, "why": "Air usually insulates, but charge can cross it during lightning."},
+        {"q": "Which pair would switch the usual jobs inside a cord?", "choices": ["A plastic core and a copper coat", "A copper core and a plastic coat", "A metal core and a rubber coat"], "answer": 0, "why": "Plastic resists current, while copper lets charge move easily."}
+      ],
+      "howWeKnow": [
+        "Descriptions of power lines show glass or ceramic supports separating wires from metal towers.",
+        "Measurements show that current through an insulator can rise sharply under a strong electrical push."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Insulator (electricity)", "url": "https://en.wikipedia.org/wiki/Insulator_(electricity)"},
+        {"title": "Wikipedia: Dielectric strength", "url": "https://en.wikipedia.org/wiki/Dielectric_strength"},
+        {"title": "National Weather Service: Lightning Science Overview", "url": "https://www.weather.gov/safety/lightning-science-overview"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Inside many lamp cords, separate plastic sleeves wrap the individual metal wires.",
+          "The sleeves keep the wires from forming an unintended connection.",
+          "Resistivity measures how strongly a material itself opposes electric current.",
+          "Plastic has much higher resistivity than the copper inside a typical cord.",
+          "A separate outer jacket can protect the sleeves from wear."
+        ],
+        "s2": [
+          "Electrons are tiny particles with negative electric charge.",
+          "Voltage is the difference in electrical energy per unit of charge between two points.",
+          "Some electrons in copper can move through the metal when a voltage is applied.",
+          "In a typical insulator, few charges are free to travel through the material.",
+          "That difference explains why most current follows the copper rather than crossing the sleeve."
+        ],
+        "s3": [
+          "Some overhead lines hang from strings of glass or ceramic discs.",
+          "The strings separate the live wire from the tower that supports it.",
+          "The ridges make the route along the surface longer than a straight path.",
+          "Dirt and moisture can make a surface easier for charge to cross.",
+          "A standard suspension disc can be about 25 centimeters wide.",
+          "In one salt fog experiment, coated glass samples insulated better than uncoated samples."
+        ],
+        "s4": [
+          "Sketch a smooth support and another with deep ridges.",
+          "Give your drawings the same straight distance between their top and bottom.",
+          "Trace the surface route on each drawing with a pencil.",
+          "Compare the lengths to see how shape can change the route without changing the material.",
+          "Use drawings only, and leave all power lines and damaged cords alone."
+        ],
+        "s5": [
+          "An electric field describes the force that each unit of positive charge would feel at a location.",
+          "Electrical breakdown is the sudden rise in current when a strong field makes an insulator conduct.",
+          "Dielectric strength is the electric field a sample can withstand before breakdown under stated test conditions.",
+          "Engineers can report dielectric strength in volts per millimeter, a unit of field strength.",
+          "Defects can make real samples break down at weaker fields than ideal material would."
+        ]
+      },
+      "words": {
+        "resistivity": "How strongly a material itself opposes electric current",
+        "electrons": "Tiny particles carrying negative electric charge",
+        "voltage": "Difference in electrical energy per unit of charge between two points",
+        "electric field": "Electrical force per unit of positive charge at a location, including its direction",
+        "electrical breakdown": "Sudden conduction caused by a strong electric field in an insulator",
+        "dielectric strength": "Field strength a material can withstand before breakdown"
+      },
+      "quiz": [
+        {"q": "Two sleeves have the same size, but one material has higher resistivity. Which should pass less current at the same voltage?", "choices": ["The sleeve with lower resistivity", "The sleeve with higher resistivity", "Neither, because the sleeves have equal size"], "answer": 1, "why": "Higher resistivity means the material opposes current more strongly when the dimensions match."},
+        {"q": "Why might a ridged support do better than a smooth one of the same height in damp, dirty conditions?", "choices": ["Its surface route is longer.", "Its surface route is shorter.", "Its height alone determines surface current."], "answer": 0, "why": "The ridges lengthen the path that leakage current would have to follow along the surface."},
+        {"q": "What would best show that a sample had undergone electrical breakdown?", "choices": ["Its current slowly fell as the field rose.", "Its current stayed tiny at all tested fields.", "Its current rose suddenly at a strong field."], "answer": 2, "why": "Breakdown turns a poor path for charge into a much easier one."},
+        {"q": "Two samples have the same shape and material, but one contains tiny defects. Which result would you predict?", "choices": ["The flawed sample will always need a stronger field.", "The flawed sample may break down at a weaker field.", "The two samples must break down at exactly the same field."], "answer": 1, "why": "Small flaws can reduce the field strength a real sample withstands."},
+        {"q": "At the same voltage, a support passes more current when dirty and wet than when clean and dry. What does this suggest?", "choices": ["Surface conditions helped charge cross.", "Cleaning made the surface an easier path.", "Surface conditions had no effect on current."], "answer": 0, "why": "With voltage held constant, the changed surface conditions provide an explanation for the changed current."}
+      ],
+      "howWeKnow": [
+        "Breakdown tests reveal how much electric field a sample withstands before current rises suddenly.",
+        "Researchers measured current in a salt fog chamber to compare coated and uncoated glass insulators."
+      ],
+      "openQuestion": "Which coatings will best limit unwanted current over decades where outdoor insulators face salt spray and repeated wetting?",
+      "sources": [
+        {"title": "Wikipedia: Insulator (electricity)", "url": "https://en.wikipedia.org/wiki/Insulator_(electricity)"},
+        {"title": "Wikipedia: Dielectric strength", "url": "https://en.wikipedia.org/wiki/Dielectric_strength"},
+        {"title": "Crossref: Experimental Study of the Leakage Current in Coated Insulators Under Salt-Fog Conditions (publisher abstract)", "url": "https://api.crossref.org/works/10.21439/jme.v2i3.27"}
+      ]
+    }
+  },
+  "batteries": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Look for a plus or minus mark on a picture of a battery.",
+          "A terminal is a place where a battery connects to a circuit.",
+          "The marks tell you which terminal is which.",
+          "The two terminals do different jobs when the battery runs a device."
+        ],
+        "s2": [
+          "A battery stores energy in the materials inside it.",
+          "A chemical reaction turns some substances into different substances inside a working battery.",
+          "A circuit is a path that charge can follow.",
+          "Turning on a flashlight closes the path through its light."
+        ],
+        "s3": [
+          "Batteries let some devices work far from wall outlets.",
+          "A flashlight and a watch can use batteries of different shapes.",
+          "Some watches use a small, flat button battery.",
+          "Leave any loose button battery alone and tell an adult."
+        ],
+        "s4": [
+          "Find a flashlight picture and draw a switch beside it.",
+          "Draw a gap to show the switch is off.",
+          "Then draw that gap closed in a second picture.",
+          "Predict which picture shows a path that lets the battery light the flashlight."
+        ],
+        "s5": [
+          "Some batteries are built so a charger can reverse much of their chemical change.",
+          "To recharge is to put energy back into a battery designed for it.",
+          "A charger gets that energy from another source.",
+          "As a rechargeable battery ages, it may not run a device as long."
+        ]
+      },
+      "words": {
+        "terminal": "Connection point for a battery and a circuit",
+        "chemical reaction": "A change that turns materials into different substances",
+        "circuit": "A path that electric charge can follow",
+        "recharge": "Use energy to restore a battery made to be used again"
+      },
+      "quiz": [
+        {"q": "Why can a battery flashlight work away from an outlet?", "choices": ["Its light stores all the energy it needs.", "Its battery stores energy in its materials.", "Closing its switch creates energy."], "answer": 1, "why": "Chemical changes in the battery let it supply energy to the light."},
+        {"q": "What happens when the flashlight switch leaves a gap?", "choices": ["Charge keeps flowing because the battery stores energy.", "Charge flows more easily through the shorter wire.", "Charge cannot keep flowing through the light's path."], "answer": 2, "why": "The switch interrupts the connection the light needs."},
+        {"q": "What does a charger supply to a rechargeable battery?", "choices": ["Energy for reversing much of the chemical change", "Extra energy without changing the materials inside", "Energy that makes the battery discharge faster"], "answer": 0, "why": "Charging uses energy from another source to restore the battery's ability to supply energy."},
+        {"q": "After full charging, which change could suggest battery aging under the same conditions?", "choices": ["It runs the same device for the same time.", "It runs the same device for less time.", "It runs the same device for more time."], "answer": 1, "why": "Repeated use can change battery materials in ways that charging does not undo."}
+      ],
+      "howWeKnow": [
+        "Researchers compare battery materials before and after the battery supplies energy.",
+        "Changes remaining after recharging help explain why an older battery may run a device less long."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "U.S. Department of Energy: DOE Explains Batteries", "url": "https://www.energy.gov/science/doe-explainsbatteries"},
+        {"title": "National Capital Poison Center: Safety Tips for Button Batteries", "url": "https://www.poison.org/battery/tips"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "The first battery dates to 1800, long before today's portable devices.",
+          "Electrons are negatively charged particles that can move through the circuit outside the battery.",
+          "An electrode is a part of a battery where chemical changes exchange electrons.",
+          "The two electrodes do not have the same tendency to give up electrons.",
+          "Their chemical differences help the battery supply electrical energy."
+        ],
+        "s2": [
+          "Discharge means that a battery is delivering stored energy.",
+          "During discharge, reactions at one electrode release electrons into the circuit.",
+          "Reactions at the other electrode take in electrons from the circuit.",
+          "Ions are atoms or groups of atoms with an electric charge.",
+          "The electrolyte is the material inside the battery that lets ions move.",
+          "Ion movement inside the battery lets the reactions continue as electrons move through the outside circuit."
+        ],
+        "s3": [
+          "Rechargeable batteries can power portable devices or store energy for the electrical grid.",
+          "On a grid, stored energy can be useful when demand rises above what other sources supply.",
+          "A battery in a watch serves a much smaller device.",
+          "A swallowed button battery needs urgent medical help, even if the person feels fine.",
+          "Tell a trusted adult immediately if someone may have swallowed one."
+        ],
+        "s4": [
+          "Draw two electrodes with the electrolyte between them.",
+          "Draw a separate path outside the battery through a picture of a lamp.",
+          "Use one color for electrons traveling along the outside path.",
+          "Use a different color for ions moving through the electrolyte.",
+          "Erase part of the outside path and explain why the lamp would stop receiving energy."
+        ],
+        "s5": [
+          "In a rechargeable battery, a charger supplies energy to drive discharge reactions largely in reverse.",
+          "Some changes within the battery are not undone during charging.",
+          "Over many uses, these lasting changes can affect the structure of the electrodes.",
+          "Capacity is the amount of electric charge a battery can deliver under specified conditions.",
+          "Capacity can be reported in ampere-hours, combining current with the time it flows.",
+          "For example, one ampere flowing for two hours delivers two ampere-hours of charge.",
+          "An older battery with lower capacity may run the same device for less time."
+        ]
+      },
+      "words": {
+        "electrode": "Part of a battery where chemical changes exchange electrons",
+        "electrons": "Tiny particles carrying negative electric charge",
+        "discharge": "Delivery of a battery's stored energy",
+        "ions": "Atoms or groups of atoms with an electric charge",
+        "electrolyte": "Material inside a battery that allows ions to move",
+        "capacity": "Amount of charge a battery can supply under specified conditions"
+      },
+      "quiz": [
+        {"q": "If ions could no longer move through the electrolyte, what would happen during discharge?", "choices": ["Electron flow through the device would eventually stop.", "Electron flow would continue unchanged through the outside wire.", "Electron flow would increase because ions no longer move."], "answer": 0, "why": "Sustained discharge needs charge movement inside the battery as well as outside it."},
+        {"q": "Why would cutting the outside path stop a lamp even if the electrolyte still worked?", "choices": ["The lamp would need ions to travel through its wire.", "The electrons would lack a continuous path through the lamp.", "The cut would remove all the battery's stored energy."], "answer": 1, "why": "Ion movement inside the battery cannot replace the electron path through the lamp."},
+        {"q": "Which comparison best tests whether repeated use reduced a battery's capacity?", "choices": ["Compare charge delivered using different devices at different temperatures.", "Compare the time the battery spends connected to different chargers.", "Measure the charge delivered after full charging, before and after many uses, under the same conditions."], "answer": 2, "why": "Keeping the measurement conditions the same makes a change in delivered charge meaningful."},
+        {"q": "A charger reverses most reactions, but an electrode still changes shape over many uses. Which explanation fits?", "choices": ["Some changes in the battery are not fully reversible.", "Recharging restores every part of the electrode exactly.", "Electrode structure cannot be affected by repeated use."], "answer": 0, "why": "Charging can restore much of the battery's stored energy without undoing every material change."},
+        {"q": "When would discharging a battery best help a grid meet rising demand?", "choices": ["When other sources already produce more than needed", "When other sources cannot supply all the power needed", "When demand is falling below the power already supplied"], "answer": 1, "why": "A battery can discharge to cover part of the gap between supply and demand."}
+      ],
+      "howWeKnow": [
+        "Battery researchers track chemical and structural changes in electrodes across repeated charging and discharging.",
+        "The changes that remain after charging help explain why a battery can lose capacity over time."
+      ],
+      "openQuestion": "Which electrode materials could let rechargeable batteries charge faster without losing capacity sooner?",
+      "sources": [
+        {"title": "U.S. Department of Energy: DOE Explains Batteries", "url": "https://www.energy.gov/science/doe-explainsbatteries"},
+        {"title": "Wikipedia: Electric battery", "url": "https://en.wikipedia.org/wiki/Electric_battery"},
+        {"title": "National Capital Poison Center: Safety Tips for Button Batteries", "url": "https://www.poison.org/battery/tips"}
+      ]
+    }
+  },
+  "static-electricity": {
+    "2": {
+      "sections": {
+        "s1": [
+          "An ordinary plastic comb might surprise you after it passes through dry hair.",
+          "Paper bits can jump toward it before it touches them.",
+          "Static electricity happens when positive and negative charges no longer balance in some place.",
+          "The comb can keep its extra charge for a while because charge moves poorly through plastic."
+        ],
+        "s2": [
+          "Electrons are tiny particles with a negative charge.",
+          "When hair and a plastic comb touch, some electrons can move onto the comb.",
+          "The paper can stay neutral, meaning its positive and negative charges still balance overall.",
+          "The comb nudges charges in the paper so opposite charges are a little closer to it.",
+          "That makes the pull stronger than the push."
+        ],
+        "s3": [
+          "Clothes can gain or lose electrons as pieces touch and separate in a dryer.",
+          "A sock and a shirt with opposite charges can cling together.",
+          "Two strands of hair with the same kind of charge can repel each other.",
+          "When something repels another thing, it pushes it away."
+        ],
+        "s4": [
+          "Put a few tiny paper scraps on a table.",
+          "Bring a plastic comb near the scraps and watch what happens.",
+          "Now pass the comb through dry hair and hold it about as close as before.",
+          "Compare how many scraps start moving each time before the comb touches any paper."
+        ],
+        "s5": [
+          "Damp air often makes the comb trick less noticeable.",
+          "Moisture can help built-up charge spread away.",
+          "In dry conditions, more charge may stay on the comb long enough to pull paper.",
+          "That is why the same comb may work better on one day than another."
+        ]
+      },
+      "words": {
+        "static electricity": "Effects of electric charge that has built up in a place",
+        "electrons": "Tiny particles carrying negative electric charge",
+        "neutral": "Having equal amounts of positive and negative charge overall",
+        "repel": "Push away"
+      },
+      "quiz": [
+        {"q": "Why can neutral paper move toward a charged comb?", "choices": ["Neutral paper has only positive charges.", "Opposite charges in the paper shift slightly closer to the comb.", "The paper must first touch the comb to gain charge."], "answer": 1, "why": "The closer opposite charges feel a stronger pull than the more distant charges feel a push."},
+        {"q": "What can happen to two hairs carrying the same kind of charge?", "choices": ["They can push apart.", "They must pull together.", "They must lose their charge at once."], "answer": 0, "why": "Charges of the same kind repel each other."},
+        {"q": "Why hold the comb at about the same distance each time?", "choices": ["Distance does not affect the comb's pull.", "A smaller gap always proves that the comb gained more charge.", "Changing the gap could also change how strongly the paper moves."], "answer": 2, "why": "Keeping the gap about the same makes it easier to compare the comb before and after rubbing."},
+        {"q": "What might happen when you repeat the comb trick on a damp day?", "choices": ["The charge might spread away sooner.", "Moisture might keep charge trapped on the comb longer.", "Damp air might make no difference to charge staying put."], "answer": 0, "why": "Moisture can make it harder for charge to stay built up."}
+      ],
+      "howWeKnow": [
+        "A comb demonstration shows that a charged object can pull paper without first touching it.",
+        "Educators at Science World report that humid conditions can make static demonstrations less reliable."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Science World: Static Electricity", "url": "https://www.scienceworld.ca/resource/static-electricity/"},
+        {"title": "OpenStax: Conductors and Insulators", "url": "https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A charge imbalance means positive and negative charge do not cancel in a region.",
+          "Static electricity describes the effects of such an imbalance when the charge has built up.",
+          "Contact charging is the movement of charge between surfaces that touch.",
+          "When the surfaces separate, each can keep a different amount of charge than it started with.",
+          "Rubbing lets fresh spots touch repeatedly, but rubbing is not required."
+        ],
+        "s2": [
+          "A piece of paper can be neutral, with positive and negative charges balanced overall.",
+          "Polarization means positive and negative charge shift slightly in opposite directions within an object.",
+          "Within each small region, a negatively charged comb shifts the paper's negative charge slightly farther away.",
+          "Opposite charge is then closer to the comb than like charge.",
+          "Electric forces are stronger closer up, so the pull wins even though the paper stays neutral."
+        ],
+        "s3": [
+          "Different fabrics can trade charge as they touch and separate in a dryer.",
+          "Clothes with opposite charges may pull against each other and cling.",
+          "An electrostatic discharge is a sudden movement of built-up charge.",
+          "A brief static shock near a doorknob can come from charge crossing the air gap.",
+          "That brief flow reduces the imbalance that caused it."
+        ],
+        "s4": [
+          "Set a few matching paper scraps on a table.",
+          "Count how many scraps move when you bring a plastic comb close without touching.",
+          "Repeat after passing the comb through dry hair.",
+          "Keep the comb at the same distance during your comparison.",
+          "Repeat your comparison and record whether the result is consistent.",
+          "The count compares the comb's effect, but it does not tell you the sign of its charge."
+        ],
+        "s5": [
+          "Humidity means the amount of water vapor in the air.",
+          "In more humid conditions, moisture on surfaces can help charge leak away.",
+          "The way surfaces meet can matter even when the material stays the same.",
+          "In 1910, an experiment found that bending cellulose inward or outward could change which sign of charge it gained.",
+          "Experiments like that show why the names of two materials alone cannot always predict the outcome."
+        ]
+      },
+      "words": {
+        "charge imbalance": "A region where positive and negative charge do not cancel",
+        "contact charging": "Transfer of charge when surfaces touch",
+        "neutral": "Having balanced positive and negative charge overall",
+        "polarization": "Slight separation of positive and negative charge within an object that can remain neutral overall",
+        "electrostatic discharge": "Sudden flow of charge that had built up",
+        "humidity": "Amount of water vapor in the air"
+      },
+      "quiz": [
+        {"q": "A positively charged rod replaces the negatively charged comb. What could happen to the same neutral paper?", "choices": ["It could still move toward the rod.", "It must move away because the rod's sign changed.", "It cannot move until it touches the rod."], "answer": 0, "why": "The paper polarizes in the opposite direction, still bringing opposite charge closer to the rod."},
+        {"q": "Why is it useful to repeat the comb test at the same gap?", "choices": ["Matching the gap guarantees that both trials have the same charge.", "Matching the gap removes one other reason for the scraps to move differently.", "Changing the gap would isolate the effect of rubbing more clearly."], "answer": 1, "why": "The strength of the electric force depends on distance as well as charge."},
+        {"q": "Two combs both pull paper across a gap. What can you conclude about their charges?", "choices": ["Both combs must have negative charge.", "Their charges must have opposite signs.", "The attraction alone does not reveal the signs."], "answer": 2, "why": "Positive and negative objects can both attract neutral paper by polarizing it."},
+        {"q": "A comb stops lifting scraps sooner in damp air. Which explanation fits?", "choices": ["Moisture allows built-up charge to escape more quickly.", "Moisture traps charge on the comb for longer.", "The charge remains unchanged, so humidity cannot matter."], "answer": 0, "why": "A quicker loss of charge leaves less pull on the scraps."},
+        {"q": "What does the bending experiment suggest about predicting contact charging?", "choices": ["The material's name is all you need.", "How the surface is shaped can affect the result.", "Flat and bent samples must behave alike."], "answer": 1, "why": "Bending the cellulose changed the result even though it remained cellulose."}
+      ],
+      "howWeKnow": [
+        "OpenStax uses the attraction of neutral paper to show how a shift within the paper can produce a pull.",
+        "Published contact-charging experiments report that changing a surface's curvature can change which sign of charge it gains."
+      ],
+      "openQuestion": "What determines which way charge moves when two surfaces made of the same material touch?",
+      "sources": [
+        {"title": "OpenStax: Conductors and Insulators", "url": "https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators"},
+        {"title": "Wikipedia: Triboelectric effect", "url": "https://en.wikipedia.org/wiki/Triboelectric_effect"},
+        {"title": "Wikipedia: Static electricity", "url": "https://en.wikipedia.org/wiki/Static_electricity"},
+        {"title": "Science World: Static Electricity", "url": "https://www.scienceworld.ca/resource/static-electricity/"}
+      ]
+    }
+  },
+  "generators": {
+    "2": {
+      "sections": {
+        "s1": [
+          "High above the ground, wind can make a set of blades turn.",
+          "A turbine uses moving air, water, or steam to turn its blades.",
+          "The blades pass their motion along to a generator.",
+          "The generator changes energy from the motion into electrical energy."
+        ],
+        "s2": [
+          "A coil is wire wrapped into loops.",
+          "In some generators, magnets move past a coil.",
+          "As a magnet moves, its effect on the coil changes.",
+          "That change can make electric charge flow if the wire has a complete path."
+        ],
+        "s3": [
+          "In a water power plant, moving water pushes a turbine's blades.",
+          "At some other plants, moving steam turns the blades instead.",
+          "Both kinds of blades can turn a shaft, a rod that carries the motion onward.",
+          "The source of the motion can change without changing the generator's basic job."
+        ],
+        "s4": [
+          "Look at a diagram of a wind turbine with its cover drawn open.",
+          "Find the blades and trace the path their motion takes toward the generator.",
+          "Check whether the diagram shows gears along the way.",
+          "Some designs use gears to turn the generator faster than the blades."
+        ],
+        "s5": [
+          "A fan's motor does a different job from a wind generator.",
+          "The motor uses electrical energy to spin the fan blades.",
+          "The wind turbine's blades spin because moving air pushes them.",
+          "A wind generator needs that motion to keep supplying electrical energy."
+        ]
+      },
+      "words": {
+        "turbine": "Machine with blades turned by moving air, water, or steam",
+        "coil": "Wire wrapped into loops",
+        "shaft": "Rod that passes turning motion between parts",
+        "motor": "Machine that can use electrical energy to make motion"
+      },
+      "quiz": [
+        {"q": "What provides the motion in a water power plant?", "choices": ["Water pushing the turbine's blades", "Electrical energy driving the turbine as a motor", "Steam turning the blades instead of flowing water"], "answer": 0, "why": "Moving water turns the blades, and their motion can drive the generator."},
+        {"q": "Why does a magnet moving past a coil help a generator work?", "choices": ["It connects the two ends of an open circuit.", "It changes the magnet's effect on the coil.", "It keeps the magnet's effect on the coil unchanged."], "answer": 1, "why": "The changing magnetic effect can drive charge around a complete path."},
+        {"q": "What is the job of the shaft between turning parts?", "choices": ["It changes electrical energy into motion by itself.", "It carries electric charge between stationary wires.", "It passes along the turning motion."], "answer": 2, "why": "The shaft links parts so the turbine can turn the generator."},
+        {"q": "How does a running fan motor use energy differently from a wind generator?", "choices": ["It changes air motion into electrical energy.", "It uses electrical energy to make its blades turn.", "It stores electrical energy while its blades spin."], "answer": 1, "why": "The motor uses electrical energy to make motion rather than using motion to supply electrical energy."}
+      ],
+      "howWeKnow": [
+        "Wind turbine diagrams show which parts pass motion from the blades to the generator.",
+        "Generator models show that turning a wire loop in a magnetic field can make charge flow."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "U.S. Department of Energy: How Do Wind Turbines Work?", "url": "https://www.energy.gov/eere/wind/how-do-wind-turbines-work"},
+        {"title": "OpenStax: Electric Generators", "url": "https://openstax.org/books/college-physics-2e/pages/23-5-electric-generators"},
+        {"title": "Wikipedia: Electric generator", "url": "https://en.wikipedia.org/wiki/Electric_generator"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A generator can turn the mechanical energy of a spinning shaft into electrical energy.",
+          "The rotor is the part of the generator that turns.",
+          "The stator is the part of the generator that stays still.",
+          "In one design, the rotor carries magnets past loops of wire on the stator.",
+          "In another design, the wire loops turn while the magnets stay still."
+        ],
+        "s2": [
+          "Magnetic flux measures how much magnetic field passes through a surface, such as a loop.",
+          "Voltage is the difference in electrical energy per unit of charge between two points.",
+          "Electromagnetic induction means producing a voltage when magnetic flux through a loop changes.",
+          "Turning a loop changes how much of the field passes through it.",
+          "The voltage can drive current when the loop is connected to a complete circuit.",
+          "Michael Faraday's experiments in 1831 and 1832 helped establish the connection between changing flux and voltage."
+        ],
+        "s3": [
+          "Wind turns blades partly because air pressure differs across each blade.",
+          "In some wind turbines, gears let the generator turn faster than the blades.",
+          "Direct drive connects the blades' turning parts to the generator without a gearbox.",
+          "Other power plants can use flowing water or steam to turn a generator.",
+          "The motion drives induction regardless of which of those sources turns the generator.",
+          "A 2024 model compared maintenance costs for 15-megawatt offshore turbines with direct drive or medium-speed gears.",
+          "A megawatt equals one million watts of power.",
+          "The model estimated lower direct-drive costs in three site cases, with repair access affecting the advantage."
+        ],
+        "s4": [
+          "Draw a loop of wire inside a magnetic field shown as parallel arrows.",
+          "Make one drawing with the face of the loop pointing along the arrows.",
+          "Then draw the loop edge-on to the arrows.",
+          "Compare how much field passes through the face in the two drawings.",
+          "Predict whether turning between the same positions in less time would produce a larger average voltage."
+        ],
+        "s5": [
+          "A loop sitting still in a steady magnetic field can have flux without producing a voltage.",
+          "In a simple spinning-loop generator, the flux rises and falls repeatedly.",
+          "The voltage reverses direction during each full turn.",
+          "Alternating current is current that repeatedly reverses direction.",
+          "That current can flow from the spinning-loop generator when it is connected to a complete circuit."
+        ]
+      },
+      "words": {
+        "rotor": "Part of a generator that turns",
+        "stator": "Part of a generator that stays still",
+        "magnetic flux": "Measure of how much magnetic field passes through a surface",
+        "electromagnetic induction": "Production of voltage by a change in magnetic flux",
+        "voltage": "Difference in electrical energy per unit of charge between two points",
+        "direct drive": "Connection that turns the generator without a gearbox",
+        "alternating current": "Electric current that repeatedly reverses direction"
+      },
+      "quiz": [
+        {"q": "The same nonzero flux change takes half the time in a coil. How does its average voltage magnitude change?", "choices": ["It halves.", "It stays the same.", "It doubles."], "answer": 2, "why": "Dividing the same nonzero change in magnetic flux by half the time doubles the average voltage magnitude."},
+        {"q": "What happens if the loop stops while the magnetic field stays steady?", "choices": ["The induced voltage falls to zero.", "The induced voltage remains because the field still passes through the loop.", "The induced voltage keeps reversing at the old rate."], "answer": 0, "why": "Flux can still pass through the loop, but it is no longer changing."},
+        {"q": "Why might a designer add gears between wind blades and a generator?", "choices": ["To make generator speed independent of blade speed", "To run the generator at a different speed from the blades", "To make the generator turn at the same speed as the blades"], "answer": 1, "why": "Gears can make the generator shaft turn faster than the blades."},
+        {"q": "A generator produces a voltage, but its outside circuit has a gap. What should you expect?", "choices": ["The voltage must immediately vanish.", "Current must flow at its usual rate.", "The voltage can remain, but current cannot keep flowing through the circuit."], "answer": 2, "why": "Induction produces voltage, while sustained current needs a complete path."},
+        {"q": "Which observation would distinguish alternating current from current that always goes in one direction?", "choices": ["A meter shows the current repeatedly changing direction.", "A meter shows the current getting stronger without reversing.", "A meter shows the current briefly reaching zero."], "answer": 0, "why": "Reversal, not just a change in strength, is what makes current alternating."}
+      ],
+      "howWeKnow": [
+        "Faraday's experiments established that changing magnetic flux can produce a voltage.",
+        "An OpenStax model uses a 200-turn coil to calculate the voltage from a quarter turn in 15 milliseconds.",
+        "The offshore study used failure data in a cost model, not decades of repair records at those sites."
+      ],
+      "openQuestion": "Which generator and gear designs will keep long-term maintenance costs lowest at offshore sites where rough seas often delay repairs?",
+      "sources": [
+        {"title": "Wikipedia: Electric generator", "url": "https://en.wikipedia.org/wiki/Electric_generator"},
+        {"title": "U.S. Department of Energy: How Do Wind Turbines Work?", "url": "https://www.energy.gov/eere/wind/how-do-wind-turbines-work"},
+        {"title": "OpenStax: Electric Generators", "url": "https://openstax.org/books/college-physics-2e/pages/23-5-electric-generators"},
+        {"title": "Wind Energy Science: Operation and Maintenance Cost Comparison Between 15 MW Direct-Drive and Medium-Speed Offshore Wind Turbines (abstract)", "url": "https://doi.org/10.5194/wes-9-1345-2024"}
+      ]
+    }
+  }
+}

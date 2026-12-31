@@ -1,0 +1,124 @@
+{
+  "digest": "0e825db628768e0504082f38674ea8a1f2174fad0b361a4c3030c63e0e6a9717",
+  "entries": {
+    "earthquakes": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "What is an earthquake and what causes them to happen? (USGS)",
+          "url": "https://www.usgs.gov/faqs/what-earthquake-and-what-causes-them-happen"
+        },
+        {
+          "title": "Can the ground open up during an earthquake? (USGS)",
+          "url": "https://www.usgs.gov/faqs/can-ground-open-during-earthquake"
+        },
+        {
+          "title": "Can you predict earthquakes? (USGS)",
+          "url": "https://www.usgs.gov/faqs/can-you-predict-earthquakes"
+        },
+        {
+          "title": "Earthquake Magnitude, Energy Release, and Shaking Intensity (USGS)",
+          "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity"
+        }
+      ],
+      "fixes": [
+        "Made the Level 2 drawing exercise explicitly imaginary rather than asking readers to slide part of an intact drawing; retained the fault-slip model supported by USGS.",
+        "Removed the specific Alaska offset measurement because it was not established by the independently reviewed source text; retained the valid explanation that one offset measures local slip.",
+        "Reframed the Level 3 open question around dependable pre-earthquake warning, an unresolved capability distinguished from probabilistic forecasts by the USGS prediction FAQ."
+      ],
+      "uncertain": [
+        "USGS supports estimates of earthquake probability, not reliable predictions of a future earthquake's exact time, location, and magnitude."
+      ],
+      "level1Differences": []
+    },
+    "seismic-waves": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "The Interior of the Earth (USGS)",
+          "url": "https://pubs.usgs.gov/gip/interior/"
+        },
+        {
+          "title": "Earthquake Early Warning - Overview (USGS)",
+          "url": "https://www.usgs.gov/programs/earthquake-hazards/science/earthquake-early-warning-overview"
+        },
+        {
+          "title": "Earthquake Magnitude, Energy Release, and Shaking Intensity (USGS)",
+          "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "measuring-earthquakes": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Earthquake Magnitude, Energy Release, and Shaking Intensity (USGS)",
+          "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity"
+        },
+        {
+          "title": "ShakeMap Scientific Background (USGS)",
+          "url": "https://earthquake.usgs.gov/data/shakemap/background.php"
+        },
+        {
+          "title": "Earthquake Early Warning - Overview (USGS)",
+          "url": "https://www.usgs.gov/programs/earthquake-hazards/science/earthquake-early-warning-overview"
+        }
+      ],
+      "fixes": [
+        "Qualified the roughly thirtyfold or 32-fold energy comparison as an approximation for energy carried by seismic waves; revised both quizzes to avoid treating moment magnitude as an exact energy measurement.",
+        "Changed the Level 2 intensity question to compare measured shaking, since different personal reports alone can reflect building response rather than different ground motion.",
+        "Added the independently read USGS early-warning overview to Level 3 sources for its explanation of lower and higher Modified Mercalli levels."
+      ],
+      "uncertain": [
+        "USGS distinguishes energy magnitude from moment magnitude; equal moment magnitudes need not mean equal radiated energy.",
+        "ShakeMap includes estimates where observations are sparse, so its neighborhood values are not all direct measurements."
+      ],
+      "level1Differences": []
+    },
+    "tsunamis": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "About Tsunamis (National Weather Service)",
+          "url": "https://www.weather.gov/safety/tsunami-about"
+        },
+        {
+          "title": "During a Tsunami (National Weather Service)",
+          "url": "https://www.weather.gov/safety/tsunami-during"
+        },
+        {
+          "title": "Deep-ocean Assessment and Reporting of Tsunamis Description (NOAA)",
+          "url": "https://www.ndbc.noaa.gov/dart/dart.shtml"
+        },
+        {
+          "title": "What is it about an earthquake that causes a tsunami? (USGS)",
+          "url": "https://www.usgs.gov/faqs/what-it-about-earthquake-causes-tsunami"
+        },
+        {
+          "title": "What is a tsunami? (NOAA)",
+          "url": "https://oceanservice.noaa.gov/facts/tsunami.html"
+        },
+        {
+          "title": "What are tides? (NOAA)",
+          "url": "https://oceanservice.noaa.gov/facts/tides.html"
+        }
+      ],
+      "fixes": [
+        "Replaced the claim that many underwater earthquakes cannot make a series of waves with the narrower statement that many do not displace enough water suddenly to start a tsunami; USGS distinguishes tsunami generation from small sea-level disturbances.",
+        "Made both levels explicitly say not to wait for an official warning after natural tsunami warnings; added the National Weather Service's stricter advice to leave the immediate shoreline after any earthquake shaking once movement is safe.",
+        "Added a trusted grown-up to Level 2 evacuation guidance and named sudden sea withdrawal and an ocean roar as Level 3 natural warning signs.",
+        "Connected Level 3 inundation to possible flooding of low coastal land, consistent with the National Weather Service explanation of nearshore wave growth.",
+        "Added independently read USGS and NOAA references for fault geometry, tsunami generation, and the difference between tsunamis and gravitational tides."
+      ],
+      "uncertain": [
+        "National Weather Service guidance says the first wave need not be largest and wave spacing and duration cannot be predicted reliably; neither a small first wave nor a quiet interval establishes safety."
+      ],
+      "level1Differences": [
+        "Safety clarification needed in s4, not a contradiction: explain that strong or long shaking on low coastal ground, sudden sea withdrawal, or an ocean roar calls for immediate safe evacuation without waiting for an official alert. During a Tsunami (National Weather Service) also advises leaving the immediate shoreline after any earthquake shaking once safe. Level 1 currently says to follow local directions but does not state these natural triggers or the no-wait rule; it was left unchanged."
+      ]
+    }
+  }
+}

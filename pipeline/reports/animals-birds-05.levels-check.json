@@ -1,0 +1,206 @@
+{
+  "digest": "a02c9e2c8c20983b4bf0ed513b10ffca923ea64bac942d35b89c7bd3463326b4",
+  "entries": {
+    "pileated-woodpecker": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Dryocopus pileatus",
+          "url": "https://animaldiversity.org/accounts/Dryocopus_pileatus/"
+        },
+        {
+          "title": "US Forest Service: Coming Home to Roost: The Pileated Woodpecker as Ecosystem Engineer",
+          "url": "https://research.fs.usda.gov/download/treesearch/5580.pdf"
+        },
+        {
+          "title": "GBIF exact taxonomic match: Dryocopus pileatus",
+          "url": "https://api.gbif.org/v1/species/match?name=Dryocopus+pileatus&kingdom=Animalia&strict=true"
+        }
+      ],
+      "fixes": [
+        "Replaced the third-party report mirror with the independently read Forest Service publication by Sally Duncan, which summarizes Aubry and Raley's research.",
+        "Removed the unverified 65-centimeter trunk threshold. The Forest Service summary supports typical nest chambers about 21 centimeters wide and 51 centimeters deep, now identified as chamber dimensions.",
+        "Distinguished larger sleeping hollows from nest chambers and retained evidence that younger forests can support birds when large older trees remain.",
+        "Replaced the bat-specific example and related questions with squirrels, which the Forest Service summary explicitly identifies among cavity users.",
+        "Updated evidence descriptions, the unresolved survival question, and quiz distractors to match the verified examples and nest-versus-shelter distinction."
+      ],
+      "uncertain": [
+        "The reported chamber dimensions are typical values, not universal requirements.",
+        "Level 1's continent-wide largest-known-living ranking depends on the uncertain survival of larger woodpeckers. ADW qualifies the pileated as largest in most of North America and discusses the larger Ivory-billed and Imperial Woodpeckers."
+      ],
+      "level1Differences": [
+        "The nesting sentence implies that the nest tree must be dead. Revise it to allow living trees with decayed interiors: the Forest Service report records more than 48 percent of nests in living, dead-topped trees in its western Washington study."
+      ]
+    },
+    "american-crow": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Corvus brachyrhynchos",
+          "url": "https://animaldiversity.org/accounts/Corvus_brachyrhynchos/"
+        },
+        {
+          "title": "Social learning spreads knowledge about dangerous humans among American crows: Crossref abstract",
+          "url": "https://api.crossref.org/works/10.1098/rspb.2011.0957"
+        },
+        {
+          "title": "GBIF exact taxonomic match: Corvus brachyrhynchos",
+          "url": "https://api.gbif.org/v1/species/match?name=Corvus+brachyrhynchos&kingdom=Animalia&strict=true"
+        }
+      ],
+      "fixes": [
+        "Simplified the approximately 18-day egg-warming sentence without changing the incubation interval supported by ADW.",
+        "Reworked the food-switching reasoning question to use plausible field observations rather than claims that crows stop needing food or digest only live prey."
+      ],
+      "uncertain": [
+        "Level 1's American Crow tool-use statement and associated quiz were not confirmed by the sources read. ADW describes dropping hard-shelled foods but does not establish use of an external tool; obtain species-specific evidence before treating the claim as verified.",
+        "The Level 1 maximum of 15 family members was not independently verified. ADW describes cooperative family groups without establishing that maximum.",
+        "The mask study describes lone, uncaught birds' responses as consistent with social learning; its 1.2-kilometer spread over five years applies to one study site, as the levels correctly state."
+      ],
+      "level1Differences": []
+    },
+    "bald-eagle": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Haliaeetus leucocephalus",
+          "url": "https://animaldiversity.org/accounts/Haliaeetus_leucocephalus/"
+        },
+        {
+          "title": "US Fish and Wildlife Service: Bald Eagle",
+          "url": "https://www.fws.gov/species/bald-eagle-haliaeetus-leucocephalus"
+        },
+        {
+          "title": "GBIF exact taxonomic match: Haliaeetus leucocephalus",
+          "url": "https://api.gbif.org/v1/species/match?name=Haliaeetus+leucocephalus&kingdom=Animalia&strict=true"
+        }
+      ],
+      "fixes": [
+        "Added ADW's approximately 35-day incubation duration to Level 3, giving a measured comparison with Level 1's five weeks.",
+        "Improved the age-pattern and nest-support reasoning questions by replacing weak distractors with plausible alternative explanations or habitat features."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "emperor-penguin": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian Antarctic Program: Emperor Penguin",
+          "url": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/"
+        },
+        {
+          "title": "Animal Diversity Web: Aptenodytes forsteri",
+          "url": "https://animaldiversity.org/accounts/Aptenodytes_forsteri/"
+        },
+        {
+          "title": "British Antarctic Survey: Antarctic Wildlife",
+          "url": "https://www.bas.ac.uk/about/education-and-schools/antarctic-wildlife/"
+        },
+        {
+          "title": "Record low 2022 Antarctic sea ice led to catastrophic breeding failure of emperor penguins: Crossref abstract",
+          "url": "https://api.crossref.org/works/10.1038/s43247-023-00927-x"
+        },
+        {
+          "title": "GBIF exact taxonomic match: Aptenodytes forsteri",
+          "url": "https://api.gbif.org/v1/species/match?name=Aptenodytes+forsteri&kingdom=Animalia&strict=true"
+        }
+      ],
+      "fixes": [
+        "Separated the nearby-vessel heat-transfer mechanism from its heat-saving effect for clearer Level 3 reading, following the Australian Antarctic Program's account.",
+        "Replaced the chick nest-building distractor with an ice-platform comparison and improved the insulation, dive-range, stored-energy, and huddle-test distractors.",
+        "Retained the independently verified scope of four breeding failures among five studied Bellingshausen Sea sites in 2022, rather than implying failure across Antarctica."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "barn-owl": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Tyto alba under the older combined classification",
+          "url": "https://animaldiversity.org/accounts/Tyto_alba/"
+        },
+        {
+          "title": "American Ornithological Society: 2024 Check-list Changes and the Barn Owl Split",
+          "url": "https://americanornithology.org/65th-supplement-to-check-list-of-north-american-birds-publishes-in-ornithology/"
+        },
+        {
+          "title": "San Diego Zoo Wildlife Alliance: Owl",
+          "url": "https://animals.sandiegozoo.org/animals/owl"
+        },
+        {
+          "title": "Auditory and Visual Space Maps in the Cholinergic Nucleus Isthmi Pars Parvocellularis of the Barn Owl: Crossref abstract",
+          "url": "https://api.crossref.org/works/10.1523/jneurosci.3946-06.2006"
+        },
+        {
+          "title": "British Trust for Ornithology BirdFacts: Barn Owl",
+          "url": "https://www.bto.org/understanding-birds/birdfacts/barn-owl"
+        },
+        {
+          "title": "Australian Museum: Eastern Barn Owl",
+          "url": "https://australian.museum/learn/animals/birds/eastern-barn-owl/"
+        },
+        {
+          "title": "GBIF exact taxonomic match: Tyto furcata",
+          "url": "https://api.gbif.org/v1/species/match?name=Tyto+furcata&kingdom=Animalia&strict=true"
+        },
+        {
+          "title": "GBIF exact taxonomic match: Tyto alba",
+          "url": "https://api.gbif.org/v1/species/match?name=Tyto+alba&kingdom=Animalia&strict=true"
+        },
+        {
+          "title": "GBIF exact taxonomic match: Tyto javanica",
+          "url": "https://api.gbif.org/v1/species/match?name=Tyto+javanica&kingdom=Animalia&strict=true"
+        }
+      ],
+      "fixes": [
+        "Replaced broad Western and Eastern Barn Owl range statements with independently verified examples from Britain and Ireland and from Australia, adding BTO and Australian Museum sources.",
+        "Preserved the multi-species scope and scientific-name value multiple: GBIF accepts Tyto furcata, Tyto alba, and Tyto javanica as separate species sharing Aves, Strigiformes, and Tytonidae."
+      ],
+      "uncertain": [
+        "ADW's older combined account should not be read as separate measurements for each modern species. Level 3 explicitly limits the approximately month-long incubation statement to that older account.",
+        "The 2006 hearing abstract uses the historical Barn Owl label without identifying a modern split species; the levels do not assign that experiment to one of the three."
+      ],
+      "level1Differences": [
+        "The worldwide page describes the older Barn Owl complex, not just modern Tyto alba. Explain that its scope includes American, Western, and Eastern Barn Owls, or revise its species reference accordingly; the 2024 AOS account and all three GBIF matches support this distinction."
+      ]
+    },
+    "hummingbird": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Trochilidae",
+          "url": "https://animaldiversity.org/accounts/Trochilidae/"
+        },
+        {
+          "title": "Animal Diversity Web: Archilochus colubris",
+          "url": "https://animaldiversity.org/accounts/Archilochus_colubris/"
+        },
+        {
+          "title": "Hummingbird tongues are elastic micropumps: Crossref abstract",
+          "url": "https://api.crossref.org/works/10.1098/rspb.2015.1014"
+        },
+        {
+          "title": "GBIF exact taxonomic match: Trochilidae",
+          "url": "https://api.gbif.org/v1/species/match?name=Trochilidae&kingdom=Animalia&strict=true"
+        },
+        {
+          "title": "GBIF exact taxonomic match: Archilochus colubris",
+          "url": "https://api.gbif.org/v1/species/match?name=Archilochus+colubris&kingdom=Animalia&strict=true"
+        }
+      ],
+      "fixes": [
+        "Set the scientific-name field to Trochilidae, the verified family taxon matching the broad page, rather than the nonspecific multiple placeholder; did not narrow the page to Archilochus colubris.",
+        "Made the elastic-pump glossary term explicitly defined at first use, separated nectar feeding from insect feeding, and explained tongue compression and reopening in individual sentences.",
+        "Added the spring-opening action to Level 2. The 2015 high-speed study of 18 species supports elastic pumping rather than the capillary explanation still present in the older ADW family account.",
+        "Replaced impossible nectar-loading and hovering distractors with alternative mechanisms or feeding behaviors."
+      ],
+      "uncertain": [],
+      "level1Differences": [
+        "The title and text describe the whole hummingbird family, while the wiki field names only the Ruby-throated Hummingbird. Keep the family scope explicit and label species-specific examples.",
+        "Do not present departure at about three weeks as a family-wide nestling period. ADW reports 18 to 22 days for Ruby-throated Hummingbirds but 23 to 26 days in its broader family account; use a named example or explain variation."
+      ]
+    }
+  }
+}

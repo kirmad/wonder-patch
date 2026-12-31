@@ -1,0 +1,88 @@
+{
+  "acrocanthosaurus": {
+    "checked": true,
+    "fixes": [
+      "Broken North Carolina Museum fossil FAQ citation -> removed the 404 link; retained the independently fetched Wikipedia API article and Natural History Museum entry, https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Acrocanthosaurus&format=json and https://www.nhm.ac.uk/discover/dino-directory/acrocanthosaurus.html"
+    ],
+    "unsure": [
+      "Sources give different full age ranges: Wikipedia gives 125 to 99.6 million years, while the Natural History Museum gives 115 to 105 million years. The existing approximate 110-million-year example falls within both, and does not claim a complete lifespan range.",
+      "Muscular ridge shape, hunting particular long-necked dinosaurs, and attribution of Texas footprints remain inferences. The text and all three quiz answers preserve those limits. The fetched Wikipedia API article supports the backbone anatomy, Oklahoma fossils, two-legged meat-eating, glossary meanings, and size; its 11 to 11.5-meter estimate and the museum's 12 meters support the existing approximate 11-to-12-meter fact."
+    ]
+  },
+  "baryonyx": {
+    "checked": true,
+    "fixes": [
+      "At up to ten meters -> around eight to ten meters, followed by a small-bus comparison; avoids treating one incompletely grown specimen's estimated size as a firm maximum, https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Baryonyx&format=json",
+      "Biggest hand claw about as long as a ruler -> biggest claw bone about a school ruler long; the approximately 31-centimeter measurement follows the fossil bone's curve and excludes its missing outer covering, https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Baryonyx&format=json"
+    ],
+    "unsure": [
+      "Fish-catching methods remain uncertain, as the text states. Digested fish scales and young iguanodontian bones establish food, not whether the plant eater was hunted or scavenged. Independently fetched Wikipedia API text supports these claims, the 130-to-125-million-year age, 7.5-to-10-meter estimates, England clay-pit discovery, crocodile-like snout, curved claws and pointed teeth; all quiz answers and both glossary meanings agree. Supporting museum entry: https://www.nhm.ac.uk/discover/dino-directory/baryonyx.html"
+    ]
+  },
+  "carcharodontosaurus": {
+    "checked": true,
+    "fixes": [
+      "Tiny bumps along tooth edges -> tiny points; describes cutting serrations more clearly, including the drawing activity, https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Carcharodontosaurus&format=json",
+      "The first teeth came from Algeria -> its first named teeth came from Algeria; distinguishes naming history from the best-supported fossil locality, https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Carcharodontosaurus&format=json",
+      "Where: North Africa, including Algeria and Morocco -> Morocco, North Africa; the Moroccan partial skull anchors the current species concept, whereas the lost Algerian teeth cannot distinguish this genus confidently from related dinosaurs, https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Carcharodontosaurus&format=json"
+    ],
+    "unsure": [
+      "The partial skeleton from Egypt was reassigned to Tameryraptor in 2025, not retained as secure Carcharodontosaurus evidence. Independently read the institutional release describing the historical-photo comparison: https://e3.eurekalert.org/news-releases/1070560",
+      "Exact prey and much of the body remain uncertain; tail balance is appropriately qualified. The fetched Wikipedia API text supports sharklike serrated teeth, weight-reducing skull openings, an estimated 12-meter length, the 100-to-94-million-year age, and the historical Algerian teeth and Moroccan skull. All quiz answers and both glossary meanings were compared with that evidence."
+    ]
+  },
+  "ceratosaurus": {
+    "checked": true,
+    "fixes": [
+      "Bones formed a strip of armor along its back -> bones made a row of armor along its back; clarifies that the skin bones are separate pieces rather than a continuous shield, https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Ceratosaurus&format=json and https://www.nhm.ac.uk/discover/dino-directory/ceratosaurus.html"
+    ],
+    "unsure": [
+      "Horn display is an interpretation, not an observed behavior; the page and quiz retain may/perhaps. The protective role of the small skin bones is not established, so the glossary says armor can help protect rather than claiming these particular bones certainly did.",
+      "The independently fetched museum entry directly supports 152 to 145 million years, seven-meter size, Portugal and United States fossils, the Colorado discovery and mostly connected bones. Wikipedia API text additionally supports long flattened teeth, nose and eye horns, skin bones and probable plant-eating prey. All quiz answers and both glossary meanings agree."
+    ]
+  },
+  "majungasaurus": {
+    "checked": true,
+    "fixes": [
+      "We do not know which ones it hunted -> the marks do not show whether it hunted those animals; explicitly separates evidence of feeding from evidence of killing, https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Majungasaurus&format=json and https://www.sciencedaily.com/releases/2003/04/030403073456.htm"
+    ],
+    "unsure": [
+      "Hunting versus scavenging cannot be resolved from these bite marks. The National Science Foundation release, independently read through ScienceDaily, supports feeding on sauropods and its own species without proving how they died.",
+      "Independently fetched Wikipedia API text supports the rounded skull horn, tiny arms, sturdy hind legs, approximately seven-meter length, Madagascar island location, 70-to-66-million-year age, and Rapetosaurus and Majungasaurus tooth-mark evidence. All quiz answers and both glossary meanings agree. The PubMed page at https://pubmed.ncbi.nlm.nih.gov/12673249/ returned a cookie interstitial; its indexed abstract was retrieved separately through web search and checked against the NSF release."
+    ]
+  },
+  "mapusaurus": {
+    "checked": true,
+    "fixes": [
+      "Scientists do not agree on the exact age of its rocks -> scientists still study the age of those rocks; avoids asserting a documented ongoing dispute when the evidence instead shows a recent proposed revision, https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Mapusaurus&format=json and https://doi.org/10.1016/j.gr.2026.06.020",
+      "Estimates for the largest known individual range from 10 to 13 meters -> about 10 to 13 meters for the largest known animal; simplifies the fact without changing its rounded estimate, https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Mapusaurus&format=json",
+      "Inaccessible first-description citation -> 2026 Huincul dating paper, identified through publisher search results, independently verified Crossref metadata and a public reproduction of its abstract, https://doi.org/10.1016/j.gr.2026.06.020 and https://www.scilove.app/article/10.1016/j.gr.2026.06.020"
+    ],
+    "unsure": [
+      "The 2026 paper proposes an Albian age for the Huincul Formation, with its reproduced abstract reporting 106.8 plus or minus 2.2 million years for a dated ash bed. A publisher-indexed passage instead reports 106.2 plus or minus 1 million years for one calculation. Neither is an exact species lifespan, so the child-facing fact retains Cretaceous Period without false precision.",
+      "A bonebed containing several differently sized individuals does not prove group hunting or explain why the bones accumulated. The text preserves both limits. Independently fetched Wikipedia API text supports the Patagonia locality, tall narrow skull, small arms, meat-eating, several individuals, bonebed meaning and maximum length estimates of 10.2 to 12.6 meters. All quiz answers and both glossary meanings agree."
+    ]
+  },
+  "meraxes": {
+    "checked": true,
+    "fixes": [
+      "Lived late in the Cretaceous Period -> lived during the Cretaceous Period; removes an age assignment challenged by 2026 dating of the Huincul Formation, https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Meraxes&format=json and https://doi.org/10.1016/j.gr.2026.06.020",
+      "Late Cretaceous, in rocks about 96 to 93 million years old -> Cretaceous Period; scientists still study the exact age; added a matching simple uncertainty sentence and the newer dating source, https://doi.org/10.1016/j.gr.2026.06.020 and https://www.scilove.app/article/10.1016/j.gr.2026.06.020"
+    ],
+    "unsure": [
+      "CONICET's 2022 discovery release gives the older 96-to-93-million-year formation age, whereas the 2026 dating study proposes an Albian formation age. The publisher page was inaccessible, but Crossref independently confirmed its authors, title, DOI and publication, and a public abstract reproduction described the new dates. The exact numerical age of the individual fossil is therefore omitted, rather than assigning one dated ash bed's age to it.",
+      "The arms' purpose remains unknown. Independently fetched Wikipedia API text supports the enlarged second-toe claws, 1.27-meter skull, nearly complete skull and complete hindlimbs, smaller arms, Argentina locality and older layer relative to Mapusaurus. Approximately eleven meters is supported by both independently read discovery releases: https://twin-cities.umn.edu/news-events/new-giant-dinosaur-gives-insight-why-many-prehistoric-meat-eaters-had-such-tiny-arms and https://www.conicet.gov.ar/hallan-en-neuquen-un-dinosaurio-carnivoro-gigante-del-cretacico-superior/ . All quiz answers and both glossary meanings agree."
+    ]
+  },
+  "suchomimus": {
+    "checked": true,
+    "fixes": [
+      "Low ridge inferred from tall back-bone prongs without a shape caveat -> added that its exact shape in life is unknown; fossils preserve the bony supports, not a complete fleshy outline, https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Suchomimus&format=json"
+    ],
+    "unsure": [
+      "Fish feeding and shallow-water foraging are anatomical interpretations rather than directly preserved meals; probably and may remain in the text and quiz. Its exact fishing method and soft-tissue back outline remain unknown.",
+      "Some studies question whether Suchomimus and Cristatusaurus should share a name; current sources still discuss Suchomimus as a distinct genus. This does not invalidate the anatomical lesson or its relationship to Baryonyx.",
+      "Independently fetched Wikipedia API text supports Niger river deposits, conical teeth, flared snout tip, thumb claws, tall back spines, jaw and back fossils, family relationship, approximately 112 million years and 9.5-to-11-meter estimates. The independently read museum entry supports eleven meters and gives a broader 121-to-112-million-year range: https://www.nhm.ac.uk/discover/dino-directory/suchomimus.html . All quiz answers and both glossary meanings agree."
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "digest": "67d95e228d63b8953b4321a5db4e7173162c2024391addc60973006c577d54d0",
+  "entries": {
+    "qinlingosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Qinlingosaurus (Wikipedia; independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Qinlingosaurus"
+        },
+        {
+          "title": "Paleobiology Database occurrence records, including Qinlingosaurus",
+          "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Qinlingosaurus,Rugocaudia,Gilmoreosaurus&show=strat,ref"
+        }
+      ],
+      "fixes": [
+        "Wikipedia records a 77-centimeter ilium but does not establish that it was the longest preserved bone; removed unsupported size rankings.",
+        "Described the ilium's convex upper profile as curving upward in side view, rather than ambiguously arching outward.",
+        "Separated uncertainty about the fossil layer and age from variation in formation names; different names alone do not demonstrate different ages.",
+        "Defined wear at first use, clarified the sauropod explanation, and replaced weak quiz distractors while retaining the checked answer positions."
+      ],
+      "uncertain": [
+        "Wikipedia gives Hongtuling or Shanyang Formation and only a possible Maastrichtian age; PBDB lists Hongtuling and 72.2-66 million years ago, not a direct date of the bones.",
+        "The five bones support identification as a sauropod, but the name was considered doubtful in the 2004 review summarized by Wikipedia; later proposed subgroup placements differ.",
+        "Diet and four-legged movement are inferences from sauropod relatives, not direct observations from teeth or complete limbs."
+      ],
+      "level1Differences": []
+    },
+    "rugocaudia": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Rugocaudia (Wikipedia; independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Rugocaudia"
+        },
+        {
+          "title": "Woodruff 2012 naming paper: bibliographic record only (Open Paleo)",
+          "url": "https://open-paleo.org/reference/woodruff2012a/"
+        }
+      ],
+      "fixes": [
+        "Corrected howWeKnow so it no longer implies that associated fragments were excluded from the numbered holotype; Wikipedia inventories 18 tail vertebrae and associated material.",
+        "Explained sauropods and conifers where first used in Level 3.",
+        "Revised the tail-estimate reasoning question: a more complete matching tail could test missing proportions, not establish the exact length of another individual."
+      ],
+      "uncertain": [
+        "Wikipedia summarizes the later 2012 reassessment as finding proposed identifying features unobservable, shared with other sauropods, or related to damage; distinct-species status remains doubtful.",
+        "The roughly five-meter tail is Woodruff's estimate, not the measured length of a complete tail.",
+        "The source assigns the fossil-bearing Cloverly rocks to the Aptian or Albian without establishing an exact date for this individual.",
+        "Conifer fossils support vegetation in the wider environment, not this animal's particular food choices."
+      ],
+      "level1Differences": []
+    },
+    "zizhongosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Zizhongosaurus (Wikipedia; independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Zizhongosaurus"
+        },
+        {
+          "title": "Paleobiology Database occurrence record for Zizhongosaurus",
+          "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Zizhongosaurus&show=strat,ref"
+        },
+        {
+          "title": "Paleosedimentary environmental reconstruction and mechanisms of the response to the Toarcian OAE in a lacustrine shale system",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11189475/"
+        }
+      ],
+      "fixes": [
+        "Added a plain-language sauropod explanation in Level 3 before using sauropod relationships to infer diet.",
+        "Replaced weak Level 2 diet and age distractors with alternatives that test the difference between observed fossils, inference, and geological evidence.",
+        "Retained the explicit distinction between published Da'anzhai rock-unit evidence and the unmeasured age of the exact dinosaur-bearing bed."
+      ],
+      "uncertain": [
+        "Wikipedia identifies three syntypes that likely belonged to one skeleton; common origin in one individual is probable, not established.",
+        "PBDB places the occurrence in the Da'anzhai Member and Aalenian-Bajocian interval, 174.7-168.2 million years ago; Wikipedia favors the Early Jurassic.",
+        "The Scientific Reports article summarizes earlier evidence for Da'anzhai deposition around 180.3 million years ago, but studies samples from Langzhong, not the original Zizhongosaurus fossil bed.",
+        "The limited material is often treated as insufficient for reliable species identification, although its broad sauropod identity is supported."
+      ],
+      "level1Differences": [
+        "Revise Level 1's age quiz to test an undisputed fact or explicitly acknowledge the disputed correlation. Its keyed Early Jurassic answer is plausible, not disproved: Wikipedia and the Da'anzhai geological study support that possibility, but PBDB assigns the occurrence to the early Middle Jurassic, and neither record directly dates the original fossil bed."
+      ]
+    },
+    "gilmoreosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Gilmoreosaurus (Wikipedia; independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Gilmoreosaurus"
+        },
+        {
+          "title": "Anatomy and relationships of Gilmoreosaurus mongoliensis: museum abstract and metadata",
+          "url": "https://digitallibrary.amnh.org/server/api/core/items/ad60ee42-08a4-47ce-9f49-e62ba5b8ea64"
+        },
+        {
+          "title": "Paleobiology Database occurrence records, including Gilmoreosaurus",
+          "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Qinlingosaurus,Rugocaudia,Gilmoreosaurus&show=strat,ref"
+        }
+      ],
+      "fixes": [
+        "Added the substantial uncertainty accompanying the roughly 96-million-year formation estimate; Wikipedia reports 95.8 plus or minus 6.2 million years.",
+        "Replaced implausible quiz distractors with misconceptions about mixed individuals, proportions, habitat similarity, and anatomical comparisons.",
+        "Replaced unnecessary jargon in howWeKnow with skull bones and other bones.",
+        "Confirmed the museum abstract's evidence for at least four individuals, the hip-extension proportion below 70 percent, the uneven finger-bone end, and separation from Bactrosaurus."
+      ],
+      "uncertain": [
+        "The approximately 96-million-year estimate summarized by Wikipedia conflicts with PBDB's Campanian assignment of 83.6-72.2 million years; neither should be presented as an exact date for these individuals.",
+        "The 2010 museum analysis places Gilmoreosaurus outside Hadrosauridae but close to that family; the text attributes that placement to the analysis rather than claiming universal agreement.",
+        "The fragmentary Uzbek material cannot securely establish that the same genus lived there.",
+        "Disarticulated material from multiple individuals limits reconstruction of any one individual, and the fossils do not establish particular food plants."
+      ],
+      "level1Differences": []
+    }
+  }
+}

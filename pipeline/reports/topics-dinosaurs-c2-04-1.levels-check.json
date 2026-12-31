@@ -1,0 +1,116 @@
+{
+  "digest": "9a45d20c03e3b9d30a578d2de124ce0b797153a4e7df41d43153c2975a6080e1",
+  "entries": {
+    "acrotholus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Acrotholus discovery study (Europe PMC abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fncomms2749&resultType=core&format=json"
+        },
+        {
+          "title": "Acrotholus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Acrotholus"
+        },
+        {
+          "title": "Milk River Formation (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Milk_River_Formation"
+        }
+      ],
+      "fixes": [
+        "Changed Level 2's age to about 84 million years and added the formation reference, which reports deposition around 84.1-83.6 million years ago.",
+        "Clarified the Level 3 family introduction and revised quiz distractors while retaining the source-supported distinction between early domes and later less-domed forms.",
+        "Verified the 55-millimeter dome, two described dome specimens, internal fusion, and inferred rather than directly preserved body traits against Wikipedia; checked preservation bias against the discovery abstract."
+      ],
+      "uncertain": [
+        "The formation's age range is not a direct date for an individual fossil; the text deliberately uses an approximate age.",
+        "Dome use and early growth remain unresolved; the available dome fossils do not directly establish locomotion or diet."
+      ],
+      "level1Differences": [
+        "Review the Level 1 When fact, currently about 85 to 84 million years ago. The independently read Milk River Formation reference gives approximately 84.1-83.6 million years for formation deposition; about 84 million years is a better broad estimate without implying an exact specimen date."
+      ]
+    },
+    "homalocephale": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Homalocephale (Natural History Museum)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/homalocephale.html"
+        },
+        {
+          "title": "Summary of the 2018 Nemegt skull study (Open Paleo)",
+          "url": "https://open-paleo.org/reference/evans2018a/"
+        },
+        {
+          "title": "Homalocephale (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Homalocephale"
+        }
+      ],
+      "fixes": [
+        "Connected the visible skull seam to growth evidence in Level 2 and explained formation at its first Level 3 occurrence.",
+        "Revised quiz distractors without treating small domed Prenocephale as proof that the Homalocephale specimen was fully grown.",
+        "Verified the thick but low skull, Mongolian Nemegt locality, 1974 naming, associated body remains, and evidence supporting separation from Prenocephale."
+      ],
+      "uncertain": [
+        "Size estimates differ: the museum lists 1.5 meters and Wikipedia gives 1.8 meters. Level 3 explicitly attributes its estimate to the museum; Level 1's range includes both.",
+        "The sources disagree about skull completeness, so the existing wording skull material avoids a stronger claim.",
+        "The museum lists herbivory while Wikipedia allows omnivory; exact food choices and the specimen's maturity remain uncertain."
+      ],
+      "level1Differences": []
+    },
+    "prenocephale": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Prenocephale (Natural History Museum)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/prenocephale.html"
+        },
+        {
+          "title": "Summary of the 2018 Nemegt skull study (Open Paleo)",
+          "url": "https://open-paleo.org/reference/evans2018a/"
+        },
+        {
+          "title": "Prenocephale (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Prenocephale"
+        }
+      ],
+      "fixes": [
+        "Added explicit dinosaur-group context in Level 2 and defined sandstone at its first Level 3 occurrence.",
+        "Replaced weak quiz distractors with alternatives about interpreting growth, associated bones, and behavior.",
+        "Verified the museum's 2.4-meter estimate, sloping dome, marginal knobs, original associated tail and leg bones, and three additional skull specimens reported by the 2018 study summary."
+      ],
+      "uncertain": [
+        "A rounded roof in sampled young animals does not establish when the first dome appeared or directly reveal its function.",
+        "The reconstructed body depends partly on relatives, and usual foods are not directly established by the cited evidence."
+      ],
+      "level1Differences": []
+    },
+    "stegoceras": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Cranial Ontogeny in Stegoceras validum (PLOS One, 2011)",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0021092"
+        },
+        {
+          "title": "Stegoceras (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Stegoceras"
+        }
+      ],
+      "fixes": [
+        "Added explicit pachycephalosaur classification with an immediate plain-language explanation in Level 3 and group context in Level 2.",
+        "Improved reasoning-question distractors about shared anatomy, regional sampling, and applying one species' growth pattern to relatives.",
+        "Checked the original 2011 paper's 40-specimen measurement sample, three scanned roofs, diagnostic knob patterns, proportionally increasing dome height, and decreasing relative vessel space.",
+        "Verified the 1902 description, Alberta discovery record, associated skull and body remains, serrated teeth, and approximate 2-2.5-meter length against Wikipedia."
+      ],
+      "uncertain": [
+        "The three scanned specimens support a growth trend, not an exact age or a rule for every relative; maturity and variation among the largest individuals remain incompletely resolved.",
+        "Southern United States fossils assigned to Stegoceras have disputed identities. The growth discussion explicitly concerns the Alberta species Stegoceras validum.",
+        "Dome function remains debated; tooth form supports likely plant eating without identifying a complete diet."
+      ],
+      "level1Differences": [
+        "Clarify the scope of the Level 1 Where fact, Alberta, Canada: it describes the best-known Canadian record, not all fossils assigned to the genus. Wikipedia also discusses disputed New Mexico assignments. Label this as key finds or scope it to the Alberta species rather than implying an uncontested genus-wide range."
+      ]
+    }
+  }
+}

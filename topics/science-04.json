@@ -1,0 +1,466 @@
+[
+  {
+    "id": "light",
+    "name": "Light",
+    "subject": "science",
+    "group": "science-light-paths",
+    "emoji": "💡",
+    "wiki": "Light",
+    "summary": "Light can come straight from a lamp or bounce off a wall.",
+    "sections": {
+      "s1": [
+        "A lamp lights up a wall at night.",
+        "The lamp makes light, but the wall does not.",
+        "Some light bounces off the wall into your eyes."
+      ],
+      "s2": [
+        "A light source gives off its own light.",
+        "We call the light our eyes detect visible light.",
+        "Most things you see do not make visible light.",
+        "You see them when light bounces into your eyes."
+      ],
+      "s3": [
+        "The Sun and a firefly make their own light.",
+        "A shoe and a spoon bounce light back instead.",
+        "Even a shiny spoon is not a light source.",
+        "Things that make light can bounce light too."
+      ],
+      "s4": [
+        "Find a lamp and two things it lights.",
+        "Group them by whether they make their own visible light.",
+        "Look at the lit things, not the bright bulb."
+      ],
+      "s5": [
+        "The Moon looks bright on many clear nights.",
+        "It shines because sunlight bounces off its rocky surface."
+      ]
+    },
+    "facts": [
+      {"label": "Makes light", "value": "A firefly makes light inside its body."},
+      {"label": "Bounces light", "value": "A shiny spoon needs light from somewhere else."}
+    ],
+    "words": {
+      "light source": "Something that makes its own light",
+      "visible light": "Light that our eyes can see"
+    },
+    "quiz": [
+      {"q": "Which one makes its own light?", "choices": ["A firefly", "A spoon", "A shoe"], "answer": 0, "why": "A firefly makes light inside its body."},
+      {"q": "How does light from a wall reach you?", "choices": ["The wall makes new light", "It bounces into your eyes", "Your eyes send it out"], "answer": 1, "why": "The wall bounces some light back toward you."},
+      {"q": "Where does the Moon's light come from?", "choices": ["The air", "The ground", "The Sun"], "answer": 2, "why": "Sunlight bounces off the Moon's rocky surface."}
+    ],
+    "tryIt": "Name something that makes light and something that only bounces it.",
+    "related": ["light-bounces", "shadows", "seeing-color"],
+    "sources": [
+      {"title": "Wikipedia: Light", "url": "https://en.wikipedia.org/wiki/Light"},
+      {"title": "OpenStax Physics: Reflection", "url": "https://openstax.org/books/physics/pages/16-1-reflection"},
+      {"title": "NASA: Moonlight", "url": "https://science.nasa.gov/moon/moonlight/"},
+      {"title": "National Park Service: Synchronous Fireflies", "url": "https://www.nps.gov/grsm/learn/nature/fireflies.htm"}
+    ]
+  },
+  {
+    "id": "shadows",
+    "name": "Shadows",
+    "subject": "science",
+    "group": "science-light-paths",
+    "emoji": "🐇",
+    "wiki": "Shadow",
+    "summary": "Your hand can paint a shadow without any paint.",
+    "sections": {
+      "s1": [
+        "Hold your hand between a small flashlight and the wall.",
+        "A darker hand shape appears on the wall.",
+        "The darker shape is your hand's shadow.",
+        "Look at the wall, not the bright flashlight."
+      ],
+      "s2": [
+        "Your hand blocks light from reaching part of the wall.",
+        "Keep the flashlight still as your hand moves closer.",
+        "It blocks light across a wider patch of the wall.",
+        "That makes the shadow on the wall bigger."
+      ],
+      "s3": [
+        "A tree makes a pool of shade on sunny days.",
+        "The tree blocks some sunlight from reaching the ground.",
+        "The tree's shadow may stretch across the path."
+      ],
+      "s4": [
+        "Aim a small flashlight at a blank wall.",
+        "Hold a toy between the flashlight and the wall.",
+        "Keep the toy still and move the light sideways.",
+        "Keep its beam on the toy as you move.",
+        "Watch the shadow slide the other way."
+      ],
+      "s5": [
+        "Two lamps can make two shadows from one toy.",
+        "The toy blocks light from each lamp."
+      ]
+    },
+    "facts": [
+      {"label": "Size", "value": "With the flashlight still, a nearer hand makes a bigger shadow."},
+      {"label": "Two shadows", "value": "One toy can block light from two lamps."}
+    ],
+    "words": {
+      "shadow": "A darker shape where something blocks light",
+      "shade": "A place where something blocks direct sunlight"
+    },
+    "quiz": [
+      {"q": "What blocks light in the first test?", "choices": ["The wall", "The flashlight", "Your hand"], "answer": 2, "why": "Your hand gets between the light and wall."},
+      {"q": "What happens as your hand nears the flashlight?", "choices": ["The shadow grows", "The shadow shrinks", "The wall moves"], "answer": 0, "why": "Your hand blocks light from a wider patch."},
+      {"q": "How many shadows can two lamps make?", "choices": ["None at all", "Two from one toy", "Only one"], "answer": 1, "why": "The toy can block light from both lamps."}
+    ],
+    "tryIt": "Move a toy and watch its shadow change.",
+    "related": ["light", "see-through-or-not", "light-bounces"],
+    "sources": [
+      {"title": "Wikipedia: Shadow", "url": "https://en.wikipedia.org/wiki/Shadow"},
+      {"title": "Exploratorium: Colored Shadows", "url": "https://www.exploratorium.edu/snacks/colored-shadows"}
+    ]
+  },
+  {
+    "id": "light-bounces",
+    "name": "Light Bounces",
+    "subject": "science",
+    "group": "science-light-paths",
+    "emoji": "🪞",
+    "wiki": "Reflection (physics)",
+    "summary": "A mirror sends light back so you see a picture.",
+    "sections": {
+      "s1": [
+        "Hold a toy beside your face near a mirror.",
+        "You see the toy in the mirror.",
+        "That picture is called a reflection."
+      ],
+      "s2": [
+        "Room light bounces off the toy toward the mirror.",
+        "Some light bounces off the mirror into your eyes.",
+        "The mirror makes no light of its own.",
+        "Turning the mirror sends the light another way."
+      ],
+      "s3": [
+        "A still puddle can show trees overhead.",
+        "A ripple changes where the water sends light.",
+        "The picture of the trees can look wavy."
+      ],
+      "s4": [
+        "Prop up a child-safe mirror in normal room light.",
+        "Slide a toy sideways in front of it.",
+        "Watch the toy's picture move in the mirror.",
+        "Never aim bright light at anyone's face."
+      ],
+      "s5": [
+        "A sheet of paper bounces light too.",
+        "Paper sends light in lots of directions.",
+        "You see the paper, but not your face."
+      ]
+    },
+    "facts": [
+      {"label": "Light path", "value": "Light bounces from toy to mirror, then into your eyes."},
+      {"label": "Water", "value": "Ripples can make a reflection look wavy."}
+    ],
+    "words": {
+      "reflection": "Light bouncing back, or the picture it makes",
+      "ripple": "A small wave on water"
+    },
+    "quiz": [
+      {"q": "Where does the light go after the toy?", "choices": ["Into a drawer", "Toward the mirror", "Back inside the lamp"], "answer": 1, "why": "Room light bounces from the toy toward the mirror."},
+      {"q": "What can make a puddle's picture wavy?", "choices": ["A toy", "A paper sheet", "A ripple"], "answer": 2, "why": "A ripple changes the path of bouncing light."},
+      {"q": "How does paper bounce light back?", "choices": ["In many directions", "Only straight up", "Only toward your face"], "answer": 0, "why": "Paper spreads the light in many directions."}
+    ],
+    "tryIt": "Slide a toy past a mirror in room light.",
+    "related": ["light", "light-bends", "seeing-color"],
+    "sources": [
+      {"title": "Wikipedia: Reflection (physics)", "url": "https://en.wikipedia.org/wiki/Reflection_(physics)"},
+      {"title": "OpenStax Physics: Reflection", "url": "https://openstax.org/books/physics/pages/16-1-reflection"}
+    ]
+  },
+  {
+    "id": "light-bends",
+    "name": "Light Bends",
+    "subject": "science",
+    "group": "science-light-paths",
+    "emoji": "🥤",
+    "wiki": "Refraction",
+    "summary": "A straight straw can look bent in water.",
+    "sections": {
+      "s1": [
+        "Put a straight straw in a clear cup.",
+        "Now add water until the cup is half full.",
+        "The straw can look bent at the waterline."
+      ],
+      "s2": [
+        "Light travels more slowly in water than in air.",
+        "Coming out at a slant, the light changes direction.",
+        "This change in the light's path is called refraction.",
+        "It makes the part underwater look out of place."
+      ],
+      "s3": [
+        "A coin under water can look nearer the surface.",
+        "The light from the coin bends as it leaves water.",
+        "Some glasses use lenses to bend light for clearer sight."
+      ],
+      "s4": [
+        "Lean the straw against the rim of the cup.",
+        "Look down from one side, not straight above.",
+        "Move your head slowly and watch the bend change.",
+        "Lift the straw out to check its real shape."
+      ],
+      "s5": [
+        "Light does not always bend when it leaves water.",
+        "At a flat water surface, straight upward light stays straight."
+      ]
+    },
+    "facts": [
+      {"label": "Speed", "value": "Light moves faster in air than in water."},
+      {"label": "Straw shape", "value": "The straw stays straight even when it looks bent."}
+    ],
+    "words": {
+      "waterline": "The line where the water's surface meets something",
+      "refraction": "Light changing direction between materials, like water and air"
+    },
+    "quiz": [
+      {"q": "Where does the straw seem to bend?", "choices": ["At its top", "At the waterline", "At its bottom"], "answer": 1, "why": "The part in water looks shifted at the surface."},
+      {"q": "Where does light travel more slowly?", "choices": ["In water", "In air", "It travels equally fast"], "answer": 0, "why": "Water slows light more than air does."},
+      {"q": "What shape is the straw out of water?", "choices": ["Curled up", "Bent in half", "Straight"], "answer": 2, "why": "Only the light bends, not the straw."}
+    ],
+    "tryIt": "Look for a bend in a straw in water.",
+    "related": ["light-bounces", "rainbows", "colors-in-light"],
+    "sources": [
+      {"title": "Wikipedia: Refraction", "url": "https://en.wikipedia.org/wiki/Refraction"},
+      {"title": "OpenStax Physics: Refraction", "url": "https://openstax.org/books/physics/pages/16-2-refraction"}
+    ]
+  },
+  {
+    "id": "rainbows",
+    "name": "Rainbows",
+    "subject": "science",
+    "group": "science-light-paths",
+    "emoji": "🌈",
+    "wiki": "Rainbow",
+    "summary": "Tiny drops can spread sunlight into a rainbow.",
+    "sections": {
+      "s1": [
+        "Sometimes rain and sunshine share the same sky.",
+        "Look away from the Sun for an arc of color.",
+        "That curved band of color is a rainbow.",
+        "Never look straight at the Sun."
+      ],
+      "s2": [
+        "Sunlight bends as it goes into a water drop.",
+        "Some light bounces inside and bends again on its way out.",
+        "The colors bend by different amounts and spread apart.",
+        "Light from many drops reaches your eyes as a rainbow."
+      ],
+      "s3": [
+        "You can see rainbows in the sky after showers.",
+        "Sunlit mist from a sprinkler can show one too.",
+        "Both places have drops that light can pass through."
+      ],
+      "s4": [
+        "After a shower, look through a window away from the Sun.",
+        "If you spot a rainbow, trace its curve in the air.",
+        "Look for red on the outer edge of the brighter arc."
+      ],
+      "s5": [
+        "A second rainbow sometimes appears outside the brighter one.",
+        "Its colors run the other way, with red inside.",
+        "That light bounces twice inside each drop."
+      ]
+    },
+    "facts": [
+      {"label": "Ingredients", "value": "A sunlit rainbow needs sunlight and water drops."},
+      {"label": "Second arc", "value": "Red sits on the inside of the second rainbow."}
+    ],
+    "words": {
+      "arc": "A curve shaped like part of a circle",
+      "mist": "Tiny drops of water floating in air"
+    },
+    "quiz": [
+      {"q": "What helps spread sunlight into rainbow colors?", "choices": ["Dry sand", "Water drops", "Fallen leaves"], "answer": 1, "why": "Light bends and bounces in the drops."},
+      {"q": "Where do you look for a sunlit sky rainbow?", "choices": ["With the Sun behind you", "Toward the bright Sun", "In a dark room"], "answer": 0, "why": "For sky rainbows, sunlight comes from behind you."},
+      {"q": "Where is red in the second rainbow?", "choices": ["Along the outer edge", "Only at the ends", "Along the inner edge"], "answer": 2, "why": "The second rainbow has its colors in reverse order."}
+    ],
+    "tryIt": "Look for a rainbow with the Sun behind you.",
+    "related": ["light-bends", "colors-in-light", "light-bounces"],
+    "sources": [
+      {"title": "Wikipedia: Rainbow", "url": "https://en.wikipedia.org/wiki/Rainbow"},
+      {"title": "National Weather Service: How Do Rainbows Form?", "url": "https://www.weather.gov/fgz/Rainbow"},
+      {"title": "NASA: Eclipse Safety", "url": "https://science.nasa.gov/eclipses/safety/"}
+    ]
+  },
+  {
+    "id": "see-through-or-not",
+    "name": "See-Through or Not?",
+    "subject": "science",
+    "group": "science-light-paths",
+    "emoji": "🪟",
+    "wiki": "Transparency and translucency",
+    "summary": "Light gets through some things better than others.",
+    "sections": {
+      "s1": [
+        "Set a toy on a well-lit table.",
+        "Look at it through a stiff sheet of clear plastic.",
+        "You can still see the toy's edges clearly."
+      ],
+      "s2": [
+        "Clear plastic is transparent, so details stay sharp.",
+        "Wax paper is translucent: some light gets through, but it scatters.",
+        "The toy can look blurry through wax paper.",
+        "Thick cardboard is opaque and blocks visible light from passing through."
+      ],
+      "s3": [
+        "A clear window lets you see the trees outside.",
+        "Frosted glass can look bright without showing clear shapes.",
+        "An opaque door hides the room behind it."
+      ],
+      "s4": [
+        "Hold clear plastic a little in front of the toy.",
+        "Swap in wax paper, then some thick cardboard.",
+        "Keep each piece the same distance from the toy.",
+        "Which piece hides the toy from view?"
+      ],
+      "s5": [
+        "Some jellyfish are so clear they are hard to spot.",
+        "Light passes through much of their soft bodies."
+      ]
+    },
+    "facts": [
+      {"label": "Clear view", "value": "Clear plastic lets light through without spreading it much."},
+      {"label": "Blurry view", "value": "Wax paper sends passing light in many directions."},
+      {"label": "Hidden toy", "value": "Thick cardboard blocks light traveling from the toy toward you."}
+    ],
+    "words": {
+      "transparent": "Lets light through so you can see clearly",
+      "translucent": "Lets light through but blurs what is behind it",
+      "opaque": "Blocks the light that your eyes can see"
+    },
+    "quiz": [
+      {"q": "Which piece lets you see the toy clearly?", "choices": ["Wax paper", "Thick cardboard", "Clear plastic"], "answer": 2, "why": "Light passes through clear plastic without much spreading."},
+      {"q": "What happens to light passing through wax paper?", "choices": ["It spreads out", "It all stops", "It makes a sharp picture"], "answer": 0, "why": "Wax paper scatters the light that gets through."},
+      {"q": "Which piece blocks light from passing through?", "choices": ["Clear plastic", "Thick cardboard", "Wax paper"], "answer": 1, "why": "The thick cardboard is opaque, so the toy stays hidden."}
+    ],
+    "tryIt": "Look at a toy through clear plastic and wax paper.",
+    "related": ["light", "shadows", "light-bounces"],
+    "sources": [
+      {"title": "Wikipedia: Transparency and translucency", "url": "https://en.wikipedia.org/wiki/Transparency_and_translucency"},
+      {"title": "University of Akron: Can You See the Light?", "url": "https://www.uakron.edu/polymer/agpa-k12outreach/lesson-plans/can-you-see-the-light"}
+    ]
+  },
+  {
+    "id": "colors-in-light",
+    "name": "Colors in Light",
+    "subject": "science",
+    "group": "science-light-paths",
+    "emoji": "🔺",
+    "wiki": "Visible spectrum",
+    "summary": "A prism can show the colors mixed in white light.",
+    "sections": {
+      "s1": [
+        "White light can hold many colors at once.",
+        "A clear prism can spread those colors apart.",
+        "You might see a band from red to violet."
+      ],
+      "s2": [
+        "Light bends as it enters and leaves the prism.",
+        "Each color bends a little differently in the prism.",
+        "We call this range of colors the visible spectrum.",
+        "Each color blends into the next without sharp borders."
+      ],
+      "s3": [
+        "Water drops spread out colors in sunlight too.",
+        "Those colors blend into each other in a rainbow."
+      ],
+      "s4": [
+        "Ask a grown-up to help with a clear prism.",
+        "A grown-up prepares a card with a thin slit.",
+        "Shine a white flashlight through the slit and prism.",
+        "Turn the prism until colors fall on white paper.",
+        "Watch the paper, not the beam or flashlight."
+      ],
+      "s5": [
+        "Pink is missing from this spread of separate colors.",
+        "Our eyes see pink from some mixtures of light."
+      ]
+    },
+    "facts": [
+      {"label": "In the prism", "value": "Colors spread because they bend by different amounts."},
+      {"label": "In the band", "value": "Colors change gradually rather than in separate stripes."}
+    ],
+    "words": {
+      "prism": "A clear shape that can bend and spread light",
+      "visible spectrum": "The full range of light colors our eyes detect",
+      "violet": "The color at the spectrum's end beyond blue"
+    },
+    "quiz": [
+      {"q": "What can spread white light into colors?", "choices": ["A shoe", "A prism", "A cardboard box"], "answer": 1, "why": "A prism bends each color by a different amount."},
+      {"q": "How do the colors change across the band?", "choices": ["In sharp stripes", "With black gaps", "They blend into each other"], "answer": 2, "why": "The colors change slowly, without sharp borders."},
+      {"q": "Which color is missing from the prism's band?", "choices": ["Pink", "Red", "Violet"], "answer": 0, "why": "Pink needs a mix, not just one light color."}
+    ],
+    "tryIt": "With a grown-up, look for blended colors on white paper.",
+    "related": ["light-bends", "rainbows", "seeing-color"],
+    "sources": [
+      {"title": "Wikipedia: Visible spectrum", "url": "https://en.wikipedia.org/wiki/Visible_spectrum"},
+      {"title": "NASA: Visible Light", "url": "https://science.nasa.gov/ems/09_visiblelight/"},
+      {"title": "OpenStax Physics: Refraction", "url": "https://openstax.org/books/physics/pages/16-2-refraction"},
+      {"title": "University of Colorado Boulder: Action of a Prism", "url": "https://physicslabs.colorado.edu/demos/optics/color/dispersion/action-of-a-prism/"}
+    ]
+  },
+  {
+    "id": "seeing-color",
+    "name": "Seeing Color",
+    "subject": "science",
+    "group": "science-light-paths",
+    "emoji": "🎨",
+    "wiki": "Color vision",
+    "summary": "The same sock can look different under another light.",
+    "sections": {
+      "s1": [
+        "Look at a red sock beside a window.",
+        "Move it under a lamp in another room.",
+        "The red can look a little different there."
+      ],
+      "s2": [
+        "The sock bounces some of the light it gets.",
+        "A different lamp can send different colors to the sock.",
+        "Tiny parts of your eyes called cones sense the light.",
+        "Your brain uses their signals to help you see color."
+      ],
+      "s3": [
+        "People do not all see colors the same way.",
+        "Some people find it hard to tell red from green.",
+        "Shapes and labels can help people tell things apart.",
+        "Tell a trusted grown-up if seeing colors worries you."
+      ],
+      "s4": [
+        "Put a red sock and a blue sock together.",
+        "Compare them by a window, then under a room lamp.",
+        "Look at the socks, not the Sun or bulb.",
+        "Does either sock look different under the lamp?"
+      ],
+      "s5": [
+        "Colors can be hard to see in very dim light.",
+        "Cones need enough light to help us see colors."
+      ]
+    },
+    "facts": [
+      {"label": "Different light", "value": "The same sock can look different under different lights."},
+      {"label": "Color cues", "value": "Shapes are useful when colors look alike."}
+    ],
+    "words": {
+      "cones": "Tiny parts inside your eyes that help you see color",
+      "signals": "Messages that go from your eyes to your brain"
+    },
+    "quiz": [
+      {"q": "What helps your eyes notice different colors?", "choices": ["Your eyelashes", "Your eyebrows", "Your cones"], "answer": 2, "why": "Cones sense light and send signals to your brain."},
+      {"q": "When are colors harder to see?", "choices": ["In very dim light", "In bright room light", "In daylight by a window"], "answer": 0, "why": "Cones need more light to help us see colors."},
+      {"q": "What else helps when colors look alike?", "choices": ["Moving the lamp", "Looking for shapes", "Closing your eyes"], "answer": 1, "why": "Shapes and labels give clues besides color."}
+    ],
+    "tryIt": "Compare two socks by a window and under a lamp.",
+    "related": ["light", "light-bounces", "colors-in-light"],
+    "sources": [
+      {"title": "Wikipedia: Color vision", "url": "https://en.wikipedia.org/wiki/Color_vision"},
+      {"title": "National Eye Institute: Color Blindness", "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/color-blindness"},
+      {"title": "Exploratorium: Colored Shadows", "url": "https://www.exploratorium.edu/snacks/colored-shadows"},
+      {"title": "National Eye Institute: How the Eyes Work", "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work"},
+      {"title": "W3C: Understanding Use of Color", "url": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html"}
+    ]
+  }
+]

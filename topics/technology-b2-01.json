@@ -1,0 +1,428 @@
+[
+  {
+    "id": "variables-in-code",
+    "name": "Remembering Values with Variables",
+    "subject": "technology",
+    "group": "technology-coding-ideas",
+    "emoji": "⭐",
+    "wiki": "Variable (high-level programming language)",
+    "summary": "A variable helps a game remember your score.",
+    "sections": {
+      "s1": [
+        "In a game, you catch stars for points.",
+        "The code uses a variable named score."
+      ],
+      "s2": [
+        "The game starts your score at zero.",
+        "Each star you catch adds one point."
+      ],
+      "s3": [
+        "The value is the number the name stands for.",
+        "After two stars, the value is two.",
+        "The name score stays the same as points change."
+      ],
+      "s4": [
+        "Try catching just one star in a new game.",
+        "Check that the score goes from zero to one."
+      ],
+      "s5": [
+        "Your game can remember more than one thing.",
+        "Use another variable to count keys instead of points."
+      ]
+    },
+    "facts": [
+      {"label": "Starting score", "value": "The score holds zero before you catch any stars."},
+      {"label": "Two jobs", "value": "Different variables can keep track of points and keys."}
+    ],
+    "words": {
+      "variable": "A name in code that stands for a value",
+      "value": "A number or other piece of information"
+    },
+    "quiz": [
+      {"q": "What is the name of the points variable?", "choices": ["stars", "score", "keys"], "answer": 1, "why": "The game uses score to name your point total."},
+      {"q": "What is the score after two stars?", "choices": ["Zero", "One", "Two"], "answer": 2, "why": "Each of the two stars adds one point."},
+      {"q": "What stays the same as points change?", "choices": ["The variable name", "The point total", "The number of stars"], "answer": 0, "why": "The name stays score when the number goes up."}
+    ],
+    "tryIt": "Write score, then tally three pretend stars beside it.",
+    "related": ["coding-decisions", "arrays-and-lists"],
+    "sources": [
+      {"title": "Wikipedia: Variable (high-level programming language)", "url": "https://en.wikipedia.org/wiki/Variable_(high-level_programming_language)"}
+    ]
+  },
+  {
+    "id": "coding-decisions",
+    "name": "When Code Makes a Choice",
+    "subject": "technology",
+    "group": "technology-coding-ideas",
+    "emoji": "🔑",
+    "wiki": "Conditional (computer programming)",
+    "summary": "Code can check for a key before opening a door.",
+    "sections": {
+      "s1": [
+        "Your game character stops at a locked door.",
+        "The game checks whether your character has a key."
+      ],
+      "s2": [
+        "If the character has a key, the door opens.",
+        "If there is no key, the door stays shut."
+      ],
+      "s3": [
+        "A condition is a rule the code checks.",
+        "Here, the rule asks if the character has a key.",
+        "The game follows the rule without guessing what you want.",
+        "Draw two arrows from that question, one for each answer."
+      ],
+      "s4": [
+        "Try the same door with and without a key.",
+        "Check that the door opens only with the key."
+      ],
+      "s5": [
+        "You can add a hint when the door stays shut.",
+        "The hint can send your character to look for keys."
+      ]
+    },
+    "facts": [
+      {"label": "Key found", "value": "The game opens the door when you have the key."},
+      {"label": "Key missing", "value": "The same rule keeps the door shut without a key."}
+    ],
+    "words": {
+      "condition": "A rule that code checks before choosing a step"
+    },
+    "quiz": [
+      {"q": "What does the game check at the door?", "choices": ["Whether it rains", "Whether you jump", "Whether you have a key"], "answer": 2, "why": "The rule checks if your character has a key."},
+      {"q": "What happens if you have no key?", "choices": ["The door stays shut", "The door opens", "The door moves away"], "answer": 0, "why": "The game needs the key to open this door."},
+      {"q": "How does the game choose what happens?", "choices": ["It guesses your wish", "It checks a rule", "It picks at random"], "answer": 1, "why": "The game checks the condition instead of guessing."}
+    ],
+    "tryIt": "Draw both doors: open with a key, shut without one.",
+    "related": ["variables-in-code", "debugging-code"],
+    "sources": [
+      {"title": "Wikipedia: Conditional (computer programming)", "url": "https://en.wikipedia.org/wiki/Conditional_(computer_programming)"}
+    ]
+  },
+  {
+    "id": "coding-loops",
+    "name": "Loops: Doing Something Again",
+    "subject": "technology",
+    "group": "technology-coding-ideas",
+    "emoji": "🔁",
+    "wiki": "Loop (statement)",
+    "summary": "A loop helps a drawing program repeat a move.",
+    "sections": {
+      "s1": [
+        "Imagine a drawing program with a moving pen.",
+        "A loop tells the pen to do steps again."
+      ],
+      "s2": [
+        "The pen draws a line as it moves forward.",
+        "At the end of the line, it turns right."
+      ],
+      "s3": [
+        "Tell the loop to do those steps four times.",
+        "The pen moves the same distance each time.",
+        "Each turn goes one fourth of the way around.",
+        "The fourth line ends where the first line starts.",
+        "The drawing now has four sides and square corners."
+      ],
+      "s4": [
+        "Give a loop a stopping rule unless it should keep going.",
+        "Here, doing the steps four times is the stopping rule."
+      ],
+      "s5": [
+        "You can keep looping on purpose in other drawings.",
+        "A moving picture can keep looping until you close it."
+      ]
+    },
+    "facts": [
+      {"label": "One pass", "value": "Each pass through this loop draws one side."},
+      {"label": "Same length", "value": "The pen moves the same distance for each side."}
+    ],
+    "words": {
+      "loop": "A way to do the same steps again",
+      "stopping rule": "A rule that says when the loop ends"
+    },
+    "quiz": [
+      {"q": "How many times does the square loop go?", "choices": ["Four times", "Two times", "Six times"], "answer": 0, "why": "The pen draws one side each time through."},
+      {"q": "Which move comes right after drawing each line?", "choices": ["Turning left", "Moving back", "Turning right"], "answer": 2, "why": "The pen turns right at each square corner."},
+      {"q": "What stops the loop that draws the square?", "choices": ["A new pen color", "Finishing four rounds", "Drawing the first line"], "answer": 1, "why": "Four rounds finish all the sides of the square."}
+    ],
+    "tryIt": "Trace a square, saying “go, turn” at each side.",
+    "related": ["functions-in-code", "debugging-code"],
+    "sources": [
+      {"title": "Wikipedia: Loop (statement)", "url": "https://en.wikipedia.org/wiki/Loop_(statement)"},
+      {"title": "Python documentation: Turtle graphics", "url": "https://docs.python.org/3/library/turtle.html"}
+    ]
+  },
+  {
+    "id": "functions-in-code",
+    "name": "Giving a Set of Instructions a Name",
+    "subject": "technology",
+    "group": "technology-coding-ideas",
+    "emoji": "🔷",
+    "wiki": "Function (computer programming)",
+    "summary": "A named set of steps can draw squares again.",
+    "sections": {
+      "s1": [
+        "You can name a set of drawing steps.",
+        "In code, this set of steps is a function."
+      ],
+      "s2": [
+        "Name your function Draw Square and give it steps.",
+        "Its steps draw four sides of the same length.",
+        "After each side, the pen turns right.",
+        "Each turn goes one fourth of the way around.",
+        "An input tells the pen how long each side is."
+      ],
+      "s3": [
+        "Writing those steps does not draw anything yet.",
+        "To draw a square, the code must call the function.",
+        "A call uses its name and gives it a length."
+      ],
+      "s4": [
+        "Try one call with a short side length.",
+        "Check that all four sides have that length."
+      ],
+      "s5": [
+        "Call Draw Square again with a longer side length.",
+        "The same steps now make a bigger square."
+      ]
+    },
+    "facts": [
+      {"label": "Ready to use", "value": "The drawing steps wait until the code calls them."},
+      {"label": "Different sizes", "value": "The same function can draw small and big squares."}
+    ],
+    "words": {
+      "function": "A set of steps that code can run again",
+      "input": "Information you give to the code",
+      "call": "A request in code to run a function"
+    },
+    "quiz": [
+      {"q": "What does the input tell Draw Square?", "choices": ["Where the paper is", "What color to use", "How long each side is"], "answer": 2, "why": "This input tells the pen how far to move."},
+      {"q": "When do the drawing steps first run?", "choices": ["When the code calls them", "When you write them down", "When the square is done"], "answer": 0, "why": "Writing the steps gets them ready but does not run them."},
+      {"q": "How can Draw Square make a bigger square?", "choices": ["Use a shorter side length", "Use a longer side length", "Use the same side length"], "answer": 1, "why": "The same steps draw longer sides with a larger input."}
+    ],
+    "tryIt": "Ask a partner to draw squares with two side lengths.",
+    "related": ["coding-loops", "variables-in-code"],
+    "sources": [
+      {"title": "Wikipedia: Function (computer programming)", "url": "https://en.wikipedia.org/wiki/Function_(computer_programming)"},
+      {"title": "Python tutorial: Defining Functions", "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"},
+      {"title": "Python documentation: Turtle graphics", "url": "https://docs.python.org/3/library/turtle.html"}
+    ]
+  },
+  {
+    "id": "arrays-and-lists",
+    "name": "Keeping an Ordered List in Code",
+    "subject": "technology",
+    "group": "technology-coding-ideas",
+    "emoji": "🎒",
+    "wiki": "Array (data structure)",
+    "summary": "A game can keep your things in an ordered list.",
+    "sections": {
+      "s1": [
+        "Imagine three items in your game pack.",
+        "The list holds a map, a key, and a hat."
+      ],
+      "s2": [
+        "An array can keep items in order.",
+        "The map comes first, then the key, then the hat."
+      ],
+      "s3": [
+        "In code, an index tells where an item sits.",
+        "Our game uses zero for the first position.",
+        "That gives the map zero, key one, and hat two."
+      ],
+      "s4": [
+        "Check how your code numbers the first position.",
+        "Some code starts at one instead of zero."
+      ],
+      "s5": [
+        "Think about what happens when two items swap places.",
+        "If the map and key swap, the key comes first."
+      ]
+    },
+    "facts": [
+      {"label": "First item", "value": "The map starts at index zero in this game."},
+      {"label": "Numbering", "value": "The first position does not always start at one."}
+    ],
+    "words": {
+      "array": "A way to hold items at numbered positions",
+      "index": "The number that shows an item's position"
+    },
+    "quiz": [
+      {"q": "Which item starts first in the game's list?", "choices": ["The hat", "The map", "The key"], "answer": 1, "why": "The map comes before the key and the hat."},
+      {"q": "What is the first position's number in this game?", "choices": ["Zero", "Two", "One"], "answer": 0, "why": "This game starts its numbering at zero."},
+      {"q": "What comes first if the map and key swap?", "choices": ["The hat", "The map", "The key"], "answer": 2, "why": "The key moves into the map's old place."}
+    ],
+    "tryIt": "Line up three crayons and number them from zero.",
+    "related": ["variables-in-code", "coding-loops"],
+    "sources": [
+      {"title": "Wikipedia: Array (data structure)", "url": "https://en.wikipedia.org/wiki/Array_(data_structure)"}
+    ]
+  },
+  {
+    "id": "debugging-code",
+    "name": "Finding and Fixing a Bug",
+    "subject": "technology",
+    "group": "technology-coding-ideas",
+    "emoji": "🔍",
+    "wiki": "Debugging",
+    "summary": "Debugging helps you find why a game goes wrong.",
+    "sections": {
+      "s1": [
+        "Your game character needs to turn right.",
+        "It turns left and bumps into a wall.",
+        "That wrong turn is a clue about a bug.",
+        "Finding and fixing bugs is called debugging."
+      ],
+      "s2": [
+        "Follow each step the character takes before the bump.",
+        "The character gets to the corner before turning left."
+      ],
+      "s3": [
+        "Look for the step that tells it to turn.",
+        "The code says left even though it needs right.",
+        "A bug can happen even when nothing is misspelled."
+      ],
+      "s4": [
+        "Change only the turn from left to right.",
+        "Start in the same spot and try again.",
+        "Check if that one change stops the bump."
+      ],
+      "s5": [
+        "Try another path after you fix the wrong turn.",
+        "That check can show if other turns still work."
+      ]
+    },
+    "facts": [
+      {"label": "First clue", "value": "The character reaches the corner but turns left."},
+      {"label": "One change", "value": "Changing only the turn lets you test that step."}
+    ],
+    "words": {
+      "bug": "A problem that makes code do the wrong thing",
+      "debugging": "Finding why code goes wrong and fixing it"
+    },
+    "quiz": [
+      {"q": "Which way does the character need to turn?", "choices": ["Left", "Back", "Right"], "answer": 2, "why": "Turning right is the plan, but the code says left."},
+      {"q": "What do you change first to test your idea?", "choices": ["The starting spot", "Just the turn", "The whole path"], "answer": 1, "why": "Changing only the turn helps you check that one idea."},
+      {"q": "Can code have a bug without a spelling mistake?", "choices": ["Yes, a step can be wrong", "No, bugs only come from spelling", "No, every clear step is right"], "answer": 0, "why": "Left is spelled right, but it gives the wrong direction."}
+    ],
+    "tryIt": "Trace a paper path and circle one wrong turn.",
+    "related": ["coding-decisions", "coding-loops"],
+    "sources": [
+      {"title": "Wikipedia: Debugging", "url": "https://en.wikipedia.org/wiki/Debugging"}
+    ]
+  },
+  {
+    "id": "robot-actuators",
+    "name": "Parts That Make Robots Move",
+    "subject": "technology",
+    "group": "technology-robotics",
+    "emoji": "⚙️",
+    "wiki": "Actuator",
+    "summary": "An actuator helps a robot move a part.",
+    "sections": {
+      "s1": [
+        "Picture a robot cart rolling on wheels.",
+        "A motor turns a wheel on the cart.",
+        "That motor is one kind of actuator."
+      ],
+      "s2": [
+        "A sensor can notice a wall ahead.",
+        "The controls use code to choose the motor's speed.",
+        "They can use the sensor's information to slow the motor.",
+        "The sensor notices the wall, but the motor changes motion."
+      ],
+      "s3": [
+        "In a drawing, put arrows between the robot parts.",
+        "Draw an arrow from the sensor to the controls.",
+        "Follow the “slow down” command from the controls to the motor.",
+        "The motor then turns the wheel more slowly."
+      ],
+      "s4": [
+        "Keep fingers away from wheels that can turn.",
+        "Use a drawing to explore the parts safely."
+      ],
+      "s5": [
+        "A robot arm also uses parts that make motion.",
+        "A motor there can help lift the arm."
+      ]
+    },
+    "facts": [
+      {"label": "Noticing", "value": "A sensor can tell the robot about a wall."},
+      {"label": "Moving", "value": "A motor uses energy to make a wheel turn."}
+    ],
+    "words": {
+      "actuator": "A part that makes something in a machine move",
+      "sensor": "A part that notices something and sends information",
+      "command": "An instruction that tells a machine what to do"
+    },
+    "quiz": [
+      {"q": "Which part can notice a wall ahead?", "choices": ["The sensor", "The motor", "The wheel"], "answer": 0, "why": "The sensor notices the wall and sends that information."},
+      {"q": "Where does the “slow down” command go?", "choices": ["To the wall", "To the sensor", "To the motor"], "answer": 2, "why": "The controls tell the motor to change the wheel's motion."},
+      {"q": "Which part turns a wheel in this robot?", "choices": ["The sensor", "The motor", "The wall"], "answer": 1, "why": "The motor makes the wheel turn or slow down."}
+    ],
+    "tryIt": "Draw a robot wheel and point to its motor.",
+    "related": ["robot-end-effectors", "coding-decisions"],
+    "sources": [
+      {"title": "Wikipedia: Actuator", "url": "https://en.wikipedia.org/wiki/Actuator"},
+      {"title": "Wikipedia: Sensor", "url": "https://en.wikipedia.org/wiki/Sensor"}
+    ]
+  },
+  {
+    "id": "robot-end-effectors",
+    "name": "Grippers and Other Robot Tools",
+    "subject": "technology",
+    "group": "technology-robotics",
+    "emoji": "🦾",
+    "wiki": "Robot end effector",
+    "summary": "The tool on a robot arm fits its job.",
+    "sections": {
+      "s1": [
+        "A robot arm can have a tool on its tip.",
+        "That tool is called an end effector."
+      ],
+      "s2": [
+        "A gripper is a tool that holds things.",
+        "It does not need to look like a hand."
+      ],
+      "s3": [
+        "A suction cup can lift a smooth plastic sheet.",
+        "Air leaves the space between cup and sheet.",
+        "Its rim fits against the sheet to keep air out.",
+        "Outside air then presses harder than air inside.",
+        "This push holds the cup against the sheet.",
+        "A soft gripper can bend around a strawberry.",
+        "A gentle hold can keep the fruit from squashing."
+      ],
+      "s4": [
+        "Look at the shape of what the robot lifts.",
+        "Think about whether it can bend or break easily."
+      ],
+      "s5": [
+        "Some robot arms paint instead of picking things up.",
+        "A tool that sprays paint can fit that job."
+      ]
+    },
+    "facts": [
+      {"label": "Smooth sheet", "value": "A suction cup can hold a smooth plastic sheet."},
+      {"label": "Soft fruit", "value": "A soft gripper can hold a strawberry without squeezing hard."}
+    ],
+    "words": {
+      "end effector": "A tool at the tip of a robot arm",
+      "gripper": "A robot tool that grabs and holds things",
+      "suction cup": "A cup held against something by air pressing harder outside"
+    },
+    "quiz": [
+      {"q": "Where does an end effector go?", "choices": ["Under a robot's wheel", "Inside a robot's battery", "On a robot arm's tip"], "answer": 2, "why": "The tool on the tip does the robot's job."},
+      {"q": "Which tool can hold a strawberry gently?", "choices": ["A soft gripper", "A paint sprayer", "A hard wheel"], "answer": 0, "why": "A soft gripper can bend around the strawberry."},
+      {"q": "What can the suction cup lift here?", "choices": ["A pile of sand", "A smooth plastic sheet", "An open mesh bag"], "answer": 1, "why": "The cup's rim fits against the smooth sheet."}
+    ],
+    "tryIt": "Draw a robot tool to lift a pretend strawberry.",
+    "related": ["robot-actuators", "functions-in-code"],
+    "sources": [
+      {"title": "Wikipedia: Robot end effector", "url": "https://en.wikipedia.org/wiki/Robot_end_effector"},
+      {"title": "Wikipedia: Suction cup", "url": "https://en.wikipedia.org/wiki/Suction_cup"},
+      {"title": "Wyss Institute: The Tentacle Bot", "url": "https://wyss.harvard.edu/news/the-tentacle-bot/"},
+      {"title": "Cornell Chronicle: Handle with care: Soft robot gripper picks ripe fruit without bruising", "url": "https://news.cornell.edu/stories/2026/04/handle-care-soft-robot-gripper-picks-ripe-fruit-without-bruising"}
+    ]
+  }
+]

@@ -1,0 +1,178 @@
+{
+  "sensors": {
+    "name": "Los sensores",
+    "summary": "Los sensores ayudan a las máquinas a detectar luz y calor.",
+    "sections": {
+      "s1": [
+        "Los ojos ayudan a distinguir lugares claros y oscuros.",
+        "Un sensor de luz mide la claridad a su alrededor.",
+        "Los oídos detectan sonidos, pero este sensor revisa la luz."
+      ],
+      "s2": [
+        "Algunas luces nocturnas usan un sensor para revisar el cuarto.",
+        "La luz nocturna puede prenderse cuando el cuarto oscurece."
+      ],
+      "s3": [
+        "El sensor envía una señal a la luz nocturna.",
+        "La señal cambia cuando le llega más o menos luz.",
+        "La luz nocturna usa esa señal para decidir cuándo brillar."
+      ],
+      "s4": [
+        "Un libro puede hacer sombra sobre el sensor.",
+        "Entonces la luz nocturna puede prenderse en un cuarto iluminado.",
+        "El sensor no detecta la luz que tapa el libro."
+      ],
+      "s5": [
+        "Las personas pueden combinar varios sensores en una máquina.",
+        "Uno puede revisar la luz mientras otro revisa el calor.",
+        "Juntos pueden contarle más a la máquina sobre un cuarto."
+      ]
+    },
+    "facts": [
+      {"label": "Luz", "value": "Un sensor de luz revisa la luz que le llega."},
+      {"label": "Calor", "value": "Un sensor de temperatura revisa qué tan caliente o frío está algo."}
+    ],
+    "words": {
+      "sensor de luz": "Una pieza que revisa la claridad a su alrededor",
+      "señal": "Un mensaje que una máquina puede recibir"
+    },
+    "quiz": [
+      {"q": "¿Qué revisa este sensor de luz?", "choices": ["Qué tanto calor hace", "Qué tanta claridad hay", "Qué tan fuerte suena algo"], "why": "Revisa la luz que llega hasta él."},
+      {"q": "¿Cuándo puede prenderse la luz nocturna?", "choices": ["Cuando el cuarto oscurece", "Cuando alguien canta", "Cuando un reloj suena"], "why": "La luz nocturna sigue una señal sobre la luz cercana."},
+      {"q": "¿Qué puede engañar a la luz nocturna en un cuarto iluminado?", "choices": ["Un susurro cercano", "Un zumbido al otro lado del cuarto", "Una sombra sobre su sensor"], "why": "La sombra impide que parte de la luz llegue al sensor."}
+    ],
+    "tryIt": "Busca un lugar claro y otro oscuro dentro de casa."
+  },
+  "step-by-step-instructions": {
+    "name": "Instrucciones paso a paso",
+    "summary": "Unos pasos claros pueden ayudarte a ordenar un montón.",
+    "sections": {
+      "s1": [
+        "Imagina un montón de bloques rojos y azules.",
+        "Puedes hacer un plan para clasificar los bloques.",
+        "Un algoritmo reúne pasos claros para hacer una tarea."
+      ],
+      "s2": [
+        "Tu tarea es hacer dos grupos por color.",
+        "Todos los bloques rojos van en un grupo.",
+        "Todos los bloques azules van en el otro grupo."
+      ],
+      "s3": [
+        "Toma un bloque del montón del principio.",
+        "Mira su color antes de elegir un lado.",
+        "Pon los bloques rojos a la izquierda.",
+        "Pon los bloques azules a la derecha.",
+        "Repite hasta que el montón del principio quede vacío."
+      ],
+      "s4": [
+        "Ahora prueba con dos bloques que se ven iguales.",
+        "Los dos van en el mismo lado.",
+        "Poner cualquiera de los dos primero sigue la regla."
+      ],
+      "s5": [
+        "¿Qué pasa si agregas un bloque amarillo?",
+        "Tus pasos no dicen dónde poner ese bloque.",
+        "Agrega un lugar para amarillo y prueba los pasos otra vez."
+      ]
+    },
+    "facts": [
+      {"label": "Al empezar", "value": "Empiezas con los bloques en un montón."},
+      {"label": "Al terminar", "value": "Terminas cuando el montón del principio queda vacío."}
+    ],
+    "words": {
+      "algoritmo": "Pasos claros que indican cómo terminar una tarea",
+      "clasificar": "Poner cosas en grupos o en orden"
+    },
+    "quiz": [
+      {"q": "¿Dónde van los bloques azules?", "choices": ["En el montón del principio", "A la izquierda", "A la derecha"], "why": "La regla manda los bloques azules a la derecha."},
+      {"q": "¿Cuándo dejas de mover los bloques?", "choices": ["Cuando el montón del principio queda vacío", "Cuando mueves un bloque", "Cuando encuentras un bloque rojo"], "why": "Sigues hasta vaciar el montón del principio."},
+      {"q": "¿Dónde van dos bloques del mismo color?", "choices": ["En lados distintos", "En el mismo lado", "De vuelta al montón"], "why": "Los bloques del mismo color siguen la misma regla."}
+    ],
+    "tryIt": "Clasifica tres bloques rojos o azules, incluyendo dos iguales."
+  },
+  "artificial-intelligence": {
+    "name": "La inteligencia artificial",
+    "summary": "Algunas herramientas de computadora usan patrones para hacer suposiciones.",
+    "sections": {
+      "s1": [
+        "IA es una forma corta de decir inteligencia artificial.",
+        "Las herramientas de IA pueden encontrar cosas en imágenes."
+      ],
+      "s2": [
+        "Una herramienta de IA puede buscar gatos en fotos.",
+        "Puede ayudarte a encontrar fotos de una mascota."
+      ],
+      "s3": [
+        "Las personas pueden darle muchas imágenes como ejemplos a una IA.",
+        "La herramienta puede encontrar patrones en las imágenes.",
+        "Usa esos patrones para adivinar qué muestran otras imágenes."
+      ],
+      "s4": [
+        "Una herramienta de IA puede no detectar un gato detrás de una silla.",
+        "Una respuesta puede sonar segura y estar equivocada.",
+        "Revisa las respuestas importantes con una persona adulta de confianza."
+      ],
+      "s5": [
+        "Pueden probar herramientas de IA con ejemplos no usados al aprender.",
+        "Las pruebas pueden mostrar errores antes de compartir una herramienta."
+      ]
+    },
+    "facts": [
+      {"label": "Pistas en imágenes", "value": "Las orejas puntiagudas pueden ser una pista en fotos de gatos."},
+      {"label": "Otras tareas", "value": "Algunas herramientas de IA pueden convertir la voz en palabras escritas."}
+    ],
+    "words": {
+      "ejemplos": "Cosas que muestran cómo puede verse algo",
+      "patrones": "Cosas que suceden o aparecen una y otra vez"
+    },
+    "quiz": [
+      {"q": "¿Qué puede encontrar la herramienta en muchas imágenes?", "choices": ["Patrones", "Olores", "Sonidos"], "why": "Encuentra cosas que aparecen una y otra vez."},
+      {"q": "¿Por qué puede no detectar al gato detrás de una silla?", "choices": ["La imagen hace un sonido", "La silla esconde parte del gato", "La imagen tiene un olor"], "why": "La silla puede esconder parte del gato."},
+      {"q": "¿Quién puede ayudarte a revisar una respuesta importante?", "choices": ["Otra suposición de la herramienta", "Un gato en una foto", "Una persona adulta de confianza"], "why": "Una persona adulta de confianza puede ayudarte a comprobar qué es cierto."}
+    ],
+    "tryIt": "Compara dos fotos de gatos y nombra una pista compartida."
+  },
+  "printing-a-shape-in-layers": {
+    "name": "Imprimir una figura por capas",
+    "summary": "Una impresora 3D puede crear una figura con capas delgadas.",
+    "sections": {
+      "s1": [
+        "Apila unos cuadrados pequeños de papel.",
+        "Cada cuadrado es una de las capas.",
+        "La pila crece cada vez que agregas un cuadrado."
+      ],
+      "s2": [
+        "Una impresora 3D puede crear objetos siguiendo planes de computadora.",
+        "Las personas pueden imprimir un modelo para probar una figura."
+      ],
+      "s3": [
+        "Algunas impresoras ponen líneas delgadas de plástico caliente y blando.",
+        "Después de cada capa agregan más plástico encima.",
+        "A diferencia del papel suelto, las capas impresas quedan pegadas."
+      ],
+      "s4": [
+        "Una impresora real puede tener piezas calientes y móviles.",
+        "Úsala solo con una persona adulta que conozca sus reglas.",
+        "Observa desde donde esa persona adulta diga que es seguro."
+      ],
+      "s5": [
+        "Las personas pueden cambiar el plan e imprimir otro modelo.",
+        "Pueden comparar las dos figuras para ver qué cambió."
+      ]
+    },
+    "facts": [
+      {"label": "Materiales", "value": "Algunas impresoras usan plástico y otras usan metal."},
+      {"label": "Forma", "value": "Algunas impresoras pueden hacer objetos con espacios vacíos adentro."}
+    ],
+    "words": {
+      "capas": "Partes delgadas que están una encima de otra",
+      "modelo": "Un objeto que muestra cómo es una figura"
+    },
+    "quiz": [
+      {"q": "¿Qué pasa cuando agregas un cuadrado de papel?", "choices": ["La pila se hace más baja", "La pila se extiende", "La pila se hace más alta"], "why": "Cada cuadrado hace que la pila crezca un poco."},
+      {"q": "¿Qué hacen las capas impresas que no hace el papel suelto?", "choices": ["Quedan pegadas", "Se separan al deslizarse", "Se doblan por la mitad"], "why": "Las capas impresas se unen y forman un objeto."},
+      {"q": "¿Quién debe ayudarte a usar una impresora real?", "choices": ["Una amistad que nunca la ha usado", "Una persona adulta que conozca sus reglas", "Nadie en absoluto"], "why": "Una persona adulta puede ayudarte a evitar las piezas calientes."}
+    ],
+    "tryIt": "Apila cuadrados pequeños de papel y cuenta las capas."
+  }
+}

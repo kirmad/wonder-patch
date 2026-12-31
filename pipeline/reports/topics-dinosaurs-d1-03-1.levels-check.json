@@ -1,0 +1,103 @@
+{
+  "digest": "26d9d984fbc453040c04c05b81be4ae3bcfb09e7fa8b2df93a55729a46ab7812",
+  "entries": {
+    "ekrixinatosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Ekrixinatosaurus (Wikipedia; independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Ekrixinatosaurus"
+        },
+        {
+          "title": "Crossref publication record for Maniel and colleagues' 2026 Candeleros and Huincul dating paper",
+          "url": "https://api.crossref.org/works/10.1016/j.gr.2026.06.020"
+        }
+      ],
+      "fixes": [
+        "Corrected the fossil scatter from a 15-meter length to an area of about 15 square meters, as reported in the independently read Wikipedia account.",
+        "Described serrations as small toothlike points rather than notches, and aligned the Level 2 tooth description, glossary and quiz explanations.",
+        "Added the reported 2026 maximum sediment age near 111 million years while distinguishing an upper age limit from an exact fossil date; strengthened the corresponding reasoning question.",
+        "Retained the abelisaurid classification and qualified body-length estimates supported by the reference; clarified that shared rock layers do not establish matching diets."
+      ],
+      "uncertain": [
+        "Wikipedia reports revised maximum depositional ages, not an exact age for this skeleton. Crossref confirms the 2026 paper's identity and publication, but its scientific text was not retrievable from the publisher; the geological claim was checked against the Wikipedia summary, not the unread paper.",
+        "Incomplete remains and differing head-to-body proportions limit total-length estimates. Preferred prey and dietary overlap with Giganotosaurus remain unresolved."
+      ],
+      "level1Differences": [
+        "Potential dating overstatement: qualify Level 1 s4 and the Early Cretaceous fact, preferably using 'during the Cretaceous Period' unless the specimen's horizon is independently constrained. The Wikipedia account reports older Cenomanian assignments and revised Albian maximum depositional ages; an upper age bound alone does not establish an exact fossil age."
+      ]
+    },
+    "elaphrosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Rauhut and Carrano (2016): The theropod dinosaur Elaphrosaurus bambergi from Tendaguru (LMU publication record and abstract)",
+          "url": "https://epub.ub.uni-muenchen.de/48879/"
+        },
+        {
+          "title": "Elaphrosaurus (Wikipedia; independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Elaphrosaurus"
+        }
+      ],
+      "fixes": [
+        "Made the ceratosaur definition more informative and added the 2016 analysis's noasaurid placement with a plain-language first-use definition and glossary entry.",
+        "Identified shoulder-region and foot-bone evidence for classification, consistent with the independently read study abstract and Wikipedia's account of its results.",
+        "Improved the top-speed question's distractors while preserving the distinction between measured limb proportions and inferred running ability.",
+        "Checked the approximately 61-centimeter shin and 52-centimeter thigh against the reported 608- and 520-millimeter measurements; retained the cautious diet discussion."
+      ],
+      "uncertain": [
+        "No known skull directly establishes this dinosaur's diet. Similarity to adult Limusaurus supports considering plant eating, not treating it as proven.",
+        "Leg proportions suggest running adaptations but cannot establish a precise maximum speed; reconstructed total length is also approximate."
+      ],
+      "level1Differences": [
+        "The Level 1 group identifier 'dinosaurs-other-big-meat-eaters' implies a dietary certainty the entry itself appropriately avoids. Relabel the grouping or place this entry in a diet-neutral group: the 2016 abstract places Elaphrosaurus among noasaurids, and the independently read Wikipedia account discusses possible plant eating or a mixed diet rather than established carnivory."
+      ]
+    },
+    "eustreptospondylus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Eustreptospondylus (Wikipedia; independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Eustreptospondylus"
+        },
+        {
+          "title": "Eustreptospondylus: Natural History Museum dinosaur directory",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/eustreptospondylus.html"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible marine-clay quiz distractors with misconceptions about shared burial settings and daily habitat, retaining the source-supported possibility of transport after death.",
+        "Verified megalosaurid classification, the immature main specimen, the approximately 4.6-meter individual estimate, tooth-socket evidence and discovery history against the independently read references.",
+        "Retained the distinction between marine burial and uncertain swimming behavior. The museum independently supports Level 1's approximate 165-million-year date and 7-meter estimate."
+      ],
+      "uncertain": [
+        "Adult length is not directly established by the immature main skeleton; published summaries give differing hypothetical adult estimates.",
+        "The marine deposit does not establish swimming ability, feeding habitat or how the body reached the seafloor.",
+        "The museum gives about 165 million years, while Wikipedia gives about 162 million years for the main specimen's layer. The levels appropriately retain a broader Middle Jurassic placement."
+      ],
+      "level1Differences": []
+    },
+    "irritator": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Schade and colleagues (2023): A reappraisal of the cranial and mandibular osteology of Irritator challengeri",
+          "url": "https://palaeo-electronica.org/content/2023/3821-the-osteology-of-irritator"
+        }
+      ],
+      "fixes": [
+        "Replaced the suggestion that only the very snout tip was missing with a description acknowledging the missing snout front and other skull pieces, matching the study's specimen description.",
+        "Verified spinosaurid classification, late Aptian Romualdo provenance, conical teeth, reconstructed visual overlap and proposed spreading of the lower jaws against the independently read paper.",
+        "Confirmed that the finer braincase scan used 0.09713-millimeter image units, supporting the rounded one-tenth-millimeter description.",
+        "Checked the mirrored-bone reconstruction and quiz keys against the methods, retaining the distinction between model-based predictions and observed behavior."
+      ],
+      "uncertain": [
+        "Fast jaw closure, jaw spreading and visual overlap are anatomical reconstructions, not direct observations of living Irritator.",
+        "The skull alone cannot resolve whether it normally caught food while wading or pursued prey while swimming."
+      ],
+      "level1Differences": [
+        "Clarify Level 1 s5's 'Nearly all of one skull survived' by mentioning the missing snout front. The 2023 paper describes a largely complete skull but explicitly lists most of the frontmost upper-jaw bones, the anterior upper jaws and the front ends of both lower jaws as missing."
+      ]
+    }
+  }
+}

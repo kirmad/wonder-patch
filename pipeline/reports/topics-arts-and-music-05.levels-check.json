@@ -1,0 +1,47 @@
+{
+  "digest": "7f60a06039c10876603800df838a0d1e787df5552abc1d42cf40e4786b8f9457",
+  "entries": {
+    "art-museums": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "The Met Collection API: Wheat Field with Cypresses",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436535"
+        },
+        {
+          "title": "Smithsonian American Art Museum: In This Case: Fall into the Gap",
+          "url": "https://americanart.si.edu/blog/eye-level/2012/20/664/case-fall-gap"
+        },
+        {
+          "title": "Smithsonian American Art Museum: Representation Matters",
+          "url": "https://www.smithsonianmag.com/blogs/smithsonian-american-art-museum/2019/11/05/representation-matters-bringing-womens-stories-classroom-through-american-art-and-portraiture/"
+        },
+        {
+          "title": "Tate: A guide to slow looking",
+          "url": "https://www.tate.org.uk/art/guide-slow-looking"
+        },
+        {
+          "title": "Tate: Sculpture",
+          "url": "https://www.tate.org.uk/art/art-terms/s/sculpture"
+        },
+        {
+          "title": "National Gallery: Canvas",
+          "url": "https://www.nationalgallery.org.uk/paintings/glossary/canvas"
+        }
+      ],
+      "fixes": [
+        "Named the Level 2 painting so readers can connect its materials to the independently read Met record. Confirmed the Level 3 date of 1889 and dimensions of 73.2 centimeters high by 93.4 centimeters wide.",
+        "Explained canvas at its first Level 3 appearance and clarified paint versus painting surface at Level 2, using the Met record and National Gallery glossary.",
+        "Attributed the Luce Center's longer-than-one-year replacement practice to the Smithsonian's 2012 staff account rather than presenting it as a verified current rule.",
+        "Added random assignment to the Level 3 label-test answer to reduce visitor-difference confounding; retained the comparison's otherwise identical labels and drawings.",
+        "Scoped the open question to the proposed tree display, whose week-later recall results remain untested; the Tate guide recommends looking practices but does not establish that outcome.",
+        "Replaced the unread Wikipedia citation in both levels with the independently read National Gallery canvas reference. Checked all quiz keys, distractors, glossary uses, reading limits, and evidence statements; retained the supported Alma Thomas teaching history, Whitney milestone, and space-related painting account."
+      ],
+      "uncertain": [
+        "Wikipedia's API returned HTTP 429 with Retry-After: 8; it was not retried or cited as independently read. Museum sources supplied the verification instead.",
+        "The sources do not resolve the proposed display's week-later recall question, and the 2012 Luce account does not establish whether its replacement policy remains unchanged."
+      ],
+      "level1Differences": []
+    }
+  }
+}

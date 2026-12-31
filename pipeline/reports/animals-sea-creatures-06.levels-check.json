@@ -1,0 +1,232 @@
+{
+  "digest": "72f0358d90055f0a5925009bc768e9cb55df23eb4f453153ea503e341ea98ea2",
+  "entries": {
+    "fiddler-crab": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "WoRMS: Ocypodidae classification",
+          "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/106773"
+        },
+        {
+          "title": "Michael S. Rosenberg: fiddler crab systematics",
+          "url": "https://www.fiddlercrab.info/uca_systematics.html"
+        },
+        {
+          "title": "Michael S. Rosenberg: fiddler crab life cycle across species",
+          "url": "https://www.fiddlercrab.info/uca_lifecycle.html"
+        },
+        {
+          "title": "Animal Diversity Web: Atlantic sand fiddler",
+          "url": "https://animaldiversity.org/accounts/Uca_pugilator/"
+        },
+        {
+          "title": "Chou and Backwell: female responses to robotic fiddler crabs, full text",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4984518/"
+        },
+        {
+          "title": "Perez and colleagues: imperfect synchrony and leadership, abstract read through Europe PMC",
+          "url": "https://doi.org/10.1098/rstb.2020.0339"
+        },
+        {
+          "title": "Perez and colleagues: courtship under predation risk, abstract read through Europe PMC",
+          "url": "https://doi.org/10.1002/ece3.2510"
+        }
+      ],
+      "fixes": [
+        "Made the Level 2 shelter-related wave preference explicitly an observation from one studied kind, not all fiddlers.",
+        "Replaced the general website citation with the independently read systematics page. Its multiple genera and subfamilies support name=multiple while WoRMS confirms Malacostraca, Decapoda and Ocypodidae.",
+        "Checked the robotic-choice evidence separately from the field synchrony study; faster wave rate is associated with coordination, not demonstrated to cause it."
+      ],
+      "uncertain": [
+        "The proposed shelter benefit of approaching faster wavers is an interpretation of behavior, not a direct measurement of survival.",
+        "ADW's reproduction paragraph contains conflicting egg-release and hatching sequences; the specialist life-cycle account supports carrying eggs until hatching and a species-dependent swimming period."
+      ],
+      "level1Differences": [
+        "Species-qualify the roughly two-week burrow stay and the assertion that most fiddlers live two years or less. The specialist account covers many species but does not establish those group-wide limits; the ADW reproductive chronology is internally inconsistent.",
+        "Replace the literal greeting explanation of waving with attracting attention during courtship or other encounters. Chou and Backwell also found faster-wave preferences in egg-carrying females seeking burrows, so waving is not exclusively a greeting to potential mates."
+      ]
+    },
+    "peacock-mantis-shrimp": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "WoRMS: Odontodactylus scyllarus classification",
+          "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/220297"
+        },
+        {
+          "title": "Animal Diversity Web: peacock mantis shrimp",
+          "url": "https://animaldiversity.org/accounts/Odontodactylus_scyllarus/"
+        },
+        {
+          "title": "Patek and Caldwell: extreme impact and cavitation forces, abstract read through Europe PMC",
+          "url": "https://doi.org/10.1242/jeb.01831"
+        }
+      ],
+      "fixes": [
+        "Replaced a Level 2 observation-difficulty sentence with egg aeration, a form of parental care described by ADW.",
+        "Added a plain first-use explanation and glossary definition of aeration at Level 3.",
+        "Replaced the Level 3 habitat-selection item with a causal question about loss of burrowing material.",
+        "Confirmed the existing scientific name and classification. Checked the 10-30 meter typical depth against ADW and the 390-480 microsecond peak separation against the study abstract."
+      ],
+      "uncertain": [
+        "The force-peak timing describes instrumented strikes, not a fixed interval or shell-breaking contribution under all reef conditions.",
+        "ADW distinguishes poorly documented development in this species from stages described in a relative; neither level transfers that relative's timetable to this species."
+      ],
+      "level1Differences": [
+        "ADW gives an estimated lifespan of four to six years, rather than Level 1's three to six. Align the estimate or add independent species-specific evidence for the three-year lower endpoint."
+      ]
+    },
+    "cleaner-shrimp": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "WoRMS: Lysmata amboinensis classification",
+          "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/241289"
+        },
+        {
+          "title": "Reef Life Survey: Lysmata amboinensis observations",
+          "url": "https://www.reeflifesurvey.com/species/lysmata-amboinensis/"
+        },
+        {
+          "title": "Caves and colleagues: behavior toward predatory and non-predatory clients, full text",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6769148/"
+        },
+        {
+          "title": "Militz and Hutson: cleaner shrimp and environmental parasite stages, abstract read through Europe PMC",
+          "url": "https://doi.org/10.1371/journal.pone.0117723"
+        },
+        {
+          "title": "de Sousa and colleagues: complete laboratory larval development, abstract read through Europe PMC",
+          "url": "https://doi.org/10.11646/zootaxa.5099.5.1"
+        }
+      ],
+      "fixes": [
+        "Made Level 2's evidence sentence identify recorded reef visits and the behaviors compared.",
+        "Confirmed the existing Pacific cleaner shrimp scope matches Level 1 rather than silently narrowing a generic cleaner group.",
+        "Checked ten zoeal stages, the later adultlike form's antennae exceeding twice its length, and the controlled infection comparison. Retained the distinction between laboratory results and reef-wide effects.",
+        "Used current WoRMS Lysmatidae classification rather than the older Hippolytidae label displayed by Reef Life Survey."
+      ],
+      "uncertain": [
+        "Leg rocking's signaling function remains a hypothesis; the field association and laboratory visual triggers do not prove how fish interpret it.",
+        "The reviewed sources do not establish Level 1's exact 200-500 egg range or sunset hatching schedule for wild populations.",
+        "The larval study's abstract was available, not its complete methods; its documented morphology does not establish a universal wild developmental duration."
+      ],
+      "level1Differences": [
+        "Qualify the general greeting explanation and corresponding rocking quiz: Caves and colleagues observed rocking almost exclusively toward potential predators, and described its advertising function as tentative.",
+        "Do not present five or six months of drifting as an established wild timetable without field evidence. The 2022 developmental study describes laboratory-reared stages, not that fixed duration in nature."
+      ]
+    },
+    "antarctic-krill": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "WoRMS: Euphausia superba classification",
+          "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/236217"
+        },
+        {
+          "title": "Australian Antarctic Program: Antarctic krill",
+          "url": "https://www.antarctica.gov.au/about-antarctica/animals/krill/"
+        },
+        {
+          "title": "Butterley and colleagues: food boluses and the feeding basket, abstract read through Europe PMC",
+          "url": "https://doi.org/10.1098/rsbl.2025.0312"
+        }
+      ],
+      "fixes": [
+        "Added consumption of small animals at both levels, consistent with the Australian Antarctic Program's account and Level 1's omnivore classification.",
+        "Removed the broad British Antarctic Survey wildlife citation; the independently read species account directly supports the retained measurements and life-history evidence.",
+        "Reworded the laboratory fasting sentence. Retained explicit laboratory scope for more than 200 days without food.",
+        "Verified the existing taxonomy and the approximately six-centimeter size, localized 30,000-per-cubic-meter density and roughly 1,000-meter hatching depth against the Australian Antarctic Program."
+      ],
+      "uncertain": [
+        "The highest swarm density is a local maximum, not an ocean-wide average; hatching depth is an approximate account-level description.",
+        "The Australian Antarctic Program identifies aging as difficult because animals can shrink and regain juvenile characteristics.",
+        "The 2025 feeding study observed rejected food masses in laboratory conditions and treats their occurrence and carbon-export importance in nature as hypotheses; neither level presents those extrapolations as established."
+      ],
+      "level1Differences": [
+        "Reconsider 'up to six years' as a firm lifespan ceiling. The Australian Antarctic Program estimates five to ten years and explicitly explains the uncertainty of age determination."
+      ]
+    },
+    "barnacle": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "WoRMS: Cirripedia classification",
+          "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/1082"
+        },
+        {
+          "title": "WoRMS: groups and habitat flags within Cirripedia",
+          "url": "https://www.marinespecies.org/rest/AphiaChildrenByAphiaID/1082?marine_only=true"
+        },
+        {
+          "title": "Wikipedia: barnacle diversity, anatomy and updated classification",
+          "url": "https://en.wikipedia.org/wiki/Barnacle"
+        },
+        {
+          "title": "Wikipedia: Rhizocephala body forms and freshwater occurrence",
+          "url": "https://en.wikipedia.org/wiki/Rhizocephala"
+        },
+        {
+          "title": "NOAA Ocean Service: barnacles",
+          "url": "https://oceanservice.noaa.gov/facts/barnacles.html"
+        },
+        {
+          "title": "Marine Life Information Network: Semibalanus balanoides",
+          "url": "https://www.marlin.ac.uk/species/detail/1376"
+        },
+        {
+          "title": "Chen and colleagues: larval settlement and candidate cement proteins, abstract read through Europe PMC",
+          "url": "https://doi.org/10.1371/journal.pone.0022913"
+        }
+      ],
+      "fixes": [
+        "Explicitly distinguished parasitic barnacles from familiar shelled examples at both levels without narrowing the broad entry.",
+        "Removed the unnecessary claim about which muscle opens the opercular cover, retaining the directly relevant feeding function.",
+        "Confirmed Thecostraca and Cirripedia in WoRMS; retained multiple orders and families instead of assigning the whole group to an acorn-barnacle family.",
+        "Verified the approximately 15-millimeter common rock barnacle example against MarLIN and kept candidate cement-protein findings tentative rather than treating gene expression as proof of function."
+      ],
+      "uncertain": [
+        "The general Barnacle encyclopedia overview says exclusively marine, but its Rhizocephala article describes freshwater occurrence and WoRMS independently flags that subgroup as freshwater as well as marine. The broad sea-only generalization is therefore unsafe.",
+        "The attachment paper's abstract supports candidate proteins and a nonfeeding cyprid stage, not a complete explanation of how every barnacle species chooses a site."
+      ],
+      "level1Differences": [
+        "Revise the general acorn-barnacle size range of 2-10 centimeters: MarLIN's common rock barnacle reaches only about 15 millimeters. Name an example species and distinguish typical sizes from unusually large species.",
+        "Scope the shell-door and six-paired-feeding-leg descriptions to familiar shelled barnacles. Cirripedia also includes reduced parasitic forms without those adult structures.",
+        "Replace 'Barnacles live only in the sea' with a qualified statement for familiar shore barnacles; the Rhizocephala account and WoRMS freshwater flag identify an exception within the broader group."
+      ]
+    },
+    "pacific-oyster": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "WoRMS: Magallana gigas classification",
+          "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/836033"
+        },
+        {
+          "title": "WoRMS: accepted Magallana gigas record",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/836033"
+        },
+        {
+          "title": "NOAA Fisheries: Pacific oyster",
+          "url": "https://www.fisheries.noaa.gov/species/pacific-oyster"
+        },
+        {
+          "title": "Wikipedia: Pacific oyster range, development and longevity",
+          "url": "https://en.wikipedia.org/wiki/Pacific_oyster"
+        }
+      ],
+      "fixes": [
+        "Added the independently read Pacific oyster overview supporting Asian native range and established introduced populations.",
+        "Confirmed accepted Magallana gigas, Bivalvia, Ostreida and Ostreidae with the WoRMS record and hierarchy.",
+        "Verified NOAA's Washington introduction in the 1920s, roughly three-week settlement period, and 50-US-gallon daily upper filtration estimate, rounded appropriately to about 190 liters."
+      ],
+      "uncertain": [
+        "The filtration value is an upper estimate, not a universal daily rate or a guarantee of clean water.",
+        "Some literature retains Crassostrea gigas; Magallana gigas follows the accepted WoRMS record rather than claiming universal agreement over the genus.",
+        "NOAA summarizes mostly male early reproduction and later female development; the levels appropriately avoid claiming every individual changes sex."
+      ],
+      "level1Differences": []
+    }
+  }
+}

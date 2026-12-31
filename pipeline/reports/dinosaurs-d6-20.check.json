@@ -1,0 +1,89 @@
+{
+  "gryponyx": {
+    "checked": true,
+    "fixes": [
+      "Whether it needs its own name -> whether it was a separate kind; distinguishes uncertain fossil identification from a naming preference. Sources: https://en.wikipedia.org/wiki/Gryponyx and https://open-paleo.org/genus/gryponyx/."
+    ],
+    "unsure": [
+      "Its separation from Massospondylus remains disputed; the Wikipedia API text describes competing classifications and notes the lack of a formal redescription. The hand, hips, limbs, missing skull, Early Jurassic age, South African locality, hooked-claw meaning and thumb claw were compared with the fetched Wikipedia and Open Paleo records.",
+      "Plant eating remains an inference from relatives, not a directly preserved meal; the text keeps likely. Quiz answers and backbone/skull glossary meanings were checked against those records and the Wikipedia API articles Vertebral column and Skull."
+    ]
+  },
+  "hortalotarsus": {
+    "checked": true,
+    "fixes": [
+      "Cannot tell if these bones need a separate name -> bones lack clear signs of a separate dinosaur kind; explains the identification problem. Source: https://en.wikipedia.org/wiki/Hortalotarsus, taxonomic history."
+    ],
+    "unsure": [
+      "The surviving hind limb cannot establish a distinct kind or its diet. The fetched Wikipedia API text supports the destroyed larger skeleton, surviving tibia/fibula/ankle/toe material, Early Jurassic age, Barkly East discovery and similarities to several sauropodomorphs. Its introductory locality conflicts with its detailed discovery section; the retained Barkly East statement follows that detailed account, not the introduction's Makhanda wording.",
+      "Plant eating is explicitly tentative, based on relatives. The quiz answers and skeleton/ankle definitions were compared with the topic article and the Wikipedia API articles Skeleton and Ankle."
+    ]
+  },
+  "fulengia": {
+    "checked": true,
+    "fixes": [
+      "The fossil does not show what this animal ate -> scientists do not know exactly which foods it ate; avoids implying that preserved teeth provide no dietary evidence. Sources: https://palass.org/publications/palaeontology-journal/archive/32/1/article_pp223-230 and https://www.nhm.ac.uk/discover/dino-directory/lufengosaurus.html.",
+      "Sources without a direct diet reference -> added the fetched Natural History Museum Lufengosaurus record supporting the conditional plant-eating statement."
+    ],
+    "unsure": [
+      "Fulengia may represent young Lufengosaurus rather than a separate kind; the fetched Evans and Milner 1989 abstract explicitly proposes that synonymy. Its precise foods remain unknown.",
+      "The tiny skull under four centimeters, associated vertebra, former lizard identification, Chinese locality and Early Jurassic age were checked against the Wikipedia API text and the 1989 study. The Wikipedia description also gives unsupported adult size figures; these are not included. Quiz answers and jaws/skull meanings were checked against these sources and the Wikipedia API articles Jaw and Skull."
+    ]
+  },
+  "orosaurus": {
+    "checked": true,
+    "fixes": [
+      "One piece is not enough to tell them apart -> bone lacks clear signs of a separate dinosaur kind; avoids suggesting that every single-bone fossil is unidentifiable. Source: https://en.wikipedia.org/wiki/Orosaurus."
+    ],
+    "unsure": [
+      "The isolated bone does not securely distinguish a separate kind; assignments to other named dinosaurs differ. Plant eating remains explicitly a possibility, not direct evidence from this bone.",
+      "The fetched Wikipedia API text supports the upper left tibia fragment, original femur misidentification, mountain-lizard meaning, Late Triassic age and South African locality. All quiz answers were compared with that account. The shinbone meaning was checked against the Wikipedia API article Tibia."
+    ]
+  },
+  "pachysauriscus": {
+    "checked": true,
+    "fixes": [
+      "Part of the Plateosaurus group -> fossils may belong to Plateosaurus; separates possible synonymy with a named dinosaur from broad family membership. Sources: https://en.wikipedia.org/wiki/Pachysauriscus and https://open-paleo.org/genus/plateosaurus/.",
+      "Bones look different enough to separate -> some bones may belong to different kinds, with an explicit statement that naming remains disputed. Source: https://en.wikipedia.org/wiki/Pachysauriscus.",
+      "Quiz about a vague Plateosaurus group -> quiz about possible identification as Plateosaurus; answer remains index 0 and the explanation now matches the revised text. Same sources.",
+      "General 2023 study citation alone -> added the fetched primary taxonomic treatment documenting both arms and neck/back vertebrae: https://treatment.plazi.org/GgServer/xhtml/03C14140FFFA434C9E483149FE7EFDE6."
+    ],
+    "unsure": [
+      "Whether the historically named specimens all belong to Plateosaurus remains disputed. The fetched Wikipedia API text, Open Paleo record and 2023 primary treatment were compared for the competing names, preserved material, Late Triassic age and southern German locality.",
+      "The replacement-name story remains phrased as what a scientist thought, not a claim that the lizard-name conflict was necessarily valid. Naming dates conflict among sources and are not given in the child-facing text. Plant eating is a qualified inference from relatives; the fetched Natural History Museum Plateosaurus record supports plant eating in that comparison. Quiz answers and backbone meaning were also checked."
+    ]
+  },
+  "pachysuchus": {
+    "checked": true,
+    "fixes": [
+      "Hard to tell if it needs its own name -> damaged snout lacks clear signs of a separate dinosaur kind; states the actual reason for the doubtful identification. Sources: https://en.wikipedia.org/wiki/Pachysuchus and https://open-paleo.org/genus/pachysuchus/.",
+      "Snout as simply the front of a face -> the part of a face that sticks forward; includes the distinguishing shape. Source: Wikipedia API article Snout, https://en.wikipedia.org/wiki/Snout.",
+      "Sources without a museum-associated account -> added the independently fetched Smithsonian report supporting the lost-and-relocated fossil history and sauropodomorph identification: https://www.smithsonianmag.com/science-nature/pachysuchus-actually-a-hidden-dinosaur-75337527/."
+    ],
+    "unsure": [
+      "The damaged snout cannot securely identify a separate dinosaur kind; preservation may explain its apparent differences. Whole-body movement cannot be reconstructed from this piece alone.",
+      "The fetched Wikipedia API text, Open Paleo record and Smithsonian account support the name meaning, damaged partial snout, Early Jurassic age, Yunnan locality, rediscovery and early sauropodomorph identification. All three quiz answers were compared with these accounts."
+    ]
+  },
+  "chilesaurus": {
+    "checked": true,
+    "fixes": [
+      "Flat little teeth -> broad, flat teeth; replaces an unneeded size description with the documented tooth shape. Sources: https://en.wikipedia.org/wiki/Chilesaurus and https://www.nhm.ac.uk/discover/what-was-chilesaurus-diegosuarezi.html.",
+      "Its mix of features makes that choice hard -> its mix of features leaves its family branch uncertain; keeps the dispute about relationships rather than presenting the name as doubtful. Same sources."
+    ],
+    "unsure": [
+      "Its family-tree position remains disputed; the fetched Wikipedia API text includes later studies supporting theropod placement, whereas the museum article presents the 2017 ornithischian proposal more confidently. The revised topic retains both possibilities rather than treating the museum proposal as settled.",
+      "The two clawed fingers, forward-projecting broad teeth, backward-pointing hip bone, inferred plant eating, two-legged walking, balancing tail, incomplete skeletons, Chilean locality, Late Jurassic age, approximate 147-million-year age and seven-year-old finder were compared with the fetched sources. Exact plants eaten remain unknown. All quiz answers and branch/features meanings were reviewed; the Wikipedia API article Phylogenetic tree also supports the family-tree glossary meaning."
+    ]
+  },
+  "thecospondylus": {
+    "checked": true,
+    "fixes": [
+      "Scientists doubt that the fossil needs its own dinosaur name -> too few clear details survive to identify a separate kind; explains why the name is doubtful without implying a mere naming preference. Source: https://en.wikipedia.org/wiki/Thecospondylus."
+    ],
+    "unsure": [
+      "The dinosaur's branch, food and walking style cannot be established from the cast. The fetched Wikipedia API text supports the internal cast of the sacral neural canal, marks from at least five vertebrae, adhering bone, historical sauropod assignment, Early Cretaceous age and Southborough quarry in southern England.",
+      "All three quiz answers and the natural-cast meaning were compared with the topic source. Quarry meaning was checked against the Wikipedia API article Quarry; the cast is a rock shape formed inside a space, not a complete backbone."
+    ]
+  }
+}

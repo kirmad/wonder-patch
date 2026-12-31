@@ -1,0 +1,243 @@
+{
+  "digest": "ea115974936766a9c0e5a07a5ef5fea4b3872fdfbc2cadf930a2f490a6888db4",
+  "entries": {
+    "galaxies": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Galaxy Basics (NASA)",
+          "url": "https://science.nasa.gov/universe/galaxies/"
+        },
+        {
+          "title": "Galaxy Types (NASA)",
+          "url": "https://science.nasa.gov/universe/galaxies/types/"
+        },
+        {
+          "title": "Galaxy Evolution (NASA)",
+          "url": "https://science.nasa.gov/universe/galaxies/evolution/"
+        },
+        {
+          "title": "Dark Matter (NASA)",
+          "url": "https://science.nasa.gov/dark-matter/"
+        },
+        {
+          "title": "Elliptical Galaxy (ESA/Hubble)",
+          "url": "https://esahubble.org/wordbank/elliptical-galaxy/"
+        },
+        {
+          "title": "Milky Way (Wikipedia, MediaWiki extract)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Milky_Way&format=json"
+        }
+      ],
+      "fixes": [
+        "Made the stellar disk's width roughly 100,000 light-years rather than implying a firm lower boundary; NASA gives that scale, while the Milky Way reference distinguishes other size definitions.",
+        "Separated the halo's old stars from the first explanation of dark matter to introduce one idea per sentence.",
+        "Used ESA/Hubble's explicit comparison of older stellar populations in ellipticals instead of the draft's uncited description of their stellar motions.",
+        "Added independently read references for mergers, elliptical populations, and dust obscuration. NASA supports the approximately 240-million-year solar orbit and gas-rich spiral arms."
+      ],
+      "uncertain": [
+        "A galaxy's quoted diameter depends on the component and boundary being measured; the stellar disk is not the much larger dark matter halo.",
+        "NASA describes strong gravitational evidence for dark matter, but its physical identity remains unknown."
+      ],
+      "level1Differences": []
+    },
+    "telescopes": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Hubble Optics (NASA)",
+          "url": "https://science.nasa.gov/mission/hubble/observatory/design/optics/"
+        },
+        {
+          "title": "Frequently Asked Questions (ESA/Hubble)",
+          "url": "https://esahubble.org/about/faq/"
+        },
+        {
+          "title": "Telescopes 101 (NASA)",
+          "url": "https://science.nasa.gov/universe/telescopes-101/"
+        },
+        {
+          "title": "Radio Waves (NASA)",
+          "url": "https://science.nasa.gov/ems/05_radiowaves/"
+        },
+        {
+          "title": "Webb Science Overview (NASA)",
+          "url": "https://science.nasa.gov/mission/webb/science-overview/"
+        },
+        {
+          "title": "Webb Early Universe (NASA)",
+          "url": "https://science.nasa.gov/mission/webb/early-universe/"
+        },
+        {
+          "title": "How Are Webb's Full-Color Images Made? (Space Telescope Science Institute)",
+          "url": "https://webbtelescope.org/contents/articles/how-are-webbs-full-color-images-made"
+        },
+        {
+          "title": "Lunar Terminator Image Descriptions (NASA Image Library)",
+          "url": "https://images-api.nasa.gov/search?q=lunar+terminator+shadows&media_type=image&page_size=6"
+        },
+        {
+          "title": "Telescope (Wikipedia, MediaWiki introductory extract)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&exintro=1&titles=Telescope&format=json"
+        }
+      ],
+      "fixes": [
+        "Corrected the mirror error to about two millionths of a meter using ESA/Hubble's two-micron description; the NASA optics page's less-than-one-millionth statement conflicts with it.",
+        "Explained that distant galaxy light takes billions of years to arrive, connecting telescope observations to earlier cosmic history.",
+        "Added direct references for lenses and mirrors, atmospheric blocking, and the mapping of infrared measurements into visible colors.",
+        "Replaced several implausible quiz distractors with misconceptions about optics, image comparisons, dust, and light travel while preserving unique correct answers.",
+        "Independently confirmed Hubble's 2.4-meter mirror, the 1993 optical correction, low-angle lunar shadows, and Webb's observations of clusters in a galaxy about 600 million years after the Big Bang."
+      ],
+      "uncertain": [
+        "The NASA optics page and ESA/Hubble FAQ disagree on the numerical mirror error; the corrected approximation follows ESA/Hubble.",
+        "Observations of very early galaxies do not yet establish exactly when the first galaxies formed, as reflected in Webb's stated research questions."
+      ],
+      "level1Differences": []
+    },
+    "rockets": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Rocket Thrust (NASA Glenn Research Center)",
+          "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/rocket-thrust/"
+        },
+        {
+          "title": "What Was the Saturn V? (NASA)",
+          "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-saturn-v/"
+        },
+        {
+          "title": "Apollo 11 Mission Overview (NASA)",
+          "url": "https://www.nasa.gov/history/apollo-11-mission-overview/"
+        },
+        {
+          "title": "Zero Boiloff Storage of Cryogenic Propellants Achieved at Lewis' Supplemental Multilayer Insulation Research Facility (NASA Technical Reports Server)",
+          "url": "https://ntrs.nasa.gov/api/citations/20050189200"
+        },
+        {
+          "title": "Rocket Control (NASA Glenn Research Center)",
+          "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/rocket-control/"
+        }
+      ],
+      "fixes": [
+        "Clarified that discarding a stage reduces the material being accelerated rather than describing staging only as pushing less weight.",
+        "Scoped the separate fuel-and-oxidizer description to many chemical rockets rather than all chemical propulsion systems.",
+        "Specified unchanged pressure forces when comparing thrust at different exhaust mass flow rates, consistent with NASA Glenn's thrust equation.",
+        "Reworked staging and vacuum-operation distractors and explanations without changing the answer keys.",
+        "Cited the independently read NTRS API record for the insulation-plus-powered-cooling test. NASA references also verify Saturn V's approximate 111-meter height, Apollo's three stages, and the third-stage restart."
+      ],
+      "uncertain": [
+        "The NTRS record establishes a successful zero-boiloff test, not a universally optimal cooling design for every multi-year mission."
+      ],
+      "level1Differences": []
+    },
+    "a-home-in-orbit": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Space Station Facts and Figures (NASA)",
+          "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+        },
+        {
+          "title": "What Is Microgravity? (NASA)",
+          "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-2/"
+        },
+        {
+          "title": "Sleeping in Space (Canadian Space Agency)",
+          "url": "https://www.asc-csa.gc.ca/eng/astronauts/living-in-space/sleeping-in-space.asp"
+        },
+        {
+          "title": "Spot the Station (NASA)",
+          "url": "https://www.nasa.gov/spot-the-station/"
+        },
+        {
+          "title": "Living in Space (NASA)",
+          "url": "https://www.nasa.gov/humans-in-space/living-in-space/"
+        }
+      ],
+      "fixes": [
+        "Scoped docking to some visiting spacecraft rather than implying every visitor uses that connection method.",
+        "Defined ventilation as moving air, avoiding an implication that cabin ventilation requires fresh air from outside.",
+        "Improved distractors about floating, orbital speed, station visibility, exercise evidence, and ventilation while keeping reasoning-based Level 3 questions.",
+        "Independently confirmed continuous occupancy since November 2000, roughly 28,000 kilometers per hour, approximately 90-minute orbits, and about 16 sunrises daily.",
+        "Checked the floating explanation against NASA's free-fall account and the sleeping-bag and exhaled-air explanations against the Canadian Space Agency."
+      ],
+      "uncertain": [
+        "These references support exercise as a countermeasure but do not establish which routine best protects crews on much longer missions."
+      ],
+      "level1Differences": []
+    },
+    "first-people-on-the-moon": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Apollo 11 Mission Overview (NASA)",
+          "url": "https://www.nasa.gov/history/apollo-11-mission-overview/"
+        },
+        {
+          "title": "55 Years Ago: Apollo 11's One Small Step, One Giant Leap (NASA)",
+          "url": "https://www.nasa.gov/history/55-years-ago-apollo-11s-one-small-step-one-giant-leap/"
+        },
+        {
+          "title": "Water and Ices on the Moon (NASA)",
+          "url": "https://science.nasa.gov/moon/moon-water-and-ices/"
+        }
+      ],
+      "fixes": [
+        "Identified Columbia as the command module or crew cabin and distinguished it from the attached service module supplying the main return engine.",
+        "Replaced the circular explanation for remaining in lunar orbit with the service module's role in the journey home.",
+        "Corrected the staging explanation so Eagle's lower section is not said to have no remaining job: it supported takeoff but did not need to be lifted.",
+        "Improved distractors concerning parachutes, radio blockage, staging, and reentry while preserving the answer keys.",
+        "Verified the July 16 launch, July 20 landing, July 24 Pacific splashdown, crew roles, samples, rendezvous, and separation before reentry against NASA's mission record and photo history."
+      ],
+      "uncertain": [
+        "NASA's lunar-water history documents evidence for water inside the ancient Moon; the relative contributions of internal and external sources remain a research question."
+      ],
+      "level1Differences": []
+    },
+    "robots-that-explore-mars": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Mars Pathfinder and Sojourner (NASA)",
+          "url": "https://science.nasa.gov/mission/mars-pathfinder/"
+        },
+        {
+          "title": "Mars 2020: Perseverance Rover (NASA)",
+          "url": "https://science.nasa.gov/mission/mars-2020-perseverance/"
+        },
+        {
+          "title": "Mars Rock Samples (NASA)",
+          "url": "https://science.nasa.gov/mission/mars-2020-perseverance/mars-rock-samples/"
+        },
+        {
+          "title": "NASA's Perseverance Sheds More Light on Jezero Crater's Watery Past (NASA)",
+          "url": "https://www.nasa.gov/solar-system/nasas-perseverance-sheds-more-light-on-jezero-craters-watery-past/"
+        },
+        {
+          "title": "NASA's Perseverance Now Autonomously Pinpoints Its Location on Mars (NASA)",
+          "url": "https://www.nasa.gov/missions/mars-2020-perseverance/perseverance-rover/nasas-perseverance-now-autonomously-pinpoints-its-location-on-mars/"
+        },
+        {
+          "title": "NASA Says Mars Rover Discovered Potential Biosignature Last Year (NASA)",
+          "url": "https://www.nasa.gov/news-release/nasa-says-mars-rover-discovered-potential-biosignature-last-year/"
+        },
+        {
+          "title": "Jezero Crater (Wikipedia, MediaWiki introductory extract)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&exintro=1&titles=Jezero_(crater)&format=json"
+        }
+      ],
+      "fixes": [
+        "Named Cheyava Falls in Level 2 and added the directly read 2025 NASA research summary to both levels.",
+        "Changed the Level 3 glossary term to potential biosignature, defined it at first use, and distinguished the July 2024 observations from the 2025 study.",
+        "Explained that some observed minerals can form through reactions used by organisms but also through nonliving reactions, without presenting the finding as proof of life.",
+        "Improved distractors about obstacle avoidance, radio delay, depositional order, and the context of rock cores.",
+        "Verified Sojourner's 1997 exploration, Perseverance's 2021 landing, Jezero's approximate 45-kilometer diameter, delta layering and later boulder deposits, sealed samples, and camera-to-orbital-map localization."
+      ],
+      "uncertain": [
+        "NASA's 2025 study summary calls the Cheyava Falls evidence potential biosignatures, not confirmed life. Nonliving explanations remain, although some proposed high-temperature or acidic conditions lack supporting evidence at the site.",
+        "Rock cores are stored for possible Earth study; a completed sample return is not claimed or guaranteed."
+      ],
+      "level1Differences": []
+    }
+  }
+}

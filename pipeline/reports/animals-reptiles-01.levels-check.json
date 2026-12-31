@@ -1,0 +1,187 @@
+{
+  "digest": "6ba8ecefc1c1b04aa16c3472a86684afee46dd9da15cdd509727ab34a82c8c7a",
+  "entries": {
+    "green-sea-turtle": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Green Turtle",
+          "url": "https://www.fisheries.noaa.gov/species/green-turtle"
+        },
+        {
+          "title": "Green sea turtle",
+          "url": "https://en.wikipedia.org/wiki/Green_sea_turtle"
+        },
+        {
+          "title": "ITIS hierarchy: Chelonia mydas",
+          "url": "https://www.itis.gov/ITISWebService/jsonservice/getFullHierarchyFromTSN?tsn=173833"
+        },
+        {
+          "title": "Europe PMC abstract: Environmental Warming and Feminization of One of the Largest Sea Turtle Populations in the World",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016/j.cub.2017.11.057&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Reworded the Level 3 shell explanation in terms of reduced water resistance, rather than suggesting that flattening reduces the shell's total surface area; the anatomical reference describes a flattened, streamlined body.",
+        "Replaced the Level 2 tracking-method statement with the independently read study's genetic assignment method and added that study to Level 2 sources."
+      ],
+      "uncertain": [
+        "The warming study reports 99.1% females among sampled juveniles assigned to northern Great Barrier Reef nesting grounds, not all juveniles worldwide; the existing rounded percentage and sample limitation are appropriate."
+      ],
+      "level1Differences": []
+    },
+    "galapagos-tortoise": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Galapagos tortoise",
+          "url": "https://en.wikipedia.org/wiki/Gal%C3%A1pagos_tortoise"
+        },
+        {
+          "title": "ITIS hierarchy: Chelonoidis",
+          "url": "https://www.itis.gov/ITISWebService/jsonservice/getFullHierarchyFromTSN?tsn=949048"
+        },
+        {
+          "title": "Europe PMC abstract: Vegetation dynamics drive segregation by body size in Galapagos tortoises migrating across altitudinal gradients",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1111/1365-2656.12020&format=json&resultType=core"
+        },
+        {
+          "title": "Europe PMC abstract: Whole-genome sequencing confirms multiple species of Galapagos giant tortoises",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093/evolut/qpae164&format=json&resultType=core"
+        },
+        {
+          "title": "Population genomics through time provides insights into the consequences of decline and rapid demographic recovery through head-starting in a Galapagos giant tortoise",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6231475/fullTextXML"
+        },
+        {
+          "title": "Europe PMC abstract: Migration triggers in a large herbivore: Galapagos giant tortoises navigating resource gradients on volcanoes",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1002/ecy.2658&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Broadened the Level 2 muddy-pool explanation from cooling alone to managing body heat and avoiding biting insects; the natural-history reference describes thermoregulation and parasite protection.",
+        "Separated the genome definition from the 38-tortoise study result so each Level 3 sentence introduces one idea.",
+        "Replaced the vague Pinzon monitoring statement with the documented 2014 observation of wild-born hatchlings after the December 2012 rat-removal campaign, and explained its significance."
+      ],
+      "uncertain": [
+        "Species boundaries remain classification-dependent: ITIS lists Chelonoidis niger, while the 38-genome study supports a minimum of nine species, with most analyses supporting thirteen. Retained the multiple-lineage complex rather than silently selecting one island species.",
+        "The 17-tag migration study concerns Santa Cruz, not every island population. The later migration study found limited adjustment to current annual conditions, so responses to future decades of vegetation change remain unresolved."
+      ],
+      "level1Differences": []
+    },
+    "saltwater-crocodile": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian Museum: Estuarine Crocodile",
+          "url": "https://australian.museum/learn/animals/reptiles/estuarine-crocodile/"
+        },
+        {
+          "title": "Saltwater crocodile",
+          "url": "https://en.wikipedia.org/wiki/Saltwater_crocodile"
+        },
+        {
+          "title": "ITIS hierarchy: Crocodylus porosus",
+          "url": "https://www.itis.gov/ITISWebService/jsonservice/getFullHierarchyFromTSN?tsn=174364"
+        },
+        {
+          "title": "Europe PMC abstract: Estuarine crocodiles ride surface currents to facilitate long-distance travel",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1111/j.1365-2656.2010.01709.x&format=json&resultType=core"
+        },
+        {
+          "title": "Europe PMC abstract: Salt-water acclimation of the estuarine crocodile Crocodylus porosus involves enhanced ion transport properties of the urodaeum and rectum",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1242/jeb.210732&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Changed the Level 2 calls and matching quiz explanation to newly hatched young calling inside the covered nest. This matches the Australian Museum account without requiring its account to establish calling before hatching."
+      ],
+      "uncertain": [
+        "The current-riding study supports the stated 63-kilometer river coverage and journeys exceeding 10 kilometers per day; it does not establish how often sea travelers breed successfully in another island population."
+      ],
+      "level1Differences": []
+    },
+    "american-alligator": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Smithsonian's National Zoo: American alligator",
+          "url": "https://nationalzoo.si.edu/animals/american-alligator"
+        },
+        {
+          "title": "American alligator",
+          "url": "https://en.wikipedia.org/wiki/American_alligator"
+        },
+        {
+          "title": "ITIS hierarchy: Alligator mississippiensis",
+          "url": "https://www.itis.gov/ITISWebService/jsonservice/getFullHierarchyFromTSN?tsn=551771"
+        },
+        {
+          "title": "Europe PMC abstract: Habitat engineering by an apex predator generates spatial trophic dynamics across a temporal environmental stress gradient",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1111/1365-2656.14248&format=json&resultType=core"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "The 1997-2022 study found a twelvefold increase in fish catch per unit effort inside ponds during marsh drying. The existing text and reasoning question correctly avoid equating that concentration with a twelvefold increase across the whole wetland."
+      ],
+      "level1Differences": []
+    },
+    "komodo-dragon": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Smithsonian's National Zoo: Komodo dragon",
+          "url": "https://nationalzoo.si.edu/animals/komodo-dragon"
+        },
+        {
+          "title": "Komodo dragon",
+          "url": "https://en.wikipedia.org/wiki/Komodo_dragon"
+        },
+        {
+          "title": "ITIS hierarchy: Varanus komodoensis",
+          "url": "https://www.itis.gov/ITISWebService/jsonservice/getFullHierarchyFromTSN?tsn=202168"
+        },
+        {
+          "title": "Europe PMC abstract: Parthenogenesis in Komodo dragons",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/4441021a&format=json&resultType=core"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "The 2006 genetic study involved two captive females isolated from males and subsequent sexual reproduction by one female. It does not measure parthenogenesis frequency or offspring survival in the wild; those limits are retained."
+      ],
+      "level1Differences": []
+    },
+    "chameleon": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Chameleon",
+          "url": "https://en.wikipedia.org/wiki/Chameleon"
+        },
+        {
+          "title": "ITIS hierarchy: Chamaeleonidae",
+          "url": "https://www.itis.gov/ITISWebService/jsonservice/getFullHierarchyFromTSN?tsn=208969"
+        },
+        {
+          "title": "Off like a shot: scaling of ballistic tongue projection reveals extremely high performance in small chameleons",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4698635/"
+        },
+        {
+          "title": "Photonic crystals cause active colour change in chameleons",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4366488/fullTextXML"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "The 20-species tongue study measures reach relative to snout-vent length, excluding the tail; the existing 2.5-body-length statement uses that scope correctly.",
+        "The detailed crystal-spacing display mechanism was tested in panther chameleons, especially adult males. Retained explicit species limits rather than extending the same display to the entire family."
+      ],
+      "level1Differences": [
+        "Level 1's wiki field points to Panther chameleon although its text covers the whole family, including live-bearing kinds. Change that reference to Chameleon; the family overview and ITIS Chamaeleonidae hierarchy support the broader scope.",
+        "Replace or qualify the Level 1 fun statement and quiz framing that color shows a chameleon's 'mood.' The family overview identifies social signals and temperature responses, and the panther study observes male contests and courtship rather than directly measuring feelings. Describe signaling to other chameleons instead."
+      ]
+    }
+  }
+}

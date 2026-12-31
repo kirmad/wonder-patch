@@ -1,0 +1,76 @@
+{
+  "emergency-medical-teams": {
+    "checked": true,
+    "fixes": [
+      "A person can get badly hurt almost anywhere. -> A person can suddenly become very sick or hurt. Included illness as well as injury; independently fetched Wikipedia Emergency medical technician through the English API, and O*NET Emergency Medical Technicians: https://en.wikipedia.org/wiki/Emergency_medical_technician and https://www.onetonline.org/link/summary/29-2042.00",
+      "Workers start care where they find the person. / Care as soon as they arrive. -> Workers can start care where they find the person. / Care before reaching a hospital. Avoided promising immediate treatment on every scene; O*NET lists prehospital treatment, assessment, dispatcher communication, stretcher transport, supplies, and care during ambulance rides: https://www.onetonline.org/link/summary/29-2042.00",
+      "Badly hurt only, without safe-call or instruction-following guidance -> Urgent help for illness or injury; tell a nearby trusted grown-up, call the local emergency number without waiting if none is nearby, call from safety, and follow the call taker's instructions. Retained location and incident information without teaching a globally fixed emergency number; https://cresa.wa.gov/services/911-dispatch/kids-911 and https://www.sja.org.uk/first-aid-advice/primary-survey/. St John states the scene-safety rule and its related CPR guidance explicitly says to follow the ambulance call handler; the instruction-following rule also appears in the indexed text of https://www.911.gov/calling-911/, whose direct page retrieval returned HTTP 403.",
+      "General emergency sources -> Added O*NET's direct occupational evidence. Compared all retained ambulance, stretcher, training, EMT/paramedic teamwork, first-care facts, glossary meanings, quiz answers and explanations with Wikipedia's API text and the sources above. No dates or numerical medical claims occur."
+    ],
+    "unsure": []
+  },
+  "waste-and-recycling-workers": {
+    "checked": true,
+    "fixes": [
+      "A recycling-bin example without an immediate local check -> Ask a grown-up what your local recycling program accepts. Retained the qualified clean-can example rather than suggesting every program accepts the same items; https://www.epa.gov/recycle/recycling-basics-and-benefits and https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables",
+      "Recyclable means able to be made into something new. -> Able to be collected and made into new things. Included collection as well as reuse of material; https://www.epa.gov/recycle/recycling-basics-and-benefits",
+      "After the truck leaves, notice what it leaves behind. -> From inside, notice the empty bins after the truck leaves. Kept the observation activity indoors rather than implying children should approach the collection area; added the City of Toronto's direct guidance on moving lifting arms, blind spots, and supervising children away from vehicles: https://www.toronto.ca/services-payments/streets-parking-transportation/road-safety/waste-collection-safety/",
+      "General references only -> Added the direct truck-safety reference and O*NET's recycling-worker profile. Independently fetched Wikipedia Waste collector through the English API and compared collection workers, drivers, bins, automated trucks, and equipment hazards: https://en.wikipedia.org/wiki/Waste_collector. Checked sorting, material separation, manufacturing, new cans, local rules, glossary meanings, and every quiz answer against EPA's recycling overview and common-recyclables page; O*NET explicitly describes workers sorting paper and metals and operating sorting machines: https://www.onetonline.org/link/summary/53-7062.04. Checked landfill disposal against https://www.epa.gov/landfills/basic-information-about-landfills. Retained the optional landfill destination rather than making it universal."
+    ],
+    "unsure": []
+  },
+  "mail-carriers": {
+    "checked": true,
+    "fixes": [
+      "Envelope and address followed directly by posting -> Added A sender can use stamps to pay for delivery. Avoided implying an address alone is enough to post a letter; https://www.usps.com/ship/letters.htm",
+      "Letters get sorted again into the order of delivery. -> Machines can put letters in order for each delivery route. Rewrote wording that tracked the source too closely and kept automated sequencing qualified; read the complete archived USPS How A Letter Travels PDF held by the Iowa Legislature: https://www.legis.iowa.gov/docs/publications/SD/1034059.pdf",
+      "The carrier puts each letter in the right mailbox. -> The carrier can put letters into the right mailboxes. Avoided implying all letters everywhere require mailbox delivery; independently fetched Wikipedia Mail carrier through the English API: https://en.wikipedia.org/wiki/Mail_carrier",
+      "Original postal references -> Added USPS's sending guide. Compared collection boxes, collection workers, trucks, processing centers, address-reading machines, destination grouping, delivery sequencing, walking and driving carriers, packages, both glossary meanings, and every quiz answer with the sources above and USPS's OCR-address guidance: https://about.usps.com/publications/pub25/pub25_ch1_006.htm. Retained only invented addresses in the activities; no home-address disclosure is requested."
+    ],
+    "unsure": []
+  },
+  "school-counselors": {
+    "checked": true,
+    "fixes": [
+      "Counselor means someone trained to listen and help. -> A trained helper for worries, feelings, or problems. Made the definition distinguish counseling from unrelated helping jobs; https://en.wikipedia.org/wiki/School_counselor and https://www.schoolcounselor.org/getmedia/1691fcb1-2dbf-49fc-9629-278610aedeaa/Why-Elem.pdf",
+      "General counselor roles page only -> Added and read ASCA's complete elementary-school counselor role PDF. Its social-skill teaching, classroom instruction, individual and small-group support, referrals, and family/teacher collaboration support the concrete lesson examples and all quiz answers: https://www.schoolcounselor.org/getmedia/1691fcb1-2dbf-49fc-9629-278610aedeaa/Why-Elem.pdf",
+      "Retained claims after independent comparison -> Fetched Wikipedia School counselor through the English API and read its introductory, elementary-school, intervention, and country-variation passages: https://en.wikipedia.org/wiki/School_counselor. Also fetched https://www.schoolcounselor.org/About-School-Counseling/School-Counselor-Roles-Ratios. Verified school transitions, listening, group work, social skills such as taking turns, support connections, glossary meanings, and the explicit warning that roles and availability differ. Did not introduce the sources' staffing ratios or dates."
+    ],
+    "unsure": []
+  },
+  "social-workers": {
+    "checked": true,
+    "fixes": [
+      "Only a child/family/school occupational reference -> Added O*NET Healthcare Social Workers and Medicare's discharge-planning checklist to support hospital teamwork and help returning home: https://www.onetonline.org/link/summary/21-1022.00 and https://www.medicare.gov/publications/11376-your-discharge-planning-checklist.pdf",
+      "Retained wording after independent comparison -> Fetched Wikipedia Social work through the English API: https://en.wikipedia.org/wiki/Social_work. Compared schools, hospitals, community agencies, family needs, child care, referrals, planning, follow-up, and collaboration with https://www.onetonline.org/link/summary/21-1021.00 and the healthcare profile. Medicare's checklist names social workers and nurses in discharge planning and identifies community services including appointment rides. These sources support the qualified clinic/home transport examples, facts, glossary meanings, and every quiz answer. Kept the trusted-grown-up guidance, fictional drawing activity, and explicit instruction not to share private details."
+    ],
+    "unsure": []
+  },
+  "public-transport": {
+    "checked": true,
+    "fixes": [
+      "Public transport is a ride many people can use. -> Public transport offers rides for the public to share. Distinguished public availability from a privately shared vehicle; independently fetched Wikipedia Public transport through the English API: https://en.wikipedia.org/wiki/Public_transport",
+      "Unlike the car, the bus may follow a set route. -> Many public buses follow routes with set stops. Removed a misleading contrast because a car can also repeatedly follow a route; https://en.wikipedia.org/wiki/Public_transport and https://trimet.org/howtoride/bus.htm",
+      "Retained claims after independent comparison -> Checked public buses, trains, ferries, routes, schedules, shared versus solo travel, and the schedule/ramp glossary meanings against Wikipedia's API text. Fetched TriMet's bus and rail rider guides to verify ramps, displayed and spoken stops, getting help, platform setbacks, and letting riders exit before boarding: https://trimet.org/howtoride/bus.htm and https://trimet.org/howtoride/max.htm. Verified every quiz answer and kept the activity fictional. Access features remain examples rather than promises about every service."
+    ],
+    "unsure": []
+  },
+  "buses": {
+    "checked": true,
+    "fixes": [
+      "Library quiz choices 4: Library / 7: Pool / 7: Library -> 4: Library / 7: Pool / 9: Park. The former distractor also named the library, making the destination-only question ambiguous. The invented signs now have one matching destination and route; checked the activity directly and verified checking line plus destination against https://trimet.org/howtoride/bus.htm",
+      "Retained claims after independent comparison -> Fetched Wikipedia Bus through the English API: https://en.wikipedia.org/wiki/Bus. Compared road travel, group capacity, school buses, public stops, ramps, and drivers with that text and TriMet's bus guide. TriMet's route and destination information supports the multiple-route stop example, front destination sign, and route-checking help. Added and fetched York Region Transit's safety advice on waiting away from traffic, large-vehicle stopping space, and waiting for a complete stop before moving to an exit: https://www.yrt.ca/safety-and-guidelines/safety-and-security/safety-tips/. Retained the lesson's precaution of waiting for a stopped bus before approaching. Verified both glossary meanings and all three quiz answers. Route numbers 4, 7, and 9 are clearly pretend, not claims about a real city."
+    ],
+    "unsure": []
+  },
+  "trains": {
+    "checked": true,
+    "fixes": [
+      "Its wheels follow rails instead of a road. -> Most trains have wheels that run along rails. Avoided presenting wheeled conventional rail as universal, since the independently fetched English Wikipedia Train API text also describes maglev trains: https://en.wikipedia.org/wiki/Train",
+      "A train operator controls how the train moves. -> On many trains, an operator controls their movement. Allowed for automated trains described in Wikipedia's crew section: https://en.wikipedia.org/wiki/Train",
+      "Platform means the place at a station where riders wait. -> A waiting area beside tracks at a station. Distinguished platforms from other station waiting areas; https://trimet.org/howtoride/max.htm",
+      "Retained claims after independent comparison -> Checked joined cars, passenger versus freight service, grain and building-material cargo, box-shaped freight cars, locomotive pushing/pulling, powered cars, rail guidance, seating, stations, and worker roles against Wikipedia's API text. Checked public observation areas, platform setbacks, and the prohibition on trackside play against https://trimet.org/howtoride/max.htm and the fetched, added safety reference https://support.trimet.org/hc/en-us/articles/4417273618715-What-are-the-top-safety-tips-for-TriMet-riders. Verified both facts, all glossary meanings, and every quiz answer; retained the grown-up requirement and drawing-only activity."
+    ],
+    "unsure": []
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "digest": "96d3548129aebb1cd087030152d2449e20d04f5b2979ba6a43fd4a9692b850a9",
+  "entries": {
+    "arrays-and-lists": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Array (data structure)",
+          "url": "https://en.wikipedia.org/wiki/Array_(data_structure)"
+        },
+        {
+          "title": "Python Tutorial: Data Structures",
+          "url": "https://docs.python.org/3/tutorial/datastructures.html"
+        },
+        {
+          "title": "ALEX: An Updatable Adaptive Learned Index",
+          "url": "https://arxiv.org/abs/1905.08898"
+        }
+      ],
+      "fixes": [
+        "Clarified that an offset locates the start of a slot and that the flattened grid is stored row by row. Wikipedia's address and row-major explanations support the unchanged arithmetic.",
+        "Made the append glossary definition a verb, consistent with Python's documented operation.",
+        "Added research depth and replaced the routine game-layout question with a question about adapting predictive searches to changing data. The independently read ALEX abstract describes position prediction and mixed read-write workload comparisons."
+      ],
+      "uncertain": [
+        "ALEX reports performance on tested workloads; those results do not guarantee fast searches and updates for every unforeseen data change."
+      ],
+      "level1Differences": []
+    },
+    "debugging-code": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Debugging",
+          "url": "https://en.wikipedia.org/wiki/Debugging"
+        },
+        {
+          "title": "Python Documentation: pdb - The Python Debugger",
+          "url": "https://docs.python.org/3/library/pdb.html"
+        },
+        {
+          "title": "Wikipedia: Heisenbug",
+          "url": "https://en.wikipedia.org/wiki/Heisenbug"
+        }
+      ],
+      "fixes": [
+        "Added the timing mechanism behind the final Level 3 reasoning question: debugger pauses can change event timing and hide a failure, as the Heisenbug reference explains.",
+        "Replaced unrelated or implausible quiz distractors with debugging and timing misconceptions while preserving the verified answer keys.",
+        "Independently confirmed reproduction, test simplification, inspection and stepping in the debugging references, and the breakpoint function's introduction in Python 3.7 in the pdb documentation."
+      ],
+      "uncertain": [
+        "A failure disappearing during a paused run does not establish its cause. Timing changes are one possible explanation, not a diagnosis."
+      ],
+      "level1Differences": []
+    },
+    "robot-actuators": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Actuator",
+          "url": "https://en.wikipedia.org/wiki/Actuator"
+        },
+        {
+          "title": "Wikipedia: Sensor",
+          "url": "https://en.wikipedia.org/wiki/Sensor"
+        },
+        {
+          "title": "Northwestern University: Modern Robotics, Actuation, Gearing, and Friction",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/8-9-actuation-gearing-and-friction/"
+        },
+        {
+          "title": "RMA: Rapid Motor Adaptation for Legged Robots",
+          "url": "https://arxiv.org/abs/2107.04034"
+        }
+      ],
+      "fixes": [
+        "Limited wheel-sensor statements and questions to wheel rotation instead of treating them as direct measurements of the cart's travel. The sensor reference and Northwestern's encoder explanation support measuring a specific quantity.",
+        "Improved distractors about direct actuation, gearing, hydraulic pressure and energy losses. Northwestern confirms reciprocal ideal speed and torque scaling and smaller real torque gains.",
+        "Added the independently read RMA abstract as research evidence for adapting locomotion to unfamiliar surfaces, with explicit limits on generalization, and strengthened the unresolved adaptation question.",
+        "Confirmed that the 600-to-60 and 600-to-120 revolutions-per-minute examples use tenfold and fivefold reductions correctly."
+      ],
+      "uncertain": [
+        "RMA reports adaptation in varied tested conditions, not a universal safety guarantee for every combination of terrain, changing loads and motor wear."
+      ],
+      "level1Differences": []
+    },
+    "robot-end-effectors": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Robot end effector",
+          "url": "https://en.wikipedia.org/wiki/Robot_end_effector"
+        },
+        {
+          "title": "Wikipedia: Suction cup",
+          "url": "https://en.wikipedia.org/wiki/Suction_cup"
+        },
+        {
+          "title": "Harvard Wyss Institute: The Tentacle Bot",
+          "url": "https://wyss.harvard.edu/news/the-tentacle-bot/"
+        },
+        {
+          "title": "Cornell Chronicle: Handle with care: Soft robot gripper picks ripe fruit without bruising",
+          "url": "https://news.cornell.edu/stories/2026/04/handle-care-soft-robot-gripper-picks-ripe-fruit-without-bruising"
+        }
+      ],
+      "fixes": [
+        "Scoped ideal suction-force scaling and its quiz to pulling directly away from the surface, matching the suction reference's stated assumptions rather than implying the same capacity for sliding or peeling.",
+        "Replaced speed alone with rapid starts, stops and direction changes when explaining increased grip demands. The end-effector reference explicitly includes acceleration in gripping-force requirements.",
+        "Simplified the first explanation of compliance and improved the porous-surface quiz distractors.",
+        "Independently verified Wyss's two-valve bending-and-suction prototype and its demonstrations, including eggs and exercise balls.",
+        "Read Cornell's strawberry-gripper report, added it to both levels' evidence, and distinguished its pressure-and-bending sensors from the Wyss prototype in Level 3."
+      ],
+      "uncertain": [
+        "The Wyss and Cornell demonstrations establish results for tested objects and conditions, not reliable damage-free handling of every unfamiliar object or fruit."
+      ],
+      "level1Differences": []
+    }
+  }
+}

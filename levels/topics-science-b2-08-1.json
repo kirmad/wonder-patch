@@ -1,0 +1,512 @@
+{
+  "reaction-rates": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A fizzing tablet is easy to notice because it makes bubbles as it reacts.",
+          "The tablet contains reactants, the materials that change during a reaction.",
+          "Water lets these ingredients dissolve and react together.",
+          "The gas is a product, something made by the reaction.",
+          "The reaction rate tells how quickly the starting materials change or the products form."
+        ],
+        "s2": [
+          "In warmer water, particles move faster on average.",
+          "A collision happens when two particles bump into each other.",
+          "A bump may not lead to a reaction if the particles meet too gently.",
+          "With warmer water, more collisions have enough energy for the particles to react."
+        ],
+        "s3": [
+          "Imagine a smooth iron nail beside an equal weight of iron powder.",
+          "The powder exposes more iron to the liquid than the nail does.",
+          "That gives the liquid more places to react with the iron at once.",
+          "Chemists use examples like this to explain why breaking up a solid can speed reactions."
+        ],
+        "s4": [
+          "On paper, draw identical tablets beside cups holding equal amounts of water.",
+          "Label one cup warm and the other cool.",
+          "Keep the tablets the same so the comparison shows what changing the water temperature does.",
+          "Predict which cup would make more gas during the first few seconds."
+        ],
+        "s5": [
+          "Imagine two cartoons showing the total gas a tablet has made so far.",
+          "The warm cup's total climbs faster at first.",
+          "If both tablets finish reacting, they can make equal amounts of gas.",
+          "The warmer cup can reach the same total sooner."
+        ]
+      },
+      "words": {
+        "reactants": "materials that are changed in a chemical reaction",
+        "product": "material formed by a chemical reaction",
+        "reaction rate": "how much chemical change happens in a given time",
+        "collision": "a meeting in which particles bump together"
+      },
+      "quiz": [
+        {"q": "Which observation best shows that one tablet makes gas faster at the start?", "choices": ["It makes more gas in the first ten seconds", "It makes more gas by the end", "It makes the same final amount of gas"], "answer": 0, "why": "The same short time window lets you compare how fast gas forms at the start."},
+        {"q": "Why can iron powder react faster than an iron nail of the same weight?", "choices": ["Breaking it changes iron into a different substance", "Smaller grains leave less iron touching the liquid", "More of its iron touches the liquid at once"], "answer": 2, "why": "The small grains give the liquid more places to reach the iron."},
+        {"q": "Which comparison best shows the effect of water temperature?", "choices": ["A broken tablet in warm water and a whole one in cool water", "Identical tablets in equal amounts of warm and cool water", "Identical tablets in two different amounts of warm water"], "answer": 1, "why": "Changing only the temperature makes it easier to explain a difference in speed."},
+        {"q": "Two tablets make equal totals of gas, but one finishes sooner. What does that show?", "choices": ["The faster tablet needed less time to make the same amount", "The slower tablet made more gas each second on average", "The two tablets must have reacted at the same rate"], "answer": 0, "why": "Making the same amount in less time means a higher average rate."}
+      ],
+      "howWeKnow": [
+        "In a textbook comparison, iron powder reacted faster with acid than an iron nail did.",
+        "Chemists measure changing amounts at different times to tell how quickly a reaction proceeds."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax Chemistry 2e: Chemical Reaction Rates", "url": "https://openstax.org/books/chemistry-2e/pages/12-1-chemical-reaction-rates"},
+        {"title": "OpenStax Chemistry 2e: Factors Affecting Reaction Rates", "url": "https://openstax.org/books/chemistry-2e/pages/12-2-factors-affecting-reaction-rates"},
+        {"title": "OpenStax Chemistry 2e: Collision Theory", "url": "https://openstax.org/books/chemistry-2e/pages/12-5-collision-theory"},
+        {"title": "Wikipedia: Effervescent tablet", "url": "https://en.wikipedia.org/wiki/Effervescent_tablet"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Reactants are the starting substances that change during a chemical reaction.",
+          "Concentration describes how much of a substance is present in a given volume.",
+          "Reaction rate measures how quickly reactants disappear or products form.",
+          "For a solution, chemists can track concentration changes over time.",
+          "In a textbook example at 40 degrees Celsius, hydrogen peroxide concentration fell from 1.000 to 0.500 moles per liter.",
+          "That change took six hours.",
+          "That corresponds to about 0.083 moles per liter disappearing each hour on average."
+        ],
+        "s2": [
+          "Collision theory explains reaction rates by considering how particles bump together.",
+          "Even particles with enough energy may fail to react if they meet at the wrong angle.",
+          "Activation energy is the energy barrier that particles must get past to react.",
+          "Particles in warmer water have more energy on average.",
+          "Warming often speeds a reaction because a greater share of collisions clears its energy barrier."
+        ],
+        "s3": [
+          "Surface area is the amount of exposed outer surface a material has.",
+          "Iron powder exposes more surface area than a nail with the same mass.",
+          "When each meets acid in a lab, more iron can react at once on the small grains.",
+          "In a textbook comparison, iron powder made hydrogen gas faster than an iron nail did.",
+          "The faster bubbling alone does not tell you how much iron was used."
+        ],
+        "s4": [
+          "Sketch two graphs showing how much gas matching fizzing tablets have made since entering water.",
+          "Label the horizontal axis with time in seconds.",
+          "Draw the warm water curve steeper near the start.",
+          "A steeper curve means more gas is forming per second.",
+          "Give both curves the same final height if the tablets make equal amounts of gas."
+        ],
+        "s5": [
+          "The speed of a reaction can change even when its temperature stays the same.",
+          "As starting particles are used up, there are fewer of them in each drop.",
+          "That can make useful collisions less frequent.",
+          "Over the final six hours, peroxide concentration fell by about 0.010 moles per liter per hour on average.",
+          "An average for the whole run would hide the difference between the early and late intervals."
+        ]
+      },
+      "words": {
+        "reactants": "starting substances changed by a reaction",
+        "concentration": "amount of a substance in a given volume",
+        "reaction rate": "amount of chemical change per unit of time",
+        "collision theory": "explanation of reactions based on how particles meet",
+        "activation energy": "energy barrier a reaction must overcome",
+        "surface area": "total size of an exposed surface"
+      },
+      "quiz": [
+        {"q": "Two gas curves end at the same height, but curve A rises more steeply at first. What follows?", "choices": ["A starts faster but makes the same total", "A starts slower but makes the same total", "A starts at the same rate but makes more gas"], "answer": 0, "why": "The early steepness shows rate, while the final height shows the total."},
+        {"q": "Why might a peroxide sample react more slowly later even at constant temperature?", "choices": ["Every collision now has more energy", "Its activation energy must increase as it ages", "Fewer peroxide particles remain in each drop"], "answer": 2, "why": "Lower concentration can mean fewer successful collisions in the same time."},
+        {"q": "A solid reacts only where a liquid can reach it. Which change best explains faster gas production after crushing it?", "choices": ["Crushing lowers the reaction's energy barrier", "The same mass has more exposed surface", "Crushing increases the amount of reacting solid"], "answer": 1, "why": "Breaking a solid into smaller pieces can give the liquid more surface to contact."},
+        {"q": "Which evidence best isolates the effect of warming on the early fizzing rate?", "choices": ["Gas totals for warm crushed and cool whole tablets", "The gases' identities in two cups at the same temperature", "Gas made in the first ten seconds by matching tablets under otherwise equal conditions"], "answer": 2, "why": "An equal early interval with only temperature changed supports a comparison of starting rates."},
+        {"q": "Two particle samples have equally frequent collisions, but the warmer one reacts faster. Which explanation fits?", "choices": ["More of its collisions clear the energy barrier", "Warming makes every collision successful", "Warming increases the total amount of reactant"], "answer": 0, "why": "Even if collision frequency is unchanged, a larger share can have enough energy to react."}
+      ],
+      "howWeKnow": [
+        "The textbook peroxide data compare concentration drops over equal time intervals and show that the rate falls.",
+        "The iron powder and nail comparison links the faster reaction to a larger exposed surface."
+      ],
+      "openQuestion": "How can laboratory tests better predict how fast coated steel in real structures corrodes through years of wetting and drying?",
+      "sources": [
+        {"title": "OpenStax Chemistry 2e: Chemical Reaction Rates", "url": "https://openstax.org/books/chemistry-2e/pages/12-1-chemical-reaction-rates"},
+        {"title": "OpenStax Chemistry 2e: Factors Affecting Reaction Rates", "url": "https://openstax.org/books/chemistry-2e/pages/12-2-factors-affecting-reaction-rates"},
+        {"title": "OpenStax Chemistry 2e: Collision Theory", "url": "https://openstax.org/books/chemistry-2e/pages/12-5-collision-theory"},
+        {"title": "Wikipedia: Effervescent tablet", "url": "https://en.wikipedia.org/wiki/Effervescent_tablet"},
+        {"title": "Hu and colleagues: A Study on the Corrosion Resistance and Service Life Prediction of Water-Based Epoxy-Coated Reinforced Concrete in Harsh Environments (abstract)", "url": "https://doi.org/10.3390/ma19183877"}
+      ]
+    }
+  },
+  "catalysts": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A catalyst helps a chemical change happen faster.",
+          "It gives the starting materials a different way to turn into the same products.",
+          "Think of a short set of stairs beside a high wall.",
+          "Both routes reach the other side, but the stairs are easier to climb."
+        ],
+        "s2": [
+          "A barrier is something that stands in the way.",
+          "In chemistry, this barrier is energy particles need to react.",
+          "A catalyst gives the particles a route with a smaller barrier.",
+          "More particles can react without making the whole mixture hotter."
+        ],
+        "s3": [
+          "An enzyme is a catalyst made by a living thing.",
+          "Saliva is the liquid your mouth makes.",
+          "An enzyme in saliva starts breaking down starch from foods like bread.",
+          "That means a chemical part of digestion begins before you swallow."
+        ],
+        "s4": [
+          "Draw two routes from the same starting dot to the same finish dot.",
+          "Put a tall step on one route and a shorter step on the other.",
+          "Label the shorter step as the route with a catalyst.",
+          "Point to the dots to show what the catalyst does not change."
+        ],
+        "s5": [
+          "Some catalysts join another particle for a short time.",
+          "A later step releases the catalyst again.",
+          "The catalyst can then help change another particle.",
+          "That is why one catalyst particle can help many times."
+        ]
+      },
+      "words": {
+        "catalyst": "substance that speeds a chemical reaction without being used up overall",
+        "barrier": "something that must be overcome before a change can happen",
+        "enzyme": "catalyst made by a living thing"
+      },
+      "quiz": [
+        {"q": "Which drawing shows what a catalyst changes?", "choices": ["A route with a new finish and the same tall step", "A route with a shorter step and the same finish", "A route with a taller step and the same finish"], "answer": 1, "why": "The smaller barrier makes the route easier without changing the product."},
+        {"q": "How does the enzyme in saliva help when you eat bread?", "choices": ["It starts breaking down the starch", "It keeps the starch from changing until you swallow", "It cuts the bread into pieces like your teeth"], "answer": 0, "why": "The enzyme speeds a chemical change in starch rather than chewing the bread."},
+        {"q": "A catalyst briefly joins another particle. What lets it help again?", "choices": ["The catalyst stays joined to the final product", "The reaction uses up and replaces the catalyst", "A later step frees the catalyst"], "answer": 2, "why": "Being released makes the same catalyst available for another round."},
+        {"q": "Two matching mixtures stay at the same temperature. What difference suggests one has a catalyst?", "choices": ["One starts with more reactant", "One makes the same product sooner", "Both make the product at the same speed"], "answer": 1, "why": "A catalyst speeds a reaction without needing a warmer mixture."}
+      ],
+      "howWeKnow": [
+        "Chemists compare the same change with and without a catalyst to see whether it speeds up.",
+        "Digestion researchers have identified an enzyme in saliva that starts breaking down starch."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax Chemistry 2e: Catalysis", "url": "https://openstax.org/books/chemistry-2e/pages/12-7-catalysis"},
+        {"title": "NIDDK: Your Digestive System and How It Works", "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A catalyst speeds a chemical change without being used up by that change overall.",
+          "A mechanism is the sequence of small steps by which a reaction happens.",
+          "The catalyst supplies a different mechanism for reaching the same products.",
+          "Activation energy is the energy barrier that particles must get past for a step to occur.",
+          "A catalyzed route can have more steps and still be faster if its barriers are smaller."
+        ],
+        "s2": [
+          "An intermediate is a temporary substance made in one step and used in a later step.",
+          "In some reactions the catalyst joins a starting particle to form an intermediate.",
+          "A later step restores the catalyst.",
+          "The restored catalyst can start the sequence again.",
+          "Summing the steps shows why a catalyst can take part without disappearing from the final accounting."
+        ],
+        "s3": [
+          "An enzyme is a catalyst made by a living thing.",
+          "An enzyme in saliva helps break starch into smaller pieces.",
+          "A catalytic converter is a device that uses catalysts to change some gases in a vehicle's exhaust.",
+          "Some of its catalysts are solid metals spread over an inner surface.",
+          "At that surface, a reaction changes carbon monoxide into carbon dioxide."
+        ],
+        "s4": [
+          "Compare two textbook energy diagrams for the same reaction.",
+          "The route without a catalyst rises 26 kilojoules above its starting level.",
+          "The route with a catalyst rises only 14 kilojoules above the same starting level.",
+          "Mark where both diagrams begin and end.",
+          "These example numbers describe the barriers, not the energy difference between the starting and ending levels."
+        ],
+        "s5": [
+          "A reusable catalyst does not necessarily stay useful forever.",
+          "In a catalytic converter, exhaust gases need to reach the active metal surface.",
+          "A substance that clings to that surface can block some of the places where reactions occur.",
+          "Fewer available places can mean less gas reacts in the same time.",
+          "Keeping the surface accessible is one way to help a solid catalyst keep working."
+        ]
+      },
+      "words": {
+        "catalyst": "substance that speeds a reaction without being used up overall",
+        "mechanism": "sequence of smaller steps in a reaction",
+        "activation energy": "energy barrier for a reaction step",
+        "intermediate": "substance formed in one step and used in a later step",
+        "enzyme": "catalyst made by a living thing",
+        "catalytic converter": "device that helps change some gases in vehicle exhaust"
+      },
+      "quiz": [
+        {"q": "Two diagrams have the same endpoints but different peak heights. What evidence favors a catalyzed route?", "choices": ["One route has a higher barrier from the same start", "One route has a lower barrier from the same start", "Both routes have the same energy difference between start and finish"], "answer": 1, "why": "A lower barrier supports catalysis; matching endpoints alone do not distinguish the routes."},
+        {"q": "A helper joins another particle in step one and reappears unchanged in the last step. What does this support?", "choices": ["It could be a catalyst rather than a material used up overall", "It is an intermediate formed only after the reaction begins", "It is a reactant that is consumed overall"], "answer": 0, "why": "A catalyst may participate in a step and still be restored at the end."},
+        {"q": "What would you predict if some active sites on a converter's metal surface became blocked?", "choices": ["Gas would react faster because the remaining surface is more crowded", "Gas would react equally quickly because the total metal mass is unchanged", "Less exhaust gas could react there in the same time"], "answer": 2, "why": "Covering the active surface leaves fewer available places for a reaction."},
+        {"q": "A filtered saliva sample no longer breaks down starch as quickly. Which result best supports loss of an enzyme as the cause?", "choices": ["Warm filtered and unfiltered samples both speed up a little", "Adding the removed enzyme back restores the original rate", "The filtered sample looks clearer than the original"], "answer": 1, "why": "Restoring the rate by replacing the enzyme ties the slowdown to its removal."},
+        {"q": "A new route adds a step, but each barrier is lower. How should you test whether the route is faster?", "choices": ["Compare product formed in the same time under matching conditions", "Count the steps and assume the route with fewer steps wins", "Check whether both routes eventually make the same product"], "answer": 0, "why": "A controlled rate comparison measures the result instead of assuming that step count controls speed."}
+      ],
+      "howWeKnow": [
+        "The textbook energy diagrams show how a catalyst can lower a barrier while leaving the start and finish levels unchanged.",
+        "The exhaust example links the catalyst's exposed metal surface to chemical changes in gases that pass over it."
+      ],
+      "openQuestion": "How can converters use less scarce metal while still cleaning exhaust effectively before the engine warms up?",
+      "sources": [
+        {"title": "OpenStax Chemistry 2e: Catalysis", "url": "https://openstax.org/books/chemistry-2e/pages/12-7-catalysis"},
+        {"title": "NIDDK: Your Digestive System and How It Works", "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"},
+        {"title": "Wikipedia: Catalytic converter", "url": "https://en.wikipedia.org/wiki/Catalytic_converter"},
+        {"title": "Exhaust Emission Characteristics of Gasoline Engines with Secondary Air Systems and Electrically Heated Catalysts in Cold-Start WLTC Mode (abstract)", "url": "https://doi.org/10.1021/acsomega.6c05980"}
+      ]
+    }
+  },
+  "acids": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A squeeze of lemon can make a drink taste tart.",
+          "Citric acid is one substance in lemon juice that helps give it that taste.",
+          "Vinegar gets its tang from a different substance called acetic acid.",
+          "That shared tang can come from more than one kind of acid."
+        ],
+        "s2": [
+          "An acid can pass a hydrogen ion to another particle.",
+          "A hydrogen ion is a tiny particle with a positive electric charge.",
+          "Water particles can take hydrogen ions from an acid.",
+          "Some acids pass them to water more readily than others do."
+        ],
+        "s3": [
+          "Inside your stomach, glands make acid as part of a digestive juice.",
+          "This juice also contains helpers that break down food.",
+          "Stomach muscles stir the food and juice together.",
+          "This helps the juice reach more of the food."
+        ],
+        "s4": [
+          "On paper, draw a glass of vinegar and another glass with the same amount of vinegar.",
+          "Draw extra water going into the second glass.",
+          "Concentration tells how much acid is in each equal spoonful of the mixture.",
+          "Show fewer dots for acid in a spoonful from the glass with extra water."
+        ],
+        "s5": [
+          "Adding water spreads the acid through more liquid.",
+          "The acid in the mixture is still acetic acid.",
+          "The whole glass can hold the same amount of acid even when a spoonful holds less.",
+          "Taste is not a test for an unknown liquid, so leave it alone."
+        ]
+      },
+      "words": {
+        "citric acid": "an acid found in citrus fruits such as lemons",
+        "acetic acid": "the acid that gives vinegar its tang",
+        "hydrogen ion": "positively charged hydrogen particle that an acid can transfer",
+        "concentration": "amount of a substance in a set volume of a mixture"
+      },
+      "quiz": [
+        {"q": "Why can a lemon and vinegar both taste tart?", "choices": ["Both foods must contain exactly the same acid", "Both foods must contain the same amount of acid", "Different acids can each give food a tart taste"], "answer": 2, "why": "Citric acid and acetic acid are different substances, but both can taste tart in foods."},
+        {"q": "What changes if you picture adding plain water to vinegar?", "choices": ["Each equal spoonful holds less acid", "The acetic acid becomes citric acid", "The full mixture gains more acid"], "answer": 0, "why": "The original acid spreads through more liquid."},
+        {"q": "If particles in a liquid receive hydrogen ions from a substance, what does that substance do?", "choices": ["It acts as a base by giving them away", "It acts as an acid", "It only dissolves without any chemical change"], "answer": 1, "why": "Passing a hydrogen ion to another particle is what an acid can do."},
+        {"q": "Which observation best supports the idea that digestion uses both movement and chemistry?", "choices": ["The stomach stirs food while mixing it with digestive juice", "Lemon and vinegar contain different acids", "A watered-down drink has less acid per spoonful"], "answer": 0, "why": "Stirring moves the food while substances in the digestive juice help change it."}
+      ],
+      "howWeKnow": [
+        "Chemists have identified different acids in citrus fruit and vinegar.",
+        "Scientists studying digestion have found that stomach glands release acid into digestive juice."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Citric acid", "url": "https://en.wikipedia.org/wiki/Citric_acid"},
+        {"title": "Wikipedia: Acetic acid", "url": "https://en.wikipedia.org/wiki/Acetic_acid"},
+        {"title": "OpenStax Chemistry 2e: Brønsted-Lowry Acids and Bases", "url": "https://openstax.org/books/chemistry-2e/pages/14-1-bronsted-lowry-acids-and-bases"},
+        {"title": "NIDDK: Your Digestive System and How It Works", "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A proton is the positively charged particle at the center of an ordinary hydrogen atom.",
+          "An acid can donate a proton to another particle.",
+          "A water molecule that gains a proton becomes a hydronium ion, a positively charged form of water.",
+          "Acetic acid in vinegar is one proton donor.",
+          "Citric acid in lemons is a different proton donor."
+        ],
+        "s2": [
+          "Concentration describes how much of a substance is in a given volume of mixture.",
+          "Acid strength describes how strongly an acid favors giving up protons in water.",
+          "Once the mixture settles, only some molecules of a weak acid have given up a proton.",
+          "Acetic acid is weak by this chemical definition.",
+          "A textbook solution starts with 0.10 moles of acetic acid per liter.",
+          "Equilibrium means opposite reactions continue at matching rates.",
+          "At equilibrium, about 1.3 percent is ionized, meaning that share exists in the form left after proton donation."
+        ],
+        "s3": [
+          "Acid chemistry also happens far from the kitchen.",
+          "The ocean takes up some carbon dioxide from the air.",
+          "Reactions with dissolved carbon dioxide increase the amount of hydronium in seawater.",
+          "They also leave fewer carbonate ions, charged particles that shell builders use.",
+          "Hydrogen ions react with carbonate ions, reducing the supply available for shell building.",
+          "With less carbonate available, some organisms have a harder time building or maintaining shells."
+        ],
+        "s4": [
+          "Use a paper model to compare vinegar with a more watery version of the same vinegar.",
+          "Dilution means adding more of the liquid that a substance is dissolved in.",
+          "Draw equal numbers of acid dots spread across different volumes.",
+          "A spoonful from the larger volume represents a lower acid concentration.",
+          "The dots represent total acid added, not just the molecules that have given up protons."
+        ],
+        "s5": [
+          "The pH number tells how acidic or basic a watery solution is.",
+          "A lower pH usually means more hydronium per liter in dilute water mixtures.",
+          "A decrease of one pH unit represents about ten times more hydronium in these mixtures.",
+          "The textbook acetic acid mixture at 0.10 moles per liter has a pH of 2.89.",
+          "A weak acid can still make a solution quite acidic.",
+          "One pH reading cannot tell you both the kind of acid and how much was added."
+        ]
+      },
+      "words": {
+        "proton": "positively charged particle at the center of an ordinary hydrogen atom",
+        "hydronium ion": "positively charged water molecule with an extra proton",
+        "concentration": "amount of a substance in a given volume",
+        "acid strength": "how strongly an acid favors giving up protons in water",
+        "carbonate ions": "charged particles that many shell builders use as raw material",
+        "dilution": "lowering concentration by adding more of the liquid a substance is dissolved in",
+        "pH": "number that indicates how acidic or basic a watery solution is"
+      },
+      "quiz": [
+        {"q": "Two acids can each donate one proton per molecule. At equal starting concentrations in water and the same temperature, A produces more hydronium. What follows?", "choices": ["A is stronger because its molecules contain more transferable protons", "A donates protons more readily under those conditions", "A has a higher starting concentration"], "answer": 1, "why": "Matching concentration, temperature, and proton capacity makes hydronium production useful evidence of relative acid strength."},
+        {"q": "A student adds water to a sample of vinegar on paper. What stays the same?", "choices": ["The acid concentration", "The amount of acid in each spoonful", "The chemical identity of the acid"], "answer": 2, "why": "Dilution changes the amount per volume without turning acetic acid into a different kind of acid."},
+        {"q": "Two clear liquids have the same pH. Which conclusion is best supported?", "choices": ["They have the same pH but need not contain the same acid", "They must contain the same acid at the same concentration", "They must contain equal amounts of acid overall"], "answer": 0, "why": "Different acids or concentrations can yield the same pH."},
+        {"q": "If seawater takes up more carbon dioxide and other conditions stay the same, which change could hinder shell growth?", "choices": ["More carbonate becomes available as building material", "Less carbonate is available as building material", "The carbonate supply stays unchanged despite the added carbon dioxide"], "answer": 1, "why": "The reaction shifts seawater chemistry and reduces the supply of carbonate ions."},
+        {"q": "Why is a low pH not enough to prove that acetic acid is a strong acid?", "choices": ["Weak acids cannot change the pH of water", "Low pH proves that every acid molecule released a proton", "Even a small fraction of a large supply of acid can produce plenty of hydronium"], "answer": 2, "why": "Solution acidity depends on the amount of hydronium present, while acid strength describes how readily protons are donated."}
+      ],
+      "howWeKnow": [
+        "The textbook uses a pH value and a known starting concentration to estimate how much acetic acid donated protons.",
+        "NOAA connects the loss of carbonate in acidifying seawater with difficulties for organisms that build shells."
+      ],
+      "openQuestion": "Which shell-building species will adapt across generations as coastal waters become more acidic, and what will limit that adaptation?",
+      "sources": [
+        {"title": "Wikipedia: Citric acid", "url": "https://en.wikipedia.org/wiki/Citric_acid"},
+        {"title": "Wikipedia: Acetic acid", "url": "https://en.wikipedia.org/wiki/Acetic_acid"},
+        {"title": "OpenStax Chemistry 2e: Brønsted-Lowry Acids and Bases", "url": "https://openstax.org/books/chemistry-2e/pages/14-1-bronsted-lowry-acids-and-bases"},
+        {"title": "OpenStax Chemistry 2e: pH and pOH", "url": "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh"},
+        {"title": "OpenStax Chemistry 2e: Relative Strengths of Acids and Bases", "url": "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases"},
+        {"title": "NOAA National Ocean Service: What Is Ocean Acidification?", "url": "https://oceanservice.noaa.gov/facts/acidification.html"},
+        {"title": "NOAA Ocean Acidification Program: What Is Ocean Acidification?", "url": "https://oceanacidification.noaa.gov/what-is-ocean-acidification/"},
+        {"title": "Brennan and colleagues: Complementary genetic and epigenetic changes facilitate rapid adaptation to multiple global change stressors (abstract)", "url": "https://doi.org/10.1073/pnas.2422782122"}
+      ]
+    }
+  },
+  "bases": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Baking soda belongs to a group of substances called bases.",
+          "A base can take a tiny charged piece of hydrogen from an acid.",
+          "Baking soda looks white, but so do sugar and many other powders.",
+          "The way a powder looks is not enough to identify it."
+        ],
+        "s2": [
+          "Baking soda dissolves when its particles spread through water.",
+          "Some of its dissolved particles can take charged pieces of hydrogen from water molecules.",
+          "This change makes the mixture basic.",
+          "At room temperature, a pH reading above seven tells us a water mixture is basic."
+        ],
+        "s3": [
+          "Baking soda can react with an acid in muffin batter.",
+          "The reaction makes carbon dioxide, a gas that forms bubbles in the batter.",
+          "The bubbles take up space and help the batter rise.",
+          "The baked muffin can keep little pockets where bubbles had been."
+        ],
+        "s4": [
+          "Look at a photo of a cut muffin and pick out its little holes.",
+          "Draw one hole as a bubble surrounded by batter.",
+          "Bubbles can form in different ways, even in baked foods that look alike.",
+          "The holes are a clue that gas took up space, not proof of baking soda."
+        ],
+        "s5": [
+          "Baking soda is familiar from cooking, but some other bases can burn skin.",
+          "Some drain cleaners contain bases that are dangerous to touch.",
+          "A white powder can look harmless even when it is not.",
+          "Leave mystery powders and liquids alone and tell a trusted adult."
+        ]
+      },
+      "words": {
+        "base": "substance that can take a charged piece of hydrogen from an acid",
+        "dissolves": "spreads through a liquid as tiny particles",
+        "pH": "number that helps tell how acidic or basic a watery mixture is",
+        "carbon dioxide": "gas that can help batter rise"
+      },
+      "quiz": [
+        {"q": "Why can baking soda help an acidic muffin batter rise?", "choices": ["Dissolving the powder alone makes it swell into holes", "A reaction makes bubbles that take up space", "The powder traps air without reacting with the acid"], "answer": 1, "why": "Carbon dioxide bubbles take up room and push the batter outward."},
+        {"q": "A cut muffin has little holes. What can you tell from the holes alone?", "choices": ["Baking soda was the only source of gas", "The batter contained no acid", "Gas took up space, but the holes do not show where the gas came from"], "answer": 2, "why": "Different processes can make bubbles, so holes do not identify a particular ingredient."},
+        {"q": "A water mixture has a pH above seven at room temperature. What does that support?", "choices": ["The mixture is basic", "It is definitely baking soda", "The mixture is neutral"], "answer": 0, "why": "The pH identifies the mixture as basic under those conditions, but many substances can make it basic."},
+        {"q": "An unlabeled white powder looks like baking soda. What is the best conclusion?", "choices": ["Matching color is enough to identify it", "It is not possible to identify it from looks alone", "Matching grain size would prove it is baking soda"], "answer": 1, "why": "Many powders look alike, including substances that are not safe to handle."}
+      ],
+      "howWeKnow": [
+        "Published pH data show that baking soda dissolved in water can make a basic mixture.",
+        "Baking science identifies the gas from the reaction of baking soda with acid as carbon dioxide."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax Chemistry 2e: Brønsted-Lowry Acids and Bases", "url": "https://openstax.org/books/chemistry-2e/pages/14-1-bronsted-lowry-acids-and-bases"},
+        {"title": "PubChem: Sodium Bicarbonate pH Data", "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/516892/JSON?heading=pH"},
+        {"title": "BC Cook Articulation Committee: Chemical Leavening, via LibreTexts", "url": "https://med.libretexts.org/Courses/Kansas_State_University/FNDH_313:_Science_of_Food/05:_Grains_Flours_Pasta_and_Bread/5.02:_Leavening_Agents/5.2.02:_Chemical_Leavening"},
+        {"title": "Poison Control: What's in Drain Cleaner?", "url": "https://www.poison.org/articles/whats-in-drain-cleaner"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A hydrogen ion is a positively charged hydrogen particle that an acid can pass to another substance.",
+          "A base can accept a hydrogen ion.",
+          "Bicarbonate is the charged particle in dissolved baking soda that can accept that hydrogen ion.",
+          "It can also donate a hydrogen ion to a suitable partner.",
+          "Amphiprotic describes a particle that can either give or take a hydrogen ion."
+        ],
+        "s2": [
+          "A hydroxide ion is the negatively charged particle left when a water molecule loses a hydrogen ion.",
+          "Bicarbonate takes hydrogen ions from some water molecules, so it leaves some hydroxide behind.",
+          "Bicarbonate can transfer hydrogen ions to water too, but its effect as a base wins out in this mixture.",
+          "The pH number tells how acidic or basic a water mixture is.",
+          "A fresh baking soda solution with 0.1 moles per liter had a reported pH of 8.3 at 25 degrees Celsius."
+        ],
+        "s3": [
+          "In batter, bicarbonate can accept a hydrogen ion from an acid ingredient.",
+          "This transfer forms a substance called carbonic acid.",
+          "Carbonic acid can break apart into water and carbon dioxide gas.",
+          "Making gas to help batter rise is one kind of leavening, the process that makes baked mixtures puff up.",
+          "The bubbles can leave pockets as the muffin sets in the oven."
+        ],
+        "s4": [
+          "Farm advisers can use ground limestone to help raise the pH of acidic soil.",
+          "A lab can measure soil pH using a sample stirred with water.",
+          "Two soils with the same reading can need different amounts of limestone to reach the same goal.",
+          "Some soils hold a larger reserve of acidity on their solid particles.",
+          "A second kind of pH test helps advisers estimate how much limestone those soils would need."
+        ],
+        "s5": [
+          "Some bases behave quite differently from the baking soda in a kitchen.",
+          "A drain cleaner may contain a base that can damage skin.",
+          "A pH number alone does not identify which base is present.",
+          "Appearance alone also cannot reveal whether a substance is safe.",
+          "Read product information for context and leave unknown substances alone."
+        ]
+      },
+      "words": {
+        "hydrogen ion": "positively charged hydrogen particle transferred during an acid and base reaction",
+        "base": "substance that accepts a hydrogen ion",
+        "bicarbonate": "charged part of baking soda that can accept or donate a hydrogen ion",
+        "amphiprotic": "able to accept or donate a hydrogen ion, depending on the other substance",
+        "hydroxide ion": "negatively charged particle made of oxygen and hydrogen",
+        "pH": "number that indicates acidity or basicity",
+        "leavening": "process that makes batter or dough puff up"
+      },
+      "quiz": [
+        {"q": "Bicarbonate first accepts a hydrogen ion from one partner, then donates one in a different mixture. What does that show?", "choices": ["Bicarbonate can act as a base or an acid depending on the partner", "Bicarbonate always acts only as a base", "Bicarbonate's behavior depends only on its concentration"], "answer": 0, "why": "Accepting is base behavior and donating is acid behavior; bicarbonate can do either."},
+        {"q": "What change best explains why fresh baking soda solution has a pH above seven at 25 degrees Celsius?", "choices": ["Dissolving releases hydroxide ions already present inside dry baking soda", "Bicarbonate only spreads through the water without reacting", "Hydrogen-ion transfer leaves more hydroxide than in plain water"], "answer": 2, "why": "Bicarbonate acts more as a base than an acid in that solution, increasing the amount of hydroxide."},
+        {"q": "Two labs report the same water pH for different soils. Why might they recommend different amounts of limestone?", "choices": ["Equal water pH means equal acidity reserves, so only crop choice can explain it", "The soils may hold different amounts of acidity outside the soil water", "The lab with the larger recommendation must have measured a lower water pH"], "answer": 1, "why": "Water pH alone does not measure all the acidity that limestone may need to counter."},
+        {"q": "What evidence in a baking study best supports the claim that a reaction is making carbon dioxide?", "choices": ["The baked muffin has holes", "The batter expands as it warms", "A gas measurement identifies carbon dioxide as the bubbles form"], "answer": 2, "why": "Expansion and holes suggest gas was present, but identifying the gas is more direct evidence."},
+        {"q": "Two unlabeled clear liquids give the same basic pH reading. What claim does the evidence justify?", "choices": ["Both are basic, but the reading does not identify them or establish safety", "Both contain only baking soda and water", "Both must contain the same amount of the same base"], "answer": 0, "why": "A pH reading describes the mixture but does not tell you which substance is present."}
+      ],
+      "howWeKnow": [
+        "PubChem records a pH measurement for a fresh baking soda solution at a stated concentration and temperature.",
+        "Minnesota soil advisers compare water pH with a second test that helps estimate the lime requirement."
+      ],
+      "openQuestion": "How can soil scientists better predict how long liming will keep soil pH in a crop's preferred range as rainfall patterns change?",
+      "sources": [
+        {"title": "OpenStax Chemistry 2e: Brønsted-Lowry Acids and Bases", "url": "https://openstax.org/books/chemistry-2e/pages/14-1-bronsted-lowry-acids-and-bases"},
+        {"title": "PubChem: Sodium Bicarbonate pH Data", "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/516892/JSON?heading=pH"},
+        {"title": "BC Cook Articulation Committee: Chemical Leavening, via LibreTexts", "url": "https://med.libretexts.org/Courses/Kansas_State_University/FNDH_313:_Science_of_Food/05:_Grains_Flours_Pasta_and_Bread/5.02:_Leavening_Agents/5.2.02:_Chemical_Leavening"},
+        {"title": "University of Minnesota Extension: Soil Test pH and Liming", "url": "https://blog-crop-news.extension.umn.edu/2024/03/soil-test-ph-and-liming-common.html"},
+        {"title": "Poison Control: What's in Drain Cleaner?", "url": "https://www.poison.org/articles/whats-in-drain-cleaner"},
+        {"title": "Re-acidification of limed soil alters aggregate stability and soil carbon turnover in an agroecosystem (abstract)", "url": "https://doi.org/10.1039/d6ra01955b"},
+        {"title": "A precipitation threshold delineates contrasting controls on global soil pH under nitrogen fertilization (abstract)", "url": "https://doi.org/10.1126/sciadv.aei2154"}
+      ]
+    }
+  }
+}

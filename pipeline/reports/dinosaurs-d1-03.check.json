@@ -1,0 +1,80 @@
+{
+  "ekrixinatosaurus": {
+    "checked": true,
+    "fixes": [
+      "big, wide head -> large head, including the drawing activity; the fetched Wikipedia description supports a large, short, deep skull, not a definite width claim: https://en.wikipedia.org/wiki/Ekrixinatosaurus"
+    ],
+    "unsure": [
+      "The exact age of this individual is not established. Wikipedia now assigns Early Cretaceous age using a 2026 study of maximum depositional ages. Crossref confirms the study's title, DOI, and November 2026 publication, but its full text was unavailable. Retained the broad Early Cretaceous label rather than adding precise dates: https://en.wikipedia.org/wiki/Ekrixinatosaurus ; https://doi.org/10.1016/j.gr.2026.06.020",
+      "Seven meters is an estimate within the published 6.5-8 meter range, not a measured complete skeleton. Its usual prey is unknown: https://en.wikipedia.org/wiki/Ekrixinatosaurus"
+    ]
+  },
+  "elaphrosaurus": {
+    "checked": true,
+    "fixes": [
+      "Both dinosaurs may have eaten plants as adults -> Elaphrosaurus may have eaten plants or small animals; distinguishes its uncertain diet from the stronger evidence for adult Limusaurus eating plants: https://en.wikipedia.org/wiki/Elaphrosaurus ; https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:28017609&format=json&resultType=core",
+      "Without its teeth, scientists cannot tell what it ate -> Its missing skull leaves its exact diet uncertain; missing teeth do not rule out dietary clues from other bones and relatives: https://en.wikipedia.org/wiki/Elaphrosaurus ; https://epub.ub.uni-muenchen.de/48879/"
+    ],
+    "unsure": [
+      "No skull or teeth are known. Head shape and exact diet remain uncertain; plant eating or mixed feeding is an inference. Six meters is a rounded length estimate: https://en.wikipedia.org/wiki/Elaphrosaurus"
+    ]
+  },
+  "eustreptospondylus": {
+    "checked": true,
+    "fixes": [
+      "Adult size estimate without the specimen's growth stage -> added that the best-known skeleton belonged to a still-growing animal; seven meters remains a possible adult estimate rather than the measured fossil length: https://en.wikipedia.org/wiki/Eustreptospondylus ; https://www.nhm.ac.uk/discover/dino-directory/eustreptospondylus.html",
+      "Dinosaur Atlas source link -> removed the reference after its fetch returned HTTP 522; the independently fetched Wikipedia text supports the tooth sockets, marine clay, and possible transport, while the museum supports the date, diet, and seven-meter estimate: https://en.wikipedia.org/wiki/Eustreptospondylus ; https://www.nhm.ac.uk/discover/dino-directory/eustreptospondylus.html"
+    ],
+    "unsure": [
+      "Sources differ: the museum gives 165 million years and seven meters, while Wikipedia gives about 162 million years for the fossil layer and discusses a hypothetical six-meter adult. Retained the museum's approximate date and explicitly tentative adult length: https://www.nhm.ac.uk/discover/dino-directory/eustreptospondylus.html ; https://en.wikipedia.org/wiki/Eustreptospondylus",
+      "A body drifting offshore is a possible explanation, not an observed event. Its exact prey and swimming ability are not established: https://en.wikipedia.org/wiki/Eustreptospondylus"
+    ]
+  },
+  "irritator": {
+    "checked": true,
+    "fixes": [
+      "Its best known fossil -> the skull fossil; identifies the secure fossil evidence without implying that other body fossils certainly belong to Irritator: https://en.wikipedia.org/wiki/Irritator ; https://palaeo-electronica.org/content/2023/3821-the-osteology-of-irritator",
+      "A museum in Germany studied the skull -> Scientists in Germany studied the skull; identifies the researchers rather than the building and retains Brazil as the fossil's origin: https://en.wikipedia.org/wiki/Irritator ; https://palaeo-electronica.org/content/2023/3821-the-osteology-of-irritator",
+      "Scientists still know little about the shape of its tail -> No tail fossil clearly belongs to this dinosaur; body fossils from the same formation cannot confidently be assigned to Irritator: https://en.wikipedia.org/wiki/Irritator"
+    ],
+    "unsure": [
+      "Whole-body length is estimated from incomplete evidence. Fish eating, a fast bite, and time spent in water concern inferred behavior; the wording retains that uncertainty: https://en.wikipedia.org/wiki/Irritator ; https://palaeo-electronica.org/content/2023/3821-the-osteology-of-irritator",
+      "Published age assignments differ between Albian and Aptian for the formation. The child-facing text only gives Early Cretaceous, shared by both: https://en.wikipedia.org/wiki/Irritator ; https://palaeo-electronica.org/content/2023/3821-the-osteology-of-irritator"
+    ]
+  },
+  "limusaurus": {
+    "checked": true,
+    "fixes": [
+      "It grew to bathtub length, with an unqualified 1.7-meter fact -> one partly grown animal was about 1.7 meters long, with adults potentially longer; the estimated holotype was subadult, and an adult specimen was about 15 percent larger: https://en.wikipedia.org/wiki/Limusaurus",
+      "Europe PMC article page returning HTTP 403 -> the study's permanent DOI; independently fetched its research abstract through the Europe PMC REST API, confirming tooth loss, beaked mature jaws, probable dietary change, and stomach-stone evidence: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:28017609&format=json&resultType=core ; https://doi.org/10.1016/j.cub.2016.10.043"
+    ],
+    "unsure": [
+      "The exact foods are unknown. Mixed feeding in young animals and plant eating in adults are supported interpretations rather than preserved complete menus; the child-facing text says may and probably: https://en.wikipedia.org/wiki/Limusaurus ; https://doi.org/10.1016/j.cub.2016.10.043"
+    ]
+  },
+  "masiakasaurus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Its exact meals are unknown. Forward-projecting teeth suggest grasping small prey, but fish are a possibility rather than a proven exclusive diet. The two-meter length rounds published estimates of 1.8-2.1 meters: https://en.wikipedia.org/wiki/Masiakasaurus ; https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:11206544&format=json&resultType=core"
+    ]
+  },
+  "megalosaurus": {
+    "checked": true,
+    "fixes": [
+      "First fossil dinosaur named, and no fossil dinosaur had a scientific name before 1824 -> first non-bird dinosaur named; birds are dinosaurs and already had scientific names: https://en.wikipedia.org/wiki/Megalosaurus",
+      "Oxford museum landing page -> the museum's detailed history article, independently fetched to verify William Buckland, the fossil lower jaw, the 1824 description, and Oxfordshire provenance: https://morethanadodo.com/2017/04/28/the-birth-of-dinosaurs/"
+    ],
+    "unsure": [
+      "Size estimates vary. Wikipedia discusses a modern six-meter estimate, while the museum's older article uses nine meters. Retained six meters explicitly as one estimate, not a settled measurement; no complete skeleton is known: https://en.wikipedia.org/wiki/Megalosaurus ; https://morethanadodo.com/2017/04/28/the-birth-of-dinosaurs/"
+    ]
+  },
+  "neovenator": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Bite marks suggest feeding on Mantellisaurus but do not establish its usual prey or distinguish hunting from scavenging. The wording says suggest it ate rather than proves it hunted: https://en.wikipedia.org/wiki/Neovenator",
+      "Seven meters and 125 million years are rounded estimates. The museum gives 7.4 meters and 127-121 million years; Wikipedia gives a roughly 7-7.5 meter holotype and about 125 million years for the discovery layer: https://www.nhm.ac.uk/discover/dino-directory/neovenator.html ; https://en.wikipedia.org/wiki/Neovenator"
+    ]
+  }
+}

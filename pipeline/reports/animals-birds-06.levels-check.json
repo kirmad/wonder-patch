@@ -1,0 +1,160 @@
+{
+  "digest": "ff013f85b4a87c76ca819882542955fa116af142d1f1a5b1f5b92ca5d09394c6",
+  "entries": {
+    "flamingo": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "San Diego Zoo Wildlife Alliance: Flamingo",
+          "url": "https://animals.sandiegozoo.org/animals/flamingo"
+        },
+        {
+          "title": "Chang and Ting: Mechanical evidence that flamingos can support their body on one leg with little active muscular force (abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1098/rsbl.2016.0948&resultType=core&format=json"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Phoenicopteridae",
+          "url": "https://api.gbif.org/v1/species/match?name=Phoenicopteridae"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: American flamingo",
+          "url": "https://api.gbif.org/v1/species/match?name=Phoenicopterus%20ruber"
+        },
+        {
+          "title": "Animal Diversity Web: Flamingos (older, broader taxonomic treatment)",
+          "url": "https://animaldiversity.org/accounts/Phoenicopterus_ruber/"
+        }
+      ],
+      "fixes": [
+        "Separated the first explanation of carotenoids from their role in feather growth; the zoo explains dietary pigments, and Animal Diversity Web describes their incorporation into new plumage.",
+        "Replaced unrelated quiz distractors with competing explanations about feeding, chick recognition, and feather color; checked answer positions and explanations.",
+        "Added the independently read Animal Diversity Web account for webbed feet and feather development, explicitly labeling its older taxonomic scope.",
+        "Confirmed the family-level scope and Aves / Phoenicopteriformes / Phoenicopteridae classification with GBIF; retained species-specific size and diet examples rather than applying them to every flamingo."
+      ],
+      "uncertain": [
+        "Chang and Ting found passive weight support in specimens and reduced sway in resting live birds; this does not establish why wild flamingos choose the posture or directly measure their energy expenditure.",
+        "The zoo and older Animal Diversity Web text treat American flamingos as a subspecies in places; GBIF accepts Phoenicopterus ruber as a species. Their older classification was not adopted."
+      ],
+      "level1Differences": [
+        "The American flamingo wiki target is narrower than Level 1's worldwide distribution. Use a family-level reference for this broad page; the zoo describes six species with different ranges, and GBIF distinguishes Phoenicopteridae from Phoenicopterus ruber.",
+        "If Level 1's height range is intended to cover all flamingos, lower its 0.9-meter minimum: the zoo gives about 80 to 90 centimeters for lesser flamingos."
+      ]
+    },
+    "scarlet-macaw": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Scarlet macaw",
+          "url": "https://animaldiversity.org/accounts/Ara_macao/"
+        },
+        {
+          "title": "Parrots Take it with a Grain of Salt: Available Sodium Content May Drive Collpa (Clay Lick) Selection in Southeastern Peru (abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22clay%22%20AND%20AUTH:Brightsmith&resultType=core&format=json"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Ara macao",
+          "url": "https://api.gbif.org/v1/species/match?name=Ara%20macao"
+        }
+      ],
+      "fixes": [
+        "Revised the unripe definition so it does not equate ripeness with being fully grown or universally safe to eat.",
+        "Defined incubation separately from its 24-to-25-day duration, explicitly attributing that estimate to Animal Diversity Web.",
+        "Defined sodium at first use in Level 3 and added it to the glossary; retained the study's 18-site, fourfold available-sodium comparison with its regional scope.",
+        "Improved quiz distractors about food handling, nest loss, and soil sampling while retaining the distinction between comparative evidence and proof of motivation.",
+        "Verified Ara macao, Aves, Psittaciformes, and Psittacidae against GBIF; checked diet, cavities, egg numbers, incubation, and extended parental dependence against Animal Diversity Web."
+      ],
+      "uncertain": [
+        "The clay-lick abstract describes parrot sites collectively, not a scarlet-macaw-only experiment. Its sodium association does not establish the reason for every visit or every population.",
+        "Animal Diversity Web presents a chemical-protection explanation for clay eating, while the independently read soil study supports sodium selection at its sampled sites. The text appropriately avoids declaring either a universal explanation."
+      ],
+      "level1Differences": [
+        "Clarify the statement that parents feed chicks until they can fly so it does not imply care stops at first flight. Animal Diversity Web reports young remaining dependent on parents for one to two years; Levels 2 and 3 explicitly distinguish flight from independence."
+      ]
+    },
+    "ostrich": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "San Diego Zoo Wildlife Alliance: Ostrich",
+          "url": "https://animals.sandiegozoo.org/animals/ostrich"
+        },
+        {
+          "title": "Toe function and dynamic pressure distribution in ostrich locomotion (abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22ostrich%22%20AND%20TITLE:%22toe%22&resultType=core&format=json"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Struthio",
+          "url": "https://api.gbif.org/v1/species/match?name=Struthio"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Common ostrich",
+          "url": "https://api.gbif.org/v1/species/match?name=Struthio%20camelus"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Somali ostrich",
+          "url": "https://api.gbif.org/v1/species/match?name=Struthio%20molybdophanes"
+        }
+      ],
+      "fixes": [
+        "Aligned the Level 2 stride definition with Level 3's same-foot-to-same-foot distance, rather than calling a stride one step.",
+        "Removed the unsupported claim that the currently retrieved zoo page classifies Somali ostriches differently from GBIF; the read page did not make that comparison.",
+        "Replaced unrelated quiz distractors with alternatives about vigilance, grinding, wing function, and controlled toe-pressure comparisons.",
+        "Verified Struthio, Aves, Struthioniformes, and Struthionidae with GBIF and confirmed that common and Somali ostriches are accepted separate species.",
+        "Checked the short-burst 70-kilometer-per-hour estimate and 42-to-46-day incubation interval against the zoo; retained common-ostrich labels for species-specific breeding and mechanics."
+      ],
+      "uncertain": [
+        "The read pressure study concerns common ostriches and links smaller-toe pressure adjustments to balance mainly at slower speeds. It does not establish identical mechanics in Somali ostriches or on every surface."
+      ],
+      "level1Differences": [
+        "Level 1 uses broad ostrich wording but targets Common ostrich. Clarify that Struthio contains two living species; GBIF separately accepts Struthio camelus and Struthio molybdophanes. Keep common-ostrich breeding details labeled rather than silently extending them to both.",
+        "Replace the town-car comparison with a scoped sprint estimate. Town driving speeds differ, whereas the zoo specifically reports short bursts up to about 70 kilometers per hour."
+      ]
+    },
+    "atlantic-puffin": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Atlantic puffin",
+          "url": "https://animaldiversity.org/accounts/Fratercula_arctica/"
+        },
+        {
+          "title": "British Trust for Ornithology: Puffin",
+          "url": "https://www.bto.org/understanding-birds/birdfacts/puffin"
+        },
+        {
+          "title": "Royal Society for the Protection of Birds: Puffin",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/puffin"
+        },
+        {
+          "title": "Audubon Field Guide: Atlantic Puffin",
+          "url": "https://www.audubon.org/field-guide/bird/atlantic-puffin"
+        },
+        {
+          "title": "National Geographic: Atlantic Puffin (general reference)",
+          "url": "https://www.nationalgeographic.com/animals/birds/facts/atlantic-puffin"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Fratercula arctica",
+          "url": "https://api.gbif.org/v1/species/match?name=Fratercula%20arctica"
+        }
+      ],
+      "fixes": [
+        "Clarified webbed feet as steering structures alongside wing-powered underwater swimming, as described by the independently read general reference.",
+        "Scoped 400 wingbeats per minute to fast flight and treated it as an approximate upper rate rather than a fixed rate.",
+        "Separated first-use definitions of ringing and sandeels from the evidence about movements and regional diet.",
+        "Replaced a generic evidence-method sentence with BTO's actual findings about prey shortages, longer feeding trips, and rain-flooded burrows.",
+        "Replaced the older reunion-timing question with the explicitly unresolved navigation-cue question in the general reference; revised the final reasoning item to distinguish tracking routes from identifying sensory mechanisms.",
+        "Improved quiz distractors, added the independently read Audubon and general references, and verified Fratercula arctica / Aves / Charadriiformes / Alcidae against GBIF."
+      ],
+      "uncertain": [
+        "Developmental intervals are source-dependent: Animal Diversity Web gives 39 to 45 days for incubation and 38 to 50 days to fledging; Audubon gives 36 to 45 and usually 38 to 44 days. Level 3 explicitly attributes its ranges rather than presenting universal limits.",
+        "Ringing recoveries establish movements of particular birds, not a single route followed by every colony member; the BTO range includes northwestern Africa.",
+        "The general reference explicitly leaves navigation cues unresolved; seeing a return route cannot establish which senses guided the bird."
+      ],
+      "level1Differences": [
+        "Qualify the claim that pairs dig their burrow: BTO describes reuse of rabbit and shearwater burrows, and Audubon also lists natural rock crevices. Say pairs may dig or reuse a nesting space.",
+        "Specify that roughly 400 wingbeats per minute refers to rapid flight, not every activity or underwater swimming; the independently read general reference gives up to 400 per minute in the air."
+      ]
+    }
+  }
+}

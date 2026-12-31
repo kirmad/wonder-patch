@@ -1,0 +1,489 @@
+{
+  "velocity-and-direction": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Two skaters leave the middle of a rink at the same time.",
+          "One heads toward the entrance while the other heads away.",
+          "Their speeds match while they cover equal distances in each equal time interval.",
+          "Their velocity does not match because they move in opposite directions."
+        ],
+        "s2": [
+          "Speed tells how much distance something covers in a given time.",
+          "Direction tells which way it moves.",
+          "Velocity puts speed and direction together in one description.",
+          "Leaving out the direction tells you how fast the skater goes, but not where to look."
+        ],
+        "s3": [
+          "Two ducks may swim side by side toward a reed bed.",
+          "When their speed and direction match, their velocities match.",
+          "If they start beside each other, the faster duck pulls ahead toward the reeds.",
+          "If one duck turns toward the bank instead, the two paths split."
+        ],
+        "s4": [
+          "Draw a dot for each of two toy cars on a sheet of paper.",
+          "Use an arrow to show how each car moves.",
+          "Draw the longer arrow for the faster car.",
+          "Point the arrows the way the cars go, even if they point away from each other."
+        ],
+        "s5": [
+          "Picture a toy train following a curved track.",
+          "It can cover the same length of track every second.",
+          "Its speed can stay the same all the way around the bend.",
+          "Its velocity still changes because the track turns it."
+        ]
+      },
+      "words": {
+        "speed": "how fast something covers distance",
+        "direction": "the way something is moving",
+        "velocity": "how fast something moves and in what direction"
+      },
+      "quiz": [
+        {"q": "Two turtles crawl equally fast toward opposite ends of a log. What must differ?", "choices": ["Their velocity", "Their speed", "The distance they crawl each second"], "answer": 0, "why": "The speeds match, but each turtle heads a different way."},
+        {"q": "Two arrows point east, and one is twice as long. What does the longer arrow show?", "choices": ["Motion west at the same speed", "Motion east at the same speed", "Motion east at twice the speed"], "answer": 2, "why": "With the same drawing scale, twice the length shows twice the speed."},
+        {"q": "What changes about a train's motion as it rounds a bend at steady speed?", "choices": ["Its speed but not its direction", "Its direction but not its speed", "Both its speed and its direction"], "answer": 1, "why": "The track turns the train without changing how fast it moves."},
+        {"q": "Which pair could keep rolling side by side along parallel, straight tracks?", "choices": ["Cars with the same velocity", "Cars going the same speed in opposite directions", "Cars going the same direction at different speeds"], "answer": 0, "why": "Neither car pulls ahead or goes back when both speed and direction match."}
+      ],
+      "howWeKnow": [
+        "Successive position marks show which way an object moves along a straight path.",
+        "Timing travel between successive marks lets you compare average speeds along straight paths."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Velocity", "url": "https://en.wikipedia.org/wiki/Velocity"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A model rover crosses a tiled floor where each tile is one meter wide.",
+          "Its displacement is the straight-line change from its starting position to its ending position, with direction included.",
+          "A rover that rolls six tiles east finishes six meters east of its start.",
+          "A vector describes a quantity with both a size and a direction.",
+          "Displacement is a vector.",
+          "Velocity is another vector because it describes how fast the rover moves and which way."
+        ],
+        "s2": [
+          "The rover's average velocity is its displacement divided by the time the trip takes.",
+          "A six-meter displacement east over three seconds gives an average velocity of two meters per second east.",
+          "Instantaneous velocity describes speed and direction at a particular moment.",
+          "On a smooth curve, its arrow points along the path's direction at that instant.",
+          "A rover can have a steady speed while its instantaneous velocity turns with the path."
+        ],
+        "s3": [
+          "On a straight east-west track, you can choose east as the positive direction.",
+          "With that choice, a westward velocity carries a minus sign.",
+          "The minus sign tells you which way the rover moves, not whether it is slowing.",
+          "Two readings of plus two and minus two meters per second describe equal speeds.",
+          "The speeds match because they are the lengths of the velocity arrows, regardless of where the arrows point."
+        ],
+        "s4": [
+          "On squared paper, mark a toy rover's position at the start and after each second.",
+          "Sketch a trip three squares east followed by a return to the start.",
+          "Draw an arrow for the change in position during each second.",
+          "The return arrows point opposite the outward arrows.",
+          "The rover's average velocity for the whole trip is zero because its final position matches its starting position."
+        ],
+        "s5": [
+          "Radial velocity is the part of an object's velocity along the line between the object and the observer.",
+          "Wavelength is the distance between matching points on a light wave.",
+          "A star's light shifts toward shorter wavelengths when it moves toward a telescope.",
+          "The wavelengths shift the other way when the star moves away.",
+          "An orbiting planet can tug a star into a repeating pattern of motion toward and away from Earth.",
+          "Changes in the star itself can make that pattern difficult to pick out."
+        ]
+      },
+      "words": {
+        "displacement": "the change from one position to another, including direction",
+        "vector": "a quantity with a size and a direction",
+        "average velocity": "displacement divided by elapsed time",
+        "instantaneous velocity": "speed and direction at one moment",
+        "radial velocity": "the part of velocity along the line of sight"
+      },
+      "quiz": [
+        {"q": "A rover moves six meters east and six meters west in six seconds. How do its average speed and average velocity compare?", "choices": ["Both are zero", "Its average speed is two meters per second, but its average velocity is zero", "Both are two meters per second east"], "answer": 1, "why": "The rover covers twelve meters, but it finishes where it started."},
+        {"q": "You switch the positive direction on a track from east to west. What happens to a westbound rover's signed velocity?", "choices": ["It switches from negative to positive", "It switches from positive to negative", "It becomes zero"], "answer": 0, "why": "The rover still moves west, but west now has the positive sign."},
+        {"q": "At one point on a circular track, a rover's velocity points north. If it completes half a lap at the same speed, what changes?", "choices": ["Only the arrow's length", "Both the arrow's length and direction", "Only the arrow's direction"], "answer": 2, "why": "The arrow now points south, but it keeps the same length because speed is unchanged."},
+        {"q": "Two rovers end four meters east of where they began. One takes two seconds and the other takes four. How do their average velocities compare?", "choices": ["Both point east, and the quicker rover has twice the average velocity's size", "Both point east, and the average velocities have equal sizes", "Both point east, and the slower rover has twice the average velocity's size"], "answer": 0, "why": "The same eastward displacement divided by half the time gives twice the average velocity's size."},
+        {"q": "If a star moves directly across your line of sight rather than toward or away from you, what does radial velocity alone show?", "choices": ["Its full speed", "Zero motion along the line of sight", "Motion directly away from you"], "answer": 1, "why": "Motion across the line of sight has no component along it."}
+      ],
+      "howWeKnow": [
+        "Changes in measured position divided by elapsed time give average velocity.",
+        "Astronomers compare patterns in a star's light across observations to measure shifts caused by motion along the line of sight."
+      ],
+      "openQuestion": "How can astronomers reliably separate the weak velocity signal of an Earth-mass planet in an Earth-like orbit from changes in a Sun-like star?",
+      "sources": [
+        {"title": "Wikipedia: Velocity", "url": "https://en.wikipedia.org/wiki/Velocity"},
+        {"title": "NASA: How We Find and Characterize Exoplanets", "url": "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/"},
+        {"title": "NASA and NSF: Extreme Precision Radial Velocity Initiative", "url": "https://science.nasa.gov/astrophysics/programs/exep/nnexplore/eprv/"}
+      ]
+    }
+  },
+  "acceleration": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Picture a scooter rolling past chalk marks a meter apart.",
+          "When its speed stays steady, it takes the same time to pass each gap.",
+          "When the rider pushes off again, the scooter covers each gap more quickly.",
+          "That change in motion is an example of acceleration."
+        ],
+        "s2": [
+          "Velocity tells both how fast something moves and which way it goes.",
+          "Acceleration tells how quickly that velocity changes.",
+          "A scooter accelerates when its rider pushes it to go faster.",
+          "Braking also causes acceleration because the scooter loses speed."
+        ],
+        "s3": [
+          "A toy car rolls faster as it travels down a smooth ramp.",
+          "Gravity pulls the car toward Earth.",
+          "Part of that pull acts along the sloping ramp.",
+          "That part helps the toy car pick up speed downhill."
+        ],
+        "s4": [
+          "Gently roll a toy car across a clear, flat floor.",
+          "Watch its motion after your hand lets go.",
+          "Rubbing in the moving parts can make the car slow down.",
+          "Compare the gaps it rolls in equal times as it gets closer to stopping."
+        ],
+        "s5": [
+          "Picture a merry-go-round spinning at a steady rate.",
+          "A painted horse on the edge may move at a steady speed.",
+          "Its path bends, so its direction never stays the same for long.",
+          "The horse accelerates even though its speed is steady."
+        ]
+      },
+      "words": {
+        "speed": "how fast something covers distance",
+        "velocity": "speed together with the direction of motion",
+        "acceleration": "how quickly velocity changes",
+        "gravity": "the pull between things that have mass"
+      },
+      "quiz": [
+        {"q": "A cart takes less and less time to cross equal gaps in a straight line. What is it doing?", "choices": ["Slowing down", "Speeding up", "Keeping a steady speed"], "answer": 1, "why": "Covering the same distance in less time means its speed is rising."},
+        {"q": "What happens to your velocity when you go around a bend at steady speed?", "choices": ["It changes because you turn", "It stays the same because your speed stays steady", "It changes only once you leave the bend"], "answer": 0, "why": "Velocity changes whenever the direction does."},
+        {"q": "When does a toy car have no acceleration?", "choices": ["When it rolls down a ramp and speeds up", "When it rounds a corner at steady speed", "When it rolls straight at steady speed"], "answer": 2, "why": "Both its speed and direction stay the same."},
+        {"q": "Two carts lose the same amount of speed, but one does it in less time. Which slows faster?", "choices": ["The cart that takes longer", "The cart that takes less time", "Neither, because the speed changes match"], "answer": 1, "why": "The same change takes less time, so the slowing is quicker."}
+      ],
+      "howWeKnow": [
+        "You can check for speeding up by timing a toy's travel between equally spaced marks.",
+        "To detect a turn, compare the toy's direction before and after it rounds a bend."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Acceleration", "url": "https://en.wikipedia.org/wiki/Acceleration"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Velocity gives an object's speed and direction at the same time.",
+          "Acceleration describes how rapidly that velocity changes.",
+          "Average acceleration is the change in velocity divided by the elapsed time.",
+          "A cart going east that speeds up from two to eight meters per second in three seconds gains velocity eastward.",
+          "Its average acceleration is two meters per second squared eastward."
+        ],
+        "s2": [
+          "Meters per second squared can be read as meters per second of velocity change each second.",
+          "If a cart moving east starts braking, its acceleration points west.",
+          "That westward acceleration reduces the cart's eastward speed without making the cart instantly move west.",
+          "Net force is the combined effect of all the pushes and pulls on an object.",
+          "In an ordinary lab, a cart accelerates in the direction of its net force."
+        ],
+        "s3": [
+          "Centripetal acceleration is the inward acceleration that keeps an object turning along a circular path.",
+          "It changes the direction of velocity when the object travels around the circle at steady speed.",
+          "Friction, a force that resists slipping between surfaces, can supply the inward force on a turning bike.",
+          "At the same speed, a tighter turn requires more inward acceleration.",
+          "On the same circle, doubling speed makes the required inward acceleration four times as large."
+        ],
+        "s4": [
+          "Film a toy cart after releasing it on a low ramp beside a strip of equally spaced marks.",
+          "Choose frames separated by equal amounts of time.",
+          "Use the marks to estimate the distance covered during each time interval.",
+          "Compare those distances to see whether the cart is gaining speed.",
+          "Larger distances in later intervals are evidence of acceleration on the straight ramp."
+        ],
+        "s5": [
+          "Astronomers also ask how the expansion of the universe changes over time.",
+          "Supernovae are stellar explosions.",
+          "Astronomers can estimate distances from the brightness of one type of explosion.",
+          "They compare these distances with how much cosmic expansion has stretched the explosions' light.",
+          "In 1998, two teams found these explosions farther away than expected if expansion had been slowing.",
+          "The results supported cosmic acceleration, the speeding up of the universe's expansion.",
+          "Scientists use the label dark energy for the still-unknown explanation of this speeding expansion."
+        ]
+      },
+      "words": {
+        "velocity": "speed and direction of motion",
+        "acceleration": "the rate at which velocity changes",
+        "net force": "the combined push or pull after taking each force's direction into account",
+        "centripetal acceleration": "acceleration directed toward the center of a circular path",
+        "friction": "a force that opposes actual or attempted sliding between touching surfaces",
+        "dark energy": "the name for the unknown cause of accelerating cosmic expansion"
+      },
+      "quiz": [
+        {"q": "Two carts gain six meters per second eastward. One takes two seconds and one takes three. Which has greater average acceleration?", "choices": ["The cart that takes three seconds", "Both have equal average acceleration", "The cart that takes two seconds"], "answer": 2, "why": "The same velocity change divided by a shorter time gives greater average acceleration."},
+        {"q": "A cart moving east slows without turning. Which way must its acceleration point?", "choices": ["West", "East", "Neither way, because the cart is slowing"], "answer": 0, "why": "Its eastward velocity drops, so the change in velocity points west."},
+        {"q": "Two toys roll around circles at the same speed. Which one needs more inward acceleration?", "choices": ["The toy on the wider circle", "The toy on the tighter circle", "Neither, because their speeds match"], "answer": 1, "why": "The tighter circle turns the velocity through a larger angle in the same time."},
+        {"q": "In a straight-ramp video, a cart covers equal distances in successive equal time intervals. What does that evidence support?", "choices": ["Its average speed rose across those intervals", "Its average speed fell across those intervals", "Its average speed matched across those intervals"], "answer": 2, "why": "Equal distances divided by equal times give the same interval speeds."},
+        {"q": "Why did two independent teams finding unexpectedly faint distant supernovae strengthen the finding?", "choices": ["Agreement made a mistake peculiar to one team less likely", "Agreement proved that dust could not affect either team's results", "Agreement meant that no other observations were needed"], "answer": 0, "why": "Independent measurements give a check against errors in any one team's work, even though shared uncertainties can remain."}
+      ],
+      "howWeKnow": [
+        "Timing repeated changes in position lets researchers compare velocities and calculate acceleration.",
+        "Measurements of supernova brightness and shifts in their light let astronomers test competing histories of cosmic expansion."
+      ],
+      "openQuestion": "Has the amount of dark energy in a given volume of space stayed the same as the universe has expanded?",
+      "sources": [
+        {"title": "Wikipedia: Acceleration", "url": "https://en.wikipedia.org/wiki/Acceleration"},
+        {"title": "NASA: Dark Energy", "url": "https://science.nasa.gov/dark-energy/"}
+      ]
+    }
+  },
+  "frames-of-reference": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A packed lunch rides on a moving train.",
+          "It sits in the same spot on a table by the window.",
+          "A person on the platform sees the lunch go by.",
+          "The lunch changes position compared with the platform, but not compared with the table."
+        ],
+        "s2": [
+          "A frame of reference is a way to describe position and motion.",
+          "In the train's frame, the table can be your starting mark.",
+          "In the platform's frame, a painted line can be your starting mark.",
+          "You get different answers about the lunch because the marks move past each other."
+        ],
+        "s3": [
+          "A person stands on a moving walkway at an airport.",
+          "That person's feet stay in one position on the belt.",
+          "Compared with the floor, the person travels along with the belt.",
+          "Someone walking forward on the belt goes even faster compared with the floor."
+        ],
+        "s4": [
+          "Put a coin on a card and slide the card gently across a table.",
+          "Use the edge of the card as one mark for comparison.",
+          "Use the edge of the table as another mark.",
+          "If the coin does not slip, only the second mark shows a change in its position."
+        ],
+        "s5": [
+          "Look out the window of a smoothly moving train in your imagination.",
+          "A fence post appears to slip backward as you pass it.",
+          "The post stays still compared with the ground.",
+          "It really does move backward compared with the train seat."
+        ]
+      },
+      "words": {
+        "position": "where something is compared with a chosen mark",
+        "frame of reference": "a way to track position and motion using a chosen viewpoint",
+        "comparison": "a check for what stays the same or changes between two things"
+      },
+      "quiz": [
+        {"q": "A lunch stays on the same train table. Which mark shows no change in its position?", "choices": ["A post outside", "The far end of the platform", "The edge of the train table"], "answer": 2, "why": "The table moves with the lunch, so the gap between them stays the same."},
+        {"q": "What does a lamp fixed to the wall seem to do from a walkway moving forward?", "choices": ["Move backward", "Move forward with the walkway", "Stay beside the same spot on the walkway"], "answer": 0, "why": "As you travel forward, the lamp falls behind compared with you."},
+        {"q": "A coin slides across a table on a card without slipping. Which pair keeps the same spacing?", "choices": ["The coin and the table edge", "The coin and the card edge", "The card edge and the table edge"], "answer": 1, "why": "The coin keeps its place on the card as both move across the table."},
+        {"q": "Two people disagree about whether a bag on a moving train is still. What would help explain both answers?", "choices": ["Checking whether the train is speeding up", "Checking whether the bag is tied down", "Finding what each person compares the bag with"], "answer": 2, "why": "A bag can stay put compared with a seat while moving compared with the ground."}
+      ],
+      "howWeKnow": [
+        "Compare the coin's distance from the moving card edge and the fixed table edge.",
+        "The two gaps show why the coin can move in one frame but not the other."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Frame of reference", "url": "https://en.wikipedia.org/wiki/Frame_of_reference"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A frame of reference is a setup for recording positions and times from a chosen viewpoint.",
+          "Its origin is the place where position measurements start at zero.",
+          "On a moving train, the door can serve as the origin for positions along the aisle.",
+          "A trackside sign can be the origin for positions measured from the ground.",
+          "As the train moves, the two origins move apart or approach each other."
+        ],
+        "s2": [
+          "Relative velocity gives an object's speed and direction as measured from another object's frame.",
+          "For ordinary speeds along a straight line, subtract the frame's velocity from the object's velocity using the same signs.",
+          "Suppose a train travels east at ten meters per second relative to the ground.",
+          "A rider walking east at one meter per second relative to the train moves east faster than the train.",
+          "From the ground, the rider moves east at eleven meters per second."
+        ],
+        "s3": [
+          "In an inertial frame, an object keeps its velocity unless an overall push or pull changes it.",
+          "A train moving steadily on a straight, level track can be treated as nearly inertial.",
+          "A non-inertial frame is a frame that accelerates or turns compared with an inertial one.",
+          "A suddenly braking train provides a non-inertial frame.",
+          "A loose object can slide toward the front because the floor slows before the object does."
+        ],
+        "s4": [
+          "Draw two number lines pointing to the right on separate strips of paper.",
+          "Mark an origin on each strip.",
+          "Move the top strip three marks right relative to the bottom strip.",
+          "An object drawn on the top strip stays at the same number on that strip.",
+          "The object's position measured against the bottom strip increases by three marks."
+        ],
+        "s5": [
+          "Astronomers build a frame for the sky so different telescopes can refer to the same directions.",
+          "A quasar is a very bright center of a distant galaxy.",
+          "Quasar-like sources are useful landmarks because their vast distances make their motion across the sky hard to see.",
+          "The Gaia mission used about 1.6 million quasar-like sources for its third-release sky frame.",
+          "For some landmarks, directions measured with visible light and radio waves do not quite match."
+        ]
+      },
+      "words": {
+        "frame of reference": "a system for measuring position and time from a chosen viewpoint",
+        "origin": "the zero point for position measurements",
+        "relative velocity": "an object's velocity as measured from a specified moving or stationary frame",
+        "inertial frame": "a frame where motion stays unchanged without an overall push or pull",
+        "non-inertial frame": "a frame that accelerates or rotates relative to an inertial frame",
+        "quasar": "a very bright center of a distant galaxy"
+      },
+      "quiz": [
+        {"q": "A train moves east at ten meters per second. A rider walks west at one meter per second relative to the train. What does a ground observer measure?", "choices": ["Eleven meters per second east", "Nine meters per second east", "One meter per second west"], "answer": 1, "why": "The rider's westward step subtracts one meter per second from the train's eastward velocity."},
+        {"q": "A train moves east at ten meters per second relative to the ground. What velocity does a rider at rest on the train measure for a trackside sign?", "choices": ["Ten meters per second west", "Zero meters per second", "Ten meters per second east"], "answer": 0, "why": "The sign has zero ground velocity, so subtracting the eastward train velocity gives a westward result."},
+        {"q": "A loose object slides forward when a train brakes. Which ground-frame explanation best fits?", "choices": ["The ground moves forward as the train slows", "The object must suddenly speed up over the ground", "The object tends to keep moving while the floor beneath it slows"], "answer": 2, "why": "The change in the floor's velocity can create forward motion relative to the train even as the object slows."},
+        {"q": "You move the origin two marks to the right on a number line without rotating it. How does a fixed object's position number change?", "choices": ["It increases by two", "It decreases by two", "It stays the same"], "answer": 1, "why": "Moving zero right makes the object's signed position two marks smaller."},
+        {"q": "Why might a sky map use many distant quasar-like sources instead of a single nearby moving star?", "choices": ["The distant sources give landmarks across the sky with little apparent motion", "The distant sources all appear in the same direction", "The distant sources are close enough to track their changes more easily"], "answer": 0, "why": "Many nearly fixed sources distributed across the sky give separate landmarks to compare."}
+      ],
+      "howWeKnow": [
+        "You can test a change of frame by tracking one object's position from two origins that move relative to each other.",
+        "The Gaia team matched sources across catalogs and compared visible-light positions with independently measured radio positions."
+      ],
+      "openQuestion": "When a quasar's radio and visible-light positions disagree, how much comes from different regions of the quasar and how much from measurement error?",
+      "sources": [
+        {"title": "Wikipedia: Frame of reference", "url": "https://en.wikipedia.org/wiki/Frame_of_reference"},
+        {"title": "Wikipedia: Velocity", "url": "https://en.wikipedia.org/wiki/Velocity"},
+        {"title": "Wikipedia: Quasar", "url": "https://en.wikipedia.org/wiki/Quasar"},
+        {"title": "Gaia Collaboration: Gaia Early Data Release 3, The Celestial Reference Frame", "url": "https://authors.library.caltech.edu/records/p3rjp-t2f93"}
+      ]
+    }
+  },
+  "mass-and-weight": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Imagine carrying a box of marbles from Earth to the Moon.",
+          "Every marble is still inside when you arrive.",
+          "The box has the same mass because it contains the same amount of stuff.",
+          "It weighs less because the Moon pulls it down less strongly."
+        ],
+        "s2": [
+          "Gravity pulls the box toward the ground on either world.",
+          "Weight measures the strength of that pull on the box.",
+          "The Moon's surface gravity is about one-sixth as strong as Earth's.",
+          "The box therefore has about one-sixth of its Earth weight on the Moon."
+        ],
+        "s3": [
+          "On the Moon, you need less upward force to hold the box still.",
+          "Force is a push or a pull.",
+          "The box still resists a sideways push because its mass has not changed.",
+          "That means an easy lift does not make the box easy to start or stop sideways."
+        ],
+        "s4": [
+          "Sketch two identical boxes, one on Earth and one on the Moon.",
+          "Draw an arrow of six squares down from the Earth box.",
+          "Draw an arrow of one square down from the Moon box.",
+          "The different lengths show different weights, not different amounts of stuff in the boxes."
+        ],
+        "s5": [
+          "Astronauts could hop on the Moon even in bulky suits.",
+          "With the same upward starting speed, a hop lasts longer on the Moon.",
+          "The Moon still pulls downward, so the astronaut does come down.",
+          "Footage from Moon walks shows how different those steps can look."
+        ]
+      },
+      "words": {
+        "mass": "how much matter an object contains",
+        "gravity": "the pull between things that have mass",
+        "weight": "how hard gravity pulls on an object",
+        "force": "a push or a pull"
+      },
+      "quiz": [
+        {"q": "What changes when the same full box goes from Earth to the Moon?", "choices": ["Its weight decreases", "Its mass decreases", "Its weight and mass both decrease"], "answer": 0, "why": "The Moon pulls less strongly on the same amount of matter."},
+        {"q": "Why draw a shorter downward arrow on the box on the Moon?", "choices": ["The box holds fewer marbles", "The Moon pulls on it less strongly", "The pull changes from downward to sideways"], "answer": 1, "why": "The arrow's length shows how strong the pull is."},
+        {"q": "What happens if an astronaut lets go of the box just above the Moon's ground?", "choices": ["It floats at the same height", "It rises slowly", "It falls toward the ground"], "answer": 2, "why": "The Moon has weaker gravity than Earth, but it still pulls the box downward."},
+        {"q": "What would make the box's mass smaller on the Moon?", "choices": ["Taking out some marbles", "Weighing it on a different patch of ground", "Lifting it off the ground"], "answer": 0, "why": "Removing marbles reduces the amount of matter in the box."}
+      ],
+      "howWeKnow": [
+        "Measurements of surface gravity show that the Moon pulls less strongly than Earth.",
+        "NASA points to Moon walk footage to show how astronauts bounce under the weaker pull."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Weight", "url": "https://en.wikipedia.org/wiki/Weight"},
+        {"title": "NASA: Moon Facts", "url": "https://science.nasa.gov/moon/facts/"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Mass tells how much matter an object contains.",
+          "The unit for mass is the kilogram.",
+          "Inertia is an object's resistance to a change in its motion.",
+          "An object with more mass has more inertia.",
+          "Weight here means the gravitational force, or pull of gravity, on an object.",
+          "A newton is a unit for measuring force.",
+          "Net force is the overall push or pull after combining forces in different directions.",
+          "With the same net force, a larger mass has a smaller acceleration."
+        ],
+        "s2": [
+          "Local gravitational acceleration tells how quickly gravity alone would increase an object's falling speed from rest at a given place.",
+          "Near Earth's surface it is about 9.8 meters per second squared.",
+          "Near the Moon's surface it is about one-sixth of that, or roughly 1.6 meters per second squared.",
+          "To find weight in newtons, multiply mass in kilograms by local gravitational acceleration in meters per second squared.",
+          "A three-kilogram box weighs about 29 newtons on Earth and about five newtons on the Moon."
+        ],
+        "s3": [
+          "A spring scale measures force by how much its spring stretches.",
+          "Hang the box at rest from the same spring scale on each world.",
+          "The spring stretches less on the Moon because it balances a smaller downward pull.",
+          "A balance that compares the box with known masses would still match it with three kilograms on either surface.",
+          "Gravity changes the pulls on the box and the reference masses by the same factor."
+        ],
+        "s4": [
+          "Draw a box with a mass of three kilograms on each surface.",
+          "Write the same mass inside both drawings.",
+          "Choose a scale such as five newtons for every centimeter of arrow length.",
+          "At that scale, the Earth arrow is nearly six centimeters long.",
+          "Changing the Moon arrow to about one centimeter shows the change in weight without changing the box."
+        ],
+        "s5": [
+          "Gravity strength is not quite the same everywhere above the Moon.",
+          "The two spacecraft of NASA's GRAIL mission flew one behind the other around the Moon.",
+          "A stronger pull ahead can tug the lead spacecraft before the trailing spacecraft reaches the same spot.",
+          "The team measured small changes in how the spacecraft moved relative to each other.",
+          "Those changes helped reveal how mass is distributed inside the Moon.",
+          "A gravity map alone does not show exactly how deep the extra mass lies."
+        ]
+      },
+      "words": {
+        "mass": "the amount of matter in an object and a measure of how hard its motion is to change",
+        "inertia": "resistance to a change in motion",
+        "weight": "the force of gravity on an object",
+        "newton": "the force that gives one kilogram an acceleration of one meter per second squared",
+        "local gravitational acceleration": "how much velocity gravity alone adds each second at a given place",
+        "spring scale": "a tool that uses a spring's stretch to measure a force"
+      },
+      "quiz": [
+        {"q": "What happens when the same box hangs at rest from the same spring scale on the Moon instead of Earth?", "choices": ["The spring stretches farther because the box still has the same mass", "The spring stretches about one-sixth as far if it stretches in proportion to force", "The spring does not stretch because the Moon has no gravity"], "answer": 1, "why": "The smaller lunar weight produces a smaller stretch in the same spring."},
+        {"q": "Two boxes balance each other on Earth. What happens on the same balance on the Moon?", "choices": ["They still balance because their weights change by the same factor", "They become weightless, so neither pan pulls downward", "They balance only if both boxes also have the same size"], "answer": 0, "why": "The local gravitational acceleration multiplies both masses by the same amount."},
+        {"q": "Imagine giving the box the same net sideways force on either world. How do its sideways accelerations compare?", "choices": ["Earth's is about six times as large", "The Moon's is about six times as large", "They match"], "answer": 2, "why": "The force and the box's mass are both unchanged, so the sideways acceleration is unchanged."},
+        {"q": "A one-kilogram box weighs about ten newtons on Earth. About how much would a six-kilogram box weigh on the Moon?", "choices": ["Sixty newtons", "Ten newtons", "One and a half newtons"], "answer": 1, "why": "Six times the mass in about one-sixth the surface gravity gives about the same weight."},
+        {"q": "What could a repeated change in the spacecraft's relative motion over the same lunar region support?", "choices": ["A change in the Moon's total mass on each pass", "A steady pull that is identical everywhere along the orbit", "A local difference in the Moon's gravitational pull"], "answer": 2, "why": "A local difference can tug the spacecraft at different times as they pass the region."}
+      ],
+      "howWeKnow": [
+        "A spring's stretch can be compared under different pulls without changing what hangs from it.",
+        "GRAIL recovered variations in lunar gravity by measuring tiny changes in the two spacecraft's relative velocities."
+      ],
+      "openQuestion": "Which of the Moon's small gravity variations come from shallow layers of rock, and which come from deeper structures?",
+      "sources": [
+        {"title": "Wikipedia: Weight", "url": "https://en.wikipedia.org/wiki/Weight"},
+        {"title": "Wikipedia: Acceleration", "url": "https://en.wikipedia.org/wiki/Acceleration"},
+        {"title": "NASA: Moon Facts", "url": "https://science.nasa.gov/moon/facts/"},
+        {"title": "NASA: GRAIL Mission", "url": "https://science.nasa.gov/mission/grail/"}
+      ]
+    }
+  }
+}

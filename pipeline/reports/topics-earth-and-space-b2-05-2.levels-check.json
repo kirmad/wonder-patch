@@ -1,0 +1,132 @@
+{
+  "digest": "3e6bb255b01975c31e41d19caee16df87cffd3bb62998ef086fef12375e57bfb",
+  "entries": {
+    "spiral-galaxies": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Messier 101 (NASA)",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-101/"
+        },
+        {
+          "title": "Galaxy Types (NASA)",
+          "url": "https://science.nasa.gov/universe/galaxies/types/"
+        },
+        {
+          "title": "Spiral galaxy (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Spiral_galaxy"
+        },
+        {
+          "title": "Dawes Review 4: Spiral Structures in Disc Galaxies",
+          "url": "https://arxiv.org/abs/1407.5062"
+        }
+      ],
+      "fixes": [
+        "Moved the light-year definition before its first use and explicitly attributed M101's approximate 25-million-light-year distance to NASA's Messier 101 catalog.",
+        "Expanded the Level 3 halo explanation and glossary to include dark matter alongside scattered stars, consistent with NASA's Galaxy Types.",
+        "Replaced the inference that no strong bar in M101 proves bars unnecessary with the independently supported existence of unbarred spirals (Spiral galaxy)."
+      ],
+      "uncertain": [
+        "Spiral-arm origins and lifetimes remain debated; lasting density waves are presented as one model rather than a universal established mechanism (Dobbs and Baba, 2014)."
+      ],
+      "level1Differences": []
+    },
+    "elliptical-galaxies": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Galaxy Types (NASA)",
+          "url": "https://science.nasa.gov/universe/galaxies/types/"
+        },
+        {
+          "title": "Hubble Views a Sphere of Stars (NASA)",
+          "url": "https://science.nasa.gov/missions/hubble/hubble-views-a-sphere-of-stars/"
+        },
+        {
+          "title": "Messier 110 (NASA)",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-110/"
+        },
+        {
+          "title": "Elliptical galaxy (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Elliptical_galaxy"
+        },
+        {
+          "title": "Astronomical spectroscopy (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Astronomical_spectroscopy"
+        },
+        {
+          "title": "Velocity dispersion (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Velocity_dispersion"
+        }
+      ],
+      "fixes": [
+        "Changed the Level 2 shape-evidence wording from Hubble pictures to telescope pictures; NASA's M110 catalog explicitly describes its wider oval appearance through larger telescopes.",
+        "Replaced the final Level 3 classification-recall question with an inference about mixed stellar ages, supported by NASA's evidence of young stars in otherwise old M110.",
+        "Added the independently read Velocity dispersion reference for the relationship between stellar motions and spectral line widths."
+      ],
+      "uncertain": [
+        "M89's apparently round outline does not establish a spherical three-dimensional shape; NASA identifies viewing orientation as a possible explanation.",
+        "How merger gas content contributes to different rotation patterns remains an active formation question, not a complete explanation of every elliptical (Elliptical galaxy)."
+      ],
+      "level1Differences": []
+    },
+    "galaxy-mergers": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Antennae Galaxies (NASA)",
+          "url": "https://science.nasa.gov/asset/hubble/antennae-galaxies/"
+        },
+        {
+          "title": "A Galactic Smash Hit: Galaxy Collision Simulation (NASA)",
+          "url": "https://science.nasa.gov/asset/hubble/a-galactic-smash-hit-galaxy-collision-simulation/"
+        },
+        {
+          "title": "Galaxy merger (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Galaxy_merger"
+        }
+      ],
+      "fixes": [
+        "Clarified that redistributing matter changes the gravitational pull on stars, avoiding the implication that the galaxies' combined mass itself must change (Galaxy merger, Description).",
+        "Replaced implausible Level 2 star-collision distractors while retaining the correct explanation: stars are tiny compared with their separation (Galaxy merger)."
+      ],
+      "uncertain": [
+        "NASA's 262,144-particle calculation spanning roughly 1.5 billion years is one simulation, not a universal merger duration or proof of the Antennae's exact history; merger outcomes depend on initial conditions (NASA simulation; Galaxy merger)."
+      ],
+      "level1Differences": []
+    },
+    "reading-starlight": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Astronomical spectroscopy (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Astronomical_spectroscopy"
+        },
+        {
+          "title": "Spectroscopy 101: How Absorption and Emission Spectra Work (NASA)",
+          "url": "https://science.nasa.gov/mission/webb/science-overview/science-explainers/spectroscopy-101-how-absorption-and-emission-spectra-work/"
+        },
+        {
+          "title": "Spectroscopy 101: Beyond Temperature and Composition (NASA)",
+          "url": "https://science.nasa.gov/mission/webb/science-overview/science-explainers/spectroscopy-101-beyond-temperature-and-composition/"
+        },
+        {
+          "title": "How We Find and Classify Exoplanets (NASA)",
+          "url": "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/"
+        },
+        {
+          "title": "Radial Velocity Planet Detection Biases at the Stellar Rotational Period",
+          "url": "https://arxiv.org/abs/1604.03143"
+        }
+      ],
+      "fixes": [
+        "Made the Level 3 Doppler approximation's scope explicit: motion much slower than light, with radial speed proportional to fractional wavelength shift (Astronomical spectroscopy).",
+        "Replaced simple redshift recognition with a two-star speed-ratio inference and explained fractional shift in the answer rationale."
+      ],
+      "uncertain": [
+        "Rotating active stellar regions can imitate periodic planetary signals; simultaneous brightness and spectral measurements help separate them but a repeating shift alone is not proof of a planet (Vanderburg and colleagues, 2016)."
+      ],
+      "level1Differences": []
+    }
+  }
+}

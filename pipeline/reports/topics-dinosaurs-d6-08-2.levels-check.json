@@ -1,0 +1,114 @@
+{
+  "digest": "ffe768e527337a4ccdebdb762b6e84be8146b3e07a211429cd241cee2404f355",
+  "entries": {
+    "neosodon": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Neosodon (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Neosodon"
+        },
+        {
+          "title": "Sauropods (Natural History Museum, London)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/body-shape/sauropod/gallery.html"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "Wikipedia describes Neosodon as dubious and the proposed Turiasaurus relationship as tentative. The six assigned teeth do not securely distinguish a separate kind; the text correctly separates the surviving 60-millimeter tooth height from the reconstructed 80-millimeter height."
+      ],
+      "level1Differences": []
+    },
+    "pukyongosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Pukyongosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Pukyongosaurus"
+        },
+        {
+          "title": "Mannion and colleagues, 2013 (Open Paleo research notes)",
+          "url": "https://open-paleo.org/reference/mannion2013a/"
+        },
+        {
+          "title": "Hasandong Formation (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Hasandong_Formation"
+        },
+        {
+          "title": "Sauropods (Natural History Museum, London)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/body-shape/sauropod/gallery.html"
+        }
+      ],
+      "fixes": [
+        "Removed the claim that 118-112 million years brackets these fossils. The Hasandong Formation reference describes maximum depositional ages, including an estimate for the overlying Jinju Formation, rather than a directly established interval for the named bones. Retained Early Cretaceous and explained the need to date the fossil layer.",
+        "Clarified that a genus can contain one species or several closely related species, consistent with the named single species reported by Wikipedia.",
+        "Replaced a weak quiz distractor with a same-genus inference, preserving the distinction between shared burial context and taxonomic identity."
+      ],
+      "uncertain": [
+        "Wikipedia and the Mannion 2013 research notes support an indeterminate titanosauriform rather than a securely distinguishable genus. The precise age of the named material is not directly established by formation-wide maximum-age estimates.",
+        "The bite-marked tail vertebra is attributed material. Tooth contact does not by itself establish an attack on a living animal; the text retains this distinction."
+      ],
+      "level1Differences": []
+    },
+    "tharosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Tharosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Tharosaurus"
+        },
+        {
+          "title": "Bajpai and colleagues' 2023 description (PubMed Central)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10403599/"
+        },
+        {
+          "title": "Mannion and Moore's 2025 reappraisal (abstract via OpenAlex)",
+          "url": "https://api.openalex.org/works?filter=doi:https://doi.org/10.1080/14772019.2025.2550760&select=title,abstract_inverted_index"
+        },
+        {
+          "title": "Sauropods (Natural History Museum, London)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/body-shape/sauropod/gallery.html"
+        }
+      ],
+      "fixes": [
+        "Replaced the inaccessible Nature article link with the independently read PubMed Central version and updated the OpenAlex citation to the abstract response actually read. The abstract verifies 563 characters, 139 comparison units, and a non-diplodocoid result under different weighting approaches.",
+        "Improved three Level 3 reasoning questions with relevant methodological alternatives about matching spine regions, weighting uncertainty, and transport before burial. The original paper documents distinct vertebral regions and associated but disarticulated remains."
+      ],
+      "uncertain": [
+        "The 2023 description proposed a dicraeosaurid, whereas the 2025 abstract supports an indeterminate eusauropod lacking diplodocoid identifying features. Its narrower placement remains unresolved.",
+        "The 2025 reappraisal was independently checked through its abstract, not its inaccessible full text. Wikipedia additionally reports the nomen dubium conclusion; the retained numerical and weighting claims are present in the abstract."
+      ],
+      "level1Differences": []
+    },
+    "brohisaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Brohisaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Brohisaurus"
+        },
+        {
+          "title": "Brohisaurus (Open Paleo specimen record)",
+          "url": "https://open-paleo.org/genus/brohisaurus/"
+        },
+        {
+          "title": "Malkani's 2003 description (Open Paleo research notes)",
+          "url": "https://open-paleo.org/reference/malkani2003a/"
+        },
+        {
+          "title": "Sauropods (Natural History Museum, London)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/body-shape/sauropod/gallery.html"
+        }
+      ],
+      "fixes": [
+        "Removed the exact holotype fragment count because the independently read catalogs differ: Open Paleo enumerates eighteen fragments including MSM-106-K, while Wikipedia's listed ranges omit that number. Both support fragmentary reference material.",
+        "Replaced unrelated quiz distractors with alternatives about dietary evidence and bone identification, while preserving the answer keys and the conditional sauropod interpretation supported by the references."
+      ],
+      "uncertain": [
+        "The exact fragment count is unresolved between the read secondary records and was not checked against the original specimen inventory.",
+        "Wikipedia treats the dinosaur's narrower classification as problematic, and the original-description notes explicitly call the naming tentative. Diet and four-legged movement therefore remain conditional on a sauropod identification."
+      ],
+      "level1Differences": []
+    }
+  }
+}

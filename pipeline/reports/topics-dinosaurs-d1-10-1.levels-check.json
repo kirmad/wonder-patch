@@ -1,0 +1,107 @@
+{
+  "digest": "ca6d1b5af9f72bce2885ba9bf577928352502dd92ab04151109650b0dcf56d5a",
+  "entries": {
+    "cedarpelta": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Cedarpelta (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Cedarpelta"
+        },
+        {
+          "title": "The Lower Cretaceous in east-central Utah: the Cedar Mountain Formation and its bounding strata (Kirkland et al., 2016), pages 151-153",
+          "url": "https://giw.utahgeology.org/index.php/GIW/article/download/11/15"
+        },
+        {
+          "title": "A new microvertebrate assemblage from the Mussentuchit Member, Cedar Mountain Formation (Avrahami et al., 2018; NCBI full-text API)",
+          "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6241397/unicode"
+        }
+      ],
+      "fixes": [
+        "Removed an unqualified Late Cretaceous assignment and the claim that the fossil beds are directly dated to 98-93 million years ago. Kirkland et al. (2016), pages 151-153 and figure 30, place the Cedarpelta quarries in the upper Ruby Ranch Member, whereas Wikipedia places them in the Mussentuchit Member.",
+        "Level 3 now explains the conflicting rock-unit assignments. Avrahami et al. (2018) give 98.2-93 million years for the Mussentuchit Member as a whole, not a direct date for the Cedarpelta quarries.",
+        "Replaced a speculative front-tooth gripping function with an explanation of comparative feeding evidence. The read accounts support probable plant-eating but do not establish that particular tooth function."
+      ],
+      "uncertain": [
+        "The exact quarry age is not settled by these conflicting accounts; the levels retain Cretaceous timing without selecting an unsupported precise age.",
+        "Seven meters is one reconstructed length, not a measurement of a complete skeleton; Wikipedia reports larger published estimates too.",
+        "Skull maturity also differs between accounts: Kirkland et al. (2016) describe the type skulls as juvenile, while Wikipedia describes large nonjuvenile skulls. The levels make no maturity claim based on their size."
+      ],
+      "level1Differences": [
+        "Revise s4 and the When fact, which currently assert Late Cretaceous and 98-93 million years ago without qualification. Kirkland et al. (2016), pages 151-153, identify the KEM type site and Price River quarries with the upper Ruby Ranch Member and Albian strata. The competing Mussentuchit assignment and its unit-wide age range do not justify presenting that numerical interval as a securely dated Cedarpelta range."
+      ]
+    },
+    "chuanqilong": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A New Basal Ankylosaurid (Dinosauria: Ornithischia) from the Lower Cretaceous Jiufotang Formation of Liaoning Province, China (Han et al., 2014)",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0104551"
+        },
+        {
+          "title": "Chuanqilong (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Chuanqilong"
+        }
+      ],
+      "fixes": [
+        "Corrected the primary paper's title in both source lists. Han et al. (2014) independently support the 4.5-meter individual, ventral preservation, approximately 0.88 upper-arm/thigh ratio, diagnostic jaw-joint position, neck armor and original interpretation of immaturity."
+      ],
+      "uncertain": [
+        "Han et al. (2014) infer immaturity from several unfused structures; Wikipedia summarizes a later conference proposal that the individual was adult and might belong to Liaoningosaurus. Conditional growth language and the unresolved relationship question are retained.",
+        "The tail tip is missing. Han et al. (2014) infer probable absence of a terminal knob from preserved vertebrae lacking the usual club-handle form; this is not direct observation of the missing tip.",
+        "About 120 million years dates the wider Jiufotang setting approximately, not a directly dated individual fossil."
+      ],
+      "level1Differences": []
+    },
+    "kunbarrasaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Cranial osteology of the ankylosaurian dinosaur formerly known as Minmi sp. from the Lower Cretaceous Allaru Mudstone of Richmond, Queensland, Australia (Leahey et al., 2015)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4675105/"
+        },
+        {
+          "title": "Kunbarrasaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Kunbarrasaurus"
+        }
+      ],
+      "fixes": [
+        "Changed Level 3 timing to the Early-Late Cretaceous boundary and explicitly retained stratigraphic uncertainty. Leahey et al. (2015) conservatively allow upper Albian to possibly lower Cenomanian deposition.",
+        "Clarified that some inner-ear boundaries did not fully ossify, rather than implying the gaps necessarily resulted from loss of fossil bone. Updated the corresponding reasoning question and explanation to match the anatomical discussion in Leahey et al. (2015).",
+        "Replaced the quiz's assumed Minmi skull comparison with comparisons of corresponding skull bones across other armored dinosaurs. Leahey et al. (2015) discuss the fragmentary Minmi reference specimen and diagnose the new skull against other ankylosaurs, not a known comparable Minmi skull.",
+        "Retained the measured 0.6-2.7-millimeter plant fragments and the cautious oral-processing inference supported by the read diet account; neither a single meal nor marine burial is treated as proof of the whole diet or an aquatic lifestyle."
+      ],
+      "uncertain": [
+        "The original study explicitly leaves some uncertainty about whether the Allaru Mudstone extends into the earliest Late Cretaceous; around 100 million years is approximate.",
+        "The missing tail end leaves its full armor arrangement unknown. Features of related dinosaurs cannot establish the exact arrangement in Kunbarrasaurus."
+      ],
+      "level1Differences": [
+        "Broaden the When fact from only around the end of the Early Cretaceous to near the Early-Late Cretaceous boundary, allowing the earliest Late Cretaceous. Leahey et al. (2015), Stratigraphic age, retain an upper Albian to possibly lower Cenomanian range. The existing approximate 100-million-year sentence need not change."
+      ]
+    },
+    "liaoningosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Liaoningosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Liaoningosaurus"
+        },
+        {
+          "title": "Bone histology of Liaoningosaurus paradoxus from the Lower Cretaceous of Liaoning Province, China (Zheng et al., 2025; publisher-hosted abstract)",
+          "url": "https://api.figshare.com/v2/articles/30453523"
+        }
+      ],
+      "fixes": [
+        "Added the independently read 2025 study abstract and updated both source lists. Level 3 now specifies that thin sections from two specimens lacked yearly growth lines and were interpreted as less than one year old, rather than leaving the sampled evidence unspecified.",
+        "Kept the 34-centimeter figure tied to the first described juvenile, not adult size. The recent abstract supports youth with bone tissue independently of length.",
+        "Retained the distinction between observed fish association and disputed gut contents, and between an originally proposed bony belly shield and its later scale-impression interpretation, as described in the read reference."
+      ],
+      "uncertain": [
+        "Fish among the ribs do not by themselves establish ingestion, regular fish-eating or a semiaquatic lifestyle; alternative burial explanations remain possible.",
+        "The two histologically sampled individuals do not establish adult size or prove that every referred specimen had the same age.",
+        "The possible relationship with Chuanqilong remains a proposal, not an established synonymy."
+      ],
+      "level1Differences": []
+    }
+  }
+}

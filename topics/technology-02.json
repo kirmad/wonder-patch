@@ -1,0 +1,443 @@
+[
+  {
+    "id": "saving-digital-information",
+    "name": "Saving Digital Information",
+    "subject": "technology",
+    "group": "technology-inside-machines",
+    "emoji": "💾",
+    "wiki": "Computer data storage",
+    "summary": "You can save a drawing and open it later.",
+    "sections": {
+      "s1": [
+        "Imagine you draw a turtle on a tablet.",
+        "You can save the drawing as a file.",
+        "The file holds the information that makes your picture."
+      ],
+      "s2": [
+        "You might keep a paper drawing in a folder.",
+        "You pull it out when you want another look.",
+        "You open a saved file to see your digital drawing."
+      ],
+      "s3": [
+        "With local storage, your file can stay on your tablet.",
+        "With remote storage, another computer keeps a copy.",
+        "Your tablet can send the copy over the internet."
+      ],
+      "s4": [
+        "Give your file a name that helps you find it.",
+        "Ask a trusted grown-up before sharing your drawing online."
+      ],
+      "s5": [
+        "You can change your turtle drawing and save it again.",
+        "Save a new copy if you want both pictures."
+      ]
+    },
+    "facts": [
+      {"label": "Paper copy", "value": "You can look at paper without turning anything on."},
+      {"label": "Local copy", "value": "A local copy can stay right on your tablet."},
+      {"label": "Remote copy", "value": "A remote copy lives on a computer somewhere else."}
+    ],
+    "words": {
+      "file": "Information a computer keeps together under one name",
+      "local storage": "A place to keep files on your own device",
+      "remote storage": "A place to keep files on another computer"
+    },
+    "quiz": [
+      {"q": "What do you open to see your digital drawing?", "choices": ["A paper envelope", "A saved file", "A pencil case"], "answer": 1, "why": "The saved file holds the information for your drawing."},
+      {"q": "Where can local storage keep your drawing?", "choices": ["On a computer far away", "In a paper folder", "On your own tablet"], "answer": 2, "why": "Local storage keeps the file on your own device."},
+      {"q": "Who can help before you share a drawing online?", "choices": ["A trusted grown-up", "A stranger online", "A drawing tool"], "answer": 0, "why": "A trusted grown-up can help you decide what to share."}
+    ],
+    "tryIt": "Choose a name for an imaginary drawing of a turtle.",
+    "related": ["programs", "the-internet"],
+    "sources": [
+      {"title": "Wikipedia: Computer data storage", "url": "https://en.wikipedia.org/wiki/Computer_data_storage"},
+      {"title": "NIST: The NIST Definition of Cloud Computing", "url": "https://csrc.nist.gov/pubs/sp/800/145/final"},
+      {"title": "Wikipedia: Computer file", "url": "https://en.wikipedia.org/wiki/Computer_file"},
+      {"title": "Wikipedia: Raster graphics editor", "url": "https://en.wikipedia.org/wiki/Raster_graphics_editor"},
+      {"title": "CISA: Keeping Children Safe Online", "url": "https://www.cisa.gov/news-events/news/keeping-children-safe-online"}
+    ]
+  },
+  {
+    "id": "programs",
+    "name": "Programs",
+    "subject": "technology",
+    "group": "technology-inside-machines",
+    "emoji": "📋",
+    "wiki": "Computer program",
+    "summary": "A program gives a computer instructions for a job.",
+    "sections": {
+      "s1": [
+        "A computer needs instructions to do a job.",
+        "A program holds those instructions in a form computers use."
+      ],
+      "s2": [
+        "A drawing program can turn your finger movements into lines.",
+        "It can also change the color of those lines."
+      ],
+      "s3": [
+        "Try giving drawing steps to someone near you.",
+        "First, ask them to draw a circle.",
+        "Next, ask them to put two dots inside it.",
+        "The circle gives them a place to put the dots."
+      ],
+      "s4": [
+        "What if the dots land outside the circle?",
+        "Check which step says where the dots go.",
+        "Make that step clearer, then try the steps again."
+      ],
+      "s5": [
+        "People test programs by looking at what happens.",
+        "They can change a step and test it again."
+      ]
+    },
+    "facts": [
+      {"label": "Order", "value": "Some steps need to happen before other steps."},
+      {"label": "Test", "value": "A test helps you see what your instructions do."}
+    ],
+    "words": {
+      "program": "Instructions that tell a computer how to do a job",
+      "instructions": "Steps that tell you what to do"
+    },
+    "quiz": [
+      {"q": "Which step comes first in the circle drawing?", "choices": ["Draw the circle", "Put two dots inside", "Test a new step"], "answer": 0, "why": "The dots need a circle to go inside."},
+      {"q": "What can you do if the dots land outside?", "choices": ["Add more dots", "Check the step about the dots", "Turn the paper over"], "answer": 1, "why": "That step tells the person where to put the dots."},
+      {"q": "What gives a computer instructions for a job?", "choices": ["A paper circle", "A crayon", "A program"], "answer": 2, "why": "The program holds instructions the computer can use."}
+    ],
+    "tryIt": "Tell someone two steps for drawing a simple face.",
+    "related": ["saving-digital-information", "robots"],
+    "sources": [
+      {"title": "Wikipedia: Computer program", "url": "https://en.wikipedia.org/wiki/Computer_program"},
+      {"title": "Wikipedia: Software testing", "url": "https://en.wikipedia.org/wiki/Software_testing"},
+      {"title": "Wikipedia: Raster graphics editor", "url": "https://en.wikipedia.org/wiki/Raster_graphics_editor"}
+    ]
+  },
+  {
+    "id": "the-internet",
+    "name": "The Internet",
+    "subject": "technology",
+    "group": "technology-signal-trails",
+    "emoji": "🌐",
+    "wiki": "Internet",
+    "summary": "The internet helps devices send information around the world.",
+    "sections": {
+      "s1": [
+        "A network links devices so they can send information.",
+        "The internet joins many of these networks together.",
+        "Think of little paths that meet bigger paths."
+      ],
+      "s2": [
+        "Email travels over the internet to reach other people.",
+        "A website can send a picture to your screen.",
+        "A website is just one place you can visit online.",
+        "The internet connects devices, even when nobody opens a website."
+      ],
+      "s3": [
+        "Imagine your tablet asks a website for a frog picture.",
+        "Your request can pass from one network to another.",
+        "The picture travels back through connected networks to your tablet."
+      ],
+      "s4": [
+        "Pause before you put your name or address online.",
+        "Ask a trusted grown-up what is safe to share."
+      ],
+      "s5": [
+        "Some places still have slow or spotty internet connections.",
+        "People work to bring better connections to more places."
+      ]
+    },
+    "facts": [
+      {"label": "Connections", "value": "Networks can connect with wires or without them."},
+      {"label": "Many jobs", "value": "The internet carries email as well as web pages."}
+    ],
+    "words": {
+      "network": "Devices linked so they can send information",
+      "website": "A place with one or more pages on the web"
+    },
+    "quiz": [
+      {"q": "What does the internet join together?", "choices": ["Paper books", "Loose puzzle pieces", "Many networks"], "answer": 2, "why": "The internet links networks so information can travel between them."},
+      {"q": "Which uses the internet to send messages?", "choices": ["Email", "A paper notebook", "A pencil drawing"], "answer": 0, "why": "Email travels over the internet to reach other people."},
+      {"q": "What can travel back through networks to your tablet?", "choices": ["A frog in a jar", "A picture of a frog", "A paper map"], "answer": 1, "why": "The networks carry the picture back to your tablet."}
+    ],
+    "tryIt": "Draw three paths that meet to make one bigger path.",
+    "related": ["web-pages-and-links", "saving-digital-information", "radio-signals"],
+    "sources": [
+      {"title": "Wikipedia: Internet", "url": "https://en.wikipedia.org/wiki/Internet"},
+      {"title": "Internet Society: How It Works", "url": "https://www.internetsociety.org/internet/how-it-works/"},
+      {"title": "CISA: Keeping Children Safe Online", "url": "https://www.cisa.gov/news-events/news/keeping-children-safe-online"}
+    ]
+  },
+  {
+    "id": "web-pages-and-links",
+    "name": "Web Pages and Links",
+    "subject": "technology",
+    "group": "technology-signal-trails",
+    "emoji": "🔗",
+    "wiki": "World Wide Web",
+    "summary": "Links let you hop from one web page to another.",
+    "sections": {
+      "s1": [
+        "A web page can show words, pictures, or videos.",
+        "A browser is a program that shows web pages."
+      ],
+      "s2": [
+        "Imagine you open a page about a pond.",
+        "You pick a link named Frogs on that page.",
+        "On the frog page, another link takes you to Tadpoles."
+      ],
+      "s3": [
+        "A link can point to another page's address.",
+        "Your browser uses that address to open the page.",
+        "It can get that page through the internet.",
+        "Other links jump to spots on the same page."
+      ],
+      "s4": [
+        "Pause when you land on a page you don't know.",
+        "Ask a trusted grown-up before you click anything there."
+      ],
+      "s5": [
+        "People who make pages can give links clear names.",
+        "A name like Tadpoles helps you know what comes next."
+      ]
+    },
+    "facts": [
+      {"label": "What you see", "value": "A link can be a word or a picture."},
+      {"label": "Where you go", "value": "A link can lead to a different website."}
+    ],
+    "words": {
+      "browser": "A program you use to open web pages",
+      "link": "Something you can choose to go somewhere on the web",
+      "address": "Words and marks that tell a browser where to go"
+    },
+    "quiz": [
+      {"q": "Which link do you pick first in the pond trail?", "choices": ["Tadpoles", "Frogs", "Ducks"], "answer": 1, "why": "The Frogs link takes you to the frog page first."},
+      {"q": "What uses the link's address to get a page?", "choices": ["A pencil", "A paper map", "A browser"], "answer": 2, "why": "Your browser uses the address to get the next page."},
+      {"q": "What helps when you find an unfamiliar page?", "choices": ["Ask a trusted grown-up", "Tap every link", "Type your name"], "answer": 0, "why": "A trusted grown-up can help you decide what to do."}
+    ],
+    "tryIt": "Draw arrows from a pond to frogs, then to tadpoles.",
+    "related": ["the-internet", "programs"],
+    "sources": [
+      {"title": "Wikipedia: World Wide Web", "url": "https://en.wikipedia.org/wiki/World_Wide_Web"},
+      {"title": "Wikipedia: Hyperlink", "url": "https://en.wikipedia.org/wiki/Hyperlink"},
+      {"title": "W3C: Understanding Link Purpose (In Context)", "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html"},
+      {"title": "CISA: Keeping Children Safe Online", "url": "https://www.cisa.gov/news-events/news/keeping-children-safe-online"}
+    ]
+  },
+  {
+    "id": "radio-signals",
+    "name": "Radio Signals",
+    "subject": "technology",
+    "group": "technology-signal-trails",
+    "emoji": "📻",
+    "wiki": "Radio",
+    "summary": "Radio waves can carry a voice you hear far away.",
+    "sections": {
+      "s1": [
+        "Picture a person reading the weather on the radio.",
+        "Radio waves carry information about the person's voice.",
+        "You cannot see the waves with your eyes."
+      ],
+      "s2": [
+        "A radio station can send one report to many listeners.",
+        "They can hear the same report in different places."
+      ],
+      "s3": [
+        "A transmitter sends the signal out as radio waves.",
+        "An antenna on a radio picks up the waves.",
+        "The receiver uses the signal to play sound through a speaker."
+      ],
+      "s4": [
+        "Keep the radio volume low while you listen.",
+        "Ask a trusted grown-up if the sound feels uncomfortable."
+      ],
+      "s5": [
+        "Radio waves carry more than the sounds we hear.",
+        "They can bring pictures from spacecraft back to Earth."
+      ]
+    },
+    "facts": [
+      {"label": "Travel", "value": "Radio waves can travel through air and through space."},
+      {"label": "Sound", "value": "The speaker makes the voice you hear at home."}
+    ],
+    "words": {
+      "transmitter": "A device that sends a signal using radio waves",
+      "antenna": "A part that sends or picks up radio waves",
+      "receiver": "A device that gets a signal and uses its information"
+    },
+    "quiz": [
+      {"q": "What sends out the weather report as radio waves?", "choices": ["The listener's speaker", "A rain cloud", "The station's transmitter"], "answer": 2, "why": "The transmitter sends the signal as radio waves."},
+      {"q": "What picks up the waves at the radio?", "choices": ["The antenna", "The volume knob", "The table"], "answer": 0, "why": "The antenna picks up the waves for the receiver."},
+      {"q": "What can radio waves bring back from spacecraft?", "choices": ["Buckets of rocks", "Pictures", "Space suits"], "answer": 1, "why": "Spacecraft can send pictures to Earth using radio waves."}
+    ],
+    "tryIt": "Draw a station, a radio, and waves between them.",
+    "related": ["satellites-that-pass-messages", "finding-a-location-by-satellite"],
+    "sources": [
+      {"title": "Wikipedia: Radio", "url": "https://en.wikipedia.org/wiki/Radio"},
+      {"title": "NASA: What is a satellite?", "url": "https://www.nasa.gov/general/what-is-a-satellite/"},
+      {"title": "NIH NIDCD: Noise-Induced Hearing Loss", "url": "https://www.nidcd.nih.gov/health/noise-induced-hearing-loss"}
+    ]
+  },
+  {
+    "id": "satellites-that-pass-messages",
+    "name": "Satellites That Pass Messages",
+    "subject": "technology",
+    "group": "technology-signal-trails",
+    "emoji": "🛰️",
+    "wiki": "Communications satellite",
+    "summary": "A satellite can pass a signal between faraway places.",
+    "sections": {
+      "s1": [
+        "Imagine a machine that goes around Earth in space.",
+        "This kind of satellite can pass along radio signals."
+      ],
+      "s2": [
+        "Imagine a weather report made far across the sea.",
+        "A satellite can help get that report to your town."
+      ],
+      "s3": [
+        "A dish on Earth sends the signal up to space.",
+        "The satellite picks it up and sends a signal back.",
+        "Another dish on Earth catches the signal carrying the report."
+      ],
+      "s4": [
+        "Not every call or message goes through a satellite.",
+        "Messages can also travel through cables under the sea."
+      ],
+      "s5": [
+        "Some places have few choices for getting connected.",
+        "Satellite links can help people get online in such places."
+      ]
+    },
+    "facts": [
+      {"label": "Dish shape", "value": "A dish antenna has a curve like a bowl."},
+      {"label": "Two directions", "value": "A signal goes up, and another comes down."},
+      {"label": "Other routes", "value": "A message does not have to go through space."}
+    ],
+    "words": {
+      "satellite": "Something that goes around another object in space",
+      "dish": "A bowl-shaped tool that helps send or catch signals"
+    },
+    "quiz": [
+      {"q": "Where does the first dish send the signal?", "choices": ["Up to the satellite", "Down into the soil", "Across the room"], "answer": 0, "why": "The first dish sends the signal up to space."},
+      {"q": "What catches the returning signal in this example?", "choices": ["A boat", "Another dish on Earth", "A cloud"], "answer": 1, "why": "Another dish catches the signal carrying the weather report."},
+      {"q": "What can carry messages without going into space?", "choices": ["Tides in the sea", "Footprints in sand", "Cables under the sea"], "answer": 2, "why": "Messages can also travel through cables under the sea."}
+    ],
+    "tryIt": "Draw arrows from one dish to a satellite and back down.",
+    "related": ["radio-signals", "finding-a-location-by-satellite", "the-internet"],
+    "sources": [
+      {"title": "Wikipedia: Communications satellite", "url": "https://en.wikipedia.org/wiki/Communications_satellite"},
+      {"title": "NASA: What is a satellite?", "url": "https://www.nasa.gov/general/what-is-a-satellite/"},
+      {"title": "Wikipedia: Submarine communications cable", "url": "https://en.wikipedia.org/wiki/Submarine_communications_cable"},
+      {"title": "Wikipedia: Parabolic antenna", "url": "https://en.wikipedia.org/wiki/Parabolic_antenna"}
+    ]
+  },
+  {
+    "id": "finding-a-location-by-satellite",
+    "name": "Finding a Location by Satellite",
+    "subject": "technology",
+    "group": "technology-signal-trails",
+    "emoji": "📍",
+    "wiki": "Satellite navigation",
+    "summary": "Signals from space can help a phone find its spot.",
+    "sections": {
+      "s1": [
+        "A dot on a map can show where you are.",
+        "A phone can use signals from space to place it."
+      ],
+      "s2": [
+        "GPS is one system that helps find a location.",
+        "It can help you find your spot on a trail."
+      ],
+      "s3": [
+        "A receiver in the phone listens to several satellites.",
+        "It uses signal timing to work out distances to those satellites.",
+        "It puts those clues together to find its location.",
+        "GPS usually needs signals from four or more satellites."
+      ],
+      "s4": [
+        "Do not post your location where anyone can see it.",
+        "Ask a trusted grown-up before you share your location."
+      ],
+      "s5": [
+        "Tall buildings can make some signals hard to get.",
+        "In an open place, the dot may be more accurate."
+      ]
+    },
+    "facts": [
+      {"label": "Location", "value": "A location is a spot where something is."},
+      {"label": "Listening", "value": "GPS can find a spot without mobile internet."},
+      {"label": "Map dots", "value": "The dot may not show your exact spot."}
+    ],
+    "words": {
+      "location": "The place where someone or something is",
+      "receiver": "A part of a device that picks up signals",
+      "accurate": "Close to what is really true"
+    },
+    "quiz": [
+      {"q": "What listens for signals from several satellites?", "choices": ["The map dot", "The phone's receiver", "A tall building"], "answer": 1, "why": "The receiver in the phone listens for those signals."},
+      {"q": "What does the receiver use to work out distance?", "choices": ["The color of the map", "The name of the trail", "The timing of signals"], "answer": 2, "why": "Signal timing helps the receiver work out each distance."},
+      {"q": "Who should you ask before sharing your location?", "choices": ["A trusted grown-up", "Anyone who asks online", "A person you just met"], "answer": 0, "why": "A trusted grown-up can help you keep your location private."}
+    ],
+    "tryIt": "Draw a pretend trail and mark a spot on it.",
+    "related": ["satellites-that-pass-messages", "radio-signals"],
+    "sources": [
+      {"title": "Wikipedia: Satellite navigation", "url": "https://en.wikipedia.org/wiki/Satellite_navigation"},
+      {"title": "NASA Space Place: How Does GPS Work?", "url": "https://spaceplace.nasa.gov/gps/en/"},
+      {"title": "GPS.gov: GPS Accuracy", "url": "https://www.gps.gov/gps-accuracy"},
+      {"title": "CISA: Keeping Children Safe Online", "url": "https://www.cisa.gov/news-events/news/keeping-children-safe-online"},
+      {"title": "CISA: Privacy and Mobile Device Apps", "url": "https://www.cisa.gov/news-events/news/privacy-and-mobile-device-apps"}
+    ]
+  },
+  {
+    "id": "robots",
+    "name": "Robots",
+    "subject": "technology",
+    "group": "technology-helpers-that-follow-rules",
+    "emoji": "🤖",
+    "wiki": "Robot",
+    "summary": "A robot follows instructions to move and do jobs.",
+    "sections": {
+      "s1": [
+        "A robot can roll on wheels or move an arm.",
+        "It does not need a face to do its job."
+      ],
+      "s2": [
+        "Some robots lift hot metal that people cannot safely touch.",
+        "A rover can roll over rocky ground on Mars."
+      ],
+      "s3": [
+        "A sensor can tell a rolling robot something is close.",
+        "The robot's controls use that clue to follow a rule.",
+        "The rule might tell its wheels to stop turning."
+      ],
+      "s4": [
+        "Keep your fingers away from parts that can move.",
+        "Ask a trusted grown-up before you use a robot."
+      ],
+      "s5": [
+        "People test robots and change how they move.",
+        "A different rule can help a robot turn sooner."
+      ]
+    },
+    "facts": [
+      {"label": "Moving parts", "value": "A robot can move using wheels or a moving arm."},
+      {"label": "Looks", "value": "A robot does not need to look like a person."}
+    ],
+    "words": {
+      "sensor": "A part that detects things like light or distance",
+      "controls": "Parts that guide what a machine does",
+      "rover": "A vehicle made to travel over rough ground"
+    },
+    "quiz": [
+      {"q": "What tells the rolling robot that something is close?", "choices": ["A painted face", "A hot piece of metal", "A sensor"], "answer": 2, "why": "The sensor picks up clues about nearby things."},
+      {"q": "What might the rule tell the wheels to do?", "choices": ["Stop turning", "Grow bigger", "Change color"], "answer": 0, "why": "The controls can stop the wheels when something is close."},
+      {"q": "Where can a rover roll over rocky ground?", "choices": ["Inside a book", "On Mars", "Through a cloud"], "answer": 1, "why": "A rover can roll across rocky ground on Mars."}
+    ],
+    "tryIt": "Draw a robot with wheels and point to its sensor.",
+    "related": ["programs", "finding-a-location-by-satellite"],
+    "sources": [
+      {"title": "Wikipedia: Robot", "url": "https://en.wikipedia.org/wiki/Robot"},
+      {"title": "NASA: Mars 2020 Perseverance Rover", "url": "https://science.nasa.gov/mission/mars-2020-perseverance/"},
+      {"title": "Wikipedia: Sensor", "url": "https://en.wikipedia.org/wiki/Sensor"}
+    ]
+  }
+]

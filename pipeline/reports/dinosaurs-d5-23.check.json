@@ -1,0 +1,87 @@
+{
+  "magnamanus": {
+    "checked": true,
+    "fixes": [
+      "Scientists think it walked on all four feet. -> Only parts of its skeleton have been found. The fetched article supports an incomplete skeleton, but does not establish this gait. The hand, wrist, size estimate, name, approximate age, Spanish discovery, scattered bones and adult interpretation were compared with the English Wikipedia API extract: https://en.wikipedia.org/wiki/Magnamanus"
+    ],
+    "unsure": [
+      "The thumb spike's exact use is unknown; the text correctly leaves it unresolved. The original-description landing page returned HTTP 403, so its inaccessible full text was not treated as checked evidence: https://turia.uv.es/index.php/sjpalaeontology/es/article/view/17163"
+    ]
+  },
+  "mahuidacursor": {
+    "checked": true,
+    "fixes": [
+      "About 86 to 84 million years ago -> Late Cretaceous, in both the section and fact. The primary-study abstract identifies the Santonian, but does not give those numerical endpoints: https://bicyt.conicet.gov.ar/fichas/produccion/12021385",
+      "Tiny marks inside the bones suggest it was still growing. -> Bone structure suggests this dinosaur was still growing. This describes the histological inference without inventing a particular kind of mark. The abstract also confirms the bowed upper arm, preserved neck and back, shoulders, right forelimb, partial articulation and Cerro Overo locality: https://bicyt.conicet.gov.ar/fichas/produccion/12021385"
+    ],
+    "unsure": [
+      "The precise numerical age is not established by the fetched primary abstract. The English Wikipedia API text confirms the Santonian, northern Patagonia and Mapudungun name origin: https://en.wikipedia.org/wiki/Mahuidacursor",
+      "Plant eating is an inference from its relatives, not a preserved meal; its running speed is not established. The existing text appropriately qualifies both."
+    ]
+  },
+  "mochlodon": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "The Austrian fossils have a disputed naming history, described in the English Wikipedia API extract. Its approximately 80-million-year age, Austrian mine, tooth-name origin and jaw, shoulder and leg material are supported there: https://en.wikipedia.org/wiki/Mochlodon",
+      "The Hungarian reassignment is a recent research conclusion, not a reason to move the Austrian fossils to Ajkaceratops. The existing text keeps that distinction and attributes the conclusion to scientists. Compared with the Natural History Museum's account published 7 January 2026: https://www.nhm.ac.uk/discover/news/2026/january/europes-missing-ceratopsian-dinosaurs-have-finally-been-found.html"
+    ]
+  },
+  "napaisaurus": {
+    "checked": true,
+    "fixes": [
+      "Early Cretaceous, about 121 to 113 million years ago -> Early Cretaceous. Open Paleo specifies the Aptian, while Wikipedia gives a broader numerical range; the original description's fetched abstract establishes only Early Cretaceous: https://doi.org/10.3975/cagsb.2021.090701",
+      "Sources without the original description -> added Ji and Zhang's original-description DOI. Its abstract independently confirms two right hip bones and the southern Chinese locality: https://doi.org/10.3975/cagsb.2021.090701"
+    ],
+    "unsure": [
+      "The numerical age differs between the fetched Wikipedia material and Open Paleo; the child-facing text now avoids resolving that discrepancy without stronger evidence: https://en.wikipedia.org/wiki/Napaisaurus ; https://open-paleo.org/genus/napaisaurus/",
+      "The U-shaped notch and missing bone end are supported by the fetched Open Paleo diagnosis and material list, but were not visible in the fetched primary abstract: https://open-paleo.org/genus/napaisaurus/",
+      "Plant eating remains an explicitly qualified inference from relatives; the two known hip bones do not identify particular foods."
+    ]
+  },
+  "osmakasaurus": {
+    "checked": true,
+    "fixes": [
+      "About 137 million years ago -> Early Cretaceous, in both the section and fact. Wikipedia identifies the Valanginian, while Open Paleo gives Berriasian to Valanginian; neither fetched text establishes 137 million years as a measured specimen age: https://en.wikipedia.org/wiki/Osmakasaurus ; https://open-paleo.org/genus/osmakasaurus/",
+      "The bones do not show what it ate. -> The fossils do not reveal its exact meals. This preserves the unknown diet details without implying skeletal evidence cannot inform diet. The fetched Open Paleo record identifies a herbivore from fragmentary body bones: https://open-paleo.org/genus/osmakasaurus/"
+    ],
+    "unsure": [
+      "The narrower age assignment differs across sources, so only Early Cretaceous is retained.",
+      "The 2011 new genus and rejection of the Planicoxa assignment were checked against McDonald's original abstract: https://mapress.com/zt/article/view/zootaxa.2783.1.4 . Hip and backbone material and the less-arched hip comparison are documented in the fetched Planicoxa API extract: https://en.wikipedia.org/wiki/Planicoxa . The Osmakasaurus extract confirms the Lakota name meaning and Buffalo Gap locality."
+    ]
+  },
+  "penelopognathus": {
+    "checked": true,
+    "fixes": [
+      "Some teeth stayed in the lower jaw. -> Only a small part of its skeleton is known. The fetched original-study abstract confirms a right dentary and comparative tooth anatomy, but does not establish teeth remaining in their original positions: https://www.sciencedirect.com/science/article/pii/S1631068305000837",
+      "Early Cretaceous, Albian age -> Early Cretaceous. Albian is supported by the original abstract but adds unexplained specialist vocabulary for this audience: https://www.sciencedirect.com/science/article/pii/S1631068305000837"
+    ],
+    "unsure": [
+      "The original study's indexed abstract confirms the right lower jaw, elongated straight shape, about twenty holes, Inner Mongolia and tooth comparisons. Direct publisher and author-PDF retrieval returned HTTP 403; only the accessible indexed abstract was used, not inaccessible full text: https://doi.org/10.1016/j.crpv.2005.07.004",
+      "Walking style and exact foods are not established by this jaw fossil. The existing text correctly treats plant eating as likely and walking as unresolved. The fossil glossary meaning was compared with the Natural History Museum's explanation of body and trace fossils: https://www.nhm.ac.uk/discover/what-is-a-fossil.html"
+    ]
+  },
+  "planicoxa": {
+    "checked": true,
+    "fixes": [
+      "The back of one hip bone flattened like a shelf. -> One hip bone had a flat, shelf-like back end. Also changed the matching quiz question and explanation. This avoids implying the shape resulted from fossil crushing rather than original anatomy: https://en.wikipedia.org/wiki/Planicoxa",
+      "Scientists think Planicoxa grew about four and a half meters long. -> One estimate puts its length near four and a half meters. This makes the status of the reconstructed size clearer: https://en.wikipedia.org/wiki/Planicoxa"
+    ],
+    "unsure": [
+      "The 4.5-meter estimate is present in the fetched Wikipedia extract, but its underlying measurement study was not independently retrieved; it remains clearly labeled as one estimate.",
+      "The Utah Geological Survey independently confirms Planicoxa in the Poison Strip Sandstone. Wikipedia supports the flat-hip name, multiple partial skeletons, preserved limb and backbone bones, and Grand County locality: https://geology.utah.gov/map-pub/survey-notes/utahs-newly-recognized-dinosaur-record/ ; https://en.wikipedia.org/wiki/Planicoxa"
+    ]
+  },
+  "plesiohadros": {
+    "checked": true,
+    "fixes": [
+      "Scientists found much of the skull and some hand bones. -> Scientists found skull pieces and some hand bones. The source lists a partial skull without quantifying how much survived: https://open-paleo.org/genus/plesiohadros/",
+      "Late Cretaceous, Campanian age -> Late Cretaceous. The age assignment is supported, but the stage name adds unexplained specialist vocabulary: https://en.wikipedia.org/wiki/Plesiohadros ; https://open-paleo.org/genus/plesiohadros/",
+      "rim: an edge around something -> rim: an edge around an opening. This fits the eye-opening anatomy and the five-word minimum: https://open-paleo.org/genus/plesiohadros/"
+    ],
+    "unsure": [
+      "The detailed eye rim, bill narrowing and jaw gap were compared with the fetched Open Paleo diagnosis; the original descriptive chapter itself was not retrieved. Wikipedia independently confirms a skull-bearing partial skeleton from Alag Teg in southern Mongolia: https://open-paleo.org/genus/plesiohadros/ ; https://en.wikipedia.org/wiki/Plesiohadros",
+      "Using the bill to nip plants is a reasonable feeding inference, not a directly preserved action; the text correctly says likely."
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "ouranosaurus": {
+    "checked": true,
+    "fixes": [
+      "A fossil from Cameroon may be from a relative. -> A possible Ouranosaurus fossil also came from Cameroon. The API article describes an indeterminate specimen assigned to Ouranosaurus, not an identified different relative; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Ouranosaurus&format=json",
+      "Remaining claims -> Retained after independently fetching and comparing the English API article and the Venice specimen study: relationship to duck-billed dinosaurs, Early Cretaceous age, two nearly complete Niger skeletons, approximately seven-to-eight-meter/23-to-26-foot length and small-bus comparison, tall vertebral spines, broad beak with cheek teeth, inferred plant chewing, broad weight-bearing fingers, and uncertain sail/hump reconstruction and function. Checked all three quiz answers and explanations against those descriptions; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Ouranosaurus&format=json and https://pmc.ncbi.nlm.nih.gov/articles/PMC5480399/",
+      "Glossary meanings -> Retained after checking the anatomical description and the animal senses of backbone and hump, not unrelated dictionary senses; https://api.dictionaryapi.dev/api/v2/entries/en/backbone and https://api.dictionaryapi.dev/api/v2/entries/en/hump"
+    ],
+    "unsure": [
+      "The Cameroon assignment is indeterminate; the page now says possible. The Niger records are much better established.",
+      "The soft outline above the back and its function remain uncertain. The 2017 paper favors a display function, while the API article also discusses a hump. The page correctly distinguishes the observed tall bones from reconstructed soft tissues.",
+      "Published assignments within the Early Cretaceous differ. Retained the broad period rather than importing the job lead's unsupported 121.4-to-66-million-year span. The seven-to-eight-meter size is approximate, not a measured adult maximum; the API article includes estimates reaching 8.3 meters."
+    ]
+  },
+  "rhabdodon": {
+    "checked": true,
+    "fixes": [
+      "Rhabdodon was a bigger cousin of Zalmoxes. -> Rhabdodon was a plant eater with a sturdy body. Avoided presenting a specific close relationship as settled: the current API articles discuss conflicting 2026 placements of Zalmoxes. The new wording is supported by the anatomy and diet accounts; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Rhabdodon&format=json and https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Zalmoxes&format=json and https://fr.pensoft.net/article/108967/download/xml/",
+      "Its teeth had ridges you could feel with a finger. -> Its teeth had raised lines called ridges. Removed an unnecessary, untested tactile claim. Its tough teeth probably helped it slice plants. -> Its teeth probably helped it slice through plants. Kept the feeding interpretation qualified; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Rhabdodon&format=json and https://fr.pensoft.net/article/108967/download/xml/ and the indexed dental-character excerpts from https://www.nature.com/articles/s41598-017-13160-2.pdf",
+      "jaw: the part of the mouth that holds teeth -> a bone that holds teeth around the mouth. Distinguished the jaw bone from gums or other mouth tissues. Checked ridge's raised-line meaning too; https://api.dictionaryapi.dev/api/v2/entries/en/jaw and https://api.dictionaryapi.dev/api/v2/entries/en/ridge",
+      "Remaining claims -> Retained after comparison with the independently fetched English API article and full review XML: approximately four-meter/13-foot size and car comparison, sturdy body and strong hindlimbs, plant diet with unknown preferred species, Late Cretaceous age, southern France and tentative Spain records, original partial lower jaw, and later associated partial skeleton from France. Checked the car, tooth-ridge and jaw quiz answers and explanations; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Rhabdodon&format=json and https://fr.pensoft.net/article/108967/download/xml/"
+    ],
+    "unsure": [
+      "Some material assigned to Rhabdodon needs revision, and the API article notes that R. septimanicus was renamed Obelignathus in 2025. Kept the article at genus level and did not add disputed specimens or species.",
+      "The four-meter figure is an approximate estimate, not the largest proposed length; the API article also mentions specimens possibly reaching six meters. Spain remains tentative, and particular food plants are unknown.",
+      "The 2023 review predates the taxonomic changes discussed in the current API articles. Used it for documented anatomy and discovery evidence, not as proof that all of its named species remain valid. The Nature full-text endpoint was unavailable, so its indexed excerpts were supplementary dental evidence, not a claim to have read the full paper."
+    ]
+  },
+  "tenontosaurus": {
+    "checked": true,
+    "fixes": [
+      "Hard tendons helped keep its long tail stiff. -> Bony tendons helped stop its tail from bending. Made clear that the stiffening structures were ossified tendons, without suggesting that all ordinary tendons are rigid; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Tenontosaurus&format=json",
+      "Remaining claims -> Retained after independently comparing the API article and museum entry: plant-eating diet, broad elongated tail, approximately seven-meter/23-foot estimate and three-sofa comparison, U-shaped beak and inferred plant cropping, likely low vegetation including ferns, Early Cretaceous age, Montana and Texas fossils, numerous skeletons, and association with Deinonychus teeth without proof of a particular cause of death. The 115-to-108-million-year range follows the API article. Checked all three quiz answers, their explanations, and the tail-drawing activity; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Tenontosaurus&format=json and https://www.nhm.ac.uk/discover/dino-directory/tenontosaurus.html",
+      "Glossary meanings -> Retained the muscle-to-bone definition of tendons after checking the dictionary and the article's ossified-tendon description. Checked the beak definition against both anatomical accounts; the dictionary's beak entry was too general to provide anatomical detail; https://api.dictionaryapi.dev/api/v2/entries/en/tendon and https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Tenontosaurus&format=json and https://www.nhm.ac.uk/discover/dino-directory/tenontosaurus.html"
+    ],
+    "unsure": [
+      "The museum gives 120-110 million years, while the API article gives 115-108 million years. Retained the latter as an explicitly approximate fossil-age range, not a precise known lifespan for the genus.",
+      "Published sizes vary by specimen and species. The seven-meter estimate is supported by both consulted accounts, but it is not every individual's length.",
+      "Its complete diet and how particular individuals died remain unknown. Associated predator teeth do not establish coordinated hunting, which the page does not claim."
+    ]
+  },
+  "zalmoxes": {
+    "checked": true,
+    "fixes": [
+      "Zalmoxes was a smaller cousin of Rhabdodon. -> Zalmoxes was smaller than the plant eater Rhabdodon. Kept the supported size comparison without asserting a settled close relationship. Changed the matching quiz to ask which larger dinosaur was a plant eater; retained answer index 1 and updated the explanation; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Zalmoxes&format=json and https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Rhabdodon&format=json",
+      "Zalmoxes probably walked on its two back legs. -> Scientists debate whether it walked on four legs. The review describes traditional bipedal reconstructions but also a 2023 analysis suggesting quadrupedal posture into late growth or adulthood. Its jaws could cut through tough plants. -> Its jaws probably helped it cut tough plants. Distinguished feeding inference from direct observation; https://fr.pensoft.net/article/108967/download/xml/",
+      "Remaining claims -> Retained after comparing the independently fetched API article and review XML: small plant eater, approximately 2.5-meter/eight-foot estimated adult Z. robustus and longer-than-bed comparison, tapering beaked head, jaw features consistent with a strong bite, unknown particular food plants, Late Cretaceous Romanian fossils in the former Hateg Island region, and separate skull elements used to reconstruct head shape. Checked all quiz choices, answers and explanations against these accounts; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Zalmoxes&format=json and https://fr.pensoft.net/article/108967/download/xml/",
+      "Glossary meanings -> Retained after separately checking island and skull definitions and comparing them with the geographic and anatomical sources; https://api.dictionaryapi.dev/api/v2/entries/en/island and https://api.dictionaryapi.dev/api/v2/entries/en/skull"
+    ],
+    "unsure": [
+      "The current API article reports that former Z. shqiperorum is now Ferenceratops and that some analyses place Z. robustus among ceratopsians while others retain it among ornithopods. The page's size remains explicitly tied to Z. robustus and does not rely on the reassigned species.",
+      "Walking posture and precise evolutionary relationships remain disputed. The page now states the posture uncertainty and avoids the earlier unqualified cousin wording.",
+      "Diet and bite strength are reconstructions from anatomy and other evidence, not observed behavior. Both are now qualified in the child-facing text."
+    ]
+  },
+  "cryolophosaurus": {
+    "checked": true,
+    "fixes": [
+      "No factual correction needed -> Retained after independently comparing the English API article and Field Museum account: meat-eating dinosaur, approximately six-to-seven-meter/20-to-23-foot estimate for the described specimen and small-bus comparison, thin sideways-spreading crest above the eyes, possible display use, unknown specific prey, Early Jurassic age, Mount Kirkpatrick locality, warmer ancient Antarctica, and recovered partial skull, teeth and leg bones. Checked the fan-shape, Antarctica and possible-display quiz answers and explanations; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Cryolophosaurus&format=json and https://www.fieldmuseum.org/page/focus-polar-studies-research",
+      "Glossary meanings -> Retained after checking the anatomical descriptions and dictionary meanings of crest and skull. The paper-fan activity is a shape comparison, not a claim that the bony crest opened or folded; https://api.dictionaryapi.dev/api/v2/entries/en/crest and https://api.dictionaryapi.dev/api/v2/entries/en/skull"
+    ],
+    "unsure": [
+      "The best-described specimen may have been subadult, so its estimated length is not an established adult maximum. The facts already label it as one specimen.",
+      "The API article gives approximately 196-188 million years for the fossil-bearing sediments. Roughly 190 million years is appropriately rounded. The Field Museum's approximately 25-foot figure differs from the specimen estimate; neither is an exact measurement of a complete animal.",
+      "The crest's exact social role and particular prey remain uncertain. Kept may and the explicit unknown rather than importing speculative hunting or species-recognition claims."
+    ]
+  },
+  "juravenator": {
+    "checked": true,
+    "fixes": [
+      "Patches near the tail look like scaly skin. -> Retained this cautious observation and added: Scientists disagree about what these patches really show. The API article reports competing interpretations of scales and altered body fat. Scientists disagree about whether other marks show early feathers. -> Other marks may be traces of simple feathers. Kept the feather interpretation tentative and updated the corresponding quiz choice and explanation, preserving answer index 1; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Juravenator&format=json",
+      "Remaining claims -> Retained after independent comparison with the English API text: single juvenile specimen, approximately 75-centimeter/30-inch preserved body-length estimate and doorway-width comparison, serrations on front teeth, pointed hand claws, bipedal movement, inferred small-animal diet and unknown specific prey, approximately 152-151-million-year Late Jurassic age, southern German quarry, and nearly complete skeleton with skull. Checked all three quiz questions, choices, answers and explanations; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Juravenator&format=json",
+      "Glossary meanings -> Retained after checking quarry and scaly definitions against the dictionary and fossil account; https://api.dictionaryapi.dev/api/v2/entries/en/quarry and https://api.dictionaryapi.dev/api/v2/entries/en/scaly"
+    ],
+    "unsure": [
+      "The skin-like patches and possible feather traces have competing interpretations. The revised text does not present either as certain.",
+      "An adult body size and precise prey are not established by this juvenile. The size fact explicitly describes the young dinosaur.",
+      "The Nature article endpoint returned HTTP 406, so it was not treated as independently read full-text evidence. The fact check used the freshly fetched API text, including its summaries of later studies. Retained the existing original-description citation as further reading."
+    ]
+  },
+  "ornitholestes": {
+    "checked": true,
+    "fixes": [
+      "Scientists now think it was just a bent bone. -> The bump came from a damaged skull bone. The source attributes the apparent horn to crushing and upward displacement, not a demonstrated simple bend. Updated the matching quiz choice and explanation, preserving answer index 0 and removing fooled scientists; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Ornitholestes&format=json",
+      "snout: the front part of an animal's nose and mouth -> the nose and jaws that stick out from a face. Added the projecting shape that distinguishes a snout. Checked jagged's uneven-edge meaning against the dictionary and the anatomical description of serrated teeth; https://api.dictionaryapi.dev/api/v2/entries/en/snout and https://api.dictionaryapi.dev/api/v2/entries/en/jagged and https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Ornitholestes&format=json",
+      "Remaining claims -> Retained after independently comparing the API article and museum entry: approximately two-meter/6.6-foot size and bed comparison, tail forming much of the length, carnivory, short snout and large eye sockets, curved serrated rear teeth, possible grasping function of the arms, bird robber name without proof of bird eating, Late Jurassic Wyoming occurrence, and one main partial skeleton with crushed skull. The approximately 154-million-year age follows the detailed API article. Checked all three quiz answers and explanations; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Ornitholestes&format=json and https://www.nhm.ac.uk/discover/dino-directory/ornitholestes.html"
+    ],
+    "unsure": [
+      "The museum's numerical age range of 150-144 million years differs from the API article's approximately 154 million years. Retained the API article's rounded age and the shared Late Jurassic designation.",
+      "Actual prey, including whether birds were eaten, remain unknown. The arm function is an inference. The text correctly avoids turning the meaning of its name into dietary evidence.",
+      "The supposed nasal horn is not supported by the revised interpretation of the crushed skull. The damaged-bone wording is more accurate than describing an original horn or a precisely known bend."
+    ]
+  },
+  "scipionyx": {
+    "checked": true,
+    "fixes": [
+      "Early Cretaceous, roughly 110 million years ago -> Early Cretaceous, about 113 million years ago. Aligned the rounded age with the freshly fetched English API article, while recording that the older Italian Geological Society account uses 110 million years; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Scipionyx&format=json and https://www.socgeol.it/N29/scipionyx-samniticus-theropoda-compsognathidae-from-the-lower-cretaceous-of-italy.html",
+      "Scientists also found parts of its muscles and intestines. -> Scientists also found fossilized muscles and intestines. Clarified that these are preserved fossil tissues, not fresh organs; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Scipionyx&format=json and https://www.socgeol.it/N29/scipionyx-samniticus-theropoda-compsognathidae-from-the-lower-cretaceous-of-italy.html",
+      "Remaining claims -> Retained after comparing the independently fetched API text and the Italian Geological Society's account of the study: only known individual is a hatchling, approximately 46-centimeter/18-inch estimated total length including the missing tail and pillow comparison, unknown adult size, proportionally large head and eye sockets, preserved fish and lizard meal remains, possible parental feeding, Pietraroja in southern Italy, fossilized internal tissues, and missing tail section. Checked all three quiz answers and explanations; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Scipionyx&format=json and https://www.socgeol.it/N29/scipionyx-samniticus-theropoda-compsognathidae-from-the-lower-cretaceous-of-italy.html",
+      "Glossary meanings -> Retained after checking muscles against the dictionary and intestines against both the dictionary and NIDDK's explanation of intestinal digestion. The definition correctly describes food processing rather than confusing intestines with the stomach; https://api.dictionaryapi.dev/api/v2/entries/en/muscle and https://api.dictionaryapi.dev/api/v2/entries/en/intestine and https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"
+    ],
+    "unsure": [
+      "The cited accounts use approximately 110 and 113 million years. The revised date remains explicitly approximate; the evidence does not establish a single exact year.",
+      "Adult size is unknown because the sole specimen is a hatchling. The 46-centimeter figure reconstructs missing tail length; it is not the length of the preserved slab specimen.",
+      "Parental feeding is inferred from meal size and condition, not observed directly. Retained may. Avoided assigning a disputed theropod family or claiming fossil evidence of feathers."
+    ]
+  }
+}

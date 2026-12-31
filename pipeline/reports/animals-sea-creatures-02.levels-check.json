@@ -1,0 +1,205 @@
+{
+  "digest": "b04de2a150540aecdf25d3908b077fb5920f0c983fc58b711e8593d96e60432e",
+  "entries": {
+    "cuttlefish": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "World Register of Marine Species: Sepiidae",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Sepiidae?like=false&marine_only=true"
+        },
+        {
+          "title": "Wikipedia: Cuttlefish, read through the MediaWiki API",
+          "url": "https://en.wikipedia.org/wiki/Cuttlefish"
+        },
+        {
+          "title": "Wikipedia: Common cuttlefish, read through the MediaWiki API",
+          "url": "https://en.wikipedia.org/wiki/Common_cuttlefish"
+        },
+        {
+          "title": "Wikipedia: Cuttlebone, read through the MediaWiki API",
+          "url": "https://en.wikipedia.org/wiki/Cuttlebone"
+        },
+        {
+          "title": "Barbosa and colleagues: Arm-posture experiment abstract, independently read through Europe PMC",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Cuttlefish+use+visual+cues+to+determine+arm+postures+for+camouflage%22&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Removed the unverified sample size, young-animal description and plain-wall/repeated-animal control details. The independently read abstract supports stripe orientations of zero, 45 and 90 degrees and corresponding arm postures.",
+        "Replaced inaccessible full-text citations with the abstract actually read; revised the experiment questions to distinguish visual responses from evidence of predator detection.",
+        "Named Sepia officinalis explicitly as the common-cuttlefish example without narrowing the family-wide entry. WoRMS confirms Sepiidae, Cephalopoda, Sepiida and Sepiidae.",
+        "Improved the egg-attachment distractors while retaining the source-supported explanation that attachment prevents drifting."
+      ],
+      "uncertain": [
+        "The study's full text was inaccessible through the attempted archives. Its sample size, animal ages and detailed controls were not independently confirmed and are no longer asserted.",
+        "The reported 100-200 meter seasonal depths and 14-18 month breeding ages concern common cuttlefish, not every member of Sepiidae."
+      ],
+      "level1Differences": [
+        "Clarify the scope of the size field: L1 combines a family-wide ocean range with a 45-centimeter measurement and a common-cuttlefish reference. Label that measurement as a common-cuttlefish example rather than a family maximum; the independently read Cuttlefish overview reports giant cuttlefish reaching 50 centimeters in mantle length."
+      ]
+    },
+    "nautilus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "World Register of Marine Species: Nautilidae",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Nautilidae?like=false&marine_only=true"
+        },
+        {
+          "title": "Wikipedia: Nautilus, read through the MediaWiki API",
+          "url": "https://en.wikipedia.org/wiki/Nautilus"
+        },
+        {
+          "title": "Barord and colleagues, 2014: Comparative population assessments using baited underwater video, full manuscript",
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0100799&type=manuscript"
+        }
+      ],
+      "fixes": [
+        "Replaced counting-tentacles and sunlight-only anatomy distractors with relevant misconceptions about food finding and deep water.",
+        "Independently confirmed the family-wide scope and all four taxonomy fields against WoRMS; retained the separation between slow chamber-fluid adjustment and funnel-driven propulsion."
+      ],
+      "uncertain": [
+        "The roughly 800-meter collapse depth is an estimate cited by the 2014 study, not a universal exact boundary.",
+        "Baited video records animals attracted to cameras, not a complete census. The study discusses scent transport and alternative explanations for differences between sites; fishing causation and movement between populations should not be treated as directly established by those counts alone."
+      ],
+      "level1Differences": []
+    },
+    "sea-urchin": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "World Register of Marine Species: Echinoidea",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Echinoidea?like=false&marine_only=true"
+        },
+        {
+          "title": "Wikipedia: Sea urchin, read through the MediaWiki API",
+          "url": "https://en.wikipedia.org/wiki/Sea_urchin"
+        },
+        {
+          "title": "University of California Museum of Paleontology: Introduction to the Echinoidea",
+          "url": "https://ucmp.berkeley.edu/echinodermata/echinoidea.html"
+        },
+        {
+          "title": "Northwestern Engineering: Research reveals self-sharpening mechanism in sea urchin teeth",
+          "url": "https://www.mccormick.northwestern.edu/news/articles/2019/09/research-reveals-self-sharpening-mechanism-in-sea-urchin-teeth-espinosa.html"
+        },
+        {
+          "title": "Zhao and colleagues, 2014: Effects of light and covering behavior on PAX6 expression, full manuscript",
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0110895&type=manuscript"
+        }
+      ],
+      "fixes": [
+        "Added the covering experiment's three-hour observation interval, verified in its methods, without generalizing the result beyond Strongylocentrotus intermedius.",
+        "Added the independently read Northwestern source supporting tooth wear and continuous replacement.",
+        "Improved larval-settlement, tube-foot, tooth-growth and experimental-comparison distractors.",
+        "WoRMS and the museum account support class-level Echinoidea scope; retained multiple orders and families rather than inventing one species classification."
+      ],
+      "uncertain": [
+        "Light affected covering in the tested species and conditions. The study documents covering in darkness and cites deep-sea observations, so shading cannot explain every case; other benefits remain context dependent."
+      ],
+      "level1Differences": [
+        "Describe the hard covering more precisely as a test, a skeleton beneath living skin, rather than an external shell; the Sea urchin account explains this distinction.",
+        "Qualify the universal five-teeth wording as typical of many round urchins. The museum account says most echinoids have the five-tooth apparatus, and the Sea urchin account identifies heart urchins that lack it."
+      ]
+    },
+    "sea-anemone": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "World Register of Marine Species: Actiniaria",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Actiniaria?like=false&marine_only=true"
+        },
+        {
+          "title": "Wikipedia: Sea anemone, read through the MediaWiki API",
+          "url": "https://en.wikipedia.org/wiki/Sea_anemone"
+        },
+        {
+          "title": "University of Michigan Animal Diversity Web: Anthopleura xanthogrammica",
+          "url": "https://animaldiversity.org/accounts/Anthopleura_xanthogrammica/"
+        },
+        {
+          "title": "Wikipedia: Anthopleura xanthogrammica, read through the MediaWiki API",
+          "url": "https://en.wikipedia.org/wiki/Anthopleura_xanthogrammica"
+        }
+      ],
+      "fixes": [
+        "Replaced the description of tentacles as reaching arms with a direct explanation of food capture.",
+        "Identified Animal Diversity Web as a university account and improved shelter, dispersal and shade question distractors.",
+        "Retained order-wide Actiniaria scope and explicitly limited giant-green-anemone measurements and algal observations to that example; WoRMS confirms multiple families."
+      ],
+      "uncertain": [
+        "Taxonomic rank conventions differ: the science fields consistently follow WoRMS, which lists Hexacorallia as the class; the other accounts use Anthozoa at class level.",
+        "Host pigmentation and algal abundance both affect green appearance. Color alone is not a direct count of algae, and these accounts do not quantify compensation by prey feeding during prolonged shade in the wild."
+      ],
+      "level1Differences": [
+        "L1 is an order-wide account despite its Anthopleura xanthogrammica reference target. Use a general sea-anemone reference or label that species as an example; Animal Diversity Web reports only sexual reproduction for the giant green anemone, whereas L1 correctly attributes splitting only to some kinds.",
+        "Qualify the sticky-foot description as typical of attached species. The general Sea anemone account describes burrowing species that lack a pedal disc."
+      ]
+    },
+    "horseshoe-crab": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "World Register of Marine Species: Limulus polyphemus",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Limulus%20polyphemus?like=false&marine_only=true"
+        },
+        {
+          "title": "U.S. Fish and Wildlife Service: Atlantic horseshoe crab",
+          "url": "https://www.fws.gov/species/atlantic-horseshoe-crab-limulus-polyphemus"
+        },
+        {
+          "title": "Wikipedia: Atlantic horseshoe crab, read through the MediaWiki API",
+          "url": "https://en.wikipedia.org/wiki/Atlantic_horseshoe_crab"
+        },
+        {
+          "title": "Wikipedia: Horseshoe crab, feeding and development sections read through the MediaWiki API",
+          "url": "https://en.wikipedia.org/wiki/Horseshoe_crab"
+        }
+      ],
+      "fixes": [
+        "Improved breeding, molting and migration-timing question distractors while preserving varied answer positions.",
+        "Independently verified Limulus polyphemus, Merostomata, Xiphosurida and Limulidae against WoRMS, consistent with L1's explicit Atlantic/Gulf scope.",
+        "Confirmed the approximately 4,000 eggs per cluster, usual two-to-four-week hatching interval and overwintering exception against the federal account; retained their distinct scopes."
+      ],
+      "uncertain": [
+        "Higher taxonomic ranks differ among references; the science fields consistently use the independently checked WoRMS classification."
+      ],
+      "level1Differences": [
+        "Precision improvement: explain blue blood through oxygen binding rather than merely touching air. The federal account specifies oxygen exposure, and the Atlantic horseshoe crab account identifies oxygenated hemocyanin as blue; air contact itself is not the mechanism."
+      ]
+    },
+    "giant-clam": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "World Register of Marine Species: Tridacna gigas",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Tridacna%20gigas?like=false&marine_only=true"
+        },
+        {
+          "title": "NOAA Fisheries: True giant clam",
+          "url": "https://www.fisheries.noaa.gov/species/true-giant-clam"
+        },
+        {
+          "title": "Wikipedia: Tridacna gigas, read through the MediaWiki API",
+          "url": "https://en.wikipedia.org/wiki/Tridacna_gigas"
+        },
+        {
+          "title": "EPA HERO: Klumpp, Bayne and Hawkins, 1992 nutrition study abstract",
+          "url": "https://hero.epa.gov/hero/index.cfm/reference/details/reference_id/7881286"
+        }
+      ],
+      "fixes": [
+        "Qualified the size superlative as the largest living clam species.",
+        "Added the study's 100-milligram and 10-gram dry-tissue masses to scope its 65-percent and 34-percent carbon-budget estimates; explicitly distinguished these from whole-animal weights.",
+        "Used the original study abstract's 100-milligram figure rather than the conflicting 10-milligram figure in Wikipedia.",
+        "Improved clear-water, nutrition, fertilization and recruitment-survey distractors while preserving reasoning-based Level 3 questions.",
+        "WoRMS and NOAA independently agree on Tridacna gigas, Bivalvia, Cardiida and Cardiidae; L1's largest-clam description supports this species scope."
+      ],
+      "uncertain": [
+        "The carbon-budget figures were independently verified against the EPA-hosted abstract, not the full paper. They describe the sampled size comparison and should not be generalized to all adult clams or cloudy-water conditions."
+      ],
+      "level1Differences": []
+    }
+  }
+}

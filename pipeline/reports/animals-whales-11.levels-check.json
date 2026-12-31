@@ -1,0 +1,180 @@
+{
+  "digest": "ee9886aafce55d2b12cf51f8a5c5ae7c15c8a16f8166fadd0d3e6f9a7212d801",
+  "entries": {
+    "gray-whale": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Gray Whale",
+          "url": "https://www.fisheries.noaa.gov/species/gray-whale"
+        },
+        {
+          "title": "World Register of Marine Species: Eschrichtius robustus (record read through the WoRMS REST API)",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137112"
+        }
+      ],
+      "fixes": [
+        "Replaced the specific drone calf-growth attribution with NOAA's documented satellite tracking, photographic matches, and photo-based body-condition assessment.",
+        "Explained gestation as development inside the mother, explicitly limited Mexican birth locations to eastern whales, and added NOAA's uncertainty about average and maximum lifespan.",
+        "Changed the body-identification instruction into an explanatory sentence; retained NOAA-supported length, baleen counts, and round-trip distances."
+      ],
+      "uncertain": [
+        "NOAA reports variation in feeding locations and cross-Pacific movements; one tracked whale cannot establish the route of every whale.",
+        "The effects of changing northern prey on future feeding locations remain unresolved, as reflected in the Level 3 question."
+      ],
+      "level1Differences": [
+        "Qualify 'They swim to warm lagoons in Mexico for winter' as a route of many eastern North Pacific whales, not an established route for every gray whale. NOAA distinguishes eastern and western distributions and documents individual cross-Pacific movements."
+      ]
+    },
+    "bowhead-whale": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Bowhead Whale",
+          "url": "https://www.fisheries.noaa.gov/species/bowhead-whale"
+        },
+        {
+          "title": "World Register of Marine Species: Balaena mysticetus (record read through the WoRMS REST API)",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137086"
+        }
+      ],
+      "fixes": [
+        "Replaced the Level 3 ice-trait recall item with a prediction about access to breathing openings, and replaced the unrealistic reproduction distractors.",
+        "Made the gestation definition explicit and described copepods in plain words at first appearance.",
+        "Aligned howWeKnow with NOAA's tagging, aerial-survey, and historical hunting-point evidence without adding an unverified attribution to particular tag deployers.",
+        "Retained the source-supported estimate of about 100 metric tons of prey per year and the distinction between an exceptional age and a typical lifespan."
+      ],
+      "uncertain": [
+        "NOAA treats ages above 200 years as estimates, not exact known birth dates or a typical lifespan.",
+        "Future relationships among earlier ice breakup, travel timing, and prey availability remain uncertain.",
+        "Taxonomic rank conventions differ: NOAA uses order Cetacea, while the verified science fields consistently follow WoRMS order Cetartiodactyla."
+      ],
+      "level1Differences": [
+        "Replace the unqualified 'about two tons of food each day' with a clearly scoped estimate. NOAA gives about 100 metric tons per year, which does not support two tons every day throughout a year or establish a constant daily feeding rate.",
+        "Use 'about a third' for the head's share of body length rather than universally 'over a third'; NOAA describes the skull as about one third of total length."
+      ]
+    },
+    "north-atlantic-right-whale": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: North Atlantic Right Whale",
+          "url": "https://www.fisheries.noaa.gov/species/north-atlantic-right-whale"
+        },
+        {
+          "title": "World Register of Marine Species: Eubalaena glacialis (record read through the WoRMS REST API)",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159023"
+        }
+      ],
+      "fixes": [
+        "Explained copepods in plain words at first appearance and preserved the distinction between a healthy three-year birth interval and NOAA's current seven-to-ten-year average.",
+        "Connected listening evidence to NOAA's documented winter presence off New England and the Mid-Atlantic rather than an unspecified comparison with unsuccessful visual surveys.",
+        "Confirmed that pale callosities reflect cyamids, that head patterns identify individuals, and that the quiz answer keys distinguish presence evidence from individual identity."
+      ],
+      "uncertain": [
+        "NOAA describes entanglement and food-related stress as contributors to longer birth intervals, not a single proven cause for every individual.",
+        "Future prey distributions and associated overlap with ship traffic remain uncertain."
+      ],
+      "level1Differences": [
+        "Revise 'Only about 380 were counted in 2026.' NOAA's November 2026 release estimates 382 (+/-11) whales alive at the start of 2025 using a population model. The release year is not the population reference year, and the estimate is not a direct count.",
+        "The Level 1 V-shaped blow described as a heart is an accessible visual comparison, not a fixed identifying shape; NOAA describes the blow as V-shaped."
+      ]
+    },
+    "north-pacific-right-whale": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: North Pacific Right Whale",
+          "url": "https://www.fisheries.noaa.gov/species/north-pacific-right-whale"
+        },
+        {
+          "title": "NOAA Fisheries: Meet the Whales",
+          "url": "https://cd1-www.fisheries.noaa.gov/alaska/outreach-and-education/meet-whales"
+        },
+        {
+          "title": "World Register of Marine Species: Eubalaena japonica (record read through the WoRMS REST API)",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=254974"
+        }
+      ],
+      "fixes": [
+        "Replaced general claims about surveys hearing whales without seeing them with NOAA's verified 2023 Gulf of Alaska example, where calls guided subsequent photographic sightings.",
+        "Added NOAA's specific juvenile sighting history: the juvenile photographed in 2017 was the first seen since 2005.",
+        "Clarified first-use definitions of zooplankton and copepods, and replaced the arbitrary 'exactly 50' quiz distractor with a plausible but unsupported extrapolation between populations.",
+        "Preserved the geographic scope of fewer than 50 eastern whales rather than presenting it as a North Pacific-wide count."
+      ],
+      "uncertain": [
+        "NOAA states that migration patterns and eastern calving grounds remain unknown; sparse winter observations do not establish regular individual routes.",
+        "NOAA provides an eastern estimate below 50 but says reliable current abundance and trends for the whole North Pacific are unavailable. The 32 cataloged individuals on Meet the Whales are not a complete population count."
+      ],
+      "level1Differences": [
+        "Qualify the first-calving age of nine to ten years as an inference. NOAA introduces these reproductive parameters as based on the life history of other right whale species, not firmly measured ages for this sparse population.",
+        "Date and attribute the Level 1 estimate of about 30 on the Alaska side, or use NOAA's current broader estimate of fewer than 50 eastern whales. These estimates are not inherently contradictory, but an undated figure hides their scope and uncertainty."
+      ]
+    },
+    "southern-right-whale": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Southern Right Whale",
+          "url": "https://www.fisheries.noaa.gov/species/southern-right-whale"
+        },
+        {
+          "title": "Australian Museum: Southern Right Whale",
+          "url": "https://australian.museum/learn/animals/mammals/southern-right-whale/"
+        },
+        {
+          "title": "World Register of Marine Species: Eubalaena australis (record read through the WoRMS REST API)",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220222"
+        }
+      ],
+      "fixes": [
+        "Added the Australian Museum's head-pattern identification method to explain why callosities matter and how individual life histories are assembled.",
+        "Strengthened howWeKnow with that concrete photographic evidence while retaining regional population comparisons.",
+        "Confirmed NOAA's birth lengths, approximate weaning age, three-to-five-year birth intervals, southern seasonal movements, and lack of recovery in the Chile-Peru group."
+      ],
+      "uncertain": [
+        "NOAA documents sailing and wind-driven movement but does not establish the behavior's purpose; Level 3 correctly separates observation from motive.",
+        "Maximum lifespan remains unknown according to NOAA's reproduction discussion; its quick-facts 'up to 70 years' should not be treated as an established maximum.",
+        "Could not independently corroborate Level 1's exact doubling of calf length in the first year. NOAA gives newborn lengths of 16 to 20 feet and weaning near one year; neither it nor the museum supplies that growth ratio. This is unverified, not demonstrated false."
+      ],
+      "level1Differences": [
+        "Qualify 'it seems to be play' as an untested interpretation or remove the motive. NOAA supports raised tails and wind-driven movement, not an established play explanation.",
+        "Source or qualify the exact first-year doubling claim in life and its quiz. The references independently read support calf growth and weaning, but do not substantiate a universal twofold increase in length."
+      ]
+    },
+    "pygmy-right-whale": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Caperea marginata",
+          "url": "https://animaldiversity.org/accounts/Caperea_marginata/"
+        },
+        {
+          "title": "Pavey (1992): Australian pygmy right whale strandings (abstract via Crossref)",
+          "url": "https://api.crossref.org/works/10.1071/am92001"
+        },
+        {
+          "title": "Dawbin and Cato (1992): Sounds of a Pygmy Right Whale (abstract via Crossref)",
+          "url": "https://api.crossref.org/works/10.1111/j.1748-7692.1992.tb00405.x"
+        },
+        {
+          "title": "World Register of Marine Species: Caperea marginata (record read through the WoRMS REST API)",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=231424"
+        }
+      ],
+      "fixes": [
+        "Dated the stranding study to 1992 so its five-month weaning inference is not presented as a modern direct observation.",
+        "Replaced blocked publisher DOI links with the Crossref endpoints whose deposited abstracts were independently read; confirmed the 29 mainland and 38 Tasmanian records through March 1989.",
+        "Confirmed the paired juvenile-associated pulses and their main energy range of 60 to 120 hertz from the Dawbin and Cato abstract.",
+        "Replaced the Level 3 identification-recall question with an evidence-weighing question about an apparent back fin, and kept howWeKnow focused on biological observations rather than a taxonomy listing."
+      ],
+      "uncertain": [
+        "Only the deposited abstracts of the two 1992 studies were available through Crossref after publisher access returned HTTP 403; no full-text verification is claimed.",
+        "Pavey's roughly five-month weaning estimate comes from seasonal body-length comparisons, not following known-age calves. Animal Diversity Web's older summary instead gives six to twelve months; the text retains the explicitly study-specific estimate, not a settled species-wide value.",
+        "Year-round Tasmanian stranding records do not demonstrate continuous residence by the same individuals.",
+        "The sound study concerns one juvenile and explicitly leaves sound purpose unknown; breeding locations and broader behavioral patterns remain poorly known."
+      ],
+      "level1Differences": []
+    }
+  }
+}

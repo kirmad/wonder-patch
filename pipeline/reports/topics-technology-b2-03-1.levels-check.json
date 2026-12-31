@@ -1,0 +1,100 @@
+{
+  "digest": "01ce59dae8ebc2d8fb6dfa347739e871e245ec8e43cb4acc0d47125c58c81787",
+  "entries": {
+    "heat-pumps": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Heat pump",
+          "url": "https://en.wikipedia.org/wiki/Heat_pump"
+        },
+        {
+          "title": "U.S. Department of Energy: Geothermal Heat Pumps",
+          "url": "https://www.energy.gov/hgeo/geothermal/geothermal-heat-pumps"
+        }
+      ],
+      "fixes": [
+        "Limited the nine-meter, 10-to-15-degree-Celsius ground-temperature example to much of the United States rather than implying a worldwide range; DOE supplies the depth, temperatures, and U.S. context.",
+        "Made the first heat-exchanger explanation consistent with the glossary by stating that the fluids do not mix; checked the refrigerant cycle, reversed cooling cycle, and coefficient-of-performance example against the Heat pump article."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "fuel-cells": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "U.S. Department of Energy: Fuel Cells",
+          "url": "https://www.energy.gov/cmei/fuels/fuel-cells"
+        },
+        {
+          "title": "U.S. Department of Energy: Types of Fuel Cells",
+          "url": "https://www.energy.gov/cmei/fuels/types-fuel-cells"
+        },
+        {
+          "title": "Alternative Fuels Data Center: Fuel Cell Electric Vehicles",
+          "url": "https://afdc.energy.gov/vehicles/fuel-cell"
+        },
+        {
+          "title": "Wikipedia: Fuel cell",
+          "url": "https://en.wikipedia.org/wiki/Fuel_cell"
+        }
+      ],
+      "fixes": [
+        "Reworded water formation at both levels to show oxygen reacting with arriving hydrogen components, not protons and electrons first reuniting in a separate reaction; DOE and AFDC describe the cathode reaction.",
+        "Added the independently read Fuel cell article to both source lists to support the distinction between vehicle emissions and emissions from hydrogen production.",
+        "Replaced a weak battery-question distractor with clearer storage and reactant misconceptions while retaining AFDC's supported regenerative-braking answer.",
+        "Verified the approximately 80-degree-Celsius operating temperature, carbon-monoxide sensitivity, platinum cost, proton-selective membrane, and reasoning-question answer keys against DOE and AFDC."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "flywheel-energy-storage": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Flywheel energy storage",
+          "url": "https://en.wikipedia.org/wiki/Flywheel_energy_storage"
+        },
+        {
+          "title": "OpenStax: Moment of Inertia and Rotational Kinetic Energy",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy"
+        },
+        {
+          "title": "NRStor: Minto Flywheel Facility",
+          "url": "https://nrstor.com/project/minto-flywheel-facility/"
+        }
+      ],
+      "fixes": [
+        "Clarified that the charging motor can start a stationary wheel, rather than suggesting it only pushes an already-spinning wheel; the encyclopedia describes motor-driven acceleration.",
+        "Replaced the uncorroborated minimum-operating-speed claim with the supported distinction between charging energy and returned electricity after losses.",
+        "Separated the Minto calculation into short sentences and explained megawatts as power and megawatt-hours as energy; two megawatts for one-quarter hour equals half a megawatt-hour.",
+        "Verified the fourfold energy increase when speed doubles and the effect of mass distribution using OpenStax; checked magnetic bearings, vacuum chambers, enclosure safety, standby losses, and speeds exceeding 50,000 revolutions per minute against the encyclopedia."
+      ],
+      "uncertain": [
+        "The encyclopedia reports Minto's 15-minute duration; the current NRStor project page independently confirms two megawatts and commissioning in July 2014 but does not state the duration."
+      ],
+      "level1Differences": []
+    },
+    "pumped-storage-hydropower": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "U.S. Department of Energy: Pumped Storage Hydropower",
+          "url": "https://www.energy.gov/cmei/water/pumped-storage-hydropower"
+        },
+        {
+          "title": "Wikipedia: Pumped-storage hydroelectricity",
+          "url": "https://en.wikipedia.org/wiki/Pumped-storage_hydroelectricity"
+        }
+      ],
+      "fixes": [
+        "Replaced the vague comparison of how far upper and lower water can fall with an explicit downhill path between reservoirs, matching DOE's layout explanation.",
+        "Improved two Level 2 quiz distractors without changing the source-supported gravitational-energy and heat-loss answers.",
+        "Verified the approximate 70-to-80-percent round-trip recovery range, the 75-kilowatt-hour example, head and flow reasoning, reversible machinery, evaporation replacement, proposed mine reuse, and DOE's open-loop versus closed-loop distinction."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    }
+  }
+}

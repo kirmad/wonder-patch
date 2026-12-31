@@ -1,0 +1,758 @@
+{
+  "energy-from-sunlight": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A calculator with a solar cell may work without a wall plug.",
+          "A solar cell changes some of the energy in light into electricity.",
+          "Some calculators can run on light from a room lamp.",
+          "The calculator may stop if the cell gets too little light and has no battery."
+        ],
+        "s2": [
+          "When light reaches a cell, the cell can absorb some of its energy.",
+          "That energy helps tiny charged particles move through the cell.",
+          "Their flow is called an electric current.",
+          "The current can flow through wires to power a device."
+        ],
+        "s3": [
+          "A solar panel joins many cells to supply more power than one cell alone.",
+          "A roof with no shade usually gets more light than a roof under trees.",
+          "A sunny window can warm the floor without making electricity.",
+          "The floor gets warmer as it takes in energy from the light."
+        ],
+        "s4": [
+          "Find a solar calculator and use it in ordinary room light.",
+          "Cover just the solar strip with an index card.",
+          "Uncover the strip and compare what the display does.",
+          "A display that stays on might be using a battery."
+        ],
+        "s5": [
+          "In sunlight, a panel can help charge a battery.",
+          "Charging the battery stores energy for later.",
+          "After dark, the battery can supply current to a lamp.",
+          "The light did not wait inside the battery; its energy was stored in another form."
+        ]
+      },
+      "words": {
+        "solar cell": "a device that changes light energy into electricity",
+        "absorb": "to take in energy rather than send it back",
+        "electric current": "a flow of electric charge",
+        "solar panel": "a group of solar cells joined into one unit"
+      },
+      "quiz": [
+        {"q":"Which change is most likely to help a shaded solar cell power a calculator?","choices":["Move it into brighter light.","Warm it without changing the light.","Cover it with thin white paper."],"answer":0,"why":"Brighter light delivers more energy to the cell."},
+        {"q":"Sunlight warms a plain floor tile. What happened?","choices":["The tile sent all the light back.","The tile took in energy from the light.","The tile made current like a solar cell."],"answer":1,"why":"The tile absorbed light energy and warmed up without producing electricity."},
+        {"q":"What keeps a solar garden lamp shining after dark?","choices":["Warmth stored in the panel","Current from weak moonlight hitting the panel","Energy stored in a charged battery"],"answer":2,"why":"The battery can supply current when the panel no longer gets enough light."},
+        {"q":"A calculator stays on when its solar strip is covered. What is one reasonable explanation?","choices":["The calculator also has a battery.","The card sends more light to the strip.","The strip makes more current when covered."],"answer":0,"why":"A battery could supply current while the card blocks light from the strip."}
+      ],
+      "howWeKnow": [
+        "Energy Department diagrams trace electric charge from lighted cells to metal contacts.",
+        "Its storage guide explains how a battery can supply electricity after charging."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"U.S. Department of Energy: Solar Photovoltaic Cell Basics","url":"https://www.energy.gov/cmei/systems/solar-photovoltaic-cell-basics"},
+        {"title":"U.S. Department of Energy: Energy Storage Basics","url":"https://www.energy.gov/cmei/systems/energy-storage-basics"},
+        {"title":"U.S. Department of Energy: Solar Photovoltaic Technology Basics","url":"https://www.energy.gov/cmei/systems/solar-photovoltaic-technology-basics"},
+        {"title":"Wikipedia: Solar-powered Calculator","url":"https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Solar-powered_calculator&format=json"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A photovoltaic cell is a device that converts light energy directly into electrical energy.",
+          "A room lamp can provide enough light for some calculators.",
+          "A semiconductor carries electric current less easily than metal but more easily than an electrical insulator.",
+          "An insulator is a material that strongly resists the flow of electric charge.",
+          "Silicon is the semiconductor used in most rooftop solar cells.",
+          "A rooftop panel combines many cells to supply power for larger jobs."
+        ],
+        "s2": [
+          "An electron is a tiny particle with negative charge.",
+          "Light absorbed in silicon can give some electrons enough energy to move through the material.",
+          "An electric field is a region where electric charges feel a push or pull.",
+          "A built-in electric field helps guide freed electrons toward one side of the cell.",
+          "Metal contacts let current flow through a connected device."
+        ],
+        "s3": [
+          "A module is a sealed unit of connected solar cells.",
+          "The Energy Department expects silicon modules to keep over four-fifths of their starting power after 25 years.",
+          "Shading even part of a panel can lower its electrical output.",
+          "Comparisons need the same lighting and cell temperature because both affect power.",
+          "A sunlit floor takes a different path by converting absorbed light energy into warmth.",
+          "That warming does not require a circuit."
+        ],
+        "s4": [
+          "Compare the same solar calculator under two ordinary room lights.",
+          "Keep the solar strip facing the light in each trial.",
+          "Repeat the test with the strip covered to check for a possible battery.",
+          "A blank display after covering suggests the calculator may lack enough power.",
+          "The display alone cannot measure how much electrical power the cell was producing."
+        ],
+        "s5": [
+          "A battery stores energy through chemical changes during charging.",
+          "Further chemical changes supply electrical energy when the battery powers a lamp.",
+          "Efficiency is the share of incoming energy converted into the desired output.",
+          "A more efficient cell can make more electricity from the same incoming light.",
+          "Perovskites are a family of crystal materials being tested in solar cells.",
+          "Researchers test how well these cells hold up over time."
+        ]
+      },
+      "words": {
+        "photovoltaic cell":"a device that turns light energy directly into electrical energy",
+        "semiconductor":"a material that carries current less easily than metal but more easily than an insulator",
+        "electron":"a tiny particle with negative charge",
+        "electric field":"a region where charges feel an electric push or pull",
+        "module":"a sealed unit that contains connected solar cells",
+        "efficiency":"the fraction of incoming energy converted to the intended output"
+      },
+      "quiz":[
+        {"q":"Two equal panels face the same direction, but a tree shades part of one. Which should usually produce more power?","choices":["The shaded panel, because its covered cells stay cooler","The unshaded panel, because more cells receive direct sunlight","Both always produce the same power"],"answer":1,"why":"With otherwise similar conditions, the unshaded panel receives more light energy."},
+        {"q":"One material absorbs light but does not feed a circuit. What would show that another material is working in a photovoltaic cell?","choices":["It casts a darker shadow.","It feels warmer.","It supplies current to a connected device when lit."],"answer":2,"why":"Supplying current when lit shows electrical output, not just absorption."},
+        {"q":"Two cells get the same light energy. Cell A supplies more electrical energy. What follows?","choices":["Cell A converted a larger share of the light energy.","Cell B converted a larger share of the light energy.","Both converted the same share because the input matched."],"answer":0,"why":"With equal input, the larger electrical output means greater efficiency."},
+        {"q":"A covered calculator keeps working. Which claim is best supported?","choices":["The cell works better under the cover.","The test alone cannot show whether the cell powered the display.","The cell must store enough light to run all night."],"answer":1,"why":"Another source, such as a battery, could be powering the display."},
+        {"q":"A new cell starts out efficient but loses output quickly outdoors. What comparison would best judge its usefulness?","choices":["Compare peak power on the first sunny day.","Compare performance under one lamp indoors before installation.","Measure its energy output and an older design's output over many seasons."],"answer":2,"why":"Long-term output tests whether the starting advantage lasts through real outdoor conditions."}
+      ],
+      "howWeKnow":[
+        "The Energy Department explains how absorbed light frees charge and how metal contacts deliver the current.",
+        "Its solar cell guide also reports how much power silicon modules are expected to retain over decades.",
+        "Its perovskite guide describes tests of both electrical performance and durability."
+      ],
+      "openQuestion":"Which protective materials will best keep perovskite solar cells working through years of heat and damp weather?",
+      "sources":[
+        {"title":"U.S. Department of Energy: Solar Photovoltaic Cell Basics","url":"https://www.energy.gov/cmei/systems/solar-photovoltaic-cell-basics"},
+        {"title":"U.S. Department of Energy: Energy Storage Basics","url":"https://www.energy.gov/cmei/systems/energy-storage-basics"},
+        {"title":"U.S. Department of Energy: Perovskite Solar Cells","url":"https://www.energy.gov/cmei/systems/perovskite-solar-cells"},
+        {"title":"U.S. Department of Energy: Solar Photovoltaic Technology Basics","url":"https://www.energy.gov/cmei/systems/solar-photovoltaic-technology-basics"},
+        {"title":"U.S. Department of Energy: Solar Photovoltaic Performance and Efficiency Basics","url":"https://www.energy.gov/cmei/systems/solar-performance-and-efficiency"},
+        {"title":"Wikipedia: Solar Cell","url":"https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Solar_cell&format=json"},
+        {"title":"Wikipedia: Solar-powered Calculator","url":"https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Solar-powered_calculator&format=json"}
+      ]
+    }
+  },
+  "energy-from-wind": {
+    "2": {
+      "sections":{
+        "s1":[
+          "A ribbon droops when the air is still.",
+          "When air moves, it can tug the ribbon sideways.",
+          "A wind turbine has blades that can turn in moving air.",
+          "The turning blades take some energy from the wind."
+        ],
+        "s2":[
+          "A blade is shaped so air pushes differently on its two sides.",
+          "That uneven push helps the blades turn together.",
+          "The turning blades drive a generator.",
+          "A generator uses motion to supply electricity."
+        ],
+        "s3":[
+          "A wind farm is a group of turbines that supply electricity.",
+          "Some wind farms stand on land where winds blow often.",
+          "Other wind farms stand offshore, out over water.",
+          "Cables carry electricity from offshore turbines back to land."
+        ],
+        "s4":[
+          "On a breezy day, stand still with a toy pinwheel.",
+          "Turn the pinwheel slowly so it faces different directions.",
+          "Notice which direction makes it turn most steadily.",
+          "A passing gust can change the result, so try each direction several times."
+        ],
+        "s5":[
+          "Some windmills use the turning motion directly instead of making electricity.",
+          "A mill can use that motion to turn a heavy stone.",
+          "The stone crushes grain to make flour.",
+          "A wind turbine uses turning motion for a different job."
+        ]
+      },
+      "words":{
+        "wind turbine":"a machine that uses wind to turn blades and generate electricity",
+        "generator":"a machine that uses motion to supply electricity",
+        "wind farm":"a group of turbines used to supply electricity",
+        "offshore":"out over water away from shore"
+      },
+      "quiz":[
+        {"q":"What makes the blades of a wind turbine start turning?","choices":["Electricity flowing in from houses","Moving air pushing on the blades","Warmth stored inside the tower"],"answer":1,"why":"Moving air exerts a force that can turn the blades."},
+        {"q":"The blades turn, but their connection to the generator breaks. What is likely?","choices":["The generator makes more electricity.","The tower carries power as usual.","The turning blades no longer drive the generator."],"answer":2,"why":"The generator needs to receive the turning motion to supply electricity."},
+        {"q":"How can you make a fairer comparison of pinwheel directions in gusty wind?","choices":["Try each direction several times.","Use a different pinwheel each time.","Test just once in each direction."],"answer":0,"why":"Repeating each direction makes one short gust less important."},
+        {"q":"A windmill grinds grain without a generator. What turns the grinding stone?","choices":["Wind blowing directly onto the stone","Motion passed along from the turning blades","The weight of grain falling onto the stone"],"answer":1,"why":"Wind starts the turning motion, which the mill passes along to the stone."}
+      ],
+      "howWeKnow":[
+        "Energy Department drawings show how blades connect to generators in actual turbine designs.",
+        "Its guide compares wind machines that generate electricity with ones that grind grain or pump water."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"U.S. Department of Energy: How Do Wind Turbines Work?","url":"https://www.energy.gov/cmei/systems/how-do-wind-turbines-work"}
+      ]
+    },
+    "3": {
+      "sections":{
+        "s1":[
+          "Kinetic energy is the energy something has because it is moving.",
+          "A faster wind carries more kinetic energy per kilogram of air.",
+          "A rotor is a turbine's turning assembly of blades and their central hub.",
+          "The area swept by the blade tips is a circle.",
+          "Doubling the rotor's diameter gives the blades four times as much area to sweep."
+        ],
+        "s2":[
+          "Air pressure is the push air exerts on each unit of surface area.",
+          "Air flowing over a curved blade produces different pressures on its two sides.",
+          "Lift is a force that acts at right angles to the airflow over a blade.",
+          "Part of that force drives the rotor around.",
+          "A generator converts the resulting motion into electrical energy."
+        ],
+        "s3":[
+          "Some turbines use gears to spin the generator faster than the rotor.",
+          "Direct drive means the rotor turns the generator without a gearbox.",
+          "As a group, turbines at a wind farm send electricity into a shared network.",
+          "A large rotor can draw energy from a wider stream of moving air.",
+          "Actual power still depends on conditions such as wind speed."
+        ],
+        "s4":[
+          "Use the same pinwheel to compare how it responds at two angles to a breeze.",
+          "Try alternating the two angles several times.",
+          "A single gust can otherwise make the less effective angle look better.",
+          "Time several turns rather than trying to time just one.",
+          "Spin rate tests how fast the wheel turns, not how much electricity a turbine would produce."
+        ],
+        "s5":[
+          "Curtailment means deliberately reducing or stopping power production.",
+          "Operators can pause turbines during conditions when bats are more likely to be near the blades.",
+          "A 2023 field report compared detection-based pauses with pauses set by a broader operating rule.",
+          "The detection-based approach aimed to protect bats while avoiding unnecessary pauses.",
+          "The study found no clear difference in bat outcomes between the rules.",
+          "Detection-based pauses reduced lost electricity production compared with the broader rule.",
+          "That does not prove the rules protect bats equally at every wind farm."
+        ]
+      },
+      "words":{
+        "kinetic energy":"energy an object or substance has because it is moving",
+        "rotor":"the blades and central hub that turn together",
+        "air pressure":"the push air exerts on a unit of surface area",
+        "lift":"a force acting at right angles to the airflow",
+        "direct drive":"a connection that turns the generator without gears between it and the rotor",
+        "curtailment":"a deliberate reduction or pause in power production"
+      },
+      "quiz":[
+        {"q":"At the same wind speed, why could a wider rotor capture more energy?","choices":["Its blades sweep through a larger stream of air.","It makes each kilogram of nearby air move faster.","Its generator needs less turning motion at every speed."],"answer":0,"why":"A bigger swept circle intercepts more moving air at the same wind speed."},
+        {"q":"What result would best show that angle, rather than one gust, changed a pinwheel's speed?","choices":["The pinwheel was fastest during the strongest gust.","One angle won repeatedly when the angles were alternated.","The tests used two pinwheels of different sizes."],"answer":1,"why":"Alternating and repeating the trials helps separate an angle effect from a passing gust."},
+        {"q":"A designer removes the speed-increasing gearbox but keeps the rotor speed unchanged. What must the direct-drive generator handle?","choices":["Turning at its original, higher speed","Turning at half the rotor's speed","Working at the rotor's own, slower speed"],"answer":2,"why":"Without gears to increase its speed, the generator turns at rotor speed."},
+        {"q":"What measurement pair would best compare two bat protection rules?","choices":["Bat activity near each turbine and average wind speed","Bat outcomes and electrical energy produced under each rule","Electrical energy produced and average blade speed"],"answer":1,"why":"The two measures show whether a rule protects bats and how it affects energy production."},
+        {"q":"If air pressure became equal on both sides of a blade, what would happen to the lift caused by that difference?","choices":["It would drop.","It would double.","It would be redirected into the tower unchanged."],"answer":0,"why":"The pressure difference produces the lift that helps turn the blade."}
+      ],
+      "howWeKnow":[
+        "The Energy Department describes two different ways a rotor can turn a generator.",
+        "A report published in 2023 compared bat outcomes and energy losses during field tests in 2020 and 2021."
+      ],
+      "openQuestion":"Which turbine pause rules will best protect different bat species while keeping energy losses low at different wind farms?",
+      "sources":[
+        {"title":"U.S. Department of Energy: How Do Wind Turbines Work?","url":"https://www.energy.gov/cmei/systems/how-do-wind-turbines-work"},
+        {"title":"Bat Smart Curtailment: Efficacy and Operational Testing","url":"https://www.osti.gov/biblio/2212448"},
+        {"title":"OpenStax Physics: Mechanical Energy and Conservation of Energy","url":"https://openstax.org/books/physics/pages/9-2-mechanical-energy-and-conservation-of-energy"}
+      ]
+    }
+  },
+  "energy-from-moving-water": {
+    "2": {
+      "sections":{
+        "s1":[
+          "Water pouring from a cup can turn a small wheel.",
+          "The water pushes against each paddle it strikes.",
+          "A river can move much more water than a cup can hold.",
+          "Using moving water as a source of power is called hydropower."
+        ],
+        "s2":[
+          "A pipe can guide water down to a turbine, a wheel with blades.",
+          "The blades turn as water passes them.",
+          "The turning turbine drives a generator to make electricity.",
+          "The water continues downstream after doing its work."
+        ],
+        "s3":[
+          "A dam can hold water in a reservoir, a place to store water.",
+          "Opening a gate lets some stored water go through the plant.",
+          "Other plants guide part of a river downhill without a large storage lake.",
+          "The greater the drop, the more energy each bucketful can give up."
+        ],
+        "s4":[
+          "With a grown-up, put a toy water wheel in a sink.",
+          "Pour a little water over one side of the wheel.",
+          "Try pouring the same amount more slowly from the same height.",
+          "Watch how the change in pouring affects the wheel.",
+          "Keep electrical devices away from the water."
+        ],
+        "s5":[
+          "A dam can get in the way of fish swimming upriver.",
+          "A fish ladder gives some fish a route past the dam.",
+          "Some designs use a series of small pools.",
+          "Fish can climb in stages instead of facing one tall drop."
+        ]
+      },
+      "words":{
+        "hydropower":"power drawn from moving water",
+        "turbine":"a bladed wheel that water or air can turn",
+        "generator":"a machine that uses motion to produce electricity",
+        "reservoir":"a place where water is collected and stored",
+        "fish ladder":"a route that helps fish pass a barrier in a river"
+      },
+      "quiz":[
+        {"q":"Why guide water through a turbine in a hydropower plant?","choices":["To store the water for a dry day","To raise the water back to its starting height","To use some of the water's energy to turn the blades"],"answer":2,"why":"The moving water does work by pushing on the blades."},
+        {"q":"Two plants let the same amount of water through each second. Where is more energy available?","choices":["Where water falls farther","Where water falls a shorter distance","The same amount is available at both plants"],"answer":0,"why":"Water can give up more energy as it drops farther."},
+        {"q":"Which change tests how the amount poured each second affects the wheel?","choices":["Use a different wheel and a different cup.","Keep the height the same and pour more slowly.","Pour at the same rate from higher up."],"answer":1,"why":"Keeping the height the same helps isolate the effect of the pouring rate."},
+        {"q":"Why might a dam builder add a fish ladder?","choices":["To hold fish for study","To slow the whole river upstream","To give some fish a way past the barrier"],"answer":2,"why":"A fish ladder offers a path around an obstacle in the river."}
+      ],
+      "howWeKnow":[
+        "Energy Department diagrams follow water through pipes, past turbines, and back downstream.",
+        "NOAA's design guide shows that fish passage planning considers the size of ladder pools."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"U.S. Department of Energy: How Hydropower Works","url":"https://www.energy.gov/cmei/water/how-hydropower-works"},
+        {"title":"U.S. Department of Energy: Types of Hydropower Plants","url":"https://www.energy.gov/cmei/water/types-hydropower-plants"},
+        {"title":"NOAA Fisheries: Anadromous Salmonid Passage Facility Design Manual","url":"https://cd1-www.fisheries.noaa.gov/resource/document/anadromous-salmonid-passage-facility-design-manual"},
+        {"title":"NOAA National Ocean Service: What Is a Fish Ladder?","url":"https://oceanservice.noaa.gov/facts/fish-ladder.html"}
+      ]
+    },
+    "3": {
+      "sections":{
+        "s1":[
+          "Gravitational potential energy is energy water has because of its height.",
+          "As water runs downhill, some of that energy becomes energy of motion.",
+          "Head is the vertical difference between the upstream and downstream water levels at a plant.",
+          "A 20-meter drop offers twice as much gravitational energy per kilogram as a 10-meter drop.",
+          "Not all that energy becomes electricity."
+        ],
+        "s2":[
+          "Flow rate is the volume of water passing a point each second.",
+          "At the same head, a higher flow rate brings more energy to the turbine each second.",
+          "A penstock is a pipe that carries water to a turbine.",
+          "Water transfers energy to the blades as it moves through the turbine.",
+          "A connected generator changes the turning motion into electrical energy."
+        ],
+        "s3":[
+          "A reservoir is a place where water is held for later use.",
+          "A plant with a reservoir can release stored water when people need more power.",
+          "A diversion is a channel or pipe that takes some water away from the river's usual path.",
+          "A diversion plant can use a natural drop without building a large storage dam.",
+          "Taking water into a diversion changes how much flows through the bypassed stretch."
+        ],
+        "s4":[
+          "With a grown-up, compare two gentle pours onto the same toy wheel at a sink.",
+          "Keep the height fixed and change how quickly you pour.",
+          "Repeat your trials because a hand-poured stream can vary.",
+          "Try another comparison holding the pouring rate steady while changing the height.",
+          "The toy shows water turning a wheel, not how much electricity a plant would deliver.",
+          "Keep electrical devices away from the water."
+        ],
+        "s5":[
+          "Pumped storage saves energy by using electricity to lift water to a higher reservoir.",
+          "Sending the water back through a turbine releases some of the stored energy as electricity.",
+          "At river dams, passage structures can help fish move past the barrier.",
+          "A U.S. database guide published in 2026 describes records of which species those structures are designed to help.",
+          "A record that a structure exists does not show how many fish successfully pass it."
+        ]
+      },
+      "words":{
+        "gravitational potential energy":"energy something has because of its height in gravity",
+        "head":"the difference in water level between the upstream and downstream sides of a plant",
+        "flow rate":"the volume of water passing a point per unit of time",
+        "penstock":"a pipe that delivers water to a turbine",
+        "reservoir":"a place that holds stored water",
+        "diversion":"a channel or pipe that guides some flow away from its usual path",
+        "pumped storage":"storing energy by pumping water uphill for later release through a turbine"
+      },
+      "quiz":[
+        {"q":"Two plants have the same flow rate and efficiency, but one has twice the head. How does its electrical power compare?","choices":["It is half as great.","It is about twice as great.","It is unchanged."],"answer":1,"why":"Each kilogram gives up twice the gravitational energy, and the same mass passes each second."},
+        {"q":"At a diversion plant, more river water enters the penstock while incoming river flow stays the same. What changes downstream of the split?","choices":["The natural stretch gets more water.","The split has no effect on either path.","Less water travels through the bypassed natural stretch."],"answer":2,"why":"More water is taking the route through the penstock instead of the natural stretch."},
+        {"q":"Which test best isolates the effect of drop height on a toy wheel?","choices":["Use the same wheel and pouring rate at two heights.","Change the pouring rate and height together.","Use different wheels at the same height."],"answer":0,"why":"Changing only height separates its effect from that of the wheel or flow rate."},
+        {"q":"Why operate pumped storage when electricity is plentiful?","choices":["Pumping lets the plant later return more electrical energy than it used.","Extra electrical energy can lift water for use during higher demand.","Pumping removes energy losses when the water later flows downhill."],"answer":1,"why":"Pumping stores part of the electrical energy as gravitational energy for later release."},
+        {"q":"What evidence would best show whether a fish passage helps its target species?","choices":["Measurements of the passage opening without observing fish","Counts of fish approaching the structure without checking whether they get through","Counts of fish that approach and successfully pass under different flows"],"answer":2,"why":"Tracking actual fish links passage success to the species and the river conditions."}
+      ],
+      "howWeKnow":[
+        "The Energy Department compares water routes in storage, diversion, and pumped storage plants.",
+        "The federal fish passage database guide documents what designers can learn about structures and their target species."
+      ],
+      "openQuestion":"Which passage designs will help the widest range of river fish get past dams as seasonal flows change?",
+      "sources":[
+        {"title":"U.S. Department of Energy: How Hydropower Works","url":"https://www.energy.gov/cmei/water/how-hydropower-works"},
+        {"title":"U.S. Department of Energy: Types of Hydropower Plants","url":"https://www.energy.gov/cmei/water/types-hydropower-plants"},
+        {"title":"National Hydropower Fish Passage Database User's Guide and Methodology","url":"https://www.osti.gov/biblio/3014280"},
+        {"title":"OpenStax Physics: Mechanical Energy and Conservation of Energy","url":"https://openstax.org/books/physics/pages/9-2-mechanical-energy-and-conservation-of-energy"},
+        {"title":"NOAA National Ocean Service: What Is a Fish Ladder?","url":"https://oceanservice.noaa.gov/facts/fish-ladder.html"}
+      ]
+    }
+  },
+  "light": {
+    "2": {
+      "sections":{
+        "s1":[
+          "A switched-on lamp is a light source because it gives off light.",
+          "A book becomes easier to see when you open it under the lamp.",
+          "The pages send some of the lamp's light toward your eyes.",
+          "Cover the book, and light from the pages cannot reach you."
+        ],
+        "s2":[
+          "Visible light is the kind of light your eyes can detect.",
+          "Some kinds of light, such as infrared light, are invisible to human eyes.",
+          "To see an object, visible light from its direction must reach your eyes.",
+          "Light can arrive straight from a source or bounce off another object first."
+        ],
+        "s3":[
+          "A red shirt can reflect, or bounce back, more red light than blue light.",
+          "White light gives the shirt many colors to reflect.",
+          "Under mostly blue light, the same shirt may look much darker.",
+          "The shirt's color can look different even though the cloth has not changed."
+        ],
+        "s4":[
+          "In ordinary room light, set white paper and dark paper side by side.",
+          "Compare how bright each looks with both sheets facing the same way.",
+          "The white sheet usually sends back more of the light that hits it.",
+          "Switch the papers' positions to check that one spot was not simply brighter."
+        ],
+        "s5":[
+          "The Moon does not make the visible light we call moonlight.",
+          "Sunlight bounces off the rocky ground on the Moon.",
+          "As the Moon moves around Earth, we see different amounts of its sunlit half.",
+          "That change makes the bright shape look different from week to week."
+        ]
+      },
+      "words":{
+        "light source":"something that gives off its own light",
+        "visible light":"light that human eyes can detect",
+        "reflect":"to send light back from a surface"
+      },
+      "quiz":[
+        {"q":"Why is a page easier to see when a lamp is on?","choices":["More light bounces from the page to your eyes.","The page starts to make its own light.","Your eyes send extra light onto the page."],"answer":0,"why":"The lamp supplies light that the page reflects."},
+        {"q":"Why might a red shirt look darker under blue light?","choices":["The blue light cools the cloth.","The lamp shines straight into your eyes instead.","Very little red light falls on the shirt to bounce back."],"answer":2,"why":"The shirt mainly sends back red, which is scarce in the blue light."},
+        {"q":"What does swapping white and dark papers help you check?","choices":["Whether the papers are the same size","Whether the light falling on one spot was brighter","Whether the lamp uses a battery"],"answer":1,"why":"If the brightness follows the paper instead of the spot, the paper is likely making the difference."},
+        {"q":"Which explanation fits both a lit page and a bright Moon?","choices":["They send back some light from another source.","They glow because their insides are hot.","They produce light when no light falls on them."],"answer":0,"why":"A page can reflect lamplight, and the Moon reflects sunlight."}
+      ],
+      "howWeKnow":[
+        "OpenStax light-path diagrams show how reflected light travels from surfaces toward our eyes.",
+        "NASA's diagrams show how the Moon's position changes the sunlit portion we see."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"NASA Science: Visible Light","url":"https://science.nasa.gov/ems/09_visiblelight/"},
+        {"title":"NASA Science: Moon Phases","url":"https://science.nasa.gov/moon/moon-phases/"},
+        {"title":"OpenStax Physics: Reflection","url":"https://openstax.org/books/physics/pages/16-1-reflection"}
+      ]
+    },
+    "3": {
+      "sections":{
+        "s1":[
+          "Visible light is the range of light human eyes can detect.",
+          "Wavelength is the distance from one wave crest to the next.",
+          "A nanometer is one billionth of a meter.",
+          "Human vision typically spans wavelengths from about 380 to 700 nanometers.",
+          "Violet is near the shorter end of that range."
+        ],
+        "s2":[
+          "A spectrum shows how much light there is at each wavelength.",
+          "A prism is a clear block with angled faces that can separate white light into colors.",
+          "Different wavelengths bend by different amounts as they enter and leave the prism.",
+          "A prism spreads the colors already present in the light.",
+          "A nearly single-color source produces a much narrower band than white light does."
+        ],
+        "s3":[
+          "Reflectance is the fraction of incoming light a surface sends back.",
+          "A surface can have different reflectance for different wavelengths.",
+          "A red cloth typically sends back a larger share of red light than blue light.",
+          "Under blue illumination, little of the light reaching that cloth is red.",
+          "Its apparent color therefore depends on the light source as well as the cloth."
+        ],
+        "s4":[
+          "Compare red and white objects under ordinary white light and then under a blue lamp.",
+          "Keep the objects the same distance from each lamp.",
+          "Use the white object to judge which colors are available in the illumination.",
+          "The red object may lose much of its usual brightness under blue light.",
+          "Look at the objects rather than directly into either lamp."
+        ],
+        "s5":[
+          "An absorption line is a narrow dip in a spectrum where a material has taken up light.",
+          "Gases in a star's atmosphere absorb light at particular wavelengths.",
+          "Scientists compare groups of dips with patterns measured for known substances.",
+          "This approach can also help identify gases in the atmosphere of a planet outside our solar system.",
+          "Finding a gas does not by itself tell scientists how it formed."
+        ]
+      },
+      "words":{
+        "visible light":"the range of light that human eyes detect",
+        "wavelength":"the distance between matching points on neighboring waves",
+        "nanometer":"one billionth of a meter",
+        "spectrum":"a record of the amount of light at different wavelengths",
+        "prism":"a clear block with angled faces that can separate light by wavelength",
+        "reflectance":"the fraction of incoming light a surface sends back",
+        "absorption line":"a narrow dip in a spectrum caused when a material takes up light"
+      },
+      "quiz":[
+        {"q":"Why should a blue source with a narrow wavelength range make a smaller spread of colors than white light through a prism?","choices":["The prism absorbs every wavelength except blue.","The blue source contains fewer widely separated wavelengths.","The blue source contains the same wavelengths packed into less space."],"answer":1,"why":"There are fewer distinct wavelengths for the prism to send in different directions."},
+        {"q":"A red cloth looks dull under a blue lamp. Which comparison best checks whether missing red light explains this?","choices":["Compare two red fabrics under the same blue lamp.","Compare the cloth at two distances from the blue lamp.","Compare it with a white card under blue and white lamps."],"answer":2,"why":"If only the red cloth becomes much darker relative to the card, the change supports selective reflection."},
+        {"q":"A star's spectrum shows several dips matching one gas measured in a laboratory. What is the best explanation?","choices":["That gas probably absorbed some wavelengths in the starlight.","That gas reflected every wavelength equally.","The gas produced extra light exactly at the dips."],"answer":0,"why":"Matching dips show that light was removed at wavelengths the gas absorbs."},
+        {"q":"Two surfaces reflect blue equally, but one reflects more red. Which lamp is better for distinguishing them by brightness?","choices":["A blue lamp","A red lamp","Either lamp equally"],"answer":1,"why":"Red illumination tests the wavelength range where the surfaces differ."},
+        {"q":"A planet's spectrum suggests oxygen. What is the best conclusion from that evidence alone?","choices":["Living organisms must have made it.","Its oxygen abundance must match Earth's.","Oxygen may be present, but its origin needs other evidence."],"answer":2,"why":"Identifying a gas and determining how it formed are different questions."}
+      ],
+      "howWeKnow":[
+        "NASA's visible light guide uses prism separation and measured wavelengths to explain the range of human vision.",
+        "The guide describes how dark patterns in starlight reveal which materials absorb particular wavelengths.",
+        "NASA's observatory plans explain how comparing spectra could help identify gases on distant planets."
+      ],
+      "openQuestion":"Which combinations of gases in a distant rocky planet's spectrum would reliably distinguish life from nonliving processes?",
+      "sources":[
+        {"title":"NASA Science: Visible Light","url":"https://science.nasa.gov/ems/09_visiblelight/"},
+        {"title":"OpenStax Physics: Reflection","url":"https://openstax.org/books/physics/pages/16-1-reflection"},
+        {"title":"NASA Science: Habitable Worlds Observatory","url":"https://science.nasa.gov/astrophysics/programs/habitable-worlds-observatory/"},
+        {"title":"Wikipedia: Biosignature","url":"https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Biosignature&format=json"}
+      ]
+    }
+  },
+  "shadows": {
+    "2": {
+      "sections":{
+        "s1":[
+          "Put a toy on a table beside a lamp.",
+          "Look on the side of the toy away from the lamp.",
+          "The darker patch there is a shadow.",
+          "The toy stops some of the lamp's light from reaching that patch."
+        ],
+        "s2":[
+          "An opaque object, like a wooden block, does not let visible light through.",
+          "Light travels in straight paths through ordinary room air.",
+          "Moving the block toward a small lamp blocks a wider spread of paths.",
+          "With the lamp and wall held still, the shadow grows."
+        ],
+        "s3":[
+          "A tree trunk casts a shadow that points away from the Sun.",
+          "When the Sun is low, its light reaches the ground at a slant.",
+          "A low Sun makes the trunk's shadow stretch farther across flat ground.",
+          "With the Sun higher, the shadow of the same trunk is shorter."
+        ],
+        "s4":[
+          "Set a toy near a wall and aim two small flashlights toward it.",
+          "Keep the flashlights apart and look only at the wall.",
+          "Turn off one flashlight and check which dark patch remains.",
+          "The remaining flashlight still casts a shadow on its own."
+        ],
+        "s5":[
+          "A solar eclipse can happen when the Moon lines up between Earth and the Sun.",
+          "The Moon can cast its shadow onto part of Earth.",
+          "Only people in the darkest part have the whole Sun briefly blocked.",
+          "Other places may see a smaller part covered or no eclipse at all.",
+          "Use NASA eclipse pictures rather than looking at the Sun."
+        ]
+      },
+      "words":{
+        "shadow":"a region that receives less light because something blocks it",
+        "opaque":"not letting visible light pass through",
+        "solar eclipse":"an event when the Moon blocks part or all of the Sun from view"
+      },
+      "quiz":[
+        {"q":"Which material would make the darkest shadow under the same lamp?","choices":["Clear plastic","A thick piece of cardboard","Lightly tinted clear plastic"],"answer":1,"why":"The cardboard blocks more of the lamp's light."},
+        {"q":"What happens when a toy moves toward a small lamp while the wall stays still?","choices":["Its shadow shrinks.","Its shadow always disappears.","Its shadow grows."],"answer":2,"why":"Closer to the lamp, the toy blocks light headed for a wider part of the wall."},
+        {"q":"What happens to a tree's shadow as the morning Sun climbs higher?","choices":["It gets shorter on flat ground.","It stretches farther away.","It points toward the Sun."],"answer":0,"why":"Steeper paths from the Sun make the shadow end closer to the tree."},
+        {"q":"One toy makes two shadows. What change most directly tests whether two lamps caused them?","choices":["Move the toy away from the wall.","Turn one lamp off without moving the toy.","Put a different toy beside it."],"answer":1,"why":"Turning off just one lamp removes one cause while keeping the rest of the setup the same."}
+      ],
+      "howWeKnow":[
+        "Light-path diagrams explain which parts of a wall lose light behind an object.",
+        "NASA mapped the Moon's shadow and recorded its movement during a real eclipse."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"OpenStax Physics: Reflection","url":"https://openstax.org/books/physics/pages/16-1-reflection"},
+        {"title":"Time and Date: Umbra, Penumbra, and Antumbra","url":"https://www.timeanddate.com/eclipse/shadows.html"},
+        {"title":"NASA Science: 2024 Total Solar Eclipse","url":"https://science.nasa.gov/eclipses/future-eclipses/eclipse-2024/"},
+        {"title":"Exploratorium: Colored Shadows","url":"https://www.exploratorium.edu/snacks/colored-shadows"}
+      ]
+    },
+    "3": {
+      "sections":{
+        "s1":[
+          "A ray is a straight line that represents a path of light.",
+          "An opaque object does not let visible light pass through it.",
+          "Drawing rays from a small lamp past an object's edges marks the outline of its shadow.",
+          "A real lamp has a surface with more than one point sending light.",
+          "Rays from different points can reach different parts of the screen."
+        ],
+        "s2":[
+          "The umbra is the region where an object blocks the whole light source.",
+          "The penumbra is the region where an object blocks only part of that source.",
+          "A screen in the penumbra still receives some direct light.",
+          "A wider nearby light source can produce a broader, softer shadow edge.",
+          "With a very small source, the transition from blocked to unblocked light is sharper."
+        ],
+        "s3":[
+          "A solar eclipse occurs where the Moon blocks some or all of the Sun's bright face.",
+          "On April 8, 2024, the Moon's umbra crossed parts of Mexico, the United States, and Canada.",
+          "Locations in that moving strip experienced a total solar eclipse.",
+          "Outside that strip, the Moon's penumbra covered a much wider region.",
+          "People there experienced a partial eclipse instead of totality.",
+          "Study NASA's eclipse maps and images instead of looking at the Sun."
+        ],
+        "s4":[
+          "Place a cardboard shape between a small room lamp and a sheet of paper.",
+          "Compare the shadow's edge with the shape near the paper and then farther away.",
+          "Hold the lamp and paper fixed so only the blocker moves.",
+          "When the shape is very close to the paper, the partially lit edge should be narrow.",
+          "Use the paper to observe the shadow rather than looking into the lamp."
+        ],
+        "s5":[
+          "The corona is the Sun's outer atmosphere.",
+          "The Sun's bright face usually makes its faint corona hard to see in visible light.",
+          "During totality, the Moon temporarily blocks the bright face.",
+          "Eclipse photographs can then show thin streams of material around the Sun.",
+          "The corona can be far hotter than the visible surface beneath it."
+        ]
+      },
+      "words":{
+        "ray":"a line used to show a path of light",
+        "opaque":"not allowing visible light through",
+        "umbra":"the region where a blocker hides the whole light source",
+        "penumbra":"the region where a blocker hides only part of the light source",
+        "corona":"the outer atmosphere of the Sun"
+      },
+      "quiz":[
+        {"q":"With lamp distance and blocker position unchanged, why does a smaller light source usually make a sharper shadow?","choices":["A smaller source makes light curve less.","A smaller source always gives brighter light.","There is a narrower strip where only part of the source is blocked."],"answer":2,"why":"The edge softens where light from some parts of the source still reaches the screen."},
+        {"q":"An eclipse map places a town in the penumbra but outside the umbra. What should observers there expect?","choices":["Part of the Sun's face will be blocked.","The whole face will be blocked.","The Moon will block none of the face."],"answer":0,"why":"In the penumbra, the Moon blocks only part of the direct sunlight."},
+        {"q":"What would make a fair comparison of shadow edges at two blocker positions?","choices":["Use a different lamp at each position.","Keep the same lamp and paper positions.","Use a different cardboard shape at each position."],"answer":1,"why":"Holding the other parts still makes distance from the paper the main change."},
+        {"q":"Why can photographs from totality show the corona more clearly?","choices":["The Moon makes the corona brighter.","The corona gets much hotter during totality.","The Moon hides the much brighter face of the Sun."],"answer":2,"why":"Blocking the glare reveals faint light that is usually hard to separate from it."},
+        {"q":"With a broad lamp and screen fixed, move a flat blocker almost against the screen. What happens to the partially lit strip?","choices":["It usually gets narrower.","It usually gets wider.","It stays the same width whatever the distance."],"answer":0,"why":"Near the screen, rays passing opposite edges of the light source have less distance to spread apart."}
+      ],
+      "howWeKnow":[
+        "Ray diagrams show why a broad lamp sends direct light into part of a shadow.",
+        "NASA's 2024 eclipse visualization uses science data to trace the Moon's shadow across Earth.",
+        "Eclipse photographs reveal fine structures in the corona, and a NASA probe takes measurements to study how it heats."
+      ],
+      "openQuestion":"How much do waves and sudden rearrangements of magnetic fields each contribute to heating different parts of the corona?",
+      "sources":[
+        {"title":"Time and Date: Umbra, Penumbra, and Antumbra","url":"https://www.timeanddate.com/eclipse/shadows.html"},
+        {"title":"NASA Science: 2024 Total Solar Eclipse","url":"https://science.nasa.gov/eclipses/future-eclipses/eclipse-2024/"},
+        {"title":"OpenStax Physics: Reflection","url":"https://openstax.org/books/physics/pages/16-1-reflection"},
+        {"title":"NASA Science: Visible Light","url":"https://science.nasa.gov/ems/09_visiblelight/"},
+        {"title":"NASA Science: Sun Facts","url":"https://science.nasa.gov/sun/facts/"},
+        {"title":"NASA Goddard Space Flight Center: Parker Solar Probe","url":"https://science.gsfc.nasa.gov/670/projects/147/"},
+        {"title":"Magnetic Reconnection as the Driver of the Solar Wind","url":"https://ntrs.nasa.gov/citations/20230000071"}
+      ]
+    }
+  },
+  "light-bounces": {
+    "2": {
+      "sections":{
+        "s1":[
+          "A mirror can show the side of a toy that faces away from you.",
+          "Light from that side reaches the mirror first.",
+          "The mirror sends some of that light on to your eyes.",
+          "The picture you see is a reflection."
+        ],
+        "s2":[
+          "A ray is a line that shows the path light travels.",
+          "Draw an imaginary line sticking straight out from where the ray hits the mirror.",
+          "The ray departs on the other side of that line at the same angle.",
+          "Turning the mirror turns that measuring line and changes where the ray goes."
+        ],
+        "s3":[
+          "A still pond can show a sharp picture of buildings along its edge.",
+          "Ripples tilt small patches of the pond in different directions.",
+          "Those tilted patches send light along different paths.",
+          "The picture stretches and breaks up as the ripples move."
+        ],
+        "s4":[
+          "Set a child-safe mirror on a table in ordinary room light.",
+          "Keep a toy still in front of the mirror.",
+          "Look from one spot and turn the mirror a little.",
+          "Notice when the toy's picture moves out of view.",
+          "The toy still sends light to the mirror, but less may reach your eyes."
+        ],
+        "s5":[
+          "Even a sheet of white paper reflects light.",
+          "Its bumpy surface can scatter light, sending it in many directions.",
+          "That spread lets several people read the same page from different spots.",
+          "A smooth mirror keeps the paths more orderly, so you can see a picture."
+        ]
+      },
+      "words":{
+        "reflection":"light bouncing back from a surface, or the image that light makes",
+        "ray":"a line showing the direction light travels",
+        "scatter":"to spread light in different directions"
+      },
+      "quiz":[
+        {"q":"What path lets you see a toy in a mirror?","choices":["Light travels from the toy to the mirror and then to your eyes.","Light travels from your eyes to the toy and then to the lamp.","Light travels from the mirror to the lamp and stops there."],"answer":0,"why":"Light reflected by the toy bounces off the mirror toward you."},
+        {"q":"The toy stays still, but turning the mirror makes its image leave your view. Why?","choices":["The toy has stopped receiving room light.","The reflected light now goes in a different direction.","The image moved farther away but stayed in the same direction."],"answer":1,"why":"Turning the mirror changes the path of the reflected light."},
+        {"q":"Why does a rippled pond show a less steady picture than a still one?","choices":["Ripples make the reflected light dimmer everywhere by the same amount.","The whole pond tilts together each time a ripple passes.","Moving patches of water keep changing the paths of reflected light."],"answer":2,"why":"Each moving patch tilts and redirects the light that hits it."},
+        {"q":"Why can people at different seats all see light from the same white page?","choices":["The paper sends light out in many directions.","The page sends all light back along a single path.","The lettering gives off its own light."],"answer":0,"why":"Light scattered from the page can travel toward several seats."}
+      ],
+      "howWeKnow":[
+        "OpenStax uses diagrams to trace light paths from smooth and rough surfaces.",
+        "The paths show why mirrors give pictures but pages are visible from many spots."
+      ],
+      "openQuestion":"",
+      "sources":[
+        {"title":"OpenStax Physics: Reflection","url":"https://openstax.org/books/physics/pages/16-1-reflection"}
+      ]
+    },
+    "3": {
+      "sections":{
+        "s1":[
+          "A ray is a line that represents the direction light travels.",
+          "Light from one spot on a toy can reach a mirror along several rays.",
+          "After reflection, some of those rays can enter your eye.",
+          "A virtual image appears at a place from which reflected rays seem to come.",
+          "The reflected rays do not actually pass through that apparent location.",
+          "Tracing those rays backward makes the image appear behind the mirror."
+        ],
+        "s2":[
+          "The normal is a line at right angles to a surface where a ray strikes.",
+          "The angle of incidence is the angle between the incoming ray and the normal.",
+          "The outgoing ray makes an equal angle with the normal on the other side.",
+          "A ray arriving 30 degrees from the normal leaves 30 degrees from it.",
+          "A ray arriving along the normal heads straight back along its incoming path."
+        ],
+        "s3":[
+          "Specular reflection is an orderly bounce from a smooth surface, like a quiet pond.",
+          "The direction of the reflected rays preserves enough of their pattern to show a picture.",
+          "Diffuse reflection spreads light in many directions after it strikes an uneven surface.",
+          "Each tiny patch directs light according to its own surface tilt.",
+          "Paper therefore sends light toward many viewers without showing a clear mirror image."
+        ],
+        "s4":[
+          "Set up a child-safe flat mirror and place a toy 10 centimeters from it.",
+          "Measure straight out from the mirror's surface.",
+          "The toy's image should appear 10 centimeters behind that surface.",
+          "Move the toy 5 centimeters farther from the mirror.",
+          "The image appears to move 5 centimeters farther behind the mirror."
+        ],
+        "s5":[
+          "A curved telescope mirror uses its changing surface tilt to direct light toward a common region.",
+          "The European Southern Observatory plans a 39-meter main mirror for its Extremely Large Telescope in Chile.",
+          "Its large collecting surface will be assembled from 798 pieces.",
+          "The individual pieces must be lined up so they reflect light like one curved mirror.",
+          "Some telescope designs include flexible mirrors that correct tiny distortions in light paths."
+        ]
+      },
+      "words":{
+        "ray":"a line used to represent the direction light travels",
+        "virtual image":"an image at a place rays seem to come from, without actually coming from there",
+        "normal":"a line at right angles to the surface where a ray hits",
+        "angle of incidence":"the angle between arriving light and the normal",
+        "specular reflection":"an orderly bounce from a smooth surface",
+        "diffuse reflection":"a bounce that spreads light in many directions from an uneven surface"
+      },
+      "quiz":[
+        {"q":"A ray strikes a flat mirror at 40 degrees to the normal. How will it leave?","choices":["At 50 degrees to the normal","At 40 degrees to the normal on the other side","Along the normal"],"answer":1,"why":"The incoming and outgoing angles are equal when both are measured from the normal."},
+        {"q":"A toy is moved from 10 to 15 centimeters in front of a flat mirror. Where will its image appear?","choices":["10 centimeters behind the mirror","5 centimeters behind the mirror","15 centimeters behind the mirror"],"answer":2,"why":"The virtual image appears as far behind a flat mirror as the toy is in front."},
+        {"q":"Why does matte paper stay readable from more angles than a mirror image of the same page?","choices":["Differently tilted patches on the paper send reflected light in many directions.","The paper bends all rays toward a single spot.","Rough paper does not follow the equal-angle rule at its small patches."],"answer":0,"why":"The equal-angle rule still holds locally, but many different surface tilts spread the reflected rays."},
+        {"q":"What might happen if one piece of a large telescope mirror tilts away from its correct position?","choices":["Its light still arrives at the same spot but gets there sooner.","Some light misses the region where the other pieces send it.","The entire image shifts without losing sharpness."],"answer":1,"why":"Changing a piece's tilt changes where its reflected rays go."},
+        {"q":"Two pond patches have different tilts. Why can the same building appear broken up across them?","choices":["One patch changes the colors of all reflected rays.","Each patch reflects light in the same direction regardless of its tilt.","The patches send rays toward your eyes from different parts of the building."],"answer":2,"why":"The different tilts change which reflected paths reach the same viewer."}
+      ],
+      "howWeKnow":[
+        "OpenStax ray diagrams predict both the equal angles of reflection and the apparent position of a mirror image.",
+        "The European Southern Observatory explains how hundreds of accurately positioned segments will work together as one main mirror.",
+        "NASA's Roman coronagraph design describes using flexible mirrors to correct distortions that hide faint planets."
+      ],
+      "openQuestion":"How steadily can flexible mirrors cancel distortions during long space telescope observations of faint planets next to bright stars?",
+      "sources":[
+        {"title":"OpenStax Physics: Reflection","url":"https://openstax.org/books/physics/pages/16-1-reflection"},
+        {"title":"European Southern Observatory: ELT Primary Mirror","url":"https://elt.eso.org/mirror/M1/"},
+        {"title":"NASA Science: Roman Coronagraph","url":"https://science.nasa.gov/mission/roman-space-telescope/coronagraph/"}
+      ]
+    }
+  }
+}

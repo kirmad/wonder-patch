@@ -1,0 +1,205 @@
+{
+  "digest": "1979d299b92ad67f186da0053c14dd75adee7f378d6bb22f6550bbebe039df6d",
+  "entries": {
+    "blue-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Blue Shark",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/prionace-glauca/"
+        },
+        {
+          "title": "Wikipedia: Blue shark, including navigation and reproduction accounts",
+          "url": "https://en.wikipedia.org/wiki/Blue_shark"
+        },
+        {
+          "title": "WoRMS API: accepted Prionace glauca record and classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/105801"
+        }
+      ],
+      "fixes": [
+        "Clarified that the camouflage question concerns a view from below, and specified the observer's position in the upside-down comparison; the museum describes countershading.",
+        "Made yolk-sac placental development clearer, consistent with the museum's reproductive account and Wikipedia's yolk-sac placenta description.",
+        "Replaced weak quiz distractors while retaining varied answer positions and reasoning-based Level 3 questions.",
+        "Aligned Level 2 howWeKnow with the birth, development, and tracking evidence actually used."
+      ],
+      "uncertain": [
+        "Litter maxima disagree: the museum reports up to 80 pups, while Wikipedia reports up to 135. Retained the museum's approximately 30-pup average rather than choosing an unsupported universal maximum.",
+        "The navigation account supports sustained headings but does not establish which cue caused them; magnetic guidance remains a proposed explanation."
+      ],
+      "level1Differences": [
+        "Replace 'magnetic pull' with 'magnetic field' and retain tentative wording: the navigation account proposes a directional cue, not attraction toward a destination.",
+        "The more-than-100-pup statement and quiz agree with Wikipedia but exceed the museum's stated maximum of 80; attach a specific supporting reference or avoid presenting the disputed maximum as settled."
+      ]
+    },
+    "lemon-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Lemon Shark",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/negaprion-brevirostris/"
+        },
+        {
+          "title": "Wikipedia: Lemon shark, including electroreception, nurseries, and social behavior",
+          "url": "https://en.wikipedia.org/wiki/Lemon_shark"
+        },
+        {
+          "title": "WoRMS API: accepted Negaprion brevirostris record and classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/105800"
+        }
+      ],
+      "fixes": [
+        "Replaced an overly agnostic account of grouping with the reported social preference beyond shared habitat; added the reported age-related exception to size matching.",
+        "Explained the actual side-fin difference from sicklefin lemon sharks rather than merely telling readers to inspect the fins; the museum's two species accounts support the comparison.",
+        "Made behavior evidence explicit in howWeKnow and improved camouflage, electroreception, and identification distractors."
+      ],
+      "uncertain": [
+        "The publisher route for the juvenile social-preference paper did not expose readable article text, and alternative metadata lacked its abstract. Behavioral findings are limited to the independently read Wikipedia synthesis, not claimed as a direct reading of that experiment.",
+        "The relative contributions of shelter and social preference in particular wild nurseries are not resolved by the sources read."
+      ],
+      "level1Differences": [
+        "Replace the glossary's unqualified 'safe place' definition of nursery with habitat used by young sharks; the museum identifies larger sharks as predators of juveniles.",
+        "Qualify 'Many lemon sharks live for 25 to 30 years' as an uncertain longevity estimate: Wikipedia explicitly calls lifespan unknown, while the museum gives an approximately 27-year maximum estimate."
+      ]
+    },
+    "sicklefin-lemon-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Sicklefin Lemon Shark",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/negaprion-acutidens/"
+        },
+        {
+          "title": "Wikipedia: Sicklefin lemon shark, including Aldabra recaptures and cleaner-fish observations",
+          "url": "https://en.wikipedia.org/wiki/Sicklefin_lemon_shark"
+        },
+        {
+          "title": "Crossref publisher-deposited abstract: Monitoring juvenile sicklefin lemon sharks using unmanned aerial vehicles",
+          "url": "https://api.crossref.org/works/10.1038/s41598-025-21142-y"
+        },
+        {
+          "title": "WoRMS API: accepted Negaprion acutidens record and classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/217356"
+        }
+      ],
+      "fixes": [
+        "Added the yolk-sac nutrient connection to deepen the reproductive mechanism, as described in the species account.",
+        "Clarified the parasite definition and revised reef-flat, gill-pumping, and alternative-prey quiz choices.",
+        "Replaced the drone-paper citation with the actual readable Crossref abstract source; its lagoon concentration of newborns and farther-offshore larger juveniles support the retained Dongsha comparison."
+      ],
+      "uncertain": [
+        "The Nature landing response did not expose readable article content; Dongsha claims were checked against the publisher-deposited abstract, not the full methods or numerical results.",
+        "Aldabra's over-90-percent result concerns recaptured sharks within two kilometers of tagging locations; it cannot establish continuous residence or movements of sharks never recaptured.",
+        "Museum and Wikipedia upper litter bounds differ, at 14 and 13 respectively; neither level adds an exact litter maximum."
+      ],
+      "level1Differences": [
+        "Clarify 'stop breathing for two minutes' as an observed pause in gill ventilation during cleaning. Wikipedia reports pauses up to 150 seconds; this does not mean the shark stops needing oxygen."
+      ]
+    },
+    "blacktip-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Blacktip Shark",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/carcharhinus-limbatus/"
+        },
+        {
+          "title": "Wikipedia: Blacktip shark, including regional diets and nursery fidelity",
+          "url": "https://en.wikipedia.org/wiki/Blacktip_shark"
+        },
+        {
+          "title": "NOAA Fisheries: Atlantic Blacktip Shark",
+          "url": "https://www.fisheries.noaa.gov/species/atlantic-blacktip-shark"
+        },
+        {
+          "title": "Crossref publisher-deposited abstract: Seasonal abundance and spatial distribution of blacktip sharks in southeast Florida",
+          "url": "https://api.crossref.org/works/10.3389/fmars.2026.1938996"
+        },
+        {
+          "title": "WoRMS API: accepted Carcharhinus limbatus record and classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/105793"
+        }
+      ],
+      "fixes": [
+        "Corrected Level 3's seafloor-depth restriction to use of the upper approximately 30 meters of the water column; the museum explicitly includes travel over deep water.",
+        "Connected the continental-shelf definition to the habitat account.",
+        "Added independently read NOAA and migration-abstract references to both levels; aerial observations support the regional winter grouping claim.",
+        "Replaced an uncorroborated leap-to-remove-attached-fish claim with the museum-supported anal-fin identification comparison.",
+        "Improved nursery, leap, migration, and species-identification distractors and made the aerial and nursery evidence explicit in Level 2 howWeKnow."
+      ],
+      "uncertain": [
+        "The migration study was read as a publisher-deposited abstract, not a full article; retained only its supported regional seasonal pattern.",
+        "The independently read museum, NOAA, and research-abstract evidence did not establish the attached-fish-removal explanation for leaping."
+      ],
+      "level1Differences": [
+        "Revise 'Most stay in water less than 100 feet deep' to 'often swim in the upper 100 feet': the museum describes position in the water column, including over deeper seabeds.",
+        "Give regional scope to typical litter numbers: NOAA reports Atlantic averages of three pups and Gulf averages of four to five, so four to seven should not be taught as a region-independent norm.",
+        "The suggestion that jumping shakes off attached fish needs a directly supporting observation or reference; it was not independently corroborated in the sources read for this check."
+      ]
+    },
+    "spinner-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Spinner Shark",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/carcharhinus-brevipinna/"
+        },
+        {
+          "title": "Wikipedia: Spinner shark, including feeding, newborn growth, and regional reproduction",
+          "url": "https://en.wikipedia.org/wiki/Spinner_shark"
+        },
+        {
+          "title": "WoRMS API: accepted Carcharhinus brevipinna record and classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/105788"
+        }
+      ],
+      "fixes": [
+        "Specified the museum's South African newborn range of 60 to 80 centimeters so readers can evaluate the 70-centimeter comparison rather than merely being told the ranges overlap.",
+        "Improved newborn-identification, bay-habitat, and underwater-feeding distractors; retained the newborn-versus-adult distinction in fin markings."
+      ],
+      "uncertain": [
+        "Newborn size estimates differ between the museum and Wikipedia's regional accounts. Retained explicit museum attribution rather than treating one reported range as universal."
+      ],
+      "level1Differences": [
+        "Change 'Young spinner sharks have plain fins' and the matching quiz wording to 'newborn spinner sharks': the museum describes unmarked neonates, and its blacktip account says spinner anal-fin markings develop several months after birth.",
+        "Replace the absolute 'thin teeth cannot slice' with teeth adapted mainly for gripping small prey; the museum describes some finely serrated upper teeth, and Wikipedia contrasts grasping with cutting rather than asserting total inability."
+      ]
+    },
+    "dusky-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Dusky Shark",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/carcharhinus-obscurus/"
+        },
+        {
+          "title": "Wikipedia: Dusky shark, including maternal liver reserves and regional life history",
+          "url": "https://en.wikipedia.org/wiki/Dusky_shark"
+        },
+        {
+          "title": "Crossref publisher-deposited abstract: Dusky sharks undertake large-scale migrations between tropical and temperate ecosystems",
+          "url": "https://api.crossref.org/works/10.1139/cjfas-2017-0313"
+        },
+        {
+          "title": "WoRMS API: accepted Carcharhinus obscurus record and classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/105796"
+        }
+      ],
+      "fixes": [
+        "Explained cartilage in plain words at the first introduction of cartilaginous fish.",
+        "Scoped the receiver explanation to acoustic detections rather than implying all tracking methods provide locations only near listening stations.",
+        "Corrected the survey-coverage question to concern missed visits within the northern study area, matching the research abstract.",
+        "Replaced the inaccessible publisher citation with the readable Crossref abstract; verified that 2,000 to 3,000 kilometers denotes round trips by several larger Western Australian sharks, not one-way or worldwide movements.",
+        "Improved identification, newborn-energy, nursery, and slow-replacement distractors and aligned Level 2 howWeKnow with evidence used."
+      ],
+      "uncertain": [
+        "The museum reports 18 to 22 months of gestation, while Wikipedia reports 22 to 24 months. Kept the museum-attributed Level 3 estimate and the less precise Level 2 wording.",
+        "The migration publisher returned HTTP 403; verification used its publisher-deposited Crossref abstract, not the full paper or receiver-level data."
+      ],
+      "level1Differences": [
+        "Qualify or remove 'one of the longest waits of any animal': the museum supports a long 18-to-22-month shark pregnancy, not an unqualified ranking across all animals.",
+        "Treat the roughly two-year pregnancy as an estimate rather than a fixed duration; the independently read museum and Wikipedia accounts give different ranges."
+      ]
+    }
+  }
+}

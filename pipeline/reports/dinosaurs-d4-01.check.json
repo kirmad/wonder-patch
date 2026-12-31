@@ -1,0 +1,91 @@
+{
+  "astigmasaura": {
+    "checked": true,
+    "fixes": [
+      "Bent knees helped inspire part of its name -> explicitly identify Astigmasaura genuflexa and explain that genuflexa refers to the knees; update the quiz to distinguish the species name from the genus name. Source: https://en.wikipedia.org/wiki/Astigmasaura (English Wikipedia API extract).",
+      "Cretaceous -> Late Cretaceous in the chapter and fact card, following the discovery paper's upper Cenomanian attribution rather than Wikipedia's conflicting Early Cretaceous claim. Source: https://bicyt.conicet.gov.ar/fichas/produccion/en/12785556"
+    ],
+    "unsure": [
+      "The fetched English Wikipedia extract calls the Huincul material Early Cretaceous/Albian, but the 2025 discovery paper explicitly identifies upper Cenomanian rocks. The topic follows the primary paper and gives no unsupported exact numerical age.",
+      "No neck or skull is preserved; four-legged walking and plant eating remain cautious inferences from relatives, not directly preserved behavior. The API extract confirms twenty tail vertebrae, both feet, articulation, locality, and the bent hindlimbs."
+    ]
+  },
+  "ruixinia": {
+    "checked": true,
+    "fixes": [
+      "Fossil: a trace or part of something from long ago -> a preserved part or sign of life from long ago, excluding ordinary old objects. Source: https://www.nhm.ac.uk/discover/what-is-a-fossil.html",
+      "Sources without a glossary reference -> add the Natural History Museum fossil explanation. The English Wikipedia API extract independently confirms the fused rodlike tail tip, at least fifty-two tail bones, at least fifteen neck bones, neck over four meters, Early Cretaceous age, and Liaoning locality. Sources: https://en.wikipedia.org/wiki/Ruixinia ; https://www.nhm.ac.uk/discover/what-is-a-fossil.html"
+    ],
+    "unsure": [
+      "Closest relationships vary between published analyses, including titanosaur and euhelopodid placements; retain the simple disagreement statement.",
+      "The exact plants eaten and the tail tip's function are not established by the fetched evidence. The discovery-paper page blocked direct access; numerical anatomy was checked against the freshly fetched English Wikipedia API text."
+    ]
+  },
+  "bonitasaura": {
+    "checked": true,
+    "fixes": [
+      "Sharp edge behind its front teeth wording -> original raised-jaw-edge introduction and fresh chapter wording, preserving the anatomical relationship. Sources: https://en.wikipedia.org/wiki/Bonitasaura (English Wikipedia API extract); https://www.app.pan.pl/article/item/app20100011.html",
+      "Lower jaw: the bone at the bottom of the mouth -> the bones along the bottom of the mouth; a dinosaur's lower jaw includes more than one bone. Source: https://www.app.pan.pl/article/item/app20100011.html",
+      "Only the discovery paper listed as anatomical support -> add the accessible 2011 skull study confirming the square jaw and partial skull material. Source: https://www.app.pan.pl/article/item/app20100011.html"
+    ],
+    "unsure": [
+      "The hard jaw covering and its proposed plant-cutting role are reconstructions, not preserved soft tissue; retain may and might in the chapter and quiz.",
+      "Exact food plants are unknown. The fetched Wikipedia API text supports the peg-like teeth, sharp ridge, La Bonita name, Patagonian locality, Late Cretaceous age, and partial skeleton."
+    ]
+  },
+  "borealosaurus": {
+    "checked": true,
+    "fixes": [
+      "A tooth nearby/near the tail bone -> a tooth from the same place; rewrite the quiz and explanation to avoid asserting undocumented distance between finds. The original paper provisionally refers a tooth from the same locality and horizon. Source: https://www.academia.edu/10094549/A_titanosaurian_sauropod_dinosaur_with_opisthocoelous_caudal_vertebrae_from_the_early_Late_Cretaceous_of_Liaoning_Province_China (search-indexed original-paper abstract and text).",
+      "Relatives: animals that belong to the same family group -> animals linked through their shared family history, avoiding a misleading restriction to one taxonomic family. Sources: https://en.wikipedia.org/wiki/Borealosaurus (English Wikipedia API extract); https://www.nhm.ac.uk/discover/dino-directory/body-shape/sauropod/gallery.html"
+    ],
+    "unsure": [
+      "The tooth's attribution is provisional; the text and quiz retain might. The article page blocked direct access, but its original abstract and referred-material passage were available through search.",
+      "The full size and exact food plants cannot be established from the fragmentary remains. The fetched Wikipedia API extract and indexed original paper support Late Cretaceous Liaoning provenance and the diagnostic opisthocoelous tail vertebra, meaning a convex front and concave rear."
+    ]
+  },
+  "brachytrachelopan": {
+    "checked": true,
+    "fixes": [
+      "Sauropod: a kind of dinosaur that walked on four legs -> a plant-eating dinosaur with four legs and a long tail, adding useful distinguishing traits without falsely requiring a long neck in this exceptional animal. Source: https://www.nhm.ac.uk/discover/dino-directory/body-shape/sauropod/gallery.html",
+      "Sources without a sauropod glossary reference -> add the Natural History Museum sauropod overview. Checked the short neck against the original paper's abstract and the museum entry; checked eight preserved neck bones, associated ribs/back bones, articulation, fusion, and the shepherd's lost-sheep discovery against the English Wikipedia API extract. Sources: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:15931221&format=json&resultType=core ; https://en.wikipedia.org/wiki/Brachytrachelopan ; https://www.nhm.ac.uk/discover/dino-directory/brachytrachelopan.html"
+    ],
+    "unsure": [
+      "Low browsing is inferred from neck anatomy, not a preserved meal; retain suggests and probably.",
+      "The museum page labels its age Mid Jurassic while also giving 150 million years. The original paper explicitly says latest Jurassic; retain Late Jurassic in the topic."
+    ]
+  },
+  "brasilotitan": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "The fetched English Wikipedia API extract and original-paper abstract assign different finer ages to the fossil-bearing formation; retain only the agreed Late Cretaceous, with no numerical age. Sources: https://en.wikipedia.org/wiki/Brasilotitan ; https://mapress.com/zt/article/view/zootaxa.3701.3.1",
+      "The original abstract confirms the L-shaped lower jaw, inward twist, neck vertebrae, claw, and Presidente Prudente/Sao Paulo locality; the Wikipedia API text additionally confirms roadside discovery and squared snout. The exact food plants are not established, so the existing cautious diet wording remains."
+    ]
+  },
+  "bravasaurus": {
+    "checked": true,
+    "fixes": [
+      "Generic thighbone comparison as the size explanation -> scientists use limb bones to estimate body size, with bones suggesting a small adult size. This matches the primary paper's limb-based mass estimate and cautious maturity inference. Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC7591563/",
+      "Publisher URL inaccessible during checking -> list the accessible PubMed Central copy of the same discovery paper. Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC7591563/"
+    ],
+    "unsure": [
+      "The eggs cannot securely be assigned to Bravasaurus rather than another titanosaur; retain that uncertainty.",
+      "Adult status is inferred from bone fusion, so the revised text says suggests. Independently fetched Wikipedia API text and the full primary paper support two partial specimens, skull/neck/back/tail/thigh material, smaller size than Punatitan, Late Cretaceous La Rioja provenance, and the Laguna Brava name."
+    ]
+  },
+  "brontomerus": {
+    "checked": true,
+    "fixes": [
+      "A wide hip bone gave Brontomerus its thunderous name -> concrete summary describing the wide front of the hip bone. Sources: https://en.wikipedia.org/wiki/Brontomerus (English Wikipedia API extract); https://www.app.pan.pl/article/item/app20100073.html",
+      "The wide front offered room for big leg muscles -> explicitly say the bone suggests big muscles, distinguishing inference from preserved muscle tissue. Source: https://www.app.pan.pl/article/item/app20100073.html",
+      "Bones from at least two animals implicitly assigned together -> explain they were found together but might not all belong to Brontomerus, matching the paper's tentatively referred specimens. Source: https://www.app.pan.pl/article/item/app20100073.html",
+      "PDF-only source -> accessible original-paper abstract page. Source: https://www.app.pan.pl/article/item/app20100073.html"
+    ],
+    "unsure": [
+      "Scientists have questioned whether the fragmentary type bone diagnoses a distinct genus; retain the disagreement statement supported by the Wikipedia API extract.",
+      "Muscle function is inferred and incomplete; the paper says precise interpretation requires additional bones. Retain may and the explicit unknown rather than claiming kicking or speed.",
+      "The fetched sources confirm the thunder-thighs meaning, Early Cretaceous eastern Utah provenance, at least two individuals, smaller individual's type hip bone, and absence of leg bones. They do not establish that all associated bones represent the same species."
+    ]
+  }
+}

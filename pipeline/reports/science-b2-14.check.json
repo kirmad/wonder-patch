@@ -1,0 +1,63 @@
+{
+  "lens-focal-length": {
+    "checked": true,
+    "fixes": [
+      "Unspecified thin convex lenses and parallel incoming lines -> thin glass lenses in air, with parallel rays near their centers; this makes the simple focusing sketch's assumptions explicit. Sources: https://en.wikipedia.org/wiki/Focal_length ; https://openstax.org/books/physics/pages/16-3-lenses",
+      "Generic thin-lens distance definition and quiz -> explicitly thin convex lens distance definition and quiz; diverging focal lengths also have a negative sign in the usual convention. The real-focus fact now refers to the depicted parallel rays, not every light source. Sources: https://en.wikipedia.org/wiki/Focal_length ; https://openstax.org/books/physics/pages/16-3-lenses"
+    ],
+    "unsure": []
+  },
+  "relativity-and-time": {
+    "checked": true,
+    "fixes": [
+      "Unqualified speedy round trip -> explicitly sets aside gravitational clock effects, so the traveling clock's smaller elapsed time follows from the intended motion-only example. Source: https://en.wikipedia.org/wiki/Time_dilation",
+      "A tiny part of a clock moves faster -> scientists made one clock's atom move faster; the lab example now identifies the moving object and describes the completed experiment in the past tense. NIST used a charged aluminum atom. Source: https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale",
+      "A difference in how fast clocks count time -> a difference in time measured by matching clocks; this connects the glossary to compared elapsed times, rather than suggesting a clock feels slow locally. Source: https://en.wikipedia.org/wiki/Time_dilation"
+    ],
+    "unsure": []
+  },
+  "curved-spacetime": {
+    "checked": true,
+    "fixes": [
+      "Spacetime does not sag into another space -> the sketch does not show all of spacetime, and spacetime needs no outside space to curve into; this states the rubber-sheet model's limitation without making a claim about whether additional dimensions exist. The 1915 date, light-path comparison, stretched galaxy images, ring example, glossary, and quiz answers agree with the fetched sources. Sources: https://en.wikipedia.org/wiki/General_relativity ; https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubbles-gravitational-lenses/"
+    ],
+    "unsure": []
+  },
+  "photons": {
+    "checked": true,
+    "fixes": [
+      "A sensor click and every click proving caught light -> an absorption signal that can mark one photon, with an explicit warning about signals without light; the quiz now asks about a signal rather than an unexplained sound. Added the detector source. Source: https://www.nist.gov/noac/technology/quantum-optics-and-radiometry/superconductive-nanowire-single-photon-detectors",
+      "Point to a shadow's brighter side -> point to a brighter spot nearby; this avoids suggesting that the shadow itself must contain a bright side. The energy-transfer example, blue-versus-red answer, radio photons, vacuum speed, electrical neutrality, and glossary agree with the fetched sources. Sources: https://en.wikipedia.org/wiki/Photon ; https://www.energy.gov/science/doe-explainsphotons"
+    ],
+    "unsure": []
+  },
+  "wave-particle-duality": {
+    "checked": true,
+    "fixes": [
+      "Two-opening example without a path-measurement condition -> explicitly no sensor checking which opening each electron uses; measuring which path removes the stated interference pattern. Source: https://en.wikipedia.org/wiki/Wave%E2%80%93particle_duality",
+      "Draw two bands -> draw several bands with fewer dots between them; two openings do not mean only two interference bands. Added that pencil dots model the result rather than perform the experiment. Individual detections, the accumulated pattern, ripple comparison, glossary, and quiz answers agree with the fetched accounts. Sources: https://en.wikipedia.org/wiki/Wave%E2%80%93particle_duality ; https://physicsworld.com/a/the-double-slit-experiment/"
+    ],
+    "unsure": []
+  },
+  "quantum-energy-levels": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "investigable-questions": {
+    "checked": true,
+    "fixes": [
+      "Two bench checks without a weather condition -> checks on the same day with steady sunshine; this makes the intended time comparison clearer without promising a particular shade result. Sources: https://en.wikipedia.org/wiki/Research_question ; https://undsci.berkeley.edu/understanding-science-101/how-science-works/observation-beyond-our-eyes/",
+      "Drawings can show when shade changes -> drawings show shade at those two times; two observations do not identify all intervening changes or their cause. The observation meaning and quiz answers remain consistent with the distinction between observations and explanations. Source: https://undsci.berkeley.edu/understanding-science-101/how-science-works/observation-beyond-our-eyes/"
+    ],
+    "unsure": []
+  },
+  "testable-hypotheses": {
+    "checked": true,
+    "fixes": [
+      "An idea you can check -> an explanation that evidence can help test; the summary now matches the more precise glossary and distinguishes a hypothesis from any guess. Sources: https://en.wikipedia.org/wiki/Hypothesis ; https://undsci.berkeley.edu/understanding-science-101/how-science-works/testing-scientific-ideas/",
+      "Compare spots after ten seconds -> give each spot ten seconds, then compare their sizes; this makes equal observation intervals explicit even when drops land separately. Ten seconds is an activity setting, not a claimed absorption time. Folding slowing spreading remains a proposed explanation, not an asserted result; the prediction, glossary, revision advice, and quiz answers are consistent with evidence-based testing. Source: https://undsci.berkeley.edu/understanding-science-101/how-science-works/testing-scientific-ideas/"
+    ],
+    "unsure": []
+  }
+}

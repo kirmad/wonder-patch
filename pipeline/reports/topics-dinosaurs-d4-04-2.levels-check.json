@@ -1,0 +1,116 @@
+{
+  "digest": "ba3351f86fbaad74d4ad16bf51d61aa5ad22cf4bb0b9da817db03c1056a5cbc6",
+  "entries": {
+    "dyslocosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Dyslocosaurus fossil history (Wikipedia, read through the text API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Dyslocosaurus&format=json"
+        },
+        {
+          "title": "A specimen-level phylogenetic analysis and taxonomic revision of Diplodocidae (Tschopp and colleagues, 2015)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4393826/fullTextXML"
+        },
+        {
+          "title": "Sauropod body plan and plant diet (Wikipedia, read through the text API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Sauropoda&format=json"
+        }
+      ],
+      "fixes": [
+        "Added an independently read general sauropod reference supporting the explicitly inferred plant diet and four-legged stance."
+      ],
+      "uncertain": [
+        "Tschopp and colleagues (2015) report no field notes and doubtful association among the limb bones; neither the exact locality nor the geological age is secure.",
+        "The 2015 analysis excluded the doubtful toe phalanx because of preservation and color differences, and explicitly treated the family placement as preliminary. The original high claw count remains uncertain."
+      ],
+      "level1Differences": []
+    },
+    "dzharatitanis": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "First rebbachisaurid sauropod dinosaur from Asia (Averianov and Sues, 2021)",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0246620"
+        },
+        {
+          "title": "Re-evaluation of the phylogenetic position of Dzharatitanis kingi (Lerzo and colleagues, 2021; CONICET abstract)",
+          "url": "https://bicyt.conicet.gov.ar/fichas/produccion/en/9401530"
+        },
+        {
+          "title": "Sauropod body plan and plant diet (Wikipedia, read through the text API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Sauropoda&format=json"
+        }
+      ],
+      "fixes": [
+        "Added the original paper's 9.8-centimeter front-to-back centrum measurement, explicitly limiting it to part of one vertebra rather than the tail or animal.",
+        "Explained sauropods in the Level 3 sections and simplified titanosaur definitions without changing the tentative classification.",
+        "Attributed the Level 2 reassignment to the independently read later study, clarified that no skull or teeth are known, and replaced the unread Dzharatitanis Wikipedia citation with independently read evidence."
+      ],
+      "uncertain": [
+        "Averianov and Sues (2021) identify the isolated vertebra as probably the first tail vertebra, not a securely established position in a connected tail.",
+        "Lerzo and colleagues (2021) favor titanosaur and possible lognkosaur relationships but request more complete evidence. Feeding details and close relationships cannot be established from this bone alone."
+      ],
+      "level1Differences": []
+    },
+    "elaltitan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Elaltitan preserved skeleton, anatomy, and size comparisons (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Elaltitan"
+        },
+        {
+          "title": "A reappraisal of Argyrosaurus superbus, with a description of a new titanosaur genus (Mannion and Otero, 2012; abstract)",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1080/02724634.2012.660898"
+        },
+        {
+          "title": "Analisis estratigrafico y paleontologico del Cretacico Superior en la Cuenca del Golfo San Jorge: nueva unidad litoestratigrafica para el Grupo Chubut (Casal and colleagues, 2015)",
+          "url": "https://www.scielo.org.ar/scielo.php?script=sci_arttext&pid=S0004-48222015000100006"
+        },
+        {
+          "title": "Sauropod body plan and plant diet (Wikipedia, read through the text API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Sauropoda&format=json"
+        }
+      ],
+      "fixes": [
+        "Corrected the geological account in both levels: Mannion and Otero (2012) used the lower Bajo Barreal Formation, whereas Casal and colleagues (2015) include the southern Senguerr River locality and specimen PVL-4628 in their younger Lago Colhue Huapi Formation.",
+        "Specified the 2015 formation-wide Coniacian-to-Maastrichtian assignment without presenting it as an exact age for the individual skeleton.",
+        "Simplified the titanosaur definition, added the geological revision to Level 2 sources, and labeled the independently read OpenAlex material as an abstract."
+      ],
+      "uncertain": [
+        "The younger formation's broad age range does not independently date the precise layer containing Elaltitan; the sources disagree on the older rock-unit assignment.",
+        "The roughly 2.3-meter complete femur length is a comparison-based reconstruction, not a measurement of the surviving upper femur. Complete size estimates remain model-dependent.",
+        "The calcaneum is documented for this specimen, but its prevalence across titanosaurs remains an open anatomical question."
+      ],
+      "level1Differences": []
+    },
+    "epachthosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Epachthosaurus discovery, naming, and anatomy (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Epachthosaurus"
+        },
+        {
+          "title": "An articulated specimen of Epachthosaurus sciuttoi from the early Late Cretaceous Bajo Barreal Formation (Martinez and colleagues, 2004; abstract)",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1671/9.1"
+        },
+        {
+          "title": "Sauropod body plan and plant diet (Wikipedia, read through the text API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Sauropoda&format=json"
+        }
+      ],
+      "fixes": [
+        "Replaced unexplained sauropod terminology in the titanosaur definitions with a plain description of the group.",
+        "Added the independently read general sauropod reference for inferred diet and body plan, and identified the original skeleton study source as an abstract.",
+        "Verified the first 14 tail vertebrae with accessory joints, missing skull and neck, tuffaceous sandstone burial, and left-side distortion against the original study abstract."
+      ],
+      "uncertain": [
+        "Accessory joint geometry suggests constraints on motion but does not measure flexibility in the living tail.",
+        "The missing neck and skull prevent a direct estimate of feeding reach or identification of preferred plants."
+      ],
+      "level1Differences": []
+    }
+  }
+}

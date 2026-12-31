@@ -1,0 +1,190 @@
+{
+  "digest": "3b6e1d04576c854854dcc1df2079da6d56e9363f3446819e57faf60e7060fc21",
+  "entries": {
+    "what-is-technology": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Technology",
+          "url": "https://en.wikipedia.org/wiki/Technology"
+        },
+        {
+          "title": "Wikipedia: Pencil",
+          "url": "https://en.wikipedia.org/wiki/Pencil"
+        },
+        {
+          "title": "Wikipedia: Graphite",
+          "url": "https://en.wikipedia.org/wiki/Graphite"
+        },
+        {
+          "title": "Wikipedia: Raster graphics editor",
+          "url": "https://en.wikipedia.org/wiki/Raster_graphics_editor"
+        },
+        {
+          "title": "Wikipedia: Pixel",
+          "url": "https://en.wikipedia.org/wiki/Pixel"
+        },
+        {
+          "title": "Buckinghamshire Healthcare NHS Trust: Pencil grasp",
+          "url": "https://www.buckshealthcare.nhs.uk/cyp/pifs/pencil-grasp/"
+        },
+        {
+          "title": "W3C: Understanding Target Size (Minimum)",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html"
+        }
+      ],
+      "fixes": [
+        "Added pencil-core composition to Level 3, preserving the material explanation from Level 2; Pencil and Graphite support the clay mixture, abrasion, and carbon definition.",
+        "Added NHS evidence for individually chosen pencil grips and W3C evidence for larger controls reducing accidental selections; updated sources and evidence explanations."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "design-try-improve": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian National University: Paper Bridge Challenge",
+          "url": "https://science.anu.edu.au/engagement/science-lab-experiments-home-school/paper-bridge-challenge-science-strong-shapes"
+        },
+        {
+          "title": "Wikipedia: Engineering design process",
+          "url": "https://en.wikipedia.org/wiki/Engineering_design_process"
+        }
+      ],
+      "fixes": [
+        "Made equal-height supports explicit in both levels, retaining Level 1's useful setup instruction and keeping support geometry consistent during the ANU-style comparison."
+      ],
+      "uncertain": [
+        "ANU supports comparing flat and lengthwise-folded paper, not a universally best fold. The 15-centimeter span and quiz measurements are illustrative, not reported experimental results."
+      ],
+      "level1Differences": []
+    },
+    "first-try-models": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Prototype",
+          "url": "https://en.wikipedia.org/wiki/Prototype"
+        },
+        {
+          "title": "GOV.UK Service Manual: Making prototypes",
+          "url": "https://www.gov.uk/service-manual/design/making-prototypes"
+        },
+        {
+          "title": "Wikipedia: Engineering design process",
+          "url": "https://en.wikipedia.org/wiki/Engineering_design_process"
+        }
+      ],
+      "fixes": [
+        "Replaced irrelevant color distractors with plausible alternatives about rolling speed, rim height, and reaching tests. Correct answers still distinguish observed failure modes and separate design requirements, consistent with the prototype and design references."
+      ],
+      "uncertain": [
+        "The Prototype reference cautions that material differences can change performance. The proposed paper-tray trials do not establish the finished tray's durability or suitability for every user."
+      ],
+      "level1Differences": []
+    },
+    "tools-that-support-access": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "World Health Organization: Assistive technology",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/assistive-technology"
+        },
+        {
+          "title": "W3C Web Accessibility Initiative: Captions/Subtitles",
+          "url": "https://www.w3.org/WAI/media/av/captions/"
+        },
+        {
+          "title": "ASHA: Augmentative and Alternative Communication",
+          "url": "https://www.asha.org/public/speech/disorders/aac/"
+        },
+        {
+          "title": "United Spinal Association: Disability Etiquette",
+          "url": "https://unitedspinal.org/disability-etiquette/"
+        }
+      ],
+      "fixes": [
+        "Clarified the functional scope of assistive technology and why people may use it, following WHO rather than defining it as any helpful tool.",
+        "Retained WHO's independently verified estimate of more than 2.5 billion people needing at least one assistive product, without attaching an unnecessary publication-year claim.",
+        "Made caption accuracy and fallible speech recognition clearer. Replaced the source's missing-negation example with an original hypothetical number-confusion example and revised its reasoning question.",
+        "Added United Spinal's permission-before-touching guidance as direct support for respectful use of another person's mobility equipment."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "designing-for-reuse-and-recycling": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Reuse",
+          "url": "https://en.wikipedia.org/wiki/Reuse"
+        },
+        {
+          "title": "Wikipedia: Paper recycling",
+          "url": "https://en.wikipedia.org/wiki/Paper_recycling"
+        },
+        {
+          "title": "U.S. EPA: How Do I Recycle Common Recyclables",
+          "url": "https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables"
+        },
+        {
+          "title": "Wikipedia: Reusable packaging",
+          "url": "https://en.wikipedia.org/wiki/Reusable_packaging"
+        },
+        {
+          "title": "Wikipedia: Life-cycle assessment",
+          "url": "https://en.wikipedia.org/wiki/Life-cycle_assessment"
+        }
+      ],
+      "fixes": [
+        "Distinguished leftover food scraps from grease alone: EPA allows greasy pizza boxes after food removal, while local acceptance rules still control collection.",
+        "Replaced the broad recovery-rate label with a project-specific return rate and a stated collection period; aligned the glossary and quiz while preserving the distinction between returned and reusable boxes.",
+        "Expanded life-cycle scope to include raw materials and clarified that repeated use spreads initial material use across trips. Added packaging and life-cycle sources for whole-system comparisons.",
+        "Replaced an implausible liner-transformation distractor with a misconception about leaving the liner attached during pulping."
+      ],
+      "uncertain": [
+        "Reusable packaging and life-cycle assessment references do not establish a universal environmental break-even point. Return rates, durability, materials, and transport require case-specific evidence."
+      ],
+      "level1Differences": []
+    },
+    "computers": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Computer",
+          "url": "https://en.wikipedia.org/wiki/Computer"
+        },
+        {
+          "title": "Wikipedia: Central processing unit",
+          "url": "https://en.wikipedia.org/wiki/Central_processing_unit"
+        },
+        {
+          "title": "Computer History Museum: Timeline of Computer History, 1946",
+          "url": "https://www.computerhistory.org/timeline/1946/"
+        },
+        {
+          "title": "Computer History Museum: ENIAC",
+          "url": "https://www.computerhistory.org/revolution/birth-of-the-computer/4/78"
+        },
+        {
+          "title": "Wikipedia: Input validation",
+          "url": "https://en.wikipedia.org/wiki/Input_validation"
+        },
+        {
+          "title": "Wikipedia: Vacuum tube",
+          "url": "https://en.wikipedia.org/wiki/Vacuum_tube"
+        }
+      ],
+      "fixes": [
+        "Added memory and instruction fetching to explain more of the processor mechanism documented by the CPU reference.",
+        "Defined the nearly airless interior of a vacuum tube rather than describing it merely as a sealed current-controlling part.",
+        "Scoped the unintended-number example and quiz to number-format validation; the validation reference distinguishes rule compliance from entry accuracy.",
+        "Qualified wiring-based programming as ENIAC's original arrangement and aligned its comparison question, avoiding an implication that ENIAC never changed.",
+        "Added direct support for ENIAC's 1946 public introduction and approximately 18,000 tubes, plus validation and vacuum-tube sources; improved hardware/software quiz distractors."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    }
+  }
+}

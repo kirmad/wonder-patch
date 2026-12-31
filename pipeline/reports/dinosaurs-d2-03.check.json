@@ -1,0 +1,90 @@
+{
+  "angolatitan": {
+    "checked": true,
+    "fixes": [
+      "The bones come from the right front leg; shoulder blade and foot bones; upper leg bone -> the fossils include right front leg bones, shoulder bones, and front foot bones; the measured bone is explicitly from the upper front leg. The shoulder blade is not itself a leg bone. Wikipedia API text describes the scapula, humerus, radius, ulna, and three metacarpals, with a 110-centimeter humerus: https://en.wikipedia.org/wiki/Angolatitan",
+      "Which leg did the fossil bones come from? -> Which leg supplied some of the fossil bones? The matching explanation now says some bones, because the find also includes a shoulder blade. Source: https://en.wikipedia.org/wiki/Angolatitan",
+      "No neck bones show us how long it was -> No neck bones show its exact neck length, removing an unclear pronoun. Estimated length -> One length estimate, because 13 meters is an inferred body size rather than a measured skeleton. Sources: https://en.wikipedia.org/wiki/Angolatitan ; https://open-paleo.org/genus/angolatitan/"
+    ],
+    "unsure": [
+      "Only a partial forelimb and shoulder are known. Body length, neck length, plant diet, and four-legged posture rely on comparison with related sauropods. Open Paleo gives 13 meters, citing Jones (2026); the original size calculation was not independently inspected. The text labels this as one estimate and uses a tentative bus comparison.",
+      "The precise plants eaten are unknown. Wikipedia describes a revised Coniacian age and marginal-marine rocks; the page retains only Late Cretaceous rather than implying an exact lifespan."
+    ]
+  },
+  "niebla": {
+    "checked": true,
+    "fixes": [
+      "Niebla was a meat eater about as long as a car -> Niebla ate meat and may have matched a car's length, making the reconstructed length tentative. Wikipedia API text gives about 4 to 4.5 meters from a partial skeleton: https://en.wikipedia.org/wiki/Niebla_antiqua",
+      "JavaScript-only repository landing page -> readable CONICET abstract of the discovery paper. The abstract independently confirms adult body maturity from bone histology, the nearly complete braincase, jaw fragments, teeth, ribs, and incomplete vertebrae: https://bicyt.conicet.gov.ar/fichas/produccion/en/12002628"
+    ],
+    "unsure": [
+      "The skeleton is partial, so total length and two-legged movement are reconstructions. Exact prey is unknown. The fog-related name, Argentine locality, Maastrichtian age, adult status, glossary explanations, and all three quiz answers agree with the fetched Wikipedia API article and CONICET abstract."
+    ]
+  },
+  "rajasaurus": {
+    "checked": true,
+    "fixes": [
+      "relatives: members of the same family -> animals linked through their family history, avoiding confusion between evolutionary relationships and a household or one formal taxonomic family. Wikipedia API text describes comparisons among related abelisaurids: https://en.wikipedia.org/wiki/Rajasaurus"
+    ],
+    "unsure": [
+      "Horn use is inferred, not directly observed. Showing off remains explicitly possible rather than certain. Published length estimates differ; the text labels 6.6 meters as one estimate, with an approximate three-bed comparison.",
+      "The fetched Wikipedia API article supports the single low forehead horn, king-lizard name, Gujarat locality, skull/hip/tail remains, neck-bone air pockets, meat diet, two-legged movement, and quiz answers. The fetched Wilson (2003) bibliographic record corroborates the latest-Cretaceous Lameta setting: https://open-paleo.org/reference/wilson2003a/"
+    ]
+  },
+  "sinraptor": {
+    "checked": true,
+    "fixes": [
+      "Its fossil skull was nearly a meter long -> Scientists estimate its skull was nearly a meter long, reflecting the estimated 90-centimeter skull length in the fetched Wikipedia API article: https://en.wikipedia.org/wiki/Sinraptor",
+      "Academia mirror link -> stable dental-paper DOI; added the museum source that independently supports 7.6 meters, meat diet, and China. Sources: https://doi.org/10.1139/cjes-2019-0231 ; https://www.nhm.ac.uk/discover/dino-directory/sinraptor.html",
+      "Tiny bumps lined the edges of its long teeth -> Its long teeth had edges shaped like blades; changed the drawing activity to match. The fetched Wikipedia API text explicitly supports blade-shaped cutting teeth, while the full paper needed to verify the finer tooth-edge claim was inaccessible: https://en.wikipedia.org/wiki/Sinraptor"
+    ],
+    "unsure": [
+      "Stegosaur hunting is a dietary inference, not an observed meal. The animal that left tooth marks on the skull is unidentified. Wikipedia API text confirms both skull tooth traces and a healed rib; the page and quiz do not assign an attacker.",
+      "The museum directory has inconsistent age and species metadata, so it was used only for length, diet, and country. Late Jurassic and about 160 million years ago were checked against Wikipedia API text and its fossil-range wikitext, not the museum timeline.",
+      "The dental-paper publisher blocked direct access, and the repository returned a JavaScript shell rather than the PDF. Its publicly indexed research abstract supports a predatory diet; Wikipedia cites the same study and explicitly describes blade-like teeth. The unsupported finer tooth-edge detail was removed rather than marked verified."
+    ]
+  },
+  "skorpiovenator": {
+    "checked": true,
+    "fixes": [
+      "The bones of this dinosaur show a bumpy face -> Skorpiovenator had a skull with rough surfaces, distinguishing preserved bone texture from inferred facial scales. The text still labels scales as possible. Source: https://en.wikipedia.org/wiki/Skorpiovenator",
+      "Newer rock dates point to the Early Cretaceous -> Newer rock dates suggest an Early Cretaceous age; added that older studies placed it in the Late Cretaceous. This makes the recent revision and differing older accounts visible. Sources: https://en.wikipedia.org/wiki/Skorpiovenator ; https://bicyt.conicet.gov.ar/fichas/produccion/13328359",
+      "Newer rock age estimate: about 106 million years ago -> Possible age from rocks: about 107 million years ago, rounding the 106.8-million-year value in the fetched Maniel and colleagues abstract rather than presenting a precise dinosaur age. Replaced the aggregator citation with the CONICET research abstract: https://bicyt.conicet.gov.ar/fichas/produccion/13328359"
+    ],
+    "unsure": [
+      "Rock dating does not directly date the individual skeleton. The 2026 abstract gives 106.8 plus or minus 2.2 million years for Huincul ash, while the indexed article body and Wikipedia give 106.2 million years. The rounded possible age and explicit reference to older Late Cretaceous studies avoid treating either number as exact or the revision as universally settled.",
+      "Most of the tail is missing, so the roughly six-meter length and three-bed comparison are estimates from relatives. Facial scales are inferred from bone texture. Wikipedia API text confirms the farm locality, connected bones, short blunt snout, scorpion-related name, and all quiz answers."
+    ]
+  },
+  "torvosaurus": {
+    "checked": true,
+    "fixes": [
+      "Some grew about as long as a school bus -> It may have been as long as a school bus, identifying the comparison as a reconstruction rather than a directly measured living size. Wikipedia API text gives variable length estimates including 10 meters; the fetched Cincinnati Museum Center account independently confirms a large two-legged meat eater: https://en.wikipedia.org/wiki/Torvosaurus ; https://www.cincymuseum.org/press/new-dino-hall/"
+    ],
+    "unsure": [
+      "Species boundaries are debated, including whether the Portuguese named species is distinct. The page avoids a fixed species count. Finds outside the United States, Portugal, and Germany include disputed assignments and remain qualified.",
+      "Exact preferred prey and how often it caught particular animals are unknown. Arm strength is inferred from bone anatomy. Wikipedia API text supports the Middle-to-Late Jurassic range, teeth, narrow snout, short arms, Colorado backbone/hip/leg find, glossary meanings, and quiz answers."
+    ]
+  },
+  "abelisaurus": {
+    "checked": true,
+    "fixes": [
+      "No bones below its head give us a direct measure -> No body bones give us a direct length measurement, clarifying that whole-body size is not directly preserved. The fetched Wikipedia API article describes only an incomplete skull without lower jaws: https://en.wikipedia.org/wiki/Abelisaurus"
+    ],
+    "unsure": [
+      "Body length remains uncertain because only one partial skull is known. Wikipedia gives the retained 7.4-meter estimate; the fetched Natural History Museum page gives nine meters. The page explicitly says estimates differ and uses a tentative small-bus comparison.",
+      "Sources disagree on detailed formation assignment and numerical age. The page retains only Late Cretaceous. Exact prey is unknown, and walking posture is inferred from relatives. Skull openings, missing lower jaw, rough snout/eye ridges, Argentine locality, glossary definitions, and quiz answers were checked against the Wikipedia API text; museum source: https://www.nhm.ac.uk/discover/dino-directory/abelisaurus.html"
+    ]
+  },
+  "aerosteon": {
+    "checked": true,
+    "fixes": [
+      "Scientists do not know what its teeth looked like -> No known teeth clearly belong to this dinosaur, replacing an overly broad knowledge claim with the actual fossil limitation. Wikipedia API text explains that the tooth first assigned to Aerosteon was reassigned to an abelisaurid: https://en.wikipedia.org/wiki/Aerosteon"
+    ],
+    "unsure": [
+      "Length estimates vary, and the known skeleton was not fully mature. The text labels 7.5 meters as one estimate and the bus comparison as approximate.",
+      "Air sacs are inferred from pneumatic bones; exact airflow direction is not established by these bones. The fetched primary paper confirms air spaces in the wishbone and hip, ribs, Argentine locality, and the limitation on reconstructing airflow: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0003303",
+      "The original paper used an older numerical age and formation assignment; the fetched Wikipedia API article gives a revised Anacleto/Campanian placement. The page retains only Late Cretaceous and Argentina, not the unverified United States lead. Name meaning, anatomical glossary entries, diet inference, and all quiz answers were compared with the fetched sources."
+    ]
+  }
+}

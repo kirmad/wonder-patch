@@ -1,0 +1,81 @@
+{
+  "xuanhanosaurus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Compared every claim, fossil inventory, glossary meaning, and quiz answer with the English Wikipedia API extract: https://en.wikipedia.org/wiki/Xuanhanosaurus. Two-legged walking is the later interpretation, not a directly preserved behavior. Catching prey with its arms remains a possibility.",
+      "Its closest relatives remain disputed. The job lead's definite Piatnitzkysauridae assignment is not supported by the fetched account; the page correctly avoids a definite family."
+    ]
+  },
+  "yangchuanosaurus": {
+    "checked": true,
+    "fixes": [
+      "Skull about as long as a guitar -> skull a little over one meter, including the summary, opening, and first quiz. Guitars vary in size; a referred skull measures an estimated 111 centimeters. Sources: https://en.wikipedia.org/wiki/Yangchuanosaurus (API extract); https://pmc.ncbi.nlm.nih.gov/articles/PMC11971988/ (skull comparisons).",
+      "Dino Encyclopedia secondary citation -> accessible peer-reviewed skull comparison. The fetched encyclopedia gives a different discovery date and overly narrow age range; the retained dam discovery and Late Jurassic skeletons agree with the Wikipedia API extract and the research comparison. Sources: https://dinosaurmuseum.jp/en/dinosaur/yangchuanosaurus/; https://pmc.ncbi.nlm.nih.gov/articles/PMC11971988/."
+    ],
+    "unsure": [
+      "The exact animals it ate and its balancing behavior are not directly demonstrated here; cautious wording remains. Jurassic age, China, anatomy, tooth edges, dam discovery, glossary definitions, and all quiz answers were compared with the fetched sources.",
+      "Species assignments and age ranges vary among studies. The page correctly avoids applying the entire job-lead range to one specimen."
+    ]
+  },
+  "yuanmouraptor": {
+    "checked": true,
+    "fixes": [
+      "Found on a farm -> found near a village in China, with the third quiz updated. The primary paper places the fossil near Xiabanjing Village and says the locality is surrounded by farmland now, not necessarily that excavation occurred on an operating farm. Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC11971988/; https://en.wikipedia.org/wiki/Yuanmouraptor (API extract).",
+      "DOAJ landing-page citation -> accessible full research paper at https://pmc.ncbi.nlm.nih.gov/articles/PMC11971988/. Compared the ten articulated neck bones, nearly complete skull, backward projections, deep pneumatic opening, fused vertebral parts, inferred maturity, name, location, Middle Jurassic age, glossary definitions, and quizzes."
+    ],
+    "unsure": [
+      "Its precise absolute age is unclear in the primary paper. The page appropriately uses Middle Jurassic rather than the job lead's precise numerical range.",
+      "Near-maturity is inferred from bone fusion. Walking and diet are reasonable family-based inferences; exact prey and the rest of the skeleton remain unknown."
+    ]
+  },
+  "genusaurus": {
+    "checked": true,
+    "fixes": [
+      "A bump below its knee -> a ridge on its shinbone, including the summary, opening, and quiz explanation. The naming feature is the projecting cnemial crest, not a separate rounded bump. Sources: https://en.wikipedia.org/wiki/Genusaurus (API extract); Buffetaut's 2025 paper, indexed text at https://carnetsnatures.fr/volume12/Genusaurus%20sisteronis_Buffetaut-CN20025.pdf.",
+      "A thighbone specifically established its length -> scientists estimated length from its bones; third quiz now tests the documented absence of a skull. The API text explicitly connects the thighbone measurement to a mass calculation, not a particular length method. Source: https://en.wikipedia.org/wiki/Genusaurus (API extract)."
+    ],
+    "unsure": [
+      "Published length estimates differ, roughly three to 3.6 meters; about three to four meters remains a rounded estimate. Exact running speed is unknown.",
+      "Compared name, shin crest, fused hip-region bones, Early Cretaceous age, Sisteron locality, incomplete skeleton, glossary meanings, and quizzes. Family placement has changed between studies; the child-facing text avoids an overly specific assignment."
+    ]
+  },
+  "jiangzhousaurus": {
+    "checked": true,
+    "fixes": [
+      "Bones found near Chongqing -> bones found in China's Chongqing region. Yunyang is within the Chongqing municipality, not simply beside the city. Sources: https://en.wikipedia.org/wiki/Jiangzhousaurus (API extract); https://crvscience.com/news/jiangzhousaurus-yunyang-theropod-bonebed.",
+      "Scilit landing-page citation -> original research DOI plus the accessible report actually consulted. Compared all three partial skeletons, preserved bones, red-and-white fossil colors, Middle Jurassic age, Jiangzhou name, fibula growth evidence, adult/subadult/juvenile interpretation, glossary definitions, and quiz answers. Sources: https://doi.org/10.1038/s42003-026-11373-8; https://crvscience.com/news/jiangzhousaurus-yunyang-theropod-bonebed; https://en.wikipedia.org/wiki/Jiangzhousaurus (API extract)."
+    ],
+    "unsure": [
+      "The publisher article and its PDF were inaccessible, so the detailed growth-method and age claims were compared with the accessible research report rather than a directly readable primary paper. Wikipedia independently corroborates the three maturity classes and the remaining descriptive details.",
+      "Nearby burial does not prove a social group or cooperative hunting. The existing explicit caution remains; red and white refer to fossil bones, not living skin."
+    ]
+  },
+  "llukalkan": {
+    "checked": true,
+    "fixes": [
+      "Its known cousins lacked the pocket -> other known dinosaurs in its family lacked this pocket. The reported distinction concerns other abelisaurids, not every dinosaur relative. Sources: https://en.wikipedia.org/wiki/Llukalkan (API extract); https://www.aip.org/inside-science/new-dinosaur-named-one-who-causes-fear-likely-sensed-prey-with-keen-ears-and-nose; https://www.sciencedaily.com/releases/2021/03/210330210956.htm."
+    ],
+    "unsure": [
+      "Better hearing is a hypothesis, not a measured ability. The text and hearing quiz preserve that uncertainty.",
+      "Compared partial skull, braincase, Late Cretaceous age, Patagonia locality, nearby Viavenator comparison, diet, walking inference, glossary meanings, and quizzes with the fetched sources. CT scanning and the Viavenator comparison are explicitly described in indexed primary-paper text returned by web search: https://doi.org/10.1080/02724634.2020.1877151. Direct publisher and BioOne reading was blocked."
+    ]
+  },
+  "siamraptor": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Compared the complete page and all quiz answers with the English Wikipedia API extract and the fetched original paper: https://en.wikipedia.org/wiki/Siamraptor; https://doi.org/10.1371/journal.pone.0222489. Four rear jaw openings, straight lower cheekbone edge, pneumatic neck bones, multiple individuals, Early Cretaceous Thailand, name, incomplete material, and glossary meanings agree.",
+      "Walking and meat eating are anatomical inferences; specific prey remains unknown. Family relationships vary in newer studies, so no definite narrow classification was added."
+    ]
+  },
+  "tralkasaurus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Compared name and Mapudungun origin, four preserved upper-jaw teeth, serrations on both tooth edges, diet and walking inference, Violante Farm locality, Rio Negro, back and tail remains, incomplete skeleton, glossary meanings, and every quiz answer with the fetched English Wikipedia API text: https://en.wikipedia.org/wiki/Tralkasaurus.",
+      "The job lead's 106.2-million-year age conflicts with the original paper's Cenomanian-Turonian, Upper Cretaceous title, independently found in indexed bibliographic text: https://doi.org/10.1016/j.jsames.2019.102445. Wikipedia's discovery section also contains an inconsistent Albian label. The page's broad early Late Cretaceous wording is retained; no precise numerical age is asserted. Direct publisher full text was inaccessible.",
+      "Exact body length, sounds, and detailed family relationships remain uncertain; the page correctly avoids definite claims."
+    ]
+  }
+}

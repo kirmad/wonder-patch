@@ -1,0 +1,89 @@
+{
+  "sanjuansaurus": {
+    "checked": true,
+    "fixes": [
+      "It may have been as long as a small car. -> Scientists are not sure of its full body length. The sources give a 395-millimeter thigh bone, not a measured total length. Kept the rounded 40-centimeter/16-inch measurement and ruler comparison instead of an unsupported whole-body comparison; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Sanjuansaurus&format=json and https://pmc.ncbi.nlm.nih.gov/articles/PMC3088398/",
+      "Additional Spanish Wikipedia citation -> Removed the redundant citation. Independently fetched the English article through the API with an identifying User-Agent and read the original description. Compared the relationship to Staurikosaurus, approximate 231-million-year age, San Juan locality, neck projections, partial jaw and backbone, incomplete skull, cautious diet and walking inferences, and all three quiz answers against these sources; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Sanjuansaurus&format=json and https://pmc.ncbi.nlm.nih.gov/articles/PMC3088398/"
+    ],
+    "unsure": [
+      "The consulted sources do not establish an exact total body length. The page now says so and gives a familiar comparison for the measured thigh bone. Thigh and skull glossary meanings were separately checked using https://api.dictionaryapi.dev/api/v2/entries/en/thigh and https://api.dictionaryapi.dev/api/v2/entries/en/skull."
+    ]
+  },
+  "staurikosaurus": {
+    "checked": true,
+    "fixes": [
+      "Its sharp teeth had jagged edges for cutting meat. -> Its jagged teeth were clues that it ate meat. Distinguished the observed tooth edges from the inferred diet. Independently compared the relationship to Sanjuansaurus, roughly two-meter/seven-foot size and bed comparison, slender hindlimbs, long tail, cautious running inference, southern Brazilian locality, lower jaw with teeth, incomplete skull, backbone and leg material, and all quiz answers with the fetched English API article and museum entry; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Staurikosaurus&format=json and https://www.nhm.ac.uk/discover/dino-directory/staurikosaurus.html"
+    ],
+    "unsure": [
+      "Numerical ages differ between and within the consulted sources: the museum gives 227-221 million years, while Wikipedia discusses both about 225 million years and a roughly 233.23-million-year formation date. Retained only Late Triassic, which all support, rather than importing a precise date range.",
+      "Its actual running speed and particular prey remain unknown; the child text retains qualified wording. Jagged and backbone glossary meanings were checked using https://api.dictionaryapi.dev/api/v2/entries/en/jagged and https://api.dictionaryapi.dev/api/v2/entries/en/backbone."
+    ]
+  },
+  "tawa": {
+    "checked": true,
+    "fixes": [
+      "Some of its bones had not joined together yet. -> Some separate bones suggest it was still growing. Used a short sentence and made the growth inference explicit. Independently compared the jaw bend, thigh/shin proportions, approximate 215-213-million-year age, Ghost Ranch/Hayden Quarry locality, multiple individuals, juvenile skeleton completeness, two-meter/six-foot rounded size and sofa comparison, cautious walking and diet statements, and all quiz answers with the API article and University of Utah discovery report; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Tawa%20hallae&format=json and https://www.sciencedaily.com/releases/2009/12/091210153532.htm"
+    ],
+    "unsure": [
+      "Tawa's exact position among early dinosaur groups differs between analyses. The page avoids asserting a disputed subgroup. Specific prey are not established by these sources.",
+      "The juvenile length is rounded in the original discovery report as both six feet and about two meters; retained that approximate juvenile measurement, not an adult maximum. Shin and quarry glossary meanings were checked using https://api.dictionaryapi.dev/api/v2/entries/en/shin and https://api.dictionaryapi.dev/api/v2/entries/en/quarry."
+    ]
+  },
+  "camptosaurus": {
+    "checked": true,
+    "fixes": [
+      "worn: rubbed down by use -> rubbed down after being used many times. Expanded the definition into the requested simple-word length without changing its meaning; https://api.dictionaryapi.dev/api/v2/entries/en/wear",
+      "No factual correction needed to the remaining text -> Retained after checking the fetched English API article and museum entry: Late Jurassic age, western United States and Wyoming naming material, tentative Spanish assignment, Spanish vertebrae without a skull, five-to-six-meter/16-to-20-foot estimate and large-car comparison, pointed beak, robust hindlimbs, four-toed feet, worn teeth and inferred tough-plant diet, cautious two/four-legged movement, and all three quiz answers. Checked beak meaning against the anatomical description; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Camptosaurus&format=json and https://www.nhm.ac.uk/discover/dino-directory/camptosaurus.html"
+    ],
+    "unsure": [
+      "The Spanish material is only tentatively assigned to Camptosaurus; retained might and possibly. The publisher returned HTTP 406 for the Spanish study, so the fossil inventory was checked against the independently fetched Wikipedia API text, not an unread full paper.",
+      "The museum still lists British material, whereas the API article explains its reassignment to other genera. Retained the conservative American distribution plus possible Spain rather than adding England."
+    ]
+  },
+  "corythosaurus": {
+    "checked": true,
+    "fixes": [
+      "Corythosaurus wore a tall crest shaped like a helmet. -> Corythosaurus had a tall crest shaped like a helmet. Made clear that the crest was part of its body; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Corythosaurus&format=json",
+      "Had a wide bill like a duck's; ate plants with its wide bill -> Belonged to the group called duck-billed dinosaurs; its bill helped gather plants. The detailed skull description identifies a relatively narrow mouth, so the group nickname does not justify a broad-bill assertion. Updated the plant-food quiz and explanation consistently, preserving answer index 0; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Corythosaurus&format=json",
+      "Remaining anatomy, dates, size, fossils, glossary and quizzes -> Retained after comparison with the fetched English API text: rounded hollow crest with nasal passages, possible sound amplification rather than a known call, Alberta locality, approximately 77-76-million-year rounded age, eight-to-nine-meter/26-to-30-foot size and bus comparison, multiple skulls, and skin-scale impressions. Separately verified crest and scale meanings; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Corythosaurus&format=json and https://api.dictionaryapi.dev/api/v2/entries/en/crest and https://api.dictionaryapi.dev/api/v2/entries/en/scale"
+    ],
+    "unsure": [
+      "The sound of its calls is unknown; retained may and the explicit uncertainty sentence. The AMNH page returned HTTP 403, so it was not treated as independently read evidence.",
+      "The brief NHM entry differs from the detailed API article in size, numerical ages and geographic range. Retained the detailed article's approximate eight-to-nine-meter size, 77-76-million-year rounded age and verified Alberta locality; https://www.nhm.ac.uk/discover/dino-directory/corythosaurus.html."
+    ]
+  },
+  "dryosaurus": {
+    "checked": true,
+    "fixes": [
+      "Three to four meters (10 to 13 feet) -> About three meters (ten feet), based on known fossils. The detailed API article gives up to three meters from known specimens and warns that adult size is unknown. Adjusted the comparison to a very small car; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Dryosaurus&format=json",
+      "Scientists found skulls from both young and grown Dryosaurus. -> Scientists found Dryosaurus skulls of several different sizes. Added that the largest adult size is unknown. The NPS page labels specimens adult, but the API article says fully grown specimens are not established, so removed the contested maturity claim while retaining the documented young Utah skull and large eye socket; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Dryosaurus&format=json and https://www.nps.gov/dino/learn/nature/dryosaurus-elderae.htm",
+      "stiff: hard to bend -> not easy to bend or twist. Expanded the glossary wording to the requested word length. Checked eye socket against both the fossil description and the anatomical socket definition; https://api.dictionaryapi.dev/api/v2/entries/en/stiff and https://api.dictionaryapi.dev/api/v2/entries/en/socket and https://www.nps.gov/dino/learn/nature/dryosaurus-elderae.htm",
+      "home.nps.gov citation and outdated NHM directory citation -> Working www.nps.gov article plus English Wikipedia. The NHM entry still includes Tanzanian material now assigned to a different genus. Independently checked Late Jurassic age, Wyoming/Utah/Colorado finds, relative limb lengths, beak and cheek teeth, low-growing plant diet, stiff tail and qualified balance inference, unknown speed, and all quiz answers against the fetched API and NPS texts; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Dryosaurus&format=json and https://www.nps.gov/dino/learn/nature/dryosaurus-elderae.htm"
+    ],
+    "unsure": [
+      "Sources disagree on whether particular specimens represent fully grown animals, and published size estimates vary. The page now ties its rounded size to known fossils and does not present it as an adult maximum."
+    ]
+  },
+  "mantellisaurus": {
+    "checked": true,
+    "fixes": [
+      "Its first known skeleton came from England's Isle of Wight. -> A nearly complete skeleton came from England's Isle of Wight. Earlier Belgian and Maidstone material is now referred to Mantellisaurus, so an Isle of Wight specimen should not be called the earliest discovery without qualification. Changed the quiz to ask which island supplied the scanned skeleton, keeping answer index 2; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Mantellisaurus&format=json and https://www.nhm.ac.uk/discover/news/2019/august/3d-scanning-mantellisaurus.html",
+      "Remaining content -> Retained after independent comparison: Early Cretaceous age, European plant diet, lighter build than Iguanodon, short forelimbs, possible slow four-legged movement, thumb spikes, England/Belgium/Germany/Spain records, roughly seven-meter/23-foot size and small-bus comparison, near-complete English skeleton, and digital scanning/rotatable bone models. Checked all three quiz answers and spike/scanned glossary meanings against the museum account and dictionary definitions; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Mantellisaurus&format=json and https://www.nhm.ac.uk/discover/news/2019/august/3d-scanning-mantellisaurus.html and https://www.gov.uk/government/news/yaver-dabba-do and https://api.dictionaryapi.dev/api/v2/entries/en/spike and https://api.dictionaryapi.dev/api/v2/entries/en/scan"
+    ],
+    "unsure": [
+      "How often it used four legs cannot be established directly from the bones. Retained qualified movement wording and the explicit uncertainty sentence. Did not repeat the government release's tentative track identification as a confirmed find."
+    ]
+  },
+  "muttaburrasaurus": {
+    "checked": true,
+    "fixes": [
+      "Scientists think the body washed into the water. -> The body probably washed onto a nearby seashore. Matched the Australian Museum's qualified coastline interpretation without inventing a route into the sea; https://australian.museum/learn/dinosaurs/fact-sheets/muttaburrasaurus-langdoni/",
+      "snout: the part of a face that sticks forward -> the long nose and mouth of some animals. Distinguished a snout from other projecting facial parts. Separately checked ancient's meaning; https://api.dictionaryapi.dev/api/v2/entries/en/snout and https://api.dictionaryapi.dev/api/v2/entries/en/ancient",
+      "General dinosaur-collection citation -> Added the Australian Museum's directly relevant species account. Independently compared the Muttaburra place-name, Queensland discovery, approximate 100-million-year age, approximately eight-meter/26-foot length and small-bus comparison, rounded bony snout, strong jaws and shearing teeth, qualified tough-plant diet, partial skull/limb skeleton, marine rock setting, and all three quiz answers against the fetched API and two museum texts; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Muttaburrasaurus&format=json and https://www.museum.qld.gov.au/learn-and-discover/queenslands-ancient-past/fossils-of-queenslands-past and https://australian.museum/learn/dinosaurs/fact-sheets/muttaburrasaurus-langdoni/"
+    ],
+    "unsure": [
+      "The bump's function and exact diet remain uncertain. Retained the uncertainty and probably, rather than claiming a sound-making organ or particular plant species.",
+      "The sources differ on exact geological age and body size: the Australian Museum gives seven meters, while Wikipedia gives about eight; Queensland Museum gives about 100 million years, while the API article discusses a 96.3 +/- 8.6-million-year estimate. Retained explicitly approximate eight-meter size and around 100 million years, without a falsely precise lifespan range or disputed narrower classification."
+    ]
+  }
+}

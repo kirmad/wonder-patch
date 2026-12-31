@@ -1,0 +1,131 @@
+{
+  "digest": "6b13d6cb780bf1122a4c58456d37f60dee63ebff44f0cba7ea53c84698efaa30",
+  "entries": {
+    "pond-protists": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e: Groups of Protists",
+          "url": "https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists"
+        },
+        {
+          "title": "Wikipedia: Protist",
+          "url": "https://en.wikipedia.org/wiki/Protist"
+        },
+        {
+          "title": "Wikipedia: Amoeba proteus",
+          "url": "https://en.wikipedia.org/wiki/Amoeba_proteus"
+        }
+      ],
+      "fixes": [
+        "Clarified the Level 2 protists definition as a general label rather than one close family, consistent with the DNA-based relationships described by Protist and OpenStax."
+      ],
+      "uncertain": [
+        "The number of undescribed pond protists remains uncertain; Protist describes environmental DNA evidence of diversity beyond named species. The Level 3 question appropriately leaves the sampling gap unresolved."
+      ],
+      "level1Differences": []
+    },
+    "fungi": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e: Characteristics of Fungi",
+          "url": "https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi"
+        },
+        {
+          "title": "Wikipedia: Lamella (mycology)",
+          "url": "https://en.wikipedia.org/wiki/Lamella_(mycology)"
+        },
+        {
+          "title": "Wikipedia: Mycorrhiza",
+          "url": "https://en.wikipedia.org/wiki/Mycorrhiza"
+        },
+        {
+          "title": "Pushing the Frontiers of Biodiversity Research: Unveiling the Global Diversity, Distribution, and Conservation of Fungi (2023 review abstract, read through Crossref)",
+          "url": "https://doi.org/10.1146/annurev-environ-112621-090937"
+        }
+      ],
+      "fixes": [
+        "Replaced the undated two-to-four-million species range with the 2023 review's two-to-three-million range and favored estimate of 2.5 million, explicitly retaining uncertainty.",
+        "Moved the Level 3 spores explanation before its first use in the fruiting body definition.",
+        "Replaced the unverified Fungus citation with the independently read review abstract where its diversity estimate is used; retained directly read structural and root-partnership references."
+      ],
+      "uncertain": [
+        "Global fungal species richness is an estimate, not a census. The 2023 review reports a two-to-three-million range and says more than 90 percent remain unnamed.",
+        "Kew's institutional summary returned HTTP 403, and its repository landing page yielded no readable abstract. Neither was used as evidence; the review abstract was independently read through Crossref instead."
+      ],
+      "level1Differences": [
+        "Broaden the Level 1 glossary definition of spores from tiny cells to tiny reproductive units. OpenStax's Asexual Reproduction section explicitly describes both unicellular and multicellular fungal spores, so the current glossary is too narrow for fungi generally. The sentence about many mushrooms releasing tiny cells can remain."
+      ]
+    },
+    "fungal-threads": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e: Characteristics of Fungi",
+          "url": "https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi"
+        },
+        {
+          "title": "Wikipedia: Mycelium",
+          "url": "https://en.wikipedia.org/wiki/Mycelium"
+        },
+        {
+          "title": "Wikipedia: Hypha",
+          "url": "https://en.wikipedia.org/wiki/Hypha"
+        },
+        {
+          "title": "Wikipedia: Mycorrhiza",
+          "url": "https://en.wikipedia.org/wiki/Mycorrhiza"
+        },
+        {
+          "title": "Coarse-scale population structure of pathogenic Armillaria species in a mixed-conifer forest in the Blue Mountains of northeast Oregon (study abstract)",
+          "url": "https://api.crossref.org/works/10.1139/x03-065"
+        }
+      ],
+      "fixes": [
+        "Added a plain square-meter explanation of hectares alongside the Oregon area estimate. The study abstract supports approximately 965 hectares, a maximum sampled separation of 3,810 meters, somatic incompatibility pairings, and ages of 1,900 to 8,650 years."
+      ],
+      "uncertain": [
+        "The Oregon individual's mapped extent is inferred from sampled locations and compatibility tests, not observation of every intervening thread. The age range depends on three assumed spread rates rather than a directly measured birth date, as the study abstract explains."
+      ],
+      "level1Differences": []
+    },
+    "yeast": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Saccharomyces cerevisiae",
+          "url": "https://en.wikipedia.org/wiki/Saccharomyces_cerevisiae"
+        },
+        {
+          "title": "Wikipedia: Yeast",
+          "url": "https://en.wikipedia.org/wiki/Yeast"
+        },
+        {
+          "title": "Wikipedia: Gluten",
+          "url": "https://en.wikipedia.org/wiki/Gluten"
+        },
+        {
+          "title": "Wikipedia: Schizosaccharomyces pombe",
+          "url": "https://en.wikipedia.org/wiki/Schizosaccharomyces_pombe"
+        },
+        {
+          "title": "OpenStax Biology 2e: Characteristics of Fungi",
+          "url": "https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi"
+        },
+        {
+          "title": "Study of the Fermentation Characteristics of Non-Conventional Yeast Strains in Sweet Dough",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9956332/"
+        }
+      ],
+      "fixes": [
+        "Replaced the broad question about whether strain differences affect gas production, which research already demonstrates, with an unresolved question about balancing gas production and bread flavor across sweet dough recipes.",
+        "Added the independently read sweet-dough study supporting that research question. Removed Bread citations not independently read; the read Gluten and yeast references support dough elasticity, fermentation, and bubble retention."
+      ],
+      "uncertain": [
+        "The sweet-dough study compared 23 strains under one recipe and fermentation schedule and measured aroma compounds in unbaked dough. It does not establish a universally best yeast or prove flavor outcomes across baked recipes."
+      ],
+      "level1Differences": []
+    }
+  }
+}

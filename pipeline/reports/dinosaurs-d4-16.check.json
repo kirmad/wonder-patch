@@ -1,0 +1,93 @@
+{
+  "emiliasaura": {
+    "checked": true,
+    "fixes": [
+      "The bones show Emiliasaura was still growing -> the fossils came from individuals that were still growing, rather than implying the species never reached adulthood; https://en.wikipedia.org/wiki/Emiliasaura and https://iipg.conicet.gov.ar/descubren-en-neuquen-una-nueva-especie-de-dinosaurio-herbivoro-que-vivio-hace-aproximadamente-130-millones-de-anos/",
+      "Emilia Ondettia de Fix -> Emilia Ondetti de Fix, following the discovery team's institutional account; https://iipg.conicet.gov.ar/descubren-en-neuquen-una-nueva-especie-de-dinosaurio-herbivoro-que-vivio-hace-aproximadamente-130-millones-de-anos/"
+    ],
+    "unsure": [
+      "Adult size and exact food plants remain unknown; plant eating is an inference from its broader dinosaur group.",
+      "Close relationships remain disputed. The fetched Wikipedia article contrasts the original rhabdodontomorph placement with a later styracosternan placement.",
+      "Sources spell the museum founder's surname differently. The institutional discovery account uses Ondetti; Wikipedia uses Ondettia.",
+      "The retained 137 to 133 million years is the rounded Valanginian interval, not a direct date for each fossil. Verified against the Wikipedia API text for Valanginian, which gives 137.05 to 132.6 million years; the older institutional news account rounds the age to 130 million."
+    ]
+  },
+  "eolambia": {
+    "checked": true,
+    "fixes": [
+      "Draw one tooth row with another underneath -> draw a worn tooth with two replacement teeth underneath, matching the documented two replacement teeth per socket; https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0045712 and https://en.wikipedia.org/wiki/Eolambia"
+    ],
+    "unsure": [
+      "Six meters is a published body-length estimate, not the measurement of a complete skeleton.",
+      "The lake-edge habitat and ferns are supported by sediment and pollen evidence, but particular food preferences are inferred.",
+      "About 97 million years appropriately rounds the published ash-layer age of 96.7 plus or minus 0.5 million years. This dates the fossil-bearing interval, not the full lifespan of the species."
+    ]
+  },
+  "equijubus": {
+    "checked": true,
+    "fixes": [
+      "The front of its upper jaw curved down -> its fossil includes neck bones. The fetched article explicitly documents neck vertebrae but does not establish that particular upper-jaw description; https://en.wikipedia.org/wiki/Equijubus",
+      "They found neck and back bones, but no leg bones -> no leg bones were found with that skeleton. This keeps the fossil limitation without repeating the new neck-bone sentence; https://en.wikipedia.org/wiki/Equijubus"
+    ],
+    "unsure": [
+      "Grass microfossils associated with the teeth suggest possible grass feeding; they do not prove regular grazing or reveal the whole diet. The retained wording is explicitly tentative.",
+      "The 2018 grass paper's publisher page returned HTTP 403. The grass claim was compared with the freshly fetched Wikipedia API article, which describes the study, and its indexed research abstract.",
+      "Detailed placement among duck-bill relatives remains uncertain; no narrow classification is asserted in the child-facing text."
+    ]
+  },
+  "fostoria": {
+    "checked": true,
+    "fixes": [
+      "Sources without an accessible species-specific discovery account -> added the fetched University of New England announcement. It directly supports the opal bones, toe bone, partial braincase, differently sized shoulder blades, and at least four animals; https://www.une.edu.au/about-une/news-and-events/news/2019/05/herd-of-dinosaurs-found-underground-at-lightning-ridge"
+    ],
+    "unsure": [
+      "Bones found together suggest a possible herd but do not establish social behavior; the existing caution is retained.",
+      "About 100 million years is a rounded age. The Australian Opal Centre describes its Lightning Ridge fossils this way; the original description assigns Fostoria to the Cenomanian. The child-facing text appropriately says only Cretaceous.",
+      "The original paper's BioOne full-text endpoint returned an unsuccessful-request page. Its indexed abstract and the accessible university and Australian Opal Centre accounts corroborate the retained claims."
+    ]
+  },
+  "fukuisaurus": {
+    "checked": true,
+    "fixes": [
+      "Upper jaw definitely did not move sideways -> summary describes the tightly joined bones, and the chapter and quiz identify restricted movement as a scientific interpretation; https://en.wikipedia.org/wiki/Fukuisaurus and https://www.dinosaur.pref.fukui.jp/dino/database_view/detail.php?id=701"
+    ],
+    "unsure": [
+      "Jaw movement is reconstructed from fossil anatomy rather than directly observed.",
+      "Specific food plants remain uncertain. The museum confirms a plant-eating dinosaur, pointed lower-jaw tip, newer forelimb and skull finds, and a revised head reconstruction."
+    ]
+  },
+  "fylax": {
+    "checked": true,
+    "fixes": [
+      "Scientists do not know how big Fylax grew -> its full body size remains uncertain from this jaw, distinguishing uncertain body size from the measurable fossil; https://www.app.pan.pl/archive/published/app66/app008212020.html"
+    ],
+    "unsure": [
+      "Only the nearly complete toothed left dentary is documented in the description. Whole-body size, appearance, and particular food plants are uncertain.",
+      "About 66 million years is deliberately rounded. The description places the jaw in uppermost Maastrichtian chron C29r, shortly before the Cretaceous-Paleogene boundary.",
+      "The fetched Wikipedia article reports conflicting later classifications. The topic does not assert a precise family relationship."
+    ]
+  },
+  "galleonosaurus": {
+    "checked": true,
+    "fixes": [
+      "Upper jaw resembled an entire upside-down sailing ship -> upper jaw resembled an upside-down ship's bottom. Updated the summary, opening, quiz, and drawing activity to reflect the hull comparison behind the name; https://en.wikipedia.org/wiki/Galleonosaurus"
+    ],
+    "unsure": [
+      "Small size and two-legged walking are reconstructions from its broader relationships, not evidence from securely matched leg bones.",
+      "Some upper jaws have fifteen tooth positions; others have thirteen or fourteen. The text correctly limits fifteen to one jaw rather than every individual.",
+      "Assignments of additional jaws and body bones remain tentative. The article explains why matching isolated skull and limb material is unresolved.",
+      "The listed university discovery URL returned HTTP 403. All retained species claims were compared with the freshly fetched Wikipedia API article."
+    ]
+  },
+  "gasparinisaura": {
+    "checked": true,
+    "fixes": [
+      "Gastroliths means any swallowed stones -> stones held inside an animal's stomach; the chapter now also identifies them as stomach stones. This distinguishes retained digestive stones from merely swallowing a pebble; https://en.wikipedia.org/wiki/Gastrolith and https://www.app.pan.pl/article/item/app53-351.html"
+    ],
+    "unsure": [
+      "Food grinding is a supported possible function, not something directly observed in this dinosaur; the existing may wording is retained.",
+      "About 83 million years is a rounded early Campanian age from the fetched Wikipedia article, not a precisely dated individual.",
+      "The exact plants eaten remain unknown. The published gastrolith study supports deliberate ingestion and clusters associated with three skeletons."
+    ]
+  }
+}

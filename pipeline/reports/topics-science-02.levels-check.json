@@ -1,0 +1,193 @@
+{
+  "digest": "9f421de2f20b185deee9b08d041375eeaeddb53ed53d92cd03ee0be237b015b3",
+  "entries": {
+    "pushes-and-pulls": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax University Physics: Forces",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/5-1-forces"
+        },
+        {
+          "title": "OpenStax University Physics: Newton's Second Law",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law"
+        },
+        {
+          "title": "Adam Randolph Crawford (1999): Measurement and Analysis of Wave Loading on a Full Scale Coastal Structure",
+          "url": "https://pearl.plymouth.ac.uk/fose-theses-other/379/"
+        }
+      ],
+      "fixes": [
+        "Following OpenStax's vector treatment, specified pushes on the same object and cancellation along one line; stated that all forces must balance to preserve speed and direction.",
+        "Separated the explanations of velocity and acceleration into single-idea sentences.",
+        "Included the sponge's weight when explaining the table's balancing force, consistent with OpenStax's force diagrams."
+      ],
+      "uncertain": [
+        "Crawford's 1999 field measurements support variable breaking-wave impacts and comparisons of local air content with pressure; they do not establish the performance of all present-day prediction methods."
+      ],
+      "level1Differences": []
+    },
+    "friction": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax University Physics: Friction",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction"
+        },
+        {
+          "title": "Yun and colleagues (2025): Effects of Stress and Friction Heterogeneity on Spatiotemporal Complexity of Seismic and Aseismic Slip on Strike-Slip Faults (publisher-deposited abstract via Crossref)",
+          "url": "https://api.crossref.org/works/10.1029/2025JB031270"
+        }
+      ],
+      "fixes": [
+        "Made the tilt comparison more controlled by keeping coverings flat and reusing the same block, consistent with the OpenStax friction experiment.",
+        "Replaced weak Level 2 distractors with misconceptions about stored force, stationary objects, energy transfer, and overgeneralizing a starting-angle comparison.",
+        "Linked the 2025 fault study to the abstract independently read through Crossref after the publisher returned HTTP 403."
+      ],
+      "uncertain": [
+        "The fault study tests numerical models of uneven stress and friction; its slip-pattern results do not establish reliable forecasts for an actual fault."
+      ],
+      "level1Differences": []
+    },
+    "magnets": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax University Physics: Magnetism and Its Historical Discoveries",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/11-1-magnetism-and-its-historical-discoveries"
+        },
+        {
+          "title": "OpenStax University Physics: Magnetism in Matter",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/12-7-magnetism-in-matter"
+        },
+        {
+          "title": "OpenStax College Physics: Ferromagnets and Electromagnets",
+          "url": "https://openstax.org/books/college-physics/pages/22-2-ferromagnets-and-electromagnets"
+        },
+        {
+          "title": "Wikipedia: Stainless steel - Magnetism",
+          "url": "https://en.wikipedia.org/wiki/Stainless_steel"
+        },
+        {
+          "title": "Wikipedia: Aluminium",
+          "url": "https://en.wikipedia.org/wiki/Aluminium"
+        },
+        {
+          "title": "Podmiljsak and colleagues (2024): The Future of Permanent-Magnet-Based Electric Motors: How Will Rare Earths Affect Electrification?",
+          "url": "https://www.mdpi.com/1996-1944/17/4/848"
+        }
+      ],
+      "fixes": [
+        "Added independently read sources for domain behavior, stainless-steel variation, and aluminum's weak magnetic response.",
+        "Replaced weak paper, compass, and retained-magnetism distractors with relevant misconceptions; specified the absence of nearby magnets or steel in the compass question.",
+        "Explained rare-earth elements before the research question and grounded motor-material tradeoffs in the 2024 review.",
+        "Reframed the open question around improving combined size, strength, and heat performance, rather than suggesting that rare-earth-free permanent magnets do not exist; removed the redundant 2018 review whose metadata did not provide an abstract."
+      ],
+      "uncertain": [
+        "The 2024 review describes competing motor requirements and existing alternatives, not one universally best rare-earth-free magnet design."
+      ],
+      "level1Differences": []
+    },
+    "inertia": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax University Physics: Newton's First Law",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/5-2-newtons-first-law"
+        },
+        {
+          "title": "OpenStax University Physics: Newton's Second Law",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law"
+        },
+        {
+          "title": "Rosi and colleagues (2017): Quantum test of the equivalence principle for atoms in coherent superposition of internal energy states (publisher-deposited abstract via Crossref)",
+          "url": "https://api.crossref.org/works/10.1038/ncomms15529"
+        },
+        {
+          "title": "Current Status and Prospects on High-Precision Quantum Tests of the Weak Equivalence Principle with Cold Atom Interferometry (2023; publisher-deposited abstract via Crossref)",
+          "url": "https://api.crossref.org/works/10.3390/sym15091769"
+        }
+      ],
+      "fixes": [
+        "Made the inertia definition explicit about speed and direction, and stated constant speed as well as straight motion when forces balance.",
+        "Added the nonrotating-frame condition to the first-law explanation and separated it from the zero-net-force rule.",
+        "Distinguished a heavier object's stronger gravitational force from a stronger gravitational field when comparing inertial and gravitational mass.",
+        "Used the 2017 abstract's reported precision of a few parts per billion specifically for the two separate energy states; replaced the broader null-result sentence and aligned howWeKnow with the comparison described in the abstract.",
+        "Replaced distractors about changing mass with common misconceptions that inertia supplies a force or steady speed requires a forward force."
+      ],
+      "uncertain": [
+        "The separate-state precision must not be assigned to the combined-state comparison. The 2023 review treats more stringent quantum equivalence tests as continuing research, not a completed exclusion of every possible difference."
+      ],
+      "level1Differences": []
+    },
+    "floating-and-sinking": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax University Physics: Archimedes' Principle and Buoyancy",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy"
+        },
+        {
+          "title": "USGS Water Science School: Surface Tension and Water",
+          "url": "https://www.usgs.gov/water-science-school/science/surface-tension-and-water"
+        },
+        {
+          "title": "Wikipedia: Seawater",
+          "url": "https://en.wikipedia.org/wiki/Seawater"
+        },
+        {
+          "title": "Johnson and colleagues (2025): Shape evolution and capsize dynamics of melting ice",
+          "url": "https://journals.aps.org/prfluids/abstract/10.1103/rc7r-h66q"
+        },
+        {
+          "title": "Modelling capsizing icebergs in the open ocean (2020; publisher-deposited abstract via Crossref)",
+          "url": "https://api.crossref.org/works/10.1093/gji/ggaa353"
+        }
+      ],
+      "fixes": [
+        "Distinguished total upward water support from buoyancy alone in Level 2, respecting the USGS evidence for surface-tension support of small metal objects.",
+        "Specified sufficient water depth for the cup and a settled, unflooded boat after adding a washer; removed the ambiguous claim about what changes first.",
+        "Qualified the force imbalance as the condition for beginning to sink from rest, rather than implying that every sinking object must keep accelerating.",
+        "Aligned howWeKnow with the clay-lump versus clay-boat comparison actually read in OpenStax and added the seawater reference for the salinity-density claim.",
+        "Replaced weak distractors about absent weight or absent water forces with comparisons of force balance, shape, mass, and surface support."
+      ],
+      "uncertain": [
+        "The 2025 ice study demonstrates melting-related rolls in laboratory ice and simulations; it describes possible natural mechanisms, not validated forecasts for irregular icebergs in waves and currents."
+      ],
+      "level1Differences": [
+        "Qualify s2's statement that a boat floats when buoyancy balances its weight, or refer to total upward water support. OpenStax 14.4 describes pressure buoyancy, while the USGS surface-tension reference shows that small metal objects can receive additional surface support. This matters for the foil activity and agrees with the extra support already acknowledged in Level 1 s5; Level 1 was left unchanged."
+      ]
+    },
+    "stretch-and-spring-back": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax University Physics: Stress, Strain, and Elastic Modulus",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"
+        },
+        {
+          "title": "OpenStax University Physics: Elasticity and Plasticity",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/12-4-elasticity-and-plasticity"
+        },
+        {
+          "title": "Geometry and Elasticity of a Knitted Fabric (2018)",
+          "url": "https://journals.aps.org/prx/abstract/10.1103/PhysRevX.8.021075"
+        },
+        {
+          "title": "Effect of mechanical loading history on fatigue crack growth of non-crystallizing rubber (2021; abstract via OpenAlex)",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.engfracmech.2021.108010"
+        }
+      ],
+      "fixes": [
+        "Defined stress before describing the elastic limit as a stress threshold, following OpenStax rather than leaving the material property as unspecified loading.",
+        "Separated the definition of permanent plastic deformation from its relationship to the elastic limit.",
+        "Added the rubber study's observed dependence on repetition rate, with scope limited to the tested rubber, and cited the abstract actually read through OpenAlex after publisher access failed.",
+        "Replaced implausible ruler and weight-loss distractors with misconceptions about what force closes a released cuff."
+      ],
+      "uncertain": [
+        "The fatigue abstract concerns a particular non-crystallizing rubber and controlled loading histories; its timing result cannot be assumed identical for other rubbers or irregular real-world sequences."
+      ],
+      "level1Differences": []
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "digest": "9b675887efbde84d734a887ff50634224a6d857b66c5d4b775ce738214477952",
+  "entries": {
+    "ocean-salinity": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NASA Salinity: Science Overview",
+          "url": "https://salinity.oceansciences.org/science.htm"
+        },
+        {
+          "title": "NOAA: Why Is the Ocean Salty?",
+          "url": "https://oceanservice.noaa.gov/facts/whysalty.html"
+        },
+        {
+          "title": "Argo: How Do Floats Work?",
+          "url": "https://argo.ucsd.edu/about/how-do-floats-work/"
+        },
+        {
+          "title": "Wikipedia: Salinity, MediaWiki extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Salinity"
+        },
+        {
+          "title": "Wikipedia: Mediterranean Sea, MediaWiki extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Mediterranean_Sea"
+        }
+      ],
+      "fixes": [
+        "Made the Level 3 density comparison hold both temperature and pressure equal; the Salinity reference identifies both as density controls.",
+        "Clarified that salinity describes salt content relative to a given mass of seawater, consistent with the mass-fraction explanation in Salinity.",
+        "Changed the Level 3 float quiz to say near the surface: NASA notes that conventional Argo profiles usually stop several meters below it.",
+        "Replaced the awkward Level 2 evaporation definition with plain wording; NASA confirms evaporation removes water and raises remaining salinity."
+      ],
+      "uncertain": [
+        "NASA describes both freshwater exchange and ocean circulation as influences; the open question does not assume a universal rainfall-versus-current contribution."
+      ],
+      "level1Differences": []
+    },
+    "nebulae": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NASA Hubble: Messier 42, the Orion Nebula",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-42/"
+        },
+        {
+          "title": "NASA Hubble: Messier 57, the Ring Nebula",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-57/"
+        },
+        {
+          "title": "NASA: Star Basics",
+          "url": "https://science.nasa.gov/universe/stars/"
+        }
+      ],
+      "fixes": [
+        "Moved the nebula and light-year definitions before their examples so both Level 3 glossary terms are explained on first appearance.",
+        "Corrected the Level 3 wavelength explanation to the distance between neighboring wave peaks, not the spacing between separate light waves.",
+        "Replaced implausible quiz distractors with confusions about observation time and projected cloud geometry; retained keys supported by NASA's multiwavelength images and Ring Nebula structure."
+      ],
+      "uncertain": [
+        "The roughly 1,500-light-year Orion distance follows NASA's rounded catalog value and is not presented as a precise measurement.",
+        "NASA describes ultraviolet disruption of young systems but gives no universal retained disk fraction; the open question leaves that outcome unresolved."
+      ],
+      "level1Differences": []
+    },
+    "protostars": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NASA: Webb Catches Fiery Hourglass as New Star Forms",
+          "url": "https://science.nasa.gov/missions/webb/nasas-webb-catches-fiery-hourglass-as-new-star-forms/"
+        },
+        {
+          "title": "NASA: Webb Captures Celestial Fireworks Around Forming Star",
+          "url": "https://science.nasa.gov/missions/webb/nasas-webb-captures-celestial-fireworks-around-forming-star/"
+        },
+        {
+          "title": "NASA: Star Basics",
+          "url": "https://science.nasa.gov/universe/stars/"
+        }
+      ],
+      "fixes": [
+        "Explained wavelength within the Level 3 infrared definition instead of leaving that technical comparison unexplained.",
+        "Verified the approximately 460-light-year distance, estimated 100,000-year age, edge-on disk, accretion heating, and differing near- and mid-infrared evidence against the two Webb articles; no factual changes were needed."
+      ],
+      "uncertain": [
+        "The age remains an estimate. NASA's 2024 article allows surrounding-cloud disruption to hinder or encourage further star formation, supporting the conditional open question."
+      ],
+      "level1Differences": []
+    },
+    "main-sequence-stars": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NASA: Star Basics",
+          "url": "https://science.nasa.gov/universe/stars/"
+        },
+        {
+          "title": "NASA: Star Types",
+          "url": "https://science.nasa.gov/universe/stars/types/"
+        },
+        {
+          "title": "NASA: Sun Facts",
+          "url": "https://science.nasa.gov/sun/facts/"
+        },
+        {
+          "title": "CSIRO: The Hertzsprung-Russell Diagram",
+          "url": "https://www.atnf.csiro.au/outreach/education/senior/astrophysics/stellarevolution_hrintro.html"
+        },
+        {
+          "title": "Morales et al.: The Effect of Magnetic Activity on Low-Mass Stars in Eclipsing Binaries",
+          "url": "https://arxiv.org/abs/1005.5720"
+        }
+      ],
+      "fixes": [
+        "Explained magnetic activity and eclipses in plain language within the Level 3 sections.",
+        "Added the spot-related bias in eclipse-derived sizes reported by Morales et al.; the size mismatch cannot be attributed only to changed internal heat transport.",
+        "Revised the open question to distinguish physical heat-transport effects from spot-related measurement bias.",
+        "Cross-checked the 15-million-degree-Celsius solar core, approximately 4.6-billion-year solar age, main-sequence band, mass-dependent lifetimes, and approximate remaining five billion years against NASA and CSIRO; retained these claims."
+      ],
+      "uncertain": [
+        "Morales et al. is a 2010 study supporting several possible contributions to the low-mass-star size mismatch, not a definitive explanation for every system."
+      ],
+      "level1Differences": []
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "digest": "99e8e76b038fb9147187de0f95a6521a32e8f30534815ef74597996c1c30d6e9",
+  "entries": {
+    "lambeosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Lambeosaurus (Wikipedia; independently read through the MediaWiki API)",
+          "url": "https://en.wikipedia.org/wiki/Lambeosaurus"
+        },
+        {
+          "title": "Lambeosaurus (Natural History Museum, London)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/lambeosaurus.html"
+        }
+      ],
+      "fixes": [
+        "Added that crest-growth estimates use relative skull sizes rather than directly measured ages, matching the limitations described in Wikipedia's Growth section.",
+        "Clarified that crest passages could change sound passing through them, rather than suggesting that airflow alone explains calls; improved distractors without changing answer keys."
+      ],
+      "uncertain": [
+        "Length estimates differ: the museum lists nine meters, while Wikipedia summarizes estimates around seven to eight meters for named species. Level 3 appropriately attributes these estimates rather than presenting one exact length.",
+        "Crest anatomy supports a possible sound-modifying role, but the sound of Lambeosaurus calls and its changes during growth remain inferred."
+      ],
+      "level1Differences": []
+    },
+    "olorotitan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Osteology and relationships of Olorotitan arharensis, a hollow-crested hadrosaurid dinosaur from the latest Cretaceous of Far Eastern Russia (Godefroit and colleagues, 2012; full study)",
+          "url": "https://www.app.pan.pl/archive/published/app57/app20110051.pdf"
+        },
+        {
+          "title": "Osteology and relationships of Olorotitan arharensis (journal abstract)",
+          "url": "https://www.app.pan.pl/article/item/app20110051.html"
+        },
+        {
+          "title": "Olorotitan (Wikipedia; independently read through the MediaWiki API)",
+          "url": "https://en.wikipedia.org/wiki/Olorotitan"
+        },
+        {
+          "title": "Lambeosaurus (Wikipedia; comparison of neck-bone counts)",
+          "url": "https://en.wikipedia.org/wiki/Lambeosaurus"
+        }
+      ],
+      "fixes": [
+        "Made the disputed age within the Maastrichtian explicit at both levels. The full 2012 study, pages 527-528, contrasts early and late Maastrichtian interpretations based on fossil pollen.",
+        "Linked both levels directly to the full study, which supports the articulated 18-bone neck, similar shinbone and thighbone lengths, and the analysis of 118 skeletal and dental characters.",
+        "Replaced implausible tooth-renewal and fossil-identification distractors while preserving the correct answer positions."
+      ],
+      "uncertain": [
+        "The 2012 study calls for independent dating evidence to resolve the differing pollen-based age estimates; neither level assigns a precise numerical age.",
+        "The unusual tail-spine connections are documented in the main specimen, but their occurrence across individuals and growth stages remains uncertain. Crest signaling is also an interpretation rather than directly observed behavior."
+      ],
+      "level1Differences": []
+    },
+    "saurolophus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Saurolophus (Wikipedia; independently read through the MediaWiki API)",
+          "url": "https://en.wikipedia.org/wiki/Saurolophus"
+        },
+        {
+          "title": "Standardized Terminology and Potential Taxonomic Utility for Hadrosaurid Skin Impressions: A Case Study for Saurolophus from Canada and Mongolia (Bell, 2012)",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0031295"
+        }
+      ],
+      "fixes": [
+        "Described scales as areas forming the skin's surface rather than separate pieces covering it, consistent with Bell's descriptions of non-overlapping scale impressions.",
+        "Improved distractors about tooth replacement, crest growth, matching skin regions, and anatomical models; answer keys remain unchanged."
+      ],
+      "uncertain": [
+        "The crest's function is unresolved; its rod-like form should not be mistaken for proof of one particular use.",
+        "Bell's study documents species differences in comparable tail impressions but discusses individual variation and incomplete sampling. Suggested color patterns remain hypotheses, not colors directly preserved by the prints."
+      ],
+      "level1Differences": []
+    },
+    "shantungosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Shantungosaurus (Wikipedia; independently read through the MediaWiki API)",
+          "url": "https://en.wikipedia.org/wiki/Shantungosaurus"
+        },
+        {
+          "title": "Comparative Osteology and Phylogenetic Relationship of Edmontosaurus and Shantungosaurus (Dinosauria: Hadrosauridae) from the Upper Cretaceous of North America and East Asia (study abstract via OpenAlex)",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1111/1755-6724.12334"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible distractors about museum mounts, tooth arrangement, and dietary evidence with more relevant misconceptions; correct answer keys remain unchanged."
+      ],
+      "uncertain": [
+        "The 14.7-meter Beijing composite mount is not one complete individual. Published estimates of approximately 15-17 meters should remain estimates, not an established maximum.",
+        "Wikipedia describes possible Maastrichtian occurrences as uncertain. The later-survival question remains open rather than treating those reports as confirmed.",
+        "The comparative study abstract supports the relationship with Edmontosaurus and synonymy of the other named Shandong duckbills. The discussion of growth and burial distortion is supported by the independently read Wikipedia synthesis, not by an unread full study."
+      ],
+      "level1Differences": []
+    }
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "digest": "48b5ac2f176bd1b3393f4c0286c2414bbac9203488f8d8c77a90ad4906c15670",
+  "entries": {
+    "new-zealand-fur-seal": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "New Zealand Department of Conservation: Facts about New Zealand fur seal",
+          "url": "https://www.doc.govt.nz/nature/native-animals/marine-mammals/seals/nz-fur-seal/facts/"
+        },
+        {
+          "title": "Animal Diversity Web: New Zealand fur seal",
+          "url": "https://animaldiversity.org/accounts/Arctocephalus_forsteri/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Arctocephalus forsteri exact match",
+          "url": "https://api.gbif.org/v1/species/match?name=Arctocephalus%20forsteri&strict=true"
+        }
+      ],
+      "fixes": [
+        "Distinguished nonbreeding haul-outs from breeding colonies, following DOC's site terminology.",
+        "Added ADW-supported whisker sensing to deepen the body section; strengthened reasoning distractors and distinguished observed dive ability from typical depth or a physiological limit.",
+        "Replaced the inaccessible Society for Marine Mammalogy citation with the independently read GBIF exact match, which confirms Arctocephalus forsteri, Mammalia, Carnivora and Otariidae."
+      ],
+      "uncertain": [
+        "DOC describes a possible learning role for pup play, not a demonstrated improvement in later hunting success; the text and open question preserve that distinction."
+      ],
+      "level1Differences": [
+        "Level 1 gives males reaching about 2 meters, while DOC explicitly reports a 2.5-meter maximum. If the size field is intended as an upper size, revise it and its comparison; 2 meters should not be presented as the species maximum."
+      ]
+    },
+    "antarctic-fur-seal": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian Antarctic Program: Fur seals",
+          "url": "https://www.antarctica.gov.au/about-antarctica/animals/seals/antarctic-fur-seals/"
+        },
+        {
+          "title": "British Antarctic Survey: Winter distribution and haul-out behaviour of female Antarctic fur seals from South Georgia",
+          "url": "https://www.bas.ac.uk/data/our-data/publication/winter-distribution-and-haul-out-behaviour-of-female-antarctic-fur-seals-from-south-georgia/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Arctocephalus gazella exact match",
+          "url": "https://api.gbif.org/v1/species/match?name=Arctocephalus%20gazella&strict=true"
+        }
+      ],
+      "fixes": [
+        "Reworked reasoning distractors so questions test geographic sampling, observed versus maximum depth, and limits of inference from tracked individuals.",
+        "Replaced the blocked taxonomy citation with GBIF, independently confirming Arctocephalus gazella, Mammalia, Carnivora and Otariidae."
+      ],
+      "uncertain": [
+        "The 2012 BAS study followed 16 South Georgia females: 90 percent of recorded locations were within 510 kilometers, not necessarily 90 percent of females. Two used the ice edge and five moved north or northwest; these findings do not establish routes for every colony."
+      ],
+      "level1Differences": []
+    },
+    "subantarctic-fur-seal": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Subantarctic fur seal",
+          "url": "https://animaldiversity.org/accounts/Arctocephalus_tropicalis/"
+        },
+        {
+          "title": "Cherel and colleagues: Diet and isotopic ecology of subantarctic fur seal at the subtropical Amsterdam Island",
+          "url": "https://archimer.ifremer.fr/doc/01083/119439/"
+        },
+        {
+          "title": "Woods Hole Oceanographic Institution: Lanternfishes",
+          "url": "https://www.whoi.edu/ocean-learning-hub/ocean-facts/lanternfishes/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Arctocephalus tropicalis exact match",
+          "url": "https://api.gbif.org/v1/species/match?name=Arctocephalus%20tropicalis&strict=true"
+        },
+        {
+          "title": "Wikipedia via MediaWiki API: Subantarctic fur seal",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Subantarctic%20fur%20seal&format=json"
+        }
+      ],
+      "fixes": [
+        "Clarified that the Amsterdam study compared 560 scat samples with a separate set of 225 regurgitated samples; 66 percent lanternfish is a prey-item count, whereas 85 percent cephalopods is a fresh-mass estimate.",
+        "Added the limitation that sampling methods recover different remains, rather than attributing the study's contrasting results only to counting versus weighing. Reframed the associated quiz as reasoning about prey size and measurement.",
+        "Attributed the 1.8-meter male length specifically to ADW, refreshed tuft wording, and improved reasoning distractors.",
+        "Replaced the blocked taxonomy citation with GBIF, confirming Arctocephalus tropicalis, Mammalia, Carnivora and Otariidae."
+      ],
+      "uncertain": [
+        "ADW lists males reaching 1.8 meters, while the independently read Wikipedia account gives 2 meters, matching Level 1. The revised Level 3 attributes its figure rather than treating 1.8 meters as a universal cutoff.",
+        "The Amsterdam Island abstract supports its local diet measurements, not a species-wide diet percentage or a causal explanation for winter trip length."
+      ],
+      "level1Differences": []
+    },
+    "brown-fur-seal": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Brown fur seal",
+          "url": "https://animaldiversity.org/accounts/Arctocephalus_pusillus/"
+        },
+        {
+          "title": "Martin and colleagues: Mutual mother-pup vocal recognition in the highly colonial Cape fur seal",
+          "url": "https://zenodo.org/records/5603337"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Arctocephalus pusillus exact match",
+          "url": "https://api.gbif.org/v1/species/match?name=Arctocephalus%20pusillus&strict=true"
+        }
+      ],
+      "fixes": [
+        "Preserved the full species scope, including African and Australian subspecies, and explained that reported size averages do not identify every individual.",
+        "Specified the playback comparisons between own and unfamiliar pups and mothers instead of loosely referring to recognition of family members. Preserved the supported 73-day recording result.",
+        "Converted the final Level 3 quiz item from repeating a result to reasoning about why an older recording tests recognition across time; improved other distractors.",
+        "Replaced the blocked taxonomy citation with GBIF, confirming Arctocephalus pusillus, Mammalia, Carnivora and Otariidae."
+      ],
+      "uncertain": [
+        "The independently read 2021 abstract tests Cape fur seals at Pelican Point, Namibia. It does not establish identical playback performance for Australian fur seals or recognition distances under different noise conditions."
+      ],
+      "level1Differences": [
+        "Qualify 'A mother answers only her own pup' and the corresponding quiz explanation to 'A mother can recognize her own pup's call.' Martin and colleagues demonstrate discrimination in Cape mother-pup pairs, not an absolute absence of responses to every unfamiliar pup in both subspecies."
+      ]
+    },
+    "steller-sea-lion": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Steller sea lion",
+          "url": "https://www.fisheries.noaa.gov/species/steller-sea-lion"
+        },
+        {
+          "title": "Wikipedia via MediaWiki API: Steller sea lion",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Steller%20sea%20lion&format=json"
+        }
+      ],
+      "fixes": [
+        "Dated the eastern population evidence: NOAA's pup-count analysis estimated average annual population growth of 4.25 percent during 1987-2017, rather than implying an undated current trend.",
+        "Strengthened reasoning alternatives for regional population trends, representative dive sampling and evidence of heat transfer through raised flippers.",
+        "Removed the inaccessible taxonomy citation; NOAA itself explicitly confirms Eumetopias jubatus, Mammalia, Carnivora and Otariidae."
+      ],
+      "uncertain": [
+        "NOAA documents contrasting regional trends and several possible threats; the text does not assign the continuing Aleutian decline to a single established cause.",
+        "The independently read Wikipedia swimming comparison concerns California sea lions and reported gliding performance. It should not be interpreted as proof of equal maximum speeds across every smaller sea lion species."
+      ],
+      "level1Differences": []
+    },
+    "galapagos-sea-lion": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Animal Diversity Web: Galapagos sea lion",
+          "url": "https://animaldiversity.org/accounts/Zalophus_wollebaeki/"
+        },
+        {
+          "title": "Schwarz and colleagues: A stable foraging polymorphism buffers Galapagos sea lions against environmental change",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35240048&resultType=core&format=json"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Zalophus wollebaeki exact match",
+          "url": "https://api.gbif.org/v1/species/match?name=Zalophus%20wollebaeki&strict=true"
+        },
+        {
+          "title": "Wikipedia via MediaWiki API: Galapagos sea lion",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Gal%C3%A1pagos%20sea%20lion&format=json"
+        }
+      ],
+      "fixes": [
+        "Improved reasoning distractors about whisker abrasion, hunting position, recognition and the long-term demographic evidence needed to assess recovery.",
+        "Replaced the blocked taxonomy citation with GBIF, confirming Zalophus wollebaeki as an accepted species in Mammalia, Carnivora and Otariidae."
+      ],
+      "uncertain": [
+        "The 2022 abstract supports temporally stable hunting differences and projected buffering, not demonstrated population recovery or a measured future rate of strategy switching.",
+        "Wikipedia describes sardines as a main food, whereas ADW explicitly associates its sardine-dominated diet description with the 1980s El Nino. These sources do not establish a current species-wide sardine percentage; the revised levels avoid assigning one."
+      ],
+      "level1Differences": []
+    }
+  }
+}

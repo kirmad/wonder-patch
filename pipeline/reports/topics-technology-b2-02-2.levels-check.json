@@ -1,0 +1,106 @@
+{
+  "digest": "e763696716bdac9a76516881d5acb5e20dd580253ce02bfb6682440339cf6a3b",
+  "entries": {
+    "composite-materials": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Composite material",
+          "url": "https://en.wikipedia.org/wiki/Composite_material"
+        },
+        {
+          "title": "Wikipedia: Carbon fiber reinforced polymer",
+          "url": "https://en.wikipedia.org/wiki/Carbon-fiber-reinforced_polymers"
+        },
+        {
+          "title": "Wikipedia: Delamination",
+          "url": "https://en.wikipedia.org/wiki/Delamination"
+        }
+      ],
+      "fixes": [
+        "Explained resin at its first Level 2 use and replaced weak quiz distractors with misconceptions about load sharing and impact damage; the composite and carbon fiber references support the distinct material roles.",
+        "Made howWeKnow identify directional stiffness comparisons and force-and-movement measurements during layer separation, as described in the carbon fiber and delamination references.",
+        "Confirmed the 0-degree and 90-degree layout is an example, not a universal frame construction; retained the warning that a clean surface cannot exclude internal delamination."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "elastomers": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Elastomer",
+          "url": "https://en.wikipedia.org/wiki/Elastomer"
+        },
+        {
+          "title": "Wikipedia: O-ring",
+          "url": "https://en.wikipedia.org/wiki/O-ring"
+        },
+        {
+          "title": "Wikipedia: Compression set",
+          "url": "https://en.wikipedia.org/wiki/Compression_set"
+        }
+      ],
+      "fixes": [
+        "Clarified that an O-ring's circular profile is across its body, rather than suggesting any slice through the entire loop is circular; aligned the glossary with the O-ring reference.",
+        "Replaced vague wording about seal contents with the source-supported possibility that liquids weaken or swell some materials.",
+        "Added matched temperature and squeeze duration to the recovery comparison because the compression set reference specifies controlled test conditions.",
+        "Reworked the Level 2 replacement-ring question around both specified dimensions and made Level 3 howWeKnow identify chain recovery, contact pressure, and timed thickness measurements.",
+        "Independently confirmed ISO 3601-1:2012 sizes and the stated 30-minute recovery period; retained their limited standard and test-method scope."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "shape-memory-alloys": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Shape-memory alloy",
+          "url": "https://en.wikipedia.org/wiki/Shape-memory_alloy"
+        },
+        {
+          "title": "NASA: Metal with Memory: Shaping the Future of Aviation",
+          "url": "https://www.nasa.gov/centers-and-facilities/armstrong/metal-with-memory-shaping-the-future-of-aviation/"
+        },
+        {
+          "title": "NASA: Memory Metals are Shaping the Evolution of Aviation",
+          "url": "https://www.nasa.gov/aeronautics/memory-metals-are-shaping-the-evolution-of-aviation/"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible Level 2 quiz distractors and made the repeated-use question compare loaded cycling with insufficient single-event checks, consistent with the alloy reference's functional-fatigue discussion.",
+        "Confirmed solid-state phase recovery, the one-way reset limitation, and the carefully scoped approximately 8 percent recoverable strain in the alloy reference.",
+        "Confirmed NASA's 2012 Boeing 737-800 flap example independently; also checked the separate fin example used in Level 1, which NASA describes as lifting in warmer conditions."
+      ],
+      "uncertain": [
+        "Switching temperature and useful cycle life depend on the alloy, load, and mechanism; the references do not establish universal values."
+      ],
+      "level1Differences": [
+        "Revise Level 1 s4, 'An ordinary wire bent out of shape stays bent,' to specify a bend beyond its springy or elastic limit. Ordinary metals can recover small elastic bends; the Shape-memory alloy reference explicitly contrasts conventional steel's limited recoverable strain with the larger recovery of these alloys. Level 2 already includes the necessary springy-limit qualification."
+      ]
+    },
+    "smart-windows": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Smart glass",
+          "url": "https://en.wikipedia.org/wiki/Smart_glass"
+        },
+        {
+          "title": "U.S. Department of Energy: Powering Up With a Smart Window",
+          "url": "https://www.energy.gov/science/bes/articles/powering-smart-window"
+        }
+      ],
+      "fixes": [
+        "Changed the historical switching-time statement to 'some older' panes taking 'up to 30 minutes'; Smart glass gives a broad size-dependent range rather than a universal 20-to-30-minute duration.",
+        "Attached 2018 to the study cited by the Energy Department rather than asserting an independently unconfirmed publication date for the Department's account.",
+        "Improved the Level 2 experimental-result distractors and specified a clear initial pane in the Level 3 switching-time question.",
+        "Confirmed the research material's warmer colored state generated more electricity than its cooler transparent state; retained the distinction between that material and smart windows generally."
+      ],
+      "uncertain": [
+        "The Energy Department reports reversible switching in research material, not proven outdoor service life or yearly electricity output from a full-size installed window."
+      ],
+      "level1Differences": []
+    }
+  }
+}

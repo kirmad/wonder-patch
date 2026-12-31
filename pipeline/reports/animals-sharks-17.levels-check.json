@@ -1,0 +1,181 @@
+{
+  "digest": "4437e56fd10c2c0136065a259f8910abddf719042741987f8729fb13274e5254",
+  "entries": {
+    "longfin-mako": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Longfin Mako",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/longfin-mako/"
+        },
+        {
+          "title": "Marine Biodiversity Records: Presence of longfin mako shark in the south-eastern Gulf of Mexico (abstract)",
+          "url": "https://www.cambridge.org/core/journals/marine-biodiversity-records/article/abs/presence-of-longfin-mako-shark-isurus-paucus-chondrichthyes-lamnidae-in-the-southeastern-gulf-of-mexico-tabasco-mexico/03A0006253920C4966FBCE14341AD731"
+        },
+        {
+          "title": "WoRMS: Isurus paucus accepted taxon and classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Isurus%20paucus?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Clarified that the museum's pectoral-fin proportion describes each fin's length, not both fins combined. The reported 22.5-30.7% supports the rounded 23-31%."
+      ],
+      "uncertain": [
+        "The museum describes limited diet information, suspected prenatal egg feeding, and unknown gestation. Retained these qualifications rather than treating proposed mechanisms as direct observations.",
+        "The museum describes heat-exchange anatomy but supplies no simultaneous muscle and water temperatures during deep dives. The Level 3 question remains open within that evidence.",
+        "The Tabasco abstract independently confirms a 303-centimeter male and identification using coloration, pectoral-fin length, and dorsal-fin position; one record cannot establish local abundance."
+      ],
+      "level1Differences": [
+        "Qualify habitat's daily deep-to-shallow routine and the night-movement quiz. The museum reports surface sightings and deepwater squid remains, not tracking evidence establishing a usual daily schedule.",
+        "Reconcile the newborn estimate of 3-4 feet, about 1 meter, with the museum's 122-135 centimeters, about 4-4.5 feet. Levels 2 and 3 use the museum-supported scope.",
+        "Qualify 'mostly' squid and small fish and avoid treating two pups as a securely established usual litter size. The museum describes diet as poorly known and reports litters of 2-8 without estimating their frequency."
+      ]
+    },
+    "porbeagle": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Porbeagle",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/porbeagle/"
+        },
+        {
+          "title": "Crossref: Publisher-deposited abstract of Eating catch of the day: the diet of porbeagle shark",
+          "url": "https://api.crossref.org/works/10.1111/jfb.14864"
+        },
+        {
+          "title": "WoRMS: Lamna nasus accepted taxon and classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Lamna%20nasus?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "The Argentine study sampled 413 sharks from 2010-2020; 310 contained food. Its hoki and southern blue whiting results apply to the sampled fishing areas, not all porbeagles.",
+        "Gestation remains an estimate of eight to nine months. The Southern Hemisphere feeding-ground question is not answered by the local stomach study."
+      ],
+      "level1Differences": [
+        "Locate the pale marking on the free rear tip of the first dorsal fin, not behind the fin on the body. The museum's identifying description supports revising body text and the matching quiz choice.",
+        "Reconcile the newborn estimate of 60 centimeters with the museum's 68-80 centimeters. Level 3 uses the latter range."
+      ]
+    },
+    "salmon-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Salmon Shark",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/salmon-shark/"
+        },
+        {
+          "title": "Europe PMC: Abstracts of the salmon shark muscle experiment and bigeye thresher tracking study",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/nature04007%20OR%20DOI%3A10.1016/j.marenvres.2015.10.009&format=json&resultType=core"
+        },
+        {
+          "title": "WoRMS: Lamna ditropis accepted taxon and classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Lamna%20ditropis?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "Nature's article page presented a JavaScript challenge; independently read the indexed study abstract through Europe PMC. It supports red-muscle function at 20-30 degrees Celsius and the broader thermal performance of white muscle.",
+        "The museum describes California nursery use as apparent and gestation as probable. Retained uncertainty and regional limits in the higher levels."
+      ],
+      "level1Differences": [
+        "Scope female maturity of 8-10 years to the western North Pacific. The museum gives 6-9 years for eastern females, so the existing unqualified statement hides regional differences.",
+        "Do not imply that juveniles occur only near North America's west coast. The museum also describes western nursery waters near Japan, the southern Kurils, and the open Pacific.",
+        "Reconcile the litter range of 2-6 with the museum's 2-5 embryos before presenting six as an established upper bound. The checked higher levels do not assert a litter-size range."
+      ]
+    },
+    "common-thresher": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Thresher Shark",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/thresher-shark/"
+        },
+        {
+          "title": "Crossref: Publisher-deposited abstract of Vertebral morphology in the tail-whipping common thresher shark",
+          "url": "https://api.crossref.org/works/10.1098/rsos.231473"
+        },
+        {
+          "title": "WoRMS: Alopias vulpinus accepted taxon and classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Alopias%20vulpinus?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Changed Level 2's 'upper half' of the tail fin to 'upper part' so the description refers to the elongated upper lobe without implying equal-sized tail lobes."
+      ],
+      "uncertain": [
+        "The backbone study examined one embryo, five juveniles, and four adults. Its proposed links between vertebral structure and strike mechanics are hypotheses, correctly presented as proposals rather than demonstrated performance.",
+        "The museum's 114-160-centimeter birth range supports Level 3's rounded 1.1-1.6 meters including the tail. No Level 1 correction was established by the evidence read."
+      ],
+      "level1Differences": []
+    },
+    "pelagic-thresher": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Pelagic Thresher",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/pelagic-thresher/"
+        },
+        {
+          "title": "PLOS ONE: Thresher Sharks Use Tail-Slaps as a Hunting Strategy",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0067380"
+        },
+        {
+          "title": "University of Chester: Cleaner wrasse forage on ectoparasitic digeneans that infect pelagic thresher sharks",
+          "url": "https://chesterrep.openrepository.com/items/c6489bc8-569c-4467-a886-2ce2dfdfb9de"
+        },
+        {
+          "title": "University of Chester: Accessible full text of the cleaner-wrasse study",
+          "url": "https://chesterrep.openrepository.com/server/api/core/bitstreams/5cda57e8-a3a1-4341-94f1-9bf5c299bc74/content"
+        },
+        {
+          "title": "WoRMS: Alopias pelagicus accepted taxon and classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Alopias%20pelagicus?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Corrected both cleaning sections and evidence summaries: researchers identified flatworms collected from sharks, not parasite remains inside wrasses. Matching parasite locations and observed wrasse feeding sites supported an inference about food.",
+        "Replaced Level 2's cleaning recall item and overconfident explanation with an evidence question whose correct answer uses the matching locations.",
+        "Defined parasites separately at first Level 3 use and removed the unsupported implication that this study measured a before-and-after reduction in parasite numbers.",
+        "Replaced the inaccessible Springer cleaning-study link with the independently read institutional record and obtained its full text through the repository API."
+      ],
+      "uncertain": [
+        "The cleaning study did not directly identify gut contents or quantify parasite removal. The remaining before-and-after quiz proposes a test, rather than describing an experiment already completed.",
+        "The hunting paper supports 25 analyzed events from 2010, inward pectoral-fin movement before overhead strikes, and collection of multiple sardines.",
+        "The museum gives 158-190 centimeters at birth and unknown gestation; the higher levels preserve the newborn measurement's inclusion of the tail without inventing a pregnancy duration."
+      ],
+      "level1Differences": [
+        "The statement linking very small teeth with uniformly small meals is not established by the museum profile, which lists several fish groups and squid without such a size rule. Remove the implied teeth-to-prey-size conclusion.",
+        "Qualify wrasses nibbling pests as an inference supported by feeding-site observations and parasite samples. The cleaning study does not directly identify food inside wrasses."
+      ]
+    },
+    "bigeye-thresher": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Bigeye Thresher",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/bigeye-thresher/"
+        },
+        {
+          "title": "Europe PMC: Abstracts of the salmon shark muscle experiment and bigeye thresher tracking study",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/nature04007%20OR%20DOI%3A10.1016/j.marenvres.2015.10.009&format=json&resultType=core"
+        },
+        {
+          "title": "WoRMS: Alopias superciliosus accepted taxon and classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Alopias%20superciliosus?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "The tracking abstract independently confirms 15 tagged sharks, 12 transmitting tags, 907 tracking days, and mean depths of 353 meters by day and 72 meters at night in the tropical northeast Atlantic.",
+        "Shared depths predict potential encounters with longline gear; they are not direct counts of capture events. The higher levels correctly distinguish tracking records from observed feeding.",
+        "Pregnant females recorded year-round do not establish birth peaks. The museum also supports two to four pups and a birth length of 130-140 centimeters."
+      ],
+      "level1Differences": [
+        "Replace eyes that 'can turn up' and the matching quiz explanation with eyes positioned high and directed upward. The museum supports orientation, not a demonstrated rotation used to hunt.",
+        "Qualify the claim that every shark makes the depth change each day. The tracking study documents this pattern in a regional sample, not a universal schedule.",
+        "Distinguish female maturity from first birth: the museum reports maturity at about 12-14 years, not a directly measured age of first reproduction."
+      ]
+    }
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "digest": "eec4b3c399252c0b26283b944da874d3a266bbb32b65f01fb47d7398920dc190",
+  "entries": {
+    "wedges": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Wedge",
+          "url": "https://en.wikipedia.org/wiki/Wedge_(mechanical_device)"
+        },
+        {
+          "title": "Smithsonian Human Origins Program: Early Stone Age Tools",
+          "url": "https://humanorigins.si.edu/evidence/behavior/stone-tools/early-stone-age-tools"
+        }
+      ],
+      "fixes": [
+        "Made the vertically guided block explicit in Level 2, matching the wedge reference's lifting model.",
+        "Defined friction at its first Level 3 occurrence and replaced an irrelevant doorstop quiz distractor.",
+        "Rephrased the Smithsonian's at-least-2.6-million-year evidence as a minimum documented age, not an asserted beginning of toolmaking."
+      ],
+      "uncertain": [
+        "The wedge reference identifies its origin as unknown; the Smithsonian's flakes and cores do not identify the first wedge makers or count independent inventions."
+      ],
+      "level1Differences": []
+    },
+    "screws": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Screw mechanism",
+          "url": "https://en.wikipedia.org/wiki/Screw_mechanism"
+        },
+        {
+          "title": "NASA Technical Reports Server: Preload Loss in a Spacecraft Fastener via Vibration-Induced Unwinding",
+          "url": "https://ntrs.nasa.gov/citations/20180002978"
+        }
+      ],
+      "fixes": [
+        "Defined friction at first Level 3 use and improved lid and vise-handle quiz distractors using the screw reference's thread and torque explanations.",
+        "Required observed nut rotation in the unwinding quiz's correct choice; preload loss alone is weaker evidence than the unwinding NASA actually investigated and reproduced."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "gears": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Gear",
+          "url": "https://en.wikipedia.org/wiki/Gear"
+        },
+        {
+          "title": "Scientific Reports: A Model of the Cosmos in the ancient Greek Antikythera Mechanism (NCBI full text)",
+          "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7955085/unicode"
+        }
+      ],
+      "fixes": [
+        "Replaced the browser-challenged research link with the independently read NCBI full-text API version of the same Antikythera study."
+      ],
+      "uncertain": [
+        "The Antikythera authors explicitly decline to call their reconstruction a replica because evidence is missing; the text and open question preserve that limitation."
+      ],
+      "level1Differences": []
+    },
+    "electricity": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax Physics: Ohm's Law",
+          "url": "https://openstax.org/books/physics/pages/19-1-ohms-law"
+        },
+        {
+          "title": "OpenStax Physics: Electric Power",
+          "url": "https://openstax.org/books/physics/pages/19-4-electric-power"
+        },
+        {
+          "title": "National Weather Service: Understanding Lightning Science",
+          "url": "https://www.weather.gov/safety/lightning-science-overview"
+        },
+        {
+          "title": "NOAA National Severe Storms Laboratory: Lightning Basics",
+          "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/"
+        },
+        {
+          "title": "Wikipedia: Electrical conductor",
+          "url": "https://en.wikipedia.org/wiki/Electrical_conductor"
+        },
+        {
+          "title": "MedlinePlus: Electrical Injury",
+          "url": "https://medlineplus.gov/ency/article/000053.htm"
+        },
+        {
+          "title": "Journal of Geophysical Research: Atmospheres: Photoelectric Effect in Air Explains Lightning Initiation and Terrestrial Gamma Ray Flashes (abstract via Crossref)",
+          "url": "https://api.crossref.org/works/10.1029/2025JD043897"
+        }
+      ],
+      "fixes": [
+        "Specified electric field as force per unit of positive charge, including its direction; expressed voltage as energy change per coulomb, consistent with OpenStax.",
+        "Defined joule before using it to explain watts and replaced implausible flashlight and electron-motion distractors.",
+        "Added the independently read conductor reference for local charge motion and MedlinePlus for the gentle household electrical-safety warning.",
+        "Rephrased the lightning question so it does not presume that the proposed photoelectric initiation mechanism is established; labeled and linked the publicly read research abstract."
+      ],
+      "uncertain": [
+        "NOAA describes lightning formation as still debated. The 2025 initiation proposal was checked against its public Crossref abstract, not the inaccessible publisher full text, and remains presented as a proposal."
+      ],
+      "level1Differences": []
+    },
+    "circuits": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax Physics: Series Circuits",
+          "url": "https://openstax.org/books/physics/pages/19-2-series-circuits"
+        },
+        {
+          "title": "OpenStax Physics: Parallel Circuits",
+          "url": "https://openstax.org/books/physics/pages/19-3-parallel-circuits"
+        },
+        {
+          "title": "Materials Horizons: Designing pores to suppress crack generation at the interface between serpentine interconnects and elastomers for highly durable stretchable electronics (abstract via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40548477%20AND%20SRC:MED&resultType=core&format=json"
+        }
+      ],
+      "fixes": [
+        "Added the charge-accumulation explanation for equal steady series currents and the voltage-divided-by-resistance rule before the numerical branch-current example, following OpenStax.",
+        "Described the study's metal paths as surrounded by stretchy material rather than merely attached to plastic, matching the abstract's encapsulated interconnects.",
+        "Corrected the research citation to its full title and linked the independently read public indexed abstract."
+      ],
+      "uncertain": [
+        "The durability study's public abstract supports improved mechanical and electrical stability compared with samples without pores. Full methods were unavailable, so no numerical lifetime or universal durability claim is made."
+      ],
+      "level1Differences": []
+    },
+    "conductors": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax University Physics: Resistivity and Resistance",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/9-3-resistivity-and-resistance"
+        },
+        {
+          "title": "Wikipedia: Electrical conductor",
+          "url": "https://en.wikipedia.org/wiki/Electrical_conductor"
+        },
+        {
+          "title": "Wikipedia: Aluminium conductor steel-reinforced cable",
+          "url": "https://en.wikipedia.org/wiki/Aluminium_conductor_steel-reinforced_cable"
+        },
+        {
+          "title": "RSC Advances: First-principles screening of dopants for high-conductivity graphene/copper interfaces (NCBI full text)",
+          "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC12848881/unicode"
+        }
+      ],
+      "fixes": [
+        "Explained electrons as negatively charged particles on first Level 3 use and improved conductivity and model-testing quiz distractors.",
+        "Specified nitrogen substitution for carbon in graphene rather than vague addition of atoms at an interface, following the primary study's modeled mechanism.",
+        "Acknowledged the study's reported experimental conductivity comparisons while distinguishing them from idealized model predictions and omitted defects.",
+        "Aligned the unresolved question with the study's stated need to investigate dopant concentration and defects; linked the independently read NCBI full text."
+      ],
+      "uncertain": [
+        "The graphene/copper paper's ideal substitution models omit common defects; real defect and nitrogen-concentration effects still require further testing."
+      ],
+      "level1Differences": []
+    }
+  }
+}

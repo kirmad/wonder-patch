@@ -1,0 +1,489 @@
+{
+  "variables-in-code": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A variable is a name the game uses to look up information.",
+          "The name score tells the game where to look for your point total.",
+          "A value is the information a name refers to right now.",
+          "The scoreboard reads that value to show how many points you have."
+        ],
+        "s2": [
+          "Setting score to zero starts everyone with no points.",
+          "Catching a star tells the game to add one point.",
+          "The game needs the old total to work out the new total.",
+          "The scoreboard can then show the new total without counting all the stars again."
+        ],
+        "s3": [
+          "An assignment connects a name to a value.",
+          "In Python, score = 0 connects score to zero.",
+          "To run score = score + 1, Python works out the right side first.",
+          "If score was two, Python connects it to three instead."
+        ],
+        "s4": [
+          "Try starting a game and checking the score before touching a star.",
+          "Then collect one star and see whether the total changes once.",
+          "If it jumps to two, check whether one catch was counted twice.",
+          "If the next game starts at one, check whether starting over resets score."
+        ],
+        "s5": [
+          "A second variable named keys can count the keys you pick up.",
+          "Picking up a key should change keys without adding any points.",
+          "Try picking up a key and a star in either order.",
+          "The two totals should match whichever order you choose."
+        ]
+      },
+      "words": {
+        "variable": "a name used to look up information in code",
+        "value": "the information a name refers to at a given moment",
+        "assignment": "a step that connects a name to a value"
+      },
+      "quiz": [
+        {"q": "The score is four when you catch a star worth one point. What should the scoreboard show?", "choices": ["One", "Five", "Four"], "answer": 1, "why": "The game adds a point to the total it already has."},
+        {"q": "You pick up only a key. Which change fits the game's rules?", "choices": ["Only score goes up", "Both totals go up", "Only keys goes up"], "answer": 2, "why": "The game keeps key counts and star points under different names."},
+        {"q": "When should you check whether a new game clears the old score?", "choices": ["Before catching any stars in the new game", "After catching the first star", "Before starting the new game"], "answer": 0, "why": "Checking right after the restart shows the starting value before play changes it."},
+        {"q": "A game starts at zero. One one-point star makes the total two. What could explain this?", "choices": ["The catch set the total to one", "The game counted the catch twice", "The catch added one to the total once"], "answer": 1, "why": "Two updates for the same catch would add two points instead of one."}
+      ],
+      "howWeKnow": [
+        "Python's reference explains which side of an assignment gets worked out first.",
+        "Following that order on paper shows why two becomes three, not one."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Python Language Reference: Assignment statements", "url": "https://docs.python.org/3/reference/simple_stmts.html#assignment-statements"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "In Python, a variable is a name that refers to a piece of data.",
+          "The connection between a name and the data it refers to is called a binding.",
+          "The value is the information the program gets when it reads the variable.",
+          "In our game, the name score can refer to the number zero before any stars are caught.",
+          "A scoreboard can read score whenever it needs to display the current total."
+        ],
+        "s2": [
+          "The game performs an assignment, an instruction that connects a name to data, when it runs score = 0.",
+          "That line belongs at the start of each game so points from an earlier round do not carry over.",
+          "Later, each one-point star catch runs score = score + 1 once.",
+          "Keeping a running total means the scoreboard does not need a record of every catch.",
+          "The name keys can refer to a separate count even when both counts happen to be equal."
+        ],
+        "s3": [
+          "An expression is a piece of code that Python works out to get a value.",
+          "In score = score + 1, the expression is score + 1.",
+          "Python reads the old score while working out that expression.",
+          "If the old score was 7, the expression gives 8.",
+          "The assignment then makes score refer to 8 rather than 7.",
+          "The equals sign in this instruction makes an update rather than asking whether two sides match."
+        ],
+        "s4": [
+          "A trace is a step-by-step record of what code does.",
+          "For two star catches, a trace of score should show 0, 1, and 2 in that order.",
+          "If the first catch gives 2, write down how many times the update runs for that catch.",
+          "If the update runs only once, check the value just before it runs.",
+          "A correct final score does not prove that every catch was counted at the right time."
+        ],
+        "s5": [
+          "Scope tells you where in the program a name can be used to reach a particular binding.",
+          "Suppose a practice function assigns score = 0 without sharing that name with the main game.",
+          "Python normally treats that assignment as creating a name local to the function.",
+          "The practice score can then change without updating the main game's score.",
+          "A learner could compare both scores after a practice catch to see which one changed."
+        ]
+      },
+      "words": {
+        "variable": "a name that refers to data in a program",
+        "binding": "the link between a name and the data it refers to",
+        "value": "the information a program gets when it reads a variable",
+        "assignment": "an instruction that can connect a name to new data",
+        "expression": "code that can be worked out to produce a value",
+        "trace": "a record of what code does at each step",
+        "scope": "the part of code where a particular name binding can be reached"
+      },
+      "quiz": [
+        {"q": "The game catches two stars after a restart but never resets the previous score of 7. What will it show?", "choices": ["2", "7", "9"], "answer": 2, "why": "Both updates add to the existing 7 because restarting did not set it to zero."},
+        {"q": "Which trace reveals a missed catch followed by a double count, even though the final total is correct?", "choices": ["0, 0, 2", "0, 1, 2", "0, 2, 2"], "answer": 0, "why": "The first catch adds nothing and the second adds two."},
+        {"q": "What happens if the star handler runs score = 1 instead of score = score + 1?", "choices": ["The total increases by one after each catch", "The total becomes one after every catch", "The total stays at its starting value"], "answer": 1, "why": "The new instruction uses a fixed value rather than calculating from the old score."},
+        {"q": "A practice function changes only its local score from 0 to 1. What happens to the main score of 7?", "choices": ["It becomes 0", "It becomes 8", "It stays 7"], "answer": 2, "why": "The local name and the main game's name have separate bindings."},
+        {"q": "The scoreboard is wrong after a catch. Which check best separates an update mistake from a display mistake?", "choices": ["Compare the stored score with the number displayed", "Count the remaining stars without reading the score", "Read only the score before the catch"], "answer": 0, "why": "A correct stored total with a wrong display points to the scoreboard rather than the update."}
+      ],
+      "howWeKnow": [
+        "The Python assignment reference puts calculation before updating the name, which gives the order used in the score trace.",
+        "The execution model explains why a name assigned inside a function can refer to different data from an outside name."
+      ],
+      "openQuestion": "For learners seeing score updates for the first time, which trace display best helps them predict a second update without hints?",
+      "sources": [
+        {"title": "Python Language Reference: Assignment statements", "url": "https://docs.python.org/3/reference/simple_stmts.html#assignment-statements"},
+        {"title": "Python Language Reference: Binding of names", "url": "https://docs.python.org/3/reference/executionmodel.html#binding-of-names"}
+      ]
+    }
+  },
+  "coding-decisions": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A condition is a check with an answer of true or false.",
+          "At a game door, the check asks whether your character has a key.",
+          "The game looks at what your character has when you reach the door.",
+          "That check can give a different answer on your next visit."
+        ],
+        "s2": [
+          "The game uses the answer to pick a branch, or path through the code.",
+          "With a key, the game follows the path that opens the door.",
+          "Without a key, it follows the path that leaves the door shut.",
+          "The door does not need separate programs for visitors with and without keys."
+        ],
+        "s3": [
+          "A comparison checks how two values match or differ.",
+          "The game can compare the key count with zero.",
+          "A count greater than zero means there is at least one key.",
+          "The code can open the door for two keys as well as one."
+        ],
+        "s4": [
+          "Try the same door when your character has zero keys.",
+          "Then check it again with one key and with two keys.",
+          "If only one key works, the rule might check for exactly one.",
+          "Testing two keys helps you spot a mistake that testing one key misses."
+        ],
+        "s5": [
+          "A closed door can show a hint about where to find a key.",
+          "Put the hint in the branch that runs when the character has none.",
+          "Another door could ask for two keys instead.",
+          "Changing the check lets the same design work with a different lock."
+        ]
+      },
+      "words": {
+        "condition": "a check that guides what code does next",
+        "branch": "one path the code can take after a check",
+        "comparison": "a check of whether values match or how they differ"
+      },
+      "quiz": [
+        {"q": "A door opens for any key count above zero. What happens with two keys?", "choices": ["It opens", "It stays shut", "It opens only after one key is dropped"], "answer": 0, "why": "Two is greater than zero, so the opening rule is met."},
+        {"q": "Which key count shows a difference between checking for exactly one and checking for any keys?", "choices": ["Zero", "One", "Two"], "answer": 2, "why": "Two is more than zero but is not exactly one."},
+        {"q": "Where should the hint go if players should see it only when they lack a key?", "choices": ["In the branch that opens the door", "In the branch that keeps the door shut", "Before the game checks for a key"], "answer": 1, "why": "The closed-door branch runs when the player needs the hint."},
+        {"q": "You keep the same door rule but pick up a key between visits. What can change?", "choices": ["The answer to the check", "The number of branches in the code", "The rule for how many keys are needed"], "answer": 0, "why": "The rule is unchanged, but it now checks a different key count."}
+      ],
+      "howWeKnow": [
+        "Python's reference shows how an if statement chooses which path runs.",
+        "Its rules for number comparisons explain why both one and two pass our check."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Python Language Reference: The if statement", "url": "https://docs.python.org/3/reference/compound_stmts.html#the-if-statement"},
+        {"title": "Python Language Reference: Comparisons", "url": "https://docs.python.org/3/reference/expressions.html#comparisons"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A condition is a test whose outcome controls what the game does next.",
+          "The door can use a comparison, a check of how two values relate.",
+          "The comparison keys >= 1 asks whether the number of keys is at least one.",
+          "A Boolean is a value that can be True or False.",
+          "This comparison gives True for a key count of 1 and False for 0."
+        ],
+        "s2": [
+          "A branch is one of the paths the code might take.",
+          "In Python, if marks the path that runs when the test passes.",
+          "An else branch supplies an alternative when the test fails.",
+          "The opening branch can change the door from closed to open.",
+          "The other branch can leave its position unchanged and show a hint."
+        ],
+        "s3": [
+          "A threshold is the value where a rule changes its answer.",
+          "For a door that needs at least one key, the threshold is 1.",
+          "The Python symbol >= includes the threshold in the passing results.",
+          "Replacing it with > excludes the threshold itself.",
+          "The two versions therefore disagree when the key count is 1."
+        ],
+        "s4": [
+          "A boundary test checks behavior at or near the point where a rule changes its answer.",
+          "For this lock, try key counts of 0, 1, and 2.",
+          "Testing only 0 and 2 would not catch an accidental switch from >= to >.",
+          "Testing 2 helps catch a different mistake, opening only when the count is exactly 1.",
+          "Restore the door to its closed position before each test so earlier results cannot hide a failure."
+        ],
+        "s5": [
+          "A Python if statement can try more conditions by using elif, which means otherwise check this next.",
+          "Suppose a game wants to give a bonus to players who bring at least three keys.",
+          "If the three-key check comes first, a player with three keys can reach the bonus branch.",
+          "If the one-key check comes first, that player reaches its branch, and Python skips the bonus check.",
+          "When checks overlap, their order can change the result without changing any of the checks."
+        ]
+      },
+      "words": {
+        "condition": "a test that guides which code runs",
+        "comparison": "a check of the relationship between two values",
+        "Boolean": "a value with two possibilities, True and False",
+        "branch": "a path through a choice in code",
+        "threshold": "a value where the answer to a check can change",
+        "boundary test": "a check using inputs at or near where a rule changes"
+      },
+      "quiz": [
+        {"q": "A two-key door uses keys > 2 by mistake. Which test is most useful for exposing the mistake?", "choices": ["Try three keys", "Try two keys", "Try one key"], "answer": 1, "why": "Two should pass but fails because the comparison excludes equality."},
+        {"q": "Why test both one key and two keys on a door that should open with at least one?", "choices": ["Two keys should reach the closed-door branch", "One key cannot test whether the door opens", "Two keys can reveal a rule that accepts only one"], "answer": 2, "why": "Both rules accept one key, but only the intended rule also accepts two."},
+        {"q": "A program checks for at least one key before checking for at least three with elif. What happens at four keys?", "choices": ["Only the one-key branch runs", "Only the three-key branch runs", "Both branches run"], "answer": 0, "why": "Python runs the first matching branch and skips later checks in the same chain."},
+        {"q": "The door stays open after a successful test. Why close it before testing zero keys?", "choices": ["To let the next test open the door without a key", "To see whether the zero-key test changes a closed door", "To make the program evaluate both branches"], "answer": 1, "why": "Starting from the same door position makes it possible to compare what each input actually does."},
+        {"q": "The opening and hint both appear on one visit. Why would putting them in opposite branches of one if and else help?", "choices": ["It makes both actions wait until the key count changes", "It always runs the hint after opening", "It makes the actions alternatives instead of letting both run"], "answer": 2, "why": "An if with an else runs one of those paths, not both."}
+      ],
+      "howWeKnow": [
+        "The Python comparison rules let us predict how ordinary integer key counts behave at the threshold.",
+        "The reference for if explains why reordering overlapping checks can send the same player down a different path."
+      ],
+      "openQuestion": "Which hint would best help first-time players distinguish a door that needs more keys from one that needs a different key?",
+      "sources": [
+        {"title": "Python Language Reference: The if statement", "url": "https://docs.python.org/3/reference/compound_stmts.html#the-if-statement"},
+        {"title": "Python Language Reference: Comparisons", "url": "https://docs.python.org/3/reference/expressions.html#comparisons"}
+      ]
+    }
+  },
+  "coding-loops": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A loop lets a program repeat a group of steps.",
+          "Imagine a pen on a screen that can move and turn.",
+          "An instruction to move draws a line when the pen is down.",
+          "Putting a move and a turn in one loop repeats them together."
+        ],
+        "s2": [
+          "One pass through the steps is called an iteration.",
+          "In our square, each iteration draws one side before turning.",
+          "The pen moves the same distance each time, so the sides match.",
+          "A right turn aims the pen along the next side."
+        ],
+        "s3": [
+          "The stopping rule tells the program when to stop repeating.",
+          "Set the rule to stop after the fourth pass.",
+          "Each turn is 90 degrees, or a quarter of a full turn.",
+          "The fourth move brings the pen back to its starting spot.",
+          "The last turn points the pen the way it faced at the start."
+        ],
+        "s4": [
+          "Try the pattern with three passes instead of four.",
+          "The pen draws three sides of a square and leaves a gap.",
+          "Count the moves if the drawing does not close.",
+          "If there are four moves, check the turn and the distance in each pass."
+        ],
+        "s5": [
+          "Some loops stop when something happens instead of counting passes.",
+          "A drawing program might repeat a frame change while its animation is playing.",
+          "When you press stop, the next check tells the loop not to repeat.",
+          "That lets you decide how long the picture moves."
+        ]
+      },
+      "words": {
+        "loop": "code that repeats a set of steps",
+        "iteration": "one pass through the repeated steps",
+        "stopping rule": "a rule that tells code when to end the repeats"
+      },
+      "quiz": [
+        {"q": "What will a square drawing loop leave if it stops after three passes?", "choices": ["A closed triangle", "A closed square with shorter sides", "Three sides of a square"], "answer": 2, "why": "Three forward moves leave one side missing when the turns are still quarter turns."},
+        {"q": "What changes if you double the forward distance but keep four quarter turns?", "choices": ["The square gets larger", "The square gets more sides", "The corners get wider"], "answer": 0, "why": "Every side grows while the number of sides and the corner turns stay the same."},
+        {"q": "Which rule fits an animation that should run until you stop it?", "choices": ["Stop after four frames", "Repeat while playing", "Stop after drawing the first frame"], "answer": 1, "why": "The loop can check whether the animation is still playing before repeating."},
+        {"q": "Which change lets the pen finish the square but leaves it pointing a different way?", "choices": ["Skip the fourth move", "Skip the first turn", "Skip the last turn"], "answer": 2, "why": "The last move closes the square before the final turn changes the pen's direction."}
+      ],
+      "howWeKnow": [
+        "Python's turtle guide shows that moving draws a line and turning changes direction.",
+        "Python's loop rules explain how repeated steps can end after a count or a check."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Python Library Reference: Turtle graphics tutorial", "url": "https://docs.python.org/3/library/turtle.html#tutorial"},
+        {"title": "Python Language Reference: The while statement", "url": "https://docs.python.org/3/reference/compound_stmts.html#the-while-statement"},
+        {"title": "Python Language Reference: The for statement", "url": "https://docs.python.org/3/reference/compound_stmts.html#the-for-statement"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A loop is a structure in code that can run the same instructions repeatedly.",
+          "The loop body is the group of instructions that gets repeated.",
+          "In a square drawing, the body moves the pen forward and then turns it right.",
+          "The pen's heading is the direction it currently faces.",
+          "Turning changes the heading without changing the pen's position."
+        ],
+        "s2": [
+          "One iteration is one run through the body in this drawing loop.",
+          "With the pen down, a forward move of 30 steps draws a side 30 steps long.",
+          "The right turn of 90 degrees points the pen along the next side.",
+          "Four iterations draw a total of 120 steps of line.",
+          "Four right turns add up to 360 degrees, restoring the original heading."
+        ],
+        "s3": [
+          "A sequence is a group of items in a particular order.",
+          "Python's range(4) supplies the sequence 0, 1, 2, 3.",
+          "A for loop using range(4) runs its body once for each of those four numbers.",
+          "The number 4 is not in the sequence.",
+          "The drawing does not need to use those numbers because each pass makes the same two moves."
+        ],
+        "s4": [
+          "An off-by-one error means a count is one more or one less than intended.",
+          "Changing range(4) to range(3) leaves one side missing.",
+          "Changing it to range(5) sends the pen over the first side again.",
+          "That extra move may be hard to see if the pen retraces the same line.",
+          "Recording the pen's final position can uncover the extra move even when the picture still looks square."
+        ],
+        "s5": [
+          "A condition is a check that helps decide whether an action runs.",
+          "Python's while loop checks its condition before each pass.",
+          "If that first check fails, none of the body runs.",
+          "A pen could draw only while a remaining-side count is above zero.",
+          "If that count starts above zero and never changes, the check alone will not stop the loop.",
+          "A for loop over four numbers is simpler when the number of sides is known in advance."
+        ]
+      },
+      "words": {
+        "loop": "a structure for repeating instructions",
+        "loop body": "the instructions that can repeat",
+        "heading": "the direction the pen is facing",
+        "iteration": "one pass through a loop",
+        "sequence": "items arranged in a particular order",
+        "off-by-one error": "a mistake that makes a count one too high or too low",
+        "condition": "a check that can let code run or stop it from running"
+      },
+      "quiz": [
+        {"q": "A square still looks correct after five passes instead of four. Which observation best exposes the extra pass?", "choices": ["The pen's final position is at the end of the first side", "The four visible sides have equal lengths", "The visible corners are still right angles"], "answer": 0, "why": "The fifth move retraces the first side and leaves the pen at its far end."},
+        {"q": "What if the pen turns before moving in every pass, instead of moving before turning?", "choices": ["The pen never returns to its start", "The first line heads in the same direction", "The first line follows the new heading"], "answer": 2, "why": "Turning first changes the direction of the first move, even though four equal sides still close."},
+        {"q": "A while loop draws as long as sides_left > 0, but sides_left starts at zero. What happens?", "choices": ["It draws one side before checking", "It draws no sides", "It draws until the count reaches four"], "answer": 1, "why": "Python tests the condition before the first move, and zero does not pass."},
+        {"q": "A square requires four repeats, while an animation runs until the user stops it. Which pair of controls fits?", "choices": ["A fixed count for the square and a condition for the animation", "A condition for the square and a fixed count for the animation", "The same fixed count for both"], "answer": 0, "why": "The square has a known number of sides, but the animation's length depends on the user."},
+        {"q": "A pen moves 30 steps and turns right 90 degrees each pass. How can it trace the same square twice without changing the body?", "choices": ["Use range(6)", "Use range(7)", "Use range(8)"], "answer": 2, "why": "Four passes restore the starting point and heading, so four more passes retrace the square."}
+      ],
+      "howWeKnow": [
+        "The turtle tutorial separates forward movement from turning, so we can track position and heading independently.",
+        "Python's range example shows why a stop number of 4 yields four passes rather than five.",
+        "The while reference explains why a false first check produces no movement."
+      ],
+      "openQuestion": "Which on-screen clue best helps new programmers notice an extra loop pass when the pen retraces a line?",
+      "sources": [
+        {"title": "Python Library Reference: Turtle graphics tutorial", "url": "https://docs.python.org/3/library/turtle.html#tutorial"},
+        {"title": "Python Tutorial: The range() function", "url": "https://docs.python.org/3/tutorial/controlflow.html#the-range-function"},
+        {"title": "Python Language Reference: The while statement", "url": "https://docs.python.org/3/reference/compound_stmts.html#the-while-statement"}
+      ]
+    }
+  },
+  "functions-in-code": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A function is a set of steps the program can use again.",
+          "Our drawing program gives its square steps the name draw_square.",
+          "Giving the steps a name makes them easy to ask for again.",
+          "Writing down the steps does not move the pen yet."
+        ],
+        "s2": [
+          "An input is information you give a function.",
+          "The square function uses its input as the length of each side.",
+          "It uses that same length for each of the four moves.",
+          "The turns stay the same no matter how long the sides are."
+        ],
+        "s3": [
+          "A call asks the program to run a function.",
+          "In Python, draw_square(20) asks for a square with sides 20 steps long.",
+          "The drawing starts from where the pen is when the call runs.",
+          "Another call can use 40 to draw sides twice as long."
+        ],
+        "s4": [
+          "Test the function with two different side lengths.",
+          "Check all four sides to see whether each follows the input.",
+          "If one side stays short, look for a move that always uses the same number.",
+          "If nothing appears, check whether the program actually calls the function."
+        ],
+        "s5": [
+          "The same function can draw squares in different places.",
+          "Lift the pen before moving it to a new starting spot.",
+          "Put the pen down again before making the next call.",
+          "Moving the pen between calls keeps the squares from sharing a starting point."
+        ]
+      },
+      "words": {
+        "function": "a group of steps that code can run when asked",
+        "input": "information supplied to a function",
+        "call": "an instruction that asks a function to run"
+      },
+      "quiz": [
+        {"q": "The square function has been written but never used. How can you make it draw?", "choices": ["Write its steps again without running them", "Call it with a side length", "Change the name without calling it"], "answer": 1, "why": "The call runs the steps; writing the function prepares them for later."},
+        {"q": "Which change makes a square with shorter sides without changing its steps?", "choices": ["Pass a smaller side length", "Use the same length again", "Move the pen to a different spot"], "answer": 0, "why": "The function uses the number you give it for all four sides."},
+        {"q": "You want two squares with no line between them. What should you do between calls?", "choices": ["Move with the pen down", "Keep the pen up for the second drawing", "Lift the pen to move, then lower it"], "answer": 2, "why": "The lifted pen leaves no line during the move but can draw again once lowered."},
+        {"q": "Why try both 20 and 40 when testing a square function?", "choices": ["To see if the turning angle doubles", "To see if the sides follow the input rather than a fixed number", "To see if doubling the input doubles the number of sides"], "answer": 1, "why": "A function with a fixed length might pass one test but fail the other."}
+      ],
+      "howWeKnow": [
+        "The Python tutorial defines a function before calling it with a number.",
+        "The turtle guide shows why lifting the pen lets it move without drawing."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Python Tutorial: Defining functions", "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"},
+        {"title": "Python Library Reference: Turtle graphics tutorial", "url": "https://docs.python.org/3/library/turtle.html#tutorial"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A function is a group of instructions that a program can run by making a request.",
+          "In Python, a definition gives those instructions a name and describes what they do.",
+          "Our definition names the drawing function draw_square.",
+          "A call is a request that runs the function's instructions.",
+          "Running the definition alone does not draw a square."
+        ],
+        "s2": [
+          "A parameter is a name the function uses for data it receives.",
+          "The parameter side_length tells our function how many steps to move for each side.",
+          "An argument is the actual piece of data supplied in a call.",
+          "In draw_square(25), the argument is the number 25.",
+          "During that call, the drawing instructions use 25 whenever they read side_length.",
+          "The quarter turns do not depend on side_length."
+        ],
+        "s3": [
+          "With the pen down, a call with a side length of 25 steps draws 100 steps of line.",
+          "A later call with 40 steps uses that new length for all four moves.",
+          "Each call has its own binding, or link, between side_length and the value supplied.",
+          "The second call does not rewrite the number that the first call received.",
+          "Both calls still use the same four-move pattern."
+        ],
+        "s4": [
+          "A side effect is a change a function makes beyond giving a value back.",
+          "Our square function changes the drawing on the screen as a side effect.",
+          "A return value is the information a function gives back to the code that called it.",
+          "If draw_square ends without an explicit return, Python gives back the special value None.",
+          "None is not a number describing the drawing.",
+          "The square still appears because the drawing commands have already run.",
+          "To test this function, compare the marks on the screen rather than looking only at the return value."
+        ],
+        "s5": [
+          "A separate function could calculate the perimeter, the distance around the square, without moving the pen.",
+          "It could return four times the side length as a number.",
+          "For a side length measured as 25 steps, the returned number would be 100.",
+          "A drawing program could display that number beside the square.",
+          "Separating calculation from drawing lets you test the number without opening a drawing window."
+        ]
+      },
+      "words": {
+        "function": "instructions grouped so they can run when called",
+        "call": "a request to run a function",
+        "parameter": "a name inside a function for data it receives",
+        "argument": "a value supplied when calling a function",
+        "binding": "a link between a name and the data it refers to",
+        "side effect": "a change a function makes outside its returned result",
+        "return value": "information sent back to the code that called a function"
+      },
+      "quiz": [
+        {"q": "If calls with 25 and 40 both draw squares with 25-step sides, what is the best explanation to investigate?", "choices": ["The function turns too far", "The number of moves doubled", "The body uses a fixed distance instead of the parameter"], "answer": 2, "why": "A fixed distance would ignore the different arguments and give both drawings the same size."},
+        {"q": "A call produces a square but gives back None. What evidence best shows the call worked?", "choices": ["The new square on the drawing screen", "None by itself", "The function definition is still visible"], "answer": 0, "why": "The square is the visible effect of the call; None does not describe the drawing."},
+        {"q": "The square starts at a different spot on the second call, but its side length is unchanged. What likely changed?", "choices": ["The side-length argument", "The pen's position before the call", "The number of turns"], "answer": 1, "why": "The same length can produce an identical square starting from another position."},
+        {"q": "Which change lets a program check the perimeter without drawing anything?", "choices": ["Call the drawing function twice", "Make the drawing window smaller", "Use a function that returns four times the side length without moving the pen"], "answer": 2, "why": "A calculation can supply the result independently of any drawing commands."},
+        {"q": "A square program needs a correction to its turn that should affect every call. Where should the correction go?", "choices": ["In the shared function body", "In the first call's side-length argument", "After the last call"], "answer": 0, "why": "Every call runs the shared body, so changing the turn there fixes each use."}
+      ],
+      "howWeKnow": [
+        "The Python tutorial shows how a call supplies data to parameters and what happens when no explicit return supplies a result.",
+        "The turtle guide shows that moving with the pen down changes the picture, independently of what our function returns."
+      ],
+      "openQuestion": "Which visual cue in a beginner's editor best helps learners tell a function's returned result from its changes to the screen?",
+      "sources": [
+        {"title": "Python Tutorial: Defining functions", "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"},
+        {"title": "Python Library Reference: Turtle graphics tutorial", "url": "https://docs.python.org/3/library/turtle.html#tutorial"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "digest": "05515715802734ec16c68e4ab3b7051890ebf2f7cbd5ccbbcd60b6ac1b9b9d1e",
+  "entries": {
+    "pill-bug": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "University of Kentucky Entomology: Sowbugs and Pillbugs",
+          "url": "https://entomology.mgcafe.uky.edu/ef439"
+        },
+        {
+          "title": "Animal Diversity Web: Armadillidium vulgare",
+          "url": "https://animaldiversity.org/accounts/Armadillidium_vulgare/"
+        },
+        {
+          "title": "Armadillidium vulgare",
+          "url": "https://en.wikipedia.org/wiki/Armadillidium_vulgare"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Armadillidium vulgare",
+          "url": "https://api.gbif.org/v1/species/match?name=Armadillidium+vulgare&kingdom=Animalia"
+        }
+      ],
+      "fixes": [
+        "Replaced the unneeded stillness-defense example with the documented water-saving value of damp shelter (Kentucky Entomology and Animal Diversity Web).",
+        "Reworked quiz distractors and made the young-leg identification question explicitly depend on development; the Armadillidium account describes the final leg pair appearing after release."
+      ],
+      "uncertain": [],
+      "level1Differences": [
+        "Qualify fourteen legs as the adult count: newly released young lack the final pair, as Level 1's life chapter already implies (Armadillidium vulgare, development section).",
+        "Explicitly introduce the common pill bug when giving the European origin and 18-millimeter maximum; these are Armadillidium vulgare facts, not a verified range for everything called a pill bug (Armadillidium account; Kentucky's broader pillbug discussion)."
+      ]
+    },
+    "monarch-butterfly": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "U.S. Fish and Wildlife Service: Monarch",
+          "url": "https://www.fws.gov/species/monarch-danaus-plexippus"
+        },
+        {
+          "title": "Animal Diversity Web: Danaus plexippus",
+          "url": "https://animaldiversity.org/accounts/Danaus_plexippus/"
+        },
+        {
+          "title": "Monarch butterfly",
+          "url": "https://en.wikipedia.org/wiki/Monarch_butterfly"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Danaus plexippus",
+          "url": "https://api.gbif.org/v1/species/match?name=Danaus+plexippus&kingdom=Animalia"
+        }
+      ],
+      "fixes": [
+        "Corrected the Level 2 sequence: feeding stops before the chrysalis forms, not at formation (Monarch butterfly, larval and pupal development).",
+        "Defined chrysalis as the butterfly's pupal stage and described development during that stage, avoiding a separate-container interpretation (Fish and Wildlife Service; Monarch butterfly).",
+        "Recast the Level 3 viceroy question as a comparison of identification evidence and improved distractors while preserving varied answer positions."
+      ],
+      "uncertain": [],
+      "level1Differences": [
+        "Revise the chrysalis glossary and resting language: the chrysalis is the pupa itself, including its outer covering, rather than a separate hard case holding a resting caterpillar; the adult body develops during this nonfeeding stage (Monarch butterfly, pupa section).",
+        "Qualify the warning-color claim with 'may taste bad': defensive chemical levels vary, and not every monarch is equally unpalatable (Monarch butterfly, interactions with predators; Fish and Wildlife Service's cardenolide explanation)."
+      ]
+    },
+    "honey-bee": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Western honey bee",
+          "url": "https://en.wikipedia.org/wiki/Western_honey_bee"
+        },
+        {
+          "title": "Worker bee",
+          "url": "https://en.wikipedia.org/wiki/Worker_bee"
+        },
+        {
+          "title": "Waggle dance",
+          "url": "https://en.wikipedia.org/wiki/Waggle_dance"
+        },
+        {
+          "title": "Honey bee",
+          "url": "https://en.wikipedia.org/wiki/Honey_bee"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Apis mellifera",
+          "url": "https://api.gbif.org/v1/species/match?name=Apis+mellifera&kingdom=Animalia"
+        }
+      ],
+      "fixes": [
+        "Added enzyme action to Level 3 honey production so it explains sugar processing as well as evaporation; defined enzymes at first use and in the glossary (Western honey bee; Worker bee).",
+        "Added the independently read Worker bee reference supporting the approximately 21-day worker development period and pollen transport.",
+        "Clarified that dance distance is compared using each waggle run, not the total dance duration; improved quiz alternatives and the diet experiment comparison (Waggle dance)."
+      ],
+      "uncertain": [],
+      "level1Differences": [
+        "Explicitly introduce the western honey bee as the example: 'honey bee' denotes genus Apis, whereas the linked account and this species-specific science record concern Apis mellifera (Honey bee; Western honey bee; GBIF).",
+        "Change the pollen-carrying back-leg statement to refer to workers rather than every honey bee; pollen baskets and collection are worker specializations (Worker bee)."
+      ]
+    },
+    "ladybug": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "University of Minnesota Extension: Lady beetles",
+          "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-insects/lady-beetles"
+        },
+        {
+          "title": "Coccinellidae",
+          "url": "https://en.wikipedia.org/wiki/Coccinellidae"
+        },
+        {
+          "title": "Coccinella septempunctata",
+          "url": "https://en.wikipedia.org/wiki/Coccinella_septempunctata"
+        },
+        {
+          "title": "Europe PMC: Signal honesty and predation risk among a closely related group of aposematic species",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fsrep11021&format=json&resultType=core"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Coccinellidae",
+          "url": "https://api.gbif.org/v1/species/match?name=Coccinellidae&kingdom=Animalia"
+        }
+      ],
+      "fixes": [
+        "Replaced the ambiguous Level 2 question about aphids remaining with a comparison of direct feeding evidence versus appearance or presence (Minnesota Extension; Coccinellidae).",
+        "Made Level 3 identification depend on comparing several body traits rather than recalling spot counts, and revised defensive and developmental distractors (Coccinellidae)."
+      ],
+      "uncertain": [],
+      "level1Differences": [
+        "Align the reference scope with the prose: the Level 1 wiki field selects Coccinella septempunctata, but the article describes the broader family Coccinellidae; label any seven-spotted examples explicitly (GBIF; both Wikipedia accounts).",
+        "Qualify the fixed carnivore label and approximately 8-millimeter size as examples rather than family-wide properties: Coccinellidae includes fungus and plant feeders, and adult lengths span about 0.8 to 18 millimeters (Coccinellidae)."
+      ]
+    },
+    "ant": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Ant",
+          "url": "https://en.wikipedia.org/wiki/Ant"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Formicidae",
+          "url": "https://api.gbif.org/v1/species/match?name=Formicidae&kingdom=Animalia"
+        }
+      ],
+      "fixes": [
+        "Reframed the Level 3 liquid-food question as an inference about how a nest-bound worker benefits from outside foraging (Ant, development and food sharing).",
+        "Revised quiz alternatives to contrast mechanisms for trail reinforcement, brood care, temperature choice, and fungus farming rather than unrelated or fantastical outcomes (Ant)."
+      ],
+      "uncertain": [],
+      "level1Differences": [
+        "Qualify scent-trail communication as a behavior of many species, not every ant: the Ant account specifically describes trail reinforcement in group-foraging species, while communication and foraging methods vary."
+      ]
+    },
+    "dragonfly": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "British Dragonfly Society: Life Cycle and Biology",
+          "url": "https://british-dragonflies.org.uk/odonata/life-cycle-and-biology/"
+        },
+        {
+          "title": "British Dragonfly Society: Species and Identification",
+          "url": "https://british-dragonflies.org.uk/odonata/species-and-identification/"
+        },
+        {
+          "title": "Dragonfly",
+          "url": "https://en.wikipedia.org/wiki/Dragonfly"
+        },
+        {
+          "title": "Europe PMC: Internal models direct dragonfly interception steering",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fnature14045&format=json&resultType=core"
+        },
+        {
+          "title": "Integrated Taxonomic Information System: Anisoptera hierarchy",
+          "url": "https://www.itis.gov/ITISWebService/jsonservice/getFullHierarchyFromTSN?tsn=101594"
+        }
+      ],
+      "fixes": [
+        "Qualified Level 2 underwater growth as usual rather than exceptionless; the Dragonfly account notes land-hunting later nymphal stages in one species.",
+        "Anchored the Level 3 prey-prediction statement to common whitetail dragonflies, the species studied, rather than presenting that experiment as a test of every dragonfly (Mischiati and colleagues, Europe PMC abstract).",
+        "Improved quiz distractors while retaining the supported distinctions between aquatic development, above-water emergence, interception, and fossil relationships (British Dragonfly Society; Dragonfly)."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    }
+  }
+}

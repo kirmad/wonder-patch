@@ -1,0 +1,211 @@
+{
+  "digest": "8c3108b31ee1c82b09590d37cc73316aaffdbfccd118f52abf10493b08b8a3ab",
+  "entries": {
+    "white-beaked-dolphin": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: White-beaked dolphin",
+          "url": "https://www.fisheries.noaa.gov/species/white-beaked-dolphin"
+        },
+        {
+          "title": "Wikipedia: White-beaked dolphin, read through the REST HTML API",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/html/White-beaked_dolphin"
+        },
+        {
+          "title": "World Cetacea Database: Lagenorhynchus albirostris",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Lagenorhynchus%20albirostris?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Removed an unsupported boat-specific description of the surveys; NOAA's species account identifies surveys without specifying their platform.",
+        "Reworked quiz distractors to compare identification clues, feeding mechanisms and survey coverage while preserving verified answer keys.",
+        "Independently confirmed the species scope and all four science fields against WoRMS; checked dimensions, diet, reproduction and regional population scope against NOAA."
+      ],
+      "uncertain": [
+        "NOAA says lifespan and worldwide abundance are unknown; the roughly 2,000 estimate is regional, not global or a newly conducted census.",
+        "The accounts differ on common group sizes, preferred water depth and the edges of the birth season; retained qualified wording rather than treating one account as universal."
+      ],
+      "level1Differences": [
+        "Qualify habitat depth: NOAA describes a preference below 650 feet, whereas Wikipedia says commonly below 1,000 meters. These are different descriptions of habitat use, not a defensible single hard depth limit.",
+        "Level 1 gives June-September births, matching Wikipedia; NOAA includes May. Broaden or qualify the interval rather than implying that May births are excluded.",
+        "Change the whistle claim and its quiz explanation from assured contact with friends to possible audibility up to about 10 kilometers; the Wikipedia account describes a possible maximum, not guaranteed communication."
+      ]
+    },
+    "atlantic-white-sided-dolphin": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Atlantic white-sided dolphin",
+          "url": "https://www.fisheries.noaa.gov/species/atlantic-white-sided-dolphin"
+        },
+        {
+          "title": "Wikipedia: Atlantic white-sided dolphin, MediaWiki extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=White-beaked_dolphin%7CPeale%27s_dolphin%7CDusky_dolphin%7CAtlantic_white-sided_dolphin%7CPacific_white-sided_dolphin"
+        },
+        {
+          "title": "World Cetacea Database: Leucopleurus acutus",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Leucopleurus%20acutus?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Replaced irrelevant quiz distractors with competing identification, seasonal-distribution, nursing and sound explanations; retained varied correct positions.",
+        "Verified markings, north-latitude units, cooperative feeding, dive duration and nursing limits against NOAA; confirmed Leucopleurus acutus, Mammalia, Cetartiodactyla and Delphinidae in WoRMS."
+      ],
+      "uncertain": [
+        "NOAA describes seasonal northward/inshore and southward/offshore shifts; the Wikipedia account cautions against a fixed seasonal migration. Existing 'often' and 'generally' wording should not be read as a rule for every population.",
+        "The relative effects of prey availability and temperature on movement are not established by the accounts read; the Level 3 question remains open."
+      ],
+      "level1Differences": [
+        "Qualify the Level 1 nursing duration as 'up to about 18 months': NOAA reports an upper duration, not a uniform duration for every calf."
+      ]
+    },
+    "pacific-white-sided-dolphin": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Pacific white-sided dolphin",
+          "url": "https://www.fisheries.noaa.gov/species/pacific-white-sided-dolphin"
+        },
+        {
+          "title": "Animal Diversity Web: Pacific white-sided dolphin",
+          "url": "https://animaldiversity.org/accounts/Lagenorhynchus_obliquidens/"
+        },
+        {
+          "title": "World Cetacea Database: Sagmatias obliquidens",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Sagmatias%20obliquidens?like=false&marine_only=true"
+        },
+        {
+          "title": "Galatius and colleagues, 2025: Revised dolphin taxonomy abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39914763&resultType=core&format=json"
+        }
+      ],
+      "fixes": [
+        "Removed aircraft/vessel-specific survey claims not stated in the NOAA species account; howWeKnow now identifies the documented survey period and regional scope.",
+        "Replaced the oversimplified claim that crowded fish have less room with a qualified explanation of dolphins limiting escape routes during herding.",
+        "Improved quiz distractors and the herding explanation; checked the 2008-2014 estimate, excluded Alaska stock, headfirst swallowing, gestation and regional birth-season differences against NOAA.",
+        "Confirmed all science fields in WoRMS and independently read the 2025 proposal for Aethalodelphis; retained the explicitly attributed difference between authorities."
+      ],
+      "uncertain": [
+        "WoRMS accepts Sagmatias obliquidens, while the 2025 study proposes Aethalodelphis obliquidens; the scientific-name field follows the named database consistently.",
+        "The accounts read establish whistles and other communication signals, but not the universal individual-name interpretation asserted in Level 1."
+      ],
+      "level1Differences": [
+        "Correct 'about 60 teeth': Animal Diversity Web reports 21-33 pairs per jaw, implying about 84-132 teeth across both jaws. About 60 is closer to one jaw than the whole mouth.",
+        "Broaden the Level 1 size description: NOAA gives adults about 5.5-8 feet and Animal Diversity Web gives 1.7-2.5 meters; 7.5-8 feet omits many adults.",
+        "Avoid presenting 90 as a species-wide average group size without a defined study population; NOAA gives usual groups of 10-100 and reports groups numbering thousands.",
+        "The 'each dolphin has its own whistle, like a name' sentence and quiz need direct species-specific evidence or replacement with documented whistle communication; NOAA and Animal Diversity Web do not establish that universal claim."
+      ]
+    },
+    "dusky-dolphin": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "New Zealand Department of Conservation: Dusky dolphin",
+          "url": "https://www.doc.govt.nz/nature/native-animals/marine-mammals/dolphins/dusky-dolphin/"
+        },
+        {
+          "title": "NOAA Ocean Exploration: What is the deep scattering layer?",
+          "url": "https://oceanexplorer.noaa.gov/facts/dsl.html"
+        },
+        {
+          "title": "Wikipedia: Dusky dolphin, read through the REST HTML API",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/html/Dusky_dolphin"
+        },
+        {
+          "title": "World Cetacea Database: Lagenorhynchus obscurus",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Lagenorhynchus%20obscurus?like=false&marine_only=true"
+        },
+        {
+          "title": "Galatius and colleagues, 2025: Revised dolphin taxonomy abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39914763&resultType=core&format=json"
+        }
+      ],
+      "fixes": [
+        "Improved quiz distractors while retaining the distinction between matching individual markings and merely observing similar groups.",
+        "Checked maximum male length, naturally marked animals switching feeding tactics, gestation, New Zealand calving and weaning against DOC; independently checked the sound-reflecting layer mechanism against NOAA.",
+        "Verified all science fields with WoRMS and confirmed that the 2025 paper proposes Aethalodelphis for this species."
+      ],
+      "uncertain": [
+        "WoRMS retains Lagenorhynchus obscurus while the 2025 study and the Wikipedia account use Aethalodelphis obscurus; this is a genus-assignment difference, not a different species.",
+        "DOC describes a possible coordination role for aerial displays, not demonstrated causation; both levels preserve that uncertainty.",
+        "DOC's latitude sentence ends at 55 degrees north despite describing a Southern Hemisphere distribution. This apparent source error was not adopted."
+      ],
+      "level1Differences": [
+        "Avoid implying that 30 years is an upper lifespan limit: DOC describes estimated ages of 30 years or more, rather than a firm 26-30-year range."
+      ]
+    },
+    "hourglass-dolphin": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Hourglass dolphin, MediaWiki extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=White-beaked_dolphin%7CHourglass_dolphin%7CPeale%27s_dolphin"
+        },
+        {
+          "title": "Animal Diversity Web: Hourglass dolphin",
+          "url": "https://animaldiversity.org/accounts/Lagenorhynchus_cruciger/"
+        },
+        {
+          "title": "World Cetacea Database: Sagmatias cruciger",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Sagmatias%20cruciger?like=false&marine_only=true"
+        },
+        {
+          "title": "Galatius and colleagues, 2025: Revised dolphin taxonomy abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39914763&resultType=core&format=json"
+        }
+      ],
+      "fixes": [
+        "Qualified the joined hourglass patches with 'often': Animal Diversity Web says the patches may or may not connect.",
+        "Added the institutional account's report of three calves among 1,634 dolphins in 223 groups, without claiming their ages or newborn appearance are established.",
+        "Added Animal Diversity Web to both levels' sources and revised the calf reasoning question to distinguish a sighting from a confirmed birth date.",
+        "Reworked quiz distractors; checked small-sample diet evidence, identification, group sizes, historical survey dates and bow riding against the accounts read.",
+        "Confirmed Sagmatias cruciger and higher classification in WoRMS; checked the 2025 proposal to include the species in Cephalorhynchus."
+      ],
+      "uncertain": [
+        "Wikipedia says there are no verified calf sightings, whereas Animal Diversity Web reports three calves. The revised text attributes reports and leaves newborn development uncertain; neither account resolves the verification standard.",
+        "Seasonal migration is tentative in Animal Diversity Web, not a demonstrated uniform journey by all groups.",
+        "WoRMS accepts Sagmatias cruciger while the 2025 paper proposes Cephalorhynchus cruciger; the database name is retained with the proposal explained.",
+        "Diet evidence comes from few stomach examinations; the named prey cannot establish typical meals across all regions or seasons."
+      ],
+      "level1Differences": [
+        "Replace the categorical 'Scientists have not yet confirmed seeing a calf' and matching quiz explanation with a qualified statement about rare reports and poorly known young. Animal Diversity Web reports three calves, conflicting with Wikipedia's no-verified-sightings statement.",
+        "Qualify 'They move south in summer and north in winter': Animal Diversity Web presents possible seasonal movements and seasonal sighting patterns, not confirmed migration for every population.",
+        "Qualify the statement that the two white patches join: Animal Diversity Web explicitly describes individual variation, including patches that do not connect."
+      ]
+    },
+    "peales-dolphin": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Peale's dolphin, read through the REST HTML API",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/html/Peale%27s_dolphin"
+        },
+        {
+          "title": "Martin and colleagues: Peale's dolphin acoustic study abstract, OpenAlex",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.jembe.2023.151977"
+        },
+        {
+          "title": "World Cetacea Database: Sagmatias australis",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Sagmatias%20australis?like=false&marine_only=true"
+        },
+        {
+          "title": "Galatius and colleagues, 2025: Revised dolphin taxonomy abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39914763&resultType=core&format=json"
+        }
+      ],
+      "fixes": [
+        "Improved quiz distractors and clarified that an outlying sighting extends the documented range without proving a population-wide migration.",
+        "Checked markings, dimensions, coastal scope, Valdivia latitude, regional stomach evidence and temporary large-group possibilities against the species account.",
+        "Independently reconstructed and read the acoustic study abstract: whistles and broadband clicks co-occurred in seven of twelve Falkland Islands encounters.",
+        "Verified all science fields in WoRMS and the 2025 proposal for Cephalorhynchus; retained explicit attribution instead of silently changing taxonomic authorities."
+      ],
+      "uncertain": [
+        "WoRMS accepts Sagmatias australis while the 2025 study and the Wikipedia account use Cephalorhynchus australis.",
+        "The acoustic study suggests communication functions but does not establish a precise behavioral meaning for each whistle; the open question preserves that distinction.",
+        "The Wikipedia taxonomy section retains an older no-whistling claim that conflicts with the acoustic study and its own later behavior section. The revised levels correctly follow the direct recording evidence."
+      ],
+      "level1Differences": []
+    }
+  }
+}

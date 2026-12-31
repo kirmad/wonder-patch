@@ -1,0 +1,53 @@
+{
+  "jaculinykus": {
+    "checked": true,
+    "fixes": [
+      "It was about as long as a small skateboard -> Its estimated length roughly matched a small skateboard, distinguishing reconstructed length from a complete measurement. The Dutch Wikipedia description gives about three-quarters of a meter; retained the explicitly estimated 75 centimeters (about 2.5 feet): https://nl.wikipedia.org/wiki/Jaculinykus.",
+      "the other bore a big claw -> the other had a big claw, using a simpler word without changing the supported anatomy: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0293801 (Abstract; manus description)."
+    ],
+    "unsure": [
+      "The sleeping interpretation is an inference from the preserved pose, not an observed action; retained may. Exact food and precise rock age remain uncertain. The original paper labels the formation Campanian with a question mark, so retained Late Cretaceous rather than presenting the job's broad numerical lead as the animal's established lifespan.",
+      "Compared every factual statement and quiz answer with the freshly fetched English Wikipedia API extract and the original 2023 paper: accepted name, Parvicursorinae placement, small body, long tail, short arms, two differently sized fingers, large claw, curled tail around folded hind limbs, Gobi Desert locality in Mongolia, nearly complete articulated skeleton, and 2023 naming are supported. The Dutch page separately supports the size estimate. Sources: https://en.wikipedia.org/wiki/Jaculinykus; https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0293801; https://nl.wikipedia.org/wiki/Jaculinykus.",
+      "Fossil and skeleton glossary meanings were compared with the fetched dictionary definitions; they are suitable simplifications for this bony dinosaur: https://api.dictionaryapi.dev/api/v2/entries/en/fossil; https://api.dictionaryapi.dev/api/v2/entries/en/skeleton."
+    ]
+  },
+  "linhenykus": {
+    "checked": true,
+    "fixes": [
+      "It was about as long as a big pillow -> Its estimated length roughly matched a big pillow, explicitly marking the 50-centimeter reconstruction as an estimate: https://en.wikipedia.org/wiki/Linhenykus (English Wikipedia API extract, Description).",
+      "A tiny bone shows where another finger might have grown / But that bone had no finger bones attached -> Its hand also held a tiny extra bone / That extra bone had no finger bones joined to it. The preserved extra metacarpal lacks a joint surface for finger bones; it is not evidence that a further finger was waiting to grow: https://pmc.ncbi.nlm.nih.gov/articles/PMC3038769/ (Description and Comparisons).",
+      "a hard, often curved nail -> a hard, pointed nail on an animal's toe or finger, adding the distinguishing point and body location: https://api.dictionaryapi.dev/api/v2/entries/en/claw."
+    ],
+    "unsure": [
+      "Digging into ant or termite nests and eating insects are proposed behaviors, not preserved meals; retained may, might, and the explicit unknown diet. The 75-to-71-million-year range describes the estimated age of its rock formation, not proof the genus lived throughout that entire interval.",
+      "Compared every factual statement and quiz answer with the freshly fetched English Wikipedia API extract and original PNAS paper: currently accepted genus, Parvicursorinae classification, two-legged posture, small size, short arms, one finger with a claw, Inner Mongolia in northern China, Late Cretaceous age, preserved pelvis and leg bones, and reduced extra hand bone without finger bones are supported. Sources: https://en.wikipedia.org/wiki/Linhenykus; https://pmc.ncbi.nlm.nih.gov/articles/PMC3038769/.",
+      "Claw and termite glossary meanings were checked against fetched dictionary entries. The EPA page independently supports termites' wood feeding and colony living: https://api.dictionaryapi.dev/api/v2/entries/en/claw; https://api.dictionaryapi.dev/api/v2/entries/en/termite; https://www.epa.gov/safepestcontrol/termites-how-identify-and-control-them."
+    ]
+  },
+  "mononykus": {
+    "checked": true,
+    "fixes": [
+      "It was about as long as a baseball bat -> Its estimated length roughly matched a baseball bat, marking the approximately one-meter length as a reconstruction: https://en.wikipedia.org/wiki/Mononykus; https://www.nhm.ac.uk/discover/dino-directory/mononykus.html.",
+      "first known skeleton -> first described skeleton in the locality sentence, quiz question, and answer explanation. The tail-less type specimen is the secure reference; an older collected specimen has only a doubtful assignment to Mononykus: https://en.wikipedia.org/wiki/Mononykus (English Wikipedia API extract, History of discovery)."
+    ],
+    "unsure": [
+      "Diet and the proposed use of claws to open termite mounds remain uncertain. Feather covering is inferred from relatives rather than directly preserved for this genus; retained the explicitly tentative wording.",
+      "The museum and Wikipedia give differing broad numerical age ranges and locality coverage. Retained the supported Late Cretaceous and the type skeleton's Gobi Desert locality in Mongolia, rather than adding the job's broad numerical lead or the museum's China attribution.",
+      "Compared every factual statement and quiz answer with the freshly fetched English Wikipedia API extract and museum page: accepted name, small size, long thin hind limbs, short thick arms, one large hand claw, name meaning, Late Cretaceous age, partial type skeleton missing the tail and most skull bones, and the relationship to Shuvuuia are supported. The original Jaculinykus paper also places Mononykus with its parvicursorine relatives. Sources: https://en.wikipedia.org/wiki/Mononykus; https://www.nhm.ac.uk/discover/dino-directory/mononykus.html; https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0293801.",
+      "Stubby and mounds glossary meanings were compared with fetched dictionary definitions: https://api.dictionaryapi.dev/api/v2/entries/en/stubby; https://api.dictionaryapi.dev/api/v2/entries/en/mound."
+    ]
+  },
+  "shuvuuia": {
+    "checked": true,
+    "fixes": [
+      "From nose to tail, it was about a yardstick long -> Its estimated length roughly matched a yardstick, distinguishing estimated total length from the directly preserved bones: https://en.wikipedia.org/wiki/Shuvuuia (English Wikipedia API extract, Description).",
+      "Scientists studied bones inside its skull for clues about hearing -> Scientists scanned its skull for clues about hearing; changed the related quiz choices and explanation to skull scans showing spaces for ear structures. The studies analyze the bony canal enclosing the inner ear, not a set of little hearing bones: https://pmc.ncbi.nlm.nih.gov/articles/PMC12055281/ (Introduction and section 2)."
+    ],
+    "unsure": [
+      "Night hunting is an interpretation, not a certainty. The 2021 study supports low-light vision and proposed owl-like hearing, but the 2025 reanalysis challenges the hearing comparison and cautions against inferring behavior from a single ear measurement. Retained may, suggest, uncertainty over hunting time, and explicit disagreement about owl-like hearing: https://ora.ox.ac.uk/objects/uuid:c9faa76c-de6a-470f-bfc4-0aaf82bda030; https://pmc.ncbi.nlm.nih.gov/articles/PMC12055281/.",
+      "The tube-like structures associated with one specimen are possible feather remains; retained may rather than claiming unequivocal preserved feathers. Opening insect nests is also a proposed behavior.",
+      "Compared every factual statement and quiz answer with the freshly fetched English Wikipedia API extract, the 2021 study's university-hosted abstract, and the 2025 hearing paper: accepted genus, light build, approximately one-meter estimate, long legs, narrow jaws, tiny teeth, short arms with one large and two small fingers, Mongolia, two reported fossil localities, approximately 75-million-year Late Cretaceous age, eye-bone evidence for low-light vision, possible feather tubes, and skull-based hearing studies are supported. The original Jaculinykus paper additionally confirms the three-fingered hand and parvicursorine relationship. Sources: https://en.wikipedia.org/wiki/Shuvuuia; https://ora.ox.ac.uk/objects/uuid:c9faa76c-de6a-470f-bfc4-0aaf82bda030; https://pmc.ncbi.nlm.nih.gov/articles/PMC12055281/; https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0293801.",
+      "Dim and skull glossary meanings were compared with fetched dictionary definitions: https://api.dictionaryapi.dev/api/v2/entries/en/dim; https://api.dictionaryapi.dev/api/v2/entries/en/skull."
+    ]
+  }
+}

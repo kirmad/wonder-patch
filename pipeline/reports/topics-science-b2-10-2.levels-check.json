@@ -1,0 +1,111 @@
+{
+  "digest": "5fbad5e1efe2cb0ecddc8a8060b89453473192881f9174d77c5a7f8cf21ff40d",
+  "entries": {
+    "velocity-and-direction": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Velocity",
+          "url": "https://en.wikipedia.org/wiki/Velocity"
+        },
+        {
+          "title": "NASA: How We Find and Characterize Exoplanets",
+          "url": "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/"
+        },
+        {
+          "title": "NASA and NSF: Extreme Precision Radial Velocity Initiative",
+          "url": "https://science.nasa.gov/astrophysics/programs/exep/nnexplore/eprv/"
+        }
+      ],
+      "fixes": [
+        "Specified that the ducks start beside each other before the faster duck pulls ahead; different speeds alone do not guarantee a growing gap (Wikipedia: Velocity, relative velocity).",
+        "Clarified equal-time speed comparisons, successive-position evidence, and the distinction between trip duration and displacement in the rover quiz (Wikipedia: Velocity).",
+        "Replaced the potentially misleading curve-touching description with the instantaneous direction of the path and explained wavelength before discussing light shifts (Wikipedia: Velocity; NASA's radial-velocity explanation)."
+      ],
+      "uncertain": [
+        "Separating an Earth-like planet's weak radial-velocity signal from stellar variability remains a research challenge, as reflected in NASA's EPRV initiative; the open question retains that uncertainty."
+      ],
+      "level1Differences": []
+    },
+    "acceleration": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Acceleration",
+          "url": "https://en.wikipedia.org/wiki/Acceleration"
+        },
+        {
+          "title": "NASA: Dark Energy",
+          "url": "https://science.nasa.gov/dark-energy/"
+        }
+      ],
+      "fixes": [
+        "Made the supernova evidence explicit: astronomers compare brightness-based distances with stretching of the light, rather than infer cosmic acceleration from faintness alone (NASA: Dark Energy).",
+        "Identified two teams in the 1998 result and rewrote the dark-energy explanation to emphasize that its cause remains unknown (NASA: Dark Energy)."
+      ],
+      "uncertain": [
+        "Dark energy's physical nature and whether its density changes over cosmic history remain unresolved; NASA discusses both constant vacuum energy and varying alternatives."
+      ],
+      "level1Differences": []
+    },
+    "frames-of-reference": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Frame of reference",
+          "url": "https://en.wikipedia.org/wiki/Frame_of_reference"
+        },
+        {
+          "title": "Wikipedia: Velocity",
+          "url": "https://en.wikipedia.org/wiki/Velocity"
+        },
+        {
+          "title": "Wikipedia: Quasar",
+          "url": "https://en.wikipedia.org/wiki/Quasar"
+        },
+        {
+          "title": "Gaia Collaboration: Gaia Early Data Release 3. The celestial reference frame (Gaia-CRF3)",
+          "url": "https://authors.library.caltech.edu/records/p3rjp-t2f93"
+        }
+      ],
+      "fixes": [
+        "Explained relative velocity using speed and direction instead of repeating the term, and replaced unexplained net-force terminology in the first inertial-frame explanation (Wikipedia: Velocity; Wikipedia: Frame of reference).",
+        "Added independently read references supporting ordinary-speed velocity subtraction and the meaning of quasar; verified the approximately 1.6 million QSO-like sources against the Gaia paper."
+      ],
+      "uncertain": [
+        "The Gaia paper's full-text conclusions describe many optical-radio offsets as probably real but requiring detailed source-level investigation; the open question does not assign every offset to either physical structure or measurement error."
+      ],
+      "level1Differences": []
+    },
+    "mass-and-weight": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Weight",
+          "url": "https://en.wikipedia.org/wiki/Weight"
+        },
+        {
+          "title": "Wikipedia: Acceleration",
+          "url": "https://en.wikipedia.org/wiki/Acceleration"
+        },
+        {
+          "title": "NASA: Moon Facts",
+          "url": "https://science.nasa.gov/moon/facts/"
+        },
+        {
+          "title": "NASA: GRAIL Mission",
+          "url": "https://science.nasa.gov/mission/grail/"
+        }
+      ],
+      "fixes": [
+        "Specified the same upward starting speed when comparing hop duration on Earth and the Moon, avoiding an uncontrolled comparison (Wikipedia: Acceleration; NASA: Moon Facts).",
+        "Explained net force and the force-mass-acceleration relationship before the sideways-force reasoning question, and added its supporting reference (Wikipedia: Acceleration).",
+        "Replaced arbitrary left-versus-right balance distractors with misconceptions about weightlessness and object size; equal masses remain balanced under the same local gravity (Wikipedia: Weight)."
+      ],
+      "uncertain": [
+        "Small lunar gravity variations do not uniquely identify the depths of their sources; NASA's GRAIL account combines gravity measurements with geological and impact models, supporting the retained shallow-versus-deep research question."
+      ],
+      "level1Differences": []
+    }
+  }
+}

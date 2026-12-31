@@ -1,0 +1,140 @@
+{
+  "digest": "49c8514426cec70dbcca14beabc2082367ec34ce256070939a44f1cf92fb0d19",
+  "entries": {
+    "common-bean": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NC State Extension: Phaseolus vulgaris",
+          "url": "https://plants.ces.ncsu.edu/plants/phaseolus-vulgaris/"
+        },
+        {
+          "title": "University of Minnesota Extension: Growing beans in home gardens",
+          "url": "https://extension.umn.edu/vegetables/growing-beans"
+        },
+        {
+          "title": "Wikipedia: Phaseolus vulgaris, extract read through MediaWiki API",
+          "url": "https://en.wikipedia.org/wiki/Phaseolus_vulgaris"
+        },
+        {
+          "title": "Crossref publisher abstract: Multi-trait phenotyping under reproductive-stage heat stress reveals heritable reproductive and yield indicators of tolerance in common bean",
+          "url": "https://api.crossref.org/works/10.3389/fpls.2026.1904240"
+        }
+      ],
+      "fixes": [
+        "Retained the identification as Phaseolus vulgaris, family Fabaceae; Wikipedia independently supports the white, pink, and purple flower colors.",
+        "Restored a gentle adult-cooking reminder at both levels, consistent with NC State's warning about raw or undercooked beans.",
+        "Made the species explanation more direct and explicitly explained pollen germination at first use.",
+        "Replaced a leaflet-identification recall question with an evidence-based counting comparison and clarified the pollen experiment question.",
+        "Removed an unnecessary seed-shrinkage explanation from the dry-harvest answer; Minnesota directly supports rattling dry seeds as the harvest clue.",
+        "Verified the study's 56 accessions, seven-day treatments, 32/22 degrees Celsius versus 25/15 degrees Celsius, and greater pollen-germination losses in sensitive accessions against the publisher abstract."
+      ],
+      "uncertain": [
+        "The heat experiment does not establish one temperature threshold for every cultivar or predict combined hot-night and drought responses across regions; the open question retains that uncertainty."
+      ],
+      "level1Differences": []
+    },
+    "tomato-plant": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NC State Extension: Solanum lycopersicum",
+          "url": "https://plants.ces.ncsu.edu/plants/solanum-lycopersicum/"
+        },
+        {
+          "title": "University of Minnesota Extension: Growing tomatoes in home gardens",
+          "url": "https://extension.umn.edu/vegetables/growing-tomatoes"
+        },
+        {
+          "title": "Wikipedia: Tomato, extract read through MediaWiki API",
+          "url": "https://en.wikipedia.org/wiki/Tomato"
+        },
+        {
+          "title": "Crossref publisher abstract: Buzz-Pollinated Crops: A Global Review and Meta-analysis of the Effects of Supplemental Bee Pollination in Tomato",
+          "url": "https://api.crossref.org/works/10.1093/jee/toab009"
+        }
+      ],
+      "fixes": [
+        "Removed the unsupported suggestion that flowers are the first sign of a tomato crop; NC State supports clustered, yellow, star-shaped flowers.",
+        "Reworded pollen release around the anther cone without asserting an unsupported opening structure for each individual anther; Wikipedia supports the cone and the review supports vibration-assisted release.",
+        "Removed the Physical Review E modeling citation because Crossref supplied no abstract and the article endpoint denied access.",
+        "Distinguished the review's 71 experiments from 24 studies from the 21-experiment meta-analysis subset.",
+        "Described the comparison as receiving no extra pollination help rather than necessarily remaining entirely unpollinated, preserving tomato self-fertility.",
+        "Improved distractors, strengthened the controlled-experiment question, and replaced berry-definition recall with a comparison across fruit colors.",
+        "Confirmed the four-to-six-week determinate harvest period, buried-stem roots, moisture-related blossom-end damage, and mature-green ripening limits against the extension pages."
+      ],
+      "uncertain": [
+        "The review's publisher abstract was independently read through Crossref; Europe PMC full-text retrieval failed and PMC presented a browser challenge. No full-text-only claims were retained.",
+        "An average fruit-weight benefit does not establish identical benefits from every local bee, tomato variety, or greenhouse climate; the open question preserves that limitation."
+      ],
+      "level1Differences": []
+    },
+    "potato-plant": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "University of Minnesota Extension: Growing potatoes in home gardens",
+          "url": "https://extension.umn.edu/vegetables/growing-potatoes"
+        },
+        {
+          "title": "NC State Extension: Solanum tuberosum",
+          "url": "https://plants.ces.ncsu.edu/plants/solanum-tuberosum/"
+        },
+        {
+          "title": "Wikipedia: Potato, extract read through MediaWiki API",
+          "url": "https://en.wikipedia.org/wiki/Potato"
+        },
+        {
+          "title": "Crossref publisher abstract: Integrated Transcriptomic and Metabolomic Analysis of Starch Biosynthesis in Different Spatial Regions of Tetraploid Potato Tubers",
+          "url": "https://api.crossref.org/works/10.3390/biology15181655"
+        }
+      ],
+      "fixes": [
+        "Clarified that the research measured starch levels in outer versus central tissue, rather than total starch amounts in differently sized regions.",
+        "Changed the evidence description from three depths to three tissue regions, matching the cortex, perimedullary region, and inner medullary region in the publisher abstract.",
+        "Replaced the soil-shading open question with an unresolved question about genes, varietal starch differences, and changing growing conditions, connected to the research actually cited.",
+        "Improved quiz distractors and removed an unsupported prediction about which visible storm-related change must appear first.",
+        "Verified stem-tuber identity, stolons, eyes, clonal propagation, unsafe berries, approximate half-inch berry diameter, six-to-eight-inch seasonal hilling total, spacing effects, and delicate new-potato skins against the independently read sources."
+      ],
+      "uncertain": [
+        "The starch study compared two cultivars; its outer-to-inner pattern is described only for those varieties, not all potatoes.",
+        "The abstract identifies candidate regulatory genes, but does not settle their effects across varieties and changing growing conditions."
+      ],
+      "level1Differences": []
+    },
+    "carrot-plant": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "University of Minnesota Extension: Growing carrots and parsnips in home gardens",
+          "url": "https://extension.umn.edu/vegetables/growing-carrots-and-parsnips"
+        },
+        {
+          "title": "NC State Extension: Daucus carota subsp. sativus",
+          "url": "https://plants.ces.ncsu.edu/plants/daucus-carota-subsp-sativus/"
+        },
+        {
+          "title": "Wikipedia: Carrot, extract read through MediaWiki API",
+          "url": "https://en.wikipedia.org/wiki/Carrot"
+        },
+        {
+          "title": "Crossref publisher abstract: Vernalization Requirement, but Not Post-Vernalization Day Length, Conditions Flowering in Carrot",
+          "url": "https://api.crossref.org/works/10.3390/plants11081075"
+        }
+      ],
+      "fixes": [
+        "Clarified the nested flower structure: smaller umbels join into a larger compound cluster, as described in the independently read Wikipedia extract.",
+        "Added the qualification that some carrots flower in their first growing season after enough cold; the study included three annual genotypes and one biennial genotype.",
+        "Improved quiz distractors and removed the fruit-like phrase ripe-looking color when discussing carrot-root harvest.",
+        "Verified early taproot development, the possible three-week length milestone, transplant damage, crowding, and rocky or compacted-soil forking against Minnesota Extension.",
+        "Verified beta-carotene coloration and non-orange cultivars against NC State; checked 7.5 degrees Celsius and 30-to-120-day treatments against the publisher abstract."
+      ],
+      "uncertain": [
+        "The flowering study tested four genotypes under controlled cold treatments; it does not resolve flowering responses to interrupted winter chilling across all varieties."
+      ],
+      "level1Differences": [
+        "Qualify the two-year schedule in s3 and the second quiz explanation as usual for biennial garden carrots, rather than a universal rule. The independently read Wohlfeiler and colleagues publisher abstract (10.3390/plants11081075) explicitly includes annual carrots and shows genotype-dependent cold requirements. Some carrots can flower in their first growing season after sufficient cold; Level 1 was left unchanged."
+      ]
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "murusraptor": {
+    "checked": true,
+    "fixes": [
+      "That clue tells scientists the dinosaur was still growing -> That clue suggests the dinosaur was not fully grown; softened the inference and matched the quiz question. Coria and Currie (2016) describe visible skull sutures and an immature animal: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0157973"
+    ],
+    "unsure": [
+      "The narrow snout is inferred from incomplete skull bones, not preserved whole. Adult size and specific prey remain unknown. The existing cautious wording is retained. Sources: https://en.wikipedia.org/wiki/Murusraptor and https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0157973"
+    ]
+  },
+  "noasaurus": {
+    "checked": true,
+    "fixes": [
+      "A curved claw fooled the first scientists -> A curved claw changed what scientists thought; rewrote the opening without casting scientific revision as being fooled. The toe-to-finger correction is supported by https://en.wikipedia.org/wiki/Noasaurus and Hendrickx et al.: https://doi.org/10.1093/zoolinnean/zlae150",
+      "The bones do not show if it was fully grown -> Scientists do not know whether this dinosaur was fully grown; avoids suggesting the fossils could never yield an age. Wikipedia explains that bone-tissue sampling was not permitted: https://en.wikipedia.org/wiki/Noasaurus",
+      "Quiz about catching fish -> Quiz about unknown growth stage; tests the stated uncertainty rather than emphasizing an unconfirmed feeding hypothesis. Sources: https://en.wikipedia.org/wiki/Noasaurus and https://www.citedrive.com/en/discovery/osteology-relationship-and-feeding-ecology-of-the-theropod-dinosaur-inoasaurus-lealii-from-the-late-cretaceous-of-north-western-argentina/",
+      "Researcher's generic news page -> Direct DOI for the detailed anatomical and feeding study: https://doi.org/10.1093/zoolinnean/zlae150"
+    ],
+    "unsure": [
+      "Fish catching is a proposed interpretation of teeth and hand claws, not directly observed behavior; retained only as a possibility. The 1.6 to 2 meter estimates describe the known animal, whose maturity is uncertain. Sources: https://en.wikipedia.org/wiki/Noasaurus and https://doi.org/10.1093/zoolinnean/zlae150"
+    ]
+  },
+  "orkoraptor": {
+    "checked": true,
+    "fixes": [
+      "The front edge of each known tooth was smooth -> The front edges looked smoother, but their tips were incomplete; Coria and Currie (2016) explicitly score the anterior tooth-edge feature as unknown because the relevant tip region cannot be seen in Orkoraptor. Rewrote the summary, quiz and activity to avoid asserting a completely smooth edge: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0157973"
+    ],
+    "unsure": [
+      "The age and formation assignment have conflicting published interpretations, including Cenomanian-Santonian and Campanian assignments. Retained Late Cretaceous without a numerical range. Sources: https://en.wikipedia.org/wiki/Orkoraptor and https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0157973",
+      "Exact prey and the missing tooth-tip features remain unknown. The two preserved tail vertebrae, skull and shin fragments, Santa Cruz locality, and grouping with Murusraptor are supported by the fetched Wikipedia article and the 2016 comparison."
+    ]
+  },
+  "phuwiangvenator": {
+    "checked": true,
+    "fixes": [
+      "A foot bone linked to this dinosaur had a crack -> A foot bone linked to Phuwiangvenator showed a healing break; makes clear that this is an injury during life rather than a fossilization crack. Matched the summary, quiz explanation and source title. Sources: https://en.wikipedia.org/wiki/Phuwiangvenator and the study abstract indexed at https://www.ingentaconnect.com/content/tandf/ghbi/2024/00000036/00000003/art00001"
+    ],
+    "unsure": [
+      "The cause of injury is not established. The study considers several possibilities. Exact prey and the skull remain unknown; the roughly six-meter length is an estimate. Sources: https://en.wikipedia.org/wiki/Phuwiangvenator and https://www.ingentaconnect.com/content/tandf/ghbi/2024/00000036/00000003/art00001"
+    ]
+  },
+  "piatnitzkysaurus": {
+    "checked": true,
+    "fixes": [
+      "It also had sturdy arms for a meat eater -> Its arm bones suggest its arms were sturdy; removes an unsupported comparison against meat eaters generally while retaining the anatomical observation. Source: https://en.wikipedia.org/wiki/Piatnitzkysaurus"
+    ],
+    "unsure": [
+      "Wikipedia gives a broader age of roughly 179 to 177 million years, but the 2026 anatomical study dates the fossil-bearing levels to 178.766 plus or minus 0.092 through 178.070 plus or minus 0.21 million years. The existing rounded 179 to 178 million years agrees with that study and is retained: https://royalsocietypublishing.org/rsos/article/13/1/251876/479806/The-axial-osteology-of-the-theropod-dinosaur",
+      "The publisher blocked direct page retrieval; independently fetched search excerpts from the 2026 paper verify CT scans, replacement teeth beside unreabsorbed old roots, two specimens, and serrated in-place teeth. Exact prey remains unknown. Wikipedia API text separately supports the locality and limb anatomy."
+    ]
+  },
+  "piveteausaurus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Close relationships remain uncertain because the securely assigned material is a partial braincase. The large meat-eater interpretation is appropriately qualified. Compared the summary, all sections, the roughly 164-million-year date, Normandy locality, Jean Piveteau naming, glossary, and quiz answers with https://en.wikipedia.org/wiki/Piveteausaurus; independently fetched excerpts of Allain (2002) also identify the braincase material: https://doi.org/10.1671/0272-4634(2002)022%5B0548:DOMDTI%5D2.0.CO;2"
+    ]
+  },
+  "poekilopleuron": {
+    "checked": true,
+    "fixes": [
+      "No skull turned up with the other bones -> No skull came with the first known skeleton; matched the quiz to distinguish the original specimen from skull material of Dubreuillosaurus, which some later work tentatively links to Poekilopleuron. Source: https://en.wikipedia.org/wiki/Poekilopleuron",
+      "Belly ribs found: Fourteen pairs -> Copies scientists can study: Casts of some bones; Wikipedia gives the precise count, but independently fetched primary-paper excerpts did not corroborate it. The replacement is directly supported by Allain and Chure (2002): https://doi.org/10.1111/1475-4983.00277 and https://www.academia.edu/768386/Poekilopleuron_bucklandii_the_theropod_dinosaur_from_the_Middle_Jurassic_Bathonian_of_Normandy"
+    ],
+    "unsure": [
+      "The exact belly-rib count was not independently corroborated beyond Wikipedia and is removed rather than asserted. The original skeleton lacked a skull, and its relationship to Dubreuillosaurus remains debated. Sources: https://en.wikipedia.org/wiki/Poekilopleuron and https://doi.org/10.1111/1475-4983.00277",
+      "The original fossils were destroyed in World War Two; surviving casts and historical drawings support the retained anatomy. Approximate Middle Jurassic age, Caen locality, long arms, and uncertain relationships were compared with the fetched Wikipedia API text and primary-paper excerpts."
+    ]
+  },
+  "protathlitis": {
+    "checked": true,
+    "fixes": [
+      "Early Cretaceous, about 129 to 125 million years ago -> Early Cretaceous; removes an old whole-stage range presented as an animal-specific date. Wikipedia uses that range, while the original publisher's report dates the material to about 127 to 126 million years and the 2025 reassessment retains an Upper Barremian assignment. Sources: https://en.wikipedia.org/wiki/Protathlitis and https://phys.org/news/2023-05-fossil-fragments-spinosaurid-dinosaur-spain.html"
+    ],
+    "unsure": [
+      "Whether the upper jaw and five tail vertebrae belong to one animal or species, and whether the material is spinosaurid at all, remain disputed. The fetched full 2025 reassessment explicitly questions their association and classification. Retained the existing cautious account, avoided a body-size estimate, and checked the champion name meaning and Cinctorres locality against Wikipedia and the original publisher's report. Sources: https://palaeo-electronica.org/content/2025/5627-revision-of-early-cretaceous-theropod-dinosaur and https://phys.org/news/2023-05-fossil-fragments-spinosaurid-dinosaur-spain.html"
+    ]
+  }
+}

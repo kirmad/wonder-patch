@@ -1,0 +1,76 @@
+{
+  "kiyacursor": {
+    "checked": true,
+    "fixes": [
+      "Including both back legs -> bones from both back legs, avoiding an implication that both legs are complete; the primary description lists an incomplete skeleton and preserved hind-limb elements: https://pmc.ncbi.nlm.nih.gov/articles/PMC11285863/",
+      "Publisher DOI landing page -> openly readable primary study, fetched in full enough to check foot anatomy, fossil contents, locality, age, naming, and classification: https://pmc.ncbi.nlm.nih.gov/articles/PMC11285863/"
+    ],
+    "unsure": [
+      "Actual running speed and exact diet remain unknown. Running ability is an anatomical inference, not a measured speed. Compared the summary, all sections, facts, glossary, and all three quiz answers with the primary description and the English Wikipedia API extract: https://en.wikipedia.org/wiki/Kiyacursor"
+    ]
+  },
+  "koleken": {
+    "checked": true,
+    "fixes": [
+      "It may have looked for food near the water -> removed this unsupported feeding-location guess; the fossil's watery burial setting does not establish where it searched for meals: https://en.wikipedia.org/wiki/Koleken",
+      "Koleken ate meat -> Scientists think Koleken ate meat, like its relatives; separated the inferred diet from the unknown identity of its usual prey: https://news.nationalgeographic.org/new-carnivorous-dinosaur-species-found-in-argentina/",
+      "One discovery source -> added the fetched National Geographic Society research announcement supporting absent horns, partial skeleton, Argentina locality, and approximately 70-million-year age: https://news.nationalgeographic.org/new-carnivorous-dinosaur-species-found-in-argentina/"
+    ],
+    "unsure": [
+      "Usual prey is unknown. Checked immaturity and preserved bones against the English Wikipedia API extract; independently checked the toe-bone discovery, short snout, articulation, and horn comparison against the fetched adult science report: https://www.nationalgeographic.com/premium/article/new-carnivorous-dinosaur-patagonia-argentina . Compared all prose, facts, glossary meanings, and quiz keys."
+    ]
+  },
+  "kryptops": {
+    "checked": true,
+    "fixes": [
+      "Sharp, notched teeth -> sharp, saw-edged teeth, describing serrated tooth edges more clearly for young readers: https://en.wikipedia.org/wiki/Kryptops",
+      "The only sure Kryptops fossil -> only the jaw bone is clearly linked to Kryptops; added that some scientists question whether the name identifies a distinct dinosaur. The source distinguishes the jaw from wrongly associated body bones and records doubts about the name's validity: https://en.wikipedia.org/wiki/Kryptops"
+    ],
+    "unsure": [
+      "The facial covering is inferred from bone texture, not preserved skin. The exact diet and the validity of Kryptops as a distinct genus remain uncertain. The English Wikipedia API extract supports the jaw texture, teeth, Niger locality, Early Cretaceous age, reassignment of body bones, and glossary and quiz content: https://en.wikipedia.org/wiki/Kryptops"
+    ]
+  },
+  "kurupi": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Tail stiffness, running ability, and the roughly five-meter length are interpretations of partial bones, not observations of a living animal; the text already labels these appropriately. Particular prey and precise relationships within Abelisauridae are unknown. Compared all statements and quiz keys with the English Wikipedia API extract and the fetched original study abstract, which independently confirms three tail bones, partial hips, fan-shaped projections, Monte Alto, age, length, and classification: https://en.wikipedia.org/wiki/Kurupi_itaata ; https://ri.conicet.gov.ar/server/api/core/items/4b4e720c-b5b3-4935-9a67-590ac497f239"
+    ]
+  },
+  "laevisuchus": {
+    "checked": true,
+    "fixes": [
+      "Spine: the row of bones along the neck and back -> the chain of bones through the neck, back, and tail, including the tail portion of a dinosaur's spine. The fetched article describes neck, back, and additionally referred tail vertebrae: https://en.wikipedia.org/wiki/Laevisuchus"
+    ],
+    "unsure": [
+      "Two-meter length, two-legged walking, and diet are reconstructions informed by relatives; no complete skeleton is known. The wording already marks these as estimates or inferences. Compared every claim, the original three-neck-bone and one-back-bone count, naming, age, locality, classification, glossary, and quiz answers with the English Wikipedia API extract: https://en.wikipedia.org/wiki/Laevisuchus"
+    ]
+  },
+  "lajasvenator": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "About 3.5 meters is an estimate, and specific prey is unknown. Checked all sections, numerical claims, facts, glossary, and quiz answers against the English Wikipedia API extract. Independently checked the two partial specimens, snout, bilobed neck ribs, and Valanginian age against the research abstract returned by web search from the original study's CONICET record: https://en.wikipedia.org/wiki/Lajasvenator ; https://ri.conicet.gov.ar/handle/11336/122794?show=full . The repository's direct HTML fetch returned only an application shell, and the publisher page was unavailable; the searchable abstract supplied the relevant anatomical details."
+    ]
+  },
+  "lametasaurus": {
+    "checked": true,
+    "fixes": [
+      "Fossils from more than one animal -> fossils mixing different kinds of animals, clarifying that the problem is a mixed identification, not merely several individuals; updated the summary, opening, and corresponding quiz choice: https://en.wikipedia.org/wiki/Lametasaurus",
+      "Kept the name for the scutes alone -> tied the name to the scutes; added an explicit child-friendly explanation that scientists cannot confidently match the name to one dinosaur, reflecting its doubtful status: https://en.wikipedia.org/wiki/Lametasaurus"
+    ],
+    "unsure": [
+      "The identity of the lost scutes remains unresolved, and the mixed fossils do not establish one animal's diet or family. Did not label Lametasaurus confidently as an abelisaurid. Compared all claims, glossary meanings, and quiz answers with the English Wikipedia API extract, including the historical restriction of the name to scutes and the lost type material: https://en.wikipedia.org/wiki/Lametasaurus . The Late Cretaceous Lameta Formation setting is corroborated by the fetched Laevisuchus article: https://en.wikipedia.org/wiki/Laevisuchus"
+    ]
+  },
+  "leshansaurus": {
+    "checked": true,
+    "fixes": [
+      "Its skull was long and wider toward the front -> Its long skull spread wider near the snout, using original phrasing rather than following the source's anatomical sentence structure: https://en.wikipedia.org/wiki/Leshansaurus",
+      "Scientists think it was about five and a half meters long -> Its estimated length was five and a half meters, retaining uncertainty while separating the body-length estimate from the preceding skull description: https://en.wikipedia.org/wiki/Leshansaurus"
+    ],
+    "unsure": [
+      "The source records differing placements among theropod families, so the existing text appropriately avoids a firm family claim. Particular prey is unknown and 5.5 meters is an estimated body length; 18 feet is the correct rounded conversion. Compared the ridge, skull shape, Jurassic age, Sichuan locality, partial skeleton, separate juvenile thigh bone, glossary, and all quiz answers with the English Wikipedia API extract: https://en.wikipedia.org/wiki/Leshansaurus"
+    ]
+  }
+}

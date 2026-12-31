@@ -1,0 +1,199 @@
+{
+  "digest": "9a0af8dc6620fef8c06d2ea3c2a9b4d740e6a29e155b4e4f83278c66e61367f8",
+  "entries": {
+    "blue-mussel": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "MarLIN: Common mussel, Mytilus edulis, biology and taxonomy review",
+          "url": "https://www.marlin.ac.uk/species/detail/1421"
+        },
+        {
+          "title": "Animal Diversity Web: Mytilus edulis",
+          "url": "https://animaldiversity.org/accounts/Mytilus_edulis/"
+        },
+        {
+          "title": "Europe PMC: Mussel predator-induced shell-thickening experiment and subsequent comment",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Divergent%20induced%20responses%20to%20an%20invasive%20predator%20in%20marine%20mussel%20populations%22&resultType=core&format=json&pageSize=5"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible quiz distractors and clarified the question about transport by currents; retained the verified answer positions.",
+        "MarLIN independently confirms Mytilus edulis, Bivalvia, Mytilida, and Mytilidae, along with the contrasting growth measurements. Its account supports treating those measurements as habitat-dependent examples, not age rules."
+      ],
+      "uncertain": [
+        "The 2006 predator-cue experiment reports population-specific shell thickening; its 2007 published comment challenges species identification, cue interpretation, and adaptive significance. This does not justify treating every nearby predator as producing the same response."
+      ],
+      "level1Differences": [
+        "Qualify the food section and quiz explanation that filtration cleans the water: MarLIN describes particle removal but also accumulation of contaminants. Removing particles does not establish that water is free of pollution."
+      ]
+    },
+    "scallop": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Atlantic sea scallop",
+          "url": "https://www.fisheries.noaa.gov/species/atlantic-sea-scallop"
+        },
+        {
+          "title": "Wikipedia: Scallop, family-wide anatomy, feeding, and attachment",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/html/Scallop"
+        },
+        {
+          "title": "Europe PMC: The mirror-based eyes of scallops demonstrate a light-evoked pupillary response",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1016/j.cub.2019.03.053&resultType=core&format=json"
+        },
+        {
+          "title": "WoRMS: Pectinidae classification",
+          "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/213"
+        }
+      ],
+      "fixes": [
+        "Fixed a Level 2 question with two compatible answers: drifting as a baby does not rule out permanent adult attachment. The revised question compares adult behaviors.",
+        "Replaced implausible distractors and made the pupil-model comparison explicitly wide versus narrowed pupils.",
+        "Replaced the unverified photographic-method attribution in howWeKnow with pupil measurements and larval timing actually documented in the references read; added the pupil-study citation to Level 2.",
+        "Preserved family-level scope as Pectinidae, Bivalvia, Pectinida, Pectinidae. NOAA's timing and depth examples remain explicitly Atlantic sea scallop examples, and the eye findings remain limited to the two studied species."
+      ],
+      "uncertain": [
+        "The pupil study measures responses and models optics; it does not demonstrate how much pupil adjustment improves predator discrimination in the wild. The open question appropriately leaves that unresolved."
+      ],
+      "level1Differences": [
+        "Qualify the general swimming statement and quiz: the family account describes adult species cemented to hard surfaces, so not every scallop can swim.",
+        "Revise the size comparison calling approximately 15 centimeters the biggest size. NOAA reports an Atlantic sea scallop record near 9 inches, about 23 centimeters; 15 centimeters is not a family-wide maximum."
+      ]
+    },
+    "queen-conch": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Queen conch, biology, habitat, and connectivity research",
+          "url": "https://www.fisheries.noaa.gov/species/queen-conch"
+        },
+        {
+          "title": "Wikipedia: Aliger gigas, life cycle and diet",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/html/Aliger_gigas"
+        },
+        {
+          "title": "WoRMS: Accepted Aliger gigas record and classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Aliger%20gigas?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Replaced the egg-storage sentence with the directly supported mechanism of internal fertilization, without implying a particular storage mechanism.",
+        "Added NOAA's approximately 25-to-30-year lifespan to Level 3 to address the much shorter Level 1 framing.",
+        "Improved quiz distractors and clarified that altered currents most directly affect larval transport.",
+        "WoRMS independently confirms Aliger gigas, Gastropoda, Littorinimorpha, and Strombidae. NOAA supports the stated egg-count range, larval timing, nursery association, and circulation-model evidence."
+      ],
+      "uncertain": [
+        "NOAA's statement about storing fertilized eggs does not explain the underlying storage mechanism; the lesson no longer depends on that wording.",
+        "The connectivity evidence includes ocean-circulation modeling, not direct tracking of each individual larva; that limitation remains explicit."
+      ],
+      "level1Differences": [
+        "Revisit the statement that many queen conchs live about seven years. NOAA's species account describes a lifespan of 25 to 30 years; distinguish any local observed survival estimate from the species' longevity rather than presenting seven years without context."
+      ]
+    },
+    "blue-dragon": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian Museum Sea Slug Forum: Glaucus atlanticus",
+          "url": "https://www.seaslugforum.net/find/glauatla"
+        },
+        {
+          "title": "Crossref research abstract: Natural history of neustonic animals in the Sargasso Sea",
+          "url": "https://api.crossref.org/works/10.1007/s12526-021-01233-5"
+        },
+        {
+          "title": "Wikipedia: Glaucus atlanticus, egg strings and lifespan claim",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/html/Glaucus_atlanticus"
+        },
+        {
+          "title": "WoRMS: Accepted Glaucus atlanticus record and classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Glaucus%20atlanticus?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible distractors in questions about flotation, strandings, and replenishment of stored stinging capsules.",
+        "Independently confirmed the inverted blue-and-silver orientation, stomach gas bubble, onshore-wind strandings, and storage of prey nematocysts in ceratal tips using the museum account.",
+        "The 2021 research abstract independently supports feeding beneath prey, acceptance of multiple prey kinds, and laboratory reproduction. WoRMS confirms Glaucus atlanticus, Gastropoda, Nudibranchia, and Glaucidae."
+      ],
+      "uncertain": [
+        "Wikipedia repeats a lifespan of up to one year, but the museum account and 2021 research abstract read here do not establish wild adult longevity.",
+        "The camouflage explanation remains qualified as a possible function rather than a quantified predator-avoidance result; laboratory egg laying does not establish survival at sea."
+      ],
+      "level1Differences": [
+        "Qualify or replace the definite one-year lifespan statement until stronger longevity evidence is supplied. Its repetition on Wikipedia is not independent confirmation from the museum account or research abstract."
+      ]
+    },
+    "spanish-dancer": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian Museum Sea Slug Forum: Historical Hexabranchus sanguineus observations",
+          "url": "https://www.seaslugforum.net/find/hexasang"
+        },
+        {
+          "title": "Crossref research abstract: A Spanish dancer? No! A troupe of dancers, 2023 taxonomic revision",
+          "url": "https://api.crossref.org/works/10.1007/s13127-023-00611-0"
+        },
+        {
+          "title": "Wikipedia: Spanish dancer, anatomy, range, and historical chemistry reports",
+          "url": "https://en.wikipedia.org/w/rest.php/v1/page/Spanish_dancer/html?redirect=no"
+        },
+        {
+          "title": "WoRMS: Hexabranchus genus record and classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Hexabranchus?like=false&marine_only=true"
+        },
+        {
+          "title": "WoRMS: Hexabranchus child taxa and accepted species",
+          "url": "https://www.marinespecies.org/rest/AphiaChildrenByAphiaID/206859?marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Made Level 2's broad historical scope explicit instead of assigning older natural-history observations directly to the narrower modern Hexabranchus sanguineus.",
+        "Clarified in Level 3 that sponge-diet and egg-ribbon chemistry reports predate the species revision and cannot automatically apply to every newly distinguished species.",
+        "Revised the species-evidence question to distinguish a hypothesis supported by consistent DNA and anatomical differences from a conclusion based on any DNA difference alone.",
+        "Improved other quiz distractors while preserving answer positions. WoRMS confirms genus-level Hexabranchus, Gastropoda, Nudibranchia, and Hexabranchidae; the entry explicitly focuses on the Indo-Pacific members rather than silently selecting one species."
+      ],
+      "uncertain": [
+        "The museum account predates the 2023 revision. Its old identifications cannot all be reassigned to modern species from the material read.",
+        "The revision abstract supports five species within the former broad Indo-Pacific Hexabranchus sanguineus concept, not five species in the entire genus; WoRMS also accepts the Atlantic Hexabranchus morsomus.",
+        "Species-specific sponge diets and egg defenses remain unresolved here; historical reports are not proof of identical chemistry across the group."
+      ],
+      "level1Differences": [
+        "Explain that the former broad Spanish dancer concept includes multiple species rather than implying one variable species throughout. The 2023 revision used morphology and molecular evidence to distinguish five species within the old Indo-Pacific concept.",
+        "Qualify the diet-derived egg-defense statements as observations from historically identified animals until their modern species identities are established; do not extend those observations automatically across the revised group."
+      ]
+    },
+    "staghorn-coral": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Staghorn coral, Acropora cervicornis",
+          "url": "https://www.fisheries.noaa.gov/species/staghorn-coral"
+        },
+        {
+          "title": "NOAA Ocean Service: Corals, polyps, skeletons, and algal partnership",
+          "url": "https://oceanservice.noaa.gov/facts/coral.html"
+        },
+        {
+          "title": "WoRMS: Acropora cervicornis classification",
+          "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/206989"
+        }
+      ],
+      "fixes": [
+        "Added the species-specific tan or pale-brown coloration with white tips, rather than importing colors from other branching corals.",
+        "Improved quiz distractors concerning bleaching, fragment attachment, shelter, and fertilization.",
+        "Independently verified the Caribbean species scope, approximately 5-to-18-meter typical depth, up-to-20-centimeter annual branch growth, external fertilization, and fragment-based restoration against NOAA.",
+        "Retained the current WoRMS classification Acropora cervicornis, Hexacorallia, Scleractinia, Acroporidae. NOAA uses the alternative older class placement Anthozoa; the levels file consistently follows WoRMS."
+      ],
+      "uncertain": [
+        "The Level 1 height claim above 2 meters needs a supporting measurement. NOAA gives colonies at least about 1.2 meters high and 1.8 meters across; those are not stated upper limits and do not by themselves disprove taller colonies."
+      ],
+      "level1Differences": [
+        "Correct the body section's brown, green, blue, or purple list for the Caribbean species. NOAA describes Acropora cervicornis as golden tan or pale brown with white tips; the broader color list risks mixing it with other Acropora species.",
+        "Recheck the over-2-meter height and taller-than-most-adults comparison against species-specific evidence, distinguishing colony height from width. NOAA's documented height and diameter do not substantiate that particular height claim."
+      ]
+    }
+  }
+}

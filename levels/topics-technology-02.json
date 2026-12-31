@@ -1,0 +1,773 @@
+{
+  "keyboards": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A keyboard gives a device input, which means information you send it.",
+          "A physical keyboard has keys you can feel before you press them.",
+          "A screen keyboard puts keys where you can tap them.",
+          "The screen keys can disappear when an app needs more room."
+        ],
+        "s2": [
+          "In a message, the space bar makes a gap between words.",
+          "Holding Shift while pressing a letter can make it a capital.",
+          "In a game, an arrow might steer a character.",
+          "In a note, that same arrow might move your writing spot."
+        ],
+        "s3": [
+          "Under many keys is a switch that closes an electrical path.",
+          "Some keyboards check shared wires to find the switch you closed.",
+          "The keyboard sends a signal that identifies the key.",
+          "The device uses that message to work out what to do."
+        ],
+        "s4": [
+          "The layout is the way the keys are arranged.",
+          "A device may offer several layouts for different languages.",
+          "If the letters look wrong, check which layout the device is using.",
+          "You can try a few letters in an empty note before typing more."
+        ],
+        "s5": [
+          "A well designed website lets you reach its links with a keyboard.",
+          "The Tab key can move the highlight from one link to another.",
+          "A visible highlight helps you predict what Enter will open.",
+          "Good designs give people a choice between typing, tapping, or using another tool."
+        ]
+      },
+      "words": {
+        "input": "Information you give a device",
+        "switch": "A part that opens or closes an electrical path",
+        "signal": "A message a device sends",
+        "layout": "The arrangement of the keys"
+      },
+      "quiz": [
+        {"q": "Which setup leaves more room for a picture while you are not typing?", "choices": ["A screen keyboard that hides", "A screen keyboard that stays open", "A larger screen keyboard that stays open"], "answer": 0, "why": "Hiding the keyboard frees the part of the screen it covered."},
+        {"q": "Why might the same arrow key do two different jobs?", "choices": ["The key has two printed names", "The apps use its message differently", "The keyboard needs a new layout for every app"], "answer": 1, "why": "The app decides what to do with the key message."},
+        {"q": "Several letter keys type unexpected letters, but each press is noticed. What should you check first?", "choices": ["The screen brightness", "The size of the text", "The selected keyboard layout"], "answer": 2, "why": "The layout setting affects which letter a key produces."},
+        {"q": "What helps you know where pressing Enter will take you?", "choices": ["A highlight on the current link", "Links that all look selected", "A larger picture near the links"], "answer": 0, "why": "The highlight shows which link is ready to open."}
+      ],
+      "howWeKnow": [
+        "QMK shows how closing a switch connects two wires inside a keyboard.",
+        "Web accessibility guidelines explain why people need to use websites without a mouse."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Computer keyboard", "url": "https://en.wikipedia.org/wiki/Computer_keyboard"},
+        {"title": "QMK: How a Keyboard Matrix Works", "url": "https://raw.githubusercontent.com/qmk/qmk_firmware/master/docs/how_a_matrix_works.md"},
+        {"title": "W3C: Understanding Keyboard", "url": "https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html"},
+        {"title": "W3C: Understanding Focus Visible", "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html"},
+        {"title": "MDN: The Anchor Element", "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/a"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A keyboard sends input, or information you give a device.",
+          "The layout is the arrangement of keys and the characters assigned to them.",
+          "A physical keyboard gives your fingers edges to feel.",
+          "An onscreen keyboard can redraw its keys when you change languages.",
+          "Some physical keyboards group keys for people who type with one hand."
+        ],
+        "s2": [
+          "A key event is a message that a key went down or came back up.",
+          "Software can use the press to start moving a game character.",
+          "It can use the release to stop that movement.",
+          "A modifier is a key that changes what another key does.",
+          "Shift can turn a lowercase letter into a capital without needing a separate letter key."
+        ],
+        "s3": [
+          "Many keyboards use a matrix, a grid of shared wires arranged in rows and columns.",
+          "Pressing a key joins one row wire to one column wire.",
+          "A small chip checks the columns in turn to see which rows respond.",
+          "Four rows and four columns can identify sixteen keys using eight wires to the chip.",
+          "Certain combinations in a simple grid can make an unpressed key appear pressed.",
+          "A diode, a part that lets current flow mainly one way, can block the extra path."
+        ],
+        "s4": [
+          "Printed key labels stay the same when you change the software layout.",
+          "A key can therefore produce a different character from the one printed on it.",
+          "Keyboard focus means the part of the screen ready to receive a key press.",
+          "A visible outline can show which link has focus.",
+          "An outline that moves in reading order makes the next stop easier to predict."
+        ],
+        "s5": [
+          "A keyboard test can reveal controls that only work with a mouse.",
+          "A page may let you reach a link with Tab but still fail to open it with Enter.",
+          "Testing both steps checks more than just watching the outline move.",
+          "People who use the same keyboard can still prefer different key arrangements.",
+          "Designers can compare typing errors after users have had time to learn each layout."
+        ]
+      },
+      "words": {
+        "input": "Information a device receives from a user or another source",
+        "layout": "The placement of keys and their assigned characters",
+        "key event": "A message reporting a change such as a press or release",
+        "modifier": "A key that changes the meaning of another key press",
+        "matrix": "A grid of shared wires for telling switches apart",
+        "diode": "A part that lets current flow mainly one way",
+        "keyboard focus": "The place where keyboard actions are directed"
+      },
+      "quiz": [
+        {"q": "A game starts moving on a press. What might happen if it misses the release?", "choices": ["The character might keep moving", "The character must stop as soon as your finger lifts", "The character must return to its starting point"], "answer": 0, "why": "The game did not receive the message it uses to stop moving."},
+        {"q": "What could an extra column add to a grid with four rows?", "choices": ["One key position", "Four key positions", "Eight key positions"], "answer": 1, "why": "The new column meets each of the four rows once."},
+        {"q": "A keyboard reports an extra key only with certain groups of presses. What best explains it?", "choices": ["A changed language layout", "An outline around the wrong link", "An unintended electrical path through the grid"], "answer": 2, "why": "A simple matrix can mistake that extra path for a closed switch."},
+        {"q": "What is the best evidence that a link works with a keyboard alone?", "choices": ["Tab reaches it and Enter opens it", "Tab reaches it and a mouse opens it", "Enter works after clicking the link"], "answer": 0, "why": "Both reaching and opening the link have to work without a mouse."},
+        {"q": "How could you make a fairer comparison of typing errors on two layouts?", "choices": ["Try the new layout once and the old one all week", "Give users practice with both before measuring errors", "Count errors on one layout and words per minute on the other"], "answer": 1, "why": "Practice with both reduces the advantage of knowing one layout already."}
+      ],
+      "howWeKnow": [
+        "QMK's wiring diagrams show how shared wires identify a switch and how a diode prevents an extra path.",
+        "W3C explains keyboard operation and visible focus, while MDN documents key release events."
+      ],
+      "openQuestion": "Which adjustable layouts best reduce errors for children who type with one hand after several weeks of practice?",
+      "sources": [
+        {"title": "Wikipedia: Computer keyboard", "url": "https://en.wikipedia.org/wiki/Computer_keyboard"},
+        {"title": "QMK: How a Keyboard Matrix Works", "url": "https://raw.githubusercontent.com/qmk/qmk_firmware/master/docs/how_a_matrix_works.md"},
+        {"title": "W3C: Understanding Keyboard", "url": "https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html"},
+        {"title": "W3C: Understanding Focus Visible", "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html"},
+        {"title": "MDN: Element keyup Event", "url": "https://developer.mozilla.org/en-US/docs/Web/API/Element/keyup_event"},
+        {"title": "MDN: The Anchor Element", "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/a"}
+      ]
+    }
+  },
+  "touchscreens": {
+    "2": {
+      "sections": {
+        "s1": [
+          "The display is the part of a touchscreen that shows pictures and words.",
+          "A sensor notices where you touch the surface.",
+          "The sensor can sit over the display without hiding the picture.",
+          "That lets you touch a control right where you see it."
+        ],
+        "s2": [
+          "A gesture is a movement the device can use as a command.",
+          "A quick tap can choose a puzzle piece.",
+          "Dragging your finger can carry that piece across the screen.",
+          "On some maps, spreading two fingers apart makes the map look bigger."
+        ],
+        "s3": [
+          "Many phone screens notice a tiny electrical change near your finger.",
+          "The device checks where the change happens.",
+          "The app checks whether a button is at that spot.",
+          "Some other screens sense pressure instead of looking for that electrical change."
+        ],
+        "s4": [
+          "A target is the area that responds when you tap a control.",
+          "Small targets close together can be easy to mix up.",
+          "Leaving space between targets helps keep a near miss from choosing another one.",
+          "If you keep missing a control, look for a larger way to use it."
+        ],
+        "s5": [
+          "Touch is handy when you want to point right at a picture.",
+          "Some people find tiny taps or two finger movements tricky.",
+          "A separate button can offer another way to make a map bigger.",
+          "One app can give people more than one way to finish a task."
+        ]
+      },
+      "words": {
+        "display": "The part that shows pictures or words",
+        "sensor": "A part that notices a change",
+        "gesture": "A movement that can tell a device what to do",
+        "target": "The area where a control responds to a tap"
+      },
+      "quiz": [
+        {"q": "You see a button clearly, but touches are not noticed. Which part should be checked?", "choices": ["The touch sensor", "The picture display", "The app's font"], "answer": 0, "why": "Seeing the button and sensing the touch are separate jobs."},
+        {"q": "Which movement helps an app know how far to carry a puzzle piece?", "choices": ["A quick tap", "A steady drag", "A long hold without moving"], "answer": 1, "why": "The device can follow a drag as your finger changes position."},
+        {"q": "Which change would help people who keep tapping the button next door?", "choices": ["Changing both button colors", "Moving the buttons closer", "Leaving more room between buttons"], "answer": 2, "why": "Extra room makes it less likely that a near miss lands on another button."},
+        {"q": "Which feature best helps when someone cannot spread two fingers to zoom?", "choices": ["A larger map title", "A button that enlarges the map", "A brighter map background"], "answer": 1, "why": "The button does the same job with a simpler movement."}
+      ],
+      "howWeKnow": [
+        "Touchscreen references describe designs that notice electrical changes and others that respond to pressure.",
+        "W3C describes target spacing and simple alternatives to gestures that need several fingers."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Touchscreen", "url": "https://en.wikipedia.org/wiki/Touchscreen"},
+        {"title": "Wikipedia: Resistive touchscreen", "url": "https://en.wikipedia.org/wiki/Resistive_touchscreen"},
+        {"title": "W3C: Understanding Target Size (Minimum)", "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html"},
+        {"title": "W3C: Understanding Pointer Gestures", "url": "https://www.w3.org/WAI/WCAG22/Understanding/pointer-gestures.html"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A touchscreen pairs a display, the part that shows images, with equipment that senses touch.",
+          "A sensor is a part that detects a change it can measure.",
+          "A transparent sensing layer lets light from the display reach your eyes.",
+          "The pictures can change without moving any of the sensing parts.",
+          "That lets the same area show a number pad in one app and a piano in another."
+        ],
+        "s2": [
+          "The device reports coordinates, numbers that locate a touch across and down the screen.",
+          "The app checks those coordinates against the positions of its controls.",
+          "A series of positions can trace the movement of your finger.",
+          "Multitouch means sensing more than one touch at the same time.",
+          "A map app can use the changing distance between two touches to decide how much to zoom."
+        ],
+        "s3": [
+          "Many phone screens measure capacitance, a property that describes how much electric charge can collect at a given voltage.",
+          "A finger changes the capacitance near part of the sensing grid.",
+          "Measurements across the grid help the device find the touch.",
+          "Some thick gloves keep that change too small for the sensor to notice.",
+          "A resistive screen senses pressure that pushes two thin layers into contact.",
+          "That kind of screen can respond when an ordinary glove presses hard enough to bring the layers together."
+        ],
+        "s4": [
+          "A touch target is the area that accepts a tap for a control.",
+          "The area that accepts a tap can extend beyond the visible icon.",
+          "One web accessibility guideline sets a baseline of 24 by 24 CSS pixels for pointer targets, with exceptions.",
+          "CSS pixels are units for sizing things on a web page, not necessarily single dots on a screen.",
+          "Leaving space around small controls can make unintended taps less likely."
+        ],
+        "s5": [
+          "A screen can sense a touch correctly while an app still misunderstands what the user meant.",
+          "A larger touch target can help when people often miss a tiny button.",
+          "An undo option can help when a tap chooses the wrong thing.",
+          "A zoom button gives people an alternative to moving two fingers at once.",
+          "Designers can measure missed taps to compare competing layouts."
+        ]
+      },
+      "words": {
+        "display": "The part of a device that shows an image",
+        "sensor": "A part that detects a measurable change",
+        "coordinates": "Numbers that specify a position",
+        "multitouch": "Detection of more than one touch at once",
+        "capacitance": "Amount of electric charge held per unit of voltage",
+        "resistive screen": "A screen that detects where pressure makes two sensing layers touch",
+        "touch target": "The area where a tap selects a control"
+      },
+      "quiz": [
+        {"q": "The app moves a button but leaves its old tap area. What would you expect?", "choices": ["Taps at the old location can still activate it", "The sensor stops reporting all touches", "The display moves the button back automatically"], "answer": 0, "why": "The app still checks touch positions against the old area."},
+        {"q": "What most directly distinguishes a two finger zoom from a two finger slide?", "choices": ["Whether both fingers remain on the screen", "Whether the gap between the fingers changes", "Whether the fingers start over a picture"], "answer": 1, "why": "Zoom can depend on the gap growing or shrinking, not just both points moving."},
+        {"q": "A glove works with a pressure sensing screen but not a particular phone. What explains this?", "choices": ["The glove changes the phone's displayed colors", "A pressure sensing screen requires a larger electrical change from the finger", "The glove can press the layers together but may not alter the phone's capacitance enough"], "answer": 2, "why": "The two screens respond to different physical changes."},
+        {"q": "How could you make a small icon easier to tap without making it look bigger?", "choices": ["Extend the target into nearby empty space", "Raise the screen brightness", "Move the same tiny target closer to another"], "answer": 0, "why": "The area that responds does not have to end at the icon's edge."},
+        {"q": "Which result best supports a claim that spacing helps people tap accurately?", "choices": ["People liked the colors on the spaced layout better", "People hit fewer neighbors when only the spacing changed", "People finished faster after the app removed half the tasks"], "answer": 1, "why": "Fewer hits on neighboring controls measure the slip that spacing is meant to prevent."}
+      ],
+      "howWeKnow": [
+        "The capacitive sensing reference explains how a finger changes measurements across a grid.",
+        "The resistive screen reference describes a separate pressure based mechanism.",
+        "W3C explains pointer target dimensions, spacing, and alternatives to gestures using several fingers."
+      ],
+      "openQuestion": "Which button spacing best helps users with different hand tremors tap their intended controls?",
+      "sources": [
+        {"title": "Wikipedia: Touchscreen", "url": "https://en.wikipedia.org/wiki/Touchscreen"},
+        {"title": "Wikipedia: Capacitive sensing", "url": "https://en.wikipedia.org/wiki/Capacitive_sensing"},
+        {"title": "Wikipedia: Resistive touchscreen", "url": "https://en.wikipedia.org/wiki/Resistive_touchscreen"},
+        {"title": "W3C: Understanding Target Size (Minimum)", "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html"},
+        {"title": "W3C: Understanding Pointer Gestures", "url": "https://www.w3.org/WAI/WCAG22/Understanding/pointer-gestures.html"},
+        {"title": "Wikipedia: Capacitance", "url": "https://en.wikipedia.org/wiki/Capacitance"}
+      ]
+    }
+  },
+  "saving-digital-information": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Imagine making a birthday card on a tablet.",
+          "A file holds the information the app needs to show the card again.",
+          "Saving puts that information somewhere the tablet can find later.",
+          "The card can stay saved even after you turn the tablet off."
+        ],
+        "s2": [
+          "Local storage keeps a file on your own device.",
+          "You can open many local files without being online.",
+          "Remote storage keeps the information on a different computer.",
+          "A stored remote copy can let you open the card from another device."
+        ],
+        "s3": [
+          "A bit is a tiny piece of information with two possible values.",
+          "Computers use patterns of bits to represent things such as colors.",
+          "Many tablets save those patterns in a kind of storage called flash memory.",
+          "Flash memory can keep the patterns even when the tablet is off."
+        ],
+        "s4": [
+          "Names such as Blue Card help you tell similar files apart.",
+          "Use a different name when you want to keep both versions.",
+          "A backup is an extra copy kept in case something happens to the first.",
+          "A backup on another device can help if your tablet stops working."
+        ],
+        "s5": [
+          "Some apps save changes for you as you work.",
+          "An app may save to the tablet before sending the changes elsewhere.",
+          "If the connection drops, the remote copy might not have your latest changes.",
+          "Check the copy on the other device before counting on it."
+        ]
+      },
+      "words": {
+        "file": "A named bundle of digital information",
+        "local storage": "A place for files on your own device",
+        "remote storage": "A place for files on another computer",
+        "bit": "A piece of information with two possible values",
+        "backup": "An extra copy kept so you can get information back"
+      },
+      "quiz": [
+        {"q": "Which copy is most useful on a tablet with no connection?", "choices": ["A copy saved on the tablet", "A copy available only on a website", "A copy that has not finished downloading"], "answer": 0, "why": "A local file does not normally need to travel over a network to open."},
+        {"q": "Why can a saved photo still be there after the battery runs out?", "choices": ["The screen holds the picture", "Flash memory can keep its contents without power", "The photo is always sent to another computer"], "answer": 1, "why": "Flash memory does not need a steady supply of power to hold information."},
+        {"q": "Which plan helps most if the tablet is lost?", "choices": ["Give the file an easier name", "Keep two files only on the tablet", "Keep a copy on another device"], "answer": 2, "why": "Losing one device does not take away the copy on the other."},
+        {"q": "What could explain why the remote copy shows yesterday's card?", "choices": ["The new changes have not been sent yet", "The tablet's display is off", "The new card was given a brighter color"], "answer": 0, "why": "Local changes can be saved before a remote copy receives them."}
+      ],
+      "howWeKnow": [
+        "The data storage reference compares storage that keeps information without power with memory that cannot.",
+        "NIST describes how people can reach shared storage over a network."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Computer data storage", "url": "https://en.wikipedia.org/wiki/Computer_data_storage"},
+        {"title": "NIST: The NIST Definition of Cloud Computing", "url": "https://csrc.nist.gov/pubs/sp/800/145/final"},
+        {"title": "Wikipedia: Flash Memory", "url": "https://en.wikipedia.org/wiki/Flash_memory"},
+        {"title": "Wikipedia: Backup", "url": "https://en.wikipedia.org/wiki/Backup"},
+        {"title": "Google Drive Help: Use Google Drive for Desktop", "url": "https://support.google.com/drive/answer/10838124?hl=en"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A file is a named collection of digital information, such as a drawing.",
+          "A bit is a value that can be represented as zero or one.",
+          "A byte is a group of eight bits.",
+          "A byte can represent 256 different patterns because each of its eight positions has two possibilities.",
+          "One drawing format could use those patterns to represent 256 different shades of gray."
+        ],
+        "s2": [
+          "Volatile memory is working space that loses its contents when power stops.",
+          "A drawing app may keep its current work in that space.",
+          "Nonvolatile storage holds its contents even after power stops.",
+          "Saving records the changes in storage instead of leaving them only in working memory.",
+          "An app can read the stored information to rebuild the drawing on screen."
+        ],
+        "s3": [
+          "Flash memory is storage that keeps patterns using tiny amounts of trapped electric charge.",
+          "A flash chip reads those patterns without moving any mechanical parts.",
+          "A hard disk stores patterns in how tiny regions of its surface are magnetized.",
+          "A hard disk moves its reading parts relative to the spinning surface.",
+          "A copy stored on a distant computer still needs physical storage there."
+        ],
+        "s4": [
+          "A backup is a separate copy you can recover if the original is lost.",
+          "A copy only on the original device will not help if that device goes missing.",
+          "Some services keep files matched across devices by copying changes.",
+          "A deletion can be copied the same way an edit can.",
+          "A useful backup check is opening an older copy to see whether it still works."
+        ],
+        "s5": [
+          "A device can keep an editable copy while its connection is down.",
+          "Two devices could change their copies before either sends its updates.",
+          "The software then needs a rule for what to keep.",
+          "Keeping both versions can prevent one person's work from being quietly replaced.",
+          "Clear status messages can tell people whether changes are still waiting to be sent."
+        ]
+      },
+      "words": {
+        "file": "A named bundle of information a computer stores",
+        "bit": "A unit of information with two possible values",
+        "byte": "A group of eight bits",
+        "volatile memory": "Memory that loses its contents without power",
+        "nonvolatile storage": "Storage that keeps information without continuous power",
+        "flash memory": "Electronic storage that holds patterns using electric charge",
+        "backup": "A separate copy kept so lost information can be recovered"
+      },
+      "quiz": [
+        {"q": "What happens to the number of possible shades if a format moves from eight bits to nine per shade?", "choices": ["It doubles", "It grows by one", "It stays the same"], "answer": 0, "why": "Each old pattern can now end in either a zero or a one."},
+        {"q": "Power fails before any changes reach storage. What will most likely reopen?", "choices": ["The unsaved edits", "The last saved version", "Both the saved and unsaved versions"], "answer": 1, "why": "The saved version can survive, but the edits were only in working memory."},
+        {"q": "Which clue supports identifying a device as a hard disk rather than a flash drive?", "choices": ["It retains a file without power", "It can keep a photo", "It reads data from a spinning surface"], "answer": 2, "why": "A moving disk surface is part of the hard disk mechanism, not the flash mechanism."},
+        {"q": "A service matches changes on every device. What best protects an earlier drawing from an accidental deletion?", "choices": ["A separate backup that does not copy deletions", "Another device that matches every change", "A shorter name for the drawing"], "answer": 0, "why": "A deletion can spread to matching copies but need not affect the separate backup."},
+        {"q": "Why might an app keep two copies after separate offline edits?", "choices": ["To take less storage space", "To avoid throwing away either set of changes", "To prove both versions are identical"], "answer": 1, "why": "Until compared, neither copy is guaranteed to contain the other device's edits."}
+      ],
+      "howWeKnow": [
+        "NIST's glossary defines a byte as eight bits, which gives us a basis for counting the possible patterns.",
+        "The flash memory and hard disk references describe how charge and magnetism store information.",
+        "File synchronization documentation describes offline updates and conflicts, while Microsoft's guidance explains how to preserve a copy outside a synced folder."
+      ],
+      "openQuestion": "Which messages best help families tell the difference between files that are matched across devices and files they can recover?",
+      "sources": [
+        {"title": "Wikipedia: Computer data storage", "url": "https://en.wikipedia.org/wiki/Computer_data_storage"},
+        {"title": "Wikipedia: Flash memory", "url": "https://en.wikipedia.org/wiki/Flash_memory"},
+        {"title": "NIST: Byte", "url": "https://csrc.nist.gov/glossary/term/byte"},
+        {"title": "NIST: The NIST Definition of Cloud Computing", "url": "https://csrc.nist.gov/pubs/sp/800/145/final"},
+        {"title": "Wikipedia: Hard Disk Drive", "url": "https://en.wikipedia.org/wiki/Hard_disk_drive"},
+        {"title": "Wikipedia: File Synchronization", "url": "https://en.wikipedia.org/wiki/File_synchronization"},
+        {"title": "Wikipedia: Backup", "url": "https://en.wikipedia.org/wiki/Backup"},
+        {"title": "Microsoft Support: Delete Files or Folders in OneDrive", "url": "https://support.microsoft.com/en-us/office/delete-files-or-folders-in-onedrive-21fe345a-e488-4fa7-932b-f053c1bebe8a"}
+      ]
+    }
+  },
+  "programs": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A computer program gives a device instructions for doing a job.",
+          "A drawing program might wait for you to touch the screen.",
+          "Your touch gives the program input, or information it can use.",
+          "The line it draws in response is one kind of output."
+        ],
+        "s2": [
+          "A program can follow different steps depending on what you choose.",
+          "In a drawing app, a red brush puts red marks on the page.",
+          "Changing to an eraser gives the same finger movement a new job.",
+          "The app has to remember which tool you chose."
+        ],
+        "s3": [
+          "Imagine writing instructions to draw a row of stars.",
+          "One step draws a star at the current spot.",
+          "The next step moves to an empty spot.",
+          "A loop repeats those steps so you need not write them for every star."
+        ],
+        "s4": [
+          "A bug is a mistake that makes a program behave differently than intended.",
+          "If every star lands in one spot, check the step that should move it.",
+          "A test compares what happened with what you wanted to happen.",
+          "After a change, try the old test again to check the result."
+        ],
+        "s5": [
+          "A game may work well with one player yet surprise you with two.",
+          "Trying different inputs can uncover mistakes that one test misses.",
+          "Players can help by telling the makers what they did before a problem.",
+          "That report gives the makers steps they can try for themselves."
+        ]
+      },
+      "words": {
+        "input": "Information a program receives",
+        "output": "Something a program produces",
+        "loop": "Instructions that repeat",
+        "bug": "A mistake that makes a program behave in an unintended way",
+        "test": "A check of what happens when you try something"
+      },
+      "quiz": [
+        {"q": "What might explain why the same finger movement removes paint instead of adding it?", "choices": ["You chose the eraser tool", "The brush changed from red to blue", "The page changed from small to large"], "answer": 0, "why": "The program uses your selected tool to decide what the movement does."},
+        {"q": "Which change makes stars land in a row instead of a pile?", "choices": ["Repeat the drawing step more often", "Move to a fresh spot after each star", "Change the color before each star"], "answer": 1, "why": "Moving changes where the next star appears."},
+        {"q": "Which check best shows that a fix solved the star problem?", "choices": ["Try drawing one star", "Check whether the stars are brighter", "Try the same row of stars again"], "answer": 2, "why": "Repeating the case that failed shows whether that behavior changed."},
+        {"q": "Which report best helps someone reproduce a game problem?", "choices": ["Tell them the moves you made before it happened", "Tell them which game you like most", "Tell them that one day the game seemed odd"], "answer": 0, "why": "The maker can follow the same moves and look for the problem."}
+      ],
+      "howWeKnow": [
+        "The computer program reference shows how languages express repeated steps and choices.",
+        "The software testing reference describes checks that use different inputs to uncover mistakes."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Computer program", "url": "https://en.wikipedia.org/wiki/Computer_program"},
+        {"title": "Wikipedia: Software testing", "url": "https://en.wikipedia.org/wiki/Software_testing"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A program expresses instructions in a language a computer system can run.",
+          "An algorithm is a plan of steps for solving a problem.",
+          "Two programs can use the same algorithm even if they are written in different languages.",
+          "A compiler is a tool that translates code into another form the computer system can run.",
+          "IBM released its first Fortran compiler in 1957.",
+          "It helped people turn scientific formulas into computer instructions."
+        ],
+        "s2": [
+          "Input is information a program receives, such as a player's button press.",
+          "Output is a result the program produces, such as a jump shown on screen.",
+          "The program can keep track of facts that change while it runs.",
+          "A jumping game might remember whether the player is already in the air.",
+          "The same button press can then have different results on the ground and in the air."
+        ],
+        "s3": [
+          "A condition is a check whose result is true or false.",
+          "A game can check whether a player is standing on the ground.",
+          "The game can run its jump instructions only when that check is true.",
+          "A loop is a group of instructions the program can repeat.",
+          "A game can use a loop to move a ball in many small steps.",
+          "Each step can check whether the ball has reached the edge."
+        ],
+        "s4": [
+          "A test compares a result with an expected result for a particular case.",
+          "The cases just below and at a limit can reveal errors that ordinary examples miss.",
+          "If a game awards a badge at ten points, try a score of nine first.",
+          "Then try ten points to see whether the badge appears at the right moment.",
+          "A test that passes does not prove that every other case will pass."
+        ],
+        "s5": [
+          "A program can run many saved tests automatically after each change.",
+          "Reusing tests helps catch old problems that a new change brings back.",
+          "People trying a program can still notice confusing behavior that the saved tests never check.",
+          "A clear problem report can help a team turn a new example into a repeatable test.",
+          "Teams have to choose which cases to try when time is limited."
+        ]
+      },
+      "words": {
+        "algorithm": "A plan of steps for solving a problem",
+        "compiler": "A tool that translates program code into another form",
+        "input": "Information that goes into a program",
+        "output": "A result produced by a program",
+        "condition": "A check that can be true or false",
+        "loop": "A set of instructions that can repeat",
+        "test": "A comparison between an actual and expected result"
+      },
+      "quiz": [
+        {"q": "Two teams follow the same sorting steps in different programming languages. What can be the same?", "choices": ["The algorithm behind both programs", "The exact words of both programs", "The compiler used for every language"], "answer": 0, "why": "The plan can stay the same even when the instructions use different words."},
+        {"q": "What change would let a player jump again in midair?", "choices": ["Check for ground contact twice before allowing any jump", "Allow another jump when the player is in the air", "Allow jumps only after the player lands again"], "answer": 1, "why": "Changing the condition changes when the jump instructions can run."},
+        {"q": "A loop keeps moving a ball but never checks for the edge. What could happen?", "choices": ["The ball must stop exactly at the edge", "The ball automatically reverses at the edge", "The ball can keep moving past the edge"], "answer": 2, "why": "Repeating movement does not create an edge check that the program lacks."},
+        {"q": "Which pair best checks that a badge starts at ten points and not one point early?", "choices": ["Nine and ten", "Three and seven", "Ten and twelve"], "answer": 0, "why": "The pair checks both sides of the intended change."},
+        {"q": "All saved tests pass, but users cannot find the eraser. What explains both observations?", "choices": ["Passing tests prove the eraser is easy to find", "The tests may check whether it works but not whether people can find it", "The program cannot be tested after users try it"], "answer": 1, "why": "A test gives evidence about the cases and outcomes it actually checks."}
+      ],
+      "howWeKnow": [
+        "IBM's account records the release of its first Fortran compiler and explains the problem it addressed.",
+        "Software testing references describe comparing behavior across inputs to find problems that a single case misses."
+      ],
+      "openQuestion": "Which mix of automatic tests and sessions with real users best catches problems in new learning apps when a team has limited time?",
+      "sources": [
+        {"title": "Wikipedia: Computer program", "url": "https://en.wikipedia.org/wiki/Computer_program"},
+        {"title": "IBM: Fortran", "url": "https://www.ibm.com/history/fortran"},
+        {"title": "Wikipedia: Software testing", "url": "https://en.wikipedia.org/wiki/Software_testing"}
+      ]
+    }
+  },
+  "the-internet": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A network links devices so they can exchange information.",
+          "Joining many networks makes it possible to reach devices far away.",
+          "The internet includes networks run by many different groups.",
+          "Shared rules help those networks pass information to one another."
+        ],
+        "s2": [
+          "A video call sends sound and pictures as people talk.",
+          "Email can arrive even when its reader is not watching.",
+          "Opening a web page is another job the internet helps with.",
+          "All these jobs depend on devices being able to exchange information."
+        ],
+        "s3": [
+          "A photo can travel in small pieces called packets.",
+          "An address tells the network where a packet should go.",
+          "A router reads that address and sends the packet toward its destination.",
+          "Different packets can travel by different routes to reach the same place.",
+          "The receiving device can use the pieces to show the photo."
+        ],
+        "s4": [
+          "A tablet can connect to nearby Wi-Fi even when the internet connection has stopped working.",
+          "A drawing saved on your tablet may still open.",
+          "A new page from far away may have to wait for the connection.",
+          "If a form asks for your home address, pause and ask a trusted adult."
+        ],
+        "s5": [
+          "Some communities have fewer ways to connect to the internet.",
+          "A connection can also cost more than a family can afford.",
+          "Smaller pictures can make pages easier to load on slow connections.",
+          "That helps with some slow links but cannot replace a missing connection."
+        ]
+      },
+      "words": {
+        "network": "A group of devices linked to exchange information",
+        "packet": "A small bundle of information sent across a network",
+        "address": "Information that tells a network where to send something",
+        "router": "A device that sends packets toward the next stop"
+      },
+      "quiz": [
+        {"q": "Why can networks run by different groups still exchange information?", "choices": ["They can follow shared rules", "They must all use the same kind of screen", "They each have to use only one wire"], "answer": 0, "why": "Shared rules let devices on different networks understand how to pass information along."},
+        {"q": "If a usual route stops working, what might still let information arrive?", "choices": ["Sending every packet twice along the broken route", "Another working route", "Waiting longer on the same broken route"], "answer": 1, "why": "A working path can carry the packets around a broken link."},
+        {"q": "Which is most likely to open if the tablet is offline?", "choices": ["A new email still on another computer", "A live video call", "A drawing already saved on the tablet"], "answer": 2, "why": "The drawing is already there and does not have to be sent."},
+        {"q": "What is one way to help a page arrive sooner over a slow connection?", "choices": ["Use smaller picture files", "Send the same full picture twice", "Add a video that plays as the page opens"], "answer": 0, "why": "With less information to send, the page may finish loading sooner."}
+      ],
+      "howWeKnow": [
+        "The Internet Protocol document explains how addresses help connected networks deliver packets.",
+        "The International Telecommunication Union estimates how many people use the internet worldwide."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Internet", "url": "https://en.wikipedia.org/wiki/Internet"},
+        {"title": "RFC 791: Internet Protocol", "url": "https://www.rfc-editor.org/rfc/rfc791.html"},
+        {"title": "ITU: Facts and Figures 2024, Internet Use", "url": "https://www.itu.int/itu-d/reports/statistics/2024/11/10/ff24-internet-use/"},
+        {"title": "Wikipedia: Wi-Fi", "url": "https://en.wikipedia.org/wiki/Wi-Fi"},
+        {"title": "Wikipedia: Digital Divide", "url": "https://en.wikipedia.org/wiki/Digital_divide"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "The internet connects networks that can be operated by different organizations.",
+          "A protocol is a set of rules devices follow when communicating.",
+          "The Internet Protocol gives connected networks a shared way to address and forward information.",
+          "One network may use fiber, which carries information as light through thin strands.",
+          "Another network may carry information over radio waves instead."
+        ],
+        "s2": [
+          "The web is one service that uses the internet.",
+          "A mail app can send a message over the internet without opening a web page.",
+          "A live class needs sound to arrive soon after someone speaks.",
+          "Latency is the delay while information travels from one place to another.",
+          "High latency can make a conversation awkward even if a large file eventually downloads."
+        ],
+        "s3": [
+          "A packet is a bundle of information sent in one piece across a network.",
+          "An IP address is a label networks use to route packets toward a destination.",
+          "A router is a device that reads a packet's destination address and picks its next stop.",
+          "A packet can pass through several routers on its journey.",
+          "Packets from the same transfer do not all have to follow the same route.",
+          "The Internet Protocol alone does not promise that a packet will arrive."
+        ],
+        "s4": [
+          "Wi-Fi links your device by radio to a nearby network.",
+          "Strong Wi-Fi does not prove that the local network can reach the internet.",
+          "If one website stops responding, the problem might be with that website alone.",
+          "Checking whether other sites load gives better evidence than looking only at the Wi-Fi bars.",
+          "Being connected also does not tell you who will see information you choose to post."
+        ],
+        "s5": [
+          "The International Telecommunication Union estimated that 68 percent of the world's population used the internet in 2024.",
+          "Its estimate left about 2.6 billion people offline that year.",
+          "The global share does not show which towns have dependable service.",
+          "A useful local study could compare service costs with what households can afford.",
+          "It could also track how often the connection goes down during school hours."
+        ]
+      },
+      "words": {
+        "protocol": "Shared rules for how devices communicate",
+        "fiber": "Thin strands that carry signals as light",
+        "latency": "The delay before information reaches another point",
+        "packet": "A bundle of information handled as one piece on a network",
+        "IP address": "A label Internet Protocol uses to route packets",
+        "router": "A device that forwards packets toward their destinations"
+      },
+      "quiz": [
+        {"q": "How can a fiber network and a radio network pass information to each other?", "choices": ["They can use shared addressing rules despite different signals", "They must both change to radio first", "They must both change to fiber first"], "answer": 0, "why": "The protocol describes how to handle data without requiring the same way of carrying every signal."},
+        {"q": "A movie finishes downloading, but voices on a live call arrive late. Which measurement best explains the call problem?", "choices": ["The file name length", "The latency during the call", "The number of files saved locally"], "answer": 1, "why": "A conversation depends on short delays, not just eventually getting all the data."},
+        {"q": "One route breaks, but another reaches the destination. What can a router do if it learns about the second route?", "choices": ["Keep sending packets to the old next stop until the link is repaired", "Drop every new packet until the old route works", "Forward new packets toward a working next stop"], "answer": 2, "why": "Routers can pick a next stop that leads along an available path."},
+        {"q": "Which evidence best points to a problem with one website instead of the whole internet connection?", "choices": ["Several unrelated sites open, but that one does not", "The tablet reports a strong Wi-Fi signal", "A saved picture opens without using the internet"], "answer": 0, "why": "Other websites loading shows that the device can reach some services beyond the local network."},
+        {"q": "Which information best helps study whether students in one town can join live lessons?", "choices": ["The world's total number of internet users", "Local household access and connection quality during lessons", "The number of web pages hosted in the country"], "answer": 1, "why": "Local access and quality describe the conditions the students actually face."}
+      ],
+      "howWeKnow": [
+        "RFC 791 specifies the role of addresses in forwarding packets and says delivery is not guaranteed.",
+        "The International Telecommunication Union publishes dated estimates of internet use that let us compare access across populations."
+      ],
+      "openQuestion": "Which mix of lower prices and more reliable connections would most improve internet use for students in underserved rural communities?",
+      "sources": [
+        {"title": "Wikipedia: Internet", "url": "https://en.wikipedia.org/wiki/Internet"},
+        {"title": "RFC 791: Internet Protocol", "url": "https://www.rfc-editor.org/rfc/rfc791.html"},
+        {"title": "ITU: Facts and Figures 2024, Internet Use", "url": "https://www.itu.int/itu-d/reports/statistics/2024/11/10/ff24-internet-use/"},
+        {"title": "Wikipedia: Wi-Fi", "url": "https://en.wikipedia.org/wiki/Wi-Fi"},
+        {"title": "Wikipedia: Network Delay", "url": "https://en.wikipedia.org/wiki/Network_delay"}
+      ]
+    }
+  },
+  "web-pages-and-links": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A browser is an app that opens and shows web pages.",
+          "A page can hold stories, drawings, or sounds.",
+          "A link is something you can choose to go to another spot.",
+          "The spot could be at the bottom of the same page."
+        ],
+        "s2": [
+          "Imagine reading a museum page about an old ship.",
+          "A link named Ship Plans tells you what you might see next.",
+          "A link named Here gives you less of a clue.",
+          "Clear names help you choose what to read without opening every link."
+        ],
+        "s3": [
+          "A web address tells the browser which online resource to ask for.",
+          "A link can hold that address even when you see only a few words.",
+          "A server is a computer that can send the browser the requested page.",
+          "The browser uses the information it receives to show the page."
+        ],
+        "s4": [
+          "A link can still point to a page after someone moves it.",
+          "If the page is missing, try finding it through the site's home page.",
+          "A link's label is a clue, but it does not prove where the link goes.",
+          "Check with a trusted adult before entering personal details on an unfamiliar page."
+        ],
+        "s5": [
+          "Some people listen to a list of links instead of reading a whole page.",
+          "A name such as Bird Calls makes sense on its own.",
+          "Several links called Read More are hard to tell apart in a list.",
+          "Page makers can choose names that work even without the nearby sentences."
+        ]
+      },
+      "words": {
+        "browser": "An app for opening and showing web pages",
+        "link": "Something you can choose to move to a web resource or page location",
+        "web address": "The location a browser uses to find something on the web",
+        "server": "A computer that answers requests from other devices"
+      },
+      "quiz": [
+        {"q": "Which label best helps a reader find drawings of the old ship?", "choices": ["Ship Plans", "Read On", "Another Page"], "answer": 0, "why": "Ship Plans gives a clue about what the link will open."},
+        {"q": "You choose a link and jump to a heading below. What can explain the jump?", "choices": ["The link opened an unrelated site", "The link pointed to a spot on the same page", "The browser replaced the page with its home screen"], "answer": 1, "why": "Links can lead to places within the current page."},
+        {"q": "What can happen when a page moves but an old link keeps its address?", "choices": ["Every link on the site changes", "The old label becomes the new address", "The link may stop opening that page"], "answer": 2, "why": "The browser tries the address stored in the link."},
+        {"q": "Which set of link names is easiest to choose from in a list?", "choices": ["Here, Here, Here", "Bird Calls, Bird Nests, Bird Tracks", "First Page, Second Page, Third Page"], "answer": 1, "why": "Each of the three bird labels tells you what you will find."}
+      ],
+      "howWeKnow": [
+        "MDN shows how browsers request pages and how links can lead to spots within pages.",
+        "Web accessibility guidelines describe how meaningful names help people who use lists of links."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "MDN: How the Web Works", "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works"},
+        {"title": "MDN: The Anchor Element", "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/a"},
+        {"title": "W3C: Understanding Link Purpose (In Context)", "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A browser is a program that retrieves and displays web pages.",
+          "A server is a computer that answers requests from a browser.",
+          "In 1989, Tim Berners-Lee proposed a system for linking information at CERN.",
+          "A working browser and web server existed by the end of 1990.",
+          "CERN made the web's code available without royalty fees in 1993.",
+          "That decision let others use the technology without paying CERN for permission."
+        ],
+        "s2": [
+          "A hyperlink is a connection you can follow from one resource or spot to another.",
+          "Its label is the text or image a reader recognizes as the link.",
+          "Its destination is stored separately from that label.",
+          "Two links labeled Museum Map can therefore send readers to different places.",
+          "A page of links can guide readers through information without copying each destination."
+        ],
+        "s3": [
+          "A URL is an address for a resource such as a web page or picture.",
+          "A fragment is the part of a URL after a number sign that can name a spot within a page.",
+          "HTTP is a set of rules for sending web requests and answers.",
+          "A server's answer can include the page the browser asked for.",
+          "The browser may send separate requests for pictures used by the page."
+        ],
+        "s4": [
+          "A server can answer with code 404 when it cannot find what the browser requested.",
+          "The code does not establish whether the page moved or was removed.",
+          "Other pages on the same site can still work.",
+          "A label can suggest one destination while the stored URL points somewhere else.",
+          "Before sharing personal information, check where the link took you with an adult you trust."
+        ],
+        "s5": [
+          "A screen reader is software that can read out information shown on a screen.",
+          "Some screen readers let people hear a list of links without the surrounding paragraphs.",
+          "Repeated labels such as Click Here then give little help in choosing a destination.",
+          "Site owners can keep old links useful by directing requests to the new address when a page moves.",
+          "Designers can test link names by asking readers to choose without seeing the full page."
+        ]
+      },
+      "words": {
+        "browser": "A program that retrieves and presents web pages",
+        "hyperlink": "A connection a reader can follow to another resource or place",
+        "URL": "The address of a web resource",
+        "fragment": "A piece of an address that can identify a place within a resource",
+        "server": "A computer that answers requests from other devices",
+        "HTTP": "Rules for exchanging web requests and responses",
+        "screen reader": "Software that can speak information shown by a device"
+      },
+      "quiz": [
+        {"q": "Why did releasing web code without royalty fees make it easier for others to build on it?", "choices": ["They no longer needed to pay CERN for permission", "CERN would pay their website's running costs", "They no longer needed to create their own website content"], "answer": 0, "why": "Taking away a fee removed one barrier to using the technology."},
+        {"q": "Two links have the same label but open different pages. What would explain this?", "choices": ["They use the same text size", "They store different destination URLs", "They are both made out of text"], "answer": 1, "why": "The label and the destination are separate pieces of information."},
+        {"q": "Two addresses differ only in their fragments. What can happen when you follow them?", "choices": ["They must lead to two different servers", "They must display two different copies of the page", "They can land at different spots on one page"], "answer": 2, "why": "A fragment can identify a place within the same resource."},
+        {"q": "A link returns 404, but the site's other pages open. What is the strongest conclusion?", "choices": ["The requested resource was not found there", "The entire website has shut down", "The page has definitely moved to a new address"], "answer": 0, "why": "The answer concerns the requested resource and does not explain why it was not found."},
+        {"q": "Which test best checks whether link names work for someone listening to a list?", "choices": ["Ask a reader whether the page colors match", "Play only the labels and ask which link leads to a named resource", "Let a reader listen to the paragraphs without hearing the links"], "answer": 1, "why": "The test checks whether the labels give enough information when heard on their own."}
+      ],
+      "howWeKnow": [
+        "The web history records the dates of the proposal, working system, and public release of its code.",
+        "MDN documents how a link stores its destination and how browsers request resources.",
+        "W3C explains why meaningful link names matter when someone listens to links outside their original context."
+      ],
+      "openQuestion": "Which ways of naming links most help readers predict their destinations when pages are automatically translated?",
+      "sources": [
+        {"title": "Wikipedia: World Wide Web", "url": "https://en.wikipedia.org/wiki/World_Wide_Web"},
+        {"title": "MDN: How the Web Works", "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works"},
+        {"title": "MDN: 404 Not Found", "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/404"},
+        {"title": "MDN: The Anchor Element", "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/a"},
+        {"title": "W3C: Understanding Link Purpose (In Context)", "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html"},
+        {"title": "MDN: URI Fragment", "url": "https://developer.mozilla.org/en-US/docs/Web/URI/Reference/Fragment"}
+      ]
+    }
+  }
+}

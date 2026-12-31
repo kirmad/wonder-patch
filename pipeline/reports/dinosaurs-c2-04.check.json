@@ -1,0 +1,87 @@
+{
+  "acrotholus": {
+    "checked": true,
+    "fixes": [
+      "Scientists used relatives' bones to estimate its length -> the full body shape remains a careful guess; removed the quiz's unsupported claim about the estimation method and replaced it with a question about the nearly complete dome. Wikipedia API text describes a nearly complete dome and another partial dome, not a body skeleton: https://en.wikipedia.org/wiki/Acrotholus",
+      "Probably about two meters -> scientists estimate about two meters; the ROM discovery announcement supports this estimate. Its text was available through web-search excerpts after direct access returned HTTP 403: https://www.rom.on.ca/news-releases/study-new-bone-head-hints-higher-diversity-small-dinosaurs",
+      "About 84 to 85 million years ago -> about 85 to 84 million years ago, putting the older date first. The ROM announcement gives about 85 million years; the fetched Stegoceras Wikipedia API text discusses Acrotholus at about 84 million years: https://en.wikipedia.org/wiki/Stegoceras",
+      "Dome: a rounded top -> a top shaped like half a ball; expanded the meaning into simpler, concrete wording consistent with the rounded fossil dome: https://en.wikipedia.org/wiki/Acrotholus"
+    ],
+    "unsure": [
+      "Published rounded ages differ around 84-85 million years; the displayed range reflects that uncertainty, not a measured species lifespan.",
+      "The body-length estimate and probable two-legged plant-eating lifestyle are not observations from a complete Acrotholus skeleton. The dome's purpose remains uncertain."
+    ]
+  },
+  "homalocephale": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Compared every retained statement, glossary meaning, and quiz answer with freshly fetched Wikipedia API text and the NHM page. Wikipedia gives 1.8 meters and an incomplete skull with other bones; NHM gives 1.5 meters and calls the skull complete. The page retains the combined size estimates and the more cautious fossil description. NHM supports roughly 72-68 million years: https://en.wikipedia.org/wiki/Homalocephale ; https://www.nhm.ac.uk/discover/dino-directory/homalocephale.html",
+      "Diet remains uncertain. The distinct rounded heads of young Prenocephale support treating Homalocephale separately, rather than proving that conclusion beyond revision. Also checked the fetched study summary: https://open-paleo.org/reference/evans2018a/"
+    ]
+  },
+  "prenocephale": {
+    "checked": true,
+    "fixes": [
+      "The first find included a skull and some tail bones -> the first find included skull, tail, and leg bones. The fetched Wikipedia API text lists femora as well as skull and tail material; the revised selection better represents the known remains: https://en.wikipedia.org/wiki/Prenocephale",
+      "Dome: a rounded top -> a top shaped like half a ball, using a familiar shape for the rounded skull roof: https://en.wikipedia.org/wiki/Prenocephale"
+    ],
+    "unsure": [
+      "All other claims, size comparisons, glossary entries, and quiz answers were compared with the fetched Wikipedia API text, NHM page, and juvenile-skull study summary. The body outline, food, and dome function are less certain than skull anatomy: https://www.nhm.ac.uk/discover/dino-directory/prenocephale.html ; https://open-paleo.org/reference/evans2018a/",
+      "NHM gives a very broad 80-66-million-year interval. The child-facing text instead retains the supported general timing near the end of the Cretaceous, without implying a precisely known species lifespan."
+    ]
+  },
+  "stegoceras": {
+    "checked": true,
+    "fixes": [
+      "Dome: a rounded top -> a top shaped like half a ball; a concrete definition consistent with the rounded adult skull roof. Checked the full fetched Wikipedia API text for skull shape, growth, teeth, diet, behavior, fossil history, size, dates, and all quiz answers: https://en.wikipedia.org/wiki/Stegoceras"
+    ],
+    "unsure": [
+      "The roughly 78-74-million-year genus range includes the debated New Mexican species. Confirmed Alberta Stegoceras validum material is approximately 77.5-75 million years old; the Where entry identifies the well-established Canadian locality rather than an exhaustive genus range.",
+      "Head-bumping is a supported hypothesis, not directly observed behavior. Plant eating is supported, but the complete diet is not certain."
+    ]
+  },
+  "agilisaurus": {
+    "checked": true,
+    "fixes": [
+      "Tail made up over half its length -> shin bones were longer than thigh bones; replaced the associated tail-fraction quiz with a leg-bone comparison and removed the activity's unsupported tail-to-body ratio. The fetched Wikipedia API text gives shin and thigh lengths of 20.7 and 19.9 centimeters, but does not establish the claimed tail fraction: https://en.wikipedia.org/wiki/Agilisaurus",
+      "Middle Jurassic, roughly 168 to 161 million years ago -> Middle Jurassic Period. Wikipedia uses that numerical range for the fossil-bearing formation, not a demonstrated lifespan of this species; NHM gives a conflicting broader age and period label: https://en.wikipedia.org/wiki/Agilisaurus ; https://www.nhm.ac.uk/discover/dino-directory/agilisaurus.html",
+      "Beak: a hard mouth part used to pick up or cut food -> a hard mouth covering that helps gather food; shorter, clearer wording consistent with the inferred beak: https://en.wikipedia.org/wiki/Agilisaurus"
+    ],
+    "unsure": [
+      "Compared the remaining anatomy, museum-construction discovery, missing left limb bones, plant eating, size estimate, glossary, and quiz answers with the fetched Wikipedia API text and NHM page.",
+      "Exact age and family-tree placement vary among sources. The text retains Middle Jurassic, as in the detailed Wikipedia account, and avoids a disputed family assignment or precise numerical age."
+    ]
+  },
+  "heterodontosaurus": {
+    "checked": true,
+    "fixes": [
+      "Small front teeth followed by tusks, without a jaw qualifier -> explicitly described the upper jaw and updated the quiz question and explanation. The lower jaw had enlarged front teeth, so the former wording misleadingly generalized the upper tooth sequence: https://en.wikipedia.org/wiki/Heterodontosaurus",
+      "A broom's length and Estimated length: about 1.2 meters -> one adult was about a broom's length and Length of one adult: about 1.2 meters. The best skeleton measures about 1.18 meters; another partial skull suggests a larger individual: https://en.wikipedia.org/wiki/Heterodontosaurus",
+      "Cheek teeth: teeth at the sides of the mouth behind the front teeth -> back teeth that help cut or crush food; simplified the meaning while preserving the food-processing role described in the fetched anatomy and diet sections: https://en.wikipedia.org/wiki/Heterodontosaurus"
+    ],
+    "unsure": [
+      "Compared all remaining claims and quiz answers with the fetched Wikipedia API text and NHM entry. NHM's 205-million-year date conflicts with its Early Jurassic label and the detailed Wikipedia account's 200-190-million-year age. Retained the latter supported interval: https://www.nhm.ac.uk/discover/dino-directory/heterodontosaurus.html",
+      "Occasional animal eating and the function of the tusks remain debated; the child-facing text marks these uncertainties. The largest estimated individuals may have reached about 1.75 meters."
+    ]
+  },
+  "hypsilophodon": {
+    "checked": true,
+    "fixes": [
+      "Beak: a hard mouth part used to pick up or cut food -> a hard mouth covering that helps gather food; simplified wording. Compared every other statement, glossary meaning, and quiz answer with freshly fetched Wikipedia API text and NHM's detailed page, including fingers, ground running, discarded tree-climbing ideas, Isle of Wight provenance, wet habitat, and possible group living: https://en.wikipedia.org/wiki/Hypsilophodon ; https://www.nhm.ac.uk/discover/dino-directory/hypsilophodon.html"
+    ],
+    "unsure": [
+      "The NHM page supports the broad 130-125-million-year age; the detailed Wikipedia account places the confirmed fossil bed at about 126 million years. The broad range is approximate, not a measured species lifespan.",
+      "Published length estimates differ slightly, around 1.5-2 meters. Several animals found together suggest but do not prove group living, as the text explains."
+    ]
+  },
+  "jeholosaurus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Compared all retained statements, glossary entries, and quiz answers with freshly fetched Wikipedia API text. It supports the young specimen's roughly 71-centimeter length, differing tooth shapes, limb proportions, Liaoning locality, partial first skeleton, and immature specimens of different sizes: https://en.wikipedia.org/wiki/Jeholosaurus",
+      "The approximate 126-million-year age follows the fetched Wikipedia text's 126-124-million-year account; exact dating of the fossil beds is not settled by that source. The 70-centimeter fact describes one young specimen, not the adult size.",
+      "Animal eating is a possibility inferred from teeth, not an observed meal. Adult size remains uncertain in the fetched account. The linked journal pages could not provide readable text during this check, so the retained growth statements rely on the Wikipedia API account rather than an independently read primary paper."
+    ]
+  }
+}

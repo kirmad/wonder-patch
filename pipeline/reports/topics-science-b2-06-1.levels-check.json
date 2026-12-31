@@ -1,0 +1,121 @@
+{
+  "digest": "10ee6de7cc3c5f769119f6818e8a922e7c802c6d3bbf0234b0a345aa1d1a3501",
+  "entries": {
+    "convergent-evolution": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "UC Berkeley Understanding Evolution: The evolution of whales",
+          "url": "https://evolution.berkeley.edu/what-are-evograms/the-evolution-of-whales/"
+        },
+        {
+          "title": "Effects of body plan evolution on the hydrodynamic drag and energy requirements of swimming in ichthyosaurs (full text)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6458325/fullTextXML"
+        },
+        {
+          "title": "Wikipedia: Convergent evolution (API text)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Convergent_evolution"
+        }
+      ],
+      "fixes": [
+        "Made inheritance explicit before explaining selection in Level 2 and named convergent evolution in plain language; the encyclopedia distinguishes independent origins from shared ancestry.",
+        "Restored the fish-versus-mammal distinction at both levels, consistent with Level 1 and Berkeley's account of dolphin ancestry.",
+        "Qualified the Level 3 swimming-cost comparison as equal-body-mass modeling, matching the 2019 study rather than implying identical costs at natural sizes.",
+        "Removed the unnecessary fish-locomotion citation; the independently read Berkeley article supports the contrasting tail movements."
+      ],
+      "uncertain": [
+        "The 2019 study models steady swimming, not turning performance. Its discussion leaves the drivers of body-shape change unresolved; the open question remains a question, not an established explanation."
+      ],
+      "level1Differences": []
+    },
+    "camouflage": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Camouflage (API text)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Camouflage"
+        },
+        {
+          "title": "Cephalopod chromatophores: neurobiology and natural history (abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1017/S1464793101005772&format=json&resultType=core"
+        },
+        {
+          "title": "Visual contrast modulates maturation of camouflage body patterning in cuttlefish (Sepia pharaonis) (abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1037/a0019461&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Identified the experimental animals as pharaoh cuttlefish and completed the study title; the 2010 abstract verifies the checkerboard comparison at 10 and 12 weeks.",
+        "Replaced physically impossible quiz distractors with competing camouflage explanations while preserving the correct answer positions.",
+        "Verified that contracting radial muscles enlarge cephalopod pigment sacs, rather than shrinking them, using the chromatophore review abstract."
+      ],
+      "uncertain": [
+        "The cuttlefish study measured skin patterns, not predator detection or survival. Its abstract also allows environmental complexity and social interaction to contribute, so the text retains cautious causal language."
+      ],
+      "level1Differences": []
+    },
+    "animal-life-cycles": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Atlantic Salmon",
+          "url": "https://www.fisheries.noaa.gov/species/atlantic-salmon"
+        },
+        {
+          "title": "NOAA Fisheries: Common Bottlenose Dolphin",
+          "url": "https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin"
+        },
+        {
+          "title": "Spatial synchrony in the response of a long range migratory species (Salmo salar) to climate change in the North Atlantic Ocean (abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1111/gcb.14913&format=json&resultType=core"
+        },
+        {
+          "title": "Wikipedia: Smoltification (API text)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Smoltification"
+        }
+      ],
+      "fixes": [
+        "Specified that the salmon study modeled young fish survival in 13 population groups over 1971 to 2014, separating the study design from its temperature association.",
+        "Added an independently read reference for gill changes during preparation for seawater and removed the unread, unnecessary biological-life-cycle reference.",
+        "Confirmed NOAA's Maine-specific one-to-three-year ocean interval, attached-yolk feeding, gravel nests, and repeat spawning; retained their appropriate scope.",
+        "Confirmed NOAA's approximate 12-month pregnancy, 20-month nursing period, and several-year mother-calf association for common bottlenose dolphins."
+      ],
+      "uncertain": [
+        "The salmon study reports correlations between modeled survival and ocean conditions, not proof of a direct temperature effect. The relative contribution of prey changes remains unresolved in the evidence read."
+      ],
+      "level1Differences": []
+    },
+    "complete-metamorphosis": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Monarch Watch: Biology of the Monarch Butterfly",
+          "url": "https://monarchwatch.org/biology/cycle1.htm"
+        },
+        {
+          "title": "Monarch Joint Venture: Monarch Life Cycle",
+          "url": "https://monarchjointventure.org/monarch-biology/life-cycle"
+        },
+        {
+          "title": "Metamorphosis revealed: time-lapse three-dimensional imaging inside a living chrysalis (full text)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3673169/fullTextXML"
+        },
+        {
+          "title": "Wikipedia: Butterfly (API text, including winter dormancy and wing expansion)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Butterfly%7CHerring"
+        }
+      ],
+      "fixes": [
+        "Described the monarch's attachment structure as bearing hooks rather than being a single hook, matching Monarch Watch's spiny-cremaster description.",
+        "Added the primary study's warning that repeated X-ray exposure can affect development, avoiding an implication that nondestructive scanning is harmless.",
+        "Replaced the Level 2 phrase 'time series' with a plain explanation and revised implausible egg-placement quiz distractors.",
+        "Replaced the unread holometabolism citation with the independently read butterfly reference supporting wing expansion and Level 1's pupal overwintering claim.",
+        "Verified five monarch instars and approximate first- and fifth-instar lengths of 2 to 6 and 25 to 45 millimeters; independently confirmed nine scanned painted lady pupae and tube visibility by 12 hours."
+      ],
+      "uncertain": [
+        "The scan study concerns painted lady pupae, not monarchs or all butterflies. First visibility does not date a tube's origin, and the study identifies cross-species developmental comparisons as an area needing further research."
+      ],
+      "level1Differences": []
+    }
+  }
+}

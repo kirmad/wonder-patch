@@ -1,0 +1,139 @@
+{
+  "digest": "5706c58ded3c871a65068304978326e5a9fc730d7e011f9c119341c9ea684d47",
+  "entries": {
+    "garden-strawberry": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "University of Minnesota Extension: Growing strawberries in the home garden",
+          "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-strawberries-in-the-home-garden"
+        },
+        {
+          "title": "NC State Extension: Fragaria x ananassa",
+          "url": "https://plants.ces.ncsu.edu/plants/fragaria-x-ananassa/"
+        },
+        {
+          "title": "Klatt and colleagues: Bee pollination improves crop quality, shelf life and commercial value",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3866401/fullTextXML"
+        },
+        {
+          "title": "Wikipedia: Strawberry",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/html/Strawberry"
+        }
+      ],
+      "fixes": [
+        "Added day-neutral flowering to Level 3 so its repeated-harvest prediction is supported within that level; Minnesota Extension distinguishes this from the concentrated June-bearing crop.",
+        "Explained leaflets in place, clarified the bee-access experiment and its average weight result, and linked both levels to the full paper supporting fruitlet growth signals.",
+        "Replaced weak quiz distractors and distinguished winter crown protection from protection of harvested fruit; Minnesota Extension identifies the crown as vulnerable to winter cold.",
+        "Replaced the speculative heat-specific open question with the paper's stated research gap about wild bees on commercial farms."
+      ],
+      "uncertain": [
+        "Klatt and colleagues identify a need for additional commercial-field experiments; their experimental bee benefits do not determine wild bees' contributions on every farm."
+      ],
+      "level1Differences": []
+    },
+    "watermelon-plant": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NC State Extension: Citrullus lanatus",
+          "url": "https://plants.ces.ncsu.edu/plants/citrullus-lanatus/"
+        },
+        {
+          "title": "University of Illinois Extension: Watermelon",
+          "url": "https://extension.illinois.edu/gardening/watermelon"
+        },
+        {
+          "title": "Purdue University: Pollenizer Cultivar Observation for Seedless Watermelon Production",
+          "url": "https://vegcropshotline.org/article/pollenizer-cultivar-observation-for-seedless-watermelon-production/"
+        },
+        {
+          "title": "Wikipedia: Seedless fruit",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/html/Seedless_fruit"
+        }
+      ],
+      "fixes": [
+        "Separated the pollen-tube definition from cell transport, explained fertilization, and introduced DNA before chromosomes to reduce conceptual load.",
+        "Added the independently read seedless-fruit reference supporting the difficulty of dividing three chromosome sets into balanced reproductive cells; Illinois Extension verifies the two-set by four-set cross.",
+        "Reworded the donor observations independently while retaining Purdue's scope: Ace Plus led early flower production, whereas SP7 led in week five.",
+        "Marked the quiz's assumed week-five seedless flowering as hypothetical because Purdue did not report that flowering schedule.",
+        "Improved distractors and changed a Level 3 item to a controlled comparison of bee access; retained varied answer positions and explanations grounded in pollen transfer."
+      ],
+      "uncertain": [
+        "Purdue reports flowering observations from one planting, not a replicated comparison of seedless fruit yields; the observations cannot establish a universally best donor or mixture."
+      ],
+      "level1Differences": []
+    },
+    "maize-plant": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Purdue University: Silk Development and Emergence in Corn",
+          "url": "https://www.agry.purdue.edu/ext/corn/news/timeless/Silks.html"
+        },
+        {
+          "title": "Purdue University: Tassel Emergence and Pollen Shed",
+          "url": "https://www.agry.purdue.edu/ext/corn/news/timeless/Tassels.html"
+        },
+        {
+          "title": "Piperno and colleagues: Starch grain and phytolith evidence for early ninth millennium B.P. maize from the Central Balsas River Valley, Mexico",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.0812525106&resultType=core&format=json"
+        },
+        {
+          "title": "Wikipedia: Maize",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/html/Maize"
+        },
+        {
+          "title": "Wikipedia: Maize summary",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Maize"
+        }
+      ],
+      "fixes": [
+        "Changed roughly a thousand potential kernel sites to up to about a thousand, matching Purdue's upper bound rather than implying a typical count.",
+        "Made Level 2 pollen-tube transport more concrete and defined ovule in its own Level 3 sentence before using it.",
+        "Named and explained phytoliths instead of leaving the archaeological mineral evidence vague; the Piperno abstract supports maize presence by about 8,700 calibrated years ago, not an exact domestication date.",
+        "Replaced weak distractors while preserving Purdue-supported distinctions between pollen arrival, fertilization, silk drying, and the leaf sugars needed for kernel growth."
+      ],
+      "uncertain": [
+        "Purdue explicitly describes the physiology linking cool nights and silk balling as poorly understood; the Level 3 open question preserves that uncertainty rather than asserting causation."
+      ],
+      "level1Differences": []
+    },
+    "rice-plant": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Rice",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/html/Rice"
+        },
+        {
+          "title": "Food and Agriculture Organization: Rice grain structure and composition",
+          "url": "https://www.fao.org/4/t0567e/T0567E07.htm"
+        },
+        {
+          "title": "USDA Economic Research Service: Rice Sector at a Glance",
+          "url": "https://www.ers.usda.gov/topics/crops/rice/rice-sector-at-a-glance"
+        },
+        {
+          "title": "Snorkeling Strategy: Tolerance to Flooding in Rice and Potential Application for Weed Management",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.3390%2Fgenes11090975&format=json&resultType=core&pageSize=1"
+        },
+        {
+          "title": "Carrijo and colleagues: Rice yields and water use under alternate wetting and drying irrigation",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22Rice+yields+and+water+use+under+alternate+wetting+and+drying+irrigation%22&format=json&resultType=core&pageSize=3"
+        }
+      ],
+      "fixes": [
+        "Added the review-supported qualification that some weeds tolerate flooding and changed the related Level 2 quiz item to test that evidence instead of retaining unverified field-leveling advice.",
+        "Replaced the broad weed-literature search citation with an independently read DOI-specific result and grounded Level 2 howWeKnow in the botanical and grain descriptions actually read.",
+        "Added the 15-centimeter water-level criterion as one mild-treatment condition and clarified that the approximately 23 percent reduction concerns supplied water, not necessarily water consumed by plants.",
+        "Verified the 56 studies and 528 comparisons, 23.4 percent lower mild-treatment water input, and 22.6 percent severe-treatment yield loss against the Carrijo abstract.",
+        "Improved quiz distractors while preserving FAO's distinction between hull, bran, embryo, and the endosperm accounting for about 90 percent of brown-rice weight."
+      ],
+      "uncertain": [
+        "Carrijo and colleagues report pooled effects that vary with soil and management; mild drying did not significantly reduce yields in most circumstances, not all circumstances."
+      ],
+      "level1Differences": []
+    }
+  }
+}

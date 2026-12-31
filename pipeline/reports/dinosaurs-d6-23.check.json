@@ -1,0 +1,89 @@
+{
+  "peishansaurus": {
+    "checked": true,
+    "fixes": [
+      "Got its name from a two-inch jaw piece -> a two-inch jaw piece helped scientists name it; this describes the naming specimen without implying that the name means jaw piece. The name refers to Beishan. Source: https://en.wikipedia.org/wiki/Peishansaurus (fresh English Wikipedia API extract).",
+      "Jaw piece alone -> jaw piece with four tooth positions, plus a loose tooth; restored the other known fossil clue. Source: https://en.wikipedia.org/wiki/Peishansaurus.",
+      "Sources disagree on when in the Cretaceous it lived / exact age unclear -> Late Cretaceous; the fetched article consistently places the find in the Late Cretaceous, with the discovery horizon described as Campanian. Source: https://en.wikipedia.org/wiki/Peishansaurus.",
+      "Original fossil may be lost / old drawings show too little -> original fossil was reported lost / too little survives to distinguish the dinosaur; removed an unsupported claim about the drawings. Source: https://en.wikipedia.org/wiki/Peishansaurus.",
+      "Unverified Open Paleo citation -> retained only the source actually fetched and compared."
+    ],
+    "unsure": [
+      "The jaw's precise identity remains unresolved; armored-dinosaur, dome-headed-dinosaur and other plant-eater comparisons do not establish its exact group. Diet remains a qualified inference, not a directly observed meal."
+    ]
+  },
+  "priodontognathus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "The jaw's collection locality is unknown. Yorkshire and a Late Jurassic age are possible, but Sussex and an Early Cretaceous age remain alternatives; the article correctly qualifies both place and age.",
+      "A plant diet is inferred from ankylosaur affinities. Sources compared: fresh English Wikipedia API extract at https://en.wikipedia.org/wiki/Priodontognathus and Galton's original abstract at https://www.schweizerbart.de/papers/njgpm/detail/1980/96280/Priodontognathus_phillipsii_Seeley_an_ankylosauria. These support the upper jaw, replacement teeth, serrated edges and uncertain provenance. Current Wikipedia treats the name as dubious despite Galton's older interpretation."
+    ]
+  },
+  "rhadinosaurus": {
+    "checked": true,
+    "fixes": [
+      "Got its name from a mix of bones -> fossils called Rhadinosaurus include bones from different dinosaurs; avoids confusing the naming material with the name's meaning. Source: https://en.wikipedia.org/wiki/Rhadinosaurus (fresh English Wikipedia API extract).",
+      "This dinosaur likely ate plants -> the armored dinosaur likely ate plants; avoids treating a mixed fossil collection as one known animal. Source: https://en.wikipedia.org/wiki/Rhadinosaurus.",
+      "Possible Struthiosaurus identity alone -> also explains that the few bones do not clearly support a separate name. Source: https://en.wikipedia.org/wiki/Rhadinosaurus."
+    ],
+    "unsure": [
+      "The ankylosaur lower-leg bones may belong to Struthiosaurus; the assignment is not certain. The mixed collection also includes material reassigned to an ornithopod.",
+      "The linked Sachs and Hornung paper returned HTTP 403. A separately fetched search-result abstract confirmed juvenile rhabdodontid remains from Lower Campanian Austria; the detailed bone identifications were compared with the fresh Wikipedia API extract, not with inaccessible full text. Paper: https://www.sciencedirect.com/science/article/abs/pii/S0016699506000210."
+    ]
+  },
+  "stegosaurides": {
+    "checked": true,
+    "fixes": [
+      "Neither group match settles the name -> too few pieces survive to clearly identify this dinosaur; makes the limited diagnostic material, not simply uncertain group membership, the reason for doubt. Source: https://en.wikipedia.org/wiki/Stegosaurides (fresh English Wikipedia API extract).",
+      "Unverified Open Paleo citation -> retained only the source actually fetched and compared."
+    ],
+    "unsure": [
+      "The rocks' age is uncertain; Early Cretaceous is usual but Late Cretaceous has also been suggested. The article correctly says probably Early Cretaceous.",
+      "Stegosaur versus ankylosaur affinity remains unresolved. Two vertebrae, a spine base and the paired hollows are supported; overall appearance and particular foods remain unknown."
+    ]
+  },
+  "taveirosaurus": {
+    "checked": true,
+    "fixes": [
+      "The clues favor a mammal -> one study points to a mammal, but questions remain; attributes a provisional reassignment rather than presenting it as settled consensus. Sources: https://en.wikipedia.org/wiki/Taveirosaurus (fresh English Wikipedia API extract) and the original additional discussion downloaded and read in memory from https://ndownloader.figshare.com/files/47174962."
+    ],
+    "unsure": [
+      "The study supplement proposes Eutriconodonta based on linear tooth cusps and a straight cingulum, pending further work. Mammal identity remains provisional.",
+      "The teeth, first Portuguese locality, Late Cretaceous river clay, row of tooth bumps and history of doubtful dinosaur identification were compared with the fetched sources. No particular diet or whole-body appearance is established."
+    ]
+  },
+  "nanotyrannus": {
+    "checked": true,
+    "fixes": [
+      "A small hunter changed ideas about T. rex -> a slimmer skull than a grown T. rex; opens with a concrete distinguishing feature. Sources: https://en.wikipedia.org/wiki/Nanotyrannus (fresh English Wikipedia API extract) and https://sciencesources.eurekalert.org/news-releases/1103512.",
+      "An unqualified skeleton-based conclusion -> explicitly attributes the skeleton assignment and distinct-dinosaur interpretation to a 2025 study. Sources: https://sciencesources.eurekalert.org/news-releases/1103512 and https://en.wikipedia.org/wiki/Nanotyrannus.",
+      "Small size was not just youth -> growth evidence from that skeleton plus an explicit statement that scientists still debate the fossils' classification; preserves the strong 2025 evidence without implying every specimen assignment is settled. Source: https://en.wikipedia.org/wiki/Nanotyrannus."
+    ],
+    "unsure": [
+      "The current Wikipedia text reports continuing disagreement over specimen assignments, growth evidence and genus boundaries, including 2026 proposals. These proposals were not independently established here and are not presented as settled changes.",
+      "The 67 to 66 million-year range, Montana occurrence, slim skull, larger arms, higher tooth count, meat diet and bone growth evidence agree with the fetched sources. Pursuit behavior remains a cautious inference from leg proportions, not a measured running speed."
+    ]
+  },
+  "raptorex": {
+    "checked": true,
+    "fixes": [
+      "A fish bone helped scientists date Raptorex -> a fish bone added to the puzzle; avoids implying that the original dating was reliable. Sources: https://en.wikipedia.org/wiki/Raptorex (fresh English Wikipedia API extract) and https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0021376.",
+      "The fish bone was a poor time clue -> it failed to support the original early age, while later fish comparisons pointed toward younger Mongolian rocks; distinguishes rejection of the first identification from later useful comparisons. Source: https://en.wikipedia.org/wiki/Raptorex, reporting the 2011 reanalysis and 2013 and 2022 fish studies."
+    ],
+    "unsure": [
+      "The excavation site and exact age are not securely documented. Late Cretaceous Mongolia is the supported likelihood, not a verified collection coordinate.",
+      "The juvenile skeleton may be Tarbosaurus; published interpretations differ. One skeleton, youthful growth, large head, small arms, long legs and the associated fish bone were compared with the fetched article and original 2011 reanalysis."
+    ]
+  },
+  "stygivenator": {
+    "checked": true,
+    "fixes": [
+      "Unverified Open Paleo citation -> retained the freshly fetched Wikipedia article, which documents the partial skull, both jaws, teeth, Montana locality and recent naming debate."
+    ],
+    "unsure": [
+      "The poorly preserved skull cannot confidently distinguish Tyrannosaurus from Nanotyrannus. Proposals for a distinct Stygivenator do not resolve that uncertainty. Source compared: fresh English Wikipedia API extract at https://en.wikipedia.org/wiki/Stygivenator.",
+      "Jordan is a town in Montana, United States, not the country Jordan. The existing text and quiz already make the correct location clear. No full-body size or particular prey is established."
+    ]
+  }
+}

@@ -1,0 +1,765 @@
+{
+  "what-is-technology": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Technology puts what people know to work on a practical problem.",
+          "A pencil helps you put ideas on paper.",
+          "A drawing program helps you make pictures on a computer.",
+          "Both are technology, even though only one needs electricity."
+        ],
+        "s2": [
+          "Suppose you want to sketch where the plants go in a garden.",
+          "A pencil lets you draw right beside the garden without plugging anything in.",
+          "A drawing program lets you change the plan and send a copy to someone.",
+          "The better tool depends on what you want to do with your sketch."
+        ],
+        "s3": [
+          "Inside an ordinary gray pencil is a mix of graphite and clay.",
+          "Graphite is a soft material that helps leave a dark mark.",
+          "As the tip moves, tiny bits from the tip rub onto the paper.",
+          "A drawing program changes the picture on the screen instead of leaving bits on paper."
+        ],
+        "s4": [
+          "A file is a named piece of information you can keep on a computer.",
+          "Save your sketch as a file before closing the program.",
+          "On paper, leave space around the sketch if you plan to add labels.",
+          "Try adding one label before deciding where the others should go."
+        ],
+        "s5": [
+          "People can change a tool when someone finds it hard to use.",
+          "A wider pencil grip may feel better to some hands.",
+          "A drawing program could offer larger buttons so they are easier to tap.",
+          "Ask people to try the change instead of guessing what they will prefer."
+        ]
+      },
+      "words": {
+        "technology": "Tools and methods people develop to meet practical needs",
+        "program": "Instructions that tell a computer how to do a job",
+        "graphite": "A soft, dark form of carbon used in ordinary pencils",
+        "file": "A saved piece of information, such as a picture"
+      },
+      "quiz": [
+        {"q": "Which choice fits sketching outdoors when no electricity is available?", "choices": ["A pencil and paper", "A plugged-in drawing tablet", "A desktop drawing program"], "answer": 0, "why": "A pencil leaves marks without electricity."},
+        {"q": "Why does the pencil tip get shorter as you draw?", "choices": ["The paper pushes it farther inside.", "Bits of the tip rub off.", "The wood absorbs the tip."], "answer": 1, "why": "Some of the solid material from the tip ends up on the paper."},
+        {"q": "What helps you open the same computer picture tomorrow?", "choices": ["Making the screen brighter", "Choosing a larger brush", "Saving the picture as a file"], "answer": 2, "why": "Saving keeps the picture so you can reopen it."},
+        {"q": "How could you tell if bigger buttons help someone draw?", "choices": ["Let them try both button sizes.", "Count how many colors the program has.", "Check how wide the screen is."], "answer": 0, "why": "Trying both gives the person a chance to compare how the buttons work for them."}
+      ],
+      "howWeKnow": [
+        "The pencil reference describes solid material rubbing off the tip.",
+        "The drawing program reference describes saving an image after editing it on screen.",
+        "NHS guidance recommends trying different pencil grips because people find different shapes helpful."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Technology", "url": "https://en.wikipedia.org/wiki/Technology"},
+        {"title": "Wikipedia: Pencil", "url": "https://en.wikipedia.org/wiki/Pencil"},
+        {"title": "Wikipedia: Graphite", "url": "https://en.wikipedia.org/wiki/Graphite"},
+        {"title": "Wikipedia: Raster graphics editor", "url": "https://en.wikipedia.org/wiki/Raster_graphics_editor"},
+        {"title": "Buckinghamshire Healthcare NHS Trust: Pencil grasp", "url": "https://www.buckshealthcare.nhs.uk/cyp/pifs/pencil-grasp/"},
+        {"title": "W3C: Understanding Target Size (Minimum)", "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Technology is the use of ideas and skills to meet practical needs.",
+          "A tool does not need electronic parts to count as technology.",
+          "Software is a set of instructions a computer can run.",
+          "Drawing software gives you ways to change an image.",
+          "A pencil gives you a way to put an image directly onto paper."
+        ],
+        "s2": [
+          "Suppose two classmates need copies of the same garden plan.",
+          "A digital file is information stored together under a name.",
+          "Sending copies of a file lets both classmates start with the same plan.",
+          "A pencil sketch can be made where there is no power.",
+          "Choosing a tool depends partly on whether creating or sharing the plan is harder."
+        ],
+        "s3": [
+          "Most ordinary pencil cores mix graphite with clay.",
+          "Graphite is a soft, dark form of carbon.",
+          "Abrasion means rubbing that wears material away from a surface.",
+          "Abrasion transfers tiny bits from the pencil tip to the paper.",
+          "A pixel is one small picture element in a grid of color values.",
+          "A pixel-based drawing program changes those values as you draw.",
+          "For example, an image 100 pixels wide and 100 pixels high has 10,000 pixels."
+        ],
+        "s4": [
+          "In a tool choice, a trade-off means gaining one advantage while giving up another.",
+          "A paper sketch works at a site without power.",
+          "A saved computer sketch is easy to copy without redrawing it.",
+          "Keeping a separate copy before a major edit saves the previous version.",
+          "A photo of a paper sketch can help bridge the gap between these tools."
+        ],
+        "s5": [
+          "Future drawing tools might offer more ways to set up controls.",
+          "Larger buttons may help someone who often taps beside a small target.",
+          "Larger buttons can also leave less space for the drawing itself.",
+          "A designer could compare how often people miss buttons at different sizes.",
+          "Asking people about comfort can reveal problems that missed taps do not show."
+        ]
+      },
+      "words": {
+        "technology": "Practical tools and methods built from what people know",
+        "software": "Instructions that run on a computer",
+        "file": "A named unit of stored information",
+        "abrasion": "Wear caused by rubbing against a surface",
+        "pixel": "One addressable element in a digital picture grid",
+        "trade-off": "A gain that comes with a loss in another area"
+      },
+      "quiz": [
+        {"q": "Which result best supports the idea that abrasion makes the pencil line?", "choices": ["The drawing can be copied.", "A brighter lamp makes the mark easier to see.", "The tip wears down as dark material builds up on the paper."], "answer": 2, "why": "Material lost from the tip and left on the paper is what the abrasion explanation predicts."},
+        {"q": "If you double both sides of a 100-by-100-pixel image, what happens to its pixel count?", "choices": ["It becomes four times as large.", "It becomes twice as large.", "It stays the same."], "answer": 0, "why": "There are twice as many rows and twice as many pixels in each row."},
+        {"q": "Which change best preserves the ability to go back after a big edit?", "choices": ["Enlarge the drawing on the screen.", "Edit a copy and keep the original file.", "Save every change over the original file."], "answer": 1, "why": "The untouched file keeps the earlier version available."},
+        {"q": "Which plan fits drawing beside an unpowered shed, then sharing the sketch with a class?", "choices": ["Use a desktop program at the shed.", "Keep the one paper sketch at the shed.", "Draw on paper, then share a photo later."], "answer": 2, "why": "Paper works at the shed, and a photo makes the drawing shareable later."},
+        {"q": "Why ask artists about comfort if bigger buttons already reduce missed taps?", "choices": ["Comfort can reveal a cost the tap count misses.", "Comfort tells you exactly how many pixels the image has.", "Comfort ratings replace all evidence from the tap test."], "answer": 0, "why": "One measure cannot tell you everything about how a tool feels to use."}
+      ],
+      "howWeKnow": [
+        "The pencil reference describes abrasion and identifies the graphite and clay used in most pencil cores.",
+        "The digital image references explain how an image can be edited, stored, and addressed one pixel at a time.",
+        "W3C's accessibility guidance links larger controls and wider spacing with fewer accidental selections."
+      ],
+      "openQuestion": "How could a drawing program adapt its controls to a person's changing needs without moving buttons they rely on?",
+      "sources": [
+        {"title": "Wikipedia: Technology", "url": "https://en.wikipedia.org/wiki/Technology"},
+        {"title": "Wikipedia: Pencil", "url": "https://en.wikipedia.org/wiki/Pencil"},
+        {"title": "Wikipedia: Graphite", "url": "https://en.wikipedia.org/wiki/Graphite"},
+        {"title": "Wikipedia: Raster graphics editor", "url": "https://en.wikipedia.org/wiki/Raster_graphics_editor"},
+        {"title": "Wikipedia: Pixel", "url": "https://en.wikipedia.org/wiki/Pixel"},
+        {"title": "Buckinghamshire Healthcare NHS Trust: Pencil grasp", "url": "https://www.buckshealthcare.nhs.uk/cyp/pifs/pencil-grasp/"},
+        {"title": "W3C: Understanding Target Size (Minimum)", "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html"}
+      ]
+    }
+  },
+  "design-try-improve": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A design is a plan for making something that does a job.",
+          "Imagine a bridge made from one sheet of paper.",
+          "Two books hold the ends above a gap.",
+          "Use books with tops at the same height.",
+          "A crayon makes a small load, which is what the bridge must carry."
+        ],
+        "s2": [
+          "The bridge should hold the crayon without sagging onto the table.",
+          "Start with a flat sheet so you have something to compare with later.",
+          "Look at the middle first because it has no book directly beneath it.",
+          "If it sags, the next design can change the shape without adding paper."
+        ],
+        "s3": [
+          "Place the crayon halfway between the books.",
+          "Watch how far the center drops.",
+          "Fold a new sheet into ridges that run from book to book.",
+          "Ridges can help paper resist bending even when you use the same amount."
+        ],
+        "s4": [
+          "In a fair test, you keep other things the same while changing one thing.",
+          "Use the same gap, paper type, and crayon for both bridges.",
+          "Put the crayon in the same place each time.",
+          "Then a difference in sagging is more likely to come from the folds."
+        ],
+        "s5": [
+          "An improvement is a change that makes a design better at its job.",
+          "Keep notes so you can remember which shape sagged less.",
+          "A fold that helped on one gap might not work as well across a wider gap.",
+          "Try your favorite shape again before deciding you can count on it."
+        ]
+      },
+      "words": {
+        "design": "A plan for how to make something",
+        "load": "What a structure has to support",
+        "fair test": "A comparison where you change one thing and keep the rest steady",
+        "improvement": "A change that helps something do its job better"
+      },
+      "quiz": [
+        {"q": "Why start with a flat sheet?", "choices": ["It tells you how tall the books are.", "It gives you a result to compare with the folds.", "It shows that every shape will work."], "answer": 1, "why": "The flat sheet helps you see whether the folds make a difference."},
+        {"q": "Which change would spoil a fair comparison of two bridge shapes?", "choices": ["Use two fresh sheets from the same pad.", "Place the crayon at the center each time.", "Move the books closer for the folded bridge."], "answer": 2, "why": "A shorter gap could affect sagging even if the shape did not help."},
+        {"q": "Which result shows an improvement for the crayon bridge?", "choices": ["Less sag with the same crayon.", "Neater edges but more sag.", "Less sag after removing the crayon."], "answer": 0, "why": "With the same load, less sag means the bridge did the job better."},
+        {"q": "What should you do before trusting the shape over a wider gap?", "choices": ["Use only the short-gap result.", "Try that shape at the wider gap.", "Compare colors of paper instead."], "answer": 1, "why": "The old result only tells you how the bridge worked at the old gap."}
+      ],
+      "howWeKnow": [
+        "The ANU bridge activity compares flat and folded paper with weights placed at the center.",
+        "The engineering design reference explains why designers revisit earlier choices when they learn something new."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Australian National University: Paper Bridge Challenge", "url": "https://science.anu.edu.au/engagement/science-lab-experiments-home-school/paper-bridge-challenge-science-strong-shapes"},
+        {"title": "Wikipedia: Engineering design process", "url": "https://en.wikipedia.org/wiki/Engineering_design_process"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Engineering design is the work of planning and checking a solution to a practical problem.",
+          "A paper bridge models how shape affects the performance of a structure.",
+          "A constraint is a limit on what a designer can use or change.",
+          "In this model, one sheet of paper is a material constraint.",
+          "The two books act as supports, which hold up the ends.",
+          "Keep the support tops at the same height for each test."
+        ],
+        "s2": [
+          "A success criterion is a rule for deciding whether a design does its job.",
+          "One possible rule is that a loaded bridge must stay clear of the table.",
+          "The span is the distance across the gap between the supports.",
+          "For one example test, set the span to 15 centimeters.",
+          "A ruler can show small differences even when two designs both pass."
+        ],
+        "s3": [
+          "A baseline is a starting result used for comparison.",
+          "A flat sheet gives you a baseline for checking the effect of folds.",
+          "Deflection is the distance a part moves from its starting position under a load.",
+          "Compare the center deflection with the same load at the same spot.",
+          "Lengthwise folds give the sheet a deeper shape that can resist bending better than a flat sheet."
+        ],
+        "s4": [
+          "Use fresh sheets from the same pad so creases from earlier tests do not affect later trials.",
+          "Measure from the same point on each bridge.",
+          "Repeat the test with new bridges to see whether a result is typical.",
+          "If one copy behaves differently, check whether its folds match the other copies.",
+          "Report a range of readings if repeated measurements differ."
+        ],
+        "s5": [
+          "Iteration means revisiting a design after learning from a test.",
+          "Use the results to choose one feature to change in the next round.",
+          "Try a different fold height without changing the span.",
+          "If the new bridge sags less, check whether the result repeats.",
+          "The best choice for this test may differ from the best choice under another set of limits."
+        ]
+      },
+      "words": {
+        "constraint": "A limit a design must work within",
+        "success criterion": "A rule used to judge whether a design passes",
+        "span": "The gap from one support to the other",
+        "baseline": "A starting result to compare later results against",
+        "deflection": "Movement away from the original position under a load",
+        "iteration": "A new round of work guided by results from an earlier round"
+      },
+      "quiz": [
+        {"q": "Two bridges stay above the table, but one drops 3 millimeters and the other drops 8. What follows?", "choices": ["Both failed because both moved.", "Both passed, and the first bent less at the center.", "Only the second passed because it moved farther."], "answer": 1, "why": "Both met the clearance rule, but the smaller deflection shows less movement."},
+        {"q": "A folded bridge sagged less, but it was tested over a shorter span. What should you do next?", "choices": ["Credit the folds alone.", "Credit the shorter span alone.", "Compare the shapes again at the same span."], "answer": 2, "why": "Either difference could have contributed, so the next comparison should isolate shape."},
+        {"q": "Three copies of one design sag by 4, 5, and 12 millimeters. What makes the strongest next step?", "choices": ["Check the folds and repeat before treating any reading as typical.", "Report only 4 millimeters because it is the best result.", "Assume every new copy will sag 12 millimeters."], "answer": 0, "why": "The spread calls for checking how the copies were made and looking for a repeatable pattern."},
+        {"q": "Which new test gives the clearest evidence about the effect of taller folds?", "choices": ["Change fold height and double the load.", "Change fold height but keep the load, paper, and span the same.", "Change the paper thickness without changing the folds."], "answer": 1, "why": "Holding the other conditions steady makes the result easier to link to fold height."},
+        {"q": "Why might the least-sagging design not win a contest with a one-minute build limit?", "choices": ["The span would no longer matter.", "Its earlier deflection readings must be wrong.", "The folds might take too long to make."], "answer": 2, "why": "A solution that meets one rule may not meet an additional constraint."}
+      ],
+      "howWeKnow": [
+        "The ANU activity compares center loading on flat paper and on paper folded along the span.",
+        "The engineering design reference describes how new evidence can send designers back to earlier decisions."
+      ],
+      "openQuestion": "Which fold shapes could give a one-sheet bridge consistently low deflection when builders cannot make perfectly even creases?",
+      "sources": [
+        {"title": "Australian National University: Paper Bridge Challenge", "url": "https://science.anu.edu.au/engagement/science-lab-experiments-home-school/paper-bridge-challenge-science-strong-shapes"},
+        {"title": "Wikipedia: Engineering design process", "url": "https://en.wikipedia.org/wiki/Engineering_design_process"}
+      ]
+    }
+  },
+  "first-try-models": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A prototype is an early version made to test an idea.",
+          "A folded sheet can stand in for a tray that holds crayons.",
+          "Paper makes a useful first model because you can refold it quickly.",
+          "The model need not look like a tray you would buy."
+        ],
+        "s2": [
+          "Choose one job you want the model to do.",
+          "You might want the side to catch a crayon that rolls across the base.",
+          "The side acts as a barrier, or something in the crayon's way.",
+          "One small test can answer one question before you build a full tray."
+        ],
+        "s3": [
+          "Aim the same crayon at the middle of each side from the same starting spot.",
+          "Try to roll it just as gently each time.",
+          "Write down whether it stops, rolls over, or pushes the side flat.",
+          "Those different results give you clues about what to change."
+        ],
+        "s4": [
+          "A material is what something is made from.",
+          "Paper works well for exploring shape but can bend under a heavy load.",
+          "A tray that catches one rolling crayon might not hold a stack of crayons.",
+          "Test each job separately before trusting the tray for both."
+        ],
+        "s5": [
+          "Feedback is information that helps you decide what to change.",
+          "A friend might show you that crayons are hard to pick up between tall sides.",
+          "Try a lower side where hands reach in.",
+          "Then check whether crayons still stay where you want them."
+        ]
+      },
+      "words": {
+        "prototype": "A trial version built to learn about an idea",
+        "barrier": "Something that blocks movement",
+        "material": "The substance an object is made from",
+        "feedback": "Information about how something worked"
+      },
+      "quiz": [
+        {"q": "Why use paper for the first tray?", "choices": ["It proves the finished tray will last.", "You can change the folds quickly.", "It always holds more than plastic."], "answer": 1, "why": "A quick change lets you try another shape without building the final tray."},
+        {"q": "If a crayon pushes a side flat, what should you try first?", "choices": ["Roll the crayon more slowly.", "Make the center of the tray longer.", "Make the side harder to bend."], "answer": 2, "why": "The test shows that the side gives way instead of staying upright."},
+        {"q": "What is still untested after the tray stops one crayon?", "choices": ["Whether it can carry a pile of crayons", "Whether that crayon stopped in that try", "Whether the crayon reached the side"], "answer": 0, "why": "Catching one moving crayon tells you little about supporting a pile."},
+        {"q": "A friend cannot easily reach past the rim. What should you check after lowering it?", "choices": ["Only whether the tray looks different", "Whether crayons stay in and are easier to reach", "Only whether the tray weighs the same"], "answer": 1, "why": "The new side has to help with reaching without letting crayons escape."}
+      ],
+      "howWeKnow": [
+        "The prototype reference explains how early models help designers check an idea.",
+        "The UK Service Manual describes using paper sketches to explore ideas before making more detailed models."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Prototype", "url": "https://en.wikipedia.org/wiki/Prototype"},
+        {"title": "GOV.UK Service Manual: Making prototypes", "url": "https://www.gov.uk/service-manual/design/making-prototypes"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A prototype is a trial version built to answer questions before making the final product.",
+          "Prototype fidelity means how closely a model matches the intended product in a specific way.",
+          "A paper tray can match a planned tray's size quite closely.",
+          "The paper may bend quite differently from the final tray material.",
+          "Choose how closely the model should match based on the question you want to answer."
+        ],
+        "s2": [
+          "A design requirement is something the finished object needs to do.",
+          "One requirement for a crayon tray could be keeping gently rolling crayons inside.",
+          "Another requirement could be letting a user lift one crayon without spilling the others.",
+          "Taller sides might help with the first requirement.",
+          "Those same sides could make the second job harder."
+        ],
+        "s3": [
+          "A variable is a feature or condition that can change during a test.",
+          "For example, compare a rim 1 centimeter tall with a rim 2 centimeters tall.",
+          "Use the same crayon and the same marked starting spot for each roll.",
+          "Start each roll from rest on the same shallow ramp to make the comparison more consistent.",
+          "Track whether the crayon crosses the edge, stops inside, or bends the rim."
+        ],
+        "s4": [
+          "A failure mode is the specific way a design stops doing its job.",
+          "A crayon crossing an upright rim points to a different failure mode than a rim folding flat.",
+          "Check whether making the rim taller helps when the crayon crosses an upright edge.",
+          "Check whether making the rim stiffer helps when the edge folds flat.",
+          "Neither test alone shows how the final material will hold up over months of use."
+        ],
+        "s5": [
+          "User testing means watching people try to do real tasks with a design.",
+          "You could watch classmates remove one crayon from the tray.",
+          "Compare how often they bump the rim when reaching into different models.",
+          "A small set of classmates may not show what works for hands of different sizes.",
+          "A later round could test whether a notch leaves room to reach without creating an easy escape route."
+        ]
+      },
+      "words": {
+        "prototype": "An early version used to check an idea",
+        "prototype fidelity": "How closely a model matches a particular feature of the intended product",
+        "design requirement": "A job or condition the design must meet",
+        "variable": "A feature or condition that can take different values",
+        "failure mode": "A particular way something stops working as intended",
+        "user testing": "Studying what happens when people try a design"
+      },
+      "quiz": [
+        {"q": "Why is a full-size paper tray useful before making one from thicker material?", "choices": ["It proves the two materials bend the same way.", "It proves how long the finished tray will last.", "It can show whether the planned shape leaves room for a hand."], "answer": 2, "why": "A model can match the planned dimensions without matching stiffness or durability."},
+        {"q": "What improves a comparison of two rim heights?", "choices": ["Release the same crayon from the same mark on a ramp.", "Give the crayon a stronger push at the taller rim.", "Use crayons of different sizes for each rim."], "answer": 0, "why": "A similar start makes rim height a clearer explanation for any difference."},
+        {"q": "The crayon escapes only when the rim bends flat. What change most directly tests a fix?", "choices": ["Make the base wider and keep the rim exactly as it is.", "Stiffen the rim while keeping its height.", "Raise the rim without making it harder to bend."], "answer": 1, "why": "That change targets the observed bending without also changing rim height."},
+        {"q": "A notch helps people take out a crayon. Why roll a crayon toward the notch next?", "choices": ["To measure whether the notch makes reaching faster", "To determine how long the finished tray lasts", "To check whether easier reaching also creates an escape path"], "answer": 2, "why": "A change can help one requirement while making another harder to meet."},
+        {"q": "Two classmates can easily reach into the tray. Which conclusion fits that evidence?", "choices": ["The tray worked for those two people, but other users may have different results.", "The tray will be equally easy for everyone.", "The final tray will never let crayons roll out."], "answer": 0, "why": "The trial only shows how those users performed that task."}
+      ],
+      "howWeKnow": [
+        "The prototype reference describes early models used to evaluate designs and distinguishes paper models from other forms.",
+        "The UK Service Manual explains why interactive models are better than rough sketches for testing how a website feels to use.",
+        "The engineering design reference explains why designers revise choices as tests yield new information."
+      ],
+      "openQuestion": "What combination of quick model tests would best predict whether a tray works for people with widely different hand movements?",
+      "sources": [
+        {"title": "Wikipedia: Prototype", "url": "https://en.wikipedia.org/wiki/Prototype"},
+        {"title": "GOV.UK Service Manual: Making prototypes", "url": "https://www.gov.uk/service-manual/design/making-prototypes"},
+        {"title": "Wikipedia: Engineering design process", "url": "https://en.wikipedia.org/wiki/Engineering_design_process"}
+      ]
+    }
+  },
+  "tools-that-support-access": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Assistive technology supports activities such as moving, hearing, seeing, or communicating.",
+          "People may need these tools because of disability, illness, injury, or age.",
+          "A wheelchair can help a person move around.",
+          "Captions can help someone follow a video by reading instead of listening.",
+          "One person may choose different tools for different parts of the day."
+        ],
+        "s2": [
+          "Imagine a video where someone stops talking when the doorbell rings.",
+          "Words on screen can explain the sound so the pause makes sense.",
+          "A communication device can help someone tell a friend what they think.",
+          "Some of these devices speak the message the person chooses."
+        ],
+        "s3": [
+          "Video captions appear near the time that words or sounds are heard.",
+          "The timing helps a viewer tell which action goes with which sound.",
+          "On some communication devices, a person can tap pictures or words to build a message.",
+          "The tool delivers the message, but the person decides what to say."
+        ],
+        "s4": [
+          "Ask before moving another person's tool because they may need it within reach.",
+          "Give people time to finish a message without guessing the rest.",
+          "Check automated captions, which a computer makes from the audio.",
+          "A missed word can change what a sentence means."
+        ],
+        "s5": [
+          "A video player can let viewers choose when to show captions.",
+          "Different choices can help people follow the same story in different ways.",
+          "A tool that works in a quiet room might not work as well outside.",
+          "Ask the people using the tool what still gets in their way."
+        ]
+      },
+      "words": {
+        "assistive technology": "Tools and support for abilities such as moving, seeing, hearing, and communicating",
+        "captions": "Text showing speech and important sounds in a video",
+        "communication device": "A tool for sharing messages, sometimes by speaking them aloud",
+        "automated captions": "Video text produced by a computer from the sound"
+      },
+      "quiz": [
+        {"q": "What caption would help explain why someone in a video looks at the door?", "choices": ["The title of the video", "The name of the video player", "Doorbell rings"], "answer": 2, "why": "The doorbell is a sound that explains the action."},
+        {"q": "Why should captions appear when the matching sounds happen?", "choices": ["So a viewer can link text to the right moment", "So they can cover the whole picture", "So viewers can change the volume with them"], "answer": 0, "why": "Well-timed captions make it easier to connect text and action."},
+        {"q": "Someone is choosing words on a communication device. What helps them finish?", "choices": ["Guess the end of the message.", "Give them time to choose their own words.", "Reach across and pick words for them."], "answer": 1, "why": "The person using the device gets to decide what to say."},
+        {"q": "What should a video maker do before sharing computer-made captions?", "choices": ["Check that the words and timing match the video.", "Show all the text at the beginning.", "Remove all of the sound descriptions."], "answer": 0, "why": "Computer-made captions can have errors that change what a viewer understands."}
+      ],
+      "howWeKnow": [
+        "The World Health Organization lists wheelchairs and captioning among tools that support everyday activities.",
+        "W3C explains caption timing, and ASHA describes devices that can speak a person's chosen message.",
+        "United Spinal's guidance says to ask before touching someone's wheelchair or other mobility equipment."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "World Health Organization: Assistive technology", "url": "https://www.who.int/news-room/fact-sheets/detail/assistive-technology"},
+        {"title": "W3C Web Accessibility Initiative: Captions/Subtitles", "url": "https://www.w3.org/WAI/media/av/captions/"},
+        {"title": "ASHA: Augmentative and Alternative Communication", "url": "https://www.asha.org/public/speech/disorders/aac/"},
+        {"title": "United Spinal Association: Disability Etiquette", "url": "https://unitedspinal.org/disability-etiquette/"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Assistive technology includes products and services that support activities such as movement and communication.",
+          "People may use these supports because of disability, illness, injury, or aging.",
+          "Captions are on-screen words that convey speech and important sounds in a video.",
+          "A wheelchair supports mobility, which means moving from place to place.",
+          "A person may use several kinds of support during a single day.",
+          "The World Health Organization estimates that more than 2.5 billion people worldwide need at least one assistive product."
+        ],
+        "s2": [
+          "Accessibility means making activities, places, or information usable by people with different needs.",
+          "A video made with captions can be easier to follow without sound.",
+          "Augmentative and alternative communication, or AAC, means ways to add to speech or communicate without speech.",
+          "Someone might point to a picture on a board to get a message across.",
+          "Another person might use a device that says their chosen message out loud."
+        ],
+        "s3": [
+          "Synchronization means making two things happen at matching times.",
+          "Caption synchronization helps viewers tell when a speaker starts or when a sound occurs.",
+          "A caption file can store times that tell the player when to show each line.",
+          "Speech recognition is software that tries to identify spoken words in audio.",
+          "A caption writer may need to add a sound cue that the software left out."
+        ],
+        "s4": [
+          "Accuracy means how correctly captions represent speech and important sounds.",
+          "Confusing 'fifteen' with 'fifty' changes the number a viewer understands.",
+          "Read the captions while checking them against the audio.",
+          "Ask before touching or moving a person's equipment.",
+          "Give a person using AAC time to express their message in their own way."
+        ],
+        "s5": [
+          "Testing with viewers can show whether more accurate captions also make a scene easier to follow.",
+          "Ask viewers what they understood about an event that happened off screen.",
+          "Compare the answers for versions with and without a caption describing the sound.",
+          "Try a scene with several speakers to see if people can tell who is talking.",
+          "Different viewers may prefer different amounts of detail."
+        ]
+      },
+      "words": {
+        "assistive technology": "Products and related services supporting abilities such as communication, hearing, vision, and movement",
+        "captions": "On-screen text for speech and important sounds",
+        "mobility": "Moving from place to place",
+        "accessibility": "How usable something is for people with different needs",
+        "synchronization": "Matching the timing of things to each other",
+        "speech recognition": "Software that tries to identify spoken words",
+        "accuracy": "How correctly captions represent the audio"
+      },
+      "quiz": [
+        {"q": "A caption for a crash appears well after an actor jumps. What change would help viewers connect the events?", "choices": ["Make the caption appear at the end instead.", "Show the caption when the crash occurs.", "Keep the delay and enlarge the letters."], "answer": 1, "why": "Matching the timing helps explain the actor's reaction."},
+        {"q": "Captions get most words right but replace 'fifteen' with 'fifty'. Why might viewers still misunderstand?", "choices": ["A word score checks timing rather than wording.", "Every word error makes a whole video unusable.", "One changed number can alter a viewer's understanding."], "answer": 2, "why": "A high overall word score does not show how much a particular error changes meaning."},
+        {"q": "What trial best shows whether adding a bell caption helps viewers follow a silent viewing of a scene?", "choices": ["Show versions with and without that cue, then compare viewers' explanations.", "Play two different scenes and ask which was more fun.", "Count how many times the bell rings without asking viewers anything."], "answer": 0, "why": "Comparing versions of the same scene isolates the cue and checks understanding."},
+        {"q": "Does the global estimate tell you how many people need captions specifically?", "choices": ["Yes, it counts caption users only.", "No, it covers the need for many kinds of products.", "Yes, everyone counted needs the same product."], "answer": 1, "why": "The estimate includes people needing at least one assistive product, which might be something other than captions."},
+        {"q": "A student's speech device is hard for a friend to hear at lunch. Which approach respects the student's choices?", "choices": ["Have the friend choose all messages at lunch.", "Replace the student's device without asking.", "Ask what backup they prefer and try it together in the lunchroom."], "answer": 2, "why": "The student can choose a method and see how it works in that setting."}
+      ],
+      "howWeKnow": [
+        "The World Health Organization reports global need across many kinds of assistive products.",
+        "W3C documents examples where automatic captions change meaning and explains timed caption files.",
+        "ASHA describes ways people combine communication tools, while United Spinal explains consent before touching mobility equipment."
+      ],
+      "openQuestion": "How can live captioning systems balance speed with accuracy when several people speak over one another?",
+      "sources": [
+        {"title": "World Health Organization: Assistive technology", "url": "https://www.who.int/news-room/fact-sheets/detail/assistive-technology"},
+        {"title": "W3C Web Accessibility Initiative: Captions/Subtitles", "url": "https://www.w3.org/WAI/media/av/captions/"},
+        {"title": "ASHA: Augmentative and Alternative Communication", "url": "https://www.asha.org/public/speech/disorders/aac/"},
+        {"title": "United Spinal Association: Disability Etiquette", "url": "https://unitedspinal.org/disability-etiquette/"}
+      ]
+    }
+  },
+  "designing-for-reuse-and-recycling": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Reuse means giving the same object another turn.",
+          "An empty cardboard box can become a place to store markers.",
+          "The box already has sides, so you do not need to make new ones.",
+          "A box that stays sturdy can do several jobs over time."
+        ],
+        "s2": [
+          "Recycling gives old material a new start instead of keeping the same object.",
+          "An old box can supply material for new paper products.",
+          "Recycling a box makes sense when it no longer works as a container.",
+          "First check whether it is clean enough for your local program."
+        ],
+        "s3": [
+          "A fiber is a tiny strand of material.",
+          "Cardboard is made from many fibers pressed together.",
+          "At a mill, mixing old cardboard with water helps loosen the fibers.",
+          "This wet mix, called pulp, can help make new paper products."
+        ],
+        "s4": [
+          "Find out what your local collection program accepts.",
+          "Some materials that are recyclable do not belong in a household bin.",
+          "Remove leftover food from a box before recycling it.",
+          "Grease alone does not always make cardboard unsuitable for recycling.",
+          "Follow your local instructions about flattening boxes for collection."
+        ],
+        "s5": [
+          "Designers can make a package easier to use again.",
+          "A lid that opens without tearing the box can help it last.",
+          "A pull-out plastic insert may be easier to sort than one glued in place.",
+          "Check the rules for both parts before putting either in the recycling bin."
+        ]
+      },
+      "words": {
+        "reuse": "Using the same thing again for the same job or a new one",
+        "recycling": "Processing used material so it can become something new",
+        "fiber": "A slender strand that can form part of a sheet",
+        "pulp": "A wet mixture of strands used to make paper products"
+      },
+      "quiz": [
+        {"q": "Which action keeps the same box in use?", "choices": ["Breaking it down at a mill", "Making new paper from its fibers", "Using it to store markers"], "answer": 2, "why": "The box stays in one piece and gets another job."},
+        {"q": "Why mix old cardboard with water at a mill?", "choices": ["To help separate the fibers", "To make the old box sturdier", "To fold the old box flat"], "answer": 0, "why": "The mill needs a wet mixture of loose fibers for making new products."},
+        {"q": "What should you do before putting the plastic insert from a box in a household recycling bin?", "choices": ["Use the rules for cardboard.", "Check whether the program accepts that insert.", "Assume it is accepted because it came in a box."], "answer": 1, "why": "Rules for the box may not apply to the insert."},
+        {"q": "Which feature could make a box easier to reuse as a container?", "choices": ["A flap that opens without tearing", "A bigger printed recycling symbol", "A seam that must be ripped to open it"], "answer": 0, "why": "The box can still open and close after its first use."}
+      ],
+      "howWeKnow": [
+        "The paper recycling reference describes breaking paper down in water to recover fibers.",
+        "The EPA guide explains why food residue and local collection rules matter."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Reuse", "url": "https://en.wikipedia.org/wiki/Reuse"},
+        {"title": "Wikipedia: Paper recycling", "url": "https://en.wikipedia.org/wiki/Paper_recycling"},
+        {"title": "U.S. EPA: How Do I Recycle Common Recyclables", "url": "https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Reuse means putting an existing object back to work without breaking it down into raw material.",
+          "A box designed for several trips may need a closure that does not tear.",
+          "A return system brings a used package back to someone who can use it again.",
+          "That system only helps if enough packages actually come back.",
+          "Designing the route back can matter as much as designing the box."
+        ],
+        "s2": [
+          "Recycling means processing used material so it can go into a new product.",
+          "A removable liner lets people separate it from the cardboard shell.",
+          "Contamination means unwanted material getting mixed in with what a recycler wants to recover.",
+          "Leftover food scraps are one kind of contamination.",
+          "EPA guidance allows greasy pizza boxes if food scraps are removed.",
+          "Removing a liner does not guarantee that a local program can take it."
+        ],
+        "s3": [
+          "A fiber is a thin strand, like those locked together in cardboard.",
+          "Pulp is the wet mixture a mill makes by loosening strands from old paper in water.",
+          "Processing can shorten the strands each time paper goes through a mill.",
+          "Very short strands may no longer be suitable for making the next batch of paper.",
+          "A mill can mix in some new strands to make up for this loss."
+        ],
+        "s4": [
+          "For this box-return project, the return rate is the share of boxes sent out that come back.",
+          "Count returns during a stated collection period.",
+          "Suppose a school sends out 100 boxes and collects 80 of them for reuse.",
+          "In that example, the return rate is 80 percent by box count.",
+          "Some of the returned boxes might be too damaged to use again.",
+          "Count the usable boxes separately to learn how well the package holds up."
+        ],
+        "s5": [
+          "A life cycle includes getting raw materials, making a product, using it, and dealing with it afterward.",
+          "A stronger box might take more material to make.",
+          "Using it repeatedly can spread that initial material use over more trips.",
+          "Returning empty boxes can add travel that a one-way package does not need.",
+          "Compare materials and transport for the same number of deliveries when weighing both designs."
+        ]
+      },
+      "words": {
+        "reuse": "Using an object again without first turning it into raw material",
+        "recycling": "Turning used material into a supply for new products",
+        "contamination": "Unwanted substances mixed into material meant for recovery",
+        "fiber": "A thin strand that helps form a sheet of paper or cardboard",
+        "pulp": "A wet mixture of separated strands used in papermaking",
+        "return rate": "The share of boxes sent out that come back in the stated collection period",
+        "life cycle": "A product's stages, from getting raw materials through use and what happens afterward"
+      },
+      "quiz": [
+        {"q": "Why might a removable liner help compared with one glued to the box?", "choices": ["People can sort the parts under different rules.", "The liner can stay attached during paper pulping.", "It makes every part accepted everywhere."], "answer": 0, "why": "Separating materials makes it easier to handle each one according to its own local rules."},
+        {"q": "A mill finds more very short strands than usual in a batch of pulp. What might help make it usable?", "choices": ["Fold the old boxes before pulping them again.", "Mix in some new, longer strands.", "Remove the longer strands first."], "answer": 1, "why": "New strands can supplement the used ones that are now too short."},
+        {"q": "A school gets back 80 out of 100 boxes but can reuse only 60. What explains the difference?", "choices": ["The return count includes only boxes that finish another trip.", "Getting back 80 means 80 must be usable.", "Twenty boxes came back but did not qualify for reuse."], "answer": 2, "why": "Collecting a box and finding it fit for another trip are different outcomes."},
+        {"q": "Which evidence would best compare a reusable box system with a one-way system?", "choices": ["Material use and transport for the same number of deliveries", "Only the thickness of one box from each system", "Only the number of times two empty boxes were opened"], "answer": 0, "why": "Comparing the same service includes costs that looking at one box alone would miss."},
+        {"q": "Only half the boxes come back, and most of those are still usable. What change best targets the main loss?", "choices": ["Make every box twice as thick.", "Make return points easier to reach.", "Test a stronger closure before changing pickup."], "answer": 1, "why": "In this case, more boxes are lost by not coming back than by wearing out."}
+      ],
+      "howWeKnow": [
+        "The packaging and life-cycle references explain why comparisons include raw materials, manufacturing, use, and return transport.",
+        "The paper recycling reference explains why repeated processing can leave some fibers too short to make new paper.",
+        "The EPA guide gives examples of food residue and local rules affecting what can go in a recycling bin."
+      ],
+      "openQuestion": "Under what return rates and travel distances would reusable shipping boxes use less material and energy than single-use boxes?",
+      "sources": [
+        {"title": "Wikipedia: Reuse", "url": "https://en.wikipedia.org/wiki/Reuse"},
+        {"title": "Wikipedia: Paper recycling", "url": "https://en.wikipedia.org/wiki/Paper_recycling"},
+        {"title": "U.S. EPA: How Do I Recycle Common Recyclables", "url": "https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables"},
+        {"title": "Wikipedia: Reusable packaging", "url": "https://en.wikipedia.org/wiki/Reusable_packaging"},
+        {"title": "Wikipedia: Life-cycle assessment", "url": "https://en.wikipedia.org/wiki/Life-cycle_assessment"}
+      ]
+    }
+  },
+  "computers": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A computer can follow instructions without someone telling it each small step.",
+          "A program is the set of instructions for a job.",
+          "A calculator program helps you work with numbers.",
+          "A different program might play a song on the same device."
+        ],
+        "s2": [
+          "Input is information you send to a computer.",
+          "When you tap a number, the calculator gets that number as input.",
+          "The plus button tells it which kind of math to do.",
+          "Pressing equals asks the calculator to show the result."
+        ],
+        "s3": [
+          "Processing is the work the computer does with the information it gets.",
+          "For two plus three, that work includes adding the numbers.",
+          "Output is information the computer sends back, such as a number on a screen.",
+          "In this example, the screen shows five after the calculation."
+        ],
+        "s4": [
+          "Check the numbers on the screen before you ask for an answer.",
+          "If you tap four instead of three, the calculator will add a different number.",
+          "A correct calculation can still answer the wrong question.",
+          "Clear the old calculation before starting a new one so the numbers do not mix."
+        ],
+        "s5": [
+          "A screen is not the only way a computer can share a result.",
+          "A speaker can say a number aloud.",
+          "A program could give the same answer both ways.",
+          "Different ways to get the answer can help more people use the calculator."
+        ]
+      },
+      "words": {
+        "program": "Instructions a computer follows to do a job",
+        "input": "Information sent to a computer",
+        "processing": "Work a computer does with information",
+        "output": "Information a computer sends to another device or a person"
+      },
+      "quiz": [
+        {"q": "Which part tells the calculator to add rather than subtract?", "choices": ["The brightness of the screen", "The tap on the plus button", "The final answer"], "answer": 1, "why": "The plus button sends the instruction to add."},
+        {"q": "Which part is processing when a calculator shows six after you add four and two?", "choices": ["You tap the numbers.", "The screen shows six.", "The computer adds four and two."], "answer": 2, "why": "Adding is the work the computer does with the input."},
+        {"q": "You meant to add two and three but tapped two and four. Why might the answer be six?", "choices": ["The calculator used the numbers you entered.", "The screen changed the math after the answer was ready.", "The calculator chose the numbers you meant to enter."], "answer": 0, "why": "It can add correctly and still give the wrong answer for what you meant to ask."},
+        {"q": "How could a calculator give an answer without showing it on a screen?", "choices": ["Ask the user to press the number again.", "Speak the answer through a speaker.", "Keep the answer inside without sending it out."], "answer": 1, "why": "Speech can carry the same output as a number shown on a screen."}
+      ],
+      "howWeKnow": [
+        "The computer reference explains that programs let one machine do different tasks.",
+        "The processor reference describes how a computer carries out instructions, including ones for arithmetic."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Computer", "url": "https://en.wikipedia.org/wiki/Computer"},
+        {"title": "Wikipedia: Central processing unit", "url": "https://en.wikipedia.org/wiki/Central_processing_unit"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A computer carries out instructions to work with information.",
+          "A program is a set of instructions that tells a computer how to perform a task.",
+          "Hardware means the physical parts of the machine.",
+          "Different programs can use the same hardware for different jobs.",
+          "A calculator and a music app can run on the same phone."
+        ],
+        "s2": [
+          "Input is information that enters the computer.",
+          "A tap on the calculator's plus button tells the program which operation to use.",
+          "A keyboard can give the program the same instruction without a tap.",
+          "The program may keep the first number while it waits for the next one.",
+          "The order of the input matters for subtraction."
+        ],
+        "s3": [
+          "A processor is the part that carries out a program's instructions.",
+          "Memory holds instructions and other information while a program runs.",
+          "The processor fetches an instruction from memory before carrying it out.",
+          "One instruction can tell the processor to add two values.",
+          "Other instructions help get the answer ready to share with the user.",
+          "Output is information the computer sends to a person or another device.",
+          "A screen and a speaker can present the same answer in different ways."
+        ],
+        "s4": [
+          "Validation means checking that input meets the rules a program expects.",
+          "A calculator could reject a number typed with two decimal points.",
+          "A check for number format cannot tell whether you meant to enter a different valid number.",
+          "Showing the whole expression lets a person check it before trusting the result.",
+          "Trying a calculation with a known answer checks part of the program's behavior."
+        ],
+        "s5": [
+          "In 1946, the ENIAC computing system was shown to the public.",
+          "A vacuum tube controls electric current inside a sealed container with almost no air.",
+          "The Computer History Museum reports that ENIAC used about 18,000 vacuum tubes.",
+          "Originally, setting up ENIAC for a task could involve changing wires and switches.",
+          "Today, choosing a different app on a phone can switch tasks without rewiring the device."
+        ]
+      },
+      "words": {
+        "program": "Instructions for the computer to follow",
+        "hardware": "The physical parts of a computer",
+        "input": "Information passed into a computer",
+        "processor": "The part that executes instructions",
+        "output": "Information passed out to a person or another device",
+        "validation": "Checking input against the rules for what a program accepts",
+        "vacuum tube": "An electronic part that controls current through nearly empty space"
+      },
+      "quiz": [
+        {"q": "Why can a phone run a calculator and a music app without changing its physical parts?", "choices": ["The apps give the hardware different instructions.", "Each app changes the physical connections inside the phone.", "The apps must perform the same kind of work."], "answer": 0, "why": "Different programs let the same hardware do different work."},
+        {"q": "A touch input and a keyboard input enter the same expression. When should the results agree?", "choices": ["Only if both answers are spoken.", "When the program receives and interprets the same numbers and operation.", "Only if adding is the chosen operation."], "answer": 1, "why": "The input device can differ without changing the calculation the program carries out."},
+        {"q": "Why can a number-format check accept 53 when you meant to enter 35?", "choices": ["The check sorts the digits before accepting them.", "The check compares each entry with the user's intended number.", "Both entries fit the rules for a number."], "answer": 2, "why": "Meeting the input rules does not prove the user entered what they intended."},
+        {"q": "A calculator gives the right answer to 2 + 3 but the wrong answer to 9 minus 4. What does that suggest?", "choices": ["The addition example does not show that every operation works.", "The subtraction result proves the screen cannot show five.", "One correct result proves the other result must also be right."], "answer": 0, "why": "A single passing example is limited evidence about other operations."},
+        {"q": "Why can switching apps be easier than changing tasks on ENIAC as originally built?", "choices": ["Only ENIAC could use instructions for different work.", "The phone can start different instructions without anyone rearranging wires.", "A phone must use a different processor for every app."], "answer": 1, "why": "Apps let a user change what the machine does without physically changing its connections."}
+      ],
+      "howWeKnow": [
+        "The computer and processor references explain how programs assign tasks and how processors execute instructions.",
+        "The Computer History Museum documents ENIAC's public unveiling, its tube count, and how wiring and switches set up tasks.",
+        "The validation reference explains why acceptable input can still contain entry errors."
+      ],
+      "openQuestion": "How can calculator interfaces catch more unintended entries without slowing people down when their input is correct?",
+      "sources": [
+        {"title": "Wikipedia: Computer", "url": "https://en.wikipedia.org/wiki/Computer"},
+        {"title": "Wikipedia: Central processing unit", "url": "https://en.wikipedia.org/wiki/Central_processing_unit"},
+        {"title": "Computer History Museum: Timeline of Computer History, 1946", "url": "https://www.computerhistory.org/timeline/1946/"},
+        {"title": "Computer History Museum: ENIAC", "url": "https://www.computerhistory.org/revolution/birth-of-the-computer/4/78"},
+        {"title": "Wikipedia: Input validation", "url": "https://en.wikipedia.org/wiki/Input_validation"},
+        {"title": "Wikipedia: Vacuum tube", "url": "https://en.wikipedia.org/wiki/Vacuum_tube"}
+      ]
+    }
+  }
+}

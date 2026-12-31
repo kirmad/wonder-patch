@@ -1,0 +1,65 @@
+{
+  "what-food-does-for-us": {
+    "checked": true,
+    "fixes": [
+      "Sources without a reference specifically covering energy use at rest -> added Wikipedia: Basal metabolic rate. Its description of resting energy use supports the sleep fact and the first quiz answer; https://en.wikipedia.org/wiki/Basal_metabolic_rate. The remaining nutrition claims and quiz answers agree with the fetched Human nutrition API text and MedlinePlus carbohydrate and protein pages."
+    ],
+    "unsure": []
+  },
+  "drinking-water": {
+    "checked": true,
+    "fixes": [
+      "Sources without a detailed body-water reference -> added USGS: The Water in You: Water and the Human Body; https://www.usgs.gov/water-science-school/science/water-you-water-and-human-body. Body functions and water loss also agree with the fetched CDC page; unequal access agrees with WHO and the Drinking water API text. Water in tears was separately confirmed through https://en.wikipedia.org/wiki/Tears. No child-facing factual correction was needed."
+    ],
+    "unsure": []
+  },
+  "fiber-in-food": {
+    "checked": true,
+    "fixes": [
+      "Some fiber even feeds tiny helpers living in your gut. -> Some fiber feeds tiny living things that help your gut. This identifies the helpers as living things; the fetched Dietary fiber API text describes bacteria using fermentable fiber; https://en.wikipedia.org/wiki/Dietary_fiber.",
+      "The long inside path food takes after your stomach -> Your stomach and intestines, where food breaks down and waste passes. The old gut definition unnecessarily excluded the stomach; https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works.",
+      "NIDDK: Food Sources of Fiber -> NIDDK: Eating, Diet, & Nutrition for Constipation, matching the fetched page title; https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/eating-diet-nutrition. Added the NIDDK digestive-system page for the anatomy and digestion claims. The fetched Dietary fiber text also confirms pear-skin fiber; MedlinePlus confirms brown rice as a whole-grain fiber source."
+    ],
+    "unsure": []
+  },
+  "protein-in-food": {
+    "checked": true,
+    "fixes": [
+      "Tiny pieces that make up your body -> Tiny living parts that make up your body. This distinguishes cells from arbitrary small pieces; https://en.wikipedia.org/wiki/Cell_(biology), checked through the API. Protein digestion, growth, repair, sources, and all quiz answers agree with the fetched Protein (nutrient) API text and https://medlineplus.gov/ency/article/002467.htm.",
+      "Sources covering protein generally -> also include the individually fetched Wikipedia articles Dal, Hummus, and Tofu to support the dish definition and ingredient examples; https://en.wikipedia.org/wiki/Dal, https://en.wikipedia.org/wiki/Hummus, https://en.wikipedia.org/wiki/Tofu."
+    ],
+    "unsure": []
+  },
+  "food-allergies": {
+    "checked": true,
+    "fixes": [
+      "Friends with food allergies can play and eat with you safely. -> Friends with food allergies can join games and mealtimes. This preserves inclusion without an unqualified safety assurance; https://www.cdc.gov/school-health-conditions/food-allergies/index.html.",
+      "When your body reacts to a food as if it's dangerous -> When your immune system reacts to a food by mistake. Naming the immune system distinguishes allergy from other food reactions; https://en.wikipedia.org/wiki/Food_allergy and https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies.",
+      "Only a general instruction to get a grown-up after illness -> retained that instruction and added: For trouble breathing, grown-ups must get emergency medical help. The fetched FDA and CDC pages identify breathing problems as potentially severe and requiring rapid care; https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies and https://www.cdc.gov/school-health-conditions/food-allergies/index.html."
+    ],
+    "unsure": []
+  },
+  "moving-our-bodies": {
+    "checked": true,
+    "fixes": [
+      "General exercise references only -> added NHS: Sitting exercises and MedlinePlus: Mobility Aids for seated movement and mobility-support examples; https://www.nhs.uk/live-well/exercise/sitting-exercises/ and https://medlineplus.gov/mobilityaids.html.",
+      "Hand-movement fact without a specific anatomy reference -> added Wikipedia: Muscles of the hand, checked through the API; https://en.wikipedia.org/wiki/Muscles_of_the_hand. No child-facing factual correction was needed. The fetched Exercise API text and CDC child-activity pages support strength, enjoyment, faster heartbeats, and attention benefits."
+    ],
+    "unsure": []
+  },
+  "sleep-and-rest": {
+    "checked": true,
+    "fixes": [
+      "Something you do in a familiar order -> Things you do again in a familiar order. The definition now includes repetition rather than just familiarity; https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits.",
+      "Sleep references without a dream-specific source -> added Wikipedia: Dream, checked through the API for dream experiences; https://en.wikipedia.org/wiki/Dream. The Sleep API text and fetched NHLBI pages support brain activity, growth, repair, learning, attention, quiet bedtime routines, and seeking help for persistent difficulty."
+    ],
+    "unsure": []
+  },
+  "the-bodys-daily-clock": {
+    "checked": true,
+    "fixes": [
+      "About how long does one body rhythm last? -> About how long does your body's daily rhythm last? Not every bodily rhythm lasts a day; specifying daily makes One day an unambiguous answer. The fetched Circadian rhythm API text and NIGMS page support the approximate daily period, brain timekeeper, light and meal cues, plant clocks, and travel adjustment; https://en.wikipedia.org/wiki/Circadian_rhythm and https://www.nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms."
+    ],
+    "unsure": []
+  }
+}

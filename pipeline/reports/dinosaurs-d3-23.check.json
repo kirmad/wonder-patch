@@ -1,0 +1,74 @@
+{
+  "coelurus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "The jaw fragment may not belong to Coelurus. Its face, exact prey, and running speed remain uncertain; the text keeps these limits. Compared the summary, anatomy, 155–152 million-year estimate, Wyoming locality, glossary, and all quiz answers with the freshly fetched English Wikipedia API extract: https://en.wikipedia.org/wiki/Coelurus."
+    ]
+  },
+  "erythrovenator": {
+    "checked": true,
+    "fixes": [
+      "Its thigh bone lacked another bump seen in early dinosaurs. -> Its fossil lacks signs of another common thigh bone bump. The description reports no evidence of the dorsolateral trochanter; the revision distinguishes observed absence from certainty about the living animal. Source: https://en.wikipedia.org/wiki/Erythrovenator, freshly fetched through the English Wikipedia API.",
+      "Wikipedia alone -> Wikipedia plus a Natural History Museum source supporting the glossary's inclusion of birds among theropods. Source: https://www.nhm.ac.uk/discover/how-dinosaurs-evolved-into-birds.html."
+    ],
+    "unsure": [
+      "Only the upper left thigh bone is known. Its exact age, appearance, diet, and precise family-tree position are uncertain. The article tentatively dates the site to early Norian or possibly late Carnian; no narrow numerical age was added. Checked the red fossil, pyramid-shaped bump, locality, glossary, and every quiz answer against https://en.wikipedia.org/wiki/Erythrovenator."
+    ]
+  },
+  "kayentavenator": {
+    "checked": true,
+    "fixes": [
+      "Early Jurassic, roughly 189 million years ago -> Early Jurassic. The fetched article discusses a much broader formation-age estimate, not a directly established 189-million-year date for this specimen. Source: https://en.wikipedia.org/wiki/Kayentavenator, freshly fetched through the English Wikipedia API.",
+      "Hold your hand at knee height to picture this dinosaur. -> Hold your hand near a grown-up's knee to picture its hips. The approximately 0.5-metre estimate concerns the juvenile's hip height, not its entire height. Source: https://en.wikipedia.org/wiki/Kayentavenator."
+    ],
+    "unsure": [
+      "The adult size, precise age, family-tree position, and validity as a separate dinosaur remain uncertain. The existing text acknowledges the naming disagreement. Compared the hip opening, partial skeleton, juvenile evidence, Navajo Nation locality, inferred habits, glossary, and every quiz answer with https://en.wikipedia.org/wiki/Kayentavenator."
+    ]
+  },
+  "lepidus": {
+    "checked": true,
+    "fixes": [
+      "Opening focused only on joined ankle bones -> Opening describes a pointed bump and neighboring shallow notch, while retaining the joined bones. Fusion also occurs in other early theropods; the posterior pyramidal process and notch are diagnostic features. Source: Nesbitt and Ezcurra 2015, pages 515–516, https://www.app.pan.pl/archive/published/app60/app001432014.pdf.",
+      "Late Triassic, about 231 to 223 million years ago -> Late Triassic; added that its exact age is uncertain. Wikipedia gives the numerical interval, but the original study explains that the site's age is difficult to narrow down and lacks independent radiometric dates. Source: https://www.app.pan.pl/archive/published/app60/app001432014.pdf, page 515.",
+      "Third-party document mirror -> Original journal PDF for Nesbitt and Ezcurra's description: https://www.app.pan.pl/archive/published/app60/app001432014.pdf."
+    ],
+    "unsure": [
+      "The isolated jaw cannot confidently be assigned to Lepidus, and exact prey and age remain unknown. Compared the ankle fusion, lower-leg association, Big Spring locality, uncertain jaw, glossary, and all quiz answers with the original study and the freshly fetched API text at https://en.wikipedia.org/wiki/Lepidus_praecisio."
+    ]
+  },
+  "lophostropheus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "The precise age near the Triassic–Jurassic boundary, full size, and hunting behavior are uncertain. The broad boundary wording avoids treating the lead's 205.6–196.5 million-year interval as an established lifespan. Compared the neck ridges and cavities, tooth, spine and hip remains, quarry locality, naming history, glossary, and every quiz answer with the freshly fetched English Wikipedia API extract at https://en.wikipedia.org/wiki/Lophostropheus. The linked original study's publisher returned HTTP 403, so its full text was not independently inspected."
+    ]
+  },
+  "pandoravenator": {
+    "checked": true,
+    "fixes": [
+      "Groove as a meeting line between growing bone pieces, plus a two-part bird ankle explanation -> Only part of its skeleton has been found. Its complete body shape is still uncertain. Replaced an overly compressed developmental interpretation with direct limits of the fragmentary skeleton. Sources: freshly fetched API text at https://en.wikipedia.org/wiki/Pandoravenator and the indexed original description at https://doi.org/10.5710/AMGH.12.10.2017.3105.",
+      "Quiz asks what the developmental groove might show -> Quiz asks which bones have overlapping tips. The correct answer remains index 2, now Tail bones. The original description identifies elongated tail-vertebra processes overlapping the following vertebra. Source: https://doi.org/10.5710/AMGH.12.10.2017.3105.",
+      "Added the original publication DOI alongside the existing paper PDF: https://doi.org/10.5710/AMGH.12.10.2017.3105."
+    ],
+    "unsure": [
+      "The exact body outline and prey are not established by the fragmentary remains. Compared the 160–150 million-year formation estimate and Chubut locality with the Wikipedia API text; checked the two ankle bumps, transverse groove, and overlapping tail projections against search-indexed passages from Rauhut and Pol's original description. The PDF downloaded successfully but yielded no searchable text, and the publisher's direct page blocked access; those limitations were not treated as full-text verification."
+    ]
+  },
+  "tanystrosuchus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "A single incomplete neck vertebra cannot establish a distinct kind, full neck length, diet, or closest relative. The approximately 208-million-year date is a source estimate, not a precise fossil date. Compared the specimen, Germany locality, Triassic date, comparison with Liliensternus, glossary, and all quiz answers with the freshly fetched English Wikipedia API extract at https://en.wikipedia.org/wiki/Tanystrosuchus."
+    ]
+  },
+  "velocipes": {
+    "checked": true,
+    "fixes": [
+      "A lost leg fossil gave Velocipes a second look. -> One damaged leg bone holds clues about Velocipes. Removed wording that wrongly makes the fossil the observer; the account retains the verified 2012 rediscovery. Source: https://en.wikipedia.org/wiki/Velocipes, freshly fetched through the English Wikipedia API."
+    ],
+    "unsure": [
+      "The precise classification and running speed remain uncertain. The text cautiously identifies the partial left fibula and possible theropod habits rather than inventing a full body or speed. Compared the ridge, upper lower-leg location, Kocury locality, Late Triassic age, name meaning, 2012 rediscovery, glossary, and every quiz answer with https://en.wikipedia.org/wiki/Velocipes; cross-checked the 2017 study's identification at https://open-paleo.org/reference/skawinski2017a/ and the indexed account at https://open-paleo.org/genus/velocipes/."
+    ]
+  }
+}

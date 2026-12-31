@@ -1,0 +1,80 @@
+{
+  "erliansaurus": {
+    "checked": true,
+    "fixes": [
+      "Quiz answer 'A gap in one tail bone' -> 'Two unjoined tail bone parts', avoiding confusion with a broken fossil; https://en.wikipedia.org/wiki/Erliansaurus"
+    ],
+    "unsure": [
+      "Compared every factual sentence, measurement, glossary entry and quiz answer with the English Wikipedia API extract and the original description abstract: https://www.vertpala.ac.cn/CN/Y2002/V40/I03/228. The 2.6-4 meter estimate is approximate, and the known individual was not fully grown. Its adult size, diet and exact age remain uncertain; retained qualified wording and Late Cretaceous rather than a precise numerical age."
+    ]
+  },
+  "fukuivenator": {
+    "checked": true,
+    "fixes": [
+      "Summary claiming flat front teeth -> several tooth shapes; front-tooth sentence, quiz and drawing activity now describe a spoon-shaped tooth rather than a flat-ended tooth. The paper describes one small spatulate front tooth, a different leaf-shaped front tooth, and curved teeth farther back; https://pmc.ncbi.nlm.nih.gov/articles/PMC4763874/",
+      "'Its long neck reached out in front of its body' -> 'Its fossil neck bones were long', separating preserved anatomy from reconstructed posture; https://pmc.ncbi.nlm.nih.gov/articles/PMC4763874/"
+    ],
+    "unsure": [
+      "Compared all remaining claims, the 127-115 million year range, 2.45 meter estimate, glossary meanings and all quiz answers against the English Wikipedia API extract and the original paper. Classification as an early therizinosaur and an omnivorous diet remain interpretations, not certainties. The numerical age is a broad formation estimate based on related rocks, not the animal's lifespan."
+    ]
+  },
+  "lingyuanosaurus": {
+    "checked": true,
+    "fixes": [
+      "'No bone appeared twice' -> 'No extra bones suggested a second dinosaur', clarifying the researchers' inference without implying that paired bones are impossible; https://pmc.ncbi.nlm.nih.gov/articles/PMC6430829/",
+      "Quiz about a possible plant diet -> quiz about missing teeth, so the answer tests preserved evidence rather than treating a dietary guess as uniquely correct; https://pmc.ncbi.nlm.nih.gov/articles/PMC6430829/"
+    ],
+    "unsure": [
+      "Compared every other claim, the seven slabs, 2.2 meter estimate, glossary meanings and quiz answers against the English Wikipedia API extract and original description. The length is an approximate reconstruction of a partial juvenile, not a measured complete skeleton or known adult length. Diet and the precise fossil-bearing formation and age remain unknown."
+    ]
+  },
+  "martharaptor": {
+    "checked": true,
+    "fixes": [
+      "'Its smallest toe' -> 'Its inner toe' in the text, quiz question and explanation. The evidence identifies the first toe and its smaller claw, not necessarily the shortest whole toe; https://pmc.ncbi.nlm.nih.gov/articles/PMC3430620/"
+    ],
+    "unsure": [
+      "Compared all claims, glossary meanings and quiz answers against the English Wikipedia API extract and original description. Table 1 gives 150.03 mm for the preserved proximal shoulder blade fragment, supporting the 15 centimeter fact and banana comparison, but not a whole-body length. Its therizinosauroid placement has weak support, and diet and complete length remain uncertain; retained cautious wording."
+    ]
+  },
+  "nanshiungosaurus": {
+    "checked": true,
+    "fixes": [
+      "'Without its skull, we cannot tell what it ate' -> 'Its exact foods are still a mystery', avoiding the implication that no dietary evidence can come from the rest of the skeleton or relatives; https://en.wikipedia.org/wiki/Nanshiungosaurus"
+    ],
+    "unsure": [
+      "Compared every claim, the approximately 67 million year date, 5 meter estimate, glossary meanings and quiz answers against the English Wikipedia API extract. The date is an approximate formation age, not a direct date of the animal. The beak and high browsing are inferences from relatives and anatomy; its skull and hands are not preserved. The linked 2010 taxonomic revision was inaccessible at its publisher (HTTP 403); no claim of independently reading that paper is made."
+    ]
+  },
+  "neimongosaurus": {
+    "checked": true,
+    "fixes": [
+      "Glossary 'jaw': 'the part of the head that holds the teeth' -> 'a mouth part used to grasp or chew food', allowing toothless jaws and matching the function of a jaw; https://en.wikipedia.org/wiki/Jaw",
+      "Unverified ResearchGate PDF source -> fetched original description abstract, which confirms the long neck and two partial skeletons; https://www.vertpala.ac.cn/CN/Y2001/V39/I04/282"
+    ],
+    "unsure": [
+      "Compared all anatomical claims, 2-3 meter size estimate, locality, glossary meanings and quiz answers against the English Wikipedia API extract and original description abstract. The forward-reaching interpretation is reported by Wikipedia from Burch's 2006 conference abstract, rather than a directly observed behavior. Exact rock age remains disputed; retained Late Cretaceous without a numerical range."
+    ]
+  },
+  "paralitherizinosaurus": {
+    "checked": true,
+    "fixes": [
+      "'There is also a piece of a neck bone' -> 'Another small piece may come from a neck bone', reflecting the authors' explicitly uncertain identification; https://pmc.ncbi.nlm.nih.gov/articles/PMC9065154/",
+      "'One hand bone was about as long as an egg' -> comparison with a chicken egg, making the familiar object specific; the measured metacarpal is 57.87 mm; https://pmc.ncbi.nlm.nih.gov/articles/PMC9065154/",
+      "'We do not know which plants this dinosaur ate' -> 'Its exact foods are still unknown', avoiding implied direct proof of plant consumption; https://pmc.ncbi.nlm.nih.gov/articles/PMC9065154/",
+      "Glossary 'relatives': 'animals that share family roots' -> 'animals with a shared family history', replacing an abstract plant metaphor; https://en.wikipedia.org/wiki/Common_descent"
+    ],
+    "unsure": [
+      "Compared all claims, the three claw fragments, near-complete third claw, 5.8 centimeter conversion, marine setting, glossary meanings and quiz answers against the English Wikipedia API extract, original paper and Hokkaido University release: https://www.global.hokudai.ac.jp/blog/new-dinosaur-species-used-fearsome-claws-to-graze-along-the-coast/. Hooking vegetation is a functional hypothesis. Complete body length and exact foods are unknown; a marine burial does not demonstrate swimming. Where the press release differs on anatomy or collection history, the original paper takes precedence."
+    ]
+  },
+  "saturnalia": {
+    "checked": true,
+    "fixes": [
+      "'Its skull was about as long as a soap bar' -> 'Scientists estimate its skull was about a soap bar long', distinguishing a reconstruction from a complete measured skull; the paper estimates 89.5-103 mm; https://pmc.ncbi.nlm.nih.gov/articles/PMC6730896/"
+    ],
+    "unsure": [
+      "Compared every claim, the 1.5 meter size estimate, roughly 233 million year age, three original skeletons, CT discovery, glossary meanings and quiz answers against the English Wikipedia API extract and skull study. Three describes the original skeletons, not all known individuals. The locality's 233.23 million year radiometric value is a maximum depositional age, so the actual age may be somewhat younger. Small-animal feeding and head movement are hypotheses; retained qualified language."
+    ]
+  }
+}

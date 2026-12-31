@@ -1,0 +1,62 @@
+{
+  "cells": {
+    "checked": true,
+    "fixes": [
+      "Picture a drawing of onion cells beside cheek cells. / Cells in onion skin often look like little bricks. -> Picture clear onion peel cells beside cheek cells. / Cells in clear onion peel look like little bricks. Specified the transparent bulb epidermis, not every onion tissue or the dry outer skin. Independently checked rectangular peel cells, flat irregular cheek cells, their mouth-lining role, microscopy, multicellular bodies, unicellular amoebas, both glossary meanings, and all three quiz answers against freshly fetched sources: https://en.wikipedia.org/wiki/Cell_(biology), https://en.wikipedia.org/wiki/Onion_epidermal_cell, https://en.wikipedia.org/wiki/Oral_mucosa (API request for Buccal mucosa redirected here), https://en.wikipedia.org/wiki/Amoeba, https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells, and https://www.zubairkhalid.com/knowledge/diagnostics/imaging/how-to-identify-cells-under-a-microscope-a-visual-guide-to-common-specimens",
+      "Wikipedia Cell division source -> Added directly relevant Amoeba, Onion epidermal cell, and Oral mucosa sources. All Wikipedia texts were independently fetched through the English Wikipedia API with a descriptive User-Agent, sequential requests, and Retry-After handling."
+    ],
+    "unsure": []
+  },
+  "cell-membranes": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "cell-nuclei": {
+    "checked": true,
+    "fixes": [
+      "The nucleus has its own thin covering. -> Two thin membranes form the nucleus's covering. Clarified the nuclear envelope's double membrane; https://en.wikipedia.org/wiki/Cell_nucleus (fresh English Wikipedia API text) and https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells",
+      "The cell part that holds most of its DNA -> A part that holds most DNA in many cells. Avoided suggesting that every cell has a nucleus. Most DNA in a cheek cell stays here. -> A cheek cell keeps most DNA in its nucleus. Made the fact card understandable alone. Independently checked cheek and onion nuclei, nuclear pores and selective transport, DNA outside the nucleus, bacteria without nuclei, both glossary meanings, and all quiz answers: https://en.wikipedia.org/wiki/Cell_nucleus, https://en.wikipedia.org/wiki/DNA, https://en.wikipedia.org/wiki/Onion_epidermal_cell, and https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+    ],
+    "unsure": []
+  },
+  "chloroplasts": {
+    "checked": true,
+    "fixes": [
+      "The clear cells between onion layers have no chloroplasts. -> Clear peel cells in an onion bulb have no chloroplasts. Made the bulb epidermis explicit; https://en.wikipedia.org/wiki/Onion_epidermal_cell (fresh English Wikipedia API text) and https://www.biologycorner.com/worksheets/cell_lab_plant.html",
+      "The leaf's roots -> The cell membrane. Replaced an anatomically nonsensical quiz distractor; leaves do not have roots. Independently verified chlorophyll, light energy, sugar and oxygen, photosynthesis, chloroplast distribution and movement in response to light, both glossary meanings, and all correct quiz answers: https://en.wikipedia.org/wiki/Chloroplast (fresh English Wikipedia API text) and https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+    ],
+    "unsure": []
+  },
+  "mitochondria": {
+    "checked": true,
+    "fixes": [
+      "Mitochondria help move that energy into tiny ATP molecules. -> Mitochondria use food energy to make molecules called ATP. Clarified ATP production rather than suggesting an unexplained transfer into pre-existing molecules; https://en.wikipedia.org/wiki/Mitochondria (fresh English Wikipedia API text, redirected to Mitochondrion) and https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells",
+      "Cell parts that turn food energy into usable energy / Tiny bits of matter that carry usable energy -> Cell parts that put food energy into usable forms / Small molecules that carry energy for cell jobs. Made the glossary consistent with ATP as a molecule and energy conversion, not energy creation. Independently checked diagram shapes, inner membrane folds, ATP's role, muscle energy demands, plant mitochondria, separate mitochondrial DNA, singular and plural names, and all quiz answers against https://en.wikipedia.org/wiki/Mitochondria, https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells, and https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet"
+    ],
+    "unsure": []
+  },
+  "cell-division": {
+    "checked": true,
+    "fixes": [
+      "Picture three drawings in a row. -> Picture an animal cell dividing in three drawings. Confined the pinching illustration to animal-cell division; plant cells form a cell plate instead. The cell makes a copy of its DNA. -> This animal cell copies its DNA before dividing. Kept the fact card tied to the illustrated growth-and-repair example, rather than describing every division, including the second division of meiosis; https://en.wikipedia.org/wiki/Cell_division (fresh English Wikipedia API text) and https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle",
+      "For example, mature red blood cells do not divide. -> Your mature red blood cells do not divide. Qualified the example to humans because red blood cells in many other vertebrates retain nuclei. Updated the matching quiz question to Which human cells stop dividing as they become mature? and its explanation to Mature human red blood cells do not divide. Added the directly fetched source https://en.wikipedia.org/wiki/Red_blood_cell. Independently checked DNA copying and allocation, growth, skin repair, plant growth, drawing sequence, both glossary meanings, and all quiz answers against https://en.wikipedia.org/wiki/Cell_division, https://en.wikipedia.org/wiki/Cell_(biology), https://en.wikipedia.org/wiki/Red_blood_cell, and https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle"
+    ],
+    "unsure": []
+  },
+  "dna": {
+    "checked": true,
+    "fixes": [
+      "Four kinds of parts make patterns along DNA. -> DNA has four kinds of parts called bases. Changed the fact card to A, C, G, and T label DNA's four bases. Changed the matching quiz question to How many kinds of bases does DNA have? Distinguished the four bases from DNA's sugar and phosphate components; https://en.wikipedia.org/wiki/DNA (fresh English Wikipedia API text) and https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet",
+      "A tiny group of joined building blocks -> A group of joined atoms, which are tiny building blocks. Made molecule's meaning concrete and chemically specific; added https://en.wikipedia.org/wiki/Molecule after fetching its English Wikipedia API text. Independently checked DNA as a molecule, the twisted two-strand shape, base sequence as information, protein production without conscious reading, nuclear DNA in cheek cells, DNA in plants and bacteria, protein glossary, drawing analogy, and all quiz answers against https://en.wikipedia.org/wiki/DNA, https://en.wikipedia.org/wiki/Molecule, https://en.wikipedia.org/wiki/Cell_nucleus, and https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet"
+    ],
+    "unsure": []
+  },
+  "chromosomes": {
+    "checked": true,
+    "fixes": [
+      "Proteins help pack DNA into tidy bundles called chromosomes. -> Proteins help organize DNA into structures called chromosomes. Avoided defining chromosomes only as tightly condensed bundles; chromosomes remain present when less condensed. Cell parts that hold most of a cell's DNA -> Parts that hold most DNA in many cells. Qualified the nuclei glossary. Independently checked DNA packaging and proteins, space-saving analogy, 46 chromosomes in most human nuclei, eight in many fruit fly cells, variation among organisms, visibility during division, joined copied chromosomes and their non-universal X shape, both glossary meanings, and all quiz answers against https://en.wikipedia.org/wiki/Chromosome (fresh English Wikipedia API text), https://en.wikipedia.org/wiki/Cell_nucleus, https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells, and https://www.genome.gov/about-genomics/fact-sheets/Chromosomes-Fact-Sheet"
+    ],
+    "unsure": []
+  }
+}

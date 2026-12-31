@@ -1,0 +1,55 @@
+{
+  "variables-in-code": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "coding-decisions": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "coding-loops": {
+    "checked": true,
+    "fixes": [
+      "The last line joins the first to make a square. -> The fourth line ends where the first line starts. The drawing now has four sides and square corners. Clarifies the closing endpoint; four equal forward moves with right quarter-turns return to the start. Sources: https://docs.python.org/3/library/turtle.html and https://en.wikipedia.org/wiki/Loop_(statement)",
+      "Wikipedia-only sources -> Added Python's turtle documentation for pen movement, right turns, and repeated drawing: https://docs.python.org/3/library/turtle.html"
+    ],
+    "unsure": []
+  },
+  "functions-in-code": {
+    "checked": true,
+    "fixes": [
+      "Its steps move a pen around four equal sides. -> Its steps draw four sides of the same length. After each side, the pen turns right. Each turn goes one fourth of the way around. Equal sides alone do not specify a square; the instructions now specify its corners. Sources: https://docs.python.org/3/library/turtle.html and https://en.wikipedia.org/wiki/Function_(computer_programming)",
+      "Wikipedia-only sources -> Added Python's function tutorial and turtle documentation to support definition versus calling, supplied inputs, reuse, and drawing commands: https://docs.python.org/3/tutorial/controlflow.html#defining-functions and https://docs.python.org/3/library/turtle.html"
+    ],
+    "unsure": []
+  },
+  "arrays-and-lists": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "debugging-code": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "robot-actuators": {
+    "checked": true,
+    "fixes": [
+      "The robot can use that reading to slow down. -> The controls use code to choose the motor's speed. They can use the sensor's information to slow the motor. Explains the controls before the diagram activity and separates detection from motor action. Sources: https://en.wikipedia.org/wiki/Actuator and https://en.wikipedia.org/wiki/Sensor",
+      "Actuator-only source -> Added a separately fetched source for the sensor definition and information flow: https://en.wikipedia.org/wiki/Sensor"
+    ],
+    "unsure": []
+  },
+  "robot-end-effectors": {
+    "checked": true,
+    "fixes": [
+      "Its rim fits against the sheet to keep air out. -> Retained the seal explanation and added air leaving the cup-sheet space, stronger outside air pressure, and the resulting hold. A seal alone does not explain adhesion. Sources: https://en.wikipedia.org/wiki/Suction_cup and https://wyss.harvard.edu/news/the-tentacle-bot/",
+      "A cup that sticks because outside air presses on it -> A cup held against something by air pressing harder outside. The glossary now distinguishes outside pressure from inside pressure. Source: https://en.wikipedia.org/wiki/Suction_cup",
+      "Existing end-effector and university sources -> Retained the independently fetched Harvard evidence for plastic-sheet handling and non-hand tools, and Cornell evidence for gentle strawberry gripping; added the suction-cup source for its operating principle. Sources: https://en.wikipedia.org/wiki/Robot_end_effector, https://wyss.harvard.edu/news/the-tentacle-bot/, https://news.cornell.edu/stories/2026/04/handle-care-soft-robot-gripper-picks-ripe-fruit-without-bruising, and https://en.wikipedia.org/wiki/Suction_cup"
+    ],
+    "unsure": []
+  }
+}

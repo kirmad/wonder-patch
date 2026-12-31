@@ -1,0 +1,93 @@
+{
+  "digest": "413b25ba315cdb073a96eef47fd33d6d486a767fbfda98e28cb4d302adab9d80",
+  "entries": {
+    "zuniceratops": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Zuniceratops (Wikipedia; independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Zuniceratops"
+        },
+        {
+          "title": "Age constraint for the Moreno Hill Formation (Zuni Basin) by CA-TIMS and LA-ICP-MS detrital zircon geochronology (PeerJ; full text via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7953880/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Aligned the Level 2 estimated length with the approximately 2.2-3.5 meter range reported in the independently read reference and Level 3.",
+        "Separated the first explanation of zircon from radioactive decay and distinguished the lower sample's approximately 90.9-million-year crystallization date from the younger sediment's age. The PeerJ study reports a 90.855-million-year grain and interprets lower deposition after about 90.9 million years ago."
+      ],
+      "uncertain": [
+        "The fragmentary frill, reconstructed body length, growth-related interpretation of tooth roots, and possible herding remain appropriately qualified. A multi-individual bonebed alone does not establish lifelong group behavior.",
+        "Zircon dating constrains sediment deposition rather than directly dating a dinosaur bone; about 90 million years remains a rounded age."
+      ],
+      "level1Differences": []
+    },
+    "agujaceratops": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Agujaceratops (Wikipedia; independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Agujaceratops"
+        }
+      ],
+      "fixes": [
+        "Removed unsupported specificity about fine mud and fine sediments from the environmental explanation and quiz. The reference supports an inference from surrounding sediments to a possibly swampy setting, not those particular sediment details.",
+        "Retained the distinction between burial setting and habitual habitat, and between possible display functions and demonstrated behavior."
+      ],
+      "uncertain": [
+        "Approximately 4.3 meters is a reconstructed length. The source supports two named species with different horn and frill proportions, but growth must also be considered when comparing skulls.",
+        "A possibly swampy burial setting and multiple individuals in a quarry do not establish exclusive swamp dwelling or herding. The principal function of the frill remains unresolved."
+      ],
+      "level1Differences": []
+    },
+    "ajkaceratops": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Ajkaceratops (Wikipedia; independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Ajkaceratops"
+        },
+        {
+          "title": "A hidden diversity of ceratopsian dinosaurs in Late Cretaceous Europe (Nature; public abstract, publication details and extended figure captions)",
+          "url": "https://www.nature.com/articles/s41586-025-09897-w"
+        },
+        {
+          "title": "Phylogeny, Histology and Inferred Body Size Evolution in a New Rhabdodontid Dinosaur from the Late Cretaceous of Hungary (PLOS ONE)",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0044318"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "Confirmed the newer skull study was published on 7 January 2026, not merely inferred from its DOI. Its abstract supports ceratopsian membership, and its extended captions compare the reassigned Mochlodon vorosi jaw with Ajkaceratops.",
+        "The broad ceratopsian placement is better supported than the precise evolutionary branch. The route and timing of ancestral arrival in Europe remain unresolved.",
+        "The Nature full article was subscription-only; verification used its publicly accessible abstract and figure captions together with the independently read Wikipedia account. Evidence from formerly named jaw material remains conditional on its identification."
+      ],
+      "level1Differences": [
+        "Revise Level 1's estimated adult length of 1.5-2 meters and bathtub comparison to explain the measurement's provisional basis. The original Ajkaceratops estimate was about 1 meter, whereas the 2012 PLOS study describes approximately 1.2-1.8-meter adult estimates from Hungarian material then assigned to Mochlodon vorosi. The 2026 study supports reassignment of the named jaw, but that does not independently establish that every previously referred body bone belongs to Ajkaceratops. Do not present the rounded 1.5-2-meter range as a directly measured or securely established adult size."
+      ]
+    },
+    "albalophosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Albalophosaurus (Wikipedia; independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Albalophosaurus"
+        },
+        {
+          "title": "A new ornithischian dinosaur from the Lower Cretaceous Kuwajima Formation of Japan (original study abstract indexed by OpenAlex)",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1671/039.029.0306"
+        }
+      ],
+      "fixes": [
+        "Clarified that a tooth crown is the upper part above its supporting root, rather than defining it by exposure; an unerupted crown is still a crown."
+      ],
+      "uncertain": [
+        "The original abstract reports only weak support for ceratopsian placement and leaves the broader classification unresolved. The independently read overview also reports differing placements in 2024 analyses; both levels appropriately avoid certain horned-dinosaur membership.",
+        "The known individual may be juvenile, adult size remains unknown, and the Kuwajima Formation's exact age remains uncertain.",
+        "Level 1's approximately 10-centimeter skull estimate and soap-bar analogy were not independently substantiated by the accessible overview or original abstract. They are unverified here, not demonstrated false, and were not propagated into Levels 2 or 3. Publisher access to the full original description was blocked."
+      ],
+      "level1Differences": []
+    }
+  }
+}

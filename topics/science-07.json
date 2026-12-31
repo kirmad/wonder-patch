@@ -1,0 +1,394 @@
+[
+  {
+    "id": "electricity",
+    "name": "Electricity",
+    "subject": "science",
+    "group": "science-electric-paths",
+    "emoji": "⚡",
+    "wiki": "Electricity",
+    "summary": "Electricity helps lights shine and fans turn.",
+    "sections": {
+      "s1": [
+        "A light helps you see after dark.",
+        "A fan moves air around a room.",
+        "Both can do their jobs with electricity."
+      ],
+      "s2": [
+        "Tiny bits of matter can have electric charge.",
+        "When electric charge flows, we call it current.",
+        "An electric current can carry energy to a fan.",
+        "The fan uses that energy to spin its blades."
+      ],
+      "s3": [
+        "Some lamps get power from a wall outlet.",
+        "A flashlight can get power from batteries instead.",
+        "Electricity from a wall outlet can hurt you.",
+        "Never poke anything into an outlet."
+      ],
+      "s4": [
+        "Look around for something that uses electricity.",
+        "Does it make light, sound, or motion?",
+        "Tell a trusted grown-up if you see a damaged cord."
+      ],
+      "s5": [
+        "Electricity is not just inside machines.",
+        "A flash of lightning is electricity in nature."
+      ]
+    },
+    "facts": [
+      {"label": "Light", "value": "A lamp uses electrical energy to give light."},
+      {"label": "Motion", "value": "A fan uses electrical energy to move air."}
+    ],
+    "words": {
+      "current": "A flow of electric charge through a material",
+      "outlet": "A spot where a plug connects to wall power"
+    },
+    "quiz": [
+      {"q": "What does a fan use electricity to do?", "choices": ["Make its blades spin", "Make the room brighter", "Make its cord longer"], "answer": 0, "why": "The fan spins its blades to move air."},
+      {"q": "What can supply power to a flashlight?", "choices": ["A fan", "A blade", "Batteries"], "answer": 2, "why": "A flashlight can use batteries for power."},
+      {"q": "Where can you see electricity in nature?", "choices": ["In a rainbow", "In a lightning flash", "In a snowflake"], "answer": 1, "why": "Lightning is a flash caused by electric charge moving."}
+    ],
+    "tryIt": "Name one thing you see that uses electricity.",
+    "related": ["circuits", "batteries", "static-electricity"],
+    "sources": [
+      {"title": "Wikipedia: Electricity", "url": "https://en.wikipedia.org/wiki/Electricity"},
+      {"title": "U.S. Energy Information Administration: Electricity Explained", "url": "https://www.eia.gov/energyexplained/electricity/"},
+      {"title": "MedlinePlus: Electrical Injury", "url": "https://medlineplus.gov/ency/article/000053.htm"}
+    ]
+  },
+  {
+    "id": "circuits",
+    "name": "Circuits",
+    "subject": "science",
+    "group": "science-electric-paths",
+    "emoji": "💡",
+    "wiki": "Electrical network",
+    "summary": "A simple circuit gives electricity a path to follow.",
+    "sections": {
+      "s1": [
+        "Picture a battery, a bulb, and two wires.",
+        "One wire joins one battery end to the bulb.",
+        "The other joins the bulb to the other battery end."
+      ],
+      "s2": [
+        "The wires, battery, and bulb make a closed loop.",
+        "Current flows around the loop, and the bulb glows.",
+        "A gap in this path stops the flow.",
+        "We call a path with a gap an open circuit."
+      ],
+      "s3": [
+        "A flashlight has a circuit inside it.",
+        "Its switch can open or close the path.",
+        "The bulb goes dark when the path opens."
+      ],
+      "s4": [
+        "Find a picture of a simple battery circuit.",
+        "Trace from the battery through the bulb and back.",
+        "Use only the picture, never a wall outlet."
+      ],
+      "s5": [
+        "A loop does not have to look round.",
+        "A path can turn corners and still close."
+      ]
+    },
+    "facts": [
+      {"label": "Closed path", "value": "Current can flow around a complete path."},
+      {"label": "Open path", "value": "Even one gap stops current in this simple circuit."}
+    ],
+    "words": {
+      "closed loop": "A path that goes back to its start without gaps",
+      "switch": "A part that opens or closes a path"
+    },
+    "quiz": [
+      {"q": "Where does the second wire lead from the bulb?", "choices": ["To a wall outlet", "Back to the battery", "Into a gap"], "answer": 1, "why": "That wire completes the path back to the battery."},
+      {"q": "What happens when the switch opens the path?", "choices": ["The bulb goes dark", "The bulb gets brighter", "The battery gets bigger"], "answer": 0, "why": "The gap stops current from flowing through the bulb."},
+      {"q": "Which shape can still make a closed loop?", "choices": ["A line with two loose ends", "A circle with a gap", "A square without gaps"], "answer": 2, "why": "A loop can turn corners and still close."}
+    ],
+    "tryIt": "Trace the whole loop in a battery circuit picture.",
+    "related": ["electricity", "conductors", "batteries"],
+    "sources": [
+      {"title": "Wikipedia: Electrical network", "url": "https://en.wikipedia.org/wiki/Electrical_network"},
+      {"title": "U.S. Energy Information Administration: Batteries, Circuits, and Transformers", "url": "https://www.eia.gov/energyexplained/electricity/batteries-circuits-and-transformers.php"}
+    ]
+  },
+  {
+    "id": "conductors",
+    "name": "Conductors",
+    "subject": "science",
+    "group": "science-electric-paths",
+    "emoji": "🥄",
+    "wiki": "Electrical conductor",
+    "summary": "A conductor lets electric charge move through it easily.",
+    "sections": {
+      "s1": [
+        "Picture a metal spoon and a plastic spoon.",
+        "They look alike, but current flows through them differently.",
+        "Metal usually lets current flow more easily than plastic."
+      ],
+      "s2": [
+        "In metal, some tiny electrons can move easily.",
+        "These moving electrons carry electric charge through the metal.",
+        "Copper is one metal that makes a good conductor."
+      ],
+      "s3": [
+        "Many wires have copper hidden inside a covering.",
+        "The copper gives current a path through a circuit.",
+        "The plastic covering does a different job."
+      ],
+      "s4": [
+        "Draw a metal spoon and a plastic spoon.",
+        "Circle the spoon that lets current flow more easily.",
+        "Compare your drawings only, without testing any objects."
+      ],
+      "s5": [
+        "Copper is not the only metal in wires.",
+        "Some power lines use another metal called aluminum."
+      ]
+    },
+    "facts": [
+      {"label": "Copper", "value": "Copper helps carry current in many wires."},
+      {"label": "Aluminum", "value": "Aluminum conducts electricity in some power lines."}
+    ],
+    "words": {
+      "conductor": "A material that lets electric charge move easily",
+      "electrons": "Tiny parts of matter with a negative electric charge"
+    },
+    "quiz": [
+      {"q": "Which spoon lets current flow through more easily?", "choices": ["The plastic spoon", "Both work the same", "The metal spoon"], "answer": 2, "why": "Metal usually lets current flow more easily than plastic."},
+      {"q": "What can move easily inside a metal?", "choices": ["Electrons", "Drops of water", "Grains of sand"], "answer": 0, "why": "Moving electrons carry electric charge through metal."},
+      {"q": "Which metal do many wires hide inside a covering?", "choices": ["Gold", "Copper", "Silver"], "answer": 1, "why": "Copper gives current a path inside many wires."}
+    ],
+    "tryIt": "Draw both spoons and circle the better conductor.",
+    "related": ["electrical-insulators", "circuits", "electricity"],
+    "sources": [
+      {"title": "Wikipedia: Electrical conductor", "url": "https://en.wikipedia.org/wiki/Electrical_conductor"}
+    ]
+  },
+  {
+    "id": "electrical-insulators",
+    "name": "Electrical Insulators",
+    "subject": "science",
+    "group": "science-electric-paths",
+    "emoji": "🛡️",
+    "wiki": "Insulator (electricity)",
+    "summary": "Electric charge does not flow easily through an insulator.",
+    "sections": {
+      "s1": [
+        "Imagine a wire with a blue plastic coat.",
+        "Metal hides inside that coat of plastic.",
+        "The metal and plastic do different jobs."
+      ],
+      "s2": [
+        "Current flows easily through the metal inside.",
+        "It does not flow easily through the plastic.",
+        "We call a material like that an insulator.",
+        "The coat helps keep current on its metal path."
+      ],
+      "s3": [
+        "A lamp cord often has a plastic covering.",
+        "Rubber can also cover wires to keep them apart.",
+        "A torn cover can leave the metal bare.",
+        "Leave damaged cords alone and tell a trusted grown-up.",
+        "Even covered wires are not always safe to touch."
+      ],
+      "s4": [
+        "Draw a line to show the metal inside.",
+        "Then draw a colored coat around the line.",
+        "Use your drawing, not a real wire."
+      ],
+      "s5": [
+        "Some power lines rest on pieces of glass.",
+        "Glass helps keep current out of the towers."
+      ]
+    },
+    "facts": [
+      {"label": "Coat", "value": "Plastic keeps the metal part of a wire covered."},
+      {"label": "Glass", "value": "Glass can help keep power lines apart from towers."}
+    ],
+    "words": {
+      "insulator": "A material that electric charge cannot flow through easily",
+      "bare": "Out in the open without a cover"
+    },
+    "quiz": [
+      {"q": "Which part of the wire carries current easily?", "choices": ["The metal inside", "The plastic coat", "The color on the coat"], "answer": 0, "why": "Current moves through metal more easily than through plastic."},
+      {"q": "Who should you tell about a damaged cord?", "choices": ["A pet", "No one at all", "A trusted grown-up"], "answer": 2, "why": "A torn cover can leave bare metal showing."},
+      {"q": "What helps keep current out of some towers?", "choices": ["A lamp cord", "Pieces of glass", "A coat of paint"], "answer": 1, "why": "Glass makes it hard for current to pass through."}
+    ],
+    "tryIt": "Draw a wire with a bright coat around it.",
+    "related": ["conductors", "electricity", "circuits"],
+    "sources": [
+      {"title": "Wikipedia: Insulator (electricity)", "url": "https://en.wikipedia.org/wiki/Insulator_(electricity)"},
+      {"title": "MedlinePlus: Electrical Injury", "url": "https://medlineplus.gov/ency/article/000053.htm"}
+    ]
+  },
+  {
+    "id": "batteries",
+    "name": "Batteries",
+    "subject": "science",
+    "group": "science-electric-paths",
+    "emoji": "🔋",
+    "wiki": "Electric battery",
+    "summary": "A battery can give a flashlight energy to shine.",
+    "sections": {
+      "s1": [
+        "A flashlight can light up without a cord.",
+        "A battery inside can supply the energy.",
+        "The case keeps the battery out of sight."
+      ],
+      "s2": [
+        "The materials inside a battery store energy.",
+        "Changes inside help current flow around a closed circuit.",
+        "As current flows, the battery supplies electrical energy.",
+        "The bulb uses that energy to give light."
+      ],
+      "s3": [
+        "Some watches run on tiny, flat button batteries.",
+        "A swallowed button battery can cause serious harm.",
+        "Never pick up a loose button battery.",
+        "Leave it alone and tell a trusted grown-up.",
+        "Tell a grown-up right away if anyone swallows one.",
+        "That person needs urgent help from medical experts."
+      ],
+      "s4": [
+        "Look for a flashlight or remote with a grown-up.",
+        "Can you spot its battery door without opening it?",
+        "Leave batteries and their covers to grown-ups."
+      ],
+      "s5": [
+        "Some batteries are made to recharge and work again.",
+        "A charger helps them store energy again.",
+        "Other batteries cannot recharge after their stored energy runs low."
+      ]
+    },
+    "facts": [
+      {"label": "Stored energy", "value": "The materials inside a battery hold stored energy."},
+      {"label": "Button battery", "value": "A button battery is small, round, and flat."}
+    ],
+    "words": {
+      "circuit": "A path that electric charge can flow around",
+      "recharge": "Store energy again after a battery runs low"
+    },
+    "quiz": [
+      {"q": "What can supply energy to a flashlight bulb?", "choices": ["The case", "A battery", "The battery door"], "answer": 1, "why": "The battery supplies energy as current flows."},
+      {"q": "What should you do near a loose button battery?", "choices": ["Leave it and tell a grown-up", "Leave it and tell no one", "Wait for someone else to notice"], "answer": 0, "why": "A loose button battery can cause harm if swallowed."},
+      {"q": "What can some batteries do after running low?", "choices": ["Change into a cord", "Turn into a bulb", "Recharge and work again"], "answer": 2, "why": "A charger helps some batteries store energy again."}
+    ],
+    "tryIt": "Spot a flashlight's battery door and leave it closed.",
+    "related": ["circuits", "electricity", "generators"],
+    "sources": [
+      {"title": "Wikipedia: Electric battery", "url": "https://en.wikipedia.org/wiki/Electric_battery"},
+      {"title": "U.S. Department of Energy: Batteries", "url": "https://www.energy.gov/science/doe-explainsbatteries"},
+      {"title": "National Capital Poison Center: Safety Tips for Button Batteries", "url": "https://www.poison.org/battery/tips"}
+    ]
+  },
+  {
+    "id": "static-electricity",
+    "name": "Static Electricity",
+    "subject": "science",
+    "group": "science-electric-paths",
+    "emoji": "🪮",
+    "wiki": "Static electricity",
+    "summary": "Static electricity can lift paper without touching it.",
+    "sections": {
+      "s1": [
+        "A plastic comb can pick up little paper bits.",
+        "First, slide the comb through dry hair several times.",
+        "Then hold it close to the paper without touching."
+      ],
+      "s2": [
+        "Static electricity comes from a buildup of electric charge.",
+        "Tiny electrons can move from hair onto the comb.",
+        "The extra electrons give the comb an electric charge.",
+        "That charge can make the comb attract paper.",
+        "The paper can hop up across the gap."
+      ],
+      "s3": [
+        "Static electricity can make socks cling after drying.",
+        "Hairs with the same kind of charge push apart."
+      ],
+      "s4": [
+        "Tear a scrap into a few tiny paper bits.",
+        "Set them on a table and bring the rubbed comb near.",
+        "See if the bits hop before the comb touches them."
+      ],
+      "s5": [
+        "The trick often works better in dry air.",
+        "In damp air, the extra charge slips away faster."
+      ]
+    },
+    "facts": [
+      {"label": "No touch", "value": "A charged comb can pull paper across a gap."},
+      {"label": "Dry air", "value": "Extra charge often stays longer in dry air."}
+    ],
+    "words": {
+      "attract": "Pull something closer, even without touching it",
+      "electrons": "Tiny parts of matter with a negative electric charge"
+    },
+    "quiz": [
+      {"q": "What do you rub with the comb first?", "choices": ["Dry hair", "The table", "The paper bits"], "answer": 0, "why": "Electrons can move from your hair onto the comb."},
+      {"q": "What can the paper do before the comb touches it?", "choices": ["Grow bigger", "Change color", "Hop up"], "answer": 2, "why": "The charged comb can pull it across the gap."},
+      {"q": "When does the comb trick often work better?", "choices": ["When air is damp", "When air is dry", "Only when it rains"], "answer": 1, "why": "Extra charge does not slip away as fast."}
+    ],
+    "tryIt": "Hold a rubbed plastic comb just above tiny paper bits.",
+    "related": ["electricity", "conductors", "electrical-insulators"],
+    "sources": [
+      {"title": "Wikipedia: Static electricity", "url": "https://en.wikipedia.org/wiki/Static_electricity"},
+      {"title": "Science World: Static Electricity", "url": "https://www.scienceworld.ca/resource/static-electricity/"}
+    ]
+  },
+  {
+    "id": "generators",
+    "name": "Generators",
+    "subject": "science",
+    "group": "science-electric-paths",
+    "emoji": "⚙️",
+    "wiki": "Electric generator",
+    "summary": "A generator can use a turning part to make electricity.",
+    "sections": {
+      "s1": [
+        "Picture the long blades of a wind turbine.",
+        "Wind pushes the blades and makes them turn.",
+        "Their motion turns a part inside a generator."
+      ],
+      "s2": [
+        "A coil is a wire wound into loops.",
+        "In some generators, magnets spin past coils of wire.",
+        "The moving magnets can make current flow through a circuit."
+      ],
+      "s3": [
+        "Some generators get their motion from moving water.",
+        "Water pushes blades that turn part of the generator.",
+        "Steam turns turbine blades at some power plants."
+      ],
+      "s4": [
+        "Watch a video of a wind turbine turning.",
+        "Pick one blade and follow it with your eyes.",
+        "Can you see it come back around?"
+      ],
+      "s5": [
+        "A generator does not make energy from nothing.",
+        "It changes energy from motion into electrical energy.",
+        "A fan does the opposite with its motor."
+      ]
+    },
+    "facts": [
+      {"label": "Wind", "value": "Moving air can spin a wind turbine's blades."},
+      {"label": "Water", "value": "Moving water can turn blades at a dam."}
+    ],
+    "words": {
+      "coil": "A wire wound into a set of loops",
+      "turbine": "A machine with blades turned by moving air, water, or steam"
+    },
+    "quiz": [
+      {"q": "What pushes the blades on a wind turbine?", "choices": ["A battery", "Moving water", "Wind"], "answer": 2, "why": "Moving air pushes the blades and makes them turn."},
+      {"q": "What can spin past wire coils inside a generator?", "choices": ["Magnets", "Light bulbs", "Batteries"], "answer": 0, "why": "Magnets moving past coils can make current flow."},
+      {"q": "Where does a turning generator get its energy?", "choices": ["From nothing at all", "From something in motion", "From the color of its wires"], "answer": 1, "why": "It changes energy from motion into electrical energy."}
+    ],
+    "tryIt": "Follow one spinning turbine blade in a video.",
+    "related": ["electricity", "circuits", "batteries"],
+    "sources": [
+      {"title": "Wikipedia: Electric generator", "url": "https://en.wikipedia.org/wiki/Electric_generator"},
+      {"title": "U.S. Energy Information Administration: How Electricity Is Generated", "url": "https://www.eia.gov/energyexplained/electricity/how-electricity-is-generated.php"}
+    ]
+  }
+]

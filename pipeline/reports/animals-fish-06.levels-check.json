@@ -1,0 +1,173 @@
+{
+  "digest": "f8f1949c6952b4c11b6142f9ff89ccacdc1dbe798d8ac09a6e182d7883edccf2",
+  "entries": {
+    "mahi-mahi": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Atlantic Mahi Mahi",
+          "url": "https://www.fisheries.noaa.gov/species/atlantic-mahi-mahi"
+        },
+        {
+          "title": "NOAA Fisheries: Pacific Mahimahi",
+          "url": "https://www.fisheries.noaa.gov/species/pacific-mahimahi"
+        },
+        {
+          "title": "Florida Museum: Dolphinfish",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/dolphinfish/"
+        },
+        {
+          "title": "WoRMS: Coryphaena hippurus, accepted species record",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Coryphaena%20hippurus?like=false&marine_only=false"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible quiz distractors with habitat, spawning-time, and survival misconceptions while preserving varied answer positions.",
+        "Made Level 2's evidence sentence identify observations rather than merely the existence of NOAA profiles. NOAA supports the maturity, spawning, fin-ray, and floating-object claims; Florida Museum supports stomach-content evidence."
+      ],
+      "uncertain": [
+        "Floating-object associations alone do not distinguish food benefits from shelter benefits; the Level 3 question retains that uncertainty.",
+        "The science classification follows independently verified WoRMS ranks, including class Teleostei; NOAA uses the broader class label Actinopterygii."
+      ],
+      "level1Differences": [
+        "Replace 'favorite foods' with 'common prey' for flying fish. Florida Museum reports flying fish in the diet but describes nonselective feeding; diet composition does not establish a preference."
+      ]
+    },
+    "barracuda": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Great Barracuda",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/great-barracuda/"
+        },
+        {
+          "title": "Animal Diversity Web: Sphyraena barracuda",
+          "url": "https://animaldiversity.org/accounts/Sphyraena_barracuda/"
+        },
+        {
+          "title": "WoRMS: Sphyraena barracuda, including the accepted Edwards record",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Sphyraena%20barracuda?like=false&marine_only=false"
+        }
+      ],
+      "fixes": [
+        "Improved cutting-teeth, nursery-habitat, and cloudy-water distractors without changing the source-supported answer keys.",
+        "Independently confirmed that the existing great-barracuda scope matches Level 1's body and habitat, rather than treating every barracuda species as identical. Retained the WoRMS classification, which differs from the museum's older order label."
+      ],
+      "uncertain": [
+        "Spawning timing and location are incompletely documented. Museum and Animal Diversity Web accounts differ on likely spawning habitat, so no exact spawning site or season is taught."
+      ],
+      "level1Differences": [
+        "The claim that great barracudas also catch squid and shrimp needs species-specific evidence or replacement with documented fish prey. Animal Diversity Web describes fish-eating at all ages, and Florida Museum lists fish prey; neither independently read account supports that added diet claim."
+      ]
+    },
+    "seahorse": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Project Seahorse: Seahorse FAQs",
+          "url": "https://projectseahorse.org/saving-seahorses/seahorse-faqs/"
+        },
+        {
+          "title": "Florida Museum: Lined Seahorse",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/lined-seahorse/"
+        },
+        {
+          "title": "Gemmell and colleagues: Morphology of seahorse head hydrodynamically aids in capture of evasive prey, PubMed abstract",
+          "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pubmed.cgi/BioC_json/24281430/ascii"
+        },
+        {
+          "title": "WoRMS: Hippocampus, accepted genus record",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Hippocampus?like=false&marine_only=false"
+        }
+      ],
+      "fixes": [
+        "Separated the copepod definition from its sensitivity to water movement, keeping one new idea per sentence.",
+        "Scoped the head-flow result to the seahorses studied instead of naming a species not identified in the independently read abstract; updated the question and evidence sentence consistently.",
+        "Connected Level 2's gulping mechanism explicitly to nearby prey and replaced implausible feeding and parental-care distractors.",
+        "Verified Hippocampus as a genus, retaining the broad seahorse scope. Checked that the depth, newborn size, and pouch oxygen statements remain explicitly about lined seahorses."
+      ],
+      "uncertain": [
+        "The feeding abstract establishes a tested head-flow mechanism, not feeding performance across every seahorse species or current condition."
+      ],
+      "level1Differences": [
+        "Revise the metric size range's lower bound of 2 cm to include smaller pygmy seahorses. Project Seahorse explicitly describes pygmy seahorses less than 2 cm high and defines height from tail tip to the top of the head's coronet."
+      ]
+    },
+    "leafy-seadragon": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian Museum: Leafy Seadragon",
+          "url": "https://australian.museum/learn/animals/fishes/leafy-seadragon-phycodurus-eques/"
+        },
+        {
+          "title": "Aquarium of the Pacific: Leafy Seadragon",
+          "url": "https://www.aquariumofpacific.org/onlinelearningcenter/species/leafy_seadragon"
+        },
+        {
+          "title": "Aquarium of the Pacific: Leafy Seadragon, complete profile view",
+          "url": "https://www.aquariumofpacific.org/onlinelearningcenter/species/leafy_seadragon/P0/"
+        },
+        {
+          "title": "Connolly and colleagues: Patterns of movement and habitat use by leafy seadragons tracked ultrasonically, Crossref abstract",
+          "url": "https://api.crossref.org/works/10.1111/j.1095-8649.2002.tb00904.x"
+        },
+        {
+          "title": "WoRMS: Phycodurus eques, accepted species record",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Phycodurus%20eques?like=false&marine_only=false"
+        }
+      ],
+      "fixes": [
+        "Defined camouflage in plain words at its first Level 3 appearance and linked suction to the pressure change caused by mouth expansion.",
+        "Replaced claims about photographs with the museum's explicitly documented use of sightings and specimens, so evidence statements reflect material actually checked.",
+        "Reworked weak distractors and changed the egg-care question to weighing evidence for the skin's attachment function.",
+        "Verified the 2002 study's nine adults, two-to-ten-day tracking periods, West Island location, and habitat-availability comparison. Retained the limits on generalizing that small study."
+      ],
+      "uncertain": [
+        "Depth summaries differ: Australian Museum reports usual sightings at about 3-50 meters, while the aquarium gives surface to 30 meters. The level retains the explicitly attributed museum range.",
+        "The tracking abstract shows disproportionate use of one seagrass type but does not establish whether prey, shelter, or another factor explains it."
+      ],
+      "level1Differences": [
+        "Clarify the timing of independent feeding after hatching. Aquarium of the Pacific describes young using attached egg reserves for about two days before hunting; 'swim off and find their own food' should not imply immediate feeding."
+      ]
+    },
+    "pufferfish": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "FishBase: Tetraodontidae family profile",
+          "url": "https://www.fishbase.se/summary/FamilySummary.php?ID=448"
+        },
+        {
+          "title": "Kawase and colleagues: Circular nests of a marine pufferfish",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3696902/"
+        },
+        {
+          "title": "McGee and Clark: All puffed out: do pufferfish hold their breath while inflated?",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4298192/"
+        },
+        {
+          "title": "Neotropical Ichthyology: Early development and distribution of larval blunthead puffer",
+          "url": "https://www.scielo.br/j/ni/a/Bc6wTfFmStpvgLFTXmn3qJg/?format=html"
+        },
+        {
+          "title": "WoRMS: Tetraodontidae, accepted family record",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Tetraodontidae?like=false&marine_only=false"
+        }
+      ],
+      "fixes": [
+        "Specified that roughly fivefold resting oxygen uptake occurred at inflation's start and then declined, rather than implying a sustained value.",
+        "Specified a freshwater river in the Level 2 habitat question; a river sighting alone would not exclude brackish water.",
+        "Replaced unrelated anatomical and nest distractors with mechanism-based alternatives and made the oxygen question explicitly evaluate the breath-holding explanation.",
+        "Verified the family-wide taxonomy and habitat scope, fused tooth plates, and species-specific limits of the nest and breathing studies."
+      ],
+      "uncertain": [
+        "The breathing experiment tested eight black-saddled puffers, not the entire family; the levels do not generalize its gill measurements to every species.",
+        "The breathing paper proposes a possible muscular limit on inflation duration but does not establish that limit; the open question is retained."
+      ],
+      "level1Differences": [
+        "Qualify 'Even very young pufferfish can puff up' as applying to some species and developmental stages. The independently read larval study observed inflation in a 5.98 mm blunthead puffer and reports that onset across the family varies from early larvae to juveniles."
+      ]
+    }
+  }
+}

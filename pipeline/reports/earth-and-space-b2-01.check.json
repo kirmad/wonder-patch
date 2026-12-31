@@ -1,0 +1,60 @@
+{
+  "earths-inner-layers": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "seafloor-spreading": {
+    "checked": true,
+    "fixes": [
+      "Two huge pieces of Earth move apart, with plates left undefined -> Added: These pieces are plates, made of Earth's hard outer layers. Explains the term used in the summary and following section; https://en.wikipedia.org/wiki/Seafloor_spreading (English Wikipedia API extract) and https://pubs.usgs.gov/gip/dynamic/understanding.html.",
+      "Now trace right through the same pattern of stripes. -> Now trace right through a similar pattern of stripes. Keeps matching magnetic reversal sequences without implying perfectly identical stripe widths where spreading rates differ; https://en.wikipedia.org/wiki/Seafloor_spreading (English Wikipedia API extract, asymmetric spreading rates) and https://pubs.usgs.gov/gip/dynamic/developing.html."
+    ],
+    "unsure": []
+  },
+  "subduction": {
+    "checked": true,
+    "fixes": [
+      "Earth's outside is broken into huge pieces called plates. -> Retained and followed with: Each plate includes crust and some solid mantle rock. Avoids suggesting plates contain only crust; https://en.wikipedia.org/wiki/Subduction (English Wikipedia API extract, lithosphere composition).",
+      "Hot rock above the slab can partly melt. -> Water leaves minerals in the sinking slab. / That water helps hot rock above the slab partly melt. Explains the role of released water without suggesting the whole slab melts; https://en.wikipedia.org/wiki/Subduction (English Wikipedia API extract, arc-trench complex and arc magmatism)."
+    ],
+    "unsure": []
+  },
+  "transform-boundaries": {
+    "checked": true,
+    "fixes": [
+      "Sideways sliding does not make new crust there. -> Sideways sliding alone does not make new crust. Attributes the lack of crust production to the sideways motion itself rather than ruling out accompanying spreading or volcanism; https://en.wikipedia.org/wiki/Transform_fault (English Wikipedia API extract, conservative boundaries and leaky transform cross-reference) and https://pubs.usgs.gov/gip/dynamic/understanding.html."
+    ],
+    "unsure": []
+  },
+  "earthquakes": {
+    "checked": true,
+    "fixes": [
+      "fault: A break where rocks can move past each other. -> A break where rocks on either side have moved. Distinguishes a fault from a fracture without displacement; https://en.wikipedia.org/wiki/Earthquake (English Wikipedia API extract, fault types) and https://www.usgs.gov/faqs/can-ground-open-during-earthquake (USGS related FAQ definition of fault)."
+    ],
+    "unsure": []
+  },
+  "seismic-waves": {
+    "checked": true,
+    "fixes": [
+      "S waves stop when they reach that liquid. -> S waves cannot travel through the liquid outer core. Does not imply the arriving wave energy disappears; reflection and conversion can occur; https://en.wikipedia.org/wiki/Seismic_wave (English Wikipedia API extract, secondary waves and notation) and https://pubs.usgs.gov/gip/interior/ (wave-path diagram and caption).",
+      "S waves shake rock across their path. -> S waves move rock sideways compared with their travel direction. Makes the perpendicular motion clearer without claiming only horizontal ground motion; https://en.wikipedia.org/wiki/Seismic_wave (English Wikipedia API extract, secondary waves).",
+      "Some tools are in places that S waves cannot reach directly. -> Some tools cannot receive S waves directly from a quake. Connects the missing direct arrival to a particular quake and avoids implying those places never receive S waves; https://en.wikipedia.org/wiki/Seismic_wave (English Wikipedia API extract, P and S waves in Earth's mantle and core)."
+    ],
+    "unsure": []
+  },
+  "measuring-earthquakes": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "tsunamis": {
+    "checked": true,
+    "fixes": [
+      "tsunami: A group of waves from water that moves suddenly. -> Waves made when lots of water suddenly shifts. Adds the large amount of displaced water that distinguishes tsunami generation from an ordinary small splash; https://en.wikipedia.org/wiki/Tsunami (English Wikipedia API extract, introduction and causes).",
+      "Trace the waves from deep water toward land in a drawing. -> Draw waves moving from deep water toward land. Uses a simpler instruction while preserving the shoaling illustration; https://en.wikipedia.org/wiki/Tsunami (English Wikipedia API extract, characteristics) and https://oceanservice.noaa.gov/facts/tsunami.html.",
+      "Never go to the shore to watch a tsunami. -> Retained and followed with: For tsunami danger, move quickly inland or to higher ground. / Follow local safety directions with a trusted grown-up. Adds an action toward safety without telling children to wait for an official warning; https://www.weather.gov/safety/tsunami-during (fetched page and expanded warning guidance in its HTML)."
+    ],
+    "unsure": []
+  }
+}

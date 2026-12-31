@@ -1,0 +1,57 @@
+{
+  "trading-without-money": {
+    "checked": true,
+    "fixes": [
+      "One neighbor offers tomatoes in return for watering plants. -> Imagine a neighbor who grows tomatoes. The neighbor offers tomatoes in return for watering plants. Explicitly identifies the service swap as an imagined example, consistent with the pencil swap; Wikipedia: Barter, fetched through the English Wikipedia API, https://en.wikipedia.org/wiki/Barter."
+    ],
+    "unsure": []
+  },
+  "saving-for-later": {
+    "checked": true,
+    "fixes": [
+      "Move all five tokens to the shopkeeper. -> Start again with five tokens in your hand. Move all five tokens to the shopkeeper. Makes this a separate trial instead of spending five after already spending two; the imagined game's arithmetic is five minus two equals three, and five minus five equals zero. The saving concept was compared with Wikipedia: Saving, fetched through the English Wikipedia API, https://en.wikipedia.org/wiki/Saving."
+    ],
+    "unsure": []
+  },
+  "goods-and-services": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "public-libraries": {
+    "checked": true,
+    "fixes": [
+      "What might visitors use besides the books? [Computers, Library tractors, Library kayaks] -> What can visitors use to go online at many libraries? [Computers, Paper bookmarks, Wooden shelves]. Replaces an unnecessarily broad question about possible library offerings with a clear question about internet access; Wikipedia: Public library, fetched through the English Wikipedia API, https://en.wikipedia.org/wiki/Public_library. The computers answer remains index 0."
+    ],
+    "unsure": []
+  },
+  "local-government": {
+    "checked": true,
+    "fixes": [
+      "Towns and cities are places with local governments. -> Local governments serve areas such as towns and cities. Avoids implying that every settlement has its own separate government; Wikipedia: Local government, fetched through the English Wikipedia API, https://en.wikipedia.org/wiki/Local_government; GOV.UK: Understand how your council works, https://www.gov.uk/understand-how-your-council-works.",
+      "Sources listing only Local government -> also lists Park district and GOV.UK council guidance. These support the park-government definition and variation in local responsibilities; Wikipedia: Park district, fetched through the English Wikipedia API, https://en.wikipedia.org/wiki/Park_district; https://www.gov.uk/understand-how-your-council-works."
+    ],
+    "unsure": []
+  },
+  "elections": {
+    "checked": true,
+    "fixes": [
+      "In some places, voters show ID before they vote. -> Same sentence followed by An ID helps show who a person is. Explains the unfamiliar abbreviation without implying every election requires identification; USAGov: Voting and election laws, https://www.usa.gov/voting-laws. Election definitions and differing rules were compared with Wikipedia: Election through the English Wikipedia API, https://en.wikipedia.org/wiki/Election."
+    ],
+    "unsure": []
+  },
+  "mayors": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "laws": {
+    "checked": true,
+    "fixes": [
+      "In 1920, a new U.S. rule protected women's right to vote. -> In 1920, the United States changed its voting rules. The change protected women's right to vote. Expands the country abbreviation and separates the ideas into shorter sentences; National Archives: 19th Amendment, https://www.archives.gov/milestone-documents/19th-amendment.",
+      "Unfair rules still kept many women from voting. -> Racist laws still kept many women of color from voting. Names the discrimination behind the continuing barriers without suggesting that all women gained equal voting access in 1920; National Archives: 19th Amendment, https://www.archives.gov/milestone-documents/19th-amendment.",
+      "speed limit: the fastest drivers are allowed to go -> the fastest legal speed on a particular road. Clarifies that the limit applies to a particular road, rather than one universal speed; Wikipedia: Speed limit, fetched through the English Wikipedia API, https://en.wikipedia.org/wiki/Speed_limit. Adds this supporting source to the topic."
+    ],
+    "unsure": []
+  }
+}

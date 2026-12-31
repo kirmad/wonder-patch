@@ -1,0 +1,76 @@
+{
+  "digest": "b7f17ba77d1cd7d0ddaf80fff0ec2b3be861dbf748b65a7f8ca385435973f4fe",
+  "entries": {
+    "artificial-intelligence": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Artificial intelligence (summary read through its REST API)",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Artificial_intelligence"
+        },
+        {
+          "title": "Google for Developers: Supervised Learning",
+          "url": "https://developers.google.com/machine-learning/intro-to-ml/supervised"
+        },
+        {
+          "title": "Google for Developers: Training, validation, and test sets",
+          "url": "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets"
+        },
+        {
+          "title": "TensorFlow: Image classification",
+          "url": "https://www.tensorflow.org/tutorials/images/classification"
+        },
+        {
+          "title": "NIST: AI Risks and Trustworthiness",
+          "url": "https://airc.nist.gov/airmf-resources/airmf/3-sec-characteristics/"
+        }
+      ],
+      "fixes": [
+        "Made the Level 2 introduction more informative and scoped labeled-picture training to the example, rather than implying all AI learns that way; the Wikipedia summary and Google supervised-learning guide support this distinction.",
+        "Clarified that TensorFlow's held-back flower photos form a development validation set, not an untouched final test; added a first-use definition, glossary term, and explanation of independent final testing, following Google's dataset-splitting guidance.",
+        "Verified TensorFlow's 3,670 photos, 80/20 split, approximately 60 percent initial validation accuracy, and diverging training and validation scores; retained their limited demonstration scope.",
+        "Checked both levels' glossary definitions, quiz keys and varied answer positions against Google's learning explanations and NIST's guidance on representative tests; retained the supported reasoning questions."
+      ],
+      "uncertain": [
+        "Performance on future cameras and settings remains uncertain; NIST calls for representative tests and continuing monitoring rather than guarantees from one collection."
+      ],
+      "level1Differences": []
+    },
+    "printing-a-shape-in-layers": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: 3D printing (summary read through its REST API)",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/summary/3D_printing"
+        },
+        {
+          "title": "Prusa Knowledge Base: Layers and perimeters",
+          "url": "https://help.prusa3d.com/article/layers-and-perimeters_1748"
+        },
+        {
+          "title": "University of Illinois: 3D Printer Safety",
+          "url": "https://www.drs.illinois.edu/Page/SafetyLibrary/3DPrinterSafety"
+        },
+        {
+          "title": "NIST: AMB2018-03: Benchmark Physical Property Measurements for Material Extrusion Additive Manufacturing of Polycarbonate",
+          "url": "https://www.nist.gov/publications/amb2018-03-benchmark-physical-property-measurements-material-extrusion-additive"
+        }
+      ],
+      "fixes": [
+        "Strengthened both safety sections using Illinois guidance: distance and finger guards do not replace ventilation, and an installation may need an enclosure, appropriate filtration, or exhaust.",
+        "Replaced implausible safety-quiz distractors with distinct misconceptions about residual heat, guards, and invisible airborne particles; verified the correct answers against Illinois guidance.",
+        "Made the uniform-layer assumption explicit in the 100-layer arithmetic example and corrected the compound measurement wording; Prusa documents layer thickness and its effects on print time and vertical detail.",
+        "Named polycarbonate to preserve the scope of NIST's October 29, 2020 benchmark; its abstract reports tensile tests, X-ray imaging, pore networks, poor bonding, and directional differences.",
+        "Reframed the open question around reliable predictions across unfamiliar shapes, materials, and settings, rather than suggesting strength prediction does not exist; NIST describes model development and the need for benchmark evidence.",
+        "Checked the remaining glossary definitions and reasoning-question answer keys, including prototype limitations, aligned layer outlines, layer counts, and controlled directional-strength comparisons."
+      ],
+      "uncertain": [
+        "The NIST benchmark concerns a simple printed polycarbonate shape; it does not establish strength for every material, geometry, or printer setting.",
+        "Appropriate emission controls depend on the printer, materials, and installation; Illinois guidance does not support treating any finger guard or ordinary room airflow as sufficient."
+      ],
+      "level1Differences": [
+        "Level 1 s4 correctly warns about heat and moving parts but omits airborne emissions and ventilation. Add age-appropriate wording that a trained adult must arrange suitable ventilation and follow printer safety instructions; Illinois identifies particle and vapor emissions and requires adequate ventilation. Level 1 was not edited."
+      ]
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "digest": "ffbf9435699cc72e9202873c8f57eb720c75f6e3048672526f445b06e5fc62b9",
+  "entries": {
+    "ceratonykus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Ceratonykus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Ceratonykus"
+        }
+      ],
+      "fixes": [
+        "Replaced the absolute requirement for multiple skeletons with a cautious explanation that additional specimens could clarify growth-related differences. The reference describes one partial skeleton and a proposed synonymy based partly on growth."
+      ],
+      "uncertain": [
+        "The reference reports a proposed synonymy with Parvicursor, not universal agreement; both levels appropriately leave the species comparison open.",
+        "The 60-75 centimeter range combines published reconstructions, not measurements of a complete animal.",
+        "The reference conflicts internally over the formation's Cretaceous stage. Both levels avoid that conflict by retaining only Late Cretaceous."
+      ],
+      "level1Differences": []
+    },
+    "heptasteornis": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Naish and Dyke's Heptasteornis reassessment, abstract (University of Southampton)",
+          "url": "https://eprints.soton.ac.uk/id/eprint/205269/"
+        },
+        {
+          "title": "Heptasteornis (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Heptasteornis"
+        }
+      ],
+      "fixes": [
+        "Clarified that nomen dubium concerns the inability of the original fossils to distinguish the named animal reliably from similar animals.",
+        "Attributed the first-European-record claim specifically to the 2004 study rather than calling it the first published identification. Wikipedia also records an alvarezsaurid proposal from 1988."
+      ],
+      "uncertain": [
+        "The university abstract supports a proposed alvarezsaurid identification through a shared derived ankle feature. Wikipedia reports that the fragmentary material remains insufficient for a secure distinct-species diagnosis.",
+        "The approximate 68-66 million-year age is the reference's estimate for the fossil-bearing beds, not a direct date measured from either bone."
+      ],
+      "level1Differences": [
+        "Level 1 quiz 3 should explain that the fragments may lack features distinguishing a separate kind. Its current answer gives only a possible match to an already named dinosaur. Wikipedia records such historical synonym proposals, but also the broader diagnostic uncertainty; Naish and Dyke's abstract supports group membership without resolving a distinct species."
+      ]
+    },
+    "diuqin": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Porfiri and colleagues: Diuqin lechiguanae description (BMC Ecology and Evolution, full text)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11177497/"
+        },
+        {
+          "title": "Diuqin (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Diuqin"
+        },
+        {
+          "title": "Santonian age range (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Santonian"
+        }
+      ],
+      "fixes": [
+        "Limited the arm-ridge comparison to some relatives, because the original study reports that Austroraptor lacks the corresponding ridge.",
+        "Added the study's evidence of incomplete growth: an open seam in a preserved backbone element.",
+        "Added an independently read age-range reference supporting the approximate 85 million-year date. The original study assigns the beds to the Santonian."
+      ],
+      "uncertain": [
+        "The original study supports probable unenlagiine affinities but leaves several family-tree positions possible.",
+        "The two punctures measure four and five millimeters across and show no healing. Their maker and whether feeding occurred shortly before or after death remain unresolved.",
+        "The nearby tooth was found two to three meters away and is assigned to a larger megaraptorid, not Diuqin. Proximity does not identify the maker of the punctures.",
+        "About 85 million years is an approximate placement within the assigned Santonian interval, not a direct date for this skeleton."
+      ],
+      "level1Differences": []
+    },
+    "harenadraco": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Lee and colleagues' Harenadraco study abstract (Semantic Scholar)",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1080/02724634.2024.2364746?fields=title,abstract,openAccessPdf,url"
+        },
+        {
+          "title": "Harenadraco (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Harenadraco"
+        }
+      ],
+      "fixes": [
+        "Replaced the OpenAlex citation, which yielded no readable abstract, with the original study abstract independently read through Semantic Scholar.",
+        "Replaced a categorical statement about the earlier geographic gap with the narrower conclusion that an absence of finds did not establish the group's absence."
+      ],
+      "uncertain": [
+        "The study abstract infers strong running specialization from extremely slender foot proportions and comparison with Philovenator; it does not establish a running speed or a definite diet.",
+        "The reference places the formation in the Late Cretaceous using rock-layer comparisons and fossils, while noting that radiometric dates have not been determined."
+      ],
+      "level1Differences": [
+        "Level 1 s3 and quiz 2 should say the foot suggests a body well suited to running rather than simply running fast. Lee and colleagues infer running specialization from foot proportions, not a measured speed."
+      ]
+    }
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "digest": "b063c7cbb686074d6f296123fb8b4f6d066c27d66e5039bd111bf943d4bd1640",
+  "entries": {
+    "velvet-belly-lanternshark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "World Register of Marine Species: Etmopterus spinax (accepted name and classification read through REST API)",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105913"
+        },
+        {
+          "title": "Velvet belly lanternshark (article read through MediaWiki extracts API)",
+          "url": "https://en.wikipedia.org/wiki/Velvet_belly_lanternshark"
+        },
+        {
+          "title": "Environmental preferences and critical habitat for the velvet belly lanternshark in Icelandic waters (publisher abstract)",
+          "url": "https://doi.org/10.1371/journal.pone.0299544"
+        }
+      ],
+      "fixes": [
+        "Improved a Level 2 light-production distractor while retaining the supported distinction between producing and reflecting light.",
+        "Independently confirmed Etmopterus spinax, class Elasmobranchii, order Squaliformes, and family Etmopteridae against WoRMS.",
+        "Confirmed the Icelandic study's 10,597 tows over 11 years, principal capture depths of 400-500 meters, and regional temperature range of about 6.3-8 degrees Celsius; retained explicit limits on geographic inference."
+      ],
+      "uncertain": [
+        "The species account treats counterillumination as a proposed function and side-light communication as less certain; those qualifications remain.",
+        "Size-related stomach-content differences do not establish whether hunting ability, feeding depth, or another factor causes the dietary shift."
+      ],
+      "level1Differences": []
+    },
+    "ninja-lanternshark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "World Register of Marine Species: Etmopterus benchleyi (accepted name and classification read through REST API)",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1006938"
+        },
+        {
+          "title": "Etmopterus benchleyi n. sp., a new lanternshark from the central eastern Pacific Ocean (original description PDF)",
+          "url": "https://www.oceansciencefoundation.org/josf/josf17d.pdf"
+        },
+        {
+          "title": "Ninja lanternshark (article read through MediaWiki extracts API)",
+          "url": "https://en.wikipedia.org/wiki/Ninja_lanternshark"
+        },
+        {
+          "title": "First Eastern Pacific record of Anelasma squalicola and new host report for Etmopterus benchleyi (publisher abstract)",
+          "url": "https://doi.org/10.11646/zootaxa.5072.2.5"
+        }
+      ],
+      "fixes": [
+        "Corrected both levels to credit four young relatives with choosing the nickname, following the original description rather than the simplified secondary account.",
+        "Specified that the original males were immature, preventing the 325-millimeter male and 515-millimeter female maxima from implying an adult sex difference.",
+        "Added microscope evidence for scattered ventral light organs from the original description; retained prey attraction as a hypothesis rather than an observed feeding mechanism.",
+        "Revised quiz choices to test evidence, sampling limits, and growth-stage confounding without biologically unrelated distractors.",
+        "Added the original description to both source lists and independently confirmed the accepted name and all three requested classification ranks with WoRMS."
+      ],
+      "uncertain": [
+        "The original description does not establish a usual diet or experimentally demonstrate prey attraction by light; the higher levels explicitly avoid claiming either.",
+        "The 2021 abstract confirms a new size record and the barnacle association. The publisher's PDF endpoint returned HTML rather than an accessible PDF, so the new numerical length was not verified or asserted."
+      ],
+      "level1Differences": [
+        "Revise the nickname sentence and quiz answer to acknowledge four young relatives, ages eight to 14. The original description explicitly credits this group, not only one cousin.",
+        "Qualify 51 centimeters as the largest female in the original collection, not a secure current species maximum. The original description reports 515 millimeters and the 2021 barnacle paper reports a later size record.",
+        "Explain that the longest original male was immature before comparing it with the longest female; the original description labels the male specimens immature.",
+        "Keep proposed prey and light-assisted hunting clearly uncertain. The original description documents anatomy and light organs, not direct observations establishing the diet or a prey-luring function."
+      ]
+    },
+    "spiny-dogfish": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "World Register of Marine Species: Squalus acanthias (accepted name and classification read through REST API)",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105923"
+        },
+        {
+          "title": "NOAA Fisheries: Atlantic spiny dogfish",
+          "url": "https://www.fisheries.noaa.gov/species/atlantic-spiny-dogfish"
+        },
+        {
+          "title": "Spiny dogfish (article read through MediaWiki extracts API)",
+          "url": "https://en.wikipedia.org/wiki/Spiny_dogfish"
+        }
+      ],
+      "fixes": [
+        "Tightened the venom definition to specify a toxic substance delivered through a wound.",
+        "Replaced the unverified specific herring example in the factual diet section with schooling fish, which NOAA explicitly reports.",
+        "Improved temperature-migration and species-identification quiz distractors while preserving the reasoning questions and varied answer positions.",
+        "Independently verified Squalus acanthias, Elasmobranchii, Squaliformes, and Squalidae with WoRMS; retained population-specific Northwest Atlantic reproductive figures from NOAA."
+      ],
+      "uncertain": [
+        "NOAA's range paragraph still includes the North Pacific, whereas the species account identifies Squalus suckleyi as separate since 2010. The higher levels explicitly exclude that species rather than transferring North Pacific records.",
+        "Class Elasmobranchii follows WoRMS consistently; NOAA uses the broader class Chondrichthyes. This is a classification-rank convention, not a change of species identity.",
+        "Large schools and shared prey do not by themselves establish coordinated hunting roles; the higher levels distinguish these observations."
+      ],
+      "level1Differences": [
+        "Revise 'hunt together in big packs,' the pack definition, and the hunting quiz to avoid implying demonstrated cooperative roles. NOAA documents large schools and opportunistic feeding, not a test of coordinated attacks.",
+        "Clarify the size statement by sex and scope: NOAA records males up to 3.3 feet and females up to 4 feet, so 60-84 centimeters should not imply a general adult size limit.",
+        "State explicitly that North Pacific spiny dogfish are Squalus suckleyi before readers combine records from the broad Pacific location label; the species account documents the 2010 separation."
+      ]
+    },
+    "gulper-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "World Register of Marine Species: Centrophorus granulosus (accepted name and classification read through REST API)",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105899"
+        },
+        {
+          "title": "Revision of Centrophorus, Part 1: Redescription of Centrophorus granulosus (original PDF, including size and biology)",
+          "url": "https://doi.org/10.11646/zootaxa.3752.1.5"
+        },
+        {
+          "title": "Revision of Centrophorus, Part 3: Redescription of Centrophorus uyato (publisher abstract)",
+          "url": "https://doi.org/10.11646/zootaxa.5155.1.1"
+        },
+        {
+          "title": "FishBase: Centrophorus granulosus",
+          "url": "https://www.fishbase.se/summary/Centrophorus-granulosus.html"
+        },
+        {
+          "title": "Gulper shark (historically mixed article read through MediaWiki extracts API)",
+          "url": "https://en.wikipedia.org/wiki/Gulper_shark"
+        }
+      ],
+      "fixes": [
+        "Replaced an overly vague reproductive section with documented large-gulper litters: four to eight pups in the western North Atlantic and 11 from one 1.65-meter female in the southwestern Indian Ocean, reported in the 2013 revision.",
+        "Added the 11-pup observation to Level 2 and aligned both evidence sections and a Level 3 quiz with the primary reproductive observations.",
+        "Preserved explicit scope as the large Centrophorus granulosus rather than silently treating historical small-form records as the same species.",
+        "Retained the 2013 neotype and 2022 clarification of Centrophorus uyato, checked the approximately 100-1,700-meter depth summary against FishBase's 98-1,700-meter range, and independently confirmed all requested taxonomy fields with WoRMS.",
+        "Replaced weak quiz distractors with plausible alternatives about identification, prenatal nutrition, and mixed-species catch statistics."
+      ],
+      "uncertain": [
+        "FishBase's feeding narrative still cites older material, and the Wikipedia article mixes historical species concepts. Their diet lists are therefore qualified rather than presented as a modern, species-verified stomach survey.",
+        "Documented multi-pup litters do not establish the full geographic variation in litter size or a universal pregnancy interval."
+      ],
+      "level1Differences": [
+        "Correct the one-pup generalization and its quiz for the large species. The 2013 revision documents four to eight pups in the western North Atlantic and an 11-pup litter from the southwestern Indian Ocean.",
+        "Recheck the two-year pregnancy, resting interval, and female lifespan exceeding 50 years against species-verified evidence before retaining them. The 2013 and 2022 revisions show that historical Centrophorus granulosus accounts included a different, smaller species now called Centrophorus uyato.",
+        "Qualify the 1.65-meter size ceiling: the 2013 revision discusses a 1.725-meter female record, and the 2022 revision states that the large species reaches at least 1.7 meters."
+      ]
+    },
+    "portuguese-dogfish": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "World Register of Marine Species: Centroscymnus coelolepis (accepted name and classification read through REST API)",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105907"
+        },
+        {
+          "title": "Portuguese dogfish (article read through MediaWiki extracts API)",
+          "url": "https://en.wikipedia.org/wiki/Portuguese_dogfish"
+        },
+        {
+          "title": "Scavenging interactions between the arrow tooth eel and Portuguese dogfish (abstract read through Europe PMC)",
+          "url": "https://doi.org/10.1111/j.1095-8649.2011.03014.x"
+        },
+        {
+          "title": "Retinal specialisations in the dogfish Centroscymnus coelolepis from the Mediterranean deep-sea (publisher abstract)",
+          "url": "https://doi.org/10.3989/scimar.2004.68s3185"
+        },
+        {
+          "title": "Near equal compressibility of liver oil and seawater minimises buoyancy changes in deep-sea sharks and chimaeras (publisher abstract)",
+          "url": "https://doi.org/10.1242/jeb.222943"
+        },
+        {
+          "title": "New records and range extension of the Portuguese dogfish in the south-western Atlantic Ocean (publisher abstract)",
+          "url": "https://doi.org/10.1111/jfb.14246"
+        },
+        {
+          "title": "The Pillars of Hercules as a bathymetric barrier to gene flow in Centroscymnus coelolepis (publisher abstract)",
+          "url": "https://doi.org/10.1111/mec.13453"
+        }
+      ],
+      "fixes": [
+        "Replaced unrelated or biologically implausible quiz distractors with alternatives about density, sampling, growth, and scavenging evidence.",
+        "Made the buoyancy explanation directly describe the effect of increasing oil density rather than introducing an unexplained material replacement.",
+        "Changed the Level 2 evidence description to examination of eyes, matching the anatomical and histological study.",
+        "Independently confirmed the 1,297-2,453-meter camera deployments, the documented range extension to at least 38 degrees south, and the genetic evidence supporting Mediterranean isolation; retained their limited observational scope.",
+        "Confirmed Centroscymnus coelolepis, Elasmobranchii, Squaliformes, and Somniosidae with WoRMS."
+      ],
+      "uncertain": [
+        "Baited observations demonstrate scavenging but do not measure its share of the natural diet.",
+        "The cause of smaller Mediterranean adult size and the locations of nursery areas remain unresolved in the reviewed sources.",
+        "The 3,675-meter figure is retained as a reported extreme occurrence, not a typical depth or proof that no shark can occur deeper."
+      ],
+      "level1Differences": [
+        "Limit the large, smooth scale description to adults. The species account describes juvenile denticles as widely spaced, heart-shaped, and pointed, becoming flattened and overlapping with growth."
+      ]
+    },
+    "angular-roughshark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "World Register of Marine Species: Oxynotus centrina (accepted name and classification read through REST API)",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105914"
+        },
+        {
+          "title": "Angular roughshark (article read through MediaWiki extracts API)",
+          "url": "https://en.wikipedia.org/wiki/Angular_roughshark"
+        },
+        {
+          "title": "The occurrence and feeding of Oxynotus centrina in the Sea of Marmara (publisher abstract)",
+          "url": "https://doi.org/10.1111/jfb.15119"
+        },
+        {
+          "title": "Angular roughshark in captivity feeding exclusively on elasmobranch eggs (publisher abstract)",
+          "url": "https://doi.org/10.1111/jfb.12761"
+        },
+        {
+          "title": "Contemporary records of Oxynotus centrina from the eastern Adriatic Sea (publisher abstract)",
+          "url": "https://doi.org/10.1111/jfb.14932"
+        },
+        {
+          "title": "First description of leucism in Oxynotus centrina (publisher abstract)",
+          "url": "https://doi.org/10.1111/jfb.15962"
+        }
+      ],
+      "fixes": [
+        "Added a plain-language first-use definition and glossary entry for isotopes, connecting muscle chemistry to the researchers' food-chain inference.",
+        "Corrected the quiz's 'apparently empty stomachs' wording: the Marmara specimens had liquid stomach contents without recognizable prey, not necessarily empty stomachs.",
+        "Replaced the Level 3 color-recognition question with reasoning about why one surviving pale adult cannot establish comparative survival rates.",
+        "Improved identification and sampling distractors while retaining varied correct-answer positions.",
+        "Confirmed the 24-month captive egg-feeding observation, 20 Adriatic encounters from May 2015 to September 2021, and the pale individual's normal-appearing eye pigment against the research abstracts.",
+        "Independently verified Oxynotus centrina, Elasmobranchii, Squaliformes, and Oxynotidae with WoRMS."
+      ],
+      "uncertain": [
+        "One captive egg eater and indirect muscle isotope evidence do not establish the proportion of shark and ray eggs in the wild diet across regions or seasons.",
+        "The Adriatic records were collected unevenly, so encounter totals cannot establish comparative abundance.",
+        "One leucistic adult demonstrates possible survival to adulthood, not equal survival or growth rates between color forms."
+      ],
+      "level1Differences": [
+        "Qualify the worm-centered feeding description and its quiz, and include egg feeding as documented behavior. The 2015 study observed exclusive egg-case feeding in one captive shark for 24 months; the 2022 Marmara study found no identifiable stomach prey and isotope evidence questioning a diet dominated by low-food-chain seafloor invertebrates. Neither study alone establishes the usual wild diet."
+      ]
+    }
+  }
+}

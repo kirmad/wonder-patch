@@ -1,0 +1,114 @@
+{
+  "digest": "dffaf8598d0361cbb4f7e3626e012ea6bc4299846be3398adbe9506da7bdf18b",
+  "entries": {
+    "limaysaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Limaysaurus anatomy, specimens and classification (Wikipedia REST HTML)",
+          "url": "https://en.wikipedia.org/w/rest.php/v1/page/Limaysaurus/html"
+        },
+        {
+          "title": "Maniel and colleagues, Albian zircon U-Pb crystallization ages from Candeleros and Huincul tuffs (CONICET research abstract)",
+          "url": "https://bicyt.conicet.gov.ar/fichas/produccion/13239992"
+        }
+      ],
+      "fixes": [
+        "Replaced the unsupported viewing-direction detail with an explanation of single, unforked spines, consistent with the anatomy reference.",
+        "Clarified that the fossils came from Argentine Patagonia and replaced a vague grouping statement with an explanation of genus and the 2004 renaming.",
+        "Identified the ash-dating study as a 2026 result; its Candeleros age is 111.4 plus or minus 1.1 million years, supporting the rounded value without directly dating the skeleton.",
+        "Replaced especially weak quiz distractors while preserving the answer keys and evidence-based explanations."
+      ],
+      "uncertain": [
+        "The main skeleton's assignment near the top of Candeleros is qualified in the specimen account; the ash age must not be presented as the exact age of that individual.",
+        "The approximately 15-meter length is a reconstruction, and particular foods and individual variation remain unresolved."
+      ],
+      "level1Differences": []
+    },
+    "lingwulong": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Xu and colleagues, A new Middle Jurassic diplodocoid suggests an earlier dispersal and diversification of sauropod dinosaurs (2018)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6057878/fullTextXML"
+        },
+        {
+          "title": "Dai and colleagues, New macronarian from the Middle Jurassic of Chongqing, China (2022), discussion of the revised Lingwulong horizon",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9627447/fullTextXML"
+        },
+        {
+          "title": "Lingwulong discovery history and subsequent research (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Lingwulong"
+        }
+      ],
+      "fixes": [
+        "Removed certainty that the curved tooth series represents lower teeth: the original paper explicitly treats that identification as tentative.",
+        "Checked the 29-tooth arc, paddle-shaped middle-back spines and 25-bone tail series against the original description.",
+        "Replaced the community-summary citation in both levels with a later peer-reviewed paper that explicitly discusses reassignment from Yan'an to Zhiluo.",
+        "Improved quiz distractors without changing correct answer positions."
+      ],
+      "uncertain": [
+        "The original approximately 174-million-year estimate depends on a Yan'an assignment; the later paper discusses a younger Zhiluo assignment, so the exact age remains qualified.",
+        "The rounded snout is inferred from the tooth arrangement, and the precise dispersal route is unknown.",
+        "Retained the broader diplodocoid classification rather than presenting the original dicraeosaurid placement as settled."
+      ],
+      "level1Differences": []
+    },
+    "lirainosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Díez Díaz and colleagues, Juvenile and adult teeth of Lirainosaurus (Geobios abstract, 2012)",
+          "url": "https://www.em-consulte.com/article/732533/juvenile-and-adult-teeth-of-the-titanosaurian-dino"
+        },
+        {
+          "title": "Díez Díaz and colleagues, Appendicular skeleton and dermal armour of Lirainosaurus (Palaeontologia Electronica, 2013)",
+          "url": "https://palaeo-electronica.org/content/2013/502-lirainosaurus-new-material"
+        },
+        {
+          "title": "Lirainosaurus skeletal material and classification (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Lirainosaurus"
+        }
+      ],
+      "fixes": [
+        "Removed the unsupported implication that isolated unworn teeth establish their condition at the animal's death; the tooth study instead proposes unerupted or nonfunctional teeth.",
+        "Added the original skeletal study supporting a maximum estimated length around six meters and cataloguing the isolated remains.",
+        "Verified the sample exceeding 100 teeth, mostly sub-13-millimeter crowns, enamel differences and cautious interpretation of feeding-related wear.",
+        "Improved quiz distractors and reframed the tooth-count question so multiple crowns do not automatically imply a known number of juveniles."
+      ],
+      "uncertain": [
+        "Juvenile and adult identifications of the isolated teeth are interpretations of growth-related differences, not independently established ages.",
+        "Different microwear may reflect diet, feeding movements or both; it does not identify particular plants.",
+        "Total length remains an estimate reconstructed from incomplete material."
+      ],
+      "level1Differences": [
+        "In s5, replace 'They found backbones too' with 'They found backbone bones too' to avoid implying complete spinal columns. The 2013 Palaeontologia Electronica study lists individual neck, back and tail vertebrae among isolated remains, not complete backbones."
+      ]
+    },
+    "liubangosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Mo, Xu and Buffetaut, A New Eusauropod Dinosaur from the Lower Cretaceous of Guangxi Province, Southern China (2010 publisher abstract via Crossref)",
+          "url": "https://api.crossref.org/works/10.1111/j.1755-6724.2010.00331.x"
+        },
+        {
+          "title": "Liubangosaurus specimen measurements, discovery and competing classifications (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Liubangosaurus"
+        }
+      ],
+      "fixes": [
+        "Replaced the scanned-PDF citation with the independently readable original publisher abstract, which confirms five articulated dorsal vertebrae and the inverted-Y lamina.",
+        "Verified the tentative fifth-through-ninth dorsal positions, 710-millimeter height converted to 71 centimeters, and the presence of multiple sauropods in the quarry against the specimen account.",
+        "Replaced an absolute statement about unknown feeding mechanics with appropriately qualified uncertainty.",
+        "Revised misleading or implausible quiz distractors while retaining the correct answer positions."
+      ],
+      "uncertain": [
+        "Five trunk vertebrae do not establish total body length or exact neck reach; long-necked anatomy and plant eating are inferred from sauropod relationships.",
+        "Competing analyses give different placements, so the closest relatives remain unresolved.",
+        "The original description uses Napai Formation, while the later specimen account also uses Xinlong; the levels retain only the supported Early Cretaceous age and Guangxi location."
+      ],
+      "level1Differences": []
+    }
+  }
+}

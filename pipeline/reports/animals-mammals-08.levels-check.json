@@ -1,0 +1,132 @@
+{
+  "digest": "3b132e4ecb2d3c9958acaee28f26005cb0a7c5a32e65d13078ca6838a8ea972e",
+  "entries": {
+    "red-fox": {
+      "checked": true,
+      "sources": [
+        {"title": "Animal Diversity Web: Vulpes vulpes", "url": "https://animaldiversity.org/accounts/Vulpes_vulpes/"},
+        {"title": "Alaska Department of Fish and Game: Red Fox", "url": "https://www.adfg.alaska.gov/index.cfm?adfg=redfox.main"},
+        {"title": "Wikipedia: Red fox, introduction", "url": "https://en.wikipedia.org/wiki/Red_fox"},
+        {"title": "GBIF taxonomy match: Vulpes vulpes", "url": "https://api.gbif.org/v1/species/match?name=Vulpes+vulpes&rank=SPECIES&strict=true&kingdom=Animalia"}
+      ],
+      "fixes": [
+        "Reworded newborn care around blindness, nursing, and family food deliveries documented by Animal Diversity Web; removed details not established by the passages independently read.",
+        "Simplified the double-negative coat-color question and replaced weak distractors with coat-color misconceptions.",
+        "Made howWeKnow describe coat records, den observations, and comparisons between diet records.",
+        "Confirmed Vulpes vulpes, Mammalia, Carnivora, and Canidae against an exact accepted GBIF match."
+      ],
+      "uncertain": [],
+      "level1Differences": [
+        "Qualify Level 1's unqualified spring births and autumn departures by region. Animal Diversity Web documents geographically variable breeding dates and a range including introduced Australian populations; one seasonal calendar should not describe every population."
+      ]
+    },
+    "gorilla": {
+      "checked": true,
+      "sources": [
+        {"title": "Smithsonian's National Zoo: Western lowland gorilla", "url": "https://nationalzoo.si.edu/animals/western-lowland-gorilla"},
+        {"title": "Wikipedia: Gorilla", "url": "https://en.wikipedia.org/wiki/Gorilla"},
+        {"title": "GBIF taxonomy match: Gorilla", "url": "https://api.gbif.org/v1/species/match?name=Gorilla&rank=GENUS&strict=true&kingdom=Animalia"}
+      ],
+      "fixes": [
+        "Made Level 2 howWeKnow identify infant observations and comparisons of diets between forests.",
+        "Retained genus-wide coverage of eastern and western gorillas and the distinction between Bwindi and Virunga diets; the independently read gorilla overview supports these comparisons.",
+        "Verified the approximately 2.6-meter male arm span in the gorilla overview and the western lowland gestation estimate in the Smithsonian account.",
+        "Confirmed Gorilla as a genus in Mammalia, Primates, and Hominidae against GBIF."
+      ],
+      "uncertain": [],
+      "level1Differences": [
+        "Change 'A grown male is called a silverback' to specify a fully mature male. The Smithsonian distinguishes sexually mature blackbacks, approximately eight to twelve years old, from fully adult silverbacks.",
+        "Qualify the nightly nest statement for infants. The Smithsonian says infants share their mothers' nests rather than each building a separate nest."
+      ]
+    },
+    "sloth": {
+      "checked": true,
+      "sources": [
+        {"title": "Smithsonian's National Zoo: Two-toed sloth", "url": "https://nationalzoo.si.edu/animals/linnes-two-toed-sloth"},
+        {"title": "Wikipedia: Sloth", "url": "https://en.wikipedia.org/wiki/Sloth"},
+        {"title": "NCBI Taxonomy: Folivora", "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=taxonomy&id=948953"},
+        {"title": "GBIF taxonomy match: Bradypus variegatus", "url": "https://api.gbif.org/v1/species/match?name=Bradypus+variegatus&rank=SPECIES&strict=true&kingdom=Animalia"},
+        {"title": "GBIF taxonomy match: Choloepus didactylus", "url": "https://api.gbif.org/v1/species/match?name=Choloepus+didactylus&rank=SPECIES&strict=true&kingdom=Animalia"},
+        {"title": "Suutari et al.: Molecular evidence for a diverse green algal community growing in the hair of sloths and a specific association with Trichophilus welckeri", "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=2858742"}
+      ],
+      "fixes": [
+        "Retained coverage of both living tree-sloth groups, not just the brown-throated sloth; NCBI verifies Folivora within Mammalia and Pilosa, while GBIF confirms more than one family.",
+        "Separated the group-name explanation from the order relationship to introduce one idea at a time.",
+        "Added independently read primary microscopy and genetic evidence: the Suutari study examined hair from 71 sloths and detected green algae visually or microscopically in 52 samples.",
+        "Replaced the species-specific hair-algae example with two-toed sloth hair grooves supported by the primary study, and added that study to both levels' sources.",
+        "Reworked howWeKnow around actual sample examinations and the distinction between finding algae and testing predator detection."
+      ],
+      "uncertain": [
+        "The Suutari study treats camouflage benefits as a hypothesis with little supporting evidence at publication. Hair samples establish algal presence but do not themselves test predator detection; both levels retain cautious wording.",
+        "The sloth overview reports inadequate full-lifespan data for wild two-toed sloths. The Smithsonian's 49-year individual in human care is not a wild average.",
+        "GBIF places Choloepus didactylus in Megalonychidae, while the modern classification summarized in the sloth overview uses Choloepodidae. The family field remains 'multiple', which is valid under either treatment."
+      ],
+      "level1Differences": [
+        "Change the Wikipedia target from Brown-throated sloth to Sloth, or explicitly label the species as an example. Level 1 discusses both two-toed and three-toed sloths, which NCBI and GBIF place across a broader group.",
+        "Soften 'The green color helps the sloth hide among leaves' to a possible camouflage benefit. The independently read Suutari study explicitly distinguishes the popular camouflage explanation from demonstrated benefits."
+      ]
+    },
+    "bat": {
+      "checked": true,
+      "sources": [
+        {"title": "Animal Diversity Web: Chiroptera", "url": "https://animaldiversity.org/accounts/Chiroptera/"},
+        {"title": "Wikipedia: Bat, fossil history and echolocation", "url": "https://en.wikipedia.org/wiki/Bat"},
+        {"title": "Wikipedia: Indian flying fox", "url": "https://en.wikipedia.org/wiki/Indian_flying_fox"},
+        {"title": "GBIF taxonomy match: Chiroptera", "url": "https://api.gbif.org/v1/species/match?name=Chiroptera&rank=ORDER&strict=true&kingdom=Animalia"}
+      ],
+      "fixes": [
+        "Retained order-wide bat coverage and used the Indian flying fox only as an explicitly named example; its approximately 1.2-1.5-meter wingspan is supported by the independently read species account.",
+        "Replaced implausible pollination, pup-care, and hibernation distractors while preserving the answer positions.",
+        "Changed the unresolved question to the origin of voice-box echolocation, avoiding an assumption that all sound-based navigation arose after flight.",
+        "Made Level 2 howWeKnow describe skeletal comparisons and observations of tree-roosting flying foxes.",
+        "Confirmed Chiroptera as an order within Mammalia; retained 'multiple' for family because the page covers the whole order."
+      ],
+      "uncertain": [
+        "The bat overview describes competing hypotheses for the origin or loss of voice-box echolocation. The approximately 52-million-year-old flight-capable fossil does not settle that evolutionary history.",
+        "Animal Diversity Web's bat account uses older species counts and suborder terminology. Those dated counts and divisions were not adopted."
+      ],
+      "level1Differences": [
+        "Change the Wikipedia target from Indian flying fox to Bat, or explicitly identify the flying fox as one example. Level 1 covers many diets, roosts, and echolocation behaviors across Chiroptera.",
+        "Qualify the single 'omnivore' diet label as variable among species. Animal Diversity Web documents insect specialists, fruit eaters, nectar feeders, and other diets; the whole order's menu does not make every bat an omnivore."
+      ]
+    },
+    "sea-otter": {
+      "checked": true,
+      "sources": [
+        {"title": "Animal Diversity Web: Enhydra lutris", "url": "https://animaldiversity.org/accounts/Enhydra_lutris/"},
+        {"title": "Wikipedia: Sea otter", "url": "https://en.wikipedia.org/wiki/Sea_otter"},
+        {"title": "GBIF taxonomy match: Enhydra lutris", "url": "https://api.gbif.org/v1/species/match?name=Enhydra+lutris&rank=SPECIES&strict=true&kingdom=Animalia"}
+      ],
+      "fixes": [
+        "Replaced the narrow five-to-six-month maternal-care statement with a qualified six-to-eight-month estimate, supported by Animal Diversity Web's dependence account and the sea otter overview.",
+        "Replaced implausible quiz distractors about fur, rock use, and kelp with relevant misconceptions.",
+        "Made howWeKnow distinguish fur studies and feeding observations from the summarized otter-urchin-kelp relationship.",
+        "Verified the approximate 100,000 hairs per square centimeter against Animal Diversity Web and retained locally qualified kelp effects.",
+        "Confirmed Enhydra lutris, Mammalia, Carnivora, and Mustelidae against an exact accepted GBIF match."
+      ],
+      "uncertain": [
+        "Care and nursing duration vary. Animal Diversity Web itself gives both five-to-six-month residence and six-to-eight-month dependence estimates, while the overview reports population-dependent nursing ranges; the revised sentence is not a universal deadline."
+      ],
+      "level1Differences": []
+    },
+    "walrus": {
+      "checked": true,
+      "sources": [
+        {"title": "Animal Diversity Web: Odobenus rosmarus", "url": "https://animaldiversity.org/accounts/Odobenus_rosmarus/"},
+        {"title": "Alaska Department of Fish and Game: Walrus", "url": "https://www.adfg.alaska.gov/index.cfm?adfg=walrus.main"},
+        {"title": "Wikipedia: Walrus", "url": "https://en.wikipedia.org/wiki/Walrus"},
+        {"title": "GBIF taxonomy match: Odobenus rosmarus", "url": "https://api.gbif.org/v1/species/match?name=Odobenus+rosmarus&rank=SPECIES&strict=true&kingdom=Animalia"}
+      ],
+      "fixes": [
+        "Corrected suction mechanics from lowering the tongue to sealing the lips and pulling the tongue backward, as described by Alaska Fish and Game and the walrus overview.",
+        "Replaced a narrow newborn mass range with Animal Diversity Web's approximate 60-kilogram average; Alaska's approximately 140-pound Pacific calf estimate is consistent with that rounded scale.",
+        "Improved the cloudy-water quiz distractors and made howWeKnow describe movement and feeding observations.",
+        "Confirmed Odobenus rosmarus, Mammalia, Carnivora, and Odobenidae against an exact accepted GBIF match."
+      ],
+      "uncertain": [
+        "Reported newborn masses vary with source and scope: the walrus overview includes both 33-85 and 45-75 kilogram ranges. The revised text uses an approximate average instead of implying a fixed species-wide range."
+      ],
+      "level1Differences": []
+    }
+  }
+}

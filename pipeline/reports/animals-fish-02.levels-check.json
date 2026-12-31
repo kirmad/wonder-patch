@@ -1,0 +1,253 @@
+{
+  "digest": "a1a0e9e81343a86bf068feca6bc77ae599a561e531cce1e7acb05e5b8f43816c",
+  "entries": {
+    "salmon": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Sockeye Salmon",
+          "url": "https://www.fisheries.noaa.gov/species/sockeye-salmon"
+        },
+        {
+          "title": "NOAA Fisheries: Atlantic Salmon",
+          "url": "https://www.fisheries.noaa.gov/species/atlantic-salmon"
+        },
+        {
+          "title": "WoRMS REST: Salmo salar classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Salmo%20salar?like=false&marine_only=false"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Oncorhynchus nerka",
+          "url": "https://api.gbif.org/v1/species/match?name=Oncorhynchus%20nerka"
+        }
+      ],
+      "fixes": [
+        "Reworded the anadromous glossary definition so a freshwater breeding return does not imply the fish's life ends there; NOAA documents repeat spawning in Atlantic salmon.",
+        "Preserved the broad salmon scope and scientific name multiple: the independently checked sockeye and Atlantic examples share Salmoniformes and Salmonidae."
+      ],
+      "uncertain": [
+        "Class rank is convention-dependent: NOAA uses Actinopterygii, while WoRMS returns Teleostei. The science field consistently follows the WoRMS class convention.",
+        "The runoff-and-homing open question is a research question, not an established effect; NOAA supports chemical imprinting but does not resolve that proposed relationship."
+      ],
+      "level1Differences": [
+        "Broaden 'They hatch in cool, clear streams' to freshwater spawning habitats that can include lakes: NOAA explicitly lists sockeye hatching in streams, rivers, or lakes.",
+        "Make the ocean-growth pattern conditional rather than universal: NOAA identifies kokanee sockeye populations that remain in fresh water throughout life."
+      ]
+    },
+    "rainbow-trout": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "University of Michigan Animal Diversity Web: Oncorhynchus mykiss",
+          "url": "https://animaldiversity.org/accounts/Oncorhynchus_mykiss/"
+        },
+        {
+          "title": "FishBase: Oncorhynchus mykiss",
+          "url": "https://www.fishbase.se/summary/Oncorhynchus-mykiss.html"
+        },
+        {
+          "title": "PLOS ONE: Age at release affects developmental physiology and sex-specific phenotypic diversity of hatchery steelhead trout",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0315016"
+        },
+        {
+          "title": "WoRMS REST: Oncorhynchus mykiss classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Oncorhynchus%20mykiss?like=false&marine_only=false"
+        }
+      ],
+      "fixes": [
+        "Replaced the NOAA steelhead citation, which did not yield readable species evidence, with independently read FishBase material; replaced the size comparison with documented marine feeding.",
+        "Removed an unnecessary exact parr-mark count because ADW and FishBase give different ranges; retained the supported explanation of variable juvenile markings.",
+        "Qualified the ADW gravel-residence estimate rather than presenting it as a fixed developmental schedule.",
+        "Improved two Level 2 quiz distractor sets and updated the evidence descriptions.",
+        "Verified the six-year hatchery comparison, age-one versus age-two groups, and gill-enzyme measurements in the original PLOS paper; retained the limit against generalizing to wild fish."
+      ],
+      "uncertain": [
+        "The combined effects of warmer summers and lower flows on wild migration decisions are not resolved by the cited hatchery study; the open question does not claim a direction of effect."
+      ],
+      "level1Differences": [
+        "Qualify the opening pink-stripe description: ADW describes variable stripe intensity and silvery ocean-going steelhead, while FishBase notes that the sea-run form lacks the conspicuous stripe.",
+        "Distinguish yolk-fed hatchlings from fry that emerge from gravel; ADW describes an initial sheltered stage sustained by attached yolk."
+      ]
+    },
+    "catfish": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "University of Michigan Animal Diversity Web: Ictalurus punctatus",
+          "url": "https://animaldiversity.org/accounts/Ictalurus_punctatus/"
+        },
+        {
+          "title": "University of Michigan Animal Diversity Web: Silurus glanis",
+          "url": "https://animaldiversity.org/accounts/Silurus_glanis/"
+        },
+        {
+          "title": "Florida Museum: Channel Catfish",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/ictalurus-punctatus/"
+        },
+        {
+          "title": "FishBase: Ictalurus punctatus",
+          "url": "https://www.fishbase.se/summary/Ictalurus-punctatus.html"
+        },
+        {
+          "title": "FishBase: Ariopsis felis",
+          "url": "https://www.fishbase.se/summary/Ariopsis-felis.html"
+        },
+        {
+          "title": "FishBase: Synodontis nigriventris",
+          "url": "https://www.fishbase.se/summary/Synodontis-nigriventris.html"
+        },
+        {
+          "title": "WoRMS REST: Siluriformes classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Siluriformes?like=false&marine_only=false"
+        }
+      ],
+      "fixes": [
+        "Replaced the unsupported 2.4-3 millimeter egg range with the Florida Museum's reported average diameter of 3.2 millimeters, explicitly identifying the source and statistic.",
+        "Corrected howWeKnow: the measured egg diameter comes from the Florida Museum account, not the ADW account.",
+        "Replaced the egg-fanning passage with independently documented male nest defense; synchronized both quizzes and the Level 2 glossary with that evidence.",
+        "Verified the order-wide scope rather than narrowing Catfish to wels: checked examples belong to Ictaluridae, Siluridae, Ariidae, and Mochokidae, supporting family multiple."
+      ],
+      "uncertain": [
+        "ADW documents wels tracking prey in darkness but does not determine the relative contributions of chemical trails and water-motion sensing in wild rivers; the open question preserves that distinction."
+      ],
+      "level1Differences": [
+        "Qualify the single omnivore diet label for this order-wide entry: ADW identifies wels as carnivorous and channel catfish as omnivorous, so one feeding category does not describe every catfish."
+      ]
+    },
+    "piranha": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Smithsonian National Zoo: Red-bellied Piranha",
+          "url": "https://nationalzoo.si.edu/animals/red-bellied-piranha"
+        },
+        {
+          "title": "FishBase: Pygocentrus nattereri",
+          "url": "https://www.fishbase.se/summary/Pygocentrus-nattereri.html"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Serrasalmus rhombeus",
+          "url": "https://api.gbif.org/v1/species/match?name=Serrasalmus%20rhombeus"
+        },
+        {
+          "title": "WoRMS REST: Pygocentrus nattereri classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Pygocentrus%20nattereri?like=false&marine_only=false"
+        },
+        {
+          "title": "Biology Letters: Safety in numbers? Shoaling behaviour of the Amazonian red-bellied piranha",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1626212/"
+        },
+        {
+          "title": "Scientific Reports: Interspecific variation of warning calls in piranhas: a comparative analysis",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5080574/fullTextXML"
+        },
+        {
+          "title": "Wikipedia MediaWiki API: Piranha taxonomy and ecology",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Piranha&format=json"
+        }
+      ],
+      "fixes": [
+        "Replaced inaccessible publisher links with the independently read PMC article and Europe PMC full text; replaced the unread black-piranha citation with its checked GBIF record.",
+        "Separated the eight-species call-recording result from the swim-bladder mechanism and revised howWeKnow to avoid implying eight new anatomical examinations.",
+        "Revised the final reasoning question to compare mechanism evidence with acoustic similarities rather than overstate what was directly examined.",
+        "Verified alternating-side tooth replacement in FishBase, group sizes of two and eight in the original predator experiment, and the Serrasalmidae scope across the two named genera."
+      ],
+      "uncertain": [
+        "The Smithsonian describes a possible breeding-season link rather than a settled universal rule; both levels retain that uncertainty.",
+        "The Level 1 mostly-plant statement needs a named species and context. The independently read overview describes seed-heavy diets in a small Serrasalmus serrulatus sample as uncertain, not a general rule for piranhas.",
+        "The shoaling paper explicitly proposes testing the effect of physical cover; the forest-cover open question remains a hypothesis, not a demonstrated outcome."
+      ],
+      "level1Differences": [
+        "Make nesting claims species-specific and identify the male red-bellied piranha as nest builder, as the Smithsonian does, rather than implying identical behavior across all piranhas.",
+        "Qualify 'Eggs hatch in just a few days' by species and conditions: FishBase reports nine to ten days for red-bellied piranhas, so the existing short deadline should not be universal."
+      ]
+    },
+    "electric-eel": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Smithsonian National Zoo: Electric Eel",
+          "url": "https://nationalzoo.si.edu/animals/electric-eel"
+        },
+        {
+          "title": "Nature Communications: Unexpected species diversity in electric eels with a description of the strongest living bioelectricity generator",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6736962/fullTextXML"
+        },
+        {
+          "title": "Frontiers in Integrative Neuroscience: The Astonishing Behavior of Electric Eels",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6646469/fullTextXML"
+        },
+        {
+          "title": "Wikipedia: Electric eel, electric-organ structure and locomotion",
+          "url": "https://en.wikipedia.org/wiki/Electric_eel"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Electrophorus",
+          "url": "https://api.gbif.org/v1/species/match?name=Electrophorus"
+        },
+        {
+          "title": "WoRMS REST: Electrophorus electricus classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Electrophorus%20electricus?like=false&marine_only=false"
+        }
+      ],
+      "fixes": [
+        "Corrected the hunting explanation: brief high-voltage bursts reveal prey through twitches, while rapidly repeated strong pulses activate motor nerves and sustain muscle contraction; the latter need not have higher voltage.",
+        "Clarified that electrocyte voltages combine with coordinated firing and matching cell orientation; made the first explanation of voltage plainer.",
+        "Limited Level 2 foam-nest behavior to some populations rather than implying that breeding observations cover every electric eel species.",
+        "Added the documented family-classification alternative to Level 3 while retaining the GBIF-supported Gymnotidae science value.",
+        "Replaced unread FishBase and blocked publisher citations with independently read primary-study and review copies, and improved Level 2 distractors.",
+        "Verified the three-species revision and the single-individual 860-volt measurement in the 2019 primary study; retained their correct date and scope."
+      ],
+      "uncertain": [
+        "Family placement differs among reputable references: GBIF uses Gymnotidae, WoRMS uses Electrophoridae, and the primary species paper discusses both. This is a classification convention, not evidence for extra species.",
+        "The Smithsonian notes conflicting reports of batch versus simultaneous egg release. Older genus-wide breeding accounts cannot establish a single pattern for all three currently recognized species."
+      ],
+      "level1Differences": [
+        "Broaden the habitat description beyond muddy, slow water: the 2019 species study documents upland shield rivers and streams, including rocky, oxygenated settings, as well as Amazon lowlands.",
+        "Limit the foamy-nest account to observed populations rather than implicitly applying it to every Electrophorus species; breeding patterns remain incompletely established across the revised genus."
+      ]
+    },
+    "betta-fish": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "University of Michigan Animal Diversity Web: Betta splendens",
+          "url": "https://animaldiversity.org/accounts/Betta_splendens/"
+        },
+        {
+          "title": "FishBase: Betta splendens",
+          "url": "https://www.fishbase.se/summary/Betta-splendens.html"
+        },
+        {
+          "title": "Science Advances: The genetic architecture of phenotypic diversity in the Betta fish",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9491723/"
+        },
+        {
+          "title": "PeerJ: Exploring freshwater soundscapes of tropical marshland habitats in Southeast Asia",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11737339/fullTextXML"
+        },
+        {
+          "title": "WoRMS REST: Betta splendens classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Betta%20splendens?like=false&marine_only=false"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Betta splendens",
+          "url": "https://api.gbif.org/v1/species/match?name=Betta%20splendens"
+        }
+      ],
+      "fixes": [
+        "Replaced the genetics and habitat citations with independently read open copies and accurate study titles.",
+        "Improved Level 2 distractors and the Level 3 genetics question so the alternatives address growth conditions or evidence limits rather than unrelated traits.",
+        "Verified 727 domesticated genomes, the kcnj15-associated long-fin region, and ancestry involving related wild species in the original genetics study.",
+        "Verified that the habitat study sampled five Thai locations; retained the species-specific Betta splendens focus and did not generalize bubble nesting to the whole Betta genus."
+      ],
+      "uncertain": [
+        "GBIF's backbone returns the older broad order Perciformes; independently read FishBase and WoRMS both support the retained Anabantiformes and Osphronemidae classification.",
+        "The sources do not settle which seasonal habitat features best predict wild bubble-nest survival; the open question is not a reported study result."
+      ],
+      "level1Differences": [
+        "Restrict 'big, flowing fins' to long-finned pet forms rather than bettas generally: ADW and the genetics study document selective breeding and differences among domesticated appearances."
+      ]
+    }
+  }
+}

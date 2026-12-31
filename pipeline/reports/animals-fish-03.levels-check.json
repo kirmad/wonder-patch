@@ -1,0 +1,144 @@
+{
+  "digest": "d6af24e55184099eb26f9ed2cc3ff2518ff67cde2f1fa29cf58e671607e4898e",
+  "entries": {
+    "goldfish": {
+      "checked": true,
+      "sources": [
+        {"title": "USGS: Goldfish species profile", "url": "https://nas.er.usgs.gov/queries/factsheet.aspx?SpeciesID=508"},
+        {"title": "FishBase: Carassius auratus", "url": "https://www.fishbase.se/summary/Carassius-auratus.html"},
+        {"title": "University of Michigan Animal Diversity Web: Carassius auratus", "url": "https://animaldiversity.org/accounts/Carassius_auratus/"},
+        {"title": "Europe PMC: Goldfish domestication studies, including the 2020 evolutionary-origin study abstract", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3Agoldfish%20AND%20TITLE%3Adomestication&format=json&resultType=core"},
+        {"title": "WoRMS: Carassius auratus classification", "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Carassius%20auratus?like=false&marine_only=false"}
+      ],
+      "fixes": [
+        "Clarified that the university account's two-to-nine-day hatching range is not a fixed deadline; FishBase independently supports sticky eggs and repeated spawning.",
+        "Reworked reasoning questions to distinguish attachment evidence, inherited differences, and DNA associations from proof of causation; improved a Level 2 egg-location distractor.",
+        "Replaced the speculative pond-restoration question with unresolved genetic causes of body variation, consistent with the 2020 study's association and candidate-gene evidence.",
+        "Verified the study year and its comparison of 185 goldfish variants with 16 wild crucian carp against the independently read abstract; retained the supported numbers."
+      ],
+      "uncertain": [
+        "The genomics study identifies associations and a candidate causal gene, not causes for every body feature. Its abstract was read; the attempted full-text endpoint returned an error.",
+        "USGS and the university account differ on typical longevity and some other details outside this lesson. No precise typical lifespan or disputed salinity units were added."
+      ],
+      "level1Differences": []
+    },
+    "archerfish": {
+      "checked": true,
+      "sources": [
+        {"title": "Wikipedia: Archerfish", "url": "https://en.wikipedia.org/wiki/Archerfish"},
+        {"title": "Wikipedia: Banded archerfish", "url": "https://en.wikipedia.org/wiki/Banded_archerfish"},
+        {"title": "FishBase: Toxotes jaculatrix", "url": "https://www.fishbase.se/summary/Toxotes-jaculatrix.html"},
+        {"title": "Discrimination of human faces by archerfish: full text", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4895153/fullTextXML"},
+        {"title": "WoRMS: Toxotes jaculatrix classification", "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Toxotes%20jaculatrix?like=false&marine_only=false"}
+      ],
+      "fixes": [
+        "Kept the family-wide scope and scientific name 'multiple'; independently verified Toxotidae, Carangiformes, and Teleostei through the banded species' WoRMS lineage.",
+        "Replaced thin life-history material with explicitly uncertain banded-archerfish breeding information and species-scoped observational learning described in the banded account.",
+        "Clarified that face experiments tested trained image discrimination in largescale archerfish, not recognition of people in the wild; identified 18 images as unfamiliar test faces.",
+        "Revised weak distractors and made the channel question an evidence-based test of jet formation.",
+        "Replaced the observational-learning open question with the face study's explicit unresolved issue of which visual features individual fish use; added the banded account to Level 2 sources."
+      ],
+      "uncertain": [
+        "Wild banded archerfish breeding remains poorly documented, and migration to saltwater reefs for spawning is unconfirmed in the independently read species account.",
+        "Evidence about learning and face discrimination comes from named species and does not establish identical abilities or developmental timing throughout Toxotidae.",
+        "The original moving-target study could not be read through its DOI landing page; that learning claim is supported here by the independently read Wikipedia synthesis, not a claimed primary-paper inspection."
+      ],
+      "level1Differences": [
+        "Qualify the roughly 20-centimeter size and broad salinity tolerance as banded-archerfish examples, not family-wide rules. FishBase gives these species-specific details, while the family account says most archerfish live in fresh water.",
+        "The family-wide statement that mothers lay thousands of floating eggs needs a species-specific breeding reference. FishBase's independently read summary does not establish floating eggs, and the banded account explicitly describes breeding knowledge as limited.",
+        "Identify the human-face experiment as trained largescale archerfish distinguishing photographs. The independently read 2016 paper does not demonstrate recognition of people in natural settings."
+      ]
+    },
+    "sturgeon": {
+      "checked": true,
+      "sources": [
+        {"title": "NOAA Fisheries: Atlantic sturgeon", "url": "https://www.fisheries.noaa.gov/species/atlantic-sturgeon"},
+        {"title": "Wikipedia: Sturgeon", "url": "https://en.wikipedia.org/wiki/Sturgeon"},
+        {"title": "Wikipedia: White sturgeon", "url": "https://en.wikipedia.org/wiki/White_sturgeon"},
+        {"title": "WoRMS: Acipenseridae classification", "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Acipenseridae?like=false&marine_only=false"}
+      ],
+      "fixes": [
+        "Replaced 'backbone' in the tail explanation and glossary with the body's supporting rod, avoiding an ordinary bony-backbone implication for sturgeon; the family account describes a persistent notochord.",
+        "Added NOAA's population-specific maturity ranges: about 22-34 years in the Saint Lawrence River and 5-19 years in South Carolina, with temperature-related variation.",
+        "Explained scutes directly in Level 2 and removed unexplained 'lineages' from the fossil discussion.",
+        "Strengthened dam, ancestry, and egg-attachment distractors while preserving answer positions and species-specific migration examples.",
+        "Retained the supported 94-100-million-year fossil age and distinguished family-level material from white and Atlantic sturgeon examples."
+      ],
+      "uncertain": [
+        "Chondrostei is the class in the independently checked WoRMS scheme; other references rank it below Actinopterygii. The output consistently retains the WoRMS rank.",
+        "Maturity, hatching time, and marine movements differ among species and populations. The open question concerns unresolved survival conditions in dammed white-sturgeon rivers, not an established universal requirement."
+      ],
+      "level1Differences": [
+        "Qualify the one-to-two-week hatching statement by species and temperature. The independently read white-sturgeon account reports approximately 3-13 days, including much faster hatching.",
+        "Clarify the water type in 'rivers or rocky shores' so it does not imply marine spawning. NOAA specifically places Atlantic sturgeon spawning in freshwater river reaches; a shore-spawning example would need to identify the relevant freshwater species and habitat."
+      ]
+    },
+    "clownfish": {
+      "checked": true,
+      "sources": [
+        {"title": "University of Michigan Animal Diversity Web: Amphiprion ocellaris", "url": "https://animaldiversity.org/accounts/Amphiprion_ocellaris/"},
+        {"title": "Wikipedia: Ocellaris clownfish", "url": "https://en.wikipedia.org/wiki/Ocellaris_clownfish"},
+        {"title": "WoRMS: Amphiprion ocellaris classification", "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Amphiprion%20ocellaris?like=false&marine_only=false"}
+      ],
+      "fixes": [
+        "Restored 'white' in the Level 2 description of the three bands and made mucus protection explicitly concern anemone stings.",
+        "Separated the incubation measurement from its temperature mechanism: the university account gives six to eight days generally and longer incubation in cooler water.",
+        "Added the social mechanism of larger fish suppressing breeding by lower-ranked fish, supported by the university account.",
+        "Reworked quiz options and questions around host shelter, predicted rank changes, and temperature effects rather than implausible alternatives or simple recall.",
+        "Refined the open question to the relative influence of host scents and competition, rather than suggesting that no host-finding cues are known."
+      ],
+      "uncertain": [
+        "The university source distinguishes species-specific observations from reproductive behavior summarized across anemonefishes; the incubation statement preserves that scope.",
+        "WoRMS gives the placement as 'Ovalentaria incertae sedis', indicating an unresolved order-level placement rather than a confidently resolved conventional order.",
+        "The university account treats increased water circulation as a possible host benefit; the lesson retains that qualification instead of presenting it as established for every partnership."
+      ],
+      "level1Differences": [
+        "Clarify 'All clownfish begin life as males' as the first functional reproductive phase, not male reproductive function at hatching. The university account distinguishes nonbreeding juveniles from the breeding male and describes an immature fish taking the male role.",
+        "Keep the orange, three-banded animal explicitly identified as the ocellaris example. The university account also records dark-bodied individuals of this same species, so the color is not universal."
+      ]
+    },
+    "blue-tang": {
+      "checked": true,
+      "sources": [
+        {"title": "FishBase: Paracanthurus hepatus", "url": "https://www.fishbase.se/summary/Paracanthurus-hepatus.html"},
+        {"title": "Wikipedia: Paracanthurus", "url": "https://en.wikipedia.org/wiki/Paracanthurus"},
+        {"title": "University of Michigan Animal Diversity Web: Paracanthurus hepatus", "url": "https://animaldiversity.org/accounts/Paracanthurus_hepatus/"},
+        {"title": "WoRMS: Paracanthurus hepatus classification", "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Paracanthurus%20hepatus?like=false&marine_only=false"}
+      ],
+      "fixes": [
+        "Used the university account's approximately 26-hour hatching report instead of a precise 24-hour statement; retained the compatible Level 2 approximation of about a day.",
+        "Separated the hatching observation from the plain-language definition of larvae and added the independently read university source.",
+        "Replaced repetitive Level 3 defense material with the supported mechanism of bracing a spine against coral while sheltering.",
+        "Revised distractors and added an oil-volume comparison that tests buoyancy while controlling water movement and egg age.",
+        "Verified the Indo-Pacific species identification, 2-40-meter depth range, approximately 0.8-millimeter eggs, and distinction from the Atlantic blue tang."
+      ],
+      "uncertain": [
+        "FishBase emphasizes zooplankton with occasional algae, while the university account emphasizes grazing. The lessons state both foods without assigning a universal dietary proportion.",
+        "Hatching times are reported observations, not a guarantee under all conditions. The ability to replace lost branching-coral shelter remains an open question, not an established adaptation."
+      ],
+      "level1Differences": []
+    },
+    "butterflyfish": {
+      "checked": true,
+      "sources": [
+        {"title": "FishBase: Chaetodon auriga", "url": "https://www.fishbase.se/summary/Chaetodon-auriga.html"},
+        {"title": "Wikipedia: Butterflyfish", "url": "https://en.wikipedia.org/wiki/Butterflyfish"},
+        {"title": "Wikipedia: Threadfin butterflyfish", "url": "https://en.wikipedia.org/wiki/Threadfin_butterflyfish"},
+        {"title": "WoRMS: Chaetodontidae classification", "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Chaetodontidae?like=false&marine_only=false"}
+      ],
+      "fixes": [
+        "Removed the Level 2 quiz's implied certainty that an eyespot fools a hunter; it now asks what observation could test an effect on aim.",
+        "Improved snout and diet distractors and replaced the current question with a direct test of movement between reefs.",
+        "Preserved the family-wide scientific name 'multiple', using threadfin butterflyfish only as a named example with a broader diet and habitat range.",
+        "Independently checked the armored tholichthys stage, typical size range, threadfin diet, and regional absence of the dorsal eyespot in Red Sea fish."
+      ],
+      "uncertain": [
+        "Taxonomic treatments differ: the independently checked WoRMS record uses Chaetodontiformes, whereas FishBase and the current Wikipedia family account use an expanded Acanthuriformes. The output retains the WoRMS scheme.",
+        "The sources read establish eye-like markings, not a universal predator-confusion effect. Attempts to read original eyespot publications were blocked or unavailable, so no primary experimental result is claimed."
+      ],
+      "level1Differences": [
+        "Qualify 'The fake eye can confuse a hungry hunter' and the matching quiz explanation as a proposed function, not a demonstrated family-wide result. The independently read family and threadfin accounts document markings and regional variation but do not establish that behavioral effect."
+      ]
+    }
+  }
+}

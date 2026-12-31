@@ -1,0 +1,199 @@
+{
+  "digest": "e89c0229109c4905e1683a76d2be1afa71fa500ffa9fc8f9e072eea99fbe9bb2",
+  "entries": {
+    "king-penguin": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian Antarctic Program: King penguin",
+          "url": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/king-penguin/"
+        },
+        {
+          "title": "Animal Diversity Web: Aptenodytes patagonicus",
+          "url": "https://animaldiversity.org/accounts/Aptenodytes_patagonicus/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Aptenodytes patagonicus",
+          "url": "https://api.gbif.org/v1/species/match?strict=true&name=Aptenodytes%20patagonicus"
+        },
+        {
+          "title": "Wikipedia MediaWiki extract: King penguin",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=King_penguin"
+        }
+      ],
+      "fixes": [
+        "GBIF independently confirms Aptenodytes patagonicus, Aves, Sphenisciformes and Spheniscidae; the existing single-species scope is correct.",
+        "Clarified that ADW's reported 322-meter dive establishes neither a typical depth nor an absolute limit; Wikipedia reports a deeper record.",
+        "Replaced a recall-like incubation question with a tradeoff question about keeping an egg warm while feeding at sea; strengthened alternative answers.",
+        "Rewrote evidence summaries around observed incubation, call analysis and seasonal chick growth, supported by ADW and the Australian Antarctic Program."
+      ],
+      "uncertain": [
+        "ADW presents possible functions of the ultraviolet bill stripe as hypotheses; the text correctly leaves its full role unresolved.",
+        "Breeding-cycle estimates use different endpoints across sources; the retained 13-to-16-month figure explicitly follows the Australian Antarctic Program and includes the pre-moult period.",
+        "The institutional accounts emphasize snow-free breeding ground, but Wikipedia explicitly describes ice-sliding and includes krill in the diet; those Level 1 statements were not treated as disproved."
+      ],
+      "level1Differences": []
+    },
+    "mallard": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "National Audubon Society: Mallard",
+          "url": "https://www.audubon.org/field-guide/bird/mallard"
+        },
+        {
+          "title": "Animal Diversity Web: Anas platyrhynchos",
+          "url": "https://animaldiversity.org/accounts/Anas_platyrhynchos/"
+        },
+        {
+          "title": "RSPB: Mallard",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/mallard"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Anas platyrhynchos",
+          "url": "https://api.gbif.org/v1/species/match?strict=true&name=Anas%20platyrhynchos"
+        }
+      ],
+      "fixes": [
+        "GBIF independently confirms Anas platyrhynchos, Aves, Anseriformes and Anatidae; the existing single-species scope is correct.",
+        "Replaced implausible camouflage and tail-feeding distractors with relevant alternatives; improved the winter-count question by contrasting realistic but confounded study designs.",
+        "Rewrote evidence summaries to distinguish early self-feeding from first flight at 52 to 60 days, as reported by Audubon.",
+        "Added the independently read RSPB account to both levels; it directly supports the distinction between resident and migrating mallards."
+      ],
+      "uncertain": [
+        "ADW reports incubation around 26 to 28 days, while Audubon gives 23 to 30 days; retained the explicitly attributed ADW estimate rather than implying an exact deadline."
+      ],
+      "level1Differences": []
+    },
+    "mute-swan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "National Audubon Society: Mute Swan",
+          "url": "https://www.audubon.org/field-guide/bird/mute-swan"
+        },
+        {
+          "title": "Animal Diversity Web: Cygnus olor",
+          "url": "https://animaldiversity.org/accounts/Cygnus_olor/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Cygnus olor",
+          "url": "https://api.gbif.org/v1/species/match?strict=true&name=Cygnus%20olor"
+        }
+      ],
+      "fixes": [
+        "GBIF independently confirms Cygnus olor, Aves, Anseriformes and Anatidae; the existing single-species scope is correct.",
+        "Restricted the orange-bill identification sentence to adults, consistent with Audubon's description of gray-billed young.",
+        "Added a plain-language explanation of mechanical sound to deepen the distinction between wing noise and vocal sounds.",
+        "Revised quiz alternatives and evidence comparisons, including seasonal controls for grazing observations; retained the Audubon- and ADW-supported feeding, nesting and sound claims."
+      ],
+      "uncertain": [
+        "ADW gives fledging near 60 days, whereas Audubon gives four to five months; neither disputed fledging estimate is asserted in these levels."
+      ],
+      "level1Differences": []
+    },
+    "canada-goose": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "National Audubon Society: Canada Goose",
+          "url": "https://www.audubon.org/field-guide/bird/canada-goose"
+        },
+        {
+          "title": "National Audubon Society: Cackling Goose",
+          "url": "https://www.audubon.org/field-guide/bird/cackling-goose"
+        },
+        {
+          "title": "Animal Diversity Web: Branta canadensis",
+          "url": "https://animaldiversity.org/accounts/Branta_canadensis/"
+        },
+        {
+          "title": "Europe PMC: Upwash exploitation and downwash avoidance by flap phasing in ibis formation flight",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A10.1038%2Fnature12939"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Branta canadensis",
+          "url": "https://api.gbif.org/v1/species/match?strict=true&name=Branta%20canadensis"
+        }
+      ],
+      "fixes": [
+        "GBIF independently confirms Branta canadensis, Aves, Anseriformes and Anatidae; mentioning the separate Cackling Goose does not broaden this entry's taxonomic scope.",
+        "Qualified the relative-size comparison and added the shorter-bill distinction, supported by the separately read Audubon Cackling Goose account; added that source to both levels.",
+        "Explained DNA before using DNA evidence in the 2004 species-split discussion, supported by ADW and Audubon.",
+        "Made the ibis-to-goose evidence limit explicit within the Level 3 section, not just its evidence summary; the study abstract concerns ibis positioning and wingbeat timing.",
+        "Improved identification and experimental-design distractors and described comparisons controlling for individual birds and flight conditions."
+      ],
+      "uncertain": [
+        "The directly read formation-flight study supports an aerodynamic explanation using tracked ibises, not a measured energy-saving percentage for Canada geese; no numerical goose saving is asserted."
+      ],
+      "level1Differences": []
+    },
+    "great-blue-heron": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "National Audubon Society: Great Blue Heron",
+          "url": "https://www.audubon.org/field-guide/bird/great-blue-heron"
+        },
+        {
+          "title": "Animal Diversity Web: Ardea herodias",
+          "url": "https://animaldiversity.org/accounts/Ardea_herodias/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Ardea herodias",
+          "url": "https://api.gbif.org/v1/species/match?strict=true&name=Ardea%20herodias"
+        }
+      ],
+      "fixes": [
+        "GBIF independently confirms Ardea herodias, Aves, Pelecaniformes and Ardeidae; retained the existing single-species classification.",
+        "Replaced impossible anatomical and winter distractors with relevant alternatives and made the ice question test direct effects on fishing access.",
+        "Improved the diet-change question by contrasting direct prey observations with confounded comparisons and counts that omit diet.",
+        "Rewrote evidence summaries around observed hunting and parental care; retained the important distinction between first flight and permanent nest departure."
+      ],
+      "uncertain": [],
+      "level1Differences": [
+        "Revise the size label: Audubon gives approximately 1.0 to 1.4 meters as body length, not standing height, and ADW separately identifies its 97-to-137-centimeter range as length. Level 1 presents a similar range as height; relabel with a sourced bill-to-tail length rather than treating those measurements as interchangeable.",
+        "Separate first flight from nest departure: Audubon reports flight capability at about 60 days and departure around 65 to 90 days. Level 1's first-flight estimate of two to three months blends these different milestones."
+      ]
+    },
+    "brown-pelican": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "National Audubon Society: Brown Pelican",
+          "url": "https://www.audubon.org/field-guide/bird/brown-pelican"
+        },
+        {
+          "title": "Animal Diversity Web: Pelecanus occidentalis",
+          "url": "https://animaldiversity.org/accounts/Pelecanus_occidentalis/"
+        },
+        {
+          "title": "Europe PMC: Clarification of effects of DDE on shell thickness, size, mass, and shape of avian eggs",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=EXT_ID%3A15093475"
+        },
+        {
+          "title": "U.S. Fish and Wildlife Service: Brown Pelican",
+          "url": "https://www.fws.gov/species/brown-pelican-pelecanus-occidentalis"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Pelecanus occidentalis",
+          "url": "https://api.gbif.org/v1/species/match?strict=true&name=Pelecanus%20occidentalis"
+        }
+      ],
+      "fixes": [
+        "GBIF independently confirms Pelecanus occidentalis, Aves, Pelecaniformes and Pelecanidae; the existing single-species scope is correct.",
+        "Made the sheltered-bay explanation more precise and simplified the incubation definition without introducing an unexplained embryo term.",
+        "Added meaningful, geographically scoped hunting measurements: ADW summarizes a Belize study reporting 83% adult versus 43% juvenile success. Explicitly warned that other studies found different rates.",
+        "Rewrote evidence summaries and added the directly read eggshell-study abstract to Level 2 sources; the study compared pre-DDT and later pelican eggs and also evaluated experimental kestrel evidence.",
+        "Improved quiz alternatives while preserving the distinction between an observed age-success association and proof of its cause; Audubon supports the 2009 final U.S. delisting date."
+      ],
+      "uncertain": [
+        "The summarized age comparisons do not isolate the relative contributions of practice, prey handling and fishing-site choice; the reasoning question and open question preserve that limitation."
+      ],
+      "level1Differences": [
+        "Clarify chick development rather than saying only that pink chicks turn gray or black: ADW describes darkening skin followed by white down developing during the first weeks. Distinguish skin color from feather development.",
+        "Qualify chick grouping by nest location: Audubon describes ground-nest young gathering after leaving their nests, while tree-nest young remain at their nests longer. The read sources call these groups but do not establish 'pods' as a technical developmental term."
+      ]
+    }
+  }
+}

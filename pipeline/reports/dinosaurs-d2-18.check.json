@@ -1,0 +1,97 @@
+{
+  "moros": {
+    "checked": true,
+    "fixes": [
+      "Estimated height at the hip, 1.2 meters -> estimated leg length, 1.2 meters. The original paper reports limb length, not standing hip height: https://pmc.ncbi.nlm.nih.gov/articles/PMC6385174/",
+      "As tall as a deer at the hip -> roughly as heavy as a deer. The paper estimates 78 kilograms; the fetched Smithsonian account supports the deer comparison by weight: https://www.smithsonianmag.com/smart-news/t-rex-cousin-was-about-size-deer-180971543/",
+      "Which leg left bones -> which leg the known bones come from. Kept the right hind-leg answer and added the original description to sources; its specimen description, growth analysis and geology support the remaining anatomy, near-maturity, speed inference and approximate 96-million-year date: https://pmc.ncbi.nlm.nih.gov/articles/PMC6385174/"
+    ],
+    "unsure": [
+      "No complete skeleton or direct record of particular meals is known from the fetched descriptions. Running ability and meat eating remain clearly marked inferences.",
+      "The 96.4-million-year result is a maximum depositional age, not an exact lifespan or a measured date for the dinosaur's death. The lesson retains a rounded approximate age."
+    ]
+  },
+  "nanuqsaurus": {
+    "checked": true,
+    "fixes": [
+      "A skull as long as a bed pillow -> an explicitly early estimate near seventy centimeters; estimated skull-length label -> early estimate of one skull's length. The 60-70-centimeter reconstruction is based on fragments and comparisons, not a complete measured skull: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0091287",
+      "Generic question contrasting skull, foot and tail -> question about the skull and jaw bones used to name Nanuqsaurus. This avoids implying later limb remains are impossible; replaced the pillow activity with gently locating the jaw: https://en.wikipedia.org/wiki/Nanuqsaurus",
+      "General fossil-guide citation -> fetched abstract of Brinkman and colleagues' 2025 Prince Creek study, supporting approximately 73 million years. The 2014 naming paper instead uses the older 69-70-million-year interpretation: https://colab.ws/articles/10.1002%2Fspp2.70014"
+    ],
+    "unsure": [
+      "Adult size remains disputed. Later teeth and isolated bones suggest a larger animal than the initial reconstruction; the lesson does not present that early skull estimate as a settled adult maximum.",
+      "A thesis questions whether Nanuqsaurus is sufficiently distinct from related tyrannosaurs. The fetched Wikipedia article also reports studies retaining it, so no settled rejection of the name is asserted.",
+      "The newer approximately 73-million-year age is supported by the fetched study abstract and Wikipedia. The publisher's full text was inaccessible; this check does not claim to resolve the underlying dating methods."
+    ]
+  },
+  "sinotyrannus": {
+    "checked": true,
+    "fixes": [
+      "Nearly as long as a city bus -> estimated nine to ten meters. Retained the supported numerical estimate without an unsourced vehicle comparison: https://en.wikipedia.org/wiki/Sinotyrannus",
+      "Tiny bumps on tooth edges -> tiny points like saw teeth, with matching quiz explanation and drawing activity. These are serrations, not rounded beads: https://en.wikipedia.org/wiki/Sinotyrannus",
+      "Too little nose survived -> broken nose bones leave a head crest uncertain. Removed the difficult Huaxiagnathus synonymy aside and instead explained that the preserved pieces do not show the whole body: https://en.wikipedia.org/wiki/Sinotyrannus",
+      "Unverified Open Paleo guide -> only the independently fetched English Wikipedia source. Its API text supports the skull front, attached teeth, three back vertebrae, partial preservation, northeastern Chinese locality and body-length estimate; its API revision supplies the 124-million-year age and associated citation: https://en.wikipedia.org/wiki/Sinotyrannus"
+    ],
+    "unsure": [
+      "The approximate 124-million-year age follows the current Wikipedia infobox, which cites Zheng and colleagues' 2026 dating study, DOI 10.1016/j.palaeo.2026.114323. The DOI resolved to the matching paper, but its results were inaccessible, so the exact radiometric result was not independently confirmed.",
+      "A 2025 analysis proposes that the adult called Sinotyrannus and young Huaxiagnathus represent the same animal. This unsettled naming proposal is omitted from the child-facing lesson rather than presented as consensus.",
+      "A head crest and particular prey animals remain unknown; the lesson does not reconstruct either as fact."
+    ]
+  },
+  "stokesosaurus": {
+    "checked": true,
+    "fixes": [
+      "Hip bone as long as a small dinner plate -> about twenty-two centimeters from end to end. The measured fossil length is supported, while the plate comparison was not independently sourced: https://en.wikipedia.org/wiki/Stokesosaurus",
+      "Unverified general fossil guide -> only the independently fetched English Wikipedia source. Its history and classification sections support the juvenile left hip bone, 22-centimeter measurement, ridge, Utah quarry, approximate 150-million-year age, early tyrannosaur relationship and disputed assignments of other bones: https://en.wikipedia.org/wiki/Stokesosaurus"
+    ],
+    "unsure": [
+      "The hip bone is the only securely assigned fossil in the cited reassessment. Full adult size, complete appearance and particular meals remain unknown; bipedal movement and meat eating are retained as qualified comparisons with relatives."
+    ]
+  },
+  "suskityrannus": {
+    "checked": true,
+    "fixes": [
+      "Young dinosaur as long as a small canoe -> young dinosaur about nine feet long. The fetched Virginia Tech discovery account supports the length but does not supply a canoe comparison: https://news.vt.edu/articles/2019/05/science-mini_tyrannosaurus_rex_Suskityrannus_Nesbitt.html",
+      "Probably hunted small animals on two legs -> separate sentences about walking on two hind legs and probably hunting small animals. This avoids implying its prey had two legs: https://news.vt.edu/articles/2019/05/science-mini_tyrannosaurus_rex_Suskityrannus_Nesbitt.html",
+      "Marks inside bones show both animals were growing -> the two skeletons came from young, growing animals; updated the quiz question and explanation. Immaturity of both specimens is supported, but the fetched sources do not clearly establish that both received the same internal-bone analysis: https://en.wikipedia.org/wiki/Suskityrannus",
+      "Dating the Moreno Hill Formation (PLOS ONE) -> Dating the Moreno Hill Formation (PeerJ), linked to the fetched full paper. Retained about 90 million years rather than the older 92-million-year date in the discovery release: https://pmc.ncbi.nlm.nih.gov/articles/PMC7953880/"
+    ],
+    "unsure": [
+      "The newer study constrains deposition using maximum depositional ages, including after 90.9 million years and a later phase after 88.6 million years; these are not an exact age or a measured species lifespan.",
+      "The known skeletons are immature and incomplete. Maximum adult length and specific prey animals remain unknown."
+    ]
+  },
+  "thanatotheristes": {
+    "checked": true,
+    "fixes": [
+      "As long as two small cars -> estimated length of one dinosaur about eight meters. The fetched university account supports the estimate but not a specific car comparison: https://ucalgary.ca/news/new-large-meat-eating-dinosaur-discovered-alberta"
+    ],
+    "unsure": [
+      "Eight meters is reconstructed from fragmentary skull material and relatives, not measured from a complete skeleton. The known individuals were not fully mature: https://en.wikipedia.org/wiki/Thanatotheristes",
+      "Horned dinosaurs are plausible prey because they shared its ecosystem, as the university account explains. Direct evidence identifying particular meals was not found, so the lesson and quiz keep the conditional wording.",
+      "The rounded age of about 80 million years follows the approximately 80.1-79.5-million-year range in the fetched Wikipedia article; the university release rounds differently to 79 million years."
+    ]
+  },
+  "timimus": {
+    "checked": true,
+    "fixes": [
+      "One study suggests a canoe-length animal -> its full shape is hard to know from one bone. Competing body-length estimates do not establish that particular comparison: https://en.wikipedia.org/wiki/Timimus"
+    ],
+    "unsure": [
+      "The fetched 2012 primary study supports a possible tyrannosauroid relationship and explains why the smaller nearby femur may belong to another dinosaur. Other analyses disagree about placement, so the lesson retains may and explicitly uncertain closest relatives: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0037122",
+      "The approximately 106-million-year date, Dinosaur Cove locality, left thighbone and 44-centimeter length agree with the independently fetched Wikipedia article. A lone thighbone does not establish diet or a reliable complete-body reconstruction."
+    ]
+  },
+  "timurlengia": {
+    "checked": true,
+    "fixes": [
+      "About 90 million years ago -> about 90 to 92 million years ago in the lesson and fact box, matching the original description's stated range: https://pmc.ncbi.nlm.nih.gov/articles/PMC4822578/",
+      "Inaccessible Smithsonian release and abstract-only primary link -> the fetched complete original PNAS paper. It directly supports the horse-size comparison, braincase, inner-ear reconstruction with scans, low-frequency hearing inference, Uzbekistan desert locality and tentative assignment of isolated bones: https://pmc.ncbi.nlm.nih.gov/articles/PMC4822578/"
+    ],
+    "unsure": [
+      "The 3-4-meter estimate concerns an incompletely grown individual, not a demonstrated maximum adult length: https://en.wikipedia.org/wiki/Timurlengia",
+      "The original paper treats assignment of loose bones as provisional; the current Wikipedia article notes that a later study reassigns one such bone. The lesson therefore retains may also belong.",
+      "Hearing low sounds is inferred from inner-ear anatomy. Particular vocal sounds and specific prey are not directly known."
+    ]
+  }
+}

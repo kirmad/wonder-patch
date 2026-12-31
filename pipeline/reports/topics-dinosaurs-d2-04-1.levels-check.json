@@ -1,0 +1,121 @@
+{
+  "digest": "696cd15dd1eb3bc1dbfef2d5faf1460929881085c31fc488df29bb0f7b4d22ab",
+  "entries": {
+    "alpkarakush": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A new predatory dinosaur with a distinctive eyebrow (Bavarian Natural History Collections)",
+          "url": "https://snsb.de/en/raubdinosaurier-mit-markanter-augenbraue/"
+        },
+        {
+          "title": "Rauhut and colleagues: A new theropod dinosaur from the Callovian Balabansai Formation of Kyrgyzstan (OpenAlex abstract)",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1093/zoolinnean/zlae090"
+        },
+        {
+          "title": "Alpkarakush fossil inventory, growth evidence, and classification (Wikipedia)",
+          "url": "https://en.wikipedia.org/w/rest.php/v1/page/Alpkarakush/html"
+        }
+      ],
+      "fixes": [
+        "Clarified that seven to nine meters spans published estimates rather than representing one reported measurement; added the independently read fossil inventory as a source.",
+        "Replaced a low-information statement about bone texture with the institution's cautious interpretation that the rough brow may have supported a horn.",
+        "Replaced the naming-based length-quiz distractor with fossil evidence, while retaining the correct answer and varied answer positions.",
+        "Verified the Middle Jurassic setting, metriacanthosaurid classification, hand claw, two individuals, and minimum seventeen-year age against the institutional account, paper abstract, and fossil inventory."
+      ],
+      "uncertain": [
+        "Length estimates differ: Wikipedia reports seven to eight meters, while the institutional announcement reports eight to nine meters; neither is a complete-skeleton measurement.",
+        "The two individuals' association does not establish a parent-young relationship or shared behavior; the paper abstract presents group behavior only as a possibility.",
+        "The horn's living appearance, particular prey, and ancestral dispersal timing remain unresolved."
+      ],
+      "level1Differences": []
+    },
+    "altispinax": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Altispinax fossil history, measurements, and uncertain relationships (Wikipedia)",
+          "url": "https://en.wikipedia.org/w/rest.php/v1/page/Altispinax/html"
+        },
+        {
+          "title": "Maisch: The nomenclatural status of the carnivorous dinosaur genus Altispinax (publisher abstract)",
+          "url": "https://www.schweizerbart.de/papers/njgpa/detail/280/85682/The_nomenclatural_status_of_the_carnivorous_dinosaur_genus_Altispinax_v_Huene_1923_Saurischia_Theropoda_from_the_Lower_Cretaceous_of_England"
+        }
+      ],
+      "fixes": [
+        "Corrected both Wikipedia REST citations to the HTML endpoint actually read.",
+        "Replaced obviously unsuitable quiz distractors about absent projections, missing joints, and skin spines with alternatives tied to the preserved bones.",
+        "Confirmed three articulated posterior back vertebrae, approximately thirty-five-centimeter neural spines, probable Valanginian provenance, and Owen's 1856 report.",
+        "Checked the 2016 paper's naming argument directly: the English vertebrae, not the German tooth, anchor Altispinax dunkeri, making Becklespinax a junior objective synonym under that interpretation."
+      ],
+      "uncertain": [
+        "The whole-body length estimate is tentative; the fossil does not establish the soft-tissue outline or function of its raised back.",
+        "The shorter spine has competing natural-shape and injury interpretations; the text does not select one as established.",
+        "Precise placement within theropods remains uncertain; naming priority does not resolve its closest relatives."
+      ],
+      "level1Differences": []
+    },
+    "aoniraptor": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Aoniraptor discovery, preserved bones, naming, and classification (Wikipedia)",
+          "url": "https://en.wikipedia.org/w/rest.php/v1/page/Aoniraptor/html"
+        },
+        {
+          "title": "Aranciaga Rolando and colleagues: Histology and pneumaticity of Aoniraptor libertatem (Europe PMC abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1111%2Fjoa.13225&format=json&resultType=core"
+        },
+        {
+          "title": "Huincul Formation and its revised age reference (Wikipedia)",
+          "url": "https://en.wikipedia.org/w/rest.php/v1/page/Huincul_Formation/html"
+        },
+        {
+          "title": "Maniel and colleagues: Albian zircon U-Pb crystallization ages from tuff beds in the Candeleros and Huincul formations (OpenAlex abstract)",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.gr.2026.06.020"
+        },
+        {
+          "title": "Crossref publication record for Maniel and colleagues' 2026 dating study",
+          "url": "https://api.crossref.org/works/10.1016/j.gr.2026.06.020"
+        }
+      ],
+      "fixes": [
+        "Updated both levels' chronology using the independently read 2026 dating-study abstract: Huincul ash yielded 106.8 plus or minus 2.2 million years, interpreted as Albian, Early Cretaceous.",
+        "Explained the conflict with the 2020 bone study's Turonian assignment instead of silently retaining its superseded chronology.",
+        "Rounded the ash result to about 107 million years for readers, included its roughly two-million-year uncertainty at Level 3, and distinguished the formation-level evidence from this individual's exact age.",
+        "Added the dating study to both source lists and added ash-crystal evidence to both howWeKnow arrays.",
+        "Clarified air sacs in plain words and improved quiz wording and distractors without changing answer keys.",
+        "Verified the preserved hip-region vertebra, six proximal and four middle tail vertebrae, chevrons, and megaraptoran classification; the 2020 abstract independently confirms microscopic evidence of pneumatic cavities, including those in chevrons."
+      ],
+      "uncertain": [
+        "The dated volcanic ash does not directly date the Aoniraptor skeleton; the exact relationship between its fossil layer and the sampled ash is not established by the abstracts read.",
+        "The 2020 study's younger age conflicts with the 2026 radiometric results; the revised Early Cretaceous interpretation is attributed and qualified rather than treated as an exact fossil date.",
+        "The soft respiratory tissues and precise breathing pattern are not preserved; pneumatic features support an inference rather than a complete reconstruction.",
+        "The 2020 abstract reports pneumatic chevrons as apparently unique to Aoniraptor; their distribution in close relatives remains an appropriate open question."
+      ],
+      "level1Differences": [
+        "Revise s4 and the When fact, which currently place Aoniraptor early in the Late Cretaceous. Maniel and colleagues' 2026 study reports Huincul ash at 106.8 plus or minus 2.2 million years and interprets the formation as Albian, Early Cretaceous. Explain this revised formation age without assigning the skeleton an exact ash date; the 2020 bone-study abstract retains the older Turonian interpretation."
+      ]
+    },
+    "arcovenator": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Arcovenator anatomy, classification, discovery, and burial setting (Wikipedia)",
+          "url": "https://en.wikipedia.org/w/rest.php/v1/page/Arcovenator/html"
+        }
+      ],
+      "fixes": [
+        "No content corrections needed: checked the abelisaurid classification, nearly complete braincase, postorbital brow, approximately fifty-one-centimeter tibia, and comparative length estimates.",
+        "Verified the main French find's late Campanian age of roughly seventy-six to seventy-two million years, closely associated bones in river-deposited sandstone, motorway survey discovery, and Ibero-Armorican island setting.",
+        "Confirmed that skull comparisons support a relationship with Majungasaurus without establishing a particular dispersal route; the quizzes preserve that distinction."
+      ],
+      "uncertain": [
+        "Whole-body length is inferred from incomplete remains: the source distinguishes an initial five-to-six-meter estimate from a later 4.8-meter estimate.",
+        "The stated age concerns the main French find, not the full possible range of other material tentatively assigned to the genus.",
+        "The route connecting ancestral European and Madagascan populations, particular prey species, and running speed are not established by the known fossils."
+      ],
+      "level1Differences": []
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "digest": "0ee7fe7e3e7e5fdc183bf9f0db68c11c0260a43540b17cc01daeb84ae1e62854",
+  "entries": {
+    "tyrannosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Tyrannosaurus (Natural History Museum)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/tyrannosaurus.html"
+        },
+        {
+          "title": "Tyrannosaurus (Wikipedia; independently read through the extracts API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Tyrannosaurus&format=json"
+        },
+        {
+          "title": "Physical evidence of predatory behavior in Tyrannosaurus rex (PNAS)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3732924/"
+        },
+        {
+          "title": "Shake a Tail Feather: The Evolution of the Theropod Tail into a Stiff Aerodynamic Surface (PLOS ONE)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3655181/"
+        },
+        {
+          "title": "Serration (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Serration"
+        }
+      ],
+      "fixes": [
+        "Corrected serrations from notches to projecting points in both levels, their glossaries, and related quiz wording; the serration reference and PNAS tooth description support this distinction.",
+        "Corrected the tooth's location to between two tail vertebrae, rather than inside one vertebra, following the PNAS description and scans.",
+        "Qualified the attribution of fossil droppings instead of treating the producer's identity as directly observed; retained the supported inference of bone consumption.",
+        "Replaced unrelated tooth-cutting distractors with alternative tooth shapes and linked source citations to independently read references."
+      ],
+      "uncertain": [
+        "The PNAS fossil supports an attack on a living hadrosaur, not a hunting frequency; bone-containing droppings cannot distinguish hunting from scavenging.",
+        "The Natural History Museum describes the arms' functions as debated; neither level assigns them a definite function.",
+        "Chronological summaries differ: the museum gives 68-66 million years, while Wikipedia gives approximately 69.4-66 million years. Level 1's rounded 69-66 estimate is therefore not an established error."
+      ],
+      "level1Differences": []
+    },
+    "triceratops": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Triceratops (Natural History Museum)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/triceratops.html"
+        },
+        {
+          "title": "Triceratops (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Triceratops"
+        },
+        {
+          "title": "Evidence of Combat in Triceratops (PLOS ONE)",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0004252"
+        }
+      ],
+      "fixes": [
+        "Aligned Level 3's approximate 69-66 million-year range with Level 1 and Wikipedia; the museum instead summarizes the range as 68-66 million years.",
+        "Replaced vague head-equipment wording with a concrete description of horns and the bony plate, supported by both general references.",
+        "Improved horn-covering and replacement-tooth distractors while preserving the source-supported answer keys.",
+        "Removed the quiz explanation's assumption that all skin records formed by skin pressing into soft sediment; Wikipedia discusses more than one preservation mechanism."
+      ],
+      "uncertain": [
+        "The combat study found a higher lesion rate on the squamosal frill bone, not every skull bone; it explicitly does not identify the cause of each injury.",
+        "Horn and frill functions, including defense and display, remain interpretations rather than directly recorded behavior; the references do not establish how often groups formed.",
+        "The museum and Wikipedia use different approximate starting dates, so the chosen range should not imply precisely known endpoints."
+      ],
+      "level1Differences": []
+    },
+    "protoceratops": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Protoceratops (Natural History Museum)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/protoceratops.html"
+        },
+        {
+          "title": "Protoceratops (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Protoceratops"
+        },
+        {
+          "title": "Positive allometry for exaggerated structures in the ceratopsian dinosaur Protoceratops andrewsi supports socio-sexual signaling (Palaeontologia Electronica)",
+          "url": "https://palaeo-electronica.org/content/in-press/1369-sexual-selection-in-ceratopsia"
+        }
+      ],
+      "fixes": [
+        "Aligned Level 3's approximate dates with Level 1 and Wikipedia's 75-71 million years, rather than the museum's alternative 74-70 estimate.",
+        "Replaced implausible frill-growth and feeding distractors with competing growth patterns and feeding mechanisms; corrected an implausible skull-measurement distractor."
+      ],
+      "uncertain": [
+        "The primary frill study analyzed 37 specimens in four size classes and supports positive allometry in Protoceratops andrewsi; it does not reveal the exact signal communicated.",
+        "Wikipedia describes competing explanations for the Fighting Dinosaurs' burial. Direct contact supports an encounter more strongly than any particular burial mechanism.",
+        "The museum gives 74-70 million years and Wikipedia gives 75-71 million years; these are differing approximate summaries, not evidence that Level 1 requires correction."
+      ],
+      "level1Differences": []
+    },
+    "psittacosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Psittacosaurus (Natural History Museum)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/psittacosaurus.html"
+        },
+        {
+          "title": "Psittacosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Psittacosaurus"
+        },
+        {
+          "title": "Exploring dinosaur growth (University of Bristol)",
+          "url": "https://www.bristol.ac.uk/news/2013/9497.html"
+        },
+        {
+          "title": "Structure and homology of Psittacosaurus tail bristles (The Palaeontological Association)",
+          "url": "https://www.palass.org/publications/palaeontology-journal/archive/59/6/article_pp793-802"
+        }
+      ],
+      "fixes": [
+        "Replaced the precise early-growth timing sentence with the documented sample of 16 individuals, independently verified in Bristol's institutional account; retained species-specific scope and cautious postural inference.",
+        "Cited the independently read institutional growth account rather than the inaccessible Nature full text.",
+        "Clarified that fluorescence emits light promptly during illumination, rather than implying a lasting afterglow, while retaining the bristle study's laser-imaging method.",
+        "Improved distractors about leg proportions, fossil identification, imaging methods, age estimates, and testing patterns across species; all five Level 3 questions still require reasoning."
+      ],
+      "uncertain": [
+        "Wikipedia documents disagreement over whether the worn, partial Thai jaw is identifiable as Psittacosaurus; its membership is not treated as settled.",
+        "The growth evidence concerns Psittacosaurus lujiatunensis and supports a postural change without directly recording the frequency of four-legged walking.",
+        "The bristle study supports a skin origin and bundled arrangement, but does not establish behavioral function or distribution across species and ages.",
+        "Approximate chronological summaries differ: the museum gives 120-100 million years, while Wikipedia supports Level 1's 125-105 million-year summary; no definitive Level 1 correction follows."
+      ],
+      "level1Differences": []
+    }
+  }
+}

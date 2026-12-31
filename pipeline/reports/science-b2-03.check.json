@@ -1,0 +1,64 @@
+{
+  "animals-with-backbones": {
+    "checked": true,
+    "fixes": [
+      "A vertebrate is an animal with a backbone. / Which part do all vertebrates have? -> Animals with backbones belong to a group called vertebrates. / Which part do you and a shark share? Added Hagfish are vertebrates with only tiny backbone parts, and updated the glossary to allow these reduced parts. Hagfish lack a full vertebral column despite belonging to Vertebrata. Answer 0 remains A backbone for humans and sharks; https://en.wikipedia.org/wiki/Vertebrate and https://en.wikipedia.org/wiki/Hagfish, both fetched through the English Wikipedia extracts API.",
+      "A bundle of nerves that carries messages -> A cord of nerve tissue that carries messages. Distinguished central nervous tissue from whole peripheral nerves; https://en.wikipedia.org/wiki/Spinal_cord, fetched through the API. Added this source and Hagfish to the topic. Also checked backbone support, spinal-cord protection, familiar vertebrate groups, and the cartilage versus bone comparison against https://en.wikipedia.org/wiki/Vertebrate and https://ocean.si.edu/ocean-life/sharks-rays/sharks. All three quiz keys agree with these sources."
+    ],
+    "unsure": []
+  },
+  "invertebrates": {
+    "checked": true,
+    "fixes": [
+      "An animal with six legs and three main body parts -> An animal whose adult body has six legs and three sections. Made the adult stage explicit rather than implying all insect larvae have six legs; https://en.wikipedia.org/wiki/Insect, fetched through the API.",
+      "General invertebrate and sponge sources -> Added independently fetched Earthworm, Snail, and Insect sources for the movement and body-part claims: https://en.wikipedia.org/wiki/Earthworm, https://en.wikipedia.org/wiki/Snail, and https://en.wikipedia.org/wiki/Insect. Also fetched https://en.wikipedia.org/wiki/Gastropoda through the API. Checked shells, gardens and aquatic habitats, the lack of a backbone, the majority-of-animal-kinds claim, and the non-natural grouping against https://en.wikipedia.org/wiki/Invertebrate through the API and https://openstax.org/books/biology-2e/pages/28-1-phylum-porifera. The snail-foot answer, six-leg answer, backbone answer, and glossary agree with these sources."
+    ],
+    "unsure": []
+  },
+  "bacteria": {
+    "checked": true,
+    "fixes": [
+      "Things living bodies need to grow and work -> Materials living things need to grow and work. Clarified that nutrients are materials, rather than any helpful condition such as warmth; https://en.wikipedia.org/wiki/Nutrient, fetched through the API.",
+      "Two general sources -> Added https://openstax.org/books/biology-2e/pages/22-2-structure-of-prokaryotes-bacteria-and-archaea, https://en.wikipedia.org/wiki/Cell_nucleus, and https://en.wikipedia.org/wiki/Nutrient for cell membranes, DNA, nuclei, shapes, and glossary meanings. Wikipedia pages were fetched through the API. Independently checked microscopic size, bacterial cells, habitats, decomposition, nutrient recycling, root associations, illness versus harmless or helpful bacteria, digestion, yogurt, and singular/plural wording against https://en.wikipedia.org/wiki/Bacteria through the API and https://openstax.org/books/biology-2e/pages/22-5-beneficial-prokaryotes. All three quiz keys and explanations agree with the evidence."
+    ],
+    "unsure": []
+  },
+  "archaea": {
+    "checked": true,
+    "fixes": [
+      "The colors stand for two kinds of cell membrane. -> These pretend colors mark the two different cell membranes. Made clear that the drawing colors are a model, not natural colors of the two groups; membrane chemistry is supported by https://en.wikipedia.org/wiki/Archaea, fetched through the API, and https://openstax.org/books/biology-2e/pages/22-2-structure-of-prokaryotes-bacteria-and-archaea.",
+      "A thin layer around the inside parts of a cell -> A thin covering that controls what enters or leaves. Added the membrane's boundary function and added the independently read OpenStax structure source. Also checked the pronunciation, cell shapes including flat squares, DNA without nuclei, microscopic look-alikes, hot and salty habitats, ordinary soil and oceans, the human gut, and all quiz answers against https://en.wikipedia.org/wiki/Archaea through the API and https://ucmp.berkeley.edu/archaea/archaeamm.html. Used the museum page for morphology and membrane chemistry, not its inaccurate description of the main chromosome as a plasmid."
+    ],
+    "unsure": []
+  },
+  "pond-protists": {
+    "checked": true,
+    "fixes": [
+      "A paramecium looks longer and has a smoother shape. -> A paramecium often has a long, rounded shape. Removed an undefined comparison while retaining a concrete outline for the picture activity; https://micro.magnet.fsu.edu/primer/techniques/phasegallery/paramecium.html and https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists.",
+      "Tiny hairs -> Tiny, hairlike parts in the swimming sentence, paramecium glossary, and quiz choice; updated the following sentence and quiz explanation to match. Cilia resemble hairs but are cell structures, not actual hairs; https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists. Answer index 2 is unchanged. Independently checked the retained amoeba movement and feeding, pond habitats, green-algal photosynthesis, one-celled examples, multicellular seaweeds, the informal protist grouping, glossary, and all quiz keys against https://en.wikipedia.org/wiki/Protist through the API and the OpenStax source. Verified the linked amoeba image description at https://commons.wikimedia.org/wiki/File:Amoeba_proteus.jpg. Used the Florida State page for shape, cilia, and pond occurrence only, not its incorrect species count or reproduction wording."
+    ],
+    "unsure": []
+  },
+  "fungi": {
+    "checked": true,
+    "fixes": [
+      "Many mushrooms release tiny bits called spores. / Tiny bits that can grow into new living things -> Many mushrooms release tiny cells called spores. / Tiny cells that can start new fungi. Identified spores as cells and kept the glossary specific to fungal spores; https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi. Compared every retained statement and quiz explanation with https://en.wikipedia.org/wiki/Fungus, fetched through the API, and the independently read OpenStax source. Confirmed mushroom versus hidden fungal body, molds and yeasts, external digestion followed by absorption, lack of photosynthesis, wood decay, breadmaking, spore growth under suitable conditions, and poisonous-mushroom caution. Retained all three verified answer indices."
+    ],
+    "unsure": []
+  },
+  "fungal-threads": {
+    "checked": true,
+    "fixes": [
+      "Things living bodies need to grow and work -> Materials living things need to grow and work. Matched the clarified nutrients definition in the bacteria topic; https://en.wikipedia.org/wiki/Nutrient, fetched through the API.",
+      "General mycelium and fungi sources -> Added https://en.wikipedia.org/wiki/Hypha and https://en.wikipedia.org/wiki/Nutrient, both fetched through the API, for tip growth and the nutrient definition. Independently compared the branching network, absorption, soil and wood growth, plant-root associations without confusing threads with roots, microscopic hyphae, multiple mushrooms, Oregon forest fungus, glossary, and all quiz answers with https://en.wikipedia.org/wiki/Mycelium through the API and https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi. Retained the modest Oregon claim without adding uncertain age or size estimates."
+    ],
+    "unsure": []
+  },
+  "yeast": {
+    "checked": true,
+    "fixes": [
+      "Each cell is too small to see on its own. -> A microscope helps you see each tiny yeast cell. Removed wording that could imply an individual cell cannot be seen even with magnification; https://en.wikipedia.org/wiki/Yeast, fetched through the API, gives microscopic cell sizes, and https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi illustrates yeast cells microscopically. Independently checked the retained single-cell growth habit and its qualification usually, absence of any mushroom requirement, sugar use, carbon dioxide, gas pockets stretching and raising dough, holes retained after baking, budding and detachment, all glossary meanings, and all three quiz keys against these sources. No dates or numerical size claims are introduced."
+    ],
+    "unsure": []
+  }
+}

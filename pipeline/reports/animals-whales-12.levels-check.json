@@ -1,0 +1,208 @@
+{
+  "digest": "6a4bfbb88737762524633dadc5f8899b02c37a63e89ea9a420824d44239b809e",
+  "entries": {
+    "sperm-whale": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Sperm Whale",
+          "url": "https://www.fisheries.noaa.gov/species/sperm-whale"
+        },
+        {
+          "title": "The active space of sperm whale codas: inter-click information for intra-unit communication (2024; abstract read through Europe PMC)",
+          "url": "https://doi.org/10.1242/jeb.246442"
+        },
+        {
+          "title": "WoRMS REST: accepted Physeter macrocephalus classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Physeter%20macrocephalus?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Replaced weak quiz distractors with relevant misconceptions and kept varied, independently checked answer positions.",
+        "Confirmed the approximately 600-meter routine dive depth and reproductive intervals against NOAA. The coda abstract independently confirms 444 codas and an approximately four-kilometer modeled median communication range.",
+        "WoRMS independently confirms Physeter macrocephalus, Mammalia, Cetartiodactyla, and Physeteridae; no classification change was needed."
+      ],
+      "uncertain": [
+        "The coda study estimates acoustic range from measured clicks, noise, and propagation models; it does not decode particular messages or establish which patterns coordinate dives.",
+        "The reviewed sources do not independently establish Level 1's unrestricted loudest-animal ranking. Social coda measurements must not be substituted for hunting-click measurements."
+      ],
+      "level1Differences": [
+        "Qualify the claim that mothers and calves remain in warm water all year: NOAA describes year-round tropical residency for some populations, rather than a universal rule."
+      ]
+    },
+    "pygmy-sperm-whale": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Pygmy Sperm Whale",
+          "url": "https://www.fisheries.noaa.gov/species/pygmy-sperm-whale"
+        },
+        {
+          "title": "Anatomical description of a pygmy sperm whale, Kogia breviceps (Cetacea: Kogiidae), pre-term calf using CT scan and 3D reconstructions (2025; abstract read through Europe PMC)",
+          "url": "https://doi.org/10.1002/ar.25573"
+        },
+        {
+          "title": "WoRMS REST: accepted Kogia breviceps classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Kogia%20breviceps?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Added a Level 2 warning that a distant fin alone may not resolve identification, matching NOAA's explicit caution about the two Kogia species.",
+        "Rephrased the evidence description without attributing a specific comparison procedure to NOAA that its species page does not document.",
+        "Improved quiz distractors and distinguished evidence consistent with concealment from proof of causation.",
+        "Confirmed the 84-centimeter unborn specimen and prenatal false-gill pigmentation in the anatomy abstract; its observations are not generalized to every developing whale.",
+        "WoRMS independently confirms Kogia breviceps, Mammalia, Cetartiodactyla, and Kogiidae."
+      ],
+      "uncertain": [
+        "NOAA says social organization and migration remain poorly known; repeated companionship is an unresolved question.",
+        "The anatomy evidence comes from one specimen and cannot establish the developmental timing of each feature across the species."
+      ],
+      "level1Differences": [
+        "Replace the categorical hooked-fin description with a small, generally rounded fin whose shape varies among individuals; NOAA describes that variation and warns against easy field identification.",
+        "Broaden the habitat description beyond deep water away from shore: NOAA reports whales off coasts and along continental shelves, so offshore distance should not be presented as a defining restriction."
+      ]
+    },
+    "dwarf-sperm-whale": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Dwarf Sperm Whale",
+          "url": "https://www.fisheries.noaa.gov/species/dwarf-sperm-whale"
+        },
+        {
+          "title": "Echolocation click parameters and biosonar behaviour of the dwarf sperm whale (Kogia sima) (2021; abstract read through Europe PMC)",
+          "url": "https://doi.org/10.1242/jeb.240689"
+        },
+        {
+          "title": "WoRMS REST: accepted Kogia sima classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Kogia%20sima?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Added the Level 2 identification limitation that NOAA emphasizes for dwarf and pygmy sperm whales.",
+        "Separated the genus explanation from the 1966 species-recognition date to avoid introducing two ideas in one sentence.",
+        "Reworked quiz distractors and made the tail-lifting question identify one unambiguous movement rather than several potentially absent observations.",
+        "Independently confirmed the study's 245-millisecond modal click interval, narrow beam, and short-range interpretation; about a quarter second is an appropriate rounded value.",
+        "WoRMS independently confirms Kogia sima, Mammalia, Cetartiodactyla, and Kogiidae."
+      ],
+      "uncertain": [
+        "NOAA does not establish a typical cloud diameter. Level 1's small-house width comparison remains unsupported by the sources read; NOAA reports liquid volume instead.",
+        "The click study does not determine how beam properties change with individual prey types."
+      ],
+      "level1Differences": []
+    },
+    "beluga": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Beluga Whale",
+          "url": "https://www.fisheries.noaa.gov/species/beluga-whale"
+        },
+        {
+          "title": "Beluga whale (Delphinapterus leucas) acoustic foraging behavior and applications for long term monitoring (2021; abstract read through Europe PMC)",
+          "url": "https://doi.org/10.1371/journal.pone.0260485"
+        },
+        {
+          "title": "Animal Diversity Web: Delphinapterus leucas",
+          "url": "https://animaldiversity.org/accounts/Delphinapterus_leucas/"
+        },
+        {
+          "title": "WoRMS REST: accepted Delphinapterus leucas classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Delphinapterus%20leucas?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Changed a universal minimum nursing duration to about two years with variation, consistent with the university account's reported range.",
+        "Corrected the feeding description to specify short, decreasing gaps between clicks, not the shortest overall click patterns. Added that timing measurements were available for 37 click trains from the eight-whale study.",
+        "Replaced tooth-aging and newborn-insulation passages with independently supported molting and maternal-route material; updated the dependent quizzes and evidence statements.",
+        "Improved quiz distractors and retained the distinction between Bristol Bay calibration and the Cook Inlet application.",
+        "WoRMS independently confirms Delphinapterus leucas, Mammalia, Cetartiodactyla, and Monodontidae."
+      ],
+      "uncertain": [
+        "The study's feeding classifier was calibrated with a small Bristol Bay sample; accuracy across populations and prey types remains a question.",
+        "Following maternal routes is consistent with learning but does not by itself exclude other influences on later movement.",
+        "The reviewed references do not establish Level 1's comparison that most other whales cannot swim backward; that broad comparative clause needs separate evidence."
+      ],
+      "level1Differences": []
+    },
+    "narwhal": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Narwhal",
+          "url": "https://www.fisheries.noaa.gov/species/narwhal"
+        },
+        {
+          "title": "Sensory ability in the narwhal tooth organ system (2014; abstract read through Europe PMC)",
+          "url": "https://doi.org/10.1002/ar.22886"
+        },
+        {
+          "title": "Animal Diversity Web: Monodon monoceros",
+          "url": "https://animaldiversity.org/accounts/Monodon_monoceros/"
+        },
+        {
+          "title": "Behavioural analysis of multi-year satellite telemetry data provides insight into narwhal (Monodon monoceros) winter prey selection in Baffin Bay (2025; journal full text)",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0330928"
+        },
+        {
+          "title": "WoRMS REST: accepted Monodon monoceros classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Monodon%20monoceros?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Added the possible social-assessment role of tusks so the sensory experiment is not presented as their only function; NOAA discusses both roles.",
+        "Clarified that NOAA's approximately 1,200-meter dive description is not an absolute depth limit and explained suction without suggesting that all visible teeth are grasping teeth.",
+        "Improved quiz distractors and required age and sex to be considered when comparing tusk presence with movement, since tusk presence is strongly sex-associated.",
+        "Independently confirmed the sensory study's nerve-pathway evidence and salinity-associated heart-rate changes without claiming a demonstrated navigation function.",
+        "WoRMS independently confirms Monodon monoceros, Mammalia, Cetartiodactyla, and Monodontidae."
+      ],
+      "uncertain": [
+        "The sensory experiment does not establish when wild whales use tusks to detect salinity or whether sensing determines their routes.",
+        "The university account treats approximately 20 months of nursing as an estimate; NOAA establishes at least a year, so Level 1's approximate figure is not a demonstrated contradiction.",
+        "Level 1's more-than-a-mile dive claim was not independently established by the sources read, but is not refuted by them. After Europe PMC returned HTTP 500, the journal full text was successfully read: it reports dives exceeding 1,400 meters. Its 1,800-meter instrument bins are measurement settings, not proof of dives to that depth."
+      ],
+      "level1Differences": []
+    },
+    "bairds-beaked-whale": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Baird's Beaked Whale",
+          "url": "https://www.fisheries.noaa.gov/species/bairds-beaked-whale"
+        },
+        {
+          "title": "Stable Isotope Composition of Skin Layers Confirms Trophic Differentiation of Baird's and Sato's Beaked Whales (Berardius spp.) in the Western North Pacific (2026; abstract read through Europe PMC)",
+          "url": "https://doi.org/10.1002/rcm.70123"
+        },
+        {
+          "title": "Animal Diversity Web: Berardius bairdii",
+          "url": "https://animaldiversity.org/accounts/Berardius_bairdii/"
+        },
+        {
+          "title": "Wikipedia API: Baird's beaked whale extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Beluga+whale%7CBaird%27s+beaked+whale%7CNarwhal%7CSperm+whale&format=json&redirects=1"
+        },
+        {
+          "title": "WoRMS REST: accepted Berardius bairdii classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Berardius%20bairdii?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Added the approximately 82-minute observed dive and named Sato's beaked whale at Level 2, replacing vague statements with measured and identification-relevant detail.",
+        "Removed an insufficiently supported general seasonal-movement claim while retaining winter habitat as an open research question.",
+        "Qualified pregnancy duration because the university account reports differing estimates, including reports reaching 17 months.",
+        "Replaced the unverified attribution of age evidence specifically to whaling records with the narrower published-study description; the Wikipedia extract reports the 84-year male.",
+        "Improved quiz distractors and confirmed the isotope study's regional interpretation: higher carbon ratios suggest different feeding habitats, not an exact prey list.",
+        "WoRMS independently confirms Berardius bairdii, Mammalia, Cetartiodactyla, and Ziphiidae."
+      ],
+      "uncertain": [
+        "The university pregnancy estimates are inconsistent with treating 17 months as a precise species-wide duration; the revised text explicitly retains that uncertainty.",
+        "The isotope evidence concerns western North Pacific samples and should not be generalized to all populations or interpreted as identifying individual meals.",
+        "The 84-year record demonstrates a possible lifespan, not a population average. Winter habitat use and the consistency of seasonal returns remain unresolved."
+      ],
+      "level1Differences": [
+        "Qualify the statement that whales learn feeding places from friends as evidence suggesting social learning in an observed population. The Wikipedia account describes newcomers adopting resident behavior and calls the cultural interpretation possible, rather than proven across the species."
+      ]
+    }
+  }
+}

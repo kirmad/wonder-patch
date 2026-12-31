@@ -1,0 +1,215 @@
+{
+  "digest": "bfb51b64e1d193293ff318354159eab641c644f3b2d24811d45ef24f3ae18918",
+  "entries": {
+    "dusky-smooth-hound": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Smooth Dogfish",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/smooth-dogfish/"
+        },
+        {
+          "title": "FishBase: Mustelus canis",
+          "url": "https://www.fishbase.se/summary/Mustelus-canis.html"
+        },
+        {
+          "title": "WoRMS: Mustelus canis accepted taxonomic record",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Mustelus%20canis?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Moved the plain-language definition of genus before its first use in Level 3.",
+        "Replaced the unsupported nightly-food inference with documented alternative prey, and revised weak quiz distractors.",
+        "Replaced an unread Wikipedia citation with the independently retrieved WoRMS record; WoRMS confirms Mustelus canis, Elasmobranchii, Carcharhiniformes, Triakidae.",
+        "Checked the museum's 8-10 functional tooth rows, 10-11-month pregnancy, 4-20 pups, 34-39-centimeter newborns, and 1815 original description."
+      ],
+      "uncertain": [
+        "Habitat summaries differ: the museum describes a preference for depths below 18 meters, while FishBase gives usual depths of 18-200 meters. The levels avoid a species-wide typical-depth cutoff.",
+        "The consulted museum and FishBase accounts do not establish Level 1's precise 10-12-day tooth-row replacement interval. This remains unverified, not disproved.",
+        "The migration-timing question remains open here; the consulted sources establish seasonal movement, not its response to earlier spring warming."
+      ],
+      "level1Differences": [
+        "Qualify 'Most stay in water less than 60 feet (18 m) deep' rather than presenting it as universal. Florida Museum describes this shallow preference, but FishBase's usual range is 18-200 meters; identify the population or avoid the exact generalization."
+      ]
+    },
+    "common-smooth-hound": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "FishBase: Mustelus mustelus",
+          "url": "https://www.fishbase.se/summary/Mustelus-mustelus.html"
+        },
+        {
+          "title": "Wikipedia: Common smooth-hound, read through MediaWiki extracts",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&titles=Common_smooth-hound%7CStarry_smooth-hound%7CGummy_shark%7CWhiskery_shark&format=json"
+        },
+        {
+          "title": "Sciuto and colleagues, 2026: recurrent parthenogenesis, abstract via Europe PMC",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A42193714&format=json&resultType=core"
+        },
+        {
+          "title": "Barbuto and colleagues, 2010: DNA barcoding of Italian shark products, abstract via Europe PMC",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016/j.foodres.2009.10.009&format=json&resultType=core"
+        },
+        {
+          "title": "WoRMS: Mustelus mustelus accepted taxonomic record",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Mustelus%20mustelus?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Reworded Level 2's evidence sentence to describe shallow and exceptional deep catches without claiming a count of records.",
+        "Replaced implausible tooth-function distractors and pointed research citations to the abstracts actually read.",
+        "FishBase independently supports usual depths of 5-50 meters, the 624-meter Ionian record, yolk-sac placentation, and litters of 4-17.",
+        "The 2026 abstract explicitly reports genetic exclusion of paternal contribution in captive Sardinian sharks; the text correctly avoids extending this finding to wild frequency.",
+        "The barcoding abstract supports comparing processed products with reference DNA. WoRMS confirms Mustelus mustelus, Elasmobranchii, Carcharhiniformes, Triakidae."
+      ],
+      "uncertain": [
+        "The aquarium study does not establish whether or how often parthenogenesis occurs in wild common smooth-hounds; the open question retains that limit.",
+        "Research claims were checked against published abstracts, not inaccessible full articles."
+      ],
+      "level1Differences": []
+    },
+    "starry-smooth-hound": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "FishBase: Mustelus asterias",
+          "url": "https://www.fishbase.se/summary/Mustelus-asterias.html"
+        },
+        {
+          "title": "Wikipedia: Starry smooth-hound, read through MediaWiki extracts",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Starry_smooth-hound&format=json"
+        },
+        {
+          "title": "Wikipedia: Common smooth-hound, comparison of faint starry smooth-hound spots",
+          "url": "https://en.wikipedia.org/wiki/Common_smooth-hound"
+        },
+        {
+          "title": "Breve and colleagues, 2016: Dutch angler-led tag-recapture study, abstract via Europe PMC",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1111/jfb.12994&format=json&resultType=core"
+        },
+        {
+          "title": "WoRMS: Mustelus asterias accepted taxonomic record",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Mustelus%20asterias?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Simplified the Level 3 tooth explanation and clarified mollusks with familiar examples rather than implying all are shelled.",
+        "Removed an implausible missing-fins distractor and updated citations to retrieved species accounts and the research abstract.",
+        "Independently checked 2,244 tagged sharks in 2011-2014, 80 reported recaptures, and 30 newborns no longer than 32 centimeters against the study abstract.",
+        "Retained cautious individual-level conclusions from tag returns and the distinction between ordinary habitat descriptions and FishBase's 350-meter depth range.",
+        "WoRMS confirms Mustelus asterias, Elasmobranchii, Carcharhiniformes, Triakidae."
+      ],
+      "uncertain": [
+        "The Wikipedia account describes depths to at least 200 meters, while FishBase lists 350 meters. The levels explicitly attribute the differing figures.",
+        "The low tag-return rate cannot locate every shark or establish winter destinations for other summering groups; the open question preserves that uncertainty.",
+        "The tagging study was read as an abstract."
+      ],
+      "level1Differences": [
+        "Revise habitat's apparent 200-meter limit: FishBase lists a 0-350-meter range. 'At least 200 meters' or an attributed deeper record would avoid excluding documented depths."
+      ]
+    },
+    "gummy-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian Fisheries Management Authority: Gummy shark",
+          "url": "https://www.afma.gov.au/species/gummy-shark"
+        },
+        {
+          "title": "FishBase: Mustelus antarcticus",
+          "url": "https://www.fishbase.se/summary/Mustelus-antarcticus.html"
+        },
+        {
+          "title": "Braccini and Taylor, 2016: Western Australian spatial segregation, abstract via Europe PMC",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1098/rsos.160306&format=json&resultType=core"
+        },
+        {
+          "title": "WoRMS: Mustelus antarcticus accepted taxonomic record",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Mustelus%20antarcticus?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Replaced the vague claim about a single nursery type with FishBase's actual uncertainty about defined shallow-water nursery areas.",
+        "Improved reproduction and sampling quiz distractors and linked the spatial-segregation citation to the abstract independently read.",
+        "Verified summer births, 11-12-month pregnancy, about 14 pups usually, and a recorded maximum of 57 against AFMA.",
+        "Verified yolk-only, aplacental development and records deeper than 350 meters against FishBase; the study abstract confirms 20 years of sampling and the west-to-southeast sex pattern.",
+        "WoRMS confirms Mustelus antarcticus, Elasmobranchii, Carcharhiniformes, Triakidae."
+      ],
+      "uncertain": [
+        "FishBase reports 1-38 pups, while AFMA explicitly reports up to 57 in large females. The levels attribute the larger figure to Australian fisheries records rather than treating it as typical.",
+        "Descriptions of young-shark aggregations do not establish a universal sheltered-bay birth site; the open question asks about repeated habitat use.",
+        "The spatial-segregation study was checked through its abstract."
+      ],
+      "level1Differences": [
+        "Qualify 'They swim to sheltered bays to give birth' and its matching quiz answer. FishBase says it is not known whether young occupy defined shallow-water nursery areas, and AFMA describes aggregations across many areas rather than a universal bay-birth rule."
+      ]
+    },
+    "whiskery-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "FishBase: Furgaleus macki",
+          "url": "https://www.fishbase.se/summary/Furgaleus-macki.html"
+        },
+        {
+          "title": "Wikipedia: Whiskery shark, read through MediaWiki extracts",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Whiskery_shark&format=json"
+        },
+        {
+          "title": "Braccini and Taylor, 2016: Western Australian spatial segregation, abstract via Europe PMC",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1098/rsos.160306&format=json&resultType=core"
+        },
+        {
+          "title": "WoRMS: Furgaleus macki accepted taxonomic record",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Furgaleus%20macki?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Rounded conflicting birth-length descriptions to roughly a quarter meter, rather than suggesting one precise range is settled.",
+        "Added yolk nourishment, a plain explanation of placenta, and the documented seven-to-nine-month pregnancy to deepen Level 3 reproduction.",
+        "Changed the adult-identification quiz from direct feature recall to weighing persistent barbels against age-dependent markings.",
+        "Verified tooth-cusp differences, octopus specialization, the 220-meter depth record, biennial female reproduction, and the limited evidence about juvenile habitats.",
+        "The study abstract independently supports the geographic sex pattern for this species. WoRMS confirms Furgaleus macki, Elasmobranchii, Carcharhiniformes, Triakidae."
+      ],
+      "uncertain": [
+        "FishBase gives newborn lengths of 20-25 centimeters and litters of 5-24; the Wikipedia synthesis gives 22-27 centimeters and 4-28. The revised levels avoid presenting incompatible exact ranges as universal.",
+        "Additional maternal nourishment beyond yolk is described as probable in the species synthesis, so the levels state yolk nourishment without claiming it is necessarily the only source.",
+        "Few juvenile catches do not distinguish a deep nursery from other unsampled habitats.",
+        "The spatial-segregation study was checked through its abstract."
+      ],
+      "level1Differences": []
+    },
+    "barbeled-houndshark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "FishBase: Leptocharias smithii",
+          "url": "https://www.fishbase.se/summary/Leptocharias-smithii.html"
+        },
+        {
+          "title": "Wikipedia: Barbeled houndshark, read through MediaWiki extracts",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Common_smooth-hound%7CStarry_smooth-hound%7CGummy_shark%7CWhiskery_shark%7CBarbeled_houndshark&format=json"
+        },
+        {
+          "title": "WoRMS: Leptocharias smithii accepted taxonomic record",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Leptocharias%20smithii?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Removed the unqualified northern-Angola endpoint and explicitly noted that FishBase extends the range to Namibia.",
+        "Replaced implausible pup-feeding distractors and replaced the unvisited WoRMS classification endpoint with the accepted record actually retrieved.",
+        "Verified 10-75-meter depths, enlarged male front teeth, varied stomach contents, the rounded yolk-sac placenta, and Senegal's seven-pup reports.",
+        "Preserved uncertainty about barbel function and tooth use rather than turning proposed functions into established mechanisms.",
+        "WoRMS confirms Leptocharias smithii, Elasmobranchii, Carcharhiniformes, Leptochariidae; this is not a Triakidae houndshark."
+      ],
+      "uncertain": [
+        "FishBase extends the southern distribution to Namibia, whereas the Wikipedia synthesis ends the confirmed range in northern Angola. The revised Level 3 attributes the disagreement.",
+        "Barbel-assisted prey detection and a mating role for enlarged male teeth remain proposed explanations in the consulted account.",
+        "The at-least-four-month pregnancy estimate and seven-pup October births are regional Senegal reports, not a fully characterized species-wide schedule.",
+        "Conflicting historical genetic placements do not settle the closest family relationship; the current accepted family itself is independently verified."
+      ],
+      "level1Differences": []
+    }
+  }
+}

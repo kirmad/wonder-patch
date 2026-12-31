@@ -1,0 +1,118 @@
+[
+  {
+    "id": "exoplanets",
+    "name": "Planets Beyond Our Solar System",
+    "subject": "earth-and-space",
+    "group": "earth-and-space-space",
+    "emoji": "🪐",
+    "wiki": "Exoplanet",
+    "summary": "Faraway planets can be rocky worlds or giants made mostly of gas.",
+    "sections": {
+      "s1": [
+        "Earth circles our Sun, but many planets circle other stars.",
+        "A planet beyond our solar system is an exoplanet."
+      ],
+      "s2": [
+        "TRAPPIST-1 e is rocky and nearly as wide as Earth.",
+        "51 Pegasi b is a giant planet made mostly of gas.",
+        "These two worlds circle different stars."
+      ],
+      "s3": [
+        "A planet's year lasts one trip around its star.",
+        "On 51 Pegasi b, a year lasts about four Earth days.",
+        "TRAPPIST-1 e takes about six Earth days to circle its star."
+      ],
+      "s4": [
+        "Look for clues beyond how wide a planet is.",
+        "Two planets can be the same size but have different gases.",
+        "Scientists study light for clues about gases around a planet."
+      ],
+      "s5": [
+        "Planets in the habitable zone might have liquid surface water.",
+        "Gases around a planet can change how warm it gets.",
+        "That spot alone does not show a planet has oceans.",
+        "Matching Earth's size does not mean matching its oceans or air."
+      ]
+    },
+    "facts": [
+      {"label": "Gas giant", "value": "Scientists found 51 Pegasi b in 1995."},
+      {"label": "Rocky world", "value": "Scientists shared their discovery of TRAPPIST-1 e in 2017."}
+    ],
+    "words": {
+      "exoplanet": "A planet outside our solar system.",
+      "habitable zone": "The band around a star where surface water could stay liquid."
+    },
+    "quiz": [
+      {"q": "Which planet is nearly as wide as Earth?", "choices": ["51 Pegasi b", "Jupiter", "TRAPPIST-1 e"], "answer": 2, "why": "TRAPPIST-1 e is a rocky planet close to Earth's size."},
+      {"q": "Which planet circles its star in about four days?", "choices": ["51 Pegasi b", "TRAPPIST-1 e", "Earth"], "answer": 0, "why": "One year there takes about four Earth days."},
+      {"q": "Does a spot in the habitable zone prove oceans exist?", "choices": ["Yes, on every planet", "No, it only shows water may be possible", "Yes, but only on big planets"], "answer": 1, "why": "A good spot does not tell us water is there."}
+    ],
+    "tryIt": "Draw an Earth-sized world beside a much bigger gas giant.",
+    "related": ["finding-planets-by-starlight-dips"],
+    "sources": [
+      {"title": "Exoplanet (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Exoplanet"},
+      {"title": "What is an Exoplanet? (NASA)", "url": "https://science.nasa.gov/exoplanets/planet-types/"},
+      {"title": "TRAPPIST-1 e (NASA)", "url": "https://science.nasa.gov/exoplanet-catalog/trappist-1-e/"},
+      {"title": "51 Pegasi b (NASA)", "url": "https://science.nasa.gov/exoplanet-catalog/51-pegasi-b/"},
+      {"title": "The Habitable Zone (NASA)", "url": "https://science.nasa.gov/exoplanets/habitable-zone/"},
+      {"title": "How We Find and Classify Exoplanets (NASA)", "url": "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/"}
+    ]
+  },
+  {
+    "id": "finding-planets-by-starlight-dips",
+    "name": "Finding Planets by Dips in Starlight",
+    "subject": "earth-and-space",
+    "group": "earth-and-space-space",
+    "emoji": "🔭",
+    "wiki": "Methods of detecting exoplanets",
+    "summary": "Tiny dips in starlight can hint at a hidden planet.",
+    "sections": {
+      "s1": [
+        "Telescopes measure how bright faraway stars look.",
+        "A brightness graph shows those measurements over time.",
+        "Higher points on the graph mean the star looks brighter.",
+        "Read across the graph to see what happens next."
+      ],
+      "s2": [
+        "From here, a planet sometimes passes in front of its star.",
+        "That crossing is called a transit.",
+        "The planet blocks some light, so the graph dips."
+      ],
+      "s3": [
+        "After the crossing, we see more of the star's light again.",
+        "The same planet can make another dip on its next trip."
+      ],
+      "s4": [
+        "Imagine a graph with days along the bottom.",
+        "Its line dips on days two, five, and eight.",
+        "Count three days from each dip to the next.",
+        "A planet that circles every three days could explain that pattern."
+      ],
+      "s5": [
+        "One dip alone does not prove a planet is there.",
+        "One star can pass in front of another, too.",
+        "Even repeating dips can come from stars, not planets.",
+        "Scientists check other clues before they call it a planet."
+      ]
+    },
+    "facts": [
+      {"label": "Viewing angle", "value": "Some planets never cross their star from our viewpoint."},
+      {"label": "Space telescope", "value": "The Kepler telescope used dips to find faraway planets."}
+    ],
+    "words": {
+      "brightness graph": "A drawing that shows how bright something looks over time.",
+      "transit": "A planet's crossing in front of its star from our view."
+    },
+    "quiz": [
+      {"q": "What happens to the graph during a transit?", "choices": ["The line goes up", "The line dips down", "The line stays flat"], "answer": 1, "why": "The planet blocks a little of the star's light."},
+      {"q": "How far apart are the dips in our pretend graph?", "choices": ["One day apart", "Two days apart", "Three days apart"], "answer": 2, "why": "Two to five and five to eight both span three days."},
+      {"q": "Does one dip prove a planet caused it?", "choices": ["No, we need more clues", "Yes, if it happens on day two", "Yes, every dip comes from a planet"], "answer": 0, "why": "Something else, like another star, can block the light."}
+    ],
+    "tryIt": "Draw a line with dips on days two, five, and eight.",
+    "related": ["exoplanets"],
+    "sources": [
+      {"title": "Methods of detecting exoplanets (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Methods_of_detecting_exoplanets"},
+      {"title": "How We Find and Classify Exoplanets (NASA)", "url": "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/"}
+    ]
+  }
+]

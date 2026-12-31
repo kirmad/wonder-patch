@@ -1,0 +1,84 @@
+{
+  "sinosauropteryx": {
+    "checked": true,
+    "fixes": [
+      "About 1 meter (3.5 feet) -> About 1 meter (just over 3 feet), keeping the units consistently approximate for the reported 1.07-meter skeleton; https://en.wikipedia.org/wiki/Sinosauropteryx (English Wikipedia API extract, Description).",
+      "a trace or part of something from long ago -> the remains or traces of life from long ago, restricting fossil to evidence of living things; https://www.nhm.ac.uk/discover/what-is-a-fossil.html.",
+      "Europe PMC abstract-page link -> verified study DOI; the abstract-page request returned 403, but the Europe PMC REST API supplied the abstract and DOI; https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29107548&format=json&resultType=core."
+    ],
+    "unsure": [
+      "Exact tail-band colors remain uncertain. The reddish-brown pigment result concerns a specimen reassigned to Huadanosaurus; retained the cautious color wording. Feather traces, banding, size, bipedal stance, short arms, Liaoning locality, Early Cretaceous age, lizard remains, camouflage interpretation, and all quiz answers were compared with the English Wikipedia API extract, the 2017 color-study abstract, and the 2025 study: https://en.wikipedia.org/wiki/Sinosauropteryx; https://doi.org/10.1016/j.cub.2017.09.032; https://pmc.ncbi.nlm.nih.gov/articles/PMC11970238/.",
+      "The job's precise age range is not consistently supported by the fetched sources; retained Early Cretaceous rather than adding unsupported precision."
+    ]
+  },
+  "dacentrurus": {
+    "checked": true,
+    "fixes": [
+      "as long as a bus / Draw a bus ... of the same length -> a small bus / Draw a small bus ... of similar length, making the comparison fit the estimated 6-to-9-meter range without implying an exact measurement; https://www.nhm.ac.uk/discover/dino-directory/dacentrurus.html (6 meters); https://en.wikipedia.org/wiki/Dacentrurus (English Wikipedia API extract, Description: 8-9 meters)."
+    ],
+    "unsure": [
+      "Early Cretaceous survival and assignment of other European fossils remain uncertain; retained may and possibly. The plate, tail spike, missing skull, hip bones, Swindon clay-pit discovery, plant diet, four-legged posture, tail-defense inference, length estimates, and quiz answers agree with the fetched English Wikipedia API extract and museum page: https://en.wikipedia.org/wiki/Dacentrurus; https://www.nhm.ac.uk/discover/dino-directory/dacentrurus.html.",
+      "Exact favorite plants are unknown. Clay and skull glossary meanings were checked against https://api.dictionaryapi.dev/api/v2/entries/en/clay and https://api.dictionaryapi.dev/api/v2/entries/en/skull."
+    ]
+  },
+  "gigantspinosaurus": {
+    "checked": true,
+    "fixes": [
+      "About 4 meters (14 feet) -> About 4.2 meters (14 feet), matching the cited estimate and its unit conversion; https://en.wikipedia.org/wiki/Gigantspinosaurus (English Wikipedia API extract, introduction and Description).",
+      "small pieces that cover an animal's skin -> small, firm patches that form part of an animal's skin, avoiding the suggestion that reptile scales are separate loose pieces; https://api.dictionaryapi.dev/api/v2/entries/en/scale; https://en.wikipedia.org/wiki/Gigantspinosaurus (skin-impression description)."
+    ],
+    "unsure": [
+      "Published size estimates vary; retained one length estimate rather than asserting a maximum adult size. Spike function is inferred rather than observed. Shoulder spikes, their proportions, triangular neck plates, Late Jurassic age, Sichuan locality, lower jaws, missing upper skull, skin imprint, and quiz answers were checked against the English Wikipedia API extract: https://en.wikipedia.org/wiki/Gigantspinosaurus.",
+      "The skin-study publisher could not be fetched directly over HTTPS. Its publicly indexed abstract independently confirms the shoulder imprint and larger scales among smaller scales: http://dzhtb.cgs.cn/en/article/doi/10.12097/gbc.20080715. Imprint meaning was also compared with https://api.dictionaryapi.dev/api/v2/entries/en/imprint."
+    ]
+  },
+  "hesperosaurus": {
+    "checked": true,
+    "fixes": [
+      "It grew about as long as a small school bus -> Scientists estimate it matched a small school bus in length, explicitly identifying the size comparison as an estimate; https://en.wikipedia.org/wiki/Hesperosaurus (English Wikipedia API extract, Description: 6.5 meters).",
+      "Its back plates stretched farther along its back than upward -> Some back plates were wider than they were tall, simplifying the wording without treating one plate shape as universal; https://en.wikipedia.org/wiki/Hesperosaurus (Description and Paleobiology); https://cris.brighton.ac.uk/ws/portalfiles/portal/472537/Maidmentetal_MS_accepted.pdf (page 6, revised diagnosis)."
+    ],
+    "unsure": [
+      "Plate shape varies among referred fossils, and explanations of that variation remain debated. The role of the plates is also uncertain; retained that uncertainty rather than choosing a proposed function.",
+      "Diet, four-legged posture, 156-million-year age, Wyoming and Montana localities, four tail spikes, skull preservation, skin-bone plates, and quiz answers were compared with the English Wikipedia API extract. The original Montana paper, read directly from its PDF, independently confirms the limb bones missing from the Wyoming holotype: https://en.wikipedia.org/wiki/Hesperosaurus; https://cris.brighton.ac.uk/ws/portalfiles/portal/472537/Maidmentetal_MS_accepted.pdf (pages 2, 4, and 6)."
+    ]
+  },
+  "huayangosaurus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "The exact plants eaten and the proposed defensive role of tail spikes are not directly established; retained the existing unknown and may wording.",
+      "Compared every factual statement and quiz answer with the English Wikipedia API extract and museum entry: small stegosaur size, 4-to-4.5-meter estimates, four-legged plant eating, front teeth, back plates, tail spikes, Middle Jurassic age around 165 million years ago, Sichuan locality, skull and tail preservation, and later stegosaurs' lack of front upper teeth are supported. Plate and skull glossary meanings also agree with these sources and the fetched skull dictionary entry. Sources: https://en.wikipedia.org/wiki/Huayangosaurus; https://www.nhm.ac.uk/discover/dino-directory/huayangosaurus.html; https://api.dictionaryapi.dev/api/v2/entries/en/skull."
+    ]
+  },
+  "kentrosaurus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Specific food plants and feeding height remain inferred, and exact armor placement is not completely known. Existing probably and may wording appropriately distinguishes behavior from fossil evidence.",
+      "Compared every factual statement and quiz answer with the English Wikipedia API extract and museum entry: four-legged stance, small head, 4-to-5-meter estimates, plates and tail spikes, longest spikes near the tail tip, herbivory, beak inference, Tendaguru in Tanzania, Late Jurassic age around 152 million years ago, absence of complete individual skeletons, and an associated nearly complete tail are supported. The skeleton glossary is appropriate for these bony animals. Sources: https://en.wikipedia.org/wiki/Kentrosaurus; https://www.nhm.ac.uk/discover/dino-directory/kentrosaurus.html; https://api.dictionaryapi.dev/api/v2/entries/en/skeleton."
+    ]
+  },
+  "tuojiangosaurus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Ferns are a proposed food rather than preserved stomach contents, and the number and arrangement of tail spikes remain uncertain; retained might, may, and the uncertainty quiz.",
+      "Compared every factual statement and quiz answer with the English Wikipedia API extract and museum entry: plant eating, four-legged stance, approximately 7-meter size, paired plate rows, rounded front plates and triangular rear plates, small snipping teeth, Late Jurassic age, Sichuan locality, incomplete skeleton, and tail spikes are supported. Snip meaning and the fern glossary were also checked using the dictionary and museum fern page. Sources: https://en.wikipedia.org/wiki/Tuojiangosaurus; https://www.nhm.ac.uk/discover/dino-directory/tuojiangosaurus.html; https://api.dictionaryapi.dev/api/v2/entries/en/snip; https://www.nhm.ac.uk/discover/ferns.html."
+    ]
+  },
+  "haplocheirus": {
+    "checked": true,
+    "fixes": [
+      "Its fossil was about as long as a small couch -> Scientists estimate its length matched that of a small couch, marking reconstructed length as an estimate rather than a complete fossil measurement; https://en.wikipedia.org/wiki/Haplocheirus (English Wikipedia API extract, Description).",
+      "No age context for the individual -> The known skeleton likely came from a young dinosaur, separating the likely juvenile specimen from uncertain adult size; https://en.wikipedia.org/wiki/Haplocheirus (Growth and histology).",
+      "About 2 to 3 meters (7 to 10 feet) -> About 2 meters (7 feet), using the modern estimates summarized in the English Wikipedia API extract rather than blending them with the older press release's ten-foot measurement; https://en.wikipedia.org/wiki/Haplocheirus; https://www.sciencedaily.com/releases/2010/01/100128142135.htm.",
+      "The fossil does not show if it had feathers -> Scientists do not know if it had feathers, keeping the absence of direct feather evidence separate from conclusions about the living animal; https://en.wikipedia.org/wiki/Haplocheirus (preserved specimen and postcranial skeleton).",
+      "the part of an animal's face around its nose and mouth -> the part of an animal's face that sticks forward, restoring the projecting shape that distinguishes a snout; https://api.dictionaryapi.dev/api/v2/entries/en/snout."
+    ],
+    "unsure": [
+      "Adult size, exact diet, feather covering, and detailed family relationships remain uncertain. The existing group identifier is retained as required; it is not treated as proof of short arms or feathers in this animal.",
+      "Three clawed fingers, a thicker first finger, long snout, two-legged posture, likely small-animal prey, roughly 160-million-year Jurassic age, Xinjiang locality, river-deposited sediment, near-complete skeleton including the skull, glossary meanings, and quiz answers were compared with the English Wikipedia API extract and the fetched university discovery release. Sources: https://en.wikipedia.org/wiki/Haplocheirus; https://www.sciencedaily.com/releases/2010/01/100128142135.htm; https://api.dictionaryapi.dev/api/v2/entries/en/snout; https://api.dictionaryapi.dev/api/v2/entries/en/skeleton."
+    ]
+  }
+}

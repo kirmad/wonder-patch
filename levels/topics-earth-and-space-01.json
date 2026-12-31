@@ -1,0 +1,761 @@
+{
+  "weather": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Compare the sky in the morning and again after lunch.",
+          "Sunlight can warm the ground and then the air above it.",
+          "A thick cloud can shade the ground and slow that warming.",
+          "Two nearby places can feel different if only one gets sunshine."
+        ],
+        "s2": [
+          "Temperature tells how warm or cold the air is.",
+          "Humidity tells how moist the air is, even when it looks clear.",
+          "Temperature and humidity tell you different things.",
+          "Two places can be equally warm, but one can have moister air."
+        ],
+        "s3": [
+          "A front is where two large bodies of air meet.",
+          "At a cold front, cooler air can slide beneath warmer air.",
+          "That pushes the warmer air upward, where it cools.",
+          "If the rising air is moist enough, clouds can form."
+        ],
+        "s4": [
+          "Look for a front on a weather map.",
+          "Blue triangles mark a cold front on many maps.",
+          "Their tips point the way the front is moving.",
+          "Check the temperatures on both sides to see what might change."
+        ],
+        "s5": [
+          "Climate describes weather patterns over many years.",
+          "A town with rainy winters can still have a sunny winter day.",
+          "One day tells you very little about a whole season.",
+          "Records from many winters show how often rain usually comes."
+        ]
+      },
+      "words": {
+        "temperature": "How warm or cold something is",
+        "humidity": "How moist the air is",
+        "front": "The meeting zone between two large bodies of air",
+        "climate": "The usual weather patterns of a place over many years"
+      },
+      "quiz": [
+        {"q": "What could slow the ground's warming at noon?", "choices": ["A thick cloud blocks sunlight", "A cloud moves away", "More sunlight reaches the ground"], "answer": 0, "why": "The cloud's shade reduces the sunlight that warms the ground."},
+        {"q": "Why can clouds form as moist air rises at a front?", "choices": ["The air dries out", "The air cools", "The air sinks"], "answer": 1, "why": "As the moist air cools, some of its water can form tiny drops."},
+        {"q": "What shows where a mapped cold front is headed?", "choices": ["The darkest cloud", "The warmest town", "The direction the triangles point"], "answer": 2, "why": "The tips point the way the front is moving."},
+        {"q": "Which record best shows what a town's winters are usually like?", "choices": ["Winter readings from many years", "Hourly readings from one snowy day", "Readings from one warm afternoon"], "answer": 0, "why": "Many winters show patterns that one day can miss."}
+      ],
+      "howWeKnow": [
+        "Weather maps show where temperatures change across a cold front.",
+        "Scientists use years of weather station readings to describe a place's usual weather."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Weather Fronts (UCAR Center for Science Education)", "url": "https://scied.ucar.edu/learning-zone/how-weather-works/weather-fronts"},
+        {"title": "Clouds and Radiation (NASA Earth Observatory)", "url": "https://earthobservatory.nasa.gov/features/Clouds"},
+        {"title": "U.S. Climate Normals (NOAA)", "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A weather station is a site where instruments track conditions such as air temperature.",
+          "Hourly readings can reveal changes that a daily average hides.",
+          "Measurements taken at the same hour let you compare conditions in two towns.",
+          "A map can show where several stations have similar readings.",
+          "The pattern can help you spot a region of unusually cool air."
+        ],
+        "s2": [
+          "An air mass is a large body of air with broadly similar temperature and moisture.",
+          "Humidity describes the amount of water vapor, or water in gas form, in the air.",
+          "A front is the zone where two air masses meet.",
+          "A front can separate air masses with different amounts of moisture.",
+          "A front can also separate air masses with sharply different temperatures."
+        ],
+        "s3": [
+          "At a cold front, an advancing cold air mass wedges beneath warmer air.",
+          "The warmer air is less dense, meaning it has less mass in the same amount of space.",
+          "The wedge lifts the warmer air.",
+          "Air pressure drops with height, allowing the rising air to expand.",
+          "Expansion cools the lifted air.",
+          "Clouds can form if that air is moist enough."
+        ],
+        "s4": [
+          "On many weather maps, blue triangles trace the position of a cold front.",
+          "The triangle points show the direction of travel.",
+          "Maps made at different times can show how far the front has moved.",
+          "A temperature drop at a station can help confirm the front passed.",
+          "The absence of rain does not rule out a front."
+        ],
+        "s5": [
+          "A climate normal is a statistical summary of typical conditions over a set period.",
+          "One standard set of United States climate normals covers 1991 through 2020.",
+          "A daily temperature normal can give you a baseline for judging how unusual today's temperature is.",
+          "The normal does not predict the exact temperature on a future day.",
+          "A single unusual day is not enough to establish a long-term change."
+        ]
+      },
+      "words": {
+        "weather station": "A place equipped to measure conditions in the air",
+        "air mass": "A broad body of air with similar warmth and moisture throughout",
+        "humidity": "A measure of water vapor in the air",
+        "front": "The changeover zone between air masses",
+        "dense": "Having more mass packed into a given space",
+        "climate normal": "A standard summary of typical weather over a defined period"
+      },
+      "quiz": [
+        {"q": "Two stations have the same daily average temperature. What would reveal which cooled faster after noon?", "choices": ["Their yearly averages", "Their hourly afternoon readings", "Their total rain that day"], "answer": 1, "why": "Hourly measurements show how quickly the temperature changed."},
+        {"q": "What happens to warmer air immediately ahead of an advancing wedge of dense cold air?", "choices": ["It sinks beneath the wedge", "It stays at the same height", "It is pushed upward"], "answer": 2, "why": "The denser air advances underneath and lifts the warmer air."},
+        {"q": "Temperatures drop as a mapped front passes, but it does not rain. Which explanation fits?", "choices": ["The front brought colder air without enough moisture for rain", "The lack of rain proves no front passed", "A cold front requires warm air to replace cold air"], "answer": 0, "why": "A front can change the temperature without producing rain."},
+        {"q": "What best shows how far a cold front traveled in six hours?", "choices": ["Two rain totals at one town", "The front's mapped positions six hours apart", "The temperature difference across the front"], "answer": 1, "why": "Comparing positions measures movement rather than local conditions or the contrast across the front."},
+        {"q": "A day is much colder than its climate normal. What does that alone support?", "choices": ["The local climate is cooling", "The normal was calculated incorrectly", "The day was colder than its long-term baseline"], "answer": 2, "why": "A departure from a normal describes the day, not the direction of a long-term trend."}
+      ],
+      "howWeKnow": [
+        "UCAR's front maps show opposing air masses through the temperature contrast across the boundary.",
+        "NOAA calculates standard normals from long records of measurements at thousands of United States weather stations."
+      ],
+      "openQuestion": "Which additional observations would most improve forecasts of exactly where thunderstorms first form along a cold front?",
+      "sources": [
+        {"title": "Weather Fronts (UCAR Center for Science Education)", "url": "https://scied.ucar.edu/learning-zone/how-weather-works/weather-fronts"},
+        {"title": "U.S. Climate Normals (NOAA)", "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"},
+        {"title": "Clouds and How They Form (UCAR Center for Science Education)", "url": "https://scied.ucar.edu/learning-zone/clouds/how-clouds-form"},
+        {"title": "Warn-on-Forecast (NOAA National Severe Storms Laboratory)", "url": "https://www.nssl.noaa.gov/projects/wof/"}
+      ]
+    }
+  },
+  "clouds": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Compare clouds in a patch of sky well away from the Sun.",
+          "Some spread in sheets, and others grow upward in heaps.",
+          "Shape helps people sort clouds into groups.",
+          "How high the bottom of a cloud sits is another clue."
+        ],
+        "s2": [
+          "Water vapor is water in gas form, and you cannot see it.",
+          "Clouds become visible when some of that water forms droplets or ice.",
+          "Droplets are so small that they fall very slowly in still air.",
+          "A gentle rise of air can keep them from falling very far."
+        ],
+        "s3": [
+          "A breeze can push moist air up the side of a hill.",
+          "The rising air spreads out and cools.",
+          "Condensation happens when water vapor changes into liquid water.",
+          "Tiny specks such as salt give the water a place to gather."
+        ],
+        "s4": [
+          "From indoors, compare a cloud's outline with the edge of a roof.",
+          "The wind may carry the cloud past the roof.",
+          "A cloud edge can fade as droplets turn back into invisible water vapor.",
+          "An edge can grow where new droplets appear."
+        ],
+        "s5": [
+          "Fog forms when droplets gather in the air close to the ground.",
+          "On a clear night, the ground can cool the moist air touching it.",
+          "In fog, droplets scatter light and make distant things harder to see.",
+          "Once sunshine warms the ground, some fog thins or disappears."
+        ]
+      },
+      "words": {
+        "water vapor": "Water in the form of a gas",
+        "droplets": "Tiny drops of liquid",
+        "condensation": "A change from gas to liquid",
+        "fog": "A cloud at ground level that makes it hard to see far"
+      },
+      "quiz": [
+        {"q": "What can make a cloud appear as moist air climbs a hill?", "choices": ["The air warms as it climbs", "The rising air cools", "The wind sorts the dust by size"], "answer": 1, "why": "Cooling can turn some of the invisible water vapor into visible droplets."},
+        {"q": "Why might one edge of a cloud fade?", "choices": ["The wind stops", "The cloud passes behind a roof", "Droplets there become water vapor"], "answer": 2, "why": "You can see the droplets, but not the vapor they turn into."},
+        {"q": "Which clue helps classify a cloud besides its shape?", "choices": ["The height of its bottom", "The direction a nearby flag points", "The time you first notice it"], "answer": 0, "why": "The height of the cloud base helps separate low, middle, and high clouds."},
+        {"q": "Why might fog fade once sunshine warms the ground?", "choices": ["The droplets get bigger", "Some droplets turn back into vapor", "Wind must carry the droplets uphill"], "answer": 1, "why": "Warming can cause liquid droplets to evaporate into invisible gas."}
+      ],
+      "howWeKnow": [
+        "Cloud photographs show shapes ranging from flat layers to tall heaps.",
+        "Observers can watch fog thin when the ground warms after sunrise."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Clouds and How They Form (UCAR Center for Science Education)", "url": "https://scied.ucar.edu/learning-zone/clouds/how-clouds-form"},
+        {"title": "Cloud Types (UCAR Center for Science Education)", "url": "https://scied.ucar.edu/learning-zone/clouds/cloud-types"},
+        {"title": "Fog (Met Office)", "url": "https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/fog"},
+        {"title": "Precipitation and the Water Cycle (USGS)", "url": "https://www.usgs.gov/water-science-school/science/precipitation-and-water-cycle"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "The cloud base is the lowest part of a cloud.",
+          "Observers use the height of the cloud base along with shape to classify most clouds.",
+          "Cirrus are high clouds that often look like delicate strands.",
+          "Cirrus usually consist of ice crystals.",
+          "A cloud that builds upward can reach high levels even though its base is low."
+        ],
+        "s2": [
+          "The dew point is the temperature where cooling air allows liquid droplets to persist without shrinking.",
+          "This assumes air pressure and the amount of water vapor stay unchanged during cooling.",
+          "At that point, the air is saturated.",
+          "Condensation is the change from water vapor to liquid.",
+          "Condensation nuclei are tiny airborne particles, such as sea salt, that help droplets form.",
+          "Many droplets together scatter enough light to make a cloud visible."
+        ],
+        "s3": [
+          "Air pressure generally decreases with height.",
+          "Rising air expands as the pressure around it falls.",
+          "The expanding air cools.",
+          "Wind crossing a mountain ridge can lift air high enough for clouds to form.",
+          "Air can keep passing through a cloud that appears to stay over the ridge."
+        ],
+        "s4": [
+          "Fog is a cloud at ground level that reduces how far you can see.",
+          "The Met Office classifies reduced visibility as fog when droplets bring it below 1,000 metres.",
+          "Radiation fog forms when the ground loses heat overnight and cools the moist air above it.",
+          "Clear skies favor this overnight cooling.",
+          "Sunshine can warm the ground enough to make this fog evaporate."
+        ],
+        "s5": [
+          "The albedo of a surface or cloud is the fraction of incoming light it reflects.",
+          "Low, thick clouds often have a higher albedo than the ground underneath.",
+          "Their reflection of sunlight tends to cool the surface.",
+          "High, thin clouds often let much of the sunlight through.",
+          "They can warm the surface overall by slowing the loss of heat to space."
+        ]
+      },
+      "words": {
+        "cloud base": "The bottom part of a cloud",
+        "cirrus": "High clouds with thin strands, usually made of ice",
+        "dew point": "The temperature where cooling air has enough vapor to maintain liquid droplets",
+        "condensation": "Water vapor changing into liquid",
+        "condensation nuclei": "Tiny bits of matter that help cloud drops form",
+        "radiation fog": "Fog made when nighttime heat loss from the ground cools nearby air",
+        "albedo": "The share of incoming light that is reflected"
+      },
+      "quiz": [
+        {"q": "A cloud has a low base but its top towers above nearby sheets. Why is base height alone incomplete?", "choices": ["Low bases occur only in fog", "A lower base means a warmer top", "It misses how far the cloud extends upward"], "answer": 2, "why": "Clouds can build vertically through more than one height range."},
+        {"q": "Two air samples cool equally, but only one reaches its dew point. Where is a liquid cloud more likely to begin?", "choices": ["In the sample that reaches its dew point", "In the sample that remains unsaturated", "In both samples equally"], "answer": 0, "why": "Reaching saturation allows droplets to persist and grow if the cooling continues."},
+        {"q": "A cloud sits over a ridge despite steady wind. What could explain that?", "choices": ["The air stops at the ridge", "New droplets keep forming as air rises there", "The same droplets stay still while the air flows around them"], "answer": 1, "why": "Droplets can form continuously where the ridge lifts and cools passing air."},
+        {"q": "Which night better favors radiation fog if both nights start equally moist?", "choices": ["A cloudy night that keeps the ground warmer", "A night when the ground gets warmer after dark", "A clear night when the ground cools"], "answer": 2, "why": "Cooling at ground level helps nearby air reach saturation."},
+        {"q": "A thick, low cloud replaces a thin, high cloud over dark ground. What will likely happen to reflected sunlight?", "choices": ["More will be reflected to space", "Less will be reflected to space", "The amount will stay unchanged"], "answer": 0, "why": "The low, thick cloud typically reflects more incoming sunlight."}
+      ],
+      "howWeKnow": [
+        "Photographs and cloud-height observations show why both shape and base height matter when classifying clouds.",
+        "Satellite measurements of reflected sunlight and emitted heat help researchers compare the energy effects of different cloud types."
+      ],
+      "openQuestion": "How much will changes in low ocean clouds affect warming as sea surface temperatures rise?",
+      "sources": [
+        {"title": "Clouds and How They Form (UCAR Center for Science Education)", "url": "https://scied.ucar.edu/learning-zone/clouds/how-clouds-form"},
+        {"title": "Cloud Types (UCAR Center for Science Education)", "url": "https://scied.ucar.edu/learning-zone/clouds/cloud-types"},
+        {"title": "Fog (Met Office)", "url": "https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/fog"},
+        {"title": "Humidity (UCAR Center for Science Education)", "url": "https://scied.ucar.edu/learning-zone/how-weather-works/humidity"},
+        {"title": "Cirrus Cloud (Wikipedia, read through MediaWiki)", "url": "https://en.wikipedia.org/wiki/Cirrus_cloud"},
+        {"title": "Clouds and Radiation (NASA Earth Observatory)", "url": "https://earthobservatory.nasa.gov/features/Clouds"}
+      ]
+    }
+  },
+  "rain": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A shower can wet one side of town and miss the other.",
+          "Drizzle has much smaller drops than ordinary rain.",
+          "A dark cloud can pass without leaving rain at your spot.",
+          "A wet sidewalk tells you more about rain there than a cloud far away."
+        ],
+        "s2": [
+          "Most cloud droplets fall too slowly to make rain.",
+          "A larger drop can catch smaller drops as it falls past them.",
+          "Some of those drops stick together and make one bigger drop.",
+          "A larger drop can fall out of the cloud even while air is rising."
+        ],
+        "s3": [
+          "Rain can start out as ice in a cold cloud.",
+          "Water vapor in the air can add to a growing ice crystal.",
+          "A falling crystal can melt on the way down through warm air.",
+          "That is one way a cold cloud can send rain to the ground."
+        ],
+        "s4": [
+          "A rain gauge catches rain through an opening of a known size.",
+          "The amount it catches shows how deep rain could collect on flat ground.",
+          "This assumes none soaks in or flows away.",
+          "The depth is often written in millimetres.",
+          "A short, heavy shower can leave as much water as a long, gentle rain."
+        ],
+        "s5": [
+          "Some rain sinks down into the soil.",
+          "Hard pavement lets little water sink in.",
+          "Runoff is water that flows downhill over the surface.",
+          "Runoff from many streets can reach the same stream."
+        ]
+      },
+      "words": {
+        "drizzle": "Water falling in drops much smaller than ordinary raindrops",
+        "droplets": "Very small drops of water",
+        "water vapor": "Water in the form of a gas",
+        "rain gauge": "An instrument that catches and measures rainfall",
+        "runoff": "Water flowing over the ground"
+      },
+      "quiz": [
+        {"q": "What can make a falling cloud drop grow?", "choices": ["Passing into rising air", "Staying separate from nearby drops", "Catching smaller drops that stick to it"], "answer": 2, "why": "When drops join, the water in them makes a larger drop."},
+        {"q": "How can ice in a cloud become rain?", "choices": ["It melts as it falls through warm air", "It freezes more firmly", "It stays in the coldest part of the cloud"], "answer": 0, "why": "Warm air can melt falling ice before it reaches the ground."},
+        {"q": "Which tool best compares rain totals from two showers?", "choices": ["A thermometer", "A rain gauge", "A wind vane"], "answer": 1, "why": "A rain gauge measures the depth of water each shower delivers."},
+        {"q": "Where is more rain likely to flow over the surface instead of soaking in?", "choices": ["Loose garden soil", "A sandy patch", "A paved parking lot"], "answer": 2, "why": "Pavement leaves little room for water to soak into the ground."}
+      ],
+      "howWeKnow": [
+        "Rain gauges catch water in a measured opening to show how much falls at one place.",
+        "Scientists compare drops of different sizes to see which fall faster."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Precipitation and the Water Cycle (USGS)", "url": "https://www.usgs.gov/water-science-school/science/precipitation-and-water-cycle"},
+        {"title": "How We Measure Rainfall (Met Office)", "url": "https://www.metoffice.gov.uk/weather/guides/observations/how-we-measure-rainfall"},
+        {"title": "Drizzle (National Weather Service Glossary)", "url": "https://forecast.weather.gov/glossary.php?word=drizzle"},
+        {"title": "Runoff: Surface and Overland Water Runoff (USGS)", "url": "https://www.usgs.gov/water-science-school/science/runoff-surface-and-overland-water-runoff"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Precipitation is water that falls from clouds as liquid or ice.",
+          "Rain is the liquid form that reaches the surface as drops.",
+          "Drizzle consists of droplets under 0.5 millimetres across.",
+          "Its name describes drop size rather than how much water falls in a given time.",
+          "A rain gauge is a collector that measures rainfall at one spot.",
+          "A nearby gauge can show a different total if the shower misses that location.",
+          "Satellites help map precipitation over oceans, where there are few ground instruments."
+        ],
+        "s2": [
+          "In clouds with liquid water, bigger drops often fall faster than smaller droplets.",
+          "Coalescence happens when colliding droplets join into one drop.",
+          "Growth by coalescence can make drops fall faster than air is rising.",
+          "Air resistance can flatten the underside of a large falling drop.",
+          "Some drops around 4 to 5 millimetres wide break into smaller drops."
+        ],
+        "s3": [
+          "Some clouds contain supercooled droplets, which stay liquid below 0 degrees Celsius.",
+          "Ice needs less surrounding water vapor than liquid water does to avoid losing water at the same temperature.",
+          "When the vapor amount falls between those requirements, liquid droplets shrink while ice crystals grow.",
+          "Water leaving the droplets can supply more vapor for the growing ice.",
+          "Some growing ice particles fall out of the cloud.",
+          "Falling ice can melt into rain if the warmer air below the cloud is deep enough."
+        ],
+        "s4": [
+          "Rainfall rate measures how much rainfall depth builds up per unit of time.",
+          "Ten millimetres in half an hour gives an average rate of 20 millimetres per hour.",
+          "A tipping-bucket gauge measures rain in small steps by recording each tip of a tiny bucket.",
+          "One Met Office gauge records a tip for every 0.2 millimetres of rain.",
+          "Closely spaced tips reveal a higher rate than widely spaced tips."
+        ],
+        "s5": [
+          "Infiltration is the movement of water from the surface into soil.",
+          "If rain arrives faster than the soil can take it in, water can build up on top.",
+          "Surface runoff is the water that flows across the ground.",
+          "Paving generally increases runoff by giving rain less ground to soak into.",
+          "Two storms with the same total rainfall can produce different amounts of runoff."
+        ]
+      },
+      "words": {
+        "precipitation": "Liquid or frozen water falling from clouds",
+        "rain gauge": "A collector that measures rainfall at a specific site",
+        "coalescence": "The joining of droplets into a larger drop",
+        "supercooled droplets": "Drops that remain liquid below the usual freezing point",
+        "rainfall rate": "Rainfall depth divided by elapsed time",
+        "infiltration": "Water moving from the surface into the soil",
+        "surface runoff": "Water that travels across the ground"
+      },
+      "quiz": [
+        {"q": "One gauge records a downpour and another nearby stays dry. What can both readings mean?", "choices": ["The shower was too narrow to reach both gauges", "Nearby gauges must receive equal rainfall", "The dry gauge proves no rain fell anywhere in town"], "answer": 0, "why": "A ground gauge measures only what falls at its location."},
+        {"q": "Larger droplets fall through many smaller ones in a cloud. What will successful collisions do?", "choices": ["Make the larger droplets shrink", "Help the larger drops grow", "Stop the larger drops from falling"], "answer": 1, "why": "Coalescence transfers water from the small droplets to the larger drops."},
+        {"q": "The same kind of ice falls from two clouds. Where is rain more likely at ground level?", "choices": ["Where the colder air reaches the ground", "Where the ice passes through only a shallow warm layer", "Where the ice passes through a deep warm layer"], "answer": 2, "why": "A deep warm layer gives the falling ice more time to melt."},
+        {"q": "The same gauge records five tips in one minute and five tips in ten minutes. Which interval had a higher average rain rate?", "choices": ["The one-minute interval", "The ten-minute interval", "They had the same rate"], "answer": 0, "why": "The same depth collected in less time means a higher rate."},
+        {"q": "Two storms drop equal amounts onto equally moist plots of the same soil. Which is more likely to create runoff?", "choices": ["A gentle rain that the soil can absorb as it falls", "A burst that exceeds how quickly the soil absorbs water", "Both must create the same runoff"], "answer": 1, "why": "When rain arrives too fast to soak in, more is available to flow across the ground."}
+      ],
+      "howWeKnow": [
+        "The Met Office tracks rainfall rate by recording the times at which a gauge collects fixed amounts of water.",
+        "NASA's precipitation mission uses radar from orbit to investigate falling rain and snow beyond the reach of ground gauges."
+      ],
+      "openQuestion": "How can satellites better estimate short bursts of rain over mountains where few gauges are available?",
+      "sources": [
+        {"title": "Precipitation and the Water Cycle (USGS)", "url": "https://www.usgs.gov/water-science-school/science/precipitation-and-water-cycle"},
+        {"title": "How We Measure Rainfall (Met Office)", "url": "https://www.metoffice.gov.uk/weather/guides/observations/how-we-measure-rainfall"},
+        {"title": "Runoff: Surface and Overland Water Runoff (USGS)", "url": "https://www.usgs.gov/water-science-school/science/runoff-surface-and-overland-water-runoff"},
+        {"title": "Drizzle (National Weather Service Glossary)", "url": "https://forecast.weather.gov/glossary.php?word=drizzle"},
+        {"title": "Wegener-Bergeron-Findeisen Process (Wikipedia, read through MediaWiki)", "url": "https://en.wikipedia.org/wiki/Wegener%E2%80%93Bergeron%E2%80%93Findeisen_process"},
+        {"title": "Global Precipitation Measurement (NASA)", "url": "https://gpm.nasa.gov/missions/GPM"}
+      ]
+    }
+  },
+  "snow": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Falling snow is easy to see against a dark background.",
+          "In some storms, the flakes look like scattered specks.",
+          "In others, big flakes wobble through the air.",
+          "Some big flakes are clumps formed when smaller pieces of ice stick together."
+        ],
+        "s2": [
+          "An ice crystal has tiny building blocks arranged in a repeating pattern.",
+          "In a cold cloud, water vapor can turn straight into ice on a crystal.",
+          "As more ice collects, the crystal gets larger.",
+          "The repeating pattern helps explain why many snow crystals have six sides or arms."
+        ],
+        "s3": [
+          "The shape a crystal grows depends on its surroundings.",
+          "Temperature helps decide whether the crystal grows wider or longer.",
+          "With the right temperature and plenty of water vapor, some crystals sprout branches.",
+          "A crystal can grow differently as it passes through another part of the cloud."
+        ],
+        "s4": [
+          "Look closely at two snow crystal photos.",
+          "A plate is a flat crystal that may have six straight sides.",
+          "A dendrite has arms that branch like little trees.",
+          "If you see several shapes overlapping, you may be looking at a clump."
+        ],
+        "s5": [
+          "Snow can sometimes reach the ground even when the air there is above freezing.",
+          "Flakes can survive a short trip through slightly warmer air without melting completely.",
+          "Partly melted flakes can stick together to make large, wet flakes.",
+          "Colder, drier air can bring loose, powdery snow instead."
+        ]
+      },
+      "words": {
+        "ice crystal": "A piece of ice whose tiny building blocks form a repeating pattern",
+        "water vapor": "Water in gas form",
+        "plate": "A flat kind of snow crystal",
+        "dendrite": "A snow crystal with tree-like branches"
+      },
+      "quiz": [
+        {"q": "How can a snowflake become a large clump?", "choices": ["Several crystals stick together", "Its ice turns entirely to gas", "It melts into one round drop"], "answer": 0, "why": "Several crystals can join and fall together as one flake."},
+        {"q": "What helps explain the six arms of a single star-shaped crystal?", "choices": ["The direction of the wind", "The repeating pattern inside the ice", "The number of crystals that collided"], "answer": 1, "why": "Water forms a six-sided arrangement as the ice crystal grows."},
+        {"q": "Which photo shows a dendrite?", "choices": ["A round frozen drop", "A thin plate with straight sides", "A star with twig-like branches"], "answer": 2, "why": "Dendrites have branching arms."},
+        {"q": "When could snow reach the ground through slightly warmer air?", "choices": ["When the flakes do not have time to melt completely", "When all the flakes melt on the way down", "When the flakes turn completely into water vapor"], "answer": 0, "why": "A shallow layer of slightly warm air may melt only part of each flake."}
+      ],
+      "howWeKnow": [
+        "Close photographs show both straight-edged crystals and crystals with branching arms.",
+        "Weather observations show that flakes sometimes reach the ground in air slightly above freezing."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Snowflakes (Met Office)", "url": "https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/snow/snowflake"},
+        {"title": "The Snow Crystal Morphology Diagram (Kenneth G. Libbrecht)", "url": "https://www.snowcrystals.com/morphology/morphology.html"},
+        {"title": "Snow (Met Office)", "url": "https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/snow"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Snow can fall as a single ice crystal.",
+          "An aggregate is a snowflake made of separate crystals stuck together.",
+          "A flake's mass helps determine how fast it falls.",
+          "The area it presents to the air also affects its fall speed.",
+          "The Met Office gives a typical speed range of about 1 to 4 miles per hour for falling snow."
+        ],
+        "s2": [
+          "Hexagonal symmetry means a pattern repeats six times around a center.",
+          "It reflects the arrangement of water molecules inside an ordinary ice crystal.",
+          "A crystal's six corners can develop into branching arms.",
+          "The arms grow in nearly the same surroundings as the crystal falls.",
+          "An aggregate need not have the same symmetry as its individual crystals."
+        ],
+        "s3": [
+          "Deposition occurs when water vapor becomes solid ice without first turning into liquid.",
+          "Deposition adds new ice to a growing crystal.",
+          "Supersaturation here means extra water vapor beyond the amount needed to keep ice from growing or shrinking.",
+          "At a fixed temperature, extra vapor can make crystal growth faster.",
+          "Temperature also influences whether a crystal grows mostly outward or lengthwise."
+        ],
+        "s4": [
+          "Crystal habit is the overall shape an individual crystal tends to grow.",
+          "A plate is wider than it is thick.",
+          "A column is longer than it is wide.",
+          "Close images show whether a flake is one crystal with a clear habit or an aggregate with several shapes.",
+          "A crystal's shape offers clues to its growth conditions but does not identify its exact path through a cloud."
+        ],
+        "s5": [
+          "At standard air pressure, pure ice melts at 0 degrees Celsius.",
+          "A flake entering slightly warmer air can begin to melt.",
+          "Partly melted edges make flakes more likely to stick together.",
+          "The flakes can still reach the ground as snow if they do not finish melting.",
+          "A temperature reading at the ground does not tell us how much warmer air the flakes passed through."
+        ]
+      },
+      "words": {
+        "aggregate": "A clump of individual snow crystals",
+        "hexagonal symmetry": "A pattern that repeats six times around a center",
+        "deposition": "A gas changing directly to a solid",
+        "supersaturation": "Here, more vapor than the amount needed to keep ice from growing or shrinking",
+        "crystal habit": "The general shape a crystal grows into"
+      },
+      "quiz": [
+        {"q": "Two flakes have equal mass, but one spreads across a wider area. Which would usually fall more slowly in comparable air?", "choices": ["The more compact flake", "The wider flake", "They must fall at the same speed"], "answer": 1, "why": "A wider shape meets more resistance from the air as it falls."},
+        {"q": "Why can a clump of snow crystals lack sixfold symmetry?", "choices": ["Ice stops having a repeating pattern below freezing", "The clump must have melted", "The individual crystals can stick together at different angles"], "answer": 2, "why": "The pattern within each crystal does not determine the shape of the whole clump."},
+        {"q": "At the same temperature, which air sample better supports growth by deposition?", "choices": ["Air with extra vapor available for ice growth", "Air so dry that ice loses water", "Air where ice neither gains nor loses water"], "answer": 0, "why": "Extra vapor above the balance point can settle onto the crystal as new ice."},
+        {"q": "Two crystals traveled through clouds at different temperatures. How should you use their final shapes?", "choices": ["To calculate exactly how long each fell", "As clues to growth conditions, not as records of the exact paths", "As proof that both traveled through identical air"], "answer": 1, "why": "Both temperature and available vapor affect shape, and each may change along a flake's path."},
+        {"q": "Two towns have the same air temperature just above freezing. Why might only one receive snow?", "choices": ["Any air above freezing rules out snow in both towns", "The ground temperature alone controls the flakes' entire trip", "The snow may pass through a shallower warm layer at one town"], "answer": 2, "why": "A shorter trip through warm air leaves less time for flakes to melt."}
+      ],
+      "howWeKnow": [
+        "Close-up images reveal the difference between a single crystal's shape and the outline of several crystals stuck together.",
+        "In the 1930s, Ukichiro Nakaya grew crystals at controlled temperatures and humidities to compare their shapes."
+      ],
+      "openQuestion": "Why do changes in temperature make ice surfaces favor plate growth at some temperatures but column growth at others?",
+      "sources": [
+        {"title": "Snowflakes (Met Office)", "url": "https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/snow/snowflake"},
+        {"title": "Snow (Met Office)", "url": "https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/snow"},
+        {"title": "The Snow Crystal Morphology Diagram (Kenneth G. Libbrecht)", "url": "https://www.snowcrystals.com/morphology/morphology.html"},
+        {"title": "Snow Crystals (Kenneth G. Libbrecht)", "url": "https://arxiv.org/abs/1910.06389"}
+      ]
+    }
+  },
+  "wind": {
+    "2": {
+      "sections": {
+        "s1": [
+          "From indoors on a fair day, watch a flag move.",
+          "The loose end points in the direction the air is going.",
+          "Wind reports name the direction the air comes from.",
+          "An east wind therefore blows a flag toward the west."
+        ],
+        "s2": [
+          "Air pressure is the push that air puts on things around it.",
+          "Air can start moving when its pressure is higher in one place than another.",
+          "It tends to move toward the place with lower pressure.",
+          "That flow is one reason the air around you does not stay still."
+        ],
+        "s3": [
+          "The Sun warms some places more than others.",
+          "Air over a warmer patch of ground can rise.",
+          "That rising motion can help lower the pressure near the ground.",
+          "Nearby air can flow in to take its place."
+        ],
+        "s4": [
+          "A gust is a brief jump in wind speed.",
+          "A flag may snap tight during a gust and then droop again.",
+          "An anemometer lets weather observers measure wind speed.",
+          "An instrument that checks often is more likely to catch a quick gust."
+        ],
+        "s5": [
+          "Observers can estimate wind strength without a measuring instrument.",
+          "They look for what the wind does to things like trees.",
+          "The Beaufort scale gives these clues numbers, starting at zero for calm.",
+          "If tiny twigs move but large branches stay still, the wind is probably not strong."
+        ]
+      },
+      "words": {
+        "air pressure": "The push that air exerts",
+        "gust": "A brief increase in wind speed",
+        "anemometer": "A tool that measures how fast the wind blows",
+        "Beaufort scale": "A numbered way to describe wind strength"
+      },
+      "quiz": [
+        {"q": "A west wind stretches a flag flat. Where does its loose end point?", "choices": ["West", "East", "North"], "answer": 1, "why": "A west wind comes from the west and heads east."},
+        {"q": "What can start air moving between two places?", "choices": ["The same air pressure in both places", "Both places cooling by the same amount", "Higher air pressure in one place than the other"], "answer": 2, "why": "A pressure difference can push air toward the lower-pressure place."},
+        {"q": "What would best catch a gust that lasts only seconds?", "choices": ["A wind instrument taking frequent readings", "A wind instrument read once each morning", "A flag checked once at noon"], "answer": 0, "why": "Frequent readings are more likely to capture a short peak."},
+        {"q": "Which clue suggests weaker wind?", "choices": ["Large branches sway", "Only small leaves flutter", "Whole trees sway"], "answer": 1, "why": "A light wind can move leaves without moving heavier branches."}
+      ],
+      "howWeKnow": [
+        "Cup instruments spin faster as the wind blows faster.",
+        "Weather observers compare wind speeds with visible clues such as how strongly trees move."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wind (UCAR Center for Science Education)", "url": "https://scied.ucar.edu/learning-zone/how-weather-works/wind"},
+        {"title": "How We Measure Wind (Met Office)", "url": "https://www.metoffice.gov.uk/weather/guides/observations/how-we-measure-wind"},
+        {"title": "Beaufort Wind Scale (National Weather Service)", "url": "https://www.weather.gov/mfl/beaufort"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A wind vane is an instrument whose pointer turns to face the oncoming air.",
+          "Wind direction is named for where the air comes from.",
+          "A flag streams in the opposite direction from the vane's pointer.",
+          "A flag is a useful directional clue when its motion is steady.",
+          "A flag's motion alone cannot give a precise wind speed."
+        ],
+        "s2": [
+          "Air pressure is the force air exerts per unit of area.",
+          "A pressure gradient is the change in pressure across a distance.",
+          "The push from this difference acts toward lower pressure.",
+          "The same pressure difference across a shorter distance produces a stronger push.",
+          "The Sun's uneven heating helps create pressure differences in the atmosphere."
+        ],
+        "s3": [
+          "The Coriolis effect is the apparent turning of moving air when viewed from the spinning Earth.",
+          "In the Northern Hemisphere, this turning is toward the right of the motion.",
+          "In the Southern Hemisphere, the turning is toward the left.",
+          "The effect helps explain why large-scale winds may not blow straight toward lower pressure.",
+          "Its influence becomes important when air travels for long times over wide areas."
+        ],
+        "s4": [
+          "An anemometer measures wind speed.",
+          "In a cup instrument, the wind makes several small cups spin around a central shaft.",
+          "The Met Office mounts its standard wind instruments on a mast 10 metres above ground.",
+          "Using the same height makes readings from different stations easier to compare.",
+          "Researchers check the instruments against known speeds in a wind tunnel."
+        ],
+        "s5": [
+          "A gust is a short peak in wind speed.",
+          "The Met Office reports gust speed using the highest three-second average during a reporting period.",
+          "A longer average can hide a peak.",
+          "Two sites can record the same average wind but very different gusts.",
+          "Tracking both values helps distinguish steady wind from brief bursts."
+        ]
+      },
+      "words": {
+        "wind vane": "An instrument that shows where the wind comes from",
+        "air pressure": "The force air exerts over a given area",
+        "pressure gradient": "How quickly air pressure changes across a distance",
+        "Coriolis effect": "Apparent turning of moving air because Earth rotates",
+        "anemometer": "An instrument for measuring wind speed",
+        "gust": "A short-lived peak in wind speed"
+      },
+      "quiz": [
+        {"q": "A wind vane points south while a nearby flag streams north. What does that suggest?", "choices": ["The air is blowing from the north", "The instruments disagree", "The air is blowing from the south"], "answer": 2, "why": "The vane faces the source of the wind, while the flag trails in the direction it goes."},
+        {"q": "The same drop in pressure occurs across two regions. Which gets a stronger push toward lower pressure?", "choices": ["The region with the shorter distance across the drop", "The region with the longer distance", "The push is equal because the total pressure drop is equal"], "answer": 0, "why": "The shorter distance means pressure changes more rapidly from place to place."},
+        {"q": "Two wide airflows head north for a long time in opposite hemispheres. How does their Coriolis turning compare?", "choices": ["Both turn to the right of their motion", "The northern flow turns right and the southern flow turns left", "The northern flow turns left and the southern flow turns right"], "answer": 1, "why": "The direction of apparent turning reverses across the equator."},
+        {"q": "A station measures wind at roof level and another measures it near the ground. What would improve the comparison?", "choices": ["Use only the highest readings", "Change one instrument to a vane", "Measure both at the same standard height in comparable surroundings"], "answer": 2, "why": "Matching the height reduces differences caused by measuring at different levels instead of by the weather."},
+        {"q": "Two sites report the same ten-minute average, but one has bigger three-second peaks. What can you conclude?", "choices": ["That site had stronger gusts", "That site had faster wind throughout", "Both sites had identical wind at every moment"], "answer": 0, "why": "Equal averages can hide very different short peaks."}
+      ],
+      "howWeKnow": [
+        "Wind tunnel tests compare an anemometer's readings with known speeds.",
+        "Fast sampling at weather stations reveals peaks that disappear when measurements are averaged over longer periods."
+      ],
+      "openQuestion": "How can forecasts better predict short gusts at street level in neighborhoods with buildings of different heights?",
+      "sources": [
+        {"title": "Wind (UCAR Center for Science Education)", "url": "https://scied.ucar.edu/learning-zone/how-weather-works/wind"},
+        {"title": "Wind (Met Office)", "url": "https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/wind"},
+        {"title": "How We Measure Wind (Met Office)", "url": "https://www.metoffice.gov.uk/weather/guides/observations/how-we-measure-wind"}
+      ]
+    }
+  },
+  "thunderstorms": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A thunderstorm can grow from a cloud that builds into a tower.",
+          "Warm, moist air rising into cooler air feeds the tower.",
+          "The top of a tall storm cloud can spread into a flat shape.",
+          "You can hear thunder even before any rain reaches you."
+        ],
+        "s2": [
+          "An electric charge is a property that can make bits of matter attract or repel.",
+          "Collisions between ice particles can transfer electric charge inside a storm cloud.",
+          "Lightning is a sudden movement of electric charge that makes a flash.",
+          "The flash quickly heats nearby air, which pushes outward and makes thunder."
+        ],
+        "s3": [
+          "An updraft is a current of rising air.",
+          "An updraft brings in moist air that helps a storm cloud grow.",
+          "A downdraft is a current of sinking air.",
+          "When a downdraft cuts off the rising moist air, the storm can weaken."
+        ],
+        "s4": [
+          "If you hear thunder, go inside a sturdy building right away.",
+          "Do not wait for rain to start where you are.",
+          "A roof with open sides is not enough to protect you.",
+          "Once inside, stay away from windows and doors leading outside.",
+          "Avoid sinks, baths, and plugged-in electrical devices during the storm.",
+          "Stay sheltered for at least 30 minutes after the last thunder."
+        ],
+        "s5": [
+          "A flash and its thunder start in the same event.",
+          "Light reaches you much faster than the sound does.",
+          "Sound from a farther flash usually takes longer to arrive.",
+          "Even a long gap does not mean you should go back outside."
+        ]
+      },
+      "words": {
+        "electric charge": "A property of matter that causes electric pushes and pulls",
+        "lightning": "A sudden electric spark between charged regions",
+        "updraft": "A flow of air moving upward",
+        "downdraft": "A flow of air moving downward"
+      },
+      "quiz": [
+        {"q": "What can keep feeding a growing thundercloud?", "choices": ["Dry air sinking out of it", "Rain reaching the ground", "Moist air rising into it"], "answer": 2, "why": "An updraft supplies moisture for the cloud to grow."},
+        {"q": "Why do you hear thunder after a flash?", "choices": ["Sound travels more slowly than light", "It takes rain to start the sound", "The sound only starts after the light reaches you"], "answer": 0, "why": "The flash and thunder start together, but light arrives sooner."},
+        {"q": "If you hear thunder before it rains, where should you go?", "choices": ["Under an open picnic shelter", "Inside a sturdy building", "Under the tallest tree nearby"], "answer": 1, "why": "Thunder is a signal to seek safe shelter immediately, whether or not it is raining."},
+        {"q": "Why might a storm weaken when air sinks beneath it?", "choices": ["The sinking air adds moisture to the rising air", "The sinking air feeds extra warmth into the cloud", "It can cut off the rising moist air feeding the storm"], "answer": 2, "why": "Without a supply of rising, moist air, the storm can lose strength."}
+      ],
+      "howWeKnow": [
+        "Photographs show some storm clouds with spreading, flat tops.",
+        "Balloon instruments give clues about where electric charge collects inside storms."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Thunderstorm Basics (NOAA National Severe Storms Laboratory)", "url": "https://www.nssl.noaa.gov/education/svrwx101/thunderstorms/"},
+        {"title": "Lightning Basics (NOAA National Severe Storms Laboratory)", "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/"},
+        {"title": "Lightning Indoors (National Weather Service)", "url": "https://www.weather.gov/safety/lightning-indoors"},
+        {"title": "Lightning Tips (National Weather Service)", "url": "https://www.weather.gov/safety/lightning-tips"},
+        {"title": "Lightning Safety (National Weather Service)", "url": "https://www.weather.gov/safety/lightning-safety"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Atmospheric instability means that air lifted a little can keep rising by itself.",
+          "It can happen when lifted air remains warmer and less dense than its surroundings.",
+          "A hill or a front can provide the first lift.",
+          "A cumulonimbus is a tall storm cloud that can develop when moist air keeps rising.",
+          "Some single thunderstorms grow clouds about 12 kilometres high."
+        ],
+        "s2": [
+          "An updraft is a current of rising air that feeds a growing storm.",
+          "Graupel is soft ice formed when liquid droplets freeze onto a snow crystal.",
+          "Collisions between graupel and smaller ice crystals can transfer electric charge.",
+          "The smaller crystals can be carried higher than the heavier graupel, separating regions of charge.",
+          "An electrical discharge is a sudden flow of charge, which can appear as lightning."
+        ],
+        "s3": [
+          "A downdraft is a current of sinking air that can form beneath falling rain.",
+          "Rain can cool nearby air as some of its water evaporates.",
+          "That cooled air can sink more readily than the warmer surrounding air.",
+          "When the sinking air reaches the ground, it spreads outward.",
+          "This outflow can cut off the supply of warm, moist air entering the storm."
+        ],
+        "s4": [
+          "Lightning can reach the ground away from the part of the cloud releasing rain.",
+          "If you hear thunder, do not use dry ground as evidence that you are safe.",
+          "Go inside a substantial building, such as a school or home.",
+          "An open-sided shelter does not provide the same protection.",
+          "Indoors, stay away from windows and avoid using plumbing during the storm.",
+          "Do not touch plugged-in electrical equipment or use a corded phone.",
+          "Stay sheltered for at least 30 minutes after the last thunder."
+        ],
+        "s5": [
+          "Lightning heats the air along its path almost instantly.",
+          "The heated air expands rapidly and sends out a pressure wave that becomes thunder.",
+          "Sound travels roughly one kilometre in three seconds through ordinary outdoor air.",
+          "A gap of six seconds suggests the first sound came from roughly two kilometres away.",
+          "This estimate describes a past flash, not where the next flash might strike."
+        ]
+      },
+      "words": {
+        "atmospheric instability": "A condition in which air that is nudged upward can continue to rise",
+        "cumulonimbus": "A tall cloud that can produce thunderstorms",
+        "updraft": "A current of rising air",
+        "graupel": "Soft ice pellets made as liquid droplets freeze onto snow crystals",
+        "electrical discharge": "A sudden flow that moves built-up electric charge",
+        "downdraft": "A current of sinking air"
+      },
+      "quiz": [
+        {"q": "Moist air pushed over a hill stays warmer than nearby air. What is likely to happen next?", "choices": ["It will keep rising", "It will sink below the hill immediately", "It will stop moving upward as soon as the slope ends"], "answer": 0, "why": "Warmer lifted air can remain less dense than its surroundings and continue to rise."},
+        {"q": "How can an updraft help build separated regions of charge after ice particles collide?", "choices": ["It carries every particle to the same height", "It can lift smaller crystals higher than heavier graupel", "It melts all the ice before the particles separate"], "answer": 1, "why": "Different paths can separate particles that gained different charges in the collisions."},
+        {"q": "A rain-cooled outflow cuts off moist air entering a small storm. What is the likely result?", "choices": ["Cloud growth speeds up", "The supply of warm air increases", "The storm weakens as its updraft loses its supply"], "answer": 2, "why": "The growing cloud depends on a continuing flow of moist air from below."},
+        {"q": "You hear thunder while the rain falls several blocks away. What is the best conclusion?", "choices": ["Go inside now because lightning can reach beyond the rain", "Wait for rain to reach you before seeking shelter", "Use an open shelter because the storm is not overhead"], "answer": 0, "why": "Where the rain falls does not set the boundary for lightning danger."},
+        {"q": "From indoors, you notice a longer gap after a second flash than after a first flash. What does this suggest?", "choices": ["The second flash was closer", "The sound you heard from the second flash traveled farther", "The next flash will be farther away too"], "answer": 1, "why": "The gap reflects the sound's travel time from that flash, not the position of a future flash."}
+      ],
+      "howWeKnow": [
+        "Storm balloons have measured how the electric field varies with height inside thunderstorms.",
+        "Laboratory studies test how ice particles gain charge when they collide under different temperatures."
+      ],
+      "openQuestion": "What starts the first lightning discharge in a cloud after regions of charge have formed?",
+      "sources": [
+        {"title": "Thunderstorm Basics (NOAA National Severe Storms Laboratory)", "url": "https://www.nssl.noaa.gov/education/svrwx101/thunderstorms/"},
+        {"title": "Lightning Basics (NOAA National Severe Storms Laboratory)", "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/"},
+        {"title": "Thunderstorms (UCAR Center for Science Education)", "url": "https://scied.ucar.edu/learning-zone/storms/thunderstorms"},
+        {"title": "Lightning Indoors (National Weather Service)", "url": "https://www.weather.gov/safety/lightning-indoors"},
+        {"title": "Lightning Tips (National Weather Service)", "url": "https://www.weather.gov/safety/lightning-tips"},
+        {"title": "Lightning Safety (National Weather Service)", "url": "https://www.weather.gov/safety/lightning-safety"}
+      ]
+    }
+  }
+}

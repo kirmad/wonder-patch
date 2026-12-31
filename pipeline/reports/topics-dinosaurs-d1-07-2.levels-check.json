@@ -1,0 +1,105 @@
+{
+  "digest": "d7953d215fbf4dcce91b6aa18602930fcbc14e1c80480e3d4600cd2479bc4def",
+  "entries": {
+    "gonkoken": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Relict duck-billed dinosaurs survived into the last age of the dinosaurs in subantarctic Chile (Science Advances, full text via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10275600/fullTextXML"
+        },
+        {
+          "title": "Gonkoken (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Gonkoken"
+        }
+      ],
+      "fixes": [
+        "Corrected both levels' claim that no teeth are known: the original description explicitly reports poorly preserved upper-jaw teeth whose shapes and number are difficult to determine.",
+        "Updated the tooth-evidence questions and explanations to distinguish poorly preserved teeth from missing evidence of clear tooth wear.",
+        "Replaced weak quiz distractors with alternatives about minimum counts, anatomical comparisons, and mineral dating; retained varied, verified answer positions.",
+        "Cited the independently read Europe PMC full text instead of the browser-challenged PMC page; verified the approximately four-meter length, fewer than 30 lower-jaw tooth positions, 45 skeletal elements, and minimum of three animals."
+      ],
+      "uncertain": [
+        "The original paper places Gonkoken outside Hadrosauridae, although analyses differ over its exact relationships within Hadrosauroidea.",
+        "The approximately 71-million-year age is an estimate based on detrital zircon dates with substantial uncertainties, not a direct date of death.",
+        "Minimal abrasion supports little transport, but the associated bones do not establish routine herding; exact food plants and the ancestors' migration timing and route remain unresolved."
+      ],
+      "level1Differences": []
+    },
+    "gryposaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Gryposaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Gryposaurus"
+        }
+      ],
+      "fixes": [
+        "Strengthened quiz distractors concerning tooth replacement, comparisons between skin regions, sampling of microwear, and species identification.",
+        "Removed the unconsulted museum citation; the independently read reference supports the approximately 8.2-meter specimen, paired nasal bones, regional scale patterns, approximately four-centimeter feature scales, tooth replacement, and Utah floodplain setting."
+      ],
+      "uncertain": [
+        "The nasal arch's social function remains a hypothesis, and skin impressions alone do not establish coloration.",
+        "Smooth microwear was reported for one Utah individual and cannot establish the diet of the whole genus.",
+        "The approximately 80–75-million-year span describes well-established finds; the reference also discusses a tentative Texas assignment that could extend the range toward 66 million years ago."
+      ],
+      "level1Differences": []
+    },
+    "haolong": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Un dinosaure à piquants aux propriétés inédites découvert en Chine (CNRS)",
+          "url": "https://www.cnrs.fr/fr/presse/un-dinosaure-piquants-aux-proprietes-inedites-decouvert-en-chine"
+        },
+        {
+          "title": "Haolong (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Haolong"
+        },
+        {
+          "title": "Cellular-level preservation of cutaneous spikes in an Early Cretaceous iguanodontian dinosaur (primary abstract via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038%2Fs41559-025-02960-9&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Clarified both levels' spike anatomy: the primary abstract describes outer skin layers around porous central tissue, not a completely empty tube during life.",
+        "Adjusted the Level 2 hollow definition and added a Level 3 explanation of the central tissue; retained the study's distinction between these spikes and a solid peg.",
+        "Moved the plain-language definition of formation before its first use in Level 3.",
+        "Improved quiz distractors about imaging, juvenile size, preservation, and matching body regions, and added the independently read primary abstract to both levels.",
+        "Cross-checked the 2.45-meter juvenile, early hadrosauroid classification, Yixian locality, overlapping tail scales, cellular preservation, and tomographic and histological methods."
+      ],
+      "uncertain": [
+        "Only one juvenile is known, so adult size and the presence or distribution of adult spikes remain unknown.",
+        "Predator deterrence is the researchers' principal functional interpretation; additional temperature-control or sensory roles are possibilities rather than established observations.",
+        "The primary abstract was read through Europe PMC; the university repository denied access and the publisher page supplied no readable article, so neither was cited as inspected full text."
+      ],
+      "level1Differences": [
+        "Revise the glossary definition of hollow, currently 'with an empty space inside,' to avoid implying entirely empty spikes in life. The primary study's abstract identifies porous central dermal tissue inside the outer layers; a definition such as 'with a central space inside an outer wall' would preserve the age-appropriate meaning."
+      ]
+    },
+    "hypacrosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Hypacrosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Hypacrosaurus"
+        },
+        {
+          "title": "A northern occurrence of Hypacrosaurus altispinus, with discussions on generic monophyly and hypodigm construction (primary abstract via Crossref)",
+          "url": "https://api.crossref.org/works/10.1139/cjes-2025-0094"
+        }
+      ],
+      "fixes": [
+        "Strengthened quiz distractors and made the growth-comparison and acoustic-model questions more precise while retaining verified answer keys.",
+        "Confirmed the approximately nine-meter size, tall vertebral projections, crest airways, plant processing, 1910 collection history, Horseshoe Canyon provenance, and Leduc range extension.",
+        "Checked the current skull-study abstract directly: it reports a keratinous beak, rejects crest dimensions and neural-spine height as sufficient generic diagnoses, and proposes Corythosaurus stebingeri; retained the text's explicit taxonomic caution."
+      ],
+      "uncertain": [
+        "The proposed reassignment of material historically called Hypacrosaurus stebingeri is treated as a taxonomic proposal, not as universally settled.",
+        "Crest resonance and visual signaling are interpretations; exact calls and changes in acoustic function during growth remain unresolved.",
+        "Leduc is the northernmost confirmed occurrence reported by the cited study, not proof of the species' actual northern range boundary."
+      ],
+      "level1Differences": []
+    }
+  }
+}

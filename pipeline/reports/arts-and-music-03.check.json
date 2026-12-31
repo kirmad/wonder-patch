@@ -1,0 +1,68 @@
+{
+  "puppets": {
+    "checked": true,
+    "fixes": [
+      "A shadow puppet needs a light and a screen. -> In shadow shows, puppets cast shadows onto a screen. Describes the performance setup rather than treating a screen as part of the puppet; added https://en.wikipedia.org/wiki/Shadow_play, read through the English Wikipedia API. Also checked hand, string, and finger puppets, glossary meanings, and quiz answers against the Puppetry API article, and the distinct wayang kulit tradition against https://ich.unesco.org/en/RL/wayang-puppet-theatre-00063."
+    ],
+    "unsure": []
+  },
+  "theatre": {
+    "checked": true,
+    "fixes": [
+      "In theatre, performers share a show with an audience. -> In theatre, performers share a live show with an audience. Makes the live performance explicit; https://en.wikipedia.org/wiki/Theatre, read through its API.",
+      "Performers practice their lines and movements together. -> Performers often practice their words and movements together. Avoids implying that all performances use spoken lines; the same API article covers rehearsal, mime, music, and dance.",
+      "National Theatre: Young Technicians citation -> removed after its page returned HTTP 403. The fetched Theatre API article independently supports scenery, costumes, crew collaboration, lighting, sound, real or imagined events, singing, dancing, and the glossary meanings. Checked all three quiz answers against those descriptions and the clearly pretend windy-hill example."
+    ],
+    "unsure": []
+  },
+  "telling-a-story-without-words": {
+    "checked": true,
+    "fixes": [
+      "The audience fills in the missing things. -> The audience imagines things that are not really there. Replaces an abstract phrase with a concrete description of the pretend-key example; https://en.wikipedia.org/wiki/Mime_artist, read through its API, supports acting through body movement without speech.",
+      "Glossa: Emblems and the Meaning of Gestures, PDF link -> Glossa: Emblems: Meaning at the Interface of Language and Gesture, readable article at https://www.glossa-journal.org/article/id/9705/. Corrected the source title and read its discussion of community-specific meanings and contextual interpretation.",
+      "Kennedy Center pantomime citation -> removed after HTTP 403. Checked mime, gesture, and expression meanings against the fetched Wikipedia and Glossa texts instead. Retained eyebrow, speed, door, and key scenes as possible theatrical examples, not universal gesture definitions; checked all three quiz answers in that qualified context."
+    ],
+    "unsure": []
+  },
+  "telling-stories": {
+    "checked": true,
+    "fixes": [
+      "A signed story uses words in a sign language. -> A signed story uses a sign language. Quiz explanation -> Signed stories use a language with its own rules. Avoids suggesting signed storytelling is spoken words acted out; https://www.nidcd.nih.gov/health/american-sign-language explains complete natural languages, their grammar, and hands, face, and body in expression.",
+      "Smithsonian Folklife signed-story citation, which returned HTTP 403 -> fetched NIH NIDCD source. Compared oral and written storytelling, characters, invented and true stories, and retelling against https://en.wikipedia.org/wiki/Storytelling through its API. Also checked community authority and story-sharing permissions against https://localcontexts.org/labels/traditional-knowledge-labels/. All quiz answers match; Dot and the lost hat are original make-believe prompts."
+    ],
+    "unsure": []
+  },
+  "illustration": {
+    "checked": true,
+    "fixes": [
+      "The rabbit example starts without defining illustration. -> Added: An illustration is a picture that explains or adds ideas. https://en.wikipedia.org/wiki/Illustration, read through its API, supports interpretation and explanation beyond repeating words.",
+      "The muddy tracks show where the rabbit went. -> The tracks give a clue about the rabbit's home. Tracks in the imagined picture suggest a location rather than proving whose tracks they are; checked against the original example and the text-and-image teaching in https://carlemuseum.org/museum-at-home/making-art/words-and-images-art-studio.",
+      "Sources did not directly explain sketch or mood. -> Added https://en.wikipedia.org/wiki/Sketch_(drawing), read through its API, and https://www.getty.edu/education/teachers/building_lessons/formal_analysis.html. Checked quick drawings, color and shape choices, mood, pencils, painting, collage, computers, posters, websites, and instructional pictures against these and the Illustration API article. Checked all glossary meanings and all three quiz answers; rabbit and shoe scenes remain clearly imagined examples."
+    ],
+    "unsure": []
+  },
+  "animation": {
+    "checked": true,
+    "fixes": [
+      "Each page of a flipbook shows a different picture. -> The pictures change a little across a flipbook's pages. Avoids incorrectly requiring every page to be unique; https://www.nma.gov.au/learn/diy/animated-flipbook explicitly allows repeating a drawing.",
+      "Science Museum Group flicker-book citation, which returned HTTP 403 -> fetched National Museum of Australia flipbook instructions. Compared still images, rapid ordered display, small position changes, frames, computer animation, and clay stop motion against https://en.wikipedia.org/wiki/Animation through its API and the museum instructions. Checked frame and flipbook meanings and all quiz answers, including reversal of the dot's upward sequence."
+    ],
+    "unsure": []
+  },
+  "photographs-as-art": {
+    "checked": true,
+    "fixes": [
+      "Ask permission before you take a picture of anyone. -> Retained and followed with: Only take the photo if they agree. Quiz explanation -> Wait for their yes before taking the picture. Makes clear that asking alone is not consent; added the fetched guidance at https://learning.nspcc.org.uk/online-safety/photographing-filming-children. Also checked light, lenses, focus, and film against the Photograph API article, and framing, viewpoint, lighting, and the paper-window exercise against https://www.getty.edu/education/teachers/classroom_resources/curricula/esl2/esl2_lesson05.html. All glossary meanings and quiz answers agree with those sources and the geometrical cup examples."
+    ],
+    "unsure": []
+  },
+  "architecture": {
+    "checked": true,
+    "fixes": [
+      "A wide doorway leaves room for a wheelchair to pass. -> A wide, clear doorway can give wheelchairs space to pass. Width alone does not ensure passage; https://www.access-board.gov/ada/guides/chapter-4-entrances-doors-and-gates/ explains unobstructed clear width and maneuvering space.",
+      "Entrance guidance as the only accessibility reference -> added https://www.access-board.gov/ada/guides/chapter-4-ramps-and-curb-ramps/. Checked ramps as sloping routes between levels without claiming every ramp works for every user.",
+      "Broad architecture sources -> added English Wikipedia API-checked Architectural model, Floor plan, Roof, and Window articles. These support paper and cardboard models, views of room arrangements from above, roof drainage, and daylight through glazing. Compared design, building materials, spaces and users against https://en.wikipedia.org/wiki/Architecture through its API. Checked architect, ramp, and entrance meanings and all three quiz answers. Library seating, shelf spacing, and sculpture clearance are concrete design examples, not universal building requirements."
+    ],
+    "unsure": []
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "digest": "5e5f5cc29ad64f799cfa5bbf15057366f47b651bc2814435d48e232ed14f9d6c",
+  "entries": {
+    "earths-inner-layers": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Inside the Earth (USGS)",
+          "url": "https://pubs.usgs.gov/gip/dynamic/inside.html"
+        },
+        {
+          "title": "The Interior of the Earth (USGS)",
+          "url": "https://pubs.usgs.gov/gip/interior/"
+        },
+        {
+          "title": "Earth's inner core (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Earth%27s_inner_core"
+        }
+      ],
+      "fixes": [
+        "Clarified that the mantle occupies most of Earth's interior, consistent with the volume comparison in USGS The Interior of the Earth.",
+        "Separated the mantle and Moho explanations so each Level 3 sentence introduces one idea; USGS identifies the Moho by a sharp increase in earthquake-wave speed.",
+        "Added an independently read inner-core reference supporting pressure-raised iron melting temperatures and the distinction between evidence for composition and direct sampling."
+      ],
+      "uncertain": [
+        "The exact identities and proportions of the core's lighter elements remain uncertain; the inner-core reference discusses density-based inferences, not direct samples."
+      ],
+      "level1Differences": []
+    },
+    "seafloor-spreading": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Developing the Theory (USGS)",
+          "url": "https://pubs.usgs.gov/gip/dynamic/developing.html"
+        },
+        {
+          "title": "What is a mid-ocean ridge? (NOAA Ocean Exploration)",
+          "url": "https://oceanexplorer.noaa.gov/facts/mid-ocean-ridge.html"
+        },
+        {
+          "title": "Seafloor spreading (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Seafloor_spreading"
+        }
+      ],
+      "fixes": [
+        "Made the Level 2 age comparison explicitly about distance from the ridge, matching USGS drilling and magnetic-stripe evidence.",
+        "Separated the spreading-rate convention from the numerical examples: NOAA's ridge ranges describe total plate separation, not either plate's individual speed; the independently read seafloor-spreading reference distinguishes full rates from half-rates.",
+        "Restored recycling to Level 3 so it retains the Level 1 explanation of why new seafloor does not steadily enlarge Earth; USGS describes simultaneous ridge creation and trench recycling.",
+        "Added the independently read reference used to check spreading-rate scope."
+      ],
+      "uncertain": [
+        "Spreading varies along ridges, and NOAA describes much of the ridge system as poorly explored; the local eruption-frequency question remains open rather than receiving an unsupported global estimate."
+      ],
+      "level1Differences": []
+    },
+    "subduction": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Developing the Theory (USGS)",
+          "url": "https://pubs.usgs.gov/gip/dynamic/developing.html"
+        },
+        {
+          "title": "Understanding Plate Motions (USGS)",
+          "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+        },
+        {
+          "title": "Convergent Plate Boundaries: Subduction Zones (National Park Service)",
+          "url": "https://www.nps.gov/subjects/geology/plate-tectonics-subduction-zones.htm"
+        },
+        {
+          "title": "Subduction (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Subduction"
+        },
+        {
+          "title": "What is an earthquake and what causes them to happen? (USGS)",
+          "url": "https://www.usgs.gov/faqs/what-earthquake-and-what-causes-them-happen"
+        }
+      ],
+      "fixes": [
+        "Removed wording that could suggest plates move apart at a stuck patch. Continued motion occurs elsewhere while the local interface remains locked; USGS and NPS describe convergence and locking.",
+        "Explained fault and stress in plain language and separated locking, deformation, and earthquake-wave release into individual Level 3 sentences, consistent with the USGS earthquake explanation.",
+        "Added the independently read subduction reference explicitly linking hydrous mineral breakdown to lowered mantle melting temperatures, plus the USGS friction-and-slip reference.",
+        "Replaced the fluid-pathway question with a source-backed unresolved question about initiating subduction at an inactive continental edge; the subduction reference discusses competing initiation mechanisms and the lack of a modern observed passive-margin example."
+      ],
+      "uncertain": [
+        "The conditions that initiate subduction at passive continental margins remain under study; model possibilities should not be presented as a directly observed modern sequence."
+      ],
+      "level1Differences": []
+    },
+    "transform-boundaries": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Understanding Plate Motions (USGS)",
+          "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+        },
+        {
+          "title": "Transform Plate Boundaries (National Park Service)",
+          "url": "https://www.nps.gov/subjects/geology/plate-tectonics-transform-plate-boundaries.htm"
+        },
+        {
+          "title": "What is an earthquake and what causes them to happen? (USGS)",
+          "url": "https://www.usgs.gov/faqs/what-earthquake-and-what-causes-them-happen"
+        },
+        {
+          "title": "Can you predict earthquakes? (USGS)",
+          "url": "https://www.usgs.gov/faqs/can-you-predict-earthquakes"
+        },
+        {
+          "title": "Transform fault (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Transform_fault"
+        }
+      ],
+      "fixes": [
+        "Made ridge-end geometry explicit in the final Level 3 reasoning question, so the active-transform interpretation does not rest on earthquake absence alone; USGS and the transform-fault reference distinguish active ridge links from older fracture-zone traces.",
+        "Replaced ambiguous small-tremor wording with small earthquakes in the unresolved question; USGS explains that apparent precursors often are not followed by a large earthquake.",
+        "Added the independently read transform-fault reference supporting the distinction between general strike-slip faults and plate-boundary transforms."
+      ],
+      "uncertain": [
+        "USGS reports no reliable method for predicting a major earthquake from apparent precursors; neither the open question nor the offset examples imply a prediction of the next event."
+      ],
+      "level1Differences": []
+    }
+  }
+}

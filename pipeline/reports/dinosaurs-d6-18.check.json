@@ -1,0 +1,97 @@
+{
+  "lewisuchus": {
+    "checked": true,
+    "fixes": [
+      "Both names meant one animal -> Both names described one kind of animal, not two: distinguishes a species from a single individual. The new fossil connects the anatomical regions previously known under Lewisuchus and Pseudolagosuchus. Sources: independently fetched English Wikipedia API text, https://en.wikipedia.org/wiki/Lewisuchus, and the original research abstract, https://read.qxmd.com/read/31444989/new-specimen-sheds-light-on-the-anatomy-and-taxonomy-of-the-early-late-triassic-dinosauriforms-from-the-cha-ares-formation-nw-argentina.",
+      "New hand bones without explaining overall completeness -> Added that the finds together show nearly the whole skeleton. This reflects the December 2026 discoveries rather than the outdated lead describing only partial fossils. Source: https://www.conicet.gov.ar/hallan-en-argentina-los-esqueletos-mejor-preservados-del-abuelo-de-los-dinosaurios/.",
+      "Secondary news aggregator -> Original 2026 research DOI, https://doi.org/10.1038/s41559-026-03242-8, verified in the independently fetched CONICET announcement. That announcement also supports the approximate meter length, 236-million-year age, northwestern Argentina, curved serrated teeth, neck and back plates, and hand bones."
+    ],
+    "unsure": [
+      "The latest study places Lewisuchus just outside dinosaurs, whereas earlier analyses placed it with silesaurids or potentially inside dinosaurs. Retained attribution to a new study, not a timeless classification. Sources: English Wikipedia API text and the CONICET announcement.",
+      "Animal eating is inferred from tooth form; particular prey remain unknown. The likely-food fact and tooth quiz preserve that distinction. Plate anatomy and all three quiz answers agree with the fetched sources. The plates glossary meaning matches the reported bony armor.",
+      "The original 2026 publisher page returned HTTP 406. The research institution's detailed report was readable; no claims depend on having read that paper's full text."
+    ]
+  },
+  "rewasaurus": {
+    "checked": true,
+    "fixes": [
+      "Upper tooth row shorter than lower row -> Narrow snout: the research abstract says upper dentition is proportionally shorter, but does not establish that the entire row has a shorter length. Removed that ambiguous interpretation and replaced its quiz and drawing activity with the securely documented toothless lower-jaw tip. Sources: independently fetched English Wikipedia API text, https://en.wikipedia.org/wiki/Rewasaurus, and the original abstract retrieved through Europe PMC, https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42877990%20AND%20SRC:MED&format=json&resultType=core.",
+      "Plant-food sentence longer than twelve words -> It may have eaten plants too, but we are not sure: retains the study's tentative mixed-food interpretation in shorter, simpler wording. Source: original abstract, https://doi.org/10.1002/ar.70366.",
+      "PubMed link that served a cookie page -> Verified DOI for the same naming study, https://doi.org/10.1002/ar.70366."
+    ],
+    "unsure": [
+      "The roughly seven-centimeter skull length is a reconstruction, not a complete measured skull; estimate wording remains in the text, fact and quiz. The Wikipedia API text supports that estimate, the pointed toothless tip, narrow snout, partial skull and jaw, central Indian Rewa Basin, and Late Triassic age.",
+      "Soft animal prey and plant material are suggested foods, not preserved meals. Two isolated thigh-bone fragments from a different locality cannot be securely referred to Rewasaurus because they do not overlap its known skull material. Source: the independently retrieved research abstract.",
+      "The original analyses give competing silesaurid relationships, including an early ornithischian placement. This is a classification question, not evidence that the genus name is invalid. The silesaurids glossary meaning reflects those alternatives; skull and thigh definitions match the anatomical terms in the sources.",
+      "The publisher full text returned HTTP 403. The original abstract was independently retrieved from Europe PMC, and the English Wikipedia API article was read in full."
+    ]
+  },
+  "soumyasaurus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Only one damaged lower-jaw element, under three centimeters long and missing its front, is securely assigned. Its conical teeth, attachment to the jaw, western Texas location and Late Triassic age agree with the independently fetched English Wikipedia API text, https://en.wikipedia.org/wiki/Soumyasaurus. All three quiz answers follow those verified claims; taper accurately explains the narrowing conical shape.",
+      "Small body size is inferred from the jaw rather than measured from a skeleton. Exact meals and closest relatives remain uncertain. Silesaurid placement is supported by tooth attachment, but membership inside or outside dinosaurs remains disputed. Sources: the Wikipedia API text, the indexed original study at https://ri.conicet.gov.ar/handle/11336/130338, and the broader classification review at https://pmc.ncbi.nlm.nih.gov/articles/PMC12125330/.",
+      "The CONICET repository landing page served a JavaScript shell; its indexed research abstract independently confirms the incomplete dentary and silesaurid-like tooth attachment. No numerical age or unsupported extra skull material was added. No source establishes a separate dispute over the genus name."
+    ]
+  },
+  "agnosphitys": {
+    "checked": true,
+    "fixes": [
+      "Probably Late Triassic alone -> Probably Late Triassic, with Early Jurassic also possible: added the age alternative to the chapter and fact. Source: independently fetched English Wikipedia API text, https://en.wikipedia.org/wiki/Agnosphitys.",
+      "The few known bones cannot tell us its food -> The few known bones do not reveal its food: describes present knowledge without claiming such evidence could never inform diet. Sources: Wikipedia API text and the original study's independently fetched society abstract, https://palass.org/publications/palaeontology-journal/archive/45/1/article_pp79-95.",
+      "Publisher DOI alone -> Added the readable Palaeontological Association study summary to the source list."
+    ],
+    "unsure": [
+      "A left ilium is the naming specimen. Other isolated elements, including an ankle and upper arm, were associated by anatomical interpretation rather than recovered as one joined skeleton. The original society abstract verifies the mixed assemblage, southwestern England, hip socket and dinosaur-like features. These support the retained caution, both glossary meanings and all quiz answers.",
+      "The precise age and dinosaur classification remain unsettled; no exact 208-million-year date or secure diet is asserted. Sources: Wikipedia API text and https://palass.org/publications/palaeontology-journal/archive/45/1/article_pp79-95.",
+      "The original publisher page returned HTTP 403; its Palaeontological Association abstract was accessible. Classification disagreement is not a demonstrated dispute about the validity of the name."
+    ]
+  },
+  "alwalkeria": {
+    "checked": true,
+    "fixes": [
+      "Reptile defined as an animal like a lizard, turtle, or crocodile -> An animal in the group that includes turtles and lizards: makes group membership explicit rather than implying appearance alone defines a reptile. The source identifies the mixed material as belonging to several reptile groups. Source: independently fetched English Wikipedia API text, https://en.wikipedia.org/wiki/Alwalkeria."
+    ],
+    "unsure": [
+      "The restricted naming specimen is the lower end of a right thigh bone, near the knee. The original assemblage contained several animals; the skull is probably from a crocodile-line reptile. Godavari Valley, India, and Late Triassic rocks agree with the fetched Wikipedia API account. All three quiz answers and the thigh glossary meaning match those anatomical and locality claims.",
+      "Alickmeron uses the same naming specimen and type species as Alwalkeria, so the older name applies. Independently fetched indexed text of the nomenclatural review confirms the restriction to ISI R 306b and the naming priority: https://bioone.org/journals/journal-of-vertebrate-paleontology/volume-45/issue-5/02724634.2025.2604088/Alickmeron-Sen--Ray-2025-is-an-Objective-Junior-Synonym/10.1080/02724634.2025.2604088.full.",
+      "Its closest relatives remain uncertain. The 2025 lagerpetid assignment was questioned in the 2026 review; no secure dinosaur status, whole-body reconstruction or diet was added. The publisher full text was blocked, so the review's indexed passages and the complete Wikipedia API account were used."
+    ]
+  },
+  "nyasasaurus": {
+    "checked": true,
+    "fixes": [
+      "Without its teeth, we cannot tell what it ate -> No known teeth give clues about its food: distinguishes absent tooth evidence from an assertion that diet can never be investigated by other means. Sources: independently fetched English Wikipedia API text, https://en.wikipedia.org/wiki/Nyasasaurus, and the original paper's inventory of arm and backbone remains, https://pmc.ncbi.nlm.nih.gov/articles/PMC3565515/."
+    ],
+    "unsure": [
+      "The original paper directly supports the elongated upper-arm ridge, vertebral remains, fast-growth inference from bone tissue, Tanzania locality near Lake Nyasa, and estimated two-to-three-meter body length from vertebral dimensions. All three quiz answers and the ridge and backbone glossary meanings agree with those descriptions.",
+      "About 243 million years is a conventional estimate, not a settled direct date. Younger alternatives and objections are discussed in the independently fetched Wikipedia API text, so both qualifications remain in the chapter and the date fact stays explicitly tentative.",
+      "The 2013 analysis permits an early dinosaur or a close relative; later authors questioned even a dinosauriform assignment. Fragmentary remains and uncertain referral of the additional vertebrae prevent a confident detailed family placement. The child-facing text avoids claiming a definite dinosaur identity or a known diet."
+    ]
+  },
+  "pisanosaurus": {
+    "checked": true,
+    "fixes": [
+      "Little teeth sat close together along the jaw -> Short teeth had no tiny sawlike edges: uses the original study's explicit tooth-crown description rather than retaining a less clearly supported spacing claim. Updated the related drawing activity. Source: independently fetched full discussion of Pisanosaurus tooth anatomy, https://pmc.ncbi.nlm.nih.gov/articles/PMC7391656/."
+    ],
+    "unsure": [
+      "The approximately 229-million-year age is supported by the 2020 paper's geochronology and inferred specimen horizon, not the age of every rock in the formation. The independent English Wikipedia API text, https://en.wikipedia.org/wiki/Pisanosaurus, supports northwestern Argentina, one partial skeleton, jaw and leg remains, roughly meter-long size and plant eating. The three quiz answers retain the appropriate approximate age and probable diet.",
+      "Ornithischian versus silesaurid placement remains disputed; tooth attachment is difficult to identify in the damaged material. The original paper explicitly disagrees with the earlier interpretation of attachment and finds no fusion around one re-prepared upper tooth. The final chapter fairly retains the disagreement. Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC7391656/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC12125330/.",
+      "The partial glossary means that some skeleton parts are missing; the silesaurids glossary reflects competing classifications. Particular plant foods are not established. The comparison with Stegosaurus describes the proposed ornithischian relationship, not direct ancestry or shared time."
+    ]
+  },
+  "gamatavus": {
+    "checked": true,
+    "fixes": [
+      "Opening centered only on its place-derived name -> Opening centered on the single incomplete right hip bone, with the verified Picada do Gama name explanation moved into the next chapter. This foregrounds the defining evidence limit. Source: independently fetched English Wikipedia API text, https://en.wikipedia.org/wiki/Gamatavus.",
+      "X-MOL fossil-bed aggregator -> Original naming-study DOI, https://doi.org/10.1016/j.jsames.2022.104039, verified against indexed bibliographic records; added the independently read comparative study, https://pmc.ncbi.nlm.nih.gov/articles/PMC12125330/."
+    ],
+    "unsure": [
+      "Only a partial right ilium is securely assigned; associated thigh and backbone remains were not assigned. Southern Brazil, Picada do Gama, missing teeth and incomplete body evidence match the independently fetched Wikipedia API account. All three quiz answers reflect that limited record.",
+      "The Ladinian to possible earliest Carnian age spans the end of the Middle Triassic and possibly the beginning of the Late Triassic. Around the end of the Middle Triassic remains appropriately broad; an overly precise numerical range was not introduced. Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC12125330/.",
+      "Silesaurids may lie outside dinosaurs or on an early ornithischian branch. The text and both glossary meanings explain those family-tree alternatives without asserting that Gamatavus is a direct ancestor. Diet and walking details are not known from this hip piece. No source establishes a separate dispute over the genus name.",
+      "The original Elsevier full text was not accessible. Its bibliographic identity was verified; fossil details were checked against the complete Wikipedia API text and the readable comparative study, not an unseen full paper."
+    ]
+  }
+}

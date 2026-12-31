@@ -1,0 +1,122 @@
+{
+  "digest": "067dcdd5347edb8245a78efd09f4321eca218767304adfcac8a7372a2bbf7832",
+  "entries": {
+    "giraffe": {
+      "checked": true,
+      "sources": [
+        {"title":"San Diego Zoo Wildlife Alliance: Giraffe","url":"https://animals.sandiegozoo.org/animals/giraffe"},
+        {"title":"Giraffe Conservation Foundation: Giraffe species","url":"https://giraffeconservation.org/giraffe-species/"},
+        {"title":"GBIF Backbone Taxonomy: Giraffa","url":"https://api.gbif.org/v1/species/match?name=Giraffa"}
+      ],
+      "fixes": [
+        "Made the genus-wide scope explicit in Level 3 rather than assigning the broad Level 1 page to one species. GBIF confirms Giraffa, Mammalia, Artiodactyla and Giraffidae; GCF distinguishes four living species.",
+        "Replaced irrelevant conservation-quiz distractors with competing interpretations of population totals. Retained the conditional answer rather than implying a currently documented species decline.",
+        "San Diego Zoo supports seven neck vertebrae, lengths exceeding 25 centimeters, grasping feeding structures, four stomach compartments, early walking and nursing for six to nine months."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "zebra": {
+      "checked": true,
+      "sources": [
+        {"title":"San Diego Zoo Wildlife Alliance: Zebra","url":"https://animals.sandiegozoo.org/animals/zebra"},
+        {"title":"Caro and colleagues: Benefits of zebra stripes: Behaviour of tabanid flies around zebras and horses","url":"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0210831"},
+        {"title":"Animal Diversity Web: Plains zebra (Equus burchellii)","url":"https://animaldiversity.org/accounts/Equus_burchellii/"},
+        {"title":"GBIF Backbone Taxonomy: Plains zebra","url":"https://api.gbif.org/v1/species/match?name=Equus%20quagga"},
+        {"title":"GBIF Backbone Taxonomy: Mountain zebra","url":"https://api.gbif.org/v1/species/match?name=Equus%20zebra"},
+        {"title":"GBIF Backbone Taxonomy: Grevy's zebra","url":"https://api.gbif.org/v1/species/match?name=Equus%20grevyi"}
+      ],
+      "fixes": [
+        "Added a plain-language explanation of hindgut fermentation and its nutritional role, replacing Level 3 feeding text that mostly repeated Level 2. Animal Diversity Web supports the digestive mechanism and low-protein diet.",
+        "Added the seven-horse sample and the important fabric confound from Caro and colleagues: coverings differed in material as well as pattern. Described the combined evidence as supporting, not conclusively isolating, a nearby stripe effect.",
+        "Preserved the three-species scope and scientific name multiple. GBIF independently confirms Equus quagga, Equus zebra and Equus grevyi within Mammalia, Perissodactyla and Equidae."
+      ],
+      "uncertain": [
+        "The 2019 covering experiment alone cannot isolate pattern from fabric differences; the article also used observations of real zebras and fly approaches.",
+        "The feeding reference uses the older plains-zebra name Equus burchellii; current species naming was checked separately against GBIF."
+      ],
+      "level1Differences": [
+        "The wiki value Plains zebra is narrower than the text, which explicitly includes mountain zebras. Use a broad zebra reference or clearly label the three-species scope; San Diego Zoo distinguishes all three living species.",
+        "Refine 'stripes help keep biting flies away' and its quiz wording to reduced landings. Caro and colleagues found no significant reduction in circling around real zebras and no covering-dependent reduction on uncovered horse heads."
+      ]
+    },
+    "giant-panda": {
+      "checked": true,
+      "sources": [
+        {"title":"Smithsonian National Zoo: Giant panda","url":"https://nationalzoo.si.edu/animals/giant-panda"},
+        {"title":"GBIF Backbone Taxonomy: Ailuropoda melanoleuca","url":"https://api.gbif.org/v1/species/match?name=Ailuropoda%20melanoleuca"}
+      ],
+      "fixes": [
+        "Updated the taxonomy citation to the independently read GBIF response; Ailuropoda melanoleuca, Mammalia, Carnivora and Ursidae are confirmed.",
+        "Retained the substantive text after checking the wrist-bone grip, teeth, inefficient bamboo digestion, 10 to 16 hours of feeding, scent messages and habitat fragmentation against the Smithsonian account.",
+        "Checked the approximate conversions: 5,000 to 10,000 feet supports roughly 1,500 to 3,000 meters, and three to five ounces supports roughly 85 to 140 grams. Smithsonian also supports eyes opening at six to eight weeks and nutritional weaning around one year."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "polar-bear": {
+      "checked": true,
+      "sources": [
+        {"title":"San Diego Zoo Wildlife Alliance: Polar bear","url":"https://animals.sandiegozoo.org/animals/polar-bear"},
+        {"title":"Pagano and colleagues: Polar bear energetic and behavioral strategies on land with implications for surviving the ice-free period (Europe PMC abstract)","url":"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC10864307&format=json&resultType=core"},
+        {"title":"GBIF Backbone Taxonomy: Ursus maritimus","url":"https://api.gbif.org/v1/species/match?name=Ursus%20maritimus"}
+      ],
+      "fixes": [
+        "Replaced the camera-collar method detail with the independently readable abstract's measurements of mass change, behavior and energy expenditure.",
+        "Verified 20 bears studied in Manitoba during 2019 to 2022, tracking periods of 19 to 23 days, and mass loss in 19 bears. Kept all conclusions restricted to that sample rather than all polar bears.",
+        "San Diego Zoo supports swimming anatomy, seal hunting and maternal denning; GBIF confirms Ursus maritimus, Mammalia, Carnivora and Ursidae."
+      ],
+      "uncertain": [
+        "Full-text access was unreliable, so the retained research details and replacement evidence sentence rely on the complete study abstract retrieved through Europe PMC. They do not establish outcomes for all Arctic populations."
+      ],
+      "level1Differences": []
+    },
+    "kangaroo": {
+      "checked": true,
+      "sources": [
+        {"title":"Australian Museum: Red kangaroo","url":"https://australian.museum/learn/animals/mammals/red-kangaroo/"},
+        {"title":"Animal Diversity Web: Matschie's tree kangaroo","url":"https://animaldiversity.org/accounts/Dendrolagus_matschiei/"},
+        {"title":"O'Connor and colleagues: The kangaroo's tail propels and powers pentapedal locomotion (Europe PMC abstract)","url":"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC4126630&format=json&resultType=core"},
+        {"title":"GBIF Backbone Taxonomy: Matschie's tree kangaroo","url":"https://api.gbif.org/v1/species/match?name=Dendrolagus%20matschiei"},
+        {"title":"GBIF Backbone Taxonomy: Red kangaroo","url":"https://api.gbif.org/v1/species/match?name=Osphranter%20rufus"}
+      ],
+      "fixes": [
+        "Removed the exact five-animal sample and platform detail because those methods were not independently accessible. Retained the abstract-supported measurement of tail forces and comparable forward propulsion from the tail and four limbs.",
+        "Reframed the final reasoning question around the difference between ground walking and balancing in trees, avoiding an unverified experimental-surface description.",
+        "Preserved scientific name multiple for the broad page. Museum and GBIF classifications confirm Mammalia, Diprotodontia and Macropodidae for the red and tree kangaroos discussed.",
+        "Checked roughly 235 days to permanent pouch exit and nursing to about 12 months against the Australian Museum; checked tree-kangaroo limb proportions, leaf feeding and elevations of 1,000 to 3,000 meters against Animal Diversity Web."
+      ],
+      "uncertain": [
+        "The Australian Museum uses Osphranter rufus, while the GBIF backbone returns that name as a synonym under Macropus. Their higher classification agrees; the article does not assign one binomial to all kangaroos.",
+        "Detailed walking-study methods could not be independently retrieved, so the revised methods wording uses only the readable Europe PMC abstract.",
+        "The tree-kangaroo account is dated 1999; it supports the retained anatomy and habitat descriptions, but its historical conservation estimates were not used."
+      ],
+      "level1Differences": [
+        "The wiki value Red kangaroo is narrower than the article, which also includes tree kangaroos in New Guinea. Use a broad kangaroo reference or label the species examples; Australian Museum and Animal Diversity Web support the distinct scopes.",
+        "The where list contains only Australia despite the habitat text including New Guinea. Add New Guinea consistently with the independently read Matschie's tree-kangaroo account.",
+        "Qualify the short-front-leg body description as applying to ground-dwelling examples such as red kangaroos. Animal Diversity Web describes tree-kangaroo forelimbs and hindlimbs as closer in proportion."
+      ]
+    },
+    "koala": {
+      "checked": true,
+      "sources": [
+        {"title":"Australian Museum: Koala","url":"https://australian.museum/learn/animals/mammals/koala/"},
+        {"title":"San Diego Zoo Wildlife Alliance: Koala","url":"https://animals.sandiegozoo.org/animals/koala"},
+        {"title":"Johnson and colleagues: Adaptation and conservation insights from the koala genome","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC6197426/"},
+        {"title":"GBIF Backbone Taxonomy: Phascolarctos cinereus","url":"https://api.gbif.org/v1/species/match?name=Phascolarctos%20cinereus"}
+      ],
+      "fixes": [
+        "Updated the taxonomy citation to the independently read response; GBIF and Australian Museum confirm Phascolarctos cinereus, Mammalia, Diprotodontia and Phascolarctidae.",
+        "Retained cautious pap wording consistent with the Australian Museum's proposed bacterial-transfer explanation, rather than describing it as directly proven here.",
+        "Checked the 2018 genome study's CYP2C gene expansion and especially high liver expression in transcriptomes from two koalas. Retained the distinction between suggestive genetic evidence and directly measured leaf tolerance."
+      ],
+      "uncertain": [
+        "Pap-mediated bacterial transfer is presented as an explanation supported by the museum account, not as an experiment performed in the cited genome study.",
+        "Extra gene copies and liver expression support a detoxification hypothesis but do not alone establish the dietary limits of individual koalas."
+      ],
+      "level1Differences": [
+        "Replace the description 'soft gray fur' with a neutral texture description such as 'thick gray fur.' San Diego Zoo explicitly describes koala fur as coarse rather than soft."
+      ]
+    }
+  }
+}

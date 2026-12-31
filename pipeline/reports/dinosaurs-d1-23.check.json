@@ -1,0 +1,88 @@
+{
+  "bagualosaurus": {
+    "checked": true,
+    "fixes": [
+      "Sauropods defined only by necks and legs -> added plant-eating to make the glossary more informative; https://en.wikipedia.org/wiki/Bagualosaurus"
+    ],
+    "unsure": [
+      "The 2.25-meter length and mostly plant diet are estimates, not direct observations of a complete animal. Existing qualifiers are retained. The API article supports the partial skull, jaws, strong hindlimbs, single-block recovery, location and approximate age."
+    ]
+  },
+  "caseosaurus": {
+    "checked": true,
+    "fixes": [
+      "Lived alongside some of the earliest dinosaurs -> a small animal from the Triassic, avoiding an unsupported claim about its contemporaries; https://en.wikipedia.org/wiki/Caseosaurus",
+      "Part of the right hip bone -> part of a hip bone in the text and quiz explanation. The fetched abstract confirms the hip material but specifies right for a referred specimen, not explicitly for the Texas holotype; https://www.app.pan.pl/article/item/app003722017.html"
+    ],
+    "unsure": [
+      "Its placement inside or outside Dinosauria remains disputed; the text and quiz correctly allow a close dinosaur cousin. Wikipedia also reports a later assessment doubting the taxon's distinctness; https://en.wikipedia.org/wiki/Caseosaurus",
+      "Body length and two-legged movement are reconstructions from very limited material. The roughly 222–212-million-year age is the published formation-based range summarized by Wikipedia, not a precise date for the individual.",
+      "The University of Michigan specimen page returned HTTP 403. No claim is verified solely against that inaccessible page."
+    ]
+  },
+  "aepyornithomimus": {
+    "checked": true,
+    "fixes": [
+      "Bed-length animal and a 2-meter body estimate -> a pencil-length foot bone, about 21 centimeters (8.3 inches), with whole-body size explicitly uncertain. The primary description's Table 1 measures metatarsal III at 211 millimeters but supplies no whole-body length estimate; https://pmc.ncbi.nlm.nih.gov/articles/PMC5517598/",
+      "Draw an extra-long side toe -> draw the middle toe longest. The outer toe is unusually long relative to relatives, but remains shorter than the middle toe; https://pmc.ncbi.nlm.nih.gov/articles/PMC5517598/",
+      "Dutch Wikipedia body-length citation -> removed after replacing the secondary estimate with the primary paper's measured bone; https://nl.wikipedia.org/wiki/Aepyornithomimus"
+    ],
+    "unsure": [
+      "About 75 million years ago is approximate; the primary description identifies Campanian deposits. Diet and full body size remain unknown. Two-legged movement is inferred from its dinosaur group.",
+      "Read both linked corrections: the 2018 correction changes author names, and the 2020 correction adds nomenclatural registration. Neither changes the foot measurements or anatomy used here; https://pmc.ncbi.nlm.nih.gov/articles/PMC5895698/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC6985248/"
+    ]
+  },
+  "afromimus": {
+    "checked": true,
+    "fixes": [
+      "A later study linked it to a different dinosaur group -> later studies placed it outside the ostrich-like group, reflecting the 2019 and 2024 analyses summarized in the fetched article; https://en.wikipedia.org/wiki/Afromimus",
+      "Without jaws we cannot tell its diet -> missing jaws make meals harder to guess, avoiding the implication that jaws are the only possible dietary evidence; https://en.wikipedia.org/wiki/Afromimus",
+      "A desert in Niger -> Niger's modern desert, avoiding an implied claim about its ancient habitat; https://en.wikipedia.org/wiki/Afromimus"
+    ],
+    "unsure": [
+      "Exact family placement remains unsettled: studies have placed it among noasaurids or in Berthasauridae. Its assigned pipeline group is retained, but the child-facing text explicitly explains its removal from the ostrich-like group.",
+      "The 40-centimeter shin bone is measured; small-car body length is an estimate based on incomplete remains. Diet is uncertain.",
+      "The listed 2019 publisher abstract could not be retrieved. Classification was checked against the freshly fetched English Wikipedia API article, which describes that study and the 2024 reassessment."
+    ]
+  },
+  "anserimimus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Compared every section, fact, glossary definition and quiz answer with https://en.wikipedia.org/wiki/Anserimimus fetched through the API. It supports the strong muscle attachments, long flattened hand claws, mostly articulated skeleton without skull or lower jaws, Mongolia, river setting, approximate 70-million-year age, 3-meter length estimate and goose-mimic name.",
+      "The arm function and exact diet remain unknown. Running ability is inferred from its build, not measured speed. Two bathtubs is an approximate familiar comparison for the cited 3-meter estimate."
+    ]
+  },
+  "archaeornithomimus": {
+    "checked": true,
+    "fixes": [
+      "About 96 million years ago by one estimate -> Late Cretaceous, exact age uncertain; added a short sentence explaining disagreement. The formation article identifies 95.8 ± 6.2 million years as a maximum depositional age, not a secure fossil age, and summarizes conflicting correlations; https://en.wikipedia.org/wiki/Iren_Dabasu_Formation",
+      "Single topic citation -> added the formation article supporting the age qualification; https://en.wikipedia.org/wiki/Iren_Dabasu_Formation"
+    ],
+    "unsure": [
+      "Precise age remains unresolved. The 3.4-meter size is an estimate. Feathers and diet are inferred from relatives; the text already marks these as possibilities.",
+      "The fetched topic API article supports robust hindlimbs, complex internal neck-bone chambers indicating cervical air sacs, multiple individuals, abundant foot material and missing skulls; https://en.wikipedia.org/wiki/Archaeornithomimus"
+    ]
+  },
+  "arkansaurus": {
+    "checked": true,
+    "fixes": [
+      "Roughly 113 to 101 million years ago -> Early Cretaceous. Wikipedia gives Aptian and Albian stages, not support for confining this animal to the narrower numerical interval. The Arkansas Geological Survey author's public entry also supports only a broad Early Cretaceous age; https://en.wikipedia.org/wiki/Arkansaurus ; https://encyclopediaofarkansas.net/entries/official-state-dinosaur-3438/"
+    ],
+    "unsure": [
+      "Its 4.6-meter length is an estimate from a partial foot, not a measured complete skeleton. Diet and running speed remain unknown. The sources confirm the right foot, three claws, Joe Friday's discovery on his land, Arkansas location and 2017 state designation.",
+      "The original description's publisher page returned HTTP 403. No claim is verified solely against that inaccessible page."
+    ]
+  },
+  "dromiceiomimus": {
+    "checked": true,
+    "fixes": [
+      "About 74 to 70 million years ago -> explicitly labeled one estimate. This range comes from the museum, while the fetched Wikipedia article identifies early Maastrichtian material; https://www.nhm.ac.uk/discover/dino-directory/dromiceiomimus.html ; https://en.wikipedia.org/wiki/Dromiceiomimus",
+      "Beak defined as a hard mouth -> a hard covering around the jaws, as in birds, distinguishing the covering from the entire mouth; https://www.nhm.ac.uk/discover/dino-directory/dromiceiomimus.html"
+    ],
+    "unsure": [
+      "Whether Dromiceiomimus is distinct from Ornithomimus remains disputed. The museum treats the name as dubious; the Wikipedia API article summarizes studies defending its distinctness. The child-facing text retains both interpretations.",
+      "The museum supports the 3.5-meter length, two-legged movement, likely beak, possible plants and insects, Canada and emu-mimic name. Wikipedia supports Alberta, partial skeletons and the thigh-to-shin comparison. Exact diet and the age span of all assigned specimens remain uncertain."
+    ]
+  }
+}

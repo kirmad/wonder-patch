@@ -1,0 +1,227 @@
+[
+  {
+    "id": "heat-pumps",
+    "name": "How a Heat Pump Moves Warmth",
+    "subject": "technology",
+    "group": "technology-energy-systems",
+    "emoji": "🌡️",
+    "wiki": "Heat pump",
+    "summary": "A heat pump uses electricity to move heat.",
+    "sections": {
+      "s1": [
+        "Even chilly outdoor air holds some heat.",
+        "An air source heat pump can gather that heat.",
+        "It brings the heat inside to warm a home."
+      ],
+      "s2": [
+        "Picture a home with a heat pump beside it.",
+        "A heat arrow points from outside into the home.",
+        "A second arrow shows electricity going to the pump.",
+        "It moves existing heat instead of making all heat directly."
+      ],
+      "s3": [
+        "A fluid called refrigerant flows in a loop.",
+        "For heating, the refrigerant takes heat from outdoor air.",
+        "An electric motor runs a part that squeezes the gas.",
+        "The hotter gas then gives heat to indoor air.",
+        "Its pressure drops before it gathers outdoor heat again."
+      ],
+      "s4": [
+        "Some heat pumps switch directions on hot days.",
+        "Now the heat arrow points from inside to outside.",
+        "Taking heat away helps the home cool down."
+      ],
+      "s5": [
+        "Some heat pumps gather heat from the ground instead.",
+        "These pumps can use pipes buried in the ground."
+      ]
+    },
+    "facts": [
+      {"label": "Winter trip", "value": "For heating, this pump moves outdoor heat into the home."},
+      {"label": "Power in", "value": "Electricity powers both heating and cooling in reversible pumps."}
+    ],
+    "words": {
+      "refrigerant": "A substance that carries heat around the loop",
+      "loop": "A path that returns to where it starts"
+    },
+    "quiz": [
+      {"q": "What helps the pump move heat?", "choices": ["Rain", "Electricity", "Sunlight"], "answer": 1, "why": "The pump uses electricity to help move heat."},
+      {"q": "Where does heat go when the home cools?", "choices": ["Outside", "Into the home", "Into a battery"], "answer": 0, "why": "The pump carries heat out of the home."},
+      {"q": "What carries heat around the loop?", "choices": ["A wire", "A wheel", "A fluid"], "answer": 2, "why": "The refrigerant is a fluid that carries heat."}
+    ],
+    "tryIt": "Draw heat arrows for warming and cooling a home. Add an arrow showing electricity going to the pump.",
+    "related": ["fuel-cells", "pumped-storage-hydropower"],
+    "sources": [
+      {"title": "Wikipedia: Heat pump", "url": "https://en.wikipedia.org/wiki/Heat_pump"},
+      {"title": "U.S. Department of Energy: Geothermal Heat Pumps", "url": "https://www.energy.gov/hgeo/geothermal/geothermal-heat-pumps"}
+    ]
+  },
+  {
+    "id": "fuel-cells",
+    "name": "Fuel Cells Keep Working as Fuel Arrives",
+    "subject": "technology",
+    "group": "technology-energy-systems",
+    "emoji": "⚡",
+    "wiki": "Fuel cell",
+    "summary": "A fuel cell uses energy in fuel to make electricity.",
+    "sections": {
+      "s1": [
+        "A fuel cell and a battery both supply electricity.",
+        "A typical battery keeps the materials it needs inside.",
+        "A fuel cell gets fresh fuel from outside."
+      ],
+      "s2": [
+        "One kind of fuel cell runs on hydrogen gas.",
+        "A tank can feed hydrogen to the cell.",
+        "Air brings oxygen to the cell from outside."
+      ],
+      "s3": [
+        "Inside this cell, hydrogen releases tiny pieces called electrons.",
+        "These electrons travel through a wire outside the cell.",
+        "Their flow can power a light along the way.",
+        "They later join oxygen and hydrogen's other parts, forming water."
+      ],
+      "s4": [
+        "A fuel cell cannot make energy from nothing.",
+        "The fuel brings energy to the cell.",
+        "The cell needs oxygen and fuel to keep working.",
+        "When fuel runs out, the cell stops making electricity."
+      ],
+      "s5": [
+        "Some buses use fuel cells to power their motors.",
+        "The buses carry tanks that supply the fuel."
+      ]
+    },
+    "facts": [
+      {"label": "Fresh supply", "value": "This hydrogen cell needs fresh hydrogen and oxygen supplies."},
+      {"label": "What comes out", "value": "A hydrogen cell gives electricity, water, and heat."}
+    ],
+    "words": {
+      "hydrogen": "A light gas that can serve as fuel",
+      "oxygen": "A gas that is part of the air",
+      "electrons": "Tiny particles that each carry a negative electric charge"
+    },
+    "quiz": [
+      {"q": "Where does a typical battery keep its materials?", "choices": ["In a fuel tank", "In the air", "Inside the battery"], "answer": 2, "why": "A typical battery holds what it needs inside."},
+      {"q": "What brings oxygen to the cell?", "choices": ["A wire", "The air", "A light"], "answer": 1, "why": "Oxygen in the air enters the cell."},
+      {"q": "What happens when the cell runs out of fuel?", "choices": ["The cell stops making electricity", "The cell makes more electricity", "The cell fills the fuel tank"], "answer": 0, "why": "The cell needs fuel and oxygen to keep working."}
+    ],
+    "tryIt": "Draw fuel and air arrows entering a fuel cell. Beside it, draw a battery holding its materials inside.",
+    "related": ["heat-pumps", "flywheel-energy-storage"],
+    "sources": [
+      {"title": "Wikipedia: Fuel cell", "url": "https://en.wikipedia.org/wiki/Fuel_cell"},
+      {"title": "U.S. Department of Energy: Fuel Cells", "url": "https://www.energy.gov/cmei/fuels/fuel-cells"},
+      {"title": "U.S. Department of Energy: Fuel Cell Electric Vehicles", "url": "https://afdc.energy.gov/vehicles/fuel-cell"},
+      {"title": "Wikipedia: Electron", "url": "https://en.wikipedia.org/wiki/Electron"}
+    ]
+  },
+  {
+    "id": "flywheel-energy-storage",
+    "name": "Storing Energy in a Spinning Wheel",
+    "subject": "technology",
+    "group": "technology-energy-systems",
+    "emoji": "🛞",
+    "wiki": "Flywheel energy storage",
+    "summary": "A flywheel stores energy in its spinning motion.",
+    "sections": {
+      "s1": [
+        "A flywheel is a wheel that stores energy.",
+        "It holds that energy in its spinning motion.",
+        "The same wheel holds more energy when it spins faster."
+      ],
+      "s2": [
+        "Electricity goes in and runs a motor.",
+        "The motor makes the wheel spin faster.",
+        "The wheel keeps spinning after the motor stops pushing."
+      ],
+      "s3": [
+        "Later, the spinning wheel can turn a generator.",
+        "The generator changes some of that motion into electricity.",
+        "The wheel slows as electricity goes out.",
+        "Some energy becomes heat instead of returning as electricity."
+      ],
+      "s4": [
+        "A strong case surrounds the fast wheel.",
+        "Stay clear of these machines while they run."
+      ],
+      "s5": [
+        "A flywheel can quickly send power into electric lines.",
+        "It can store energy again when electricity comes in."
+      ]
+    },
+    "facts": [
+      {"label": "Energy in", "value": "A motor speeds up the wheel to store energy."},
+      {"label": "Energy out", "value": "The wheel spins more slowly as it gives energy back."}
+    ],
+    "words": {
+      "flywheel": "A wheel that saves energy in its spin",
+      "generator": "A machine that turns motion into electricity"
+    },
+    "quiz": [
+      {"q": "What speeds up the wheel at first?", "choices": ["A motor", "The case", "A lamp"], "answer": 0, "why": "Incoming electricity runs the motor that spins the wheel."},
+      {"q": "Where does the wheel hold its energy?", "choices": ["In its case", "In its color", "In its spinning motion"], "answer": 2, "why": "The wheel stores energy while it spins."},
+      {"q": "What does the wheel do as electricity leaves?", "choices": ["It speeds up", "It slows down", "It turns the other way"], "answer": 1, "why": "The wheel gives up energy as it slows down."}
+    ],
+    "tryIt": "Draw electricity arrows going into and out of a flywheel. Show the wheel slowing as electricity comes out.",
+    "related": ["pumped-storage-hydropower", "fuel-cells"],
+    "sources": [
+      {"title": "Wikipedia: Flywheel energy storage", "url": "https://en.wikipedia.org/wiki/Flywheel_energy_storage"}
+    ]
+  },
+  {
+    "id": "pumped-storage-hydropower",
+    "name": "Saving Energy by Pumping Water Uphill",
+    "subject": "technology",
+    "group": "technology-energy-systems",
+    "emoji": "💧",
+    "wiki": "Pumped-storage hydroelectricity",
+    "summary": "Water pumped uphill stores energy for later use.",
+    "sections": {
+      "s1": [
+        "Picture two pools with a pipe between them.",
+        "One pool sits higher than the other.",
+        "Each pool holds water and is a reservoir."
+      ],
+      "s2": [
+        "To store energy, electricity runs a pump.",
+        "The pump sends water from the lower pool uphill.",
+        "The water waits in the higher pool."
+      ],
+      "s3": [
+        "When power is needed, water flows back downhill.",
+        "On its way down, water spins a turbine.",
+        "The turbine turns a machine that makes electricity.",
+        "The water ends up in the lower pool again."
+      ],
+      "s4": [
+        "The uphill trip uses more electricity than comes back.",
+        "Some energy warms the equipment and water instead."
+      ],
+      "s5": [
+        "Some days, wind turbines make extra electricity.",
+        "That extra electricity can send water uphill again.",
+        "Later, the water helps supply power when needed."
+      ]
+    },
+    "facts": [
+      {"label": "Uphill", "value": "The pump uses electricity to lift water."},
+      {"label": "Downhill", "value": "Water flowing downhill helps make electricity when people need it."}
+    ],
+    "words": {
+      "reservoir": "A place where water is collected and stored",
+      "turbine": "A wheel with blades that moving water can spin"
+    },
+    "quiz": [
+      {"q": "Where does water wait after the uphill trip?", "choices": ["In the lower pool", "In the higher pool", "In the turbine"], "answer": 1, "why": "Water stays in the higher pool until needed."},
+      {"q": "What spins as the water flows downhill?", "choices": ["The pipe", "The higher pool", "The turbine"], "answer": 2, "why": "The flowing water pushes the turbine around."},
+      {"q": "Does the system return all the electricity it uses?", "choices": ["No, it returns less", "Yes, it returns the same amount", "No, it returns more"], "answer": 0, "why": "Some energy warms the equipment and water instead."}
+    ],
+    "tryIt": "Draw two pools and trace arrows uphill and downhill.",
+    "related": ["flywheel-energy-storage", "heat-pumps"],
+    "sources": [
+      {"title": "Wikipedia: Pumped-storage hydroelectricity", "url": "https://en.wikipedia.org/wiki/Pumped-storage_hydroelectricity"},
+      {"title": "U.S. Department of Energy: Pumped Storage Hydropower", "url": "https://www.energy.gov/cmei/water/pumped-storage-hydropower"},
+      {"title": "U.S. Department of Energy: How Hydropower Works", "url": "https://www.energy.gov/cmei/water/how-hydropower-works"}
+    ]
+  }
+]

@@ -1,0 +1,91 @@
+{
+  "falcarius": {
+    "checked": true,
+    "fixes": [
+      "A grown one could reach about four meters long -> Scientists estimate a grown one's length at about four meters; identifies reconstructed body length as an estimate. Independently fetched Wikipedia text gives about four meters, with adult estimates of four to five meters: https://en.wikipedia.org/wiki/Falcarius"
+    ],
+    "unsure": [
+      "Pointed front teeth suggest possible meat eating, not a confirmed meal. Retained might and the explicit statement that meat eating is unknown.",
+      "Independently read the English Wikipedia API text, confirming Therizinosauria, small head, elongated neck and tail, contrasting tooth shapes, Utah provenance, Early Cretaceous age, and bonebeds with young and adult individuals. The fetched NHMU Kane County page also confirms eastern Utah provenance. Checked every section, fact, all three quiz answers, both glossary meanings, and the approximate small-car comparison: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Falcarius and https://nhmu.utah.edu/explorer-corps/marker/kane",
+      "No precise numerical age is asserted. The job's numerical lead was not substituted for the supported Early Cretaceous wording."
+    ]
+  },
+  "jianchangosaurus": {
+    "checked": true,
+    "fixes": [
+      "One young animal was about two meters long -> One young animal's estimated length was about two meters; the tail is incomplete, and two meters is a reconstruction estimate, not the measured length of a complete skeleton. Verified in the original description: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0063423"
+    ],
+    "unsure": [
+      "A beak and plant feeding are supported by toothless jaw regions, small openings in the jaw bones, and tooth form. Specific leaves and feeding movements remain inferred; retained likely and may.",
+      "The fetched Wikipedia text reports a 2024 proposal to combine this genus with Beipiaosaurus and a 2026 study supporting their distinction. Retained the recognized name without presenting its validity as undisputed.",
+      "Independently read the English Wikipedia API text and the original PLOS description. They support an early therizinosaur, a nearly complete juvenile skeleton lacking the far tail, northeastern Chinese provenance, toothless mouth tip, small teeth behind it, and the roughly sofa-length estimate. Wikipedia supports the rounded 126-million-year age. Checked all claims, facts, three quiz answers, and both glossary meanings: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Jianchangosaurus and https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0063423"
+    ]
+  },
+  "nothronychus": {
+    "checked": true,
+    "fixes": [
+      "One from Utah was about four meters long -> The Utah animal's estimated length was about four meters; makes the estimate explicit. The museum gives fourteen feet, about 4.3 meters: https://nhmu.utah.edu/explorer-corps/marker/kane"
+    ],
+    "unsure": [
+      "Plant feeding and branch pulling are anatomical interpretations rather than observed behavior. Retained likely and may; Wikipedia's feeding section specifically discusses the branch-pulling hypothesis.",
+      "Independently read the English Wikipedia API text and NHMU account. Confirmed four forward-facing toes, curved sharp hand claws, long neck, small head, Utah and New Mexico fossils, Late Cretaceous age, marine burial of the Utah skeleton, and its interpretation as a washed-out land animal. Checked all claims, facts, three quiz answers, both glossary meanings, and the small-car length comparison: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Nothronychus and https://nhmu.utah.edu/explorer-corps/marker/kane",
+      "The museum's numerical age differs from the job's lead and other summaries. Retained Late Cretaceous instead of introducing a disputed precise date."
+    ]
+  },
+  "segnosaurus": {
+    "checked": true,
+    "fixes": [
+      "Segnosaurus grew large for a long-clawed dinosaur -> Segnosaurus was a large member of the long-clawed group; avoids implying an unusually high size ranking within a group containing other giants. The fetched source describes a large-bodied therizinosaur estimated at six to seven meters: https://en.wikipedia.org/wiki/Segnosaurus"
+    ],
+    "unsure": [
+      "The tooth surfaces support plant shredding, but no particular plant meal is established. Retained may and the explicit unknown-food statement.",
+      "Independently read the English Wikipedia API text, including specimen inventories, anatomy, and feeding discussion. Confirmed three clawed fingers, four supporting toes, extra tooth denticles, contrasting teeth in relatives, partial remains from multiple animals, lower jaws but no complete skull, Mongolian Gobi finds, and Late Cretaceous age. Checked every section, fact, all three quiz answers, both glossary meanings, and the small-bus comparison for the six-to-seven-meter estimate: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Segnosaurus",
+      "Published formation dates span a range and do not demonstrate that Segnosaurus lived throughout it. Retained Late Cretaceous rather than the job's single numerical age."
+    ]
+  },
+  "beishanlong": {
+    "checked": true,
+    "fixes": [
+      "Beishanlong was already bus-sized before it finished growing -> Beishanlong may have reached bus length while still growing; preserves uncertainty in reconstructed length: https://en.wikipedia.org/wiki/Beishanlong",
+      "One was roughly six to seven meters long -> One growing animal's estimated length was six to seven meters; distinguishes a published size estimate from direct measurement of an entire body: https://en.wikipedia.org/wiki/Beishanlong"
+    ],
+    "unsure": [
+      "Full adult size and diet remain unknown. The type specimen approached maturity but was still growing; the existing text does not claim it would become much larger.",
+      "Independently read the English Wikipedia API text and original open-access description. Confirmed ornithomimosaur membership, Early Cretaceous age, Gansu provenance, skull absence, long limbs, curved thumb claw versus straighter other hand claws, and growth lines in the fibula. The paper treats these as presumed annual lines and supports continued growth. Checked all claims, facts, three quiz answers, both glossary meanings, and the small-bus comparison for estimates of 5.9-7 meters: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Beishanlong and https://pmc.ncbi.nlm.nih.gov/articles/PMC2842665/"
+    ]
+  },
+  "deinocheirus": {
+    "checked": true,
+    "fixes": [
+      "The biggest one found was about eleven meters long -> The largest known animal's estimated length was about eleven meters; identifies the 2014 reconstruction as an estimate: https://en.wikipedia.org/wiki/Deinocheirus",
+      "Its long fingers ended in large claws -> Each hand had three fingers ending in large claws; replaces an ambiguous proportional claim with directly documented anatomy. The source distinguishes the elongated hand bones from the relatively shorter fingers: https://en.wikipedia.org/wiki/Deinocheirus",
+      "Wikipedia-only source list -> added the independently fetched Natural History Museum account, which corroborates the ducklike beaked head, back hump, giant arms, and later discoveries: https://www.nhm.ac.uk/discover/dino-directory/deinocheirus.html"
+    ],
+    "unsure": [
+      "The museum rounds length to ten meters; the 2014 study summarized by Wikipedia gives eleven meters for the largest specimen, with other published estimates also differing. Retained the eleven-meter estimate and approximate school-bus comparison.",
+      "Fish remains among stomach stones support fish eating; plant gathering and the relative amounts of different foods remain inferred. Retained may and the statement that its main food is uncertain.",
+      "Independently read the English Wikipedia API text covering discovery, description, diet, and environment, plus the NHM page. Confirmed ostrich-like dinosaur membership, Mongolia's Gobi Desert, roughly 70-million-year age, wide toothless bill, tall back-bone projections, three clawed fingers, fish scales in the belly region, first find dominated by arms, decades of uncertainty, and later skull and skeletal finds. Checked every claim, fact, all three quiz answers, and both glossary meanings: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Deinocheirus"
+    ]
+  },
+  "garudimimus": {
+    "checked": true,
+    "fixes": [
+      "The animal scientists found was about three and a half meters long -> Its estimated length was about three and a half meters; keeps the size explicitly estimated and shortens the sentence: https://en.wikipedia.org/wiki/Garudimimus",
+      "That is about as long as two tall grown-ups -> That is like two tall grown-ups lying head to toe; makes the end-to-end length comparison clear rather than implying two people standing together."
+    ],
+    "unsure": [
+      "A beak, food picking, and continued growth are inferences from jaw surfaces and unfused vertebrae. Retained likely, may, and suggests. The exact diet remains unknown.",
+      "Independently read the English Wikipedia API text. Confirmed ornithomimosaur membership, small skull, toothless upper and lower jaws, inferred beak, single described partial skeleton, unfused vertebrae indicating a subadult, Mongolian provenance, Late Cretaceous age, and river-deposited rocks at the find site. Checked all claims, facts, three quiz answers, both glossary meanings, and the approximately 3.5-meter comparison: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Garudimimus",
+      "Its exact family placement varies among analyses. The text correctly uses the broader ostrich-like group instead of asserting an uncontested Deinocheiridae placement."
+    ]
+  },
+  "harpymimus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Two meters is one published estimate, independently confirmed on the NHM page, not a uniquely settled reconstruction. Existing wording already calls it one estimate.",
+      "The beak, food gripping, and mixed diet are interpretations. Retained probably and may, plus the explicit uncertainty about its usual food. Precise numerical age and family placement differ among sources; the existing Early Cretaceous and broad ostrich-like group wording avoid overstatement.",
+      "Independently read the English Wikipedia API text and NHM account. Confirmed long arms, legs, and neck, small blunt lower-front teeth, toothless upper jaw with evidence for a beak, food-gripping interpretation, virtually complete but crushed skull, Mongolian provenance, and Early Cretaceous age. NHM corroborates the two-meter size estimate and proposed mixed diet. Checked all claims, facts, three quiz answers, both glossary meanings, and the sofa comparison; no correction was needed: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Harpymimus and https://www.nhm.ac.uk/discover/dino-directory/harpymimus.html"
+    ]
+  }
+}

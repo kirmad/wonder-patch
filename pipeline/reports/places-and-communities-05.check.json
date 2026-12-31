@@ -1,0 +1,77 @@
+{
+  "bicycles": {
+    "checked": true,
+    "fixes": [
+      "A bicycle has two wheels, one behind the other. -> A bicycle has a front wheel and a back wheel. Replaced wording close to Wikipedia's introductory definition with original, concrete wording; independently fetched Bicycle through the English Wikipedia API: https://en.wikipedia.org/wiki/Bicycle",
+      "A helmet that fits helps protect your head. -> Wear a helmet that fits to help protect your head. Made the protective action explicit without promising complete protection; https://www.gov.uk/guidance/the-highway-code/rules-for-cyclists-59-to-82 and https://www.nidirect.gov.uk/articles/cycle-safety-children",
+      "General cycling references only -> Added the fetched nidirect child-safety reference, which supports grown-up guidance, safer route choices, and correctly fitted helmets. Compared all retained transport and recreation examples, two-wheel arrangement, pedals, handlebars and front-wheel steering, chain-driven rear wheel, brakes, cyclist meaning, facts, glossary definitions, and quiz answers with Wikipedia's API text. Highway Code rules 61-63 support dedicated lanes, paths away from motor traffic, and giving people room on shared routes. Retained drawing-only practice and the stricter adult-supervised, traffic-free practice instruction for this young audience."
+    ],
+    "unsure": []
+  },
+  "ferries": {
+    "checked": true,
+    "fixes": [
+      "People wait near the water to get on. -> People wait at ferry stops before getting on. Removed wording that could encourage waiting at the water's edge; the operator describes terminals, waiting, and employee-directed boarding: https://wsdot.wa.gov/travel/washington-state-ferries/rider-information/first-time-riders",
+      "What can cross water without a bridge? -> Which vehicle floats on water during its trip? The old train and bus distractors could also cross beneath water through a tunnel, so the question did not uniquely distinguish a ferry. Updated the explanation to identify the ferry as a boat; independently fetched Ferry through the English Wikipedia API: https://en.wikipedia.org/wiki/Ferry",
+      "Life jackets help people float in the water. -> Worn correctly, life jackets help people float in water. Added the wearing condition to the lesson, glossary definition, and quiz explanation; the Coast Guard explains that wearable flotation helps when worn and must fit the user: https://www.uscgboating.org/recreational-boaters/life-jacket-wear-wearing-your-life-jacket.php",
+      "Existing general references -> Added fetched O*NET evidence that captains command ferryboats: https://www.onetonline.org/link/summary/53-5021.00. Compared island/mainland and river crossings, bridge alternatives, docks, ramps, cars and bicycles, repeated trips, crew roles, both facts, all glossary meanings, and every quiz answer with Wikipedia and the operator guide. The fetched operator safety page also confirms crew instructions and captain authority: https://wsdot.wa.gov/travel/washington-state-ferries/rider-information/safety-security. Retained the local-crew and trusted-adult requirements rather than inventing a universal ferry life-jacket rule."
+    ],
+    "unsure": []
+  },
+  "airports": {
+    "checked": true,
+    "fixes": [
+      "What do workers scan just before travelers board? / Gate workers scan passes before people get on. -> What can workers scan before travelers board a plane? / Gate workers can scan passes before people get on. Avoided making scanning universal, since boarding passes can also be inspected manually; independently fetched Boarding pass through the English Wikipedia API: https://en.wikipedia.org/wiki/Boarding_pass",
+      "Airport and TSA sources only -> Added independently fetched Wikipedia Boarding pass and Airport terminal, O*NET Flight attendants, and Aena's airport checklist. Read the complete seven-page Aena PDF in memory: https://airportcities.aena.es/documents/d/pasajeros/en_checklistdigital. It supports the arrival/check-in/baggage sequence, security checks, using displayed information to find a gate, waiting, presenting a boarding pass, and boarding. The fetched airline process page also verifies bag-tagging assistance and paper or mobile passes: https://www.flyfrontier.com/travel/travel-info/airport-info/",
+      "Retained claims after independent comparison -> Fetched Airport through the English Wikipedia API and checked takeoff, landing, runways, airport buildings and security: https://en.wikipedia.org/wiki/Airport. Fetched Airport terminal through the API for passenger processing and gate access: https://en.wikipedia.org/wiki/Airport_terminal. TSA explicitly confirms screening of travelers and carry-on property: https://www.tsa.gov/travel/tsa-cares/traveling-children. O*NET explicitly lists greeting boarding passengers and directing them to seats: https://www.onetonline.org/link/summary/53-2031.00. Checked signs and gate-finding guidance against Aena, paper/mobile pass claims against the boarding-pass article and airline guide, and all facts, glossary definitions, quiz answers and explanations against these sources. The runway-view statement stays qualified to some windows."
+    ],
+    "unsure": []
+  },
+  "crossing-the-street": {
+    "checked": true,
+    "fixes": [
+      "Crossing sequence checks traffic and the signal but omits an explicit waiting rule -> Added Wait until traffic stops or the road is clear. Kept the surrounding all-directions check, trusted-adult decision, staying together, and continued checks; Highway Code rules 7, 18, 19, and 21 require a clear road or stopped traffic, not reliance on a signal alone: https://www.gov.uk/guidance/the-highway-code/rules-for-pedestrians-1-to-35",
+      "Retained claims after independent comparison -> Fetched Pedestrian crossing through the English Wikipedia API: https://en.wikipedia.org/wiki/Pedestrian_crossing. Compared designated crossings, painted stripes, person/hand signals, country differences, school crossing guards, audible indications, and wheelchair access. The fetched Highway Code supports adult supervision, stopping back from the road, checking all directions, turning-vehicle hazards, sound signals, and school crossing patrols. Checked curb ramps and accessible signals against the fetched U.S. Access Board requirements: https://www.access-board.gov/prowag/technical.html. Verified both facts, all glossary meanings, and all three quiz answers. Retained the drawing-only activity and local-sign guidance without teaching a globally fixed signal or traffic direction."
+    ],
+    "unsure": []
+  },
+  "places-everyone-can-use": {
+    "checked": true,
+    "fixes": [
+      "Raised bumps can mark the edge of a sidewalk. -> Raised bumps can warn where a sidewalk meets traffic. Explained their warning purpose and more precise crossing context rather than implying all sidewalk edges are marked; U.S. Access Board sections R304-R305: https://www.access-board.gov/prowag/technical.html and Highway Code rule 10: https://www.gov.uk/guidance/the-highway-code/rules-for-pedestrians-1-to-35",
+      "A ramp lets people go up without steps. -> A ramp gives a sloping path instead of steps. Made the quiz explanation cover both directions and align with the glossary's up-or-down definition; https://www.access-board.gov/prowag/technical.html",
+      "No direct door reference -> Added and fetched the Access Board's entrances, doors, and gates guide, including its push-control, low-energy-door and unobstructed-clearance sections: https://www.access-board.gov/ada/guides/chapter-4-entrances-doors-and-gates/",
+      "Retained claims after independent comparison -> Independently fetched Accessibility through the English Wikipedia API: https://en.wikipedia.org/wiki/Accessibility. Checked disability-centered design, differing access needs, wheelchair ramps, multiple forms of information, and benefits of removing barriers. Compared clear paths with Access Board R302, sound/light walk indications with R306 and R308, and bumps with R305. Checked both facts, ramp/wheelchair/sound-cue glossary meanings, and every quiz answer. Kept features qualified as examples rather than promises that every place works for every person."
+    ],
+    "unsure": []
+  },
+  "money": {
+    "checked": true,
+    "fixes": [
+      "Only the general money explainer supports card payments -> Added and fetched the Bank of England's card-payment explainer: https://www.bankofengland.co.uk/explainers/how-do-card-payments-work. It directly supports cards as a way to pay without handing over cash.",
+      "Retained claims after independent comparison -> Independently fetched Money through the English Wikipedia API: https://en.wikipedia.org/wiki/Money. Compared payment for goods and services, physical cash, cashless payment, prices as a common measure, and saving for later with https://www.bankofengland.co.uk/explainers/what-is-money. Checked cash/price/seller definitions and every quiz answer. The apple at one pretend coin and bread at three are explicitly invented market prices, not real-price claims; verified that three is greater than one and the bread answer is unique. Kept the large-paper-token activity and did not ask about family income, possessions, or finances."
+    ],
+    "unsure": []
+  },
+  "coins": {
+    "checked": true,
+    "fixes": [
+      "Turn a coin over to see its other side. -> Pictures can show both sides of a coin. Removed the unnecessary handling prompt and kept the activity consistent with the picture-first approach and mouth-safety reminder; the fetched ECB gallery displays coin designs, and NHS identifies coins as small-object choking hazards: https://www.ecb.europa.eu/euro/coins/1euro/html/index.en.html and https://www.nhs.uk/baby/first-aid-and-safety/safety/baby-and-toddler-safety/",
+      "One-euro coins share a design on one side. -> One-euro coins have a shared side and a country side. Clarified the two design roles without implying that every issue has an identical shared-side image; the ECB describes common and national sides, with common-side images of the EU or Europe: https://www.ecb.europa.eu/euro/coins/html/index.en.html",
+      "No direct marten or coin-safety source -> Added fetched Wikipedia Marten and NHS Baby and toddler safety. Marten's English API introduction describes a weasel-like mammal, supporting the simple glossary comparison: https://en.wikipedia.org/wiki/Marten",
+      "Retained claims after independent comparison -> Fetched Coin through the English Wikipedia API: https://en.wikipedia.org/wiki/Coin. Checked coins as money, typical round/flat metal form, images/numbers/words, two sides, mints, and value. The fetched ECB one-euro gallery independently confirms Finland's two flying swans, Ireland's harp, and Croatia's marten, while its overview confirms shared euro use. Verified every number, the equal one-euro values of the swan and harp coins, all glossary meanings, and every quiz answer. No coin dates, country counts, or prices were invented."
+    ],
+    "unsure": []
+  },
+  "paper-and-plastic-money": {
+    "checked": true,
+    "fixes": [
+      "A five-dollar note is worth five one-dollar coins. -> In Australia, five one-dollar coins equal one five-dollar note. Named the currency context to avoid mixing dollars from different countries. Fetched the Royal Australian Mint's circulating one-dollar page and the RBA five-dollar page, then verified five times one equals five: https://www.ramint.gov.au/collect/national-coin-collection/circulating-coins/one-dollar and https://banknotes.rba.gov.au/australias-banknotes/banknotes-in-circulation/five-dollar/",
+      "The number shows how much each note is worth. / The number quiz choice and explanation -> The value number tells how much each note is worth. / The value number choice and matching explanation. Distinguished the denomination from other printed numbers, including serial numbers and issue years; the fetched Bank of England ten-pound page describes the denomination and unique numbering separately: https://www.bankofengland.co.uk/banknotes/polymer-10-pound-note",
+      "banknote: a flat piece of money you can fold -> paper or plastic money with a printed value. Made the definition distinguish notes from other foldable objects; independently fetched Banknote through the English Wikipedia API: https://en.wikipedia.org/wiki/Banknote",
+      "General banknote sources only -> Added the fetched Bank of England ten-pound reference, Royal Australian Mint one-dollar reference, and Wikipedia Eastern spinebill. The RBA explicitly identifies the bird on the illustrated five-dollar design as an eastern spinebill. Its independently fetched English Wikipedia API introduction confirms a long downcurved bill: https://en.wikipedia.org/wiki/Eastern_spinebill",
+      "Retained claims after independent comparison -> Checked paper versus polymer, Australian plastic notes, bills as a regional name, folding, designs and colors, value, shopping use, see-through windows, and tactile print against Wikipedia Banknote, the RBA five-dollar page, and the Bank of England ten-pound page. The latter directly confirms Jane Austen's portrait, novelist role, continuing readership through translations/adaptations, raised print, and buildings on banknotes; RBA confirms a native bird and Parliament House. Retained one Australian five-dollar note rather than implying every five-dollar design has that bird. Checked both facts, the context-limited polymer definition, and all quiz answers. No historical dates from the references were added."
+    ],
+    "unsure": []
+  }
+}

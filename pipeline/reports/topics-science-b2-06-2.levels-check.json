@@ -1,0 +1,92 @@
+{
+  "digest": "ab19b45820ce9c370bbe3468e07524e0313b747d82311bd2d19849ecba0150ce",
+  "entries": {
+    "incomplete-metamorphosis": {
+      "checked": true,
+      "sources": [
+        {"title": "Wikipedia: Dragonfly", "url": "https://en.wikipedia.org/wiki/Dragonfly"},
+        {"title": "Wikipedia: Hemimetabolism", "url": "https://en.wikipedia.org/wiki/Hemimetabolism"},
+        {"title": "Wikipedia: Exuviae", "url": "https://en.wikipedia.org/wiki/Exuviae"},
+        {"title": "Journal of Animal Ecology: Drivers of Odonata flight timing revealed by natural history collection data", "url": "https://doi.org/10.1111/1365-2656.13795"}
+      ],
+      "fixes": [
+        "Clarified that an immature instar is a growth stage before the next molt, allowing for the first stage after hatching; Dragonfly describes the first instar and later molts.",
+        "Distinguished emergence timing estimated from adult records from direct observation of every final molt. The independently read study abstract confirms collection records from 1901 through 2020 and differing timing relationships among groups.",
+        "Removed an unused PLOS citation; the retained references support development, shed coverings and the timing study."
+      ],
+      "uncertain": [
+        "The timing study supports environmental associations, not a controlled demonstration of warming alone. The combined effects of warming and pond drying remain an open research question."
+      ],
+      "level1Differences": []
+    },
+    "atoms": {
+      "checked": true,
+      "sources": [
+        {"title": "Wikipedia: Atom", "url": "https://en.wikipedia.org/wiki/Atom"},
+        {"title": "Wikipedia: Atomic radius", "url": "https://en.wikipedia.org/wiki/Atomic_radius"},
+        {"title": "Wikipedia: Water", "url": "https://en.wikipedia.org/wiki/Water"},
+        {"title": "Wikipedia: Ice", "url": "https://en.wikipedia.org/wiki/Ice"},
+        {"title": "Wikipedia: Metallic bonding", "url": "https://en.wikipedia.org/wiki/Metallic_bonding"},
+        {"title": "Nobel Prize in Physics 1986: Press release", "url": "https://www.nobelprize.org/prizes/physics/1986/press-release/"},
+        {"title": "Small: Rational Designs of Single-Atom Catalysts Loaded Hollow Microstructures for Advanced Lithium-Sulfur Batteries", "url": "https://doi.org/10.1002/smll.73893"}
+      ],
+      "fixes": [
+        "Scoped the repeating lattice example to a copper crystal rather than implying every solid metal has a crystal lattice; Metallic bonding supports the crystalline example.",
+        "Added the voltage applied between the scanning tip and surface, completing the tunneling-current explanation described in the Nobel press release.",
+        "Removed the unverified Chemical bond citation; the independently read Atom and Metallic bonding references support the bonding explanation."
+      ],
+      "uncertain": [
+        "Atomic radius depends on the boundary convention, so about 100 picometers across remains an approximate scale, not a universal diameter.",
+        "The independently read Small review abstract identifies catalyst agglomeration and practical battery limitations. Keeping isolated metal atoms active over repeated battery cycles remains a research problem, not an established universal solution."
+      ],
+      "level1Differences": []
+    },
+    "protons-neutrons-and-electrons": {
+      "checked": true,
+      "sources": [
+        {"title": "U.S. Department of Energy: DOE Explains Nuclei", "url": "https://www.energy.gov/science/doe-explainsnuclei"},
+        {"title": "Wikipedia: Atom", "url": "https://en.wikipedia.org/wiki/Atom"},
+        {"title": "Wikipedia: Subatomic particle", "url": "https://en.wikipedia.org/wiki/Subatomic_particle"},
+        {"title": "Wikipedia: Atomic orbital", "url": "https://en.wikipedia.org/wiki/Atomic_orbital"},
+        {"title": "Wikipedia: Hydrogen", "url": "https://en.wikipedia.org/wiki/Hydrogen"},
+        {"title": "Wikipedia: Deuterium", "url": "https://en.wikipedia.org/wiki/Deuterium"},
+        {"title": "Wikipedia: Rutherford scattering experiments", "url": "https://en.wikipedia.org/wiki/Rutherford_scattering_experiments"},
+        {"title": "Brookhaven National Laboratory: Electron-Ion Collider science", "url": "https://www.bnl.gov/eic/science.php"}
+      ],
+      "fixes": [
+        "Specified positively charged test particles at Level 2 and defined alpha particles as positively charged helium nuclei at Level 3, making the foil-scattering evidence interpretable.",
+        "Replaced ambiguous additional quark pairs with pairs of quarks and their antimatter partners, matching Brookhaven's description of the proton's quark-antiquark sea.",
+        "Split the spin explanation into a plain magnetic-response description and a separate warning against imagining an ordinarily spinning ball, consistent with Brookhaven's account of intrinsic spin."
+      ],
+      "uncertain": [
+        "Brookhaven reports evidence for quark and gluon spin contributions but identifies their full contributions, including internal motion, as unresolved. No complete numerical spin budget is claimed."
+      ],
+      "level1Differences": []
+    },
+    "chemical-elements": {
+      "checked": true,
+      "sources": [
+        {"title": "Wikipedia: Chemical element", "url": "https://en.wikipedia.org/wiki/Chemical_element"},
+        {"title": "Wikipedia: Atom", "url": "https://en.wikipedia.org/wiki/Atom"},
+        {"title": "Wikipedia: Isotope", "url": "https://en.wikipedia.org/wiki/Isotope"},
+        {"title": "Wikipedia: Hydrogen", "url": "https://en.wikipedia.org/wiki/Hydrogen"},
+        {"title": "Wikipedia: Water", "url": "https://en.wikipedia.org/wiki/Water"},
+        {"title": "Wikipedia: Periodic table", "url": "https://en.wikipedia.org/wiki/Periodic_table"},
+        {"title": "Wikipedia: Alkali metal", "url": "https://en.wikipedia.org/wiki/Alkali_metal"},
+        {"title": "Wikipedia: Moseley's law", "url": "https://en.wikipedia.org/wiki/Moseley%27s_law"},
+        {"title": "Wikipedia: Mass spectrometry", "url": "https://en.wikipedia.org/wiki/Mass_spectrometry"},
+        {"title": "U.S. Environmental Protection Agency: Radioactive Decay", "url": "https://www.epa.gov/radiation/radioactive-decay"},
+        {"title": "Wikipedia: Island of stability", "url": "https://en.wikipedia.org/wiki/Island_of_stability"}
+      ],
+      "fixes": [
+        "Changed different element group to different element at Level 2, avoiding confusion with the periodic table's vertical groups.",
+        "Specified that changing elements requires changing the nucleus's proton count, not merely changing the nucleus; Chemical element and Isotope distinguish element identity from neutron number.",
+        "Added the independently read EPA reference supporting the half-life definition."
+      ],
+      "uncertain": [
+        "The proposed stability region near 184 neutrons remains model-dependent and experimentally unconfirmed at its predicted center. Longer half-lives do not imply nuclei that never decay."
+      ],
+      "level1Differences": []
+    }
+  }
+}

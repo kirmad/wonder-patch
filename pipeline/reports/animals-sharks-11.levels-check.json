@@ -1,0 +1,197 @@
+{
+  "digest": "2b7c77b821a51c8d30dcf1d7f9f6e9366e840c84d52fe38e64f5836f89d13db9",
+  "entries": {
+    "bramble-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Bramble Shark",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/bramble-shark/"
+        },
+        {
+          "title": "Wikipedia: Bramble shark, read through MediaWiki extracts",
+          "url": "https://en.wikipedia.org/wiki/Bramble_shark"
+        },
+        {
+          "title": "WoRMS: accepted Echinorhinus brucus record, independently retrieved through REST",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105922"
+        }
+      ],
+      "fixes": [
+        "Removed an unsupported reference to a close photograph; the Florida Museum supplies illustrations of denticles and fused plates.",
+        "Rewrote evidence sentences to distinguish museum illustrations and measurements from the encyclopedia's litter records and anatomical inference of suction feeding.",
+        "Replaced implausible quiz distractors while preserving the source-supported suction and prenatal-denticle answer keys."
+      ],
+      "uncertain": [
+        "The Florida Museum lists 15-24 pups, while the encyclopedia reports 15-52. Retained the wider attributed record range, not a typical litter estimate.",
+        "Suction feeding remains an inference from throat anatomy, not a directly observed hunt in these accounts.",
+        "The museum places the family in Squaliformes; WoRMS accepts Echinorhinus brucus in Elasmobranchii, Echinorhiniformes, Echinorhinidae. Retained the WoRMS classification."
+      ],
+      "level1Differences": []
+    },
+    "prickly-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Dawson and Starr (2009): Movements of subadult prickly sharks Echinorhinus cookei in the Monterey Canyon, original abstract",
+          "url": "https://www.int-res.com/abstracts/meps/v386/p253-262/"
+        },
+        {
+          "title": "Wikipedia: Prickly shark, read through MediaWiki extracts",
+          "url": "https://en.wikipedia.org/wiki/Prickly_shark"
+        },
+        {
+          "title": "WoRMS: accepted Echinorhinus cookei record, independently retrieved through REST",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=271656"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible prenatal-feeding distractors with alternative shark reproductive strategies; the account supports yolk nutrition for this species."
+      ],
+      "uncertain": [
+        "The original tracking abstract covers 15 subadults tagged in 2005-2006 at one canyon; its three boat-tracked home ranges were 0.20, 2.20, and 1.46 square kilometers, not species-wide limits.",
+        "The reported 114 developing young came from one pregnancy and cannot establish average litter size.",
+        "The movement study did not record meals, so feeding on schools remains a possible explanation for nighttime movement."
+      ],
+      "level1Differences": [
+        "Scope the all-day resting and dusk movement statements, including the resting quiz, to observed Monterey Canyon sharks rather than every individual. Dawson and Starr studied subadults at one site.",
+        "Qualify 'At night, they swim up to find groups of fish' as a possible feeding explanation. Dawson and Starr measured positions and activity, not prey capture."
+      ]
+    },
+    "pygmy-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Smithsonian Tropical Research Institute: Euprotomicrus bispinatus, Pygmy Shark",
+          "url": "https://biogeodb.stri.si.edu/sftep/en/thefishes/species/5768"
+        },
+        {
+          "title": "FishBase: Euprotomicrus bispinatus, Pygmy shark",
+          "url": "https://www.fishbase.se/summary/Euprotomicrus-bispinatus.html"
+        },
+        {
+          "title": "Wikipedia: Pygmy shark, read through MediaWiki extracts",
+          "url": "https://en.wikipedia.org/wiki/Pygmy_shark"
+        },
+        {
+          "title": "WoRMS: accepted Euprotomicrus bispinatus record, independently retrieved through REST",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=215608"
+        }
+      ],
+      "fixes": [
+        "Made conflicting upper lengths explicit: the encyclopedia gives females about 25 centimeters, the Smithsonian lists 27 centimeters overall, and FishBase lists 30.5 centimeters for males or unsexed records.",
+        "Removed the implication that roughly 25 centimeters is a settled adult upper size when comparing birth and adult lengths.",
+        "Added the actual differing depth figures, 1,500 meters at the Smithsonian and 1,800 meters in FishBase, rather than mentioning disagreement without measurements.",
+        "Reworded the evidence statement to describe the depth and birth measurements FishBase actually compiles."
+      ],
+      "uncertain": [
+        "Upper length and depth values differ among the independently read accounts; they were not averaged or treated as absolute biological limits.",
+        "The Smithsonian confirms belly light organs, but these sources do not establish the proposed concealment benefit through an experiment on this species.",
+        "The exact light-organ count and glow color asserted in Level 1 were not independently established by the sources read."
+      ],
+      "level1Differences": [
+        "Revise 'Up to about 10 inches (25 cm)' as a universal maximum: the Smithsonian lists 27 centimeters and FishBase lists 30.5 centimeters, while the encyclopedia's 25 centimeters refers to females.",
+        "Qualify the Level 1 fun statements and quiz about 'thousands' of lights and a 'bright blue-green glow', or supply direct species-specific evidence. The Smithsonian confirms luminous organs but does not give that count or color."
+      ]
+    },
+    "angelshark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Fisheries: Common Angelshark",
+          "url": "https://www.fisheries.noaa.gov/species/common-angelshark"
+        },
+        {
+          "title": "Wikipedia: Squatina squatina, read through MediaWiki extracts",
+          "url": "https://en.wikipedia.org/wiki/Squatina_squatina"
+        },
+        {
+          "title": "WoRMS: accepted Squatina squatina record, independently retrieved through REST",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105928"
+        }
+      ],
+      "fixes": [
+        "Made the Level 2 reproduction quiz preserve uncertainty about the interval between births, consistent with NOAA's limited reproductive information.",
+        "Replaced impossible reproduction distractors with more plausible errors about birth intervals, litter variation, and population recovery."
+      ],
+      "uncertain": [
+        "NOAA reports a two- or three-year reproductive cycle and limited breeding knowledge; the encyclopedia calls the approximately two-year periodicity ill-defined.",
+        "The 1995-1999 Mediterranean count of two sharks in 9,905 trawls describes survey encounters, not a total population census.",
+        "The matching Level 1 wiki and Atlantic-Mediterranean range identify the common angelshark species, not the whole family. WoRMS uses class Elasmobranchii, whereas NOAA uses the broader Chondrichthyes rank scheme; retained WoRMS consistently."
+      ],
+      "level1Differences": [
+        "Replace the unsupported usual frequency in 'usually every two years' with a qualified interval. NOAA gives a two- or three-year cycle and emphasizes limited reproductive knowledge."
+      ]
+    },
+    "pacific-angelshark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Pacific Angelshark",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/pacific-angelshark/"
+        },
+        {
+          "title": "Wikipedia: Pacific angelshark, read through MediaWiki extracts",
+          "url": "https://en.wikipedia.org/wiki/Pacific_angelshark"
+        },
+        {
+          "title": "WoRMS: accepted Squatina californica record, independently retrieved through REST",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=271667"
+        }
+      ],
+      "fixes": [
+        "Exposed conflicting typical-depth descriptions: 3-45 meters in the encyclopedia versus about 100 meters at the Florida Museum. Kept 205 meters as a reported occurrence, not a typical depth.",
+        "Added the reported decline in strike accuracy beyond about 15 centimeters to explain why close prey matter to this feeding mechanism.",
+        "Replaced implausible habitat-survey distractors while retaining the supported reef-edge sand answer."
+      ],
+      "uncertain": [
+        "Typical depth varies between the accounts, so neither description was silently presented as the sole settled value.",
+        "The encyclopedia describes unresolved Gulf of California and southeastern Pacific species boundaries; retained the North American scope and the accepted WoRMS name Squatina californica.",
+        "The visual-target experiment and strike measurements were checked through the species accounts, not by reading the original experimental paper. A response to a visual target does not establish that vision is the only hunting sense."
+      ],
+      "level1Differences": [
+        "Scope the average of six pups and March-June births to the Santa Barbara observations. The Florida Museum gives a litter range of 1-13, so 'about six pups each spring' and its season quiz should not imply a uniform rule throughout North America."
+      ]
+    },
+    "australian-angelshark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian Museum: Australian Angelshark, Squatina australis",
+          "url": "https://australian.museum/learn/animals/fishes/australian-angelshark-squatina-australis-regan-1906/"
+        },
+        {
+          "title": "FishBase: Squatina australis, Australian angelshark",
+          "url": "https://www.fishbase.se/summary/Squatina-australis.html"
+        },
+        {
+          "title": "Florida Museum: Sharks FAQ, stationary rest and spiracles",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/sharks/faq/"
+        },
+        {
+          "title": "Wikipedia: Australian angelshark, read through MediaWiki extracts",
+          "url": "https://en.wikipedia.org/wiki/Australian_angelshark"
+        },
+        {
+          "title": "WoRMS: accepted Squatina australis record, independently retrieved through REST",
+          "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=271666"
+        }
+      ],
+      "fixes": [
+        "Separated the fringed nasal feelers described in the encyclopedia from the nostril skin flaps described by the Australian Museum.",
+        "Replaced a single unquestioned 255-meter maximum with the differing FishBase descriptions: a depth range reaching 256 meters and a biological summary mentioning 130 meters.",
+        "Added FishBase and the Florida Museum respiration explanation as supporting references, without assigning another species' pregnancy duration to this shark.",
+        "Replaced implausible spiracle-function distractors while keeping the water-entry answer."
+      ],
+      "uncertain": [
+        "The encyclopedia itself gives both 130 and 255 meters, and FishBase gives 130 and 256 meters in different fields. These are inconsistent reported limits, not demonstrated absolute depth boundaries.",
+        "Breeding timing remains poorly known in the encyclopedia account; the Pacific angelshark's approximately ten-month pregnancy is not evidence for this species.",
+        "FishBase's Least Concern listing cites an assessment dated 6 April 2015, not a new population census.",
+        "WoRMS accepts Squatina australis in class Elasmobranchii; the Australian Museum uses Chondrichthyes. Retained the WoRMS rank scheme consistently."
+      ],
+      "level1Differences": [
+        "Replace the undated reassurance 'this one is doing well' with a dated assessment and a fishing-risk qualification. FishBase cites a 2015 Least Concern assessment, while the encyclopedia reports bottom-trawl capture; that status does not mean the species faces no fishing pressure."
+      ]
+    }
+  }
+}

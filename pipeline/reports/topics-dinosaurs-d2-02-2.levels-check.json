@@ -1,0 +1,101 @@
+{
+  "digest": "efc826ddd62e7a1ac82307eddd0457e78bd25f37071c836b198d98825858762f",
+  "entries": {
+    "amazonsaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Amazonsaurus: independently read MediaWiki article text",
+          "url": "https://en.wikipedia.org/wiki/Amazonsaurus"
+        }
+      ],
+      "fixes": [
+        "Clarified that the backward-leaning feature is a projection on a tail vertebra, not a separate external spike; the reference describes its neural spine.",
+        "Made the siltstone definition distinguish silt from both sand and clay, and replaced implausible quiz distractors with relevant misconceptions."
+      ],
+      "uncertain": [
+        "The reference's roughly 10-12 meter lengths are reconstructions from an incomplete skeleton, not direct whole-body measurements; skull, feeding details, and complete tail proportions remain unknown."
+      ],
+      "level1Differences": []
+    },
+    "amphicoelias": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Mannion, Tschopp and Whitlock (2021): UCL study record and abstract",
+          "url": "https://discovery.ucl.ac.uk/id/eprint/10128591/"
+        },
+        {
+          "title": "Mannion, Tschopp and Whitlock (2021): full published Amphicoelias redescription",
+          "url": "https://discovery.ucl.ac.uk/id/eprint/10128591/11/Mannion_Anatomy%20and%20systematics%20of%20the%20diplodocoid%20Amphicoelias%20altus%20supports%20high%20sauropod%20dinosaur%20diversity%20in%20the%20Upper%20Jurassic%20Morrison%20Formation%20of%20the%20USA_VoR.pdf"
+        }
+      ],
+      "fixes": [
+        "Added the measured 219 and 238 millimeter femoral midshaft widths from Table 3 as meaningful evidence for its nearly round cross-section.",
+        "Qualified the approximately 1.7 meter femur length because the full paper documents missing bone, restoration, and deformation.",
+        "Clarified that femur shape is one of several distinguishing traits, and improved quiz comparisons and distractors."
+      ],
+      "uncertain": [
+        "The 2021 study supports Amphicoelias as distinct from Diplodocus but finds its exact placement within Diplodocoidea unstable.",
+        "The approximately 150.4-149.2 million year interval is the quarry's correlated rock interval, not a direct date on an individual bone."
+      ],
+      "level1Differences": []
+    },
+    "amygdalodon": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Rauhut (2003): Revision of Amygdalodon patagonicus, journal abstract",
+          "url": "https://fr.copernicus.org/articles/6/173/2003/"
+        },
+        {
+          "title": "Rauhut (2003): full Amygdalodon revision",
+          "url": "https://fr.copernicus.org/articles/6/173/2003/fr-6-173-2003.pdf"
+        },
+        {
+          "title": "Amygdalodon: naming and summary of later classification studies",
+          "url": "https://en.wikipedia.org/wiki/Amygdalodon"
+        }
+      ],
+      "fixes": [
+        "Replaced settled membership in Eusauropoda with attributed, conflicting placements: Rauhut's revision places it inside, whereas the independently read reference summarizes later analyses placing it outside.",
+        "Added the review's mismatched backbone sizes as evidence for multiple individuals and its referral of two additional rear trunk vertebrae through matching diagnostic features.",
+        "Changed the neck-evidence limitation from a single known vertebra to the securely identified backbones; selecting a lectotype does not mean only one bone can be assigned.",
+        "Explained formation at its first appearance, clarified that underlying marine rocks establish relative order rather than an exact fossil date, and improved quiz distractors."
+      ],
+      "uncertain": [
+        "The primary revision allows an Early to early Middle Jurassic age; the encyclopedia favors a narrower Early Jurassic interval. Retained the conservative range because the revision explicitly requires more dating evidence.",
+        "Exact early-sauropod relationships remain disputed. Later analyses were checked through the encyclopedia's account, not by reading those later papers.",
+        "The original teeth and several other elements cannot yet be securely assigned to the named species; the revision also records an indeterminate vertebrate fragment."
+      ],
+      "level1Differences": []
+    },
+    "andesaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Andesaurus: independently read skeletal description and geological summary",
+          "url": "https://en.wikipedia.org/wiki/Andesaurus"
+        },
+        {
+          "title": "Maniel and colleagues (2026): CONICET record and abstract for Albian zircon U-Pb crystallization ages",
+          "url": "https://bicyt.conicet.gov.ar/fichas/produccion/13328359"
+        }
+      ],
+      "fixes": [
+        "Separated the Level 2 tail inventory from the definition of vertebrae to reduce sentence complexity.",
+        "Removed categorical statements that Andesaurus had weakly procoelous joints: the independently read reference describes slight curves in one section but flat ends in another.",
+        "Retained comparative joint anatomy and defined procoelous without presenting the conflicting account as settled evidence.",
+        "Kept the independently verified Candeleros ash date of 111.4 million years with 1.1 million years uncertainty explicitly separate from the dinosaur's unknown exact age, and improved quiz distractors."
+      ],
+      "uncertain": [
+        "The exact tail-joint condition remains unresolved in this audit because the accessible reference contradicts itself. The detailed 2011 redescription could not be read through either the supplied PDF host or the publisher, which returned access errors.",
+        "The reference lists 27 preserved tail vertebrae, while Level 1 repeatedly gives 25. Retained the supported but noncommittal 'more than twenty' wording pending verification of the primary specimen inventory.",
+        "CONICET's abstract verifies a Candeleros ash-bed age, but does not establish the Andesaurus specimen's precise position relative to that dated bed; no exact skeletal age is inferred."
+      ],
+      "level1Differences": [
+        "Recheck the exact count in s2 and the first quiz item: Level 1 says 25 tail bones, but the independently read Andesaurus reference says 27. Until the primary inventory resolves this discrepancy, use 'more than twenty' and avoid a quiz requiring an exact count; do not automatically substitute 27."
+      ]
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "digest": "ee7b3cd9910d5f40f80e59d790fa64a286c1f99093f69977af36cc1370427a15",
+  "entries": {
+    "snow-leopard": {
+      "checked": true,
+      "sources": [
+        {"title": "IUCN SSC Cat Specialist Group: Snow Leopard", "url": "https://www.catsg.org/living-species-snowleopard"},
+        {"title": "Animal Diversity Web: Snow Leopard", "url": "https://animaldiversity.org/accounts/Uncia_uncia/"},
+        {"title": "GBIF Backbone Taxonomy: Panthera uncia name match", "url": "https://api.gbif.org/v1/species/match?name=Panthera%20uncia&strict=true"},
+        {"title": "GBIF Backbone Taxonomy: accepted Uncia uncia record", "url": "https://api.gbif.org/v1/species/2435238"},
+        {"title": "Wikipedia via MediaWiki: Snow leopard", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Snow_leopard&format=json&formatversion=2"}
+      ],
+      "fixes": [
+        "Changed 'Mountain goats' to 'Wild goats' to avoid suggesting the North American mountain goat; Cat Specialist Group prey examples include ibex and markhor.",
+        "Kept evidence-method sentences focused on coat measurements and collar records; moved the genus disagreement into this report and linked the GBIF match actually read.",
+        "Independently confirmed Mammalia, Carnivora and Felidae; the Cat Specialist Group supports Panthera uncia. Its account also supports the 12-centimeter coat, approximately 100-day pregnancy, regional elevations and Mongolian tracking quantities."
+      ],
+      "uncertain": [
+        "Taxonomy sources disagree on genus: the Cat Specialist Group uses Panthera uncia, while GBIF accepts Uncia uncia and marks Panthera uncia as a synonym. Retained the specialist group's name without changing species scope."
+      ],
+      "level1Differences": [
+        "Qualify 'Wide paws keep them from sinking into the snow' as helping reduce sinking, not preventing it entirely. MediaWiki describes weight distribution, consistent with the locomotor adaptation described by ADW and the Cat Specialist Group.",
+        "Qualify the high-mountain habitat description with 'usually': the Cat Specialist Group reports northern occurrences at 600-2,500 meters and an Altai record at 500 meters."
+      ]
+    },
+    "brown-bear": {
+      "checked": true,
+      "sources": [
+        {"title": "Animal Diversity Web: Brown Bear", "url": "https://animaldiversity.org/accounts/Ursus_arctos/"},
+        {"title": "GBIF Backbone Taxonomy: Ursus arctos", "url": "https://api.gbif.org/v1/species/match?name=Ursus%20arctos&strict=true"},
+        {"title": "Wikipedia via MediaWiki: Brown bear", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Brown_bear&format=json&formatversion=2"}
+      ],
+      "fixes": [
+        "Defined embryo before introducing delayed implantation and replaced unexplained uterus terminology with womb in the lesson, glossary and related quiz choice.",
+        "Confirmed Ursus arctos, Mammalia, Carnivora and Ursidae against ADW and GBIF. ADW supports the regional 389-kilogram male average, roughly five-month implantation delay, small newborn mass and seasonal changes in feeding.",
+        "Checked the Level 1 moth and weight-doubling claims against the MediaWiki account; neither was treated as a contradiction."
+      ],
+      "uncertain": [
+        "The 389-kilogram figure is a source-specific average for males from the southern Alaskan coast and nearby islands, not a current species-wide average; sampling dates are not given beside the figure in ADW."
+      ],
+      "level1Differences": [
+        "Qualify winter denning rather than implying it occurs everywhere: ADW reports that the inactive period can be very brief or absent in southern areas."
+      ]
+    },
+    "american-black-bear": {
+      "checked": true,
+      "sources": [
+        {"title": "Animal Diversity Web: American Black Bear", "url": "https://animaldiversity.org/accounts/Ursus_americanus/"},
+        {"title": "GBIF Backbone Taxonomy: Ursus americanus", "url": "https://api.gbif.org/v1/species/match?name=Ursus%20americanus&strict=true"},
+        {"title": "Europe PMC: Hibernation in Black Bears, independence of metabolic suppression from body temperature (abstract)", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1126/science.1199435&format=json&resultType=core"},
+        {"title": "Wikipedia via MediaWiki: American black bear", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=American_black_bear&format=json&formatversion=2"},
+        {"title": "Wikipedia via MediaWiki: Acorn botanical description", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&exintro=1&titles=Acorn&format=json&formatversion=2"}
+      ],
+      "fixes": [
+        "Corrected the Level 2 acorn definition from seed to nut, matching its botanical description and the existing glossary.",
+        "Replaced the hibernation citation with the Europe PMC abstract actually read. It confirms metabolic suppression to 25% of basal rates, body temperatures of 30-36 degrees Celsius and reduced metabolism after normal temperature returned.",
+        "Confirmed Ursus americanus, Mammalia, Carnivora and Ursidae. ADW supports the coat variation, regional habitats, 200-450-gram newborn mass and approximately 17-month maternal association."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "sun-bear": {
+      "checked": true,
+      "sources": [
+        {"title": "Animal Diversity Web: Sun Bear", "url": "https://animaldiversity.org/accounts/Helarctos_malayanus/"},
+        {"title": "GBIF Backbone Taxonomy: Helarctos malayanus", "url": "https://api.gbif.org/v1/species/match?name=Helarctos%20malayanus&strict=true"},
+        {"title": "Oxford University Research Archive: Determinants of Sun Bear Habitat Use in Sabah (abstract)", "url": "https://ora.ox.ac.uk/objects/uuid:52e37042-288f-42d3-b7c2-07b3d6c93bf3"},
+        {"title": "Wikipedia via MediaWiki: Sun bear", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Sun_bear&format=json&formatversion=2"}
+      ],
+      "fixes": [
+        "Defined simulation at first use and in the glossary, explained selective tree removal in plain words and preserved the distinction between modeled losses and observed changes.",
+        "Replaced the publisher link, which returned a JavaScript challenge, with the Oxford repository abstract independently read. It supports the Sabah protected-area estimate and greater modeled losses under plantation expansion than selective logging.",
+        "Confirmed Helarctos malayanus, Mammalia, Carnivora and Ursidae. ADW supports the 1.2-1.5-meter length, variable chest markings, approximate newborn mass and 309-seed sample."
+      ],
+      "uncertain": [
+        "ADW explicitly notes limited knowledge of reproduction in the wild. Retained the distinction between observations in human care and wild reproductive conditions rather than presenting captive records as wild population averages."
+      ],
+      "level1Differences": [
+        "Revise the universal golden, sun-shaped chest-patch description and its quiz explanation. ADW describes variable yellowish or white markings, often U-shaped and sometimes absent; the MediaWiki account also describes crescent-shaped patches and individuals without one."
+      ]
+    },
+    "white-rhinoceros": {
+      "checked": true,
+      "sources": [
+        {"title": "International Rhino Foundation: White Rhino", "url": "https://rhinos.org/about-rhinos/rhino-species/white-rhino/"},
+        {"title": "San Diego Zoo Wildlife Alliance: Rhinoceros", "url": "https://animals.sandiegozoo.org/animals/rhinoceros"},
+        {"title": "Animal Diversity Web: White Rhinoceros", "url": "https://animaldiversity.org/accounts/Ceratotherium_simum/"},
+        {"title": "GBIF Backbone Taxonomy: Ceratotherium simum", "url": "https://api.gbif.org/v1/species/match?name=Ceratotherium%20simum&strict=true"},
+        {"title": "GBIF Backbone Taxonomy: Ceratotherium simum cottoni name match", "url": "https://api.gbif.org/v1/species/match?name=Ceratotherium%20simum%20cottoni&strict=true"},
+        {"title": "GBIF Backbone Taxonomy: accepted Ceratotherium cottoni record", "url": "https://api.gbif.org/v1/species/7445659"},
+        {"title": "Wikipedia via MediaWiki: White rhinoceros", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=White_rhinoceros&format=json&formatversion=2"}
+      ],
+      "fixes": [
+        "Replaced implausible Level 2 calf-feeding distractors with plausible misconceptions; retained milk as the correct answer, consistent with the zoo's account of overlapping nursing and plant feeding.",
+        "Confirmed Mammalia, Perissodactyla and Rhinocerotidae. Retained Ceratotherium simum in the International Rhino Foundation's two-subspecies sense, explicitly covering northern and southern white rhinos rather than silently narrowing Level 1.",
+        "Verified keratin horns, muscular head support, mud cooling and calf feeding against the zoo; checked head-and-body length and recovery history against the Rhino Foundation, and the grazing-removal comparison against ADW."
+      ],
+      "uncertain": [
+        "Northern white rhino rank differs by reference: the Rhino Foundation recognizes Ceratotherium simum cottoni, while GBIF accepts Ceratotherium cottoni as a species. The lesson explicitly states that difference and uses the Foundation's broader species scope.",
+        "ADW gives 530-550 days for pregnancy, unlike the Rhino Foundation's approximately 16 months and the zoo's 15-16 months. Retained approximately 16 months based on the agreeing institutional references."
+      ],
+      "level1Differences": []
+    },
+    "hippopotamus": {
+      "checked": true,
+      "sources": [
+        {"title": "Animal Diversity Web: Common Hippopotamus", "url": "https://animaldiversity.org/accounts/Hippopotamus_amphibius/"},
+        {"title": "GBIF Backbone Taxonomy: Hippopotamus amphibius", "url": "https://api.gbif.org/v1/species/match?name=Hippopotamus%20amphibius&strict=true"},
+        {"title": "Europe PMC: Pigment Chemistry, the Red Sweat of the Hippopotamus (abstract)", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/429363a&format=json&resultType=core"},
+        {"title": "Europe PMC: Organic Matter Loading by Hippopotami and Downstream Hypoxia (abstract)", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41467-018-04391-6&format=json&resultType=core"},
+        {"title": "Wikipedia via MediaWiki: Hippopotamus", "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Hippopotamus&format=json&formatversion=2"}
+      ],
+      "fixes": [
+        "Clarified dissolved oxygen as gas held in water and defined microbes before describing decomposition.",
+        "Added the three-year observation period to the Mara River count: the research abstract reports 49 oxygen-decreasing high-flow events, including 13 resulting in hypoxia. Kept the lesson focused on the 13 low-oxygen events.",
+        "Replaced the skin-pigment URL and river-paper citation with the Europe PMC abstracts actually read; the pigment record identifies DOI 10.1038/429363a and confirms the color reaction and sunscreen activity.",
+        "Confirmed Hippopotamus amphibius, Mammalia, Artiodactyla and Hippopotamidae. Kept the common-hippo scope explicit; ADW supports nocturnal grazing, approximately 40-kilogram nightly intake and underwater nursing with closed nostrils."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    }
+  }
+}

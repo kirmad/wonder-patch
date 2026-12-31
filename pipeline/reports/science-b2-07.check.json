@@ -1,0 +1,76 @@
+{
+  "periodic-table": {
+    "checked": true,
+    "fixes": [
+      "Sources lacked direct support for the gas-column examples and everyday metals -> added independently fetched Royal Society of Chemistry element pages; https://periodic-table.rsc.org/element/2/helium, https://periodic-table.rsc.org/element/10/neon, https://periodic-table.rsc.org/element/18/argon, https://periodic-table.rsc.org/element/26/iron, https://periodic-table.rsc.org/element/13/aluminium. These confirm He, Ne, and Ar occupy group 18 and are gases at 20 degrees Celsius, and confirm Fe and Al."
+    ],
+    "unsure": []
+  },
+  "isotopes": {
+    "checked": true,
+    "fixes": [
+      "Not all isotopes are radioactive, even for one element. -> Some isotopes are radioactive, but others are not.; https://en.wikipedia.org/wiki/Isotope and https://www.energy.gov/science/doe-explainsisotopes. Simpler wording preserves the distinction; carbon-12 and carbon-13 are stable, while carbon-14 is radioactive.",
+      "A radioactive nucleus can change on its own. -> A radioactive nucleus can change and release radiation.; https://www.energy.gov/science/doe-explainsradioactivity. Makes the meaning of radioactive concrete without alarming wording.",
+      "Isotope sources alone -> added the DOE radioactivity explanation and independently fetched plant-isotope research; https://www.energy.gov/science/doe-explainsradioactivity and https://pmc.ncbi.nlm.nih.gov/articles/PMC365873/. The research confirms both carbon isotopes in plant tissue."
+    ],
+    "unsure": []
+  },
+  "molecules": {
+    "checked": true,
+    "fixes": [
+      "Atoms are pieces far too small to see. -> Atoms are too small to see with your eyes alone.; https://en.wikipedia.org/wiki/Molecule. Avoids implying atoms cannot be imaged with instruments.",
+      "The 2 in O2 tells you there are two oxygens. -> The 2 in O2 counts two oxygen atoms.; https://openstax.org/books/chemistry-2e/pages/2-4-chemical-formulas. Counts atoms rather than using an ambiguous plural.",
+      "molecule: A group of atoms held together by bonds -> Two or more atoms held together by chemical bonds; https://en.wikipedia.org/wiki/Molecule. Explicitly states the minimum atom count for the chemical meaning used here.",
+      "bond: A link that holds atoms or charged particles together -> An attraction that holds atoms or ions together; https://openstax.org/books/chemistry-2e/pages/2-4-chemical-formulas. Avoids treating a model link as a physical object.",
+      "General equation source alone -> added chemical formulas, molecular geometry, water structure, and breathing sources; https://openstax.org/books/chemistry-2e/pages/2-4-chemical-formulas, https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity, https://www.usgs.gov/water-science-school/science/water-density, https://www.nhlbi.nih.gov/health/lungs. These support O2 and H2O counts, sugar molecules with dozens of atoms, bent water models, molecules in ice and liquid water, and inhaled oxygen."
+    ],
+    "unsure": []
+  },
+  "chemical-compounds": {
+    "checked": true,
+    "fixes": [
+      "crystal: A solid with pieces arranged in a repeating pattern -> A solid whose particles follow a repeating pattern; https://en.wikipedia.org/wiki/Chemical_compound and https://openstax.org/books/chemistry-2e/pages/2-6-ionic-and-molecular-compounds. Clarifies that the pattern concerns microscopic particles, not loose grains."
+    ],
+    "unsure": []
+  },
+  "chemical-bonds": {
+    "checked": true,
+    "fixes": [
+      "A chemical bond holds atoms or charged particles together. -> A chemical bond is an attraction holding particles together.; https://en.wikipedia.org/wiki/Chemical_bond and https://openstax.org/books/chemistry-2e/pages/2-6-ionic-and-molecular-compounds. Names the attraction rather than implying a material connector.",
+      "A bond between opposite ions is called an ionic bond. -> Attraction between oppositely charged ions forms an ionic bond.; https://openstax.org/books/chemistry-2e/pages/2-6-ionic-and-molecular-compounds. The charges, not the ions themselves, are opposite.",
+      "chemical bond: A link that holds atoms or ions together -> An attraction that holds atoms or ions together; https://en.wikipedia.org/wiki/Chemical_bond. Aligns the glossary with the explanation that bonds are not sticks.",
+      "attract: Pull toward one another -> Pull things closer to each other; https://en.wikipedia.org/wiki/Chemical_bond. Preserves the meaning in a six-word explanation."
+    ],
+    "unsure": []
+  },
+  "ions": {
+    "checked": true,
+    "fixes": [
+      "One-proton drawing without an element name -> added This model shows a hydrogen atom before losing its electron.; https://en.wikipedia.org/wiki/Ion. Identifies the atom in the model; removing its only electron leaves a positive hydrogen ion.",
+      "Sodium ion: A positive sodium ion has ten electrons. -> Sodium ion in salt: A sodium ion in salt has ten electrons.; https://openstax.org/books/chemistry-2e/pages/2-6-ionic-and-molecular-compounds. Restricts the count to the singly charged ion in table salt rather than all positive sodium ions."
+    ],
+    "unsure": []
+  },
+  "chemical-reactions": {
+    "checked": true,
+    "fixes": [
+      "A chemical reaction joins old atoms in new ways. -> A chemical reaction changes substances by rearranging their atoms.; https://en.wikipedia.org/wiki/Chemical_reaction. Covers decomposition as well as reactions that join atoms.",
+      "It forms when iron reacts with oxygen and water. -> Rust forms as damp iron reacts with oxygen.; https://openstax.org/books/chemistry-2e/pages/1-3-physical-and-chemical-properties. Makes oxygen's role and the moist conditions clear in shorter wording.",
+      "Draw the same dots again in two H-O-H groups. -> Draw those dots again in two bent H-O-H groups.; https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity. Avoids an unintentionally straight water model.",
+      "Equation source alone -> added independently fetched physical-change and molecular-geometry explanations; https://openstax.org/books/chemistry-2e/pages/1-3-physical-and-chemical-properties and https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity. These support the rust-versus-melting distinction and bent water groups."
+    ],
+    "unsure": []
+  },
+  "conservation-of-mass": {
+    "checked": true,
+    "fixes": [
+      "If nothing goes in or out, total mass stays the same. -> For everyday chemical reactions, total mass stays the same.; https://en.wikipedia.org/wiki/Conservation_of_mass. Keeps the preceding closed-system condition while limiting this elementary rule to everyday chemistry, not nuclear processes.",
+      "A gas called methane can react with oxygen. -> With enough oxygen, methane can burn to make new substances.; https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations. States the oxygen condition for the complete-combustion products used in the model.",
+      "In a closed box, both products stay inside. -> In our drawing, both products stay inside.; https://en.wikipedia.org/wiki/Conservation_of_mass. Makes clear that this is a paper model, not an instruction to burn methane in a container.",
+      "Draw a closed box before the reaction and another after. -> Draw two closed boxes on paper, showing before and after.; https://en.wikipedia.org/wiki/Conservation_of_mass. Explicitly keeps the activity on paper.",
+      "In the first box, label methane and oxygen. -> Label one methane molecule and two oxygen molecules inside the first.; https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations. Supplies the balanced starting molecule counts.",
+      "In the second box, label carbon dioxide and water. -> Label one carbon dioxide molecule and two water molecules afterward.; https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations. Includes all products in the correct ratio, conserving one carbon, four hydrogen, and four oxygen atoms."
+    ],
+    "unsure": []
+  }
+}

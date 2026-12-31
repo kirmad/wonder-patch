@@ -1,0 +1,126 @@
+{
+  "digest": "8c5817a5c3daf90040e9cfc45fdb27302a0396c5681536fecded644cc5f75585",
+  "entries": {
+    "electrical-insulators": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Insulator (electricity)",
+          "url": "https://en.wikipedia.org/wiki/Insulator_(electricity)"
+        },
+        {
+          "title": "Wikipedia: Dielectric strength",
+          "url": "https://en.wikipedia.org/wiki/Dielectric_strength"
+        },
+        {
+          "title": "National Weather Service: Understanding Lightning Science",
+          "url": "https://www.weather.gov/safety/lightning-science-overview"
+        },
+        {
+          "title": "Crossref: Experimental Study of the Leakage Current in Coated Insulators Under Salt-Fog Conditions (publisher abstract)",
+          "url": "https://api.crossref.org/works/10.21439/jme.v2i3.27"
+        }
+      ],
+      "fixes": [
+        "Moved the voltage definition before its first use, defined electric field as force per unit positive charge, and tied dielectric strength to stated test conditions; the dielectric-strength reference distinguishes material ideals from sample measurements.",
+        "Replaced the implication that an ideal, defect-free material is directly measured with a description of observable breakdown tests.",
+        "Clarified that sufficient air spacing impedes current between wires; the National Weather Service independently confirms that lightning involves loss of air's insulating ability.",
+        "Improved quiz distractors and held voltage constant in the wet-versus-dry comparison so a current change can support an inference about surface conditions.",
+        "Verified the approximately 25-centimeter disc example against the insulator reference and the coating experiment against its publisher-supplied abstract; replaced the inaccessible journal link with the Crossref record actually read."
+      ],
+      "uncertain": [
+        "The journal destination failed certificate verification, so only its abstract was independently read through Crossref. It supports improved coated-sample performance in salt fog, not a numerical benefit or decades-long field life; long-term coating performance remains an open question."
+      ],
+      "level1Differences": []
+    },
+    "batteries": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "U.S. Department of Energy: DOE Explains Batteries",
+          "url": "https://www.energy.gov/science/doe-explainsbatteries"
+        },
+        {
+          "title": "Wikipedia: Electric battery",
+          "url": "https://en.wikipedia.org/wiki/Electric_battery"
+        },
+        {
+          "title": "National Capital Poison Center: Safety Tips for Button Batteries",
+          "url": "https://www.poison.org/battery/tips"
+        }
+      ],
+      "fixes": [
+        "Made the Level 2 chemical-reaction explanation identify a change of substances and replaced generic research descriptions with before-and-after material comparisons supported by DOE.",
+        "Explicitly restricted reversal by charging to rechargeable batteries; DOE and the battery reference distinguish rechargeable chemistry from single-use cells.",
+        "Added ampere-hours and a worked charge example while preserving capacity as electric charge rather than energy; added the independently read battery reference.",
+        "Replaced implausible quiz distractors and controlled charging state and operating conditions in the battery-aging comparison.",
+        "Verified the 1800 date, separate electron and ion paths, incomplete reversal during aging, and grid-storage applications. Poison Center guidance supports urgent medical help for suspected button-battery swallowing even without symptoms."
+      ],
+      "uncertain": [
+        "DOE describes faster charging, longer life, and improved materials as research goals; the open question does not claim that one electrode material solves these competing requirements."
+      ],
+      "level1Differences": []
+    },
+    "static-electricity": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Science World: Static Electricity",
+          "url": "https://www.scienceworld.ca/resource/static-electricity/"
+        },
+        {
+          "title": "OpenStax: Conductors and Insulators",
+          "url": "https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators"
+        },
+        {
+          "title": "Wikipedia: Static electricity",
+          "url": "https://en.wikipedia.org/wiki/Static_electricity"
+        },
+        {
+          "title": "Wikipedia: Triboelectric effect",
+          "url": "https://en.wikipedia.org/wiki/Triboelectric_effect"
+        }
+      ],
+      "fixes": [
+        "Clarified that polarization can involve small, local charge shifts within neutral paper, not unrestricted electron travel across the whole sheet; OpenStax explains molecular polarization and attraction for either charge sign.",
+        "Improved distractors in the neutral-paper, distance-control, and humidity questions without changing the supported answer keys.",
+        "Independently confirmed that rubbing is unnecessary, like charges repel, humidity can hinder demonstrations, and the reported 1910 cellulose experiment linked charge sign with bending."
+      ],
+      "uncertain": [
+        "The triboelectric reference reports continuing disagreement over detailed charging mechanisms, including same-material contacts. Humidity effects vary with materials and conditions, so the text retains qualified wording rather than a universal rule."
+      ],
+      "level1Differences": []
+    },
+    "generators": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Electric generator",
+          "url": "https://en.wikipedia.org/wiki/Electric_generator"
+        },
+        {
+          "title": "U.S. Department of Energy: How Do Wind Turbines Work?",
+          "url": "https://www.energy.gov/cmei/systems/how-do-wind-turbines-work"
+        },
+        {
+          "title": "OpenStax: Electric Generators",
+          "url": "https://openstax.org/books/college-physics-2e/pages/23-5-electric-generators"
+        },
+        {
+          "title": "Wind Energy Science: Operation and Maintenance Cost Comparison Between 15 MW Direct-Drive and Medium-Speed Offshore Wind Turbines",
+          "url": "https://doi.org/10.5194/wes-9-1345-2024"
+        }
+      ],
+      "fixes": [
+        "Specified the same nonzero flux change in the half-time question and made the predicted doubling explicit; OpenStax's induction equation requires flux change, not rotation angle alone.",
+        "Scoped the 2024 comparison to modeled maintenance costs for 15-megawatt direct-drive versus medium-speed geared turbines, defined the power unit, and retained sensitivity to repair access.",
+        "Improved quiz distractors and distinguished a running fan motor's energy use from generation without claiming a motor can never act as a generator.",
+        "Verified rotor and stator definitions, the 1831-1832 historical scope, the 200-turn and 15-millisecond model example, complete-circuit requirements, and alternating-current reversals against independently read references."
+      ],
+      "uncertain": [
+        "The offshore study uses reliability inputs and maintenance modeling for three site cases; it does not establish a universally cheapest drivetrain or decades of observed performance at those sites. Its sensitivity results support retaining a site-dependent open question."
+      ],
+      "level1Differences": []
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "digest": "0d37702285e1969cad1e001ff8f36d2b5c5d19c40dd6c329fab75cefc84bb088",
+  "entries": {
+    "daanosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Daanosaurus: Wikipedia text-only reference",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Daanosaurus&format=json"
+        },
+        {
+          "title": "Moore and colleagues, 2023: UCL research record and abstract",
+          "url": "https://discovery.ucl.ac.uk/id/eprint/10169082/"
+        },
+        {
+          "title": "Moore and colleagues, 2023: accepted manuscript on mamenchisaurid relationships",
+          "url": "https://discovery.ucl.ac.uk/10169082/1/Mooreetal2023%20M.sinocanadorum%20revision%2COA%20version.pdf"
+        }
+      ],
+      "fixes": [
+        "Qualified the growth-sensitive scoring explanation: Moore and colleagues varied selected characters, not every feature affected by growth.",
+        "Added that different analytical settings produced different placements, matching the study's provisional support for mamenchisaurid affinities.",
+        "Replaced weak quiz distractors while retaining the source-supported distinctions between juvenile size, geographic occurrence, diet inference, and ancestry."
+      ],
+      "uncertain": [
+        "Moore and colleagues report that juvenile anatomy and analytical choices leave the precise relationships unresolved; forked cervical ribs support but do not settle the proposed placement.",
+        "No known adult establishes mature size or securely links this juvenile to an adult species; Wikipedia and the 2023 study support retaining that limitation."
+      ],
+      "level1Differences": []
+    },
+    "dashanpusaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Ren and colleagues: Dashanpusaurus osteology abstract and supplementary-data record",
+          "url": "https://api.figshare.com/v2/articles/21583067"
+        },
+        {
+          "title": "Dashanpusaurus: fossil material and classification overview",
+          "url": "https://en.wikipedia.org/wiki/Dashanpusaurus"
+        }
+      ],
+      "fixes": [
+        "Explained formation at its first occurrence in Level 3 rather than introducing the geological term before defining it.",
+        "Improved quiz distractors without changing the independently verified answer keys.",
+        "Verified the four ridges on the lower front edge of the humerus, nearly square anterior dorsal neural canals, and approximately 75-degree accessory lamina against Ren and colleagues' abstract."
+      ],
+      "uncertain": [
+        "The sources support a macronarian placement but also document earlier conflicting classifications; the text appropriately treats relationships as testable rather than settled.",
+        "The incomplete, skull-less holotype does not establish the face or particular food plants."
+      ],
+      "level1Differences": []
+    },
+    "demandasaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Torcida Fernandez-Baldor and colleagues, 2011: original description abstract",
+          "url": "https://www.app.pan.pl/article/item/app20100003.html"
+        },
+        {
+          "title": "Torcida Fernandez-Baldor and colleagues, 2011: original description full text",
+          "url": "https://www.app.pan.pl/archive/published/app56/app20100003.pdf"
+        },
+        {
+          "title": "Demandasaurus: jaw reconstruction, discovery, and classification overview",
+          "url": "https://en.wikipedia.org/wiki/Demandasaurus"
+        }
+      ],
+      "fixes": [
+        "Clarified that tooth-enamel ridges are faint: the original description says the enamel looks nearly smooth without close examination.",
+        "Added the documented difference between outer and inner enamel thickness and replaced a broad feeding-geometry question with reasoning about comparable tooth measurements.",
+        "Revised misleading or implausible quiz distractors while preserving the original study's rebbachisaurid classification and cautious geographic interpretation."
+      ],
+      "uncertain": [
+        "The rounded snout is a reconstruction from incomplete jaw material, not a complete preserved skull; the text retains this distinction.",
+        "The 2011 study proposes an Africa-Europe dispersal connection, but fossils do not establish an exact route or identify particular food plants."
+      ],
+      "level1Differences": []
+    },
+    "eomamenchisaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Lu and colleagues, 2008: original description abstract via Crossref",
+          "url": "https://api.crossref.org/works/10.1111/j.1755-6724.2008.tb00320.x"
+        },
+        {
+          "title": "Eomamenchisaurus: specimen inventory and measurements",
+          "url": "https://en.wikipedia.org/wiki/Eomamenchisaurus"
+        },
+        {
+          "title": "Xing and colleagues, 2015: assessment of Zhanghe Formation sauropod taxonomy",
+          "url": "https://www.app.pan.pl/archive/published/app60/app20120151.pdf"
+        }
+      ],
+      "fixes": [
+        "Added the documented difficulty distinguishing Eomamenchisaurus from Yuanmousaurus and grounded the unresolved Level 3 question in that published debate.",
+        "Added the independently read 2015 assessment to Level 3 sources.",
+        "Improved the Level 2 feeding question's distractors; independently confirmed the approximately 1.1-meter femur, 0.64 tibia-to-femur ratio, and tentatively numbered fused rear dorsal bones."
+      ],
+      "uncertain": [
+        "The original description calls the fused vertebrae the presumed ninth and tenth dorsals; their numbering remains tentative in the text.",
+        "Xing and colleagues identify unresolved diagnostic differences between Eomamenchisaurus and Yuanmousaurus; no synonymy is asserted.",
+        "One partial skeleton does not establish neck length, habitual feeding height, or whether fusion developed at a particular growth stage."
+      ],
+      "level1Differences": []
+    }
+  }
+}

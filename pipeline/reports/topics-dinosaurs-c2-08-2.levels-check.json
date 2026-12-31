@@ -1,0 +1,97 @@
+{
+  "digest": "73ea8075ed28c61c02634db2d32800c531a29fec72f073b01226ef8d919b4faf",
+  "entries": {
+    "sinornithosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Branched integumental structures in Sinornithosaurus and the origin of feathers (Nature abstract via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/35065589&format=json&resultType=core"
+        },
+        {
+          "title": "Sinornithosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Sinornithosaurus"
+        }
+      ],
+      "fixes": [
+        "Corrected the feather paper's title and identified the cited material as its abstract; the independently read abstract supports both branching patterns and the homology argument."
+      ],
+      "uncertain": [
+        "As distinguished in the Nature abstract and Wikipedia account, feather structure supports identification and ancestry, not a demonstrated flight function; gliding and insulation remain possible uses rather than observed behavior.",
+        "The roughly 1.2-meter length and 124.5-million-year age concern the original specimen, not every individual or all material assigned to the genus (Wikipedia)."
+      ],
+      "level1Differences": []
+    },
+    "troodon": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Troodontid specimens from the Cretaceous Two Medicine Formation of Montana (USA) and the validity of Troodon formosus (Journal of Paleontology, 2025)",
+          "url": "https://www.cambridge.org/core/journals/journal-of-paleontology/article/troodontid-specimens-from-the-cretaceous-two-medicine-formation-of-montana-usa-and-the-validity-of-troodon-formosus/3E58F1FDA3FE53DE569E0D0B20E79F22"
+        },
+        {
+          "title": "Troodon (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Troodon"
+        },
+        {
+          "title": "Stenonychosaurus (Wikipedia; Level 1 size comparison)",
+          "url": "https://en.wikipedia.org/wiki/Stenonychosaurus"
+        }
+      ],
+      "fixes": [
+        "Explicitly identified Troodon as a troodontid in both levels, with a plain-language family explanation, following the 2025 study.",
+        "Clarified that the proposed neotype draws on a collection of Montana fossils and that replacing the surviving original tooth requires international naming-body approval, as the 2025 study explains.",
+        "Broadened the Level 3 evidence summary to cover both the tooth's diagnostic limits and the application of naming rules, rather than only differing judgments of resemblance (2025 study)."
+      ],
+      "uncertain": [
+        "The 2025 authors advocate retaining Troodon and treating Stenonychosaurus as its junior synonym; this is a contested interpretation, not a settled replacement of the original tooth.",
+        "The 23-tooth upper jaw belongs to material assigned to Troodon in the 2025 study, not to the isolated original specimen.",
+        "Tooth shape permits competing dietary interpretations; neither an exact diet nor whole-body dimensions follow directly from the original tooth (Wikipedia and the 2025 study)."
+      ],
+      "level1Differences": []
+    },
+    "zhenyuanlong": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A large, short-armed, winged dromaeosaurid (Dinosauria: Theropoda) from the Early Cretaceous of China and its implications for feather evolution (Scientific Reports, full text via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4504142/fullTextXML"
+        },
+        {
+          "title": "Zhenyuanlong (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Zhenyuanlong"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "Retained about 127 centimeters for the preserved skeleton because the original study reports 126.6 centimeters; Wikipedia's conflicting 122.6-centimeter figure was not adopted.",
+        "The roughly 165-centimeter reconstructed length depends on comparison with Tianyuraptor; the nearly two-meter feather-inclusive length is also an estimate, not a direct measurement (original study and Wikipedia).",
+        "The original study considers flight unlikely but calls for biomechanical testing; wing display remains a hypothesis, and missing leg-feather traces could reflect preservation or preparation."
+      ],
+      "level1Differences": []
+    },
+    "anzu": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A New Large-Bodied Oviraptorosaurian Theropod Dinosaur from the Latest Cretaceous of Western North America (PLOS ONE, full text via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3960162/fullTextXML"
+        },
+        {
+          "title": "Anzu wyliei (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Anzu_wyliei"
+        }
+      ],
+      "fixes": [
+        "Made Level 2 explicitly state that the jaws lacked teeth, avoiding an implication that teeth remained behind the beak; the original description identifies toothless jaws.",
+        "Scoped the Level 3 Hell Creek and Dakotas statement to the original specimens, rather than suggesting an exhaustive current fossil range (2014 description and Wikipedia's later discoveries)."
+      ],
+      "uncertain": [
+        "Feathers are inferred from relatives rather than preserved in the material used for the original description; varied foods and a signaling role for the crest remain hypotheses (original description and Wikipedia).",
+        "The roughly 190-kilogram example rounds the original study's 193-kilogram estimate from a 169-millimeter thigh-bone circumference; it is not a measured mass or a value for every adult.",
+        "The original study explicitly considers preservation bias as an alternative to floodplain habitat preference, so the open question remains unresolved."
+      ],
+      "level1Differences": []
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "digest": "78eebbab9685c296448094a517f312222064481cc1a98919f1dbd72cf079c50a",
+  "entries": {
+    "radio-signals": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NASA Science: Radio Waves",
+          "url": "https://science.nasa.gov/ems/05_radiowaves/"
+        },
+        {
+          "title": "NASA Science: Anatomy of an Electromagnetic Wave",
+          "url": "https://science.nasa.gov/ems/02_anatomy/"
+        },
+        {
+          "title": "NASA: Deep Space Network",
+          "url": "https://www.nasa.gov/communicating-with-missions/dsn/"
+        },
+        {
+          "title": "Wikipedia: Antenna (radio)",
+          "url": "https://en.wikipedia.org/wiki/Antenna_(radio)"
+        },
+        {
+          "title": "Wikipedia: Radio broadcasting",
+          "url": "https://en.wikipedia.org/wiki/Radio_broadcasting"
+        }
+      ],
+      "fixes": [
+        "Clarified that moving a receiver changes reception of the selected station, rather than necessarily selecting a different signal; the antenna reference explains reception.",
+        "Replaced implausible orbit-changing quiz distractors with misconceptions about horizon visibility and signal strength; NASA explains the actual benefit of separated DSN sites.",
+        "Replaced the unreviewed general radio citation with independently read NASA wave physics and antenna references; checked AM/FM mechanisms against the broadcasting reference."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "satellites-that-pass-messages": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "European Space Agency: Geostationary orbit",
+          "url": "https://www.esa.int/media/geostationary-orbit"
+        },
+        {
+          "title": "Wikipedia: Communications satellite",
+          "url": "https://en.wikipedia.org/wiki/Communications_satellite"
+        },
+        {
+          "title": "Wikipedia: Transponder (satellite communications)",
+          "url": "https://en.wikipedia.org/wiki/Transponder_(satellite_communications)"
+        },
+        {
+          "title": "Wikipedia: Antenna (radio)",
+          "url": "https://en.wikipedia.org/wiki/Antenna_(radio)"
+        },
+        {
+          "title": "International Cable Protection Committee: Learn About Submarine Cables",
+          "url": "https://www.iscpc.org/information/learn-about-submarine-cables/"
+        }
+      ],
+      "fixes": [
+        "Expressed the shortest geostationary ground-satellite-ground propagation time as about 0.24 seconds and distinguished processing delay; twice ESA's 35,786-kilometer altitude divided by light speed gives about 0.239 seconds.",
+        "Limited mandatory low-orbit handoffs to continuous service; the communications-satellite reference also describes discontinuous store-and-forward service.",
+        "Improved handoff and frequency-separation quiz alternatives while retaining their verified answer positions.",
+        "Replaced the submarine-cable overview, which displayed an editorial quality warning, with the cable protection committee's institutional account of global cable infrastructure."
+      ],
+      "uncertain": [
+        "The 0.24-second figure is an ideal minimum for the space path, not a prediction of total internet latency; geometry, processing, and other network paths add delay."
+      ],
+      "level1Differences": []
+    },
+    "finding-a-location-by-satellite": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NASA Space Place: How Does GPS Work?",
+          "url": "https://spaceplace.nasa.gov/gps/en/"
+        },
+        {
+          "title": "GPS.gov: GPS Accuracy",
+          "url": "https://www.gps.gov/gps-accuracy"
+        },
+        {
+          "title": "European Space Agency Navipedia: GNSS Basic Observables",
+          "url": "https://gssc.esa.int/navipedia/index.php/GNSS_Basic_Observables"
+        },
+        {
+          "title": "European Space Agency Navipedia: Code Based Positioning (SPS)",
+          "url": "https://gssc.esa.int/navipedia/index.php/Code_Based_Positioning_(SPS)"
+        },
+        {
+          "title": "Wikipedia: Satellite navigation",
+          "url": "https://en.wikipedia.org/wiki/Satellite_navigation"
+        }
+      ],
+      "fixes": [
+        "Defined GPS by its function on first use while keeping the receiver definition before its first use as a glossary term.",
+        "Used GPS.gov's published 4.9-meter open-sky example without treating it as a guarantee.",
+        "Clarified the two-frequency explanation and the charged upper atmosphere's frequency-dependent timing delay using ESA's observation model.",
+        "Added ESA's positioning equations as direct evidence for estimating three coordinates and receiver clock offset from at least four satellite observations.",
+        "Replaced distracting claims about stopped orbits and street-name signals with more relevant misconceptions; checked reflection, clock-error, and map-error answer keys."
+      ],
+      "uncertain": [
+        "GPS.gov's typical smartphone accuracy example does not establish accuracy for every phone, date, or environment; obstructions and reflections can worsen it."
+      ],
+      "level1Differences": []
+    },
+    "robots": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Robot",
+          "url": "https://en.wikipedia.org/wiki/Robot"
+        },
+        {
+          "title": "NASA Science: Perseverance Rover Components",
+          "url": "https://science.nasa.gov/mission/mars-2020-perseverance/rover-components/"
+        }
+      ],
+      "fixes": [
+        "Broadened the sensor glossary definition so it does not incorrectly limit sensing to nearby objects.",
+        "Reworked controller, paused-arm safety, and tilt-margin quiz alternatives to test relevant misconceptions rather than unrelated features.",
+        "Independently confirmed six drive motors, four steering motors, in-place turning, thicker aluminum wheels, and the 45-degree design versus 30-degree operating distinction in NASA's component specifications."
+      ],
+      "uncertain": [
+        "NASA's tilt design specification is not a guarantee of safe operation on every surface; the text retains the operating margin and uncertainty explanation."
+      ],
+      "level1Differences": []
+    },
+    "sensors": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Micro:bit Educational Foundation: Sensors",
+          "url": "https://microbit.org/get-started/features/sensors/"
+        },
+        {
+          "title": "Micro:bit Educational Foundation: Nightlight",
+          "url": "https://microbit.org/projects/make-it-code-it/nightlight/"
+        },
+        {
+          "title": "Wikipedia: Sensor",
+          "url": "https://en.wikipedia.org/wiki/Sensor"
+        },
+        {
+          "title": "Wikipedia: Calibration",
+          "url": "https://en.wikipedia.org/wiki/Calibration"
+        }
+      ],
+      "fixes": [
+        "Narrowed the temperature claim to a brightness reading, avoiding an incorrect implication that light can never inform temperature measurements.",
+        "Split the programmable-board and light-detection explanation into simpler sentences with one new idea each.",
+        "Restricted the same-conditions requirement to checking sensors against each other; comparing temperatures in different places can also be meaningful.",
+        "Defined calibration as comparison with reference values and separated that comparison from later correction or adjustment, as the calibration reference requires.",
+        "Improved paired-sensor and drift quiz alternatives; independently checked the 0-255 scale, strict below-100 cutoff, processor temperature caveat, sensitivity, resolution, and drift."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "step-by-step-instructions": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NIST Dictionary of Algorithms and Data Structures: algorithm",
+          "url": "https://xlinux.nist.gov/dads/HTML/algorithm.html"
+        },
+        {
+          "title": "NIST Dictionary of Algorithms and Data Structures: counting sort",
+          "url": "https://xlinux.nist.gov/dads/HTML/countingsort.html"
+        },
+        {
+          "title": "Wikipedia: Algorithm",
+          "url": "https://en.wikipedia.org/wiki/Algorithm"
+        },
+        {
+          "title": "Google DeepMind: AlphaDev discovers faster sorting algorithms",
+          "url": "https://deepmind.google/blog/alphadev-discovers-faster-sorting-algorithms/"
+        }
+      ],
+      "fixes": [
+        "Explained why removing one block per repeat guarantees termination for a finite pile, consistent with the algorithm reference's finite-step account.",
+        "Broadened the edge-case definition to include unusual inputs as well as boundary inputs.",
+        "Rewrote counting sort around reserved output positions and an original red/blue example instead of closely following NIST's two-pass presentation.",
+        "Replaced the broad method-selection question with the documented research challenge of scaling automatic instruction searches; added the independently read DeepMind account.",
+        "Checked the memory tradeoff, empty-input test, nonshrinking-loop consequence, and position-13 reasoning against the stated procedures and NIST's counting-sort description."
+      ],
+      "uncertain": [],
+      "level1Differences": [
+        "Level 1 takes a block before checking whether the starting pile is empty. This works for its pictured nonempty pile but leaves the input precondition unstated. Add an initial emptiness check, or explicitly require at least one block. The independently read Algorithm reference allows empty initial input, and Levels 2 and 3 explicitly test that case."
+      ]
+    }
+  }
+}

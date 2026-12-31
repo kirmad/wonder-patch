@@ -1,0 +1,222 @@
+[
+  {
+    "id": "sensors",
+    "name": "Sensors",
+    "subject": "technology",
+    "group": "technology-helpers-that-follow-rules",
+    "emoji": "💡",
+    "wiki": "Sensor",
+    "summary": "Sensors help machines notice things like light and warmth.",
+    "sections": {
+      "s1": [
+        "Eyes can help tell bright rooms from dim ones.",
+        "A light sensor measures how bright it is nearby.",
+        "Ears can notice sounds, but this sensor checks light."
+      ],
+      "s2": [
+        "Some night-lights use a sensor to check the room.",
+        "The night-light can turn on when the room gets dark."
+      ],
+      "s3": [
+        "The sensor sends a signal to the night-light.",
+        "The signal changes as more or less light reaches it.",
+        "The night-light uses that signal to decide when to shine."
+      ],
+      "s4": [
+        "A book can cast a shadow over the sensor.",
+        "Then the night-light may turn on in a bright room.",
+        "The sensor misses light that the book blocks."
+      ],
+      "s5": [
+        "People can pair different sensors in one machine.",
+        "One can check light while another checks warmth.",
+        "Together they can tell the machine more about a room."
+      ]
+    },
+    "facts": [
+      {"label": "Light", "value": "A light sensor checks the light that reaches it."},
+      {"label": "Warmth", "value": "A temperature sensor checks how warm or cool something is."}
+    ],
+    "words": {
+      "light sensor": "A part that checks how bright it is nearby",
+      "signal": "A message that a machine can pick up"
+    },
+    "quiz": [
+      {"q": "What does this light sensor check?", "choices": ["How warm it is", "How bright it is", "How loud it is"], "answer": 1, "why": "It checks the light that reaches it."},
+      {"q": "When can the night-light turn on?", "choices": ["When the room gets dark", "When someone sings", "When a clock beeps"], "answer": 0, "why": "The night-light follows a signal about the light nearby."},
+      {"q": "What can fool the night-light in a bright room?", "choices": ["A whisper nearby", "A hum across the room", "A shadow over its sensor"], "answer": 2, "why": "The shadow keeps some light from reaching the sensor."}
+    ],
+    "tryIt": "Find a bright spot and a dim spot indoors.",
+    "related": ["step-by-step-instructions", "artificial-intelligence"],
+    "sources": [
+      {"title": "Wikipedia: Sensor", "url": "https://en.wikipedia.org/wiki/Sensor"},
+      {"title": "Micro:bit Educational Foundation: Sensors", "url": "https://microbit.org/get-started/features/sensors/"},
+      {"title": "Micro:bit Educational Foundation: Nightlight", "url": "https://microbit.org/projects/make-it-code-it/nightlight/"},
+      {"title": "National Eye Institute: How the Eyes Work", "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work"},
+      {"title": "NIH/NIDCD: How Do We Hear?", "url": "https://www.nidcd.nih.gov/health/how-do-we-hear"}
+    ]
+  },
+  {
+    "id": "step-by-step-instructions",
+    "name": "Step-by-Step Instructions",
+    "subject": "technology",
+    "group": "technology-helpers-that-follow-rules",
+    "emoji": "🧱",
+    "wiki": "Algorithm",
+    "summary": "Clear steps can help you sort a messy pile.",
+    "sections": {
+      "s1": [
+        "Imagine a pile of red and blue blocks.",
+        "You can make a plan to sort them.",
+        "Clear steps for a job can make an algorithm."
+      ],
+      "s2": [
+        "Your job is to make two groups by color.",
+        "All the red blocks go in one group.",
+        "All the blue blocks go in the other group."
+      ],
+      "s3": [
+        "Take one block from the starting pile.",
+        "Check its color before choosing a side.",
+        "Put red blocks on the left.",
+        "Put blue blocks on the right.",
+        "Repeat until the starting pile is empty."
+      ],
+      "s4": [
+        "Now try sorting two blocks that look exactly alike.",
+        "Both go on the same side.",
+        "Putting either one there first still follows the rule."
+      ],
+      "s5": [
+        "What if you add one yellow block?",
+        "Your steps do not say where it goes.",
+        "Add a place for yellow, then test your steps again."
+      ]
+    },
+    "facts": [
+      {"label": "Starting point", "value": "You start with blocks in one pile."},
+      {"label": "Stopping point", "value": "You stop when the starting pile is empty."}
+    ],
+    "words": {
+      "algorithm": "Clear steps that tell how to finish a job",
+      "sort": "Put things into groups or in order"
+    },
+    "quiz": [
+      {"q": "Where do the blue blocks go?", "choices": ["In the starting pile", "On the left", "On the right"], "answer": 2, "why": "The rule sends blue blocks to the right."},
+      {"q": "When do you stop moving blocks?", "choices": ["When the starting pile is empty", "When you move one block", "When you find a red block"], "answer": 0, "why": "You keep going until nothing is in the starting pile."},
+      {"q": "Where do two blocks of the same color go?", "choices": ["On different sides", "On the same side", "Back in the pile"], "answer": 1, "why": "The same color follows the same rule."}
+    ],
+    "tryIt": "Sort three red or blue blocks, including two matching ones.",
+    "related": ["sensors", "artificial-intelligence", "printing-a-shape-in-layers"],
+    "sources": [
+      {"title": "Wikipedia: Algorithm", "url": "https://en.wikipedia.org/wiki/Algorithm"}
+    ]
+  },
+  {
+    "id": "artificial-intelligence",
+    "name": "Artificial Intelligence",
+    "subject": "technology",
+    "group": "technology-helpers-that-follow-rules",
+    "emoji": "🤖",
+    "wiki": "Artificial intelligence",
+    "summary": "Some computer tools use patterns to make guesses.",
+    "sections": {
+      "s1": [
+        "AI is short for artificial intelligence.",
+        "AI tools can do jobs like finding things in pictures."
+      ],
+      "s2": [
+        "An AI tool can look for cats in photos.",
+        "It can help you find pictures of a pet."
+      ],
+      "s3": [
+        "People can give an AI tool many pictures as examples.",
+        "The tool can find patterns across the pictures.",
+        "It uses those patterns to guess what's in new pictures."
+      ],
+      "s4": [
+        "An AI tool can miss a cat behind a chair.",
+        "An answer can sound sure and still be wrong.",
+        "Check important answers with a grown-up you trust."
+      ],
+      "s5": [
+        "People can test AI tools with examples not used for learning.",
+        "Testing can reveal mistakes before people share a tool."
+      ]
+    },
+    "facts": [
+      {"label": "Picture clues", "value": "Pointy ears can be a clue in cat pictures."},
+      {"label": "Other jobs", "value": "Some AI tools can turn speech into written words."}
+    ],
+    "words": {
+      "examples": "Things that show what something can look like",
+      "patterns": "Things that happen or show up again and again"
+    },
+    "quiz": [
+      {"q": "What can the tool find across many pictures?", "choices": ["Patterns", "Smells", "Sounds"], "answer": 0, "why": "It finds things that show up again and again."},
+      {"q": "Why might the tool miss a cat behind a chair?", "choices": ["The picture makes a sound", "The chair hides part of it", "The picture has a smell"], "answer": 1, "why": "The chair can hide part of the cat."},
+      {"q": "Who can help you check an important answer?", "choices": ["Another guess from the tool", "A cat in a photo", "A grown-up you trust"], "answer": 2, "why": "A trusted grown-up can help you check what's true."}
+    ],
+    "tryIt": "Compare two cat pictures and name one clue they share.",
+    "related": ["step-by-step-instructions", "sensors"],
+    "sources": [
+      {"title": "Wikipedia: Artificial intelligence", "url": "https://en.wikipedia.org/wiki/Artificial_intelligence"},
+      {"title": "NIST: AI Risks and Trustworthiness", "url": "https://airc.nist.gov/airmf-resources/airmf/3-sec-characteristics/"},
+      {"title": "UNICEF: Parenting in the AI age", "url": "https://www.unicef.org/parenting/digital-parenting/how-approach-ai-children"}
+    ]
+  },
+  {
+    "id": "printing-a-shape-in-layers",
+    "name": "Printing a Shape in Layers",
+    "subject": "technology",
+    "group": "technology-helpers-that-follow-rules",
+    "emoji": "📚",
+    "wiki": "3D printing",
+    "summary": "A 3D printer can build a shape in thin layers.",
+    "sections": {
+      "s1": [
+        "Put small paper squares in a stack.",
+        "Each square is one of the layers.",
+        "Your stack gets taller each time you add a square."
+      ],
+      "s2": [
+        "A 3D printer can build objects from computer plans.",
+        "People can print a model to try out a shape."
+      ],
+      "s3": [
+        "Some printers lay down thin lines of hot, soft plastic.",
+        "They add more plastic on top after each layer.",
+        "Unlike loose paper squares, the printed layers stick together."
+      ],
+      "s4": [
+        "A real printer can have hot and moving parts.",
+        "Only use one with a grown-up who knows its rules.",
+        "Watch from where that grown-up says it is safe."
+      ],
+      "s5": [
+        "People can change the plan and print another model.",
+        "They can compare both shapes to see what changed."
+      ]
+    },
+    "facts": [
+      {"label": "Materials", "value": "Some printers use plastic, and others use metal."},
+      {"label": "Shape", "value": "Some printers can make objects with empty spaces inside."}
+    ],
+    "words": {
+      "layers": "Thin parts that lie one on top of another",
+      "model": "An object that shows what a shape is like"
+    },
+    "quiz": [
+      {"q": "What happens when you add a paper square?", "choices": ["The stack gets shorter", "The stack spreads out", "The stack gets taller"], "answer": 2, "why": "Each square adds a little height to the stack."},
+      {"q": "What do printed layers do that loose paper does not?", "choices": ["Stick together", "Slide apart", "Fold in half"], "answer": 0, "why": "The printed layers join to make one object."},
+      {"q": "Who should help you use a real printer?", "choices": ["A friend who has never used it", "A grown-up who knows its rules", "Nobody at all"], "answer": 1, "why": "A grown-up can help you stay clear of hot parts."}
+    ],
+    "tryIt": "Stack small paper squares and count how many layers you made.",
+    "related": ["step-by-step-instructions", "sensors"],
+    "sources": [
+      {"title": "Wikipedia: 3D printing", "url": "https://en.wikipedia.org/wiki/3D_printing"},
+      {"title": "CDC/NIOSH: 3D Printing (Additive Manufacturing)", "url": "https://www.cdc.gov/niosh/manufacturing/additive/index.html"},
+      {"title": "CDC/NIOSH: Approaches to Safe 3D Printing", "url": "https://www.cdc.gov/niosh/publications/numbered/2024-103.html"}
+    ]
+  }
+]

@@ -1,0 +1,113 @@
+{
+  "digest": "86fcf466d726013cf590044c664c098593bdce7105ef103c93863b8528771399",
+  "entries": {
+    "gondwanatitan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Gondwanatitan: anatomy, provenance, and discovery history",
+          "url": "https://en.wikipedia.org/wiki/Gondwanatitan"
+        },
+        {
+          "title": "Santucci and Arruda-Campos (2011): A new sauropod from Brazil and the phylogenetic relationships of Aeolosaurini",
+          "url": "https://www.fondazionemcr.it/UploadDocs/4037_Santucci_ArrudaCampos_2011.pdf"
+        }
+      ],
+      "fixes": [
+        "Clarified at both levels that the heart shape is the outline seen from behind, not the curvature of the joint surface; the 2011 comparison explicitly describes posterior-view outlines.",
+        "Replaced a weak Level 2 identification question with an evidence comparison using anatomical shape, bone color, and burial depth."
+      ],
+      "uncertain": [
+        "The roughly seven-meter length is an estimate for an incompletely known animal, not a measured complete skeleton.",
+        "The exact plants eaten and full neck proportions remain unknown; feeding reach is presented as an inference, not direct fossil evidence."
+      ],
+      "level1Differences": []
+    },
+    "haestasaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Upchurch, Mannion, and Taylor (2015): Anatomy and relationships of Haestasaurus",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0125819"
+        },
+        {
+          "title": "Laser-stimulated fluorescence study of Haestasaurus skin and intrascale papillae",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8831608/"
+        },
+        {
+          "title": "Haestasaurus: discovery, anatomy, and classification",
+          "url": "https://en.wikipedia.org/wiki/Haestasaurus"
+        }
+      ],
+      "fixes": [
+        "Made the preservation caveat more explicit: missing bumps on the reverse surface do not establish naturally smooth skin. The skin study documents fragmentation and different preservation on the two sides."
+      ],
+      "uncertain": [
+        "The 2015 anatomical analyses disagree about placement within sauropods; a titanosaur identity is not treated as settled.",
+        "The exact discovery site and rock bed are unknown, so about 140 million years is approximate rather than a precise fossil date.",
+        "The skin most likely belongs to the left forelimb, but its original orientation is uncertain. One patch cannot establish the whole-body scale pattern.",
+        "Verified the rounded 7-to-35-millimeter scale range against the study's approximately 7-to-34.5-millimeter side-A measurements, which exclude a few smaller scales."
+      ],
+      "level1Differences": []
+    },
+    "hamititan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wang and colleagues (2021): Original description of Hamititan and other Hami sauropod remains",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8361124/"
+        },
+        {
+          "title": "Mannion and Carvalho: Re-evaluation of Triunfosaurus and early sauropod relationships",
+          "url": "https://discovery.ucl.ac.uk/id/eprint/10223599/3/Mannion_Triunfosaurus%20MS_revised.pdf"
+        },
+        {
+          "title": "Hamititan: discovery and revised classification",
+          "url": "https://en.wikipedia.org/wiki/Hamititan"
+        }
+      ],
+      "fixes": [
+        "Attributed the front-to-middle tail-position interpretation to the original description rather than presenting it as an uncontested anatomical assignment.",
+        "Added the reassessment's removal of scores for unpreserved tail regions. Its 17-of-576-feature result reflects revised scoring as well as incompleteness, not merely a change in weighting.",
+        "Explained titanosaurs when first introduced at Level 3 and simplified the theropod glossary definition to match the explanation in the sections.",
+        "Replaced unrelated distractors in a Level 3 classification question with competing interpretations of incomplete anatomical evidence."
+      ],
+      "uncertain": [
+        "The later study recovers either a turiasaurian sauropod or a saltasauroid titanosaur under different analyses and questions whether the known remains diagnose a separate genus.",
+        "The original specimen comprises seven connected tail vertebrae and parts of three chevrons, not a complete tail or skeleton.",
+        "The original study reports an associated theropod tooth but does not establish a particular encounter; the text correctly avoids turning proximity into proof of predation.",
+        "The late Valanginian assignment follows the later reassessment's geological synthesis; the original description used the broader Early Cretaceous designation."
+      ],
+      "level1Differences": []
+    },
+    "haplocanthosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Cleveland Museum of Natural History: 70 Years of Happy, The Dinosaur's Tale Continues",
+          "url": "https://www.cmnh.org/learn/science-blog/2024/12/20/70-years-of-happy-the-dinosaurs-tale-continues"
+        },
+        {
+          "title": "Boisvert and colleagues (2024): Dry Mesa Haplocanthosaurus specimen, abstract via Europe PMC",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1002%2Far.25520&resultType=core&format=json"
+        },
+        {
+          "title": "Haplocanthosaurus: discovery, chronology, and anatomy",
+          "url": "https://en.wikipedia.org/wiki/Haplocanthosaurus"
+        }
+      ],
+      "fixes": [
+        "Limited the Dry Mesa youngest-occurrence claim and its reasoning question to the Colorado Plateau, the geographic scope explicitly supported by the study abstract.",
+        "Retained the museum-specific attribution of Happy's roughly 22-meter estimate and the distinction between original fossils and reconstructed portions."
+      ],
+      "uncertain": [
+        "The museum's roughly 22-meter estimate for Happy differs from the approximately 14.8-meter genus estimate in Wikipedia. Neither is a direct measurement of a complete skeleton; the text attributes its estimate to the museum rather than generalizing it to every specimen.",
+        "The Dry Mesa abstract establishes relative stratigraphic position but supplies no numerical age for that specimen. Around 150 million years is retained only as a broad Late Jurassic approximation.",
+        "Happy's actual skull was not recovered, so the detailed appearance of its head and teeth remains unresolved."
+      ],
+      "level1Differences": [
+        "Review Level 1's unqualified genus-wide range of 155 to 152 million years ago, which matches the Wikipedia overview but does not account explicitly for the newer Dry Mesa occurrence. Boisvert and colleagues (2024) document the youngest confirmed Colorado Plateau specimen in the Brushy Basin Member. Use Late Jurassic unless an updated numerical range is independently established; the abstract alone cannot supply revised endpoints."
+      ]
+    }
+  }
+}

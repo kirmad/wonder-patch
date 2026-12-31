@@ -1,0 +1,23 @@
+{
+  "models-in-science": {
+    "checked": true,
+    "fixes": [
+      "A small ball can stand for the Moon. -> A smooth ball can stand for the Moon.; makes the chosen model consistent with its deliberate omission of craters. Sources: English Wikipedia Scientific modelling, read through the extracts API, https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Scientific_modelling; NASA Moon Craters, https://science.nasa.gov/moon/lunar-craters/.",
+      "Draw Earth with a curved arrow around it. -> Retained that step and added Draw the Moon beside this curved arrow.; the child's diagram now explicitly includes the object whose path it represents. Sources: NASA Moon Facts, https://science.nasa.gov/moon/facts/; NASA Moon Phases and its explicitly not-to-scale orbital diagram, https://science.nasa.gov/moon/moon-phases/.",
+      "The ball shows shape without showing the Moon's craters. -> A smooth ball shows shape but leaves out craters.; specifies the kind of ball rather than implying all balls lack surface details. Sources: English Wikipedia Scientific modelling, https://en.wikipedia.org/wiki/Scientific_modelling; NASA Moon Craters, https://science.nasa.gov/moon/lunar-craters/.",
+      "craters: Round hollows in the ground -> Hollows left when space rocks hit a surface; distinguishes the lunar impact features from ordinary hollows. Source: NASA Moon Craters, https://science.nasa.gov/moon/lunar-craters/.",
+      "Sources listing only modelling and Moon phases -> Added NASA Moon Facts and Moon Craters to directly support the Moon's orbit, physical form and crater glossary. All section claims, summary, fact boxes, model and diagram meanings, activities, and quiz keys 1, 2, 0 were compared with the fetched modelling and NASA material. No dates or numerical scientific measurements appear in this topic."
+    ],
+    "unsure": []
+  },
+  "learning-from-unexpected-results": {
+    "checked": true,
+    "fixes": [
+      "Imagine your group tests how much foil boats hold. -> Imagine your group floats foil boats in water.; makes the imaginary test setup explicit. Source: DiscoverE's Liberty Science Center Foil Boats activity, https://discovere.org/engineering-activities/foil-boats-student-instruction/.",
+      "The result is how many coins fit before it sinks. -> Count the coins it holds while still floating. That count is the result of your test.; measures supported load rather than room inside the boat and makes clear that the sinking coin is not part of the successful load. Source: DiscoverE's Liberty Science Center Foil Boats activity, https://discovere.org/engineering-activities/foil-boats-student-instruction/.",
+      "National Academies Summary link -> National Academies Report Brief link, https://nap.nationalacademies.org/resource/25303/R&R.pdf; the summary page returned only a protection screen, so the relevant report brief and chapter 5 passages were checked through fetched search-index excerpts instead. They confirm that differing results do not by themselves prove error and can prompt new discoveries. Chapter 5: https://www.nationalacademies.org/read/25303/chapter/8.",
+      "Sources without a boat experiment reference -> Added DiscoverE and Liberty Science Center Foil Boats, https://discovere.org/engineering-activities/foil-boats-student-instruction/; its fetched instructions support same-kind coins, counting while afloat, and the possible effect of coin placement. The boat outcomes remain explicitly imagined, not reported measurements. All section claims, summary, fact boxes, result and compare meanings, drawing activity, and quiz keys 2, 0, 1 were compared with this activity, the National Academies excerpts, and English Wikipedia Reproducibility read through https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Reproducibility. The retained wording about preserving counts and documenting steps agrees with Wikipedia's documentation guidance. No dates or numerical experimental outcomes appear in this topic."
+    ],
+    "unsure": []
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "rockets": {
+    "checked": true,
+    "fixes": [
+      "The engine carries what it needs to work. -> The rocket carries what its engine needs. Attribute the carried supplies to the whole vehicle, not just its engine. Sources: https://en.wikipedia.org/wiki/Rocket (English Wikipedia API extract); https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/rocket-thrust/",
+      "The rocket rises when thrust beats its weight. -> At liftoff, thrust pushes up harder than gravity pulls down. Make the opposing forces concrete and limit the statement to liftoff. Sources: https://en.wikipedia.org/wiki/Rocket (English Wikipedia API extract, acceleration and thrust-to-weight discussion); https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/rocket-thrust/",
+      "thrust: The push that moves a rocket. -> A push from gas leaving a rocket engine. Identify the source of the push without implying thrust always makes an already moving rocket go faster. Sources: https://en.wikipedia.org/wiki/Rocket (English Wikipedia API extract); https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/rocket-thrust/"
+    ],
+    "unsure": []
+  },
+  "a-home-in-orbit": {
+    "checked": true,
+    "fixes": [
+      "At home, where do you sleep and work? -> At home, where do you sleep, eat, and work? Include meals in the requested comparison with station life. Sources: https://www.nasa.gov/humans-in-space/living-in-space/; https://www.asc-csa.gc.ca/eng/astronauts/living-in-space/sleeping-in-space.asp",
+      "Sources without a dedicated orbit and crew-history reference -> added NASA Space Station Facts. Cross-checked about 90 minutes per orbit, about 16 sunrises daily, and first occupancy in 2000; retained about 250 miles as an approximate, changing height supported by Wikipedia. Sources: https://www.nasa.gov/international-space-station/space-station-facts-and-figures/; https://en.wikipedia.org/wiki/International_Space_Station (English Wikipedia API extract)"
+    ],
+    "unsure": []
+  },
+  "first-people-on-the-moon": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "robots-that-explore-mars": {
+    "checked": true,
+    "fixes": [
+      "Earth instructions alone in the driving explanation -> added Perseverance can steer around some rocks by itself. Distinguish remote guidance from continuous hands-on driving. Source: https://www.nasa.gov/missions/mars-2020-perseverance/perseverance-rover/nasas-perseverance-now-autonomously-pinpoints-its-location-on-mars/",
+      "Perseverance found clues that a crater once held a lake. -> Perseverance found clues that Jezero Crater once held a lake. Name the crater so the lake claim and quiz refer to a specific place. Source: https://www.nasa.gov/solar-system/nasas-perseverance-sheds-more-light-on-jezero-craters-watery-past/",
+      "Today the rover drives on dry ground there. -> The lake dried up long before the rover arrived. Remove a time-sensitive implication that Perseverance still drives inside the crater; NASA describes exploration on the crater rim as well. Sources: https://science.nasa.gov/mission/mars-2020-perseverance/; https://www.nasa.gov/solar-system/nasas-perseverance-sheds-more-light-on-jezero-craters-watery-past/",
+      "Those clues do not prove life was there. -> Scientists still do not know whether Mars ever had life. State the scientific uncertainty directly without denying the possible significance of the clues. Source: https://science.nasa.gov/mission/mars-2020-perseverance/",
+      "General rover sources only -> added NASA references for the ancient lake, Sojourner's 1997 exploration, and autonomous navigation. Sources: https://www.nasa.gov/solar-system/nasas-perseverance-sheds-more-light-on-jezero-craters-watery-past/; https://science.nasa.gov/mission/mars-pathfinder/; https://www.nasa.gov/missions/mars-2020-perseverance/perseverance-rover/nasas-perseverance-now-autonomously-pinpoints-its-location-on-mars/"
+    ],
+    "unsure": [
+      "Whether Mars ever had life remains unknown. NASA describes possible signs that need further study, not confirmed life: https://science.nasa.gov/mission/mars-2020-perseverance/"
+    ]
+  }
+}

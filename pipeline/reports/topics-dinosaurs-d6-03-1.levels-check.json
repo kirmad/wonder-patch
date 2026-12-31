@@ -1,0 +1,106 @@
+{
+  "digest": "0fd05e80cb7ddabc68eccd353bce107b00092742906caccbedd4e73a3a89d245",
+  "entries": {
+    "liliensternus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Liliensternus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Liliensternus"
+        },
+        {
+          "title": "Liliensternus (Natural History Museum, London)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/liliensternus.html"
+        }
+      ],
+      "fixes": [
+        "Changed the main fossil locality from a hill to near a hill: Wikipedia places the syntypes near Grosser Gleichberg.",
+        "Removed the numerical age from Level 2 and qualified Level 3's approximately 210-million-year estimate because the independently read references give different numerical ages.",
+        "Replaced weak quiz distractors with competing anatomical interpretations; retained answer positions after checking each explanation.",
+        "Verified the approximately five-meter length, 440-millimeter femur, 409-millimeter tibia, incomplete skeletons of at least two individuals, and tentative maturity interpretation against Wikipedia; the museum independently supports approximately five meters and theropod classification."
+      ],
+      "uncertain": [
+        "Wikipedia gives approximately 210 million years and a Norian age for the main fossils, whereas the museum page gives 205-202 million years. The text retains the type-locality account without treating the numerical estimate as settled.",
+        "Wikipedia reports that the larger fragments may represent adult Liliensternus or a related genus; their assignment and adult size remain uncertain.",
+        "The fragmentary skull does not establish the crest sometimes shown in reconstructions."
+      ],
+      "level1Differences": []
+    },
+    "lukousaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Lukousaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Lukousaurus"
+        }
+      ],
+      "fixes": [
+        "Replaced rock-color, bridge-map, and other irrelevant quiz distractors with competing fossil evidence or relationship interpretations.",
+        "Clarified that similar diets can produce similar teeth in distantly related animals, rather than describing those animals as unrelated.",
+        "Verified lacrimal horns, the partial snout and lower jaw, the 1940 description, Yunnan provenance, revised Early Jurassic age, and non-overlapping referred limb material against Wikipedia."
+      ],
+      "uncertain": [
+        "Wikipedia describes Lukousaurus as an archosauromorph of uncertain placement, with comparisons favoring crocodile-line relatives in some studies; neither a definite theropod identity nor a particular prey animal is established.",
+        "The referred limb bones do not overlap anatomically with the skull holotype, so their assignment remains difficult to test."
+      ],
+      "level1Differences": [
+        "Level 1's group value dinosaurs-other-theropods implies an established theropod classification, contradicting its own cautious prose. Revise the grouping or display an explicit provisional-classification warning: Wikipedia reports uncertain archosauromorph relationships and possible crocodile-line affinities. Level 1 was not edited."
+      ]
+    },
+    "megapnosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Megapnosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Megapnosaurus"
+        },
+        {
+          "title": "Taxonomic notes on Megapnosaurus and 'Syntarsus' (McDavid and Bugos; Zenodo abstract and metadata)",
+          "url": "https://zenodo.org/records/7027378"
+        }
+      ],
+      "fixes": [
+        "Replaced irrelevant quiz distractors with competing naming, anatomical, and burial explanations.",
+        "Reframed the skull-discovery question to ask how later specimens added evidence without making the first skeleton's body evidence unnecessary.",
+        "Verified the 1869 beetle name, 1969 dinosaur name, and 2001 replacement against the independently read taxonomic abstract; it explicitly treats the replacement act as valid.",
+        "Verified the approximately 2.2-meter estimate, four hand digits, 1963 student discovery, missing skull and neck in the original skeleton, and 1972 Chitake discovery against Wikipedia."
+      ],
+      "uncertain": [
+        "The taxonomic abstract regards synonymy with Coelophysis as uncertain; Wikipedia reports a 2021 analysis separating them. The text correctly distinguishes relationship hypotheses from the preoccupied name.",
+        "Wikipedia gives at least 26 individuals in its Chitake discovery account and at least 30 in another passage. Retained the supported lower bound of at least 26 rather than presenting an exact total.",
+        "The bone concentration does not establish coordinated hunting. Water transport remains an alternative mechanism in the text, not a demonstrated explanation for this quarry."
+      ],
+      "level1Differences": [
+        "Level 1 s4 credits scientists with finding the first fossils. Revise that discovery credit to students: Wikipedia identifies Northlea School students as the discoverers in 1963, followed by Raath's involvement in 1964. Zimbabwe and sandstone remain supported. Level 1 was not edited."
+      ]
+    },
+    "yaverlandia": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Yaverlandia (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Yaverlandia"
+        },
+        {
+          "title": "Crossref publication metadata: A second specimen of the enigmatic Wealden reptile Yaverlandia",
+          "url": "https://api.crossref.org/works?query.bibliographic=Yaverlandia%20Naish%20Sweetman%202026&rows=1"
+        }
+      ],
+      "fixes": [
+        "Specified two partial skull roofs rather than two incomplete skulls, matching the very limited preserved material described by Wikipedia.",
+        "Dated the pachycephalosaur interpretation to 1971 rather than implying it was the earliest identification; Wikipedia records earlier Vectisaurus and Troodon comparisons.",
+        "Replaced implausible quiz distractors with competing anatomical and preservation interpretations.",
+        "Changed the Level 3 open question to ask directly about the genuinely unresolved dinosaur versus other-reptile relationship.",
+        "Checked the 1923 and 2012 discoveries, fused paired frontals, surface pits, possible internal hollows, and uncertain affinities against Wikipedia. Crossref independently confirms the second-specimen paper's title and June 2026 publication."
+      ],
+      "uncertain": [
+        "Wikipedia's account of the 2026 study reports no decisive placement in pachycephalosaurs, theropods, or another reptile group. Possible hollows count against one interpretation without establishing another.",
+        "Wessex Formation provenance is probable rather than certain; the floodplain setting does not establish the animal's daily habitat or prove transport of these particular skull pieces.",
+        "The publisher page was inaccessible. Anatomical claims were checked against Wikipedia's account, not the underlying paper; the Crossref record verifies publication metadata only."
+      ],
+      "level1Differences": [
+        "Level 1's group value dinosaurs-other-theropods overstates the classification. Revise that grouping or explicitly mark it provisional: Wikipedia's account of Naish and Sweetman's 2026 study leaves even dinosaur membership unresolved. Level 1's cautious body text is consistent with the evidence and was not edited."
+      ]
+    }
+  }
+}

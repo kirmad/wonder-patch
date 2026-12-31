@@ -1,0 +1,83 @@
+{
+  "byronosaurus": {
+    "checked": true,
+    "fixes": [
+      "It had a long, low snout. -> The fossils kept parts of its snout. The fetched Wikipedia API text describes a partial skull and a second specimen preserving the snout, but does not establish that shape description: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Byronosaurus"
+    ],
+    "unsure": [
+      "Diet remains disputed. Retained the possibility of plant eating, not a definite diet. The Wikipedia API article discusses competing dietary interpretations.",
+      "Length is an estimate, not a measurement of a complete skeleton. The fetched article supports 1.5 to 2 meters, the bathtub comparison, Mongolia, the Late Cretaceous, troodontid identity, and the two adult specimens. The indexed text of the 2003 description independently supports closely packed, small teeth without serrations: https://bioone.org/journalArticle/Download?urlid=10.1206%2F0003-0082%282003%29402%3C0001%3AOAROBJ%3E2.0.CO%3B2 . Quiz keys, glossary meanings, and drawing activity were checked against this evidence."
+    ]
+  },
+  "changyuraptor": {
+    "checked": true,
+    "fixes": [
+      "Quiz option 'They helped it land gently.' -> 'They may have slowed landings.' Kept the proposed landing role conditional, including in the correct answer: Han et al. 2014 abstract, fetched through https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:25025742&format=json&resultType=core",
+      "Europe PMC article-page source URL -> the successfully fetched Europe PMC abstract API URL. The article page returned 403; the API returned the paper's title, authors, DOI, and abstract."
+    ],
+    "unsure": [
+      "Flapping takeoff is not established by the evidence reviewed; retained that uncertainty. Landing function is an aerodynamic interpretation, not an observed behavior.",
+      "Compared all text, quiz keys, glossary meanings, and ruler activity with the fetched English Wikipedia API article and Han et al. abstract. They support one nearly complete feathered skeleton from Liaoning, approximately 125 million years, approximately 1.2 meters, turkey-like size, hindwings, and tail feathers nearly 30 centimeters long: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Changyuraptor"
+    ]
+  },
+  "albertaceratops": {
+    "checked": true,
+    "fixes": [
+      "'The fossil skull helped scientists see the whole head shape' and 'Other finds included only pieces of skull and body bones' -> an almost complete skull and less certainty about the body. The primary description says no postcranial elements accompanied the Alberta skull; Wikipedia notes that Montana remains were reassigned to Medusaceratops. Sources: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Albertaceratops ; https://open-paleo.org/genus/albertaceratops/ ; indexed Ryan 2007 description at https://www.jstor.org/stable/pdf/4133785.pdf?addFooter=false"
+    ],
+    "unsure": [
+      "Body length and van comparison remain estimates, not measurements of a complete skeleton. Reviewed sources support approximately 5.8 meters, plant eating, four-footed posture, Alberta, approximately 77.5 million years, long brow horns, a low nasal ridge, and two frill hooks. Quiz keys, frill and ridge meanings, and the drawing prompt agree.",
+      "The purpose of the hooks and exact plants eaten remain unknown. The primary publisher page was inaccessible; its indexed description, the fetched Wikipedia API text, and fetched Open Paleo record were compared rather than treating disputed body fragments as secure evidence."
+    ]
+  },
+  "anchiceratops": {
+    "checked": true,
+    "fixes": [
+      "'It may have been about as long as a car' and an unqualified 4.3-meter estimate -> an explicitly uncertain estimate, plus a sentence explaining that the skeleton may belong elsewhere. The fetched article states that the estimate assumes NMC 8547 is Anchiceratops, an identification challenged by Mallon: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Anchiceratops"
+    ],
+    "unsure": [
+      "The identity of NMC 8547 and thus the numerical body-length estimate remain uncertain. Kept the published estimate only with that limitation.",
+      "Compared the remaining claims, quiz keys, glossary meanings, and activity with the fetched article: Alberta's Red Deer River, the back-of-skull first specimen, additional variable skulls, triangular frill points, two long eye horns, a shorter nasal horn, plant eating, and four-footed posture are supported. About 72 million years refers to some fossil-bearing rocks, not a claim that the whole genus occupied exactly that date. Exact food plants are unknown. The supplementary journal page returned 403 and was not counted as reviewed."
+    ]
+  },
+  "aquilops": {
+    "checked": true,
+    "fixes": [
+      "'About 107 million years ago' and an unqualified Early Cretaceous placement -> Cretaceous, with the fossil-rock age explicitly uncertain. The 2014 description provisionally gives 104 to 109 million years; the fetched Wikipedia article discusses a later 109 to 98 million-year estimate for the relevant formation/member, crossing the Early/Late boundary. Sources: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0112055 ; https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Aquilops"
+    ],
+    "unsure": [
+      "The fossil horizon's exact age is unresolved; formation-wide dates should not be presented as a precise species lifespan.",
+      "The only known individual's maturity, body length, and mass are inferred from a partial skull and relatives. Retained 'probably,' the individual-specific 60-centimeter estimate, the rabbit comparison, and uncertainty about adult length. The fetched Wikipedia text supports these distinctions, Montana, the hand-sized skull, beak shape and bump, and likely plant eating; the original description confirms the partial skull, jaw material, locality, and diagnostic hooked beak. Quiz keys, beak and nip definitions, and activity agree."
+    ]
+  },
+  "arrhinoceratops": {
+    "checked": true,
+    "fixes": [
+      "'The nose horn grew from the nose bone itself' and 'At first, scientists expected a separate bone there' -> 'Without body bones, its full size remains uncertain.' Removed a difficult historical bone-development aside in favor of a clearer fossil limitation supported by the fetched article: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Arrhinoceratops"
+    ],
+    "unsure": [
+      "Full body size is inferred from the skull; retained the 4.5-meter value as one estimate and the car comparison as a guess. No precise numerical age was added.",
+      "The fetched article supports Alberta's Red Deer River, Late Cretaceous age, a crushed skull without lower jaws, a short blunt nasal horn, longer brow horns, a broad frill with two oval openings, and plant eating. Checked all three quiz keys, blunt/oval/frill definitions, and the drawing activity. Exact plants eaten and frill use remain unknown."
+    ]
+  },
+  "asiaceratops": {
+    "checked": true,
+    "fixes": [
+      "'Scientists are not sure what belongs with the jaw' -> explicit uncertainty about whether the fragments distinguish a separate dinosaur, as well as whether referred bones belong together. The fetched article describes frequent treatment as a dubious name based on limited type material: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Asiaceratops",
+      "Upper jaw meaning 'the part of the mouth above the lower teeth' -> 'the bone or bones holding the top teeth.' This identifies the jaw structure rather than a vague region of the mouth.",
+      "Relatives meaning 'animals that belong to the same family group' -> 'animals from branches of the same family tree.' Related animals need not share one formal taxonomic family."
+    ],
+    "unsure": [
+      "The name's validity, precise family placement, and referred Chinese and Mongolian material remain uncertain. No unsupported body length or detailed appearance was added.",
+      "The fetched article supports an Uzbek partial left upper jaw from the Khodzhakul Formation, early Cenomanian age at about 99 million years, fragmentary additional material, and a likely plant-eating ceratopsian affinity. Checked all quiz keys, both glossary entries, and the partial-drawing activity. The numerical date applies to the main jaw, not every referred specimen."
+    ]
+  },
+  "auroraceratops": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "Exact food plants and functions of the rough skull patches remain unknown; no unsupported function was added.",
+      "No correction was needed after comparing every factual statement, numerical estimate, quiz key, glossary meaning, and activity with the fetched Wikipedia API article and Penn's account of the research. They support Early Cretaceous age, Gansu in northwestern China, approximately 1.25-meter length and the bench comparison, a short broad snout, rough areas near the eyes and cheeks, pointed front teeth, two-legged walking, plant eating, naming from one skull, later complete skeletons, and more than 80 individuals: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Auroraceratops ; https://penntoday.upenn.edu/news/small-horned-dinosaur-china-triceratops-relative-walked-two-feet-penn-paleontologists-find"
+    ]
+  }
+}

@@ -1,0 +1,3395 @@
+{
+  "subjects": [
+    {
+      "id": "science",
+      "name": "Science",
+      "blurb": "Ask what things are made of and why they move, glow, or make noise.",
+      "color": "#276C83",
+      "chapters": [
+        {
+          "key": "s1",
+          "label": "Look closely",
+          "labelEs": "Mira de cerca"
+        },
+        {
+          "key": "s2",
+          "label": "How it works",
+          "labelEs": "Cómo funciona"
+        },
+        {
+          "key": "s3",
+          "label": "Where we see it",
+          "labelEs": "Dónde se ve"
+        },
+        {
+          "key": "s4",
+          "label": "Try or spot it",
+          "labelEs": "Prueba u observa"
+        },
+        {
+          "key": "s5",
+          "label": "Surprise!",
+          "labelEs": "¡Sorpresa!"
+        }
+      ],
+      "groups": [
+        {
+          "id": "science-matter-mix",
+          "name": "Matter and mixtures",
+          "topics": [
+            {
+              "id": "what-is-matter",
+              "name": "What Is Matter?",
+              "wiki": "Matter",
+              "note": "Sort familiar objects and air by whether they take up space and have mass."
+            },
+            {
+              "id": "solids",
+              "name": "Solids",
+              "wiki": "Solid",
+              "note": "Compare a soft sponge and a hard block to show that solids need not be hard."
+            },
+            {
+              "id": "liquids",
+              "name": "Liquids",
+              "wiki": "Liquid",
+              "note": "Watch water take the shape of different containers while keeping the same amount."
+            },
+            {
+              "id": "gases",
+              "name": "Gases",
+              "wiki": "Gas",
+              "note": "Use a bag that puffs up with air to make an invisible gas easier to imagine."
+            },
+            {
+              "id": "melting",
+              "name": "Melting",
+              "wiki": "Melting",
+              "note": "Follow an ice cube as it becomes liquid without turning into a different substance."
+            },
+            {
+              "id": "evaporation",
+              "name": "Evaporation",
+              "wiki": "Evaporation",
+              "note": "Compare a wet mark before and after drying; distinguish evaporation from boiling."
+            },
+            {
+              "id": "mixtures",
+              "name": "Mixtures",
+              "wiki": "Mixture",
+              "note": "Sort a mix of buttons by color and compare with mixtures that are harder to separate."
+            },
+            {
+              "id": "dissolving",
+              "name": "Dissolving",
+              "wiki": "Solution (chemistry)",
+              "note": "Track what happens to sugar stirred into water; it is still there even when unseen."
+            }
+          ]
+        },
+        {
+          "id": "science-push-and-pull",
+          "name": "Pushes and pulls",
+          "topics": [
+            {
+              "id": "pushes-and-pulls",
+              "name": "Pushes and Pulls",
+              "wiki": "Force",
+              "note": "Use a toy on a table to show that a force can change motion or shape."
+            },
+            {
+              "id": "gravity",
+              "name": "Gravity",
+              "wiki": "Gravity",
+              "note": "Compare falling objects and explain that air can slow feathers more than balls."
+            },
+            {
+              "id": "friction",
+              "name": "Friction",
+              "wiki": "Friction",
+              "note": "Compare a toy sliding across cloth and a smooth surface without claiming friction always stops motion."
+            },
+            {
+              "id": "magnets",
+              "name": "Magnets",
+              "wiki": "Magnet",
+              "note": "Sort ordinary objects by attraction; not all metals stick, and small magnets stay with adults."
+            },
+            {
+              "id": "inertia",
+              "name": "Inertia",
+              "wiki": "Inertia",
+              "note": "Notice how a toy passenger keeps moving when a toy cart stops."
+            },
+            {
+              "id": "floating-and-sinking",
+              "name": "Floating and Sinking",
+              "wiki": "Buoyancy",
+              "note": "Compare flat and bowl-shaped foil to show that shape can change whether it floats."
+            },
+            {
+              "id": "stretch-and-spring-back",
+              "name": "Stretch and Spring Back",
+              "wiki": "Elasticity (physics)",
+              "note": "Watch a stretchy material return toward its starting shape; do not snap bands at anyone."
+            },
+            {
+              "id": "air-resistance",
+              "name": "Air Resistance",
+              "wiki": "Drag (physics)",
+              "note": "Compare a flat and crumpled paper drop to explore how air pushes back."
+            }
+          ]
+        },
+        {
+          "id": "science-energy-changes",
+          "name": "Energy on the move",
+          "topics": [
+            {
+              "id": "energy",
+              "name": "Energy",
+              "wiki": "Energy",
+              "note": "Trace how a battery can help a flashlight glow without treating energy as a visible substance."
+            },
+            {
+              "id": "energy-of-motion",
+              "name": "Energy of Motion",
+              "wiki": "Kinetic energy",
+              "note": "Compare a rolling ball and a still ball of the same size."
+            },
+            {
+              "id": "stored-energy",
+              "name": "Stored Energy",
+              "wiki": "Potential energy",
+              "note": "Follow a toy car from the top of a ramp to the bottom to connect height with stored energy."
+            },
+            {
+              "id": "moving-heat",
+              "name": "Moving Heat",
+              "wiki": "Heat transfer",
+              "note": "Describe warmth moving from a warm mug to cooler air without having children handle hot objects."
+            },
+            {
+              "id": "keeping-heat-in-or-out",
+              "name": "Keeping Heat In or Out",
+              "wiki": "Thermal insulation",
+              "note": "Compare wrapped and unwrapped ice; insulation slows heat transfer rather than making cold."
+            },
+            {
+              "id": "energy-from-sunlight",
+              "name": "Energy from Sunlight",
+              "wiki": "Solar energy",
+              "note": "Trace sunlight to a solar device and distinguish electricity from direct warming."
+            },
+            {
+              "id": "energy-from-wind",
+              "name": "Energy from Wind",
+              "wiki": "Wind power",
+              "note": "Trace moving air through turning turbine blades to electricity without suggesting all wind machines generate it."
+            },
+            {
+              "id": "energy-from-moving-water",
+              "name": "Energy from Moving Water",
+              "wiki": "Hydropower",
+              "note": "Trace water motion through a turbine and note that dams can also change rivers."
+            }
+          ]
+        },
+        {
+          "id": "science-light-paths",
+          "name": "Light and color",
+          "topics": [
+            {
+              "id": "light",
+              "name": "Light",
+              "wiki": "Light",
+              "note": "Sort things that make their own visible light from things we see because light bounces off them."
+            },
+            {
+              "id": "shadows",
+              "name": "Shadows",
+              "wiki": "Shadow",
+              "note": "Explore how moving an object or lamp changes a shadow; avoid looking at bright sources."
+            },
+            {
+              "id": "light-bounces",
+              "name": "Light Bounces",
+              "wiki": "Reflection (physics)",
+              "note": "Follow light bouncing off a mirror into an eye; do not aim bright light at faces."
+            },
+            {
+              "id": "light-bends",
+              "name": "Light Bends",
+              "wiki": "Refraction",
+              "note": "Use a straw in a clear cup to show that light changes direction between water and air."
+            },
+            {
+              "id": "rainbows",
+              "name": "Rainbows",
+              "wiki": "Rainbow",
+              "note": "Connect sunlight and water drops to rainbow colors without encouraging sun gazing."
+            },
+            {
+              "id": "see-through-or-not",
+              "name": "See-Through or Not?",
+              "wiki": "Transparency and translucency",
+              "note": "Compare clear plastic, wax paper, and cardboard by how much light passes through and scatters."
+            },
+            {
+              "id": "colors-in-light",
+              "name": "Colors in Light",
+              "wiki": "Visible spectrum",
+              "note": "Use a prism demonstration to show visible colors as a continuous band, not strict stripes."
+            },
+            {
+              "id": "seeing-color",
+              "name": "Seeing Color",
+              "wiki": "Color vision",
+              "note": "Compare objects under different safe lights and explain that people can see colors differently."
+            }
+          ]
+        },
+        {
+          "id": "science-sound-patterns",
+          "name": "Sound and vibrations",
+          "topics": [
+            {
+              "id": "sound",
+              "name": "Sound",
+              "wiki": "Sound",
+              "note": "Notice a vibrating object and explain that sound needs matter to travel."
+            },
+            {
+              "id": "vibrations",
+              "name": "Vibrations",
+              "wiki": "Vibration",
+              "note": "Watch a ruler wiggle on a desk and notice when its motion and sound fade."
+            },
+            {
+              "id": "high-and-low-sounds",
+              "name": "High and Low Sounds",
+              "wiki": "Pitch (music)",
+              "note": "Compare the pitch of long and short vibrating strings without confusing pitch and loudness."
+            },
+            {
+              "id": "loud-and-soft-sounds",
+              "name": "Loud and Soft Sounds",
+              "wiki": "Sound intensity",
+              "note": "Compare quiet and louder everyday sounds at safe levels; never test with painful noise."
+            },
+            {
+              "id": "echoes",
+              "name": "Echoes",
+              "wiki": "Echo",
+              "note": "Imagine a clap traveling to a wall and back, and compare indoor spaces with different echoes."
+            },
+            {
+              "id": "how-instruments-make-sound",
+              "name": "How Instruments Make Sound",
+              "wiki": "Musical acoustics",
+              "note": "Group sounds made by strings, air, and struck objects with examples from several cultures."
+            },
+            {
+              "id": "sound-under-water",
+              "name": "Sound Under Water",
+              "wiki": "Underwater acoustics",
+              "note": "Compare how sound travels in air and water without having children test it by diving."
+            },
+            {
+              "id": "how-fast-sound-travels",
+              "name": "How Fast Sound Travels",
+              "wiki": "Speed of sound",
+              "note": "Use distant thunder as a remembered example and teach that hearing thunder means going indoors."
+            }
+          ]
+        },
+        {
+          "id": "science-machine-helpers",
+          "name": "Simple machines",
+          "topics": [
+            {
+              "id": "simple-machines",
+              "name": "Simple Machines",
+              "wiki": "Simple machine",
+              "note": "Spot tools that trade force for distance; they do not create energy."
+            },
+            {
+              "id": "levers",
+              "name": "Levers",
+              "wiki": "Lever",
+              "note": "Move an imagined seesaw pivot to compare how easy it is to lift something."
+            },
+            {
+              "id": "pulleys",
+              "name": "Pulleys",
+              "wiki": "Pulley",
+              "note": "Follow a flagpole rope to see how a pulley can change the direction of a pull."
+            },
+            {
+              "id": "wheels-and-axles",
+              "name": "Wheels and Axles",
+              "wiki": "Wheel and axle",
+              "note": "Compare a doorknob and a wagon to find a wheel turning with an axle."
+            },
+            {
+              "id": "ramps",
+              "name": "Ramps",
+              "wiki": "Inclined plane",
+              "note": "Compare rolling a toy up a gentle slope with lifting it straight up."
+            },
+            {
+              "id": "wedges",
+              "name": "Wedges",
+              "wiki": "Wedge",
+              "note": "Use a doorstop as a safe example of a wedge; other wedges can be sharp."
+            },
+            {
+              "id": "screws",
+              "name": "Screws",
+              "wiki": "Screw mechanism",
+              "note": "Trace the spiral around a jar lid and connect it to a ramp wrapped around a cylinder."
+            },
+            {
+              "id": "gears",
+              "name": "Gears",
+              "wiki": "Gear",
+              "note": "Follow the teeth on two meshing gears; keep fingers clear of moving machinery."
+            }
+          ]
+        },
+        {
+          "id": "science-electric-paths",
+          "name": "Electric paths",
+          "topics": [
+            {
+              "id": "electricity",
+              "name": "Electricity",
+              "wiki": "Electricity",
+              "note": "Start with lights and fans and distinguish everyday uses from the hazards of outlets."
+            },
+            {
+              "id": "circuits",
+              "name": "Circuits",
+              "wiki": "Electrical network",
+              "note": "Trace a closed loop in a picture or an adult-led low-voltage kit; never use wall power."
+            },
+            {
+              "id": "conductors",
+              "name": "Conductors",
+              "wiki": "Electrical conductor",
+              "note": "Compare common materials on paper or in an adult-led low-voltage demo only."
+            },
+            {
+              "id": "electrical-insulators",
+              "name": "Electrical Insulators",
+              "wiki": "Insulator (electricity)",
+              "note": "Use a covered wire as an example, not as an invitation to touch or test wires."
+            },
+            {
+              "id": "batteries",
+              "name": "Batteries",
+              "wiki": "Electric battery",
+              "note": "Explain how a battery supplies energy to a circuit; children never handle loose button batteries."
+            },
+            {
+              "id": "static-electricity",
+              "name": "Static Electricity",
+              "wiki": "Static electricity",
+              "note": "Use paper bits and a rubbed comb to show how charges can attract without touching."
+            },
+            {
+              "id": "generators",
+              "name": "Generators",
+              "wiki": "Electric generator",
+              "note": "Connect a turning part to electricity through magnets and coils; keep examples observational."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "earth-and-space",
+      "name": "Earth and Space",
+      "blurb": "Follow rain, rocks, and sunlight from our home planet out into space.",
+      "color": "#205D87",
+      "chapters": [
+        {
+          "key": "s1",
+          "label": "Find it",
+          "labelEs": "Encuéntralo"
+        },
+        {
+          "key": "s2",
+          "label": "What it is",
+          "labelEs": "Qué es"
+        },
+        {
+          "key": "s3",
+          "label": "How it changes",
+          "labelEs": "Cómo cambia"
+        },
+        {
+          "key": "s4",
+          "label": "Look for it",
+          "labelEs": "Búscalo"
+        },
+        {
+          "key": "s5",
+          "label": "Surprise!",
+          "labelEs": "¡Sorpresa!"
+        }
+      ],
+      "groups": [
+        {
+          "id": "earth-and-space-sky-watch",
+          "name": "Watching the weather",
+          "topics": [
+            {
+              "id": "weather",
+              "name": "Weather",
+              "wiki": "Weather",
+              "note": "Build a picture weather report and distinguish today’s weather from typical weather over years."
+            },
+            {
+              "id": "clouds",
+              "name": "Clouds",
+              "wiki": "Cloud",
+              "note": "Describe clouds as tiny droplets or ice crystals rather than visible water vapor."
+            },
+            {
+              "id": "rain",
+              "name": "Rain",
+              "wiki": "Rain",
+              "note": "Follow a drop from cloud to ground, using local examples of gentle and heavy rain."
+            },
+            {
+              "id": "snow",
+              "name": "Snow",
+              "wiki": "Snow",
+              "note": "Look for branching ice crystals and note that not all snow crystals have identical shapes."
+            },
+            {
+              "id": "wind",
+              "name": "Wind",
+              "wiki": "Wind",
+              "note": "Read flags and tree leaves as clues to moving air without going outside in a storm."
+            },
+            {
+              "id": "thunderstorms",
+              "name": "Thunderstorms",
+              "wiki": "Thunderstorm",
+              "note": "Connect lightning and thunder and practice the simple rule to go inside when thunder is heard."
+            },
+            {
+              "id": "tornadoes",
+              "name": "Tornadoes",
+              "wiki": "Tornado",
+              "note": "Explain rotating wind gently and have families follow local shelter guidance."
+            },
+            {
+              "id": "tropical-storms-and-hurricanes",
+              "name": "Tropical Storms and Hurricanes",
+              "wiki": "Tropical cyclone",
+              "note": "Use a map to show why names differ by region and explain how warnings help adults prepare."
+            },
+            {
+              "id": "weather-forecasts",
+              "name": "Weather Forecasts",
+              "wiki": "Weather forecasting",
+              "note": "Explore how measurements support predictions that can change as new clues arrive."
+            }
+          ]
+        },
+        {
+          "id": "earth-and-space-year-wheel",
+          "name": "Seasons and sunlight",
+          "topics": [
+            {
+              "id": "seasons",
+              "name": "Seasons",
+              "wiki": "Season",
+              "note": "Compare how a tilted Earth changes daylight and why hemispheres have opposite seasons."
+            },
+            {
+              "id": "spring",
+              "name": "Spring",
+              "wiki": "Spring (season)",
+              "note": "Compare local signs of spring without assuming every place warms or blooms at the same time."
+            },
+            {
+              "id": "summer",
+              "name": "Summer",
+              "wiki": "Summer",
+              "note": "Connect longer daylight in many summer places to Earth’s tilt and include simple sun care."
+            },
+            {
+              "id": "autumn",
+              "name": "Autumn",
+              "wiki": "Autumn",
+              "note": "Compare leaf and daylight changes in different places without calling them universal."
+            },
+            {
+              "id": "winter",
+              "name": "Winter",
+              "wiki": "Winter",
+              "note": "Contrast snowy and mild winters and note that winter does not require snow."
+            },
+            {
+              "id": "longest-and-shortest-days",
+              "name": "Longest and Shortest Days",
+              "wiki": "Solstice",
+              "note": "Use a daylight chart and compare opposite hemispheres rather than memorizing fixed dates."
+            },
+            {
+              "id": "nearly-equal-day-and-night",
+              "name": "Nearly Equal Day and Night",
+              "wiki": "Equinox",
+              "note": "Plot two points in the year when daylight and darkness are nearly equal in many places."
+            },
+            {
+              "id": "sun-at-midnight",
+              "name": "Sun at Midnight",
+              "wiki": "Midnight sun",
+              "note": "Show how far-north and far-south places can get continuous summer daylight."
+            }
+          ]
+        },
+        {
+          "id": "earth-and-space-rock-clues",
+          "name": "What rocks can tell us",
+          "topics": [
+            {
+              "id": "rocks",
+              "name": "Rocks",
+              "wiki": "Rock (geology)",
+              "note": "Sort rocks by visible clues and explain that many rocks contain more than one mineral."
+            },
+            {
+              "id": "minerals",
+              "name": "Minerals",
+              "wiki": "Mineral",
+              "note": "Compare color and shape and note that color alone does not always identify a mineral."
+            },
+            {
+              "id": "rocks-from-cooled-melt",
+              "name": "Rocks from Cooled Melt",
+              "wiki": "Igneous rock",
+              "note": "Compare rocks formed when molten material cools slowly underground or quickly near the surface."
+            },
+            {
+              "id": "rocks-built-in-layers",
+              "name": "Rocks Built in Layers",
+              "wiki": "Sedimentary rock",
+              "note": "Build a picture of sediment building up and explain that not all sedimentary rocks form the same way."
+            },
+            {
+              "id": "rocks-changed-by-heat-and-pressure",
+              "name": "Rocks Changed by Heat and Pressure",
+              "wiki": "Metamorphic rock",
+              "note": "Explain that the rock changes without melting completely."
+            },
+            {
+              "id": "the-rock-cycle",
+              "name": "The Rock Cycle",
+              "wiki": "Rock cycle",
+              "note": "Follow several possible rock paths rather than teaching a cycle that always runs in one order."
+            },
+            {
+              "id": "erosion",
+              "name": "Erosion",
+              "wiki": "Erosion",
+              "note": "Trace moved sand or soil and distinguish wearing down from carrying material away."
+            },
+            {
+              "id": "moving-plates",
+              "name": "Moving Plates",
+              "wiki": "Plate tectonics",
+              "note": "Imagine Earth’s outer layer as huge slow-moving pieces, not pieces floating on an open sea."
+            }
+          ]
+        },
+        {
+          "id": "earth-and-space-shape-of-land",
+          "name": "Shaping the land",
+          "topics": [
+            {
+              "id": "mountains",
+              "name": "Mountains",
+              "wiki": "Mountain",
+              "note": "Compare folded and volcanic mountains and note that mountains form in more than one way."
+            },
+            {
+              "id": "valleys",
+              "name": "Valleys",
+              "wiki": "Valley",
+              "note": "Compare valley outlines and use rivers and glaciers as different ways valleys can form."
+            },
+            {
+              "id": "volcanoes",
+              "name": "Volcanoes",
+              "wiki": "Volcano",
+              "note": "Distinguish magma from lava and use distant photos rather than exciting danger stories."
+            },
+            {
+              "id": "caves",
+              "name": "Caves",
+              "wiki": "Cave",
+              "note": "Show how some caves form as water dissolves rock; real cave visits require trained adults."
+            },
+            {
+              "id": "canyons",
+              "name": "Canyons",
+              "wiki": "Canyon",
+              "note": "Explore how water and uplift can shape deep valleys over long times."
+            },
+            {
+              "id": "glaciers",
+              "name": "Glaciers",
+              "wiki": "Glacier",
+              "note": "Show moving ice shaping land and distinguish a glacier from seasonal snow."
+            },
+            {
+              "id": "islands",
+              "name": "Islands",
+              "wiki": "Island",
+              "note": "Compare islands formed by different processes and include examples in seas, rivers, and lakes."
+            },
+            {
+              "id": "river-deltas",
+              "name": "River Deltas",
+              "wiki": "River delta",
+              "note": "Follow sediment to a river mouth and compare deltas with different shapes."
+            }
+          ]
+        },
+        {
+          "id": "earth-and-space-water-journeys",
+          "name": "Water’s journeys",
+          "topics": [
+            {
+              "id": "the-water-cycle",
+              "name": "The Water Cycle",
+              "wiki": "Water cycle",
+              "note": "Trace several routes a drop could follow, including a spell underground."
+            },
+            {
+              "id": "rivers",
+              "name": "Rivers",
+              "wiki": "River",
+              "note": "Follow water downhill and show that a river can end in a lake, sea, or another river."
+            },
+            {
+              "id": "lakes",
+              "name": "Lakes",
+              "wiki": "Lake",
+              "note": "Compare a lake and a flowing river and note that some lakes are salty."
+            },
+            {
+              "id": "oceans",
+              "name": "Oceans",
+              "wiki": "Ocean",
+              "note": "Use a globe to connect named oceans as parts of one large body of salt water."
+            },
+            {
+              "id": "water-underground",
+              "name": "Water Underground",
+              "wiki": "Groundwater",
+              "note": "Picture water filling spaces in rock and soil rather than always flowing through hidden tunnels."
+            },
+            {
+              "id": "waterfalls",
+              "name": "Waterfalls",
+              "wiki": "Waterfall",
+              "note": "Trace water dropping over a ledge and observe from behind safe barriers."
+            },
+            {
+              "id": "tides",
+              "name": "Tides",
+              "wiki": "Tide",
+              "note": "Compare shore pictures at different times and connect regular changes to the Moon and Sun."
+            },
+            {
+              "id": "watersheds",
+              "name": "Watersheds",
+              "wiki": "Drainage basin",
+              "note": "Trace water downhill on a simple map to see how separate streams can share an outlet."
+            }
+          ]
+        },
+        {
+          "id": "earth-and-space-sun-neighbors",
+          "name": "Our solar neighborhood",
+          "topics": [
+            {
+              "id": "the-sun",
+              "name": "The Sun",
+              "wiki": "Sun",
+              "note": "Explain that our nearest star gives Earth light and warmth; use approved images, not direct viewing."
+            },
+            {
+              "id": "mercury",
+              "name": "Mercury",
+              "wiki": "Mercury (planet)",
+              "note": "Compare sunlit and dark places on Mercury without saying it is the hottest planet."
+            },
+            {
+              "id": "venus",
+              "name": "Venus",
+              "wiki": "Venus",
+              "note": "Explore a thick atmosphere that traps heat and makes Venus hotter than Mercury."
+            },
+            {
+              "id": "earth",
+              "name": "Earth",
+              "wiki": "Earth",
+              "note": "Use views from space to spot land, water, and the thin blanket of air around our home."
+            },
+            {
+              "id": "mars",
+              "name": "Mars",
+              "wiki": "Mars",
+              "note": "Link Mars’s reddish dust to iron minerals and keep ideas about past life tentative."
+            },
+            {
+              "id": "jupiter",
+              "name": "Jupiter",
+              "wiki": "Jupiter",
+              "note": "Compare a long-lived storm on a gas giant with storms on Earth."
+            },
+            {
+              "id": "saturn",
+              "name": "Saturn",
+              "wiki": "Saturn",
+              "note": "Picture rings made of many ice and rock pieces rather than one solid disk."
+            },
+            {
+              "id": "uranus",
+              "name": "Uranus",
+              "wiki": "Uranus",
+              "note": "Show the sideways tilt with a model and distinguish rotation from travel around the Sun."
+            },
+            {
+              "id": "neptune",
+              "name": "Neptune",
+              "wiki": "Neptune",
+              "note": "Locate this far-off planet and explain that cold places can still have fast winds."
+            }
+          ]
+        },
+        {
+          "id": "earth-and-space-beyond-home",
+          "name": "Looking and traveling beyond Earth",
+          "topics": [
+            {
+              "id": "the-moon",
+              "name": "The Moon",
+              "wiki": "Moon",
+              "note": "Track its changing appearance and note that the Moon reflects sunlight."
+            },
+            {
+              "id": "moon-phases",
+              "name": "Moon Phases",
+              "wiki": "Lunar phase",
+              "note": "Model phases as changing views of the lit half, not Earth’s ordinary shadow."
+            },
+            {
+              "id": "solar-eclipses",
+              "name": "Solar Eclipses",
+              "wiki": "Solar eclipse",
+              "note": "Model the Moon blocking sunlight and emphasize approved viewing protection or indirect viewing with adults."
+            },
+            {
+              "id": "stars",
+              "name": "Stars",
+              "wiki": "Star",
+              "note": "Connect distance with how small and dim faraway stars can look."
+            },
+            {
+              "id": "galaxies",
+              "name": "Galaxies",
+              "wiki": "Galaxy",
+              "note": "Introduce groups of many stars and place our solar system inside the Milky Way."
+            },
+            {
+              "id": "telescopes",
+              "name": "Telescopes",
+              "wiki": "Telescope",
+              "note": "Compare telescopes that collect visible light with ones that collect signals our eyes cannot see."
+            },
+            {
+              "id": "rockets",
+              "name": "Rockets",
+              "wiki": "Rocket",
+              "note": "Use a drawing to show how pushing gas out one way moves a rocket the other way."
+            },
+            {
+              "id": "a-home-in-orbit",
+              "name": "A Home in Orbit",
+              "wiki": "International Space Station",
+              "note": "Compare sleeping, eating, and working on the station using a global teamwork angle."
+            },
+            {
+              "id": "first-people-on-the-moon",
+              "name": "First People on the Moon",
+              "wiki": "Apollo 11",
+              "note": "Follow the crew’s different jobs and include the people who made the mission possible on Earth."
+            },
+            {
+              "id": "robots-that-explore-mars",
+              "name": "Robots That Explore Mars",
+              "wiki": "Mars rover",
+              "note": "Choose clues a rover can collect and distinguish a remotely guided robot from a person on Mars."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plants",
+      "name": "Plants",
+      "blurb": "Get to know the green neighbors that sprout, climb, flower, and feed us.",
+      "color": "#3F6A3A",
+      "chapters": [
+        {
+          "key": "s1",
+          "label": "Meet it",
+          "labelEs": "Conócelo"
+        },
+        {
+          "key": "s2",
+          "label": "Parts",
+          "labelEs": "Partes"
+        },
+        {
+          "key": "s3",
+          "label": "How it grows",
+          "labelEs": "Cómo crece"
+        },
+        {
+          "key": "s4",
+          "label": "Where it lives",
+          "labelEs": "Dónde vive"
+        },
+        {
+          "key": "s5",
+          "label": "Surprise!",
+          "labelEs": "¡Sorpresa!"
+        }
+      ],
+      "groups": [
+        {
+          "id": "plants-from-seed",
+          "name": "Starting and growing",
+          "topics": [
+            {
+              "id": "seeds",
+              "name": "Seeds",
+              "wiki": "Seed",
+              "note": "Compare several kinds of seeds and look for the tiny plant and protective coat in a cutaway picture."
+            },
+            {
+              "id": "sprouting",
+              "name": "Sprouting",
+              "wiki": "Germination",
+              "note": "Follow a seed’s first root and explain that different seeds need different conditions to sprout."
+            },
+            {
+              "id": "stems",
+              "name": "Stems",
+              "wiki": "Plant stem",
+              "note": "Compare a soft stem and a woody stem and trace water’s path through them."
+            },
+            {
+              "id": "roots",
+              "name": "Roots",
+              "wiki": "Root",
+              "note": "Look for roots that anchor and take up water; not all roots look alike or grow underground."
+            },
+            {
+              "id": "leaves",
+              "name": "Leaves",
+              "wiki": "Leaf",
+              "note": "Compare leaf shapes and see what the veins carry without treating all leaves as green."
+            }
+          ]
+        },
+        {
+          "id": "plants-plant-fuel",
+          "name": "How plants live",
+          "topics": [
+            {
+              "id": "plants-make-food",
+              "name": "Plants Make Food",
+              "wiki": "Photosynthesis",
+              "note": "Explain that plants use light, water, and carbon dioxide to make sugars; soil is not plant food."
+            },
+            {
+              "id": "the-green-in-leaves",
+              "name": "The Green in Leaves",
+              "wiki": "Chlorophyll",
+              "note": "Connect chlorophyll to capturing light and mention that leaves can contain other pigments too."
+            },
+            {
+              "id": "water-leaving-leaves",
+              "name": "Water Leaving Leaves",
+              "wiki": "Transpiration",
+              "note": "Trace water from roots to leaves and out as invisible vapor through tiny openings."
+            },
+            {
+              "id": "growing-toward-a-clue",
+              "name": "Growing Toward a Clue",
+              "wiki": "Tropism",
+              "note": "Compare a shoot turning toward light with a root responding to gravity."
+            },
+            {
+              "id": "a-pause-in-growing",
+              "name": "A Pause in Growing",
+              "wiki": "Dormancy",
+              "note": "Compare a resting seed and a winter bud without suggesting that all plants pause in winter."
+            }
+          ]
+        },
+        {
+          "id": "plants-new-plants",
+          "name": "Flowers, fruit, and more",
+          "topics": [
+            {
+              "id": "flowers",
+              "name": "Flowers",
+              "wiki": "Flower",
+              "note": "Compare flower parts across familiar plants and note that not every plant makes flowers."
+            },
+            {
+              "id": "pollination",
+              "name": "Pollination",
+              "wiki": "Pollination",
+              "note": "Trace pollen moving by wind or with an animal visitor without making the visitor a topic."
+            },
+            {
+              "id": "fruits-and-seeds",
+              "name": "Fruits and Seeds",
+              "wiki": "Fruit",
+              "note": "Use a tomato and an apple to distinguish the plant-science meaning of fruit from its kitchen meaning."
+            },
+            {
+              "id": "seeds-on-the-move",
+              "name": "Seeds on the Move",
+              "wiki": "Seed dispersal",
+              "note": "Compare floating, blowing, and sticking as ways seeds reach new places."
+            },
+            {
+              "id": "new-plants-from-plant-parts",
+              "name": "New Plants from Plant Parts",
+              "wiki": "Vegetative reproduction",
+              "note": "Follow strawberry runners as an example of a plant making new plants without seeds."
+            }
+          ]
+        },
+        {
+          "id": "plants-plant-neighbors",
+          "name": "Different ways to be a plant",
+          "topics": [
+            {
+              "id": "trees",
+              "name": "Trees",
+              "wiki": "Tree",
+              "note": "Compare different woody plants and use growth rings as clues, not as perfect clocks everywhere."
+            },
+            {
+              "id": "ferns",
+              "name": "Ferns",
+              "wiki": "Fern",
+              "note": "Look under a frond for groups of spore cases and distinguish spores from seeds."
+            },
+            {
+              "id": "mosses",
+              "name": "Mosses",
+              "wiki": "Moss",
+              "note": "Observe a tiny green mat and show how small moss plants live together without picking them."
+            },
+            {
+              "id": "cactuses",
+              "name": "Cactuses",
+              "wiki": "Cactus",
+              "note": "Compare water-storing stems and protective spines without assuming every desert plant is a cactus."
+            },
+            {
+              "id": "mangroves",
+              "name": "Mangroves",
+              "wiki": "Mangrove",
+              "note": "Look at salt-tolerant shoreline plants and explain that mangrove roots vary by species."
+            }
+          ]
+        },
+        {
+          "id": "plants-plants-and-us",
+          "name": "Plants in everyday life",
+          "topics": [
+            {
+              "id": "vegetables",
+              "name": "Vegetables",
+              "wiki": "Vegetable",
+              "note": "Sort foods by the plant part eaten and keep food examples culturally broad."
+            },
+            {
+              "id": "grains",
+              "name": "Grains",
+              "wiki": "Cereal",
+              "note": "Compare rice, maize, and wheat as grains and include familiar foods from different regions."
+            },
+            {
+              "id": "cotton",
+              "name": "Cotton",
+              "wiki": "Cotton",
+              "note": "Follow soft fibers around seeds to cloth and acknowledge people’s work in making it."
+            },
+            {
+              "id": "paper-from-plant-fibers",
+              "name": "Paper from Plant Fibers",
+              "wiki": "Paper",
+              "note": "Trace fibers from wood or recycled paper into a fresh sheet and mention other fiber sources."
+            },
+            {
+              "id": "gardens",
+              "name": "Gardens",
+              "wiki": "Gardening",
+              "note": "Compare container and outdoor gardens and remind children not to eat unknown plants."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dinosaurs-and-fossils",
+      "name": "Dinosaurs and Fossils",
+      "blurb": "Read clues from deep time, from fossil footprints to the world dinosaurs lived in.",
+      "color": "#785631",
+      "chapters": [
+        {
+          "key": "s1",
+          "label": "Meet the clue",
+          "labelEs": "Conoce la pista"
+        },
+        {
+          "key": "s2",
+          "label": "Long ago",
+          "labelEs": "Hace mucho"
+        },
+        {
+          "key": "s3",
+          "label": "What we found",
+          "labelEs": "Qué encontramos"
+        },
+        {
+          "key": "s4",
+          "label": "What we think",
+          "labelEs": "Qué pensamos"
+        },
+        {
+          "key": "s5",
+          "label": "Surprise!",
+          "labelEs": "¡Sorpresa!"
+        }
+      ],
+      "groups": [
+        {
+          "id": "dinosaurs-and-fossils-fossil-files",
+          "name": "Fossils as evidence",
+          "topics": [
+            {
+              "id": "fossils",
+              "name": "Fossils",
+              "wiki": "Fossil",
+              "note": "Compare remains and traces from long ago and explain why most living things leave no fossils."
+            },
+            {
+              "id": "fossil-footprints",
+              "name": "Fossil Footprints",
+              "wiki": "Trace fossil",
+              "note": "Read track spacing and shape as clues while avoiding claims that every maker can be identified."
+            },
+            {
+              "id": "how-some-fossils-turn-to-stone",
+              "name": "How Some Fossils Turn to Stone",
+              "wiki": "Petrifaction",
+              "note": "Follow minerals preserving wood or bone and emphasize that fossils form in several ways."
+            },
+            {
+              "id": "ancient-clues-in-amber",
+              "name": "Ancient Clues in Amber",
+              "wiki": "Amber",
+              "note": "Show how tree resin can harden and sometimes trap tiny clues without promising usable dinosaur DNA."
+            },
+            {
+              "id": "fossil-droppings",
+              "name": "Fossil Droppings",
+              "wiki": "Coprolite",
+              "note": "Treat fossil poop as evidence of diet and keep guesses about its maker tentative."
+            },
+            {
+              "id": "the-work-of-paleontologists",
+              "name": "The Work of Paleontologists",
+              "wiki": "Paleontology",
+              "note": "Follow a find from mapping its location to the lab; leave real fossils where local rules require."
+            }
+          ]
+        },
+        {
+          "id": "dinosaurs-and-fossils-deep-time",
+          "name": "The deep past",
+          "topics": [
+            {
+              "id": "a-timeline-for-earth",
+              "name": "A Timeline for Earth",
+              "wiki": "Geologic time scale",
+              "note": "Use nested lengths or pictures to compare huge spans without expecting children to memorize dates."
+            },
+            {
+              "id": "before-the-cambrian",
+              "name": "Before the Cambrian",
+              "wiki": "Precambrian",
+              "note": "Set aside most of an Earth timeline for this long span and introduce simple early life."
+            },
+            {
+              "id": "many-new-shapes-of-life",
+              "name": "Many New Shapes of Life",
+              "wiki": "Cambrian explosion",
+              "note": "Use fossils to show many new body shapes appearing over millions of years, not in one sudden blast."
+            },
+            {
+              "id": "the-triassic",
+              "name": "The Triassic",
+              "wiki": "Triassic",
+              "note": "Place the first known dinosaurs in the latter part of this period, not at its very start."
+            },
+            {
+              "id": "the-jurassic",
+              "name": "The Jurassic",
+              "wiki": "Jurassic",
+              "note": "Use maps and fossils to imagine changing continents without suggesting all famous dinosaurs lived together."
+            },
+            {
+              "id": "the-cretaceous",
+              "name": "The Cretaceous",
+              "wiki": "Cretaceous",
+              "note": "Set the final age of non-bird dinosaurs alongside changing plants and continents."
+            }
+          ]
+        },
+        {
+          "id": "dinosaurs-and-fossils-dino-body-clues",
+          "name": "Clues about dinosaurs",
+          "topics": [
+            {
+              "id": "what-was-a-dinosaur",
+              "name": "What Was a Dinosaur?",
+              "wiki": "Dinosaur",
+              "note": "Introduce the family group with skeleton clues; distinguish dinosaurs from ancient flying and sea reptiles."
+            },
+            {
+              "id": "dinosaur-sizes",
+              "name": "Dinosaur Sizes",
+              "wiki": "Dinosaur size",
+              "note": "Compare body lengths to familiar objects and explain why masses are estimates."
+            },
+            {
+              "id": "dinosaur-family-trees",
+              "name": "Dinosaur Family Trees",
+              "wiki": "Dinosaur classification",
+              "note": "Sort fossil features into branches and explain that scientists update the tree as evidence changes."
+            },
+            {
+              "id": "dinosaur-feathers",
+              "name": "Dinosaur Feathers",
+              "wiki": "Feathered dinosaur",
+              "note": "Use fossil feathers and impressions as evidence without assuming every dinosaur had the same covering."
+            },
+            {
+              "id": "dinosaur-eggs-and-nests",
+              "name": "Dinosaur Eggs and Nests",
+              "wiki": "Dinosaur egg",
+              "note": "Compare nest arrangements and describe care for young as an inference from some fossils."
+            },
+            {
+              "id": "how-dinosaur-bodies-worked",
+              "name": "How Dinosaur Bodies Worked",
+              "wiki": "Physiology of dinosaurs",
+              "note": "Compare several clues about growth and activity without pretending every dinosaur worked the same way."
+            }
+          ]
+        },
+        {
+          "id": "dinosaurs-and-fossils-lost-worlds",
+          "name": "Extinction and recovery",
+          "topics": [
+            {
+              "id": "extinction",
+              "name": "Extinction",
+              "wiki": "Extinction",
+              "note": "Distinguish a whole kind of living thing dying out from an individual death, with gentle wording."
+            },
+            {
+              "id": "mass-extinctions",
+              "name": "Mass Extinctions",
+              "wiki": "Extinction event",
+              "note": "Use a timeline with several periods of great loss, followed by slow change and recovery."
+            },
+            {
+              "id": "the-biggest-mass-extinction",
+              "name": "The Biggest Mass Extinction",
+              "wiki": "Permian–Triassic extinction event",
+              "note": "Put this event before dinosaurs appeared and present heat and ocean changes as evidence-backed explanations."
+            },
+            {
+              "id": "the-end-of-the-dinosaur-age",
+              "name": "The End of the Dinosaur Age",
+              "wiki": "Cretaceous–Paleogene extinction event",
+              "note": "Explain that non-bird dinosaurs disappeared while bird lineages survived; avoid frightening disaster scenes."
+            },
+            {
+              "id": "an-impact-clue-in-mexico",
+              "name": "An Impact Clue in Mexico",
+              "wiki": "Chicxulub crater",
+              "note": "Show how a buried crater and worldwide rock clues point to a huge impact long ago."
+            },
+            {
+              "id": "the-dinosaur-branch-that-survived",
+              "name": "The Dinosaur Branch That Survived",
+              "wiki": "Origin of birds",
+              "note": "Use feathers and bones as clues for how today’s birds fit on the dinosaur family tree."
+            }
+          ]
+        },
+        {
+          "id": "dinosaurs-and-fossils-past-world-evidence",
+          "name": "Reconstructing old worlds",
+          "topics": [
+            {
+              "id": "the-supercontinent-pangaea",
+              "name": "The Supercontinent Pangaea",
+              "wiki": "Pangaea",
+              "note": "Fit rough continental outlines and note that plate motion is slow and coasts change."
+            },
+            {
+              "id": "reading-rock-layers",
+              "name": "Reading Rock Layers",
+              "wiki": "Law of superposition",
+              "note": "Stack colored paper to model layers and note that folding or overturning can change their order."
+            },
+            {
+              "id": "fossils-that-help-date-rocks",
+              "name": "Fossils That Help Date Rocks",
+              "wiki": "Biostratigraphy",
+              "note": "Match pictures of the same widely found fossil to estimate which layers formed around the same time."
+            },
+            {
+              "id": "rock-clocks",
+              "name": "Rock Clocks",
+              "wiki": "Radiometric dating",
+              "note": "Explain that some minerals carry a clock-like record without asking children to handle materials."
+            },
+            {
+              "id": "from-rock-to-fossil-display",
+              "name": "From Rock to Fossil Display",
+              "wiki": "Fossil preparation",
+              "note": "Trace the slow work of revealing and supporting a fossil, without giving handling instructions."
+            },
+            {
+              "id": "drawing-the-deep-past",
+              "name": "Drawing the Deep Past",
+              "wiki": "Paleoart",
+              "note": "Separate features supported by fossils from thoughtful guesses about color or poses."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "name": "History",
+      "blurb": "Look for clues about how people lived, built, traveled, and worked for change.",
+      "color": "#845632",
+      "chapters": [
+        {
+          "key": "s1",
+          "label": "When and where",
+          "labelEs": "Cuándo y dónde"
+        },
+        {
+          "key": "s2",
+          "label": "Daily life",
+          "labelEs": "Vida diaria"
+        },
+        {
+          "key": "s3",
+          "label": "What happened",
+          "labelEs": "Qué pasó"
+        },
+        {
+          "key": "s4",
+          "label": "What changed",
+          "labelEs": "Qué cambió"
+        },
+        {
+          "key": "s5",
+          "label": "Clue from then",
+          "labelEs": "Pista del pasado"
+        }
+      ],
+      "groups": [
+        {
+          "id": "history-early-societies",
+          "name": "Early towns and civilizations",
+          "topics": [
+            {
+              "id": "between-two-rivers",
+              "name": "Between Two Rivers",
+              "wiki": "Mesopotamia",
+              "note": "Connect rivers, farming, and cities; show that many cultures lived there over time."
+            },
+            {
+              "id": "life-along-the-nile",
+              "name": "Life Along the Nile",
+              "wiki": "Ancient Egypt",
+              "note": "Show farming, writing, and everyday jobs beyond pharaohs; describe forced labor carefully where relevant."
+            },
+            {
+              "id": "cities-of-the-indus-valley",
+              "name": "Cities of the Indus Valley",
+              "wiki": "Indus Valley Civilisation",
+              "note": "Use streets and drains as clues, and note that researchers have not deciphered the signs."
+            },
+            {
+              "id": "shang-china",
+              "name": "Shang China",
+              "wiki": "Shang dynasty",
+              "note": "Connect bronze objects and writing on bones with an early Chinese dynasty; distinguish evidence and legend."
+            },
+            {
+              "id": "life-on-ancient-crete",
+              "name": "Life on Ancient Crete",
+              "wiki": "Minoan civilization",
+              "note": "Use painted walls, pottery, and trade clues while keeping stories about mythical creatures separate."
+            },
+            {
+              "id": "ancient-greek-communities",
+              "name": "Ancient Greek Communities",
+              "wiki": "Ancient Greece",
+              "note": "Compare city-states and point out that voting in Athens excluded many people."
+            },
+            {
+              "id": "ancient-roman-life",
+              "name": "Ancient Roman Life",
+              "wiki": "Ancient Rome",
+              "note": "Compare roads, homes, and public spaces; acknowledge that enslaved people did much work without violent detail."
+            },
+            {
+              "id": "maya-cities-and-calendars",
+              "name": "Maya Cities and Calendars",
+              "wiki": "Maya civilization",
+              "note": "Introduce writing and city life and make clear that Maya peoples and languages continue today."
+            },
+            {
+              "id": "the-kingdom-of-kush",
+              "name": "The Kingdom of Kush",
+              "wiki": "Kingdom of Kush",
+              "note": "Place this kingdom in present-day Sudan and Egypt and center its own rulers and traditions."
+            },
+            {
+              "id": "the-kingdom-of-aksum",
+              "name": "The Kingdom of Aksum",
+              "wiki": "Kingdom of Aksum",
+              "note": "Use coins and trade routes to explore Aksum in the Horn of Africa without treating the region as a footnote."
+            }
+          ]
+        },
+        {
+          "id": "history-invention-clues",
+          "name": "Tools that changed routines",
+          "topics": [
+            {
+              "id": "wedge-shaped-writing",
+              "name": "Wedge-Shaped Writing",
+              "wiki": "Cuneiform",
+              "note": "Look at marks pressed into clay and explain that writing appeared in several regions independently."
+            },
+            {
+              "id": "how-paper-spread",
+              "name": "How Paper Spread",
+              "wiki": "History of paper",
+              "note": "Trace documented early papermaking in China and its spread without claiming paper replaced other materials overnight."
+            },
+            {
+              "id": "printing-many-copies",
+              "name": "Printing Many Copies",
+              "wiki": "Printing press",
+              "note": "Compare hand copying, East Asian printing, and European movable type without naming a single inventor of all printing."
+            },
+            {
+              "id": "finding-direction-with-a-compass",
+              "name": "Finding Direction with a Compass",
+              "wiki": "History of the compass",
+              "note": "Follow early compass use and later navigation; note it was one tool among many."
+            },
+            {
+              "id": "clocks-with-moving-parts",
+              "name": "Clocks with Moving Parts",
+              "wiki": "Clock",
+              "note": "Compare clock faces and shared timekeeping without claiming one place invented all clocks."
+            },
+            {
+              "id": "making-thread-with-a-wheel",
+              "name": "Making Thread with a Wheel",
+              "wiki": "Spinning wheel",
+              "note": "Trace fiber into thread and connect tool changes with skilled work at home and in workshops."
+            },
+            {
+              "id": "work-powered-by-steam",
+              "name": "Work Powered by Steam",
+              "wiki": "Steam engine",
+              "note": "Look at how engines changed transport and work while noting difficult labor conditions without graphic detail."
+            },
+            {
+              "id": "messages-along-wires",
+              "name": "Messages Along Wires",
+              "wiki": "Telegraphy",
+              "note": "Try reading a harmless signal pattern and explain that many people helped develop telegraph systems."
+            },
+            {
+              "id": "the-first-photographs",
+              "name": "The First Photographs",
+              "wiki": "History of photography",
+              "note": "Compare early long exposures with snapshots and note photos show only what is in the frame."
+            },
+            {
+              "id": "keeping-food-cold-over-time",
+              "name": "Keeping Food Cold Over Time",
+              "wiki": "Refrigerator",
+              "note": "Compare iceboxes and powered refrigeration without giving food-storage rules or assuming equal access."
+            }
+          ]
+        },
+        {
+          "id": "history-routes-and-meetings",
+          "name": "Routes, journeys, and meetings",
+          "topics": [
+            {
+              "id": "finding-islands-by-stars-and-waves",
+              "name": "Finding Islands by Stars and Waves",
+              "wiki": "Polynesian navigation",
+              "note": "Present skilled Pacific navigation as living knowledge, and name the communities behind the techniques."
+            },
+            {
+              "id": "the-silk-roads",
+              "name": "The Silk Roads",
+              "wiki": "Silk Road",
+              "note": "Draw a web of trade routes rather than one road and trace ideas alongside goods."
+            },
+            {
+              "id": "trade-across-the-sahara",
+              "name": "Trade Across the Sahara",
+              "wiki": "Trans-Saharan trade",
+              "note": "Follow North and West African routes and mention that some people were forced into trade, in simple terms."
+            },
+            {
+              "id": "norse-voyages",
+              "name": "Norse Voyages",
+              "wiki": "Viking Age",
+              "note": "Include trade and settlement alongside raids, and distinguish Norse people from a single seafaring stereotype."
+            },
+            {
+              "id": "across-the-indian-ocean",
+              "name": "Across the Indian Ocean",
+              "wiki": "Indian Ocean trade",
+              "note": "Follow winds and ports while showing that trade was shaped by many societies around the ocean."
+            },
+            {
+              "id": "ming-treasure-voyages",
+              "name": "Ming Treasure Voyages",
+              "wiki": "Ming treasure voyages",
+              "note": "Trace voyages to ports whose people already had thriving trade networks."
+            },
+            {
+              "id": "an-age-of-ocean-voyages",
+              "name": "An Age of Ocean Voyages",
+              "wiki": "Age of Discovery",
+              "note": "Use multiple perspectives; voyages connected distant places and brought conquest, disease, and forced labor."
+            },
+            {
+              "id": "ships-between-asia-and-the-americas",
+              "name": "Ships Between Asia and the Americas",
+              "wiki": "Manila galleon",
+              "note": "Map the Pacific route and name the unequal power and labor behind the trade."
+            },
+            {
+              "id": "a-journey-across-western-north-america",
+              "name": "A Journey Across Western North America",
+              "wiki": "Lewis and Clark Expedition",
+              "note": "Center Indigenous knowledge and existing homelands, not the idea of an empty land to discover."
+            },
+            {
+              "id": "early-antarctic-journeys",
+              "name": "Early Antarctic Journeys",
+              "wiki": "Heroic Age of Antarctic Exploration",
+              "note": "Compare maps and changing equipment while keeping danger contextual rather than sensational."
+            }
+          ]
+        },
+        {
+          "id": "history-everyday-long-ago",
+          "name": "Ordinary days long ago",
+          "topics": [
+            {
+              "id": "early-farming",
+              "name": "Early Farming",
+              "wiki": "History of agriculture",
+              "note": "Compare several places that began farming and note that people used many ways of getting food."
+            },
+            {
+              "id": "water-for-fields",
+              "name": "Water for Fields",
+              "wiki": "Irrigation",
+              "note": "Trace paths from streams or canals and explain why sharing water required decisions."
+            },
+            {
+              "id": "clay-pots-in-daily-life",
+              "name": "Clay Pots in Daily Life",
+              "wiki": "Pottery",
+              "note": "Compare shapes used to carry, store, or cook food; include examples from independent traditions."
+            },
+            {
+              "id": "saving-grain",
+              "name": "Saving Grain",
+              "wiki": "Granary",
+              "note": "Explore why storing food mattered without suggesting one design worked everywhere."
+            },
+            {
+              "id": "roads-in-the-roman-world",
+              "name": "Roads in the Roman World",
+              "wiki": "Roman roads",
+              "note": "Compare who built and used roads, and acknowledge coerced labor without graphic detail."
+            },
+            {
+              "id": "roman-public-baths",
+              "name": "Roman Public Baths",
+              "wiki": "Thermae",
+              "note": "Reconstruct a visit from room plans and note that access and experiences varied."
+            },
+            {
+              "id": "life-around-a-castle",
+              "name": "Life Around a Castle",
+              "wiki": "Castle",
+              "note": "Compare work done inside and outside castles rather than focusing on battles."
+            },
+            {
+              "id": "meals-in-medieval-europe",
+              "name": "Meals in Medieval Europe",
+              "wiki": "Medieval cuisine",
+              "note": "Contrast everyday meals with wealthy feasts and explain that customs differed across places and faiths."
+            },
+            {
+              "id": "schools-with-one-classroom",
+              "name": "Schools with One Classroom",
+              "wiki": "One-room school",
+              "note": "Picture classmates of different ages sharing one room and note that not all children had access."
+            },
+            {
+              "id": "washing-clothes-long-ago",
+              "name": "Washing Clothes Long Ago",
+              "wiki": "Laundry",
+              "note": "Compare the time and effort of handwashing with modern tools without treating handwashing as a thing of the past."
+            }
+          ]
+        },
+        {
+          "id": "history-fairer-rules",
+          "name": "Working for fairer rules",
+          "topics": [
+            {
+              "id": "working-to-end-slavery",
+              "name": "Working to End Slavery",
+              "wiki": "Abolitionism",
+              "note": "Define slavery as forcing and controlling people, center resistance by enslaved people, and avoid reenactment."
+            },
+            {
+              "id": "secret-routes-to-freedom",
+              "name": "Secret Routes to Freedom",
+              "wiki": "Underground Railroad",
+              "note": "Explain that it was a network, not a real railroad, and center the decisions of freedom seekers."
+            },
+            {
+              "id": "votes-for-women",
+              "name": "Votes for Women",
+              "wiki": "Women's suffrage",
+              "note": "Compare changes in several places and note that some women remained excluded after early victories."
+            },
+            {
+              "id": "working-for-fairer-jobs",
+              "name": "Working for Fairer Jobs",
+              "wiki": "Labour movement",
+              "note": "Explain why workers organized to seek safer workplaces and fair hours without simplifying every conflict."
+            },
+            {
+              "id": "the-u-s-civil-rights-movement",
+              "name": "The U.S. Civil Rights Movement",
+              "wiki": "Civil rights movement",
+              "note": "Name segregation as unfair rules, show collective organizing, and omit graphic violence."
+            },
+            {
+              "id": "a-city-changes-its-bus-rules",
+              "name": "A City Changes Its Bus Rules",
+              "wiki": "Montgomery bus boycott",
+              "note": "Explain the boycott as a community decision, giving credit to sustained organizing beyond one famous act."
+            },
+            {
+              "id": "ending-apartheid",
+              "name": "Ending Apartheid",
+              "wiki": "Apartheid",
+              "note": "Define apartheid as racist laws and explain that organized resistance helped end those laws, not all unfairness."
+            },
+            {
+              "id": "working-for-disability-rights",
+              "name": "Working for Disability Rights",
+              "wiki": "Disability rights movement",
+              "note": "Center disabled advocates and use everyday access barriers rather than stories about pity."
+            },
+            {
+              "id": "rights-for-children",
+              "name": "Rights for Children",
+              "wiki": "Children's rights",
+              "note": "Compare basic rights to safety, rest, learning, and being heard; clarify that adults help protect these rights."
+            },
+            {
+              "id": "indigenous-peoples-and-their-rights",
+              "name": "Indigenous Peoples and Their Rights",
+              "wiki": "Declaration on the Rights of Indigenous Peoples",
+              "note": "Explain land, language, and decision-making rights through living communities and distinct identities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "name": "People",
+      "blurb": "Meet people from many places and times who made, questioned, cared, and changed things.",
+      "color": "#844B65",
+      "chapters": [
+        {
+          "key": "s1",
+          "label": "Early days",
+          "labelEs": "Primeros años"
+        },
+        {
+          "key": "s2",
+          "label": "Big idea",
+          "labelEs": "Gran idea"
+        },
+        {
+          "key": "s3",
+          "label": "Hard parts",
+          "labelEs": "Retos"
+        },
+        {
+          "key": "s4",
+          "label": "What changed",
+          "labelEs": "Qué cambió"
+        },
+        {
+          "key": "s5",
+          "label": "Surprise!",
+          "labelEs": "¡Sorpresa!"
+        }
+      ],
+      "groups": [
+        {
+          "id": "people-asking-why",
+          "name": "People who asked why",
+          "topics": [
+            {
+              "id": "ibn-al-haytham",
+              "name": "Ibn al-Haytham",
+              "wiki": "Ibn al-Haytham",
+              "note": "Show how experiments with light helped explain seeing, without crediting one person for all experimental science."
+            },
+            {
+              "id": "marie-curie",
+              "name": "Marie Curie",
+              "wiki": "Marie Curie",
+              "note": "Follow careful measurements and discoveries, without suggesting children handle radioactive materials."
+            },
+            {
+              "id": "tu-youyou",
+              "name": "Tu Youyou",
+              "wiki": "Tu Youyou",
+              "note": "Connect historical clues, lab teamwork, and malaria research; avoid home remedies or treatment instructions."
+            },
+            {
+              "id": "chien-shiung-wu",
+              "name": "Chien-Shiung Wu",
+              "wiki": "Chien-Shiung Wu",
+              "note": "Show how testing a prediction can change what physicists believe; explain recognition gaps without mind-reading."
+            },
+            {
+              "id": "george-washington-carver",
+              "name": "George Washington Carver",
+              "wiki": "George Washington Carver",
+              "note": "Focus on helping farmers care for soil and avoid the myth that he invented peanut butter."
+            },
+            {
+              "id": "katherine-johnson",
+              "name": "Katherine Johnson",
+              "wiki": "Katherine Johnson",
+              "note": "Follow how her calculations supported spaceflight and name barriers faced by Black women in her workplace."
+            },
+            {
+              "id": "c-v-raman",
+              "name": "C. V. Raman",
+              "wiki": "C. V. Raman",
+              "note": "Connect questions about light scattering with observation and patient lab work."
+            },
+            {
+              "id": "mario-molina",
+              "name": "Mario Molina",
+              "wiki": "Mario Molina",
+              "note": "Trace how evidence about damage to the ozone layer helped countries agree to act."
+            },
+            {
+              "id": "maria-sibylla-merian",
+              "name": "Maria Sibylla Merian",
+              "wiki": "Maria Sibylla Merian",
+              "note": "Compare her drawings with direct observation and acknowledge the colonial setting of her work in Suriname."
+            },
+            {
+              "id": "charles-darwin",
+              "name": "Charles Darwin",
+              "wiki": "Charles Darwin",
+              "note": "Use small changes across many generations to introduce his research and acknowledge other contributors."
+            }
+          ]
+        },
+        {
+          "id": "people-making-art",
+          "name": "People who made art",
+          "topics": [
+            {
+              "id": "leonardo-da-vinci",
+              "name": "Leonardo da Vinci",
+              "wiki": "Leonardo da Vinci",
+              "note": "Compare sketches that ask questions with paintings that use close observation; distinguish designs from working machines."
+            },
+            {
+              "id": "frida-kahlo",
+              "name": "Frida Kahlo",
+              "wiki": "Frida Kahlo",
+              "note": "Read colors and objects in self-portraits; discuss disability and pain without defining her by them."
+            },
+            {
+              "id": "faith-ringgold",
+              "name": "Faith Ringgold",
+              "wiki": "Faith Ringgold",
+              "note": "Explore how words and patterned cloth can tell stories about a community and unfair treatment."
+            },
+            {
+              "id": "katsushika-hokusai",
+              "name": "Katsushika Hokusai",
+              "wiki": "Hokusai",
+              "note": "Follow ink, block, and paper in a print and notice how a series can revisit one place."
+            },
+            {
+              "id": "amrita-sher-gil",
+              "name": "Amrita Sher-Gil",
+              "wiki": "Amrita Sher-Gil",
+              "note": "Compare her choices of color and everyday subjects without treating one picture as all of India."
+            },
+            {
+              "id": "ludwig-van-beethoven",
+              "name": "Ludwig van Beethoven",
+              "wiki": "Ludwig van Beethoven",
+              "note": "Explore short sound patterns and describe his changing hearing without turning disability into a lesson in willpower."
+            },
+            {
+              "id": "umm-kulthum",
+              "name": "Umm Kulthum",
+              "wiki": "Umm Kulthum",
+              "note": "Notice long songs, poetry, and audience responses in Egyptian music without generalizing across Arabic-speaking cultures."
+            },
+            {
+              "id": "miriam-makeba",
+              "name": "Miriam Makeba",
+              "wiki": "Miriam Makeba",
+              "note": "Connect music and speaking against apartheid, and describe exile without distressing detail."
+            },
+            {
+              "id": "wolfgang-amadeus-mozart",
+              "name": "Wolfgang Amadeus Mozart",
+              "wiki": "Wolfgang Amadeus Mozart",
+              "note": "Follow a musical idea as it repeats and changes; do not suggest that young musicians must perform like adults."
+            },
+            {
+              "id": "nusrat-fateh-ali-khan",
+              "name": "Nusrat Fateh Ali Khan",
+              "wiki": "Nusrat Fateh Ali Khan",
+              "note": "Introduce qawwali as a living devotional music tradition, not just a performance style."
+            }
+          ]
+        },
+        {
+          "id": "people-standing-together",
+          "name": "Leaders and organizers",
+          "topics": [
+            {
+              "id": "hatshepsut",
+              "name": "Hatshepsut",
+              "wiki": "Hatshepsut",
+              "note": "Use buildings and trade records to ask what a woman pharaoh did, without guessing why every image was damaged."
+            },
+            {
+              "id": "toussaint-louverture",
+              "name": "Toussaint Louverture",
+              "wiki": "Toussaint Louverture",
+              "note": "Explain that people in the Haitian Revolution fought to end slavery, while noting conflict without graphic detail."
+            },
+            {
+              "id": "harriet-tubman",
+              "name": "Harriet Tubman",
+              "wiki": "Harriet Tubman",
+              "note": "Center her decisions and the people she helped reach freedom rather than repeating uncertain rescue totals."
+            },
+            {
+              "id": "sojourner-truth",
+              "name": "Sojourner Truth",
+              "wiki": "Sojourner Truth",
+              "note": "Explore how she spoke against enslavement and for women’s rights; avoid treating one later speech version as certain wording."
+            },
+            {
+              "id": "mohandas-gandhi",
+              "name": "Mohandas Gandhi",
+              "wiki": "Mahatma Gandhi",
+              "note": "Explain selected nonviolent organizing and note that major leaders can have harmful views and be challenged."
+            },
+            {
+              "id": "nelson-mandela",
+              "name": "Nelson Mandela",
+              "wiki": "Nelson Mandela",
+              "note": "Link his leadership to many people resisting apartheid and reject the idea that fairness arrived all at once."
+            },
+            {
+              "id": "wangari-maathai",
+              "name": "Wangari Maathai",
+              "wiki": "Wangarĩ Maathai",
+              "note": "Connect planting trees with community organizing and the leadership of Kenyan women."
+            },
+            {
+              "id": "b-r-ambedkar",
+              "name": "B. R. Ambedkar",
+              "wiki": "B. R. Ambedkar",
+              "note": "Explain caste discrimination as unfair treatment tied to birth and connect his organizing to rights and law."
+            },
+            {
+              "id": "berta-caceres",
+              "name": "Berta Cáceres",
+              "wiki": "Berta Cáceres",
+              "note": "Center Lenca communities organizing to protect a river in Honduras; avoid graphic detail about her death."
+            },
+            {
+              "id": "cesar-chavez",
+              "name": "César Chávez",
+              "wiki": "Cesar Chavez",
+              "note": "Explain farmworker organizing and credit Dolores Huerta and many workers alongside him."
+            }
+          ]
+        },
+        {
+          "id": "people-games-and-grit",
+          "name": "People in sports",
+          "topics": [
+            {
+              "id": "jesse-owens",
+              "name": "Jesse Owens",
+              "wiki": "Jesse Owens",
+              "note": "Connect track achievements to unequal treatment at home and abroad without suggesting medals stopped racism."
+            },
+            {
+              "id": "wilma-rudolph",
+              "name": "Wilma Rudolph",
+              "wiki": "Wilma Rudolph",
+              "note": "Explain her training and teamwork without suggesting everyone with a disability should have the same outcome."
+            },
+            {
+              "id": "pele",
+              "name": "Pelé",
+              "wiki": "Pelé",
+              "note": "Use passing and teamwork to explain his football impact and note that match statistics can be counted differently."
+            },
+            {
+              "id": "jackie-robinson",
+              "name": "Jackie Robinson",
+              "wiki": "Jackie Robinson",
+              "note": "Explain that he broke modern major-league baseball’s color barrier, not that he was the first Black baseball player."
+            },
+            {
+              "id": "babe-didrikson-zaharias",
+              "name": "Babe Didrikson Zaharias",
+              "wiki": "Babe Didrikson Zaharias",
+              "note": "Compare several sports she played and explain the barriers women athletes faced."
+            },
+            {
+              "id": "abebe-bikila",
+              "name": "Abebe Bikila",
+              "wiki": "Abebe Bikila",
+              "note": "Follow his marathon wins and note that his barefoot race does not make running without shoes safe advice."
+            },
+            {
+              "id": "duke-kahanamoku",
+              "name": "Duke Kahanamoku",
+              "wiki": "Duke Kahanamoku",
+              "note": "Connect swimming and modern surfing with living Native Hawaiian traditions."
+            },
+            {
+              "id": "larisa-latynina",
+              "name": "Larisa Latynina",
+              "wiki": "Larisa Latynina",
+              "note": "Compare balance, routines, and practice in gymnastics without presenting risky moves as activities to try."
+            },
+            {
+              "id": "tegla-loroupe",
+              "name": "Tegla Loroupe",
+              "wiki": "Tegla Loroupe",
+              "note": "Connect distance running with her public work supporting peace and displaced athletes."
+            },
+            {
+              "id": "tanni-grey-thompson",
+              "name": "Tanni Grey-Thompson",
+              "wiki": "Tanni Grey-Thompson",
+              "note": "Describe wheelchair racing as a sport with skills and equipment, and highlight her public accessibility work."
+            }
+          ]
+        },
+        {
+          "id": "people-journeys-and-maps",
+          "name": "People who traveled and mapped",
+          "topics": [
+            {
+              "id": "ibn-battuta",
+              "name": "Ibn Battuta",
+              "wiki": "Ibn Battuta",
+              "note": "Map several stops and note that written travel accounts can combine memory, reported stories, and firsthand observation."
+            },
+            {
+              "id": "zheng-he",
+              "name": "Zheng He",
+              "wiki": "Zheng He",
+              "note": "Explore ports that received the Ming fleets and show that people there already traded widely."
+            },
+            {
+              "id": "sacagawea",
+              "name": "Sacagawea",
+              "wiki": "Sacagawea",
+              "note": "Explain her contributions to the expedition and acknowledge coercion and gaps in the surviving record."
+            },
+            {
+              "id": "matthew-henson",
+              "name": "Matthew Henson",
+              "wiki": "Matthew Henson",
+              "note": "Credit the Inuit team as well as Henson and flag uncertainty about exact North Pole claims."
+            },
+            {
+              "id": "junko-tabei",
+              "name": "Junko Tabei",
+              "wiki": "Junko Tabei",
+              "note": "Focus on a team climbing milestone and environmental care without encouraging unsafe climbing."
+            },
+            {
+              "id": "amelia-earhart",
+              "name": "Amelia Earhart",
+              "wiki": "Amelia Earhart",
+              "note": "Map a verified aviation achievement and present her disappearance as unresolved without frightening speculation."
+            },
+            {
+              "id": "bessie-coleman",
+              "name": "Bessie Coleman",
+              "wiki": "Bessie Coleman",
+              "note": "Follow her decision to learn flying abroad when racism and sexism blocked training in the United States."
+            },
+            {
+              "id": "valentina-tereshkova",
+              "name": "Valentina Tereshkova",
+              "wiki": "Valentina Tereshkova",
+              "note": "Introduce the first woman in space through training and the job of orbiting Earth."
+            },
+            {
+              "id": "kalpana-chawla",
+              "name": "Kalpana Chawla",
+              "wiki": "Kalpana Chawla",
+              "note": "Discuss learning to fly, space research, and teamwork; if noting her death, keep it brief and gentle."
+            },
+            {
+              "id": "tupaia",
+              "name": "Tupaia",
+              "wiki": "Tupaia (navigator)",
+              "note": "Center his knowledge of Pacific islands and sea routes and distinguish his contributions from later European accounts."
+            }
+          ]
+        },
+        {
+          "id": "people-imagining-tools",
+          "name": "People who designed tools",
+          "topics": [
+            {
+              "id": "bi-sheng",
+              "name": "Bi Sheng",
+              "wiki": "Bi Sheng",
+              "note": "Connect reusable clay type to making copies without calling it the first printing of any kind."
+            },
+            {
+              "id": "abbas-ibn-firnas",
+              "name": "Abbas ibn Firnas",
+              "wiki": "Abbas ibn Firnas",
+              "note": "Use his flight story to separate later accounts from what is securely known."
+            },
+            {
+              "id": "ada-lovelace",
+              "name": "Ada Lovelace",
+              "wiki": "Ada Lovelace",
+              "note": "Explore her written steps for an unbuilt machine without making absolute claims about who wrote the first program."
+            },
+            {
+              "id": "lewis-latimer",
+              "name": "Lewis Latimer",
+              "wiki": "Lewis Howard Latimer",
+              "note": "Show design drawing and improvements to making lamp filaments without claiming he invented the light bulb."
+            },
+            {
+              "id": "hedy-lamarr",
+              "name": "Hedy Lamarr",
+              "wiki": "Hedy Lamarr",
+              "note": "Explain a shared idea for changing radio channels without claiming she directly invented Wi-Fi."
+            },
+            {
+              "id": "mary-anderson",
+              "name": "Mary Anderson",
+              "wiki": "Mary Anderson (inventor)",
+              "note": "Follow her windshield-wiper design and distinguish this patent from the invention of every kind of wiper."
+            },
+            {
+              "id": "garrett-morgan",
+              "name": "Garrett Morgan",
+              "wiki": "Garrett Morgan",
+              "note": "Compare his traffic signal design with earlier signals and discuss barriers faced by Black inventors."
+            },
+            {
+              "id": "josephine-cochrane",
+              "name": "Josephine Cochrane",
+              "wiki": "Josephine Cochrane",
+              "note": "Trace how racks and directed water helped wash dishes and distinguish a successful design from the first attempt."
+            },
+            {
+              "id": "archimedes",
+              "name": "Archimedes",
+              "wiki": "Archimedes",
+              "note": "Explore how this ancient mathematician reasoned about levers and floating; label the bath story as a later account."
+            },
+            {
+              "id": "yvonne-brill",
+              "name": "Yvonne Brill",
+              "wiki": "Yvonne Brill",
+              "note": "Show how her work on spacecraft engines helped satellites stay in the right place, and credit engineering teams."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "places-and-communities",
+      "name": "Places and Communities",
+      "blurb": "Read maps and discover how people live, work, travel, and make decisions together.",
+      "color": "#326C64",
+      "chapters": [
+        {
+          "key": "s1",
+          "label": "Find it",
+          "labelEs": "Encuéntralo"
+        },
+        {
+          "key": "s2",
+          "label": "What it’s like",
+          "labelEs": "Cómo es"
+        },
+        {
+          "key": "s3",
+          "label": "How it works",
+          "labelEs": "Cómo funciona"
+        },
+        {
+          "key": "s4",
+          "label": "People there",
+          "labelEs": "Su gente"
+        },
+        {
+          "key": "s5",
+          "label": "Look again",
+          "labelEs": "Mira otra vez"
+        }
+      ],
+      "groups": [
+        {
+          "id": "places-and-communities-big-map",
+          "name": "Big pieces of the world map",
+          "topics": [
+            {
+              "id": "africa",
+              "name": "Africa",
+              "wiki": "Africa",
+              "note": "Use several contrasting places and languages to avoid treating a continent as one country or culture."
+            },
+            {
+              "id": "antarctica",
+              "name": "Antarctica",
+              "wiki": "Antarctica",
+              "note": "Show ice, research stations, and international cooperation without presenting Antarctica as a country."
+            },
+            {
+              "id": "asia",
+              "name": "Asia",
+              "wiki": "Asia",
+              "note": "Compare widely separated landscapes and communities rather than treating Asia as a single shared tradition."
+            },
+            {
+              "id": "europe",
+              "name": "Europe",
+              "wiki": "Europe",
+              "note": "Compare varied languages and places and distinguish the continent from the European Union."
+            },
+            {
+              "id": "north-america",
+              "name": "North America",
+              "wiki": "North America",
+              "note": "Include Central America and Caribbean examples within a common continental model and acknowledge other models."
+            },
+            {
+              "id": "south-america",
+              "name": "South America",
+              "wiki": "South America",
+              "note": "Show varied cities and environments and include Indigenous and other living cultures."
+            },
+            {
+              "id": "australia-and-nearby-lands",
+              "name": "Australia and Nearby Lands",
+              "wiki": "Australia (continent)",
+              "note": "Distinguish one continental model from the country of Australia and from the wider region of Oceania."
+            }
+          ]
+        },
+        {
+          "id": "places-and-communities-landmark-stories",
+          "name": "Landmark stories",
+          "topics": [
+            {
+              "id": "great-wall-of-china",
+              "name": "Great Wall of China",
+              "wiki": "Great Wall of China",
+              "note": "Describe walls built in different periods, and avoid the myth they can easily be seen from the Moon."
+            },
+            {
+              "id": "machu-picchu",
+              "name": "Machu Picchu",
+              "wiki": "Machu Picchu",
+              "note": "Place the Inca site in the Andes and connect it to living Andean communities."
+            },
+            {
+              "id": "pyramids-at-giza",
+              "name": "Pyramids at Giza",
+              "wiki": "Giza pyramid complex",
+              "note": "Explore ancient engineering and use evidence about the workforce rather than the familiar enslaved-builder myth."
+            },
+            {
+              "id": "taj-mahal",
+              "name": "Taj Mahal",
+              "wiki": "Taj Mahal",
+              "note": "Connect the building’s memorial purpose, craftsmanship, and garden layout without repeating unsupported legends."
+            },
+            {
+              "id": "great-zimbabwe",
+              "name": "Great Zimbabwe",
+              "wiki": "Great Zimbabwe",
+              "note": "Credit ancestors of Shona peoples and explain how racist outsiders once denied local builders’ work."
+            },
+            {
+              "id": "sydney-opera-house",
+              "name": "Sydney Opera House",
+              "wiki": "Sydney Opera House",
+              "note": "Notice roof forms and explain what happens inside; place it in a living First Nations context."
+            },
+            {
+              "id": "statue-of-liberty",
+              "name": "Statue of Liberty",
+              "wiki": "Statue of Liberty",
+              "note": "Discuss a symbol of welcome without implying laws always welcomed every newcomer equally."
+            },
+            {
+              "id": "petra",
+              "name": "Petra",
+              "wiki": "Petra",
+              "note": "Compare rock-cut buildings and water engineering and place the site in present-day Jordan."
+            }
+          ]
+        },
+        {
+          "id": "places-and-communities-finding-the-way",
+          "name": "Maps and directions",
+          "topics": [
+            {
+              "id": "maps",
+              "name": "Maps",
+              "wiki": "Map",
+              "note": "Use a simple picture map to choose a route and explain why maps leave things out."
+            },
+            {
+              "id": "globes",
+              "name": "Globes",
+              "wiki": "Globe",
+              "note": "Find land and oceans on a globe and compare a curved surface with flat maps."
+            },
+            {
+              "id": "north-south-east-and-west",
+              "name": "North, South, East, and West",
+              "wiki": "Cardinal direction",
+              "note": "Use a map and nearby landmarks rather than assuming north is always at the top."
+            },
+            {
+              "id": "map-scale",
+              "name": "Map Scale",
+              "wiki": "Scale (map)",
+              "note": "Compare distances on a small classroom map without requiring calculation."
+            },
+            {
+              "id": "map-keys-and-symbols",
+              "name": "Map Keys and Symbols",
+              "wiki": "Map symbol",
+              "note": "Make a picture key and notice that different maps use different symbols."
+            },
+            {
+              "id": "comparing-island-sizes",
+              "name": "Comparing Island Sizes",
+              "wiki": "List of islands by area",
+              "note": "Use map scale to compare a few islands and explain why an outline’s size depends on scale."
+            }
+          ]
+        },
+        {
+          "id": "places-and-communities-people-at-work",
+          "name": "People who help a community",
+          "topics": [
+            {
+              "id": "firefighters",
+              "name": "Firefighters",
+              "wiki": "Firefighter",
+              "note": "Describe prevention and rescue jobs; practice adult-led plans rather than firefighting."
+            },
+            {
+              "id": "librarians",
+              "name": "Librarians",
+              "wiki": "Librarian",
+              "note": "Show how librarians help people find stories, information, and community activities."
+            },
+            {
+              "id": "nurses",
+              "name": "Nurses",
+              "wiki": "Nursing",
+              "note": "Show different places nurses work and how they listen and support care without giving medical advice."
+            },
+            {
+              "id": "emergency-medical-teams",
+              "name": "Emergency Medical Teams",
+              "wiki": "Emergency medical technician",
+              "note": "Explain how trained helpers respond; teach children to get a trusted adult or use local emergency guidance."
+            },
+            {
+              "id": "waste-and-recycling-workers",
+              "name": "Waste and Recycling Workers",
+              "wiki": "Waste collector",
+              "note": "Trace a bin’s journey and remind children to stay clear of trucks and moving parts."
+            },
+            {
+              "id": "mail-carriers",
+              "name": "Mail Carriers",
+              "wiki": "Mail carrier",
+              "note": "Trace a letter from address to delivery without asking children to share home addresses."
+            },
+            {
+              "id": "school-counselors",
+              "name": "School Counselors",
+              "wiki": "School counselor",
+              "note": "Explain how a school helper can listen and connect children with support, and that roles vary by school."
+            },
+            {
+              "id": "social-workers",
+              "name": "Social Workers",
+              "wiki": "Social work",
+              "note": "Explain how social workers help families find support without suggesting families need to share private details."
+            }
+          ]
+        },
+        {
+          "id": "places-and-communities-moving-together",
+          "name": "Ways to get around",
+          "topics": [
+            {
+              "id": "public-transport",
+              "name": "Public Transport",
+              "wiki": "Public transport",
+              "note": "Compare sharing a ride with traveling alone and include safety and access needs."
+            },
+            {
+              "id": "buses",
+              "name": "Buses",
+              "wiki": "Bus",
+              "note": "Read a pretend stop and route sign without relying on one city’s symbols."
+            },
+            {
+              "id": "trains",
+              "name": "Trains",
+              "wiki": "Train",
+              "note": "Compare passenger and freight trains and teach observation only from safe designated areas."
+            },
+            {
+              "id": "bicycles",
+              "name": "Bicycles",
+              "wiki": "Bicycle",
+              "note": "Look at pedals, wheels, and routes and leave riding practice to safe places with trusted adults."
+            },
+            {
+              "id": "ferries",
+              "name": "Ferries",
+              "wiki": "Ferry",
+              "note": "Compare crossings with and without bridges and point out life jackets and local crew instructions."
+            },
+            {
+              "id": "airports",
+              "name": "Airports",
+              "wiki": "Airport",
+              "note": "Follow signs and people’s jobs from arriving at the airport to boarding a plane."
+            },
+            {
+              "id": "crossing-the-street",
+              "name": "Crossing the Street",
+              "wiki": "Pedestrian crossing",
+              "note": "Teach children to stop and cross with a trusted adult; local signs, rules, and access needs vary."
+            },
+            {
+              "id": "places-everyone-can-use",
+              "name": "Places Everyone Can Use",
+              "wiki": "Accessibility",
+              "note": "Look for ramps, clear paths, sound cues, and other ways of welcoming different people."
+            }
+          ]
+        },
+        {
+          "id": "places-and-communities-market-day",
+          "name": "Money and sharing resources",
+          "topics": [
+            {
+              "id": "money",
+              "name": "Money",
+              "wiki": "Money",
+              "note": "Use a pretend market to show what money does without asking about family finances."
+            },
+            {
+              "id": "coins",
+              "name": "Coins",
+              "wiki": "Coin",
+              "note": "Compare coins from several places and explain that objects and coins stay out of mouths."
+            },
+            {
+              "id": "paper-and-plastic-money",
+              "name": "Paper and Plastic Money",
+              "wiki": "Banknote",
+              "note": "Look at designs from different countries and note that some banknotes are not paper."
+            },
+            {
+              "id": "trading-without-money",
+              "name": "Trading Without Money",
+              "wiki": "Barter",
+              "note": "Use an imaginary swap to show that both people decide whether an exchange works for them."
+            },
+            {
+              "id": "saving-for-later",
+              "name": "Saving for Later",
+              "wiki": "Saving",
+              "note": "Use pretend tokens to compare using something now with setting some aside, without judging families."
+            },
+            {
+              "id": "goods-and-services",
+              "name": "Goods and Services",
+              "wiki": "Goods and services",
+              "note": "Sort examples of objects people can get and work people do for others."
+            },
+            {
+              "id": "public-libraries",
+              "name": "Public Libraries",
+              "wiki": "Public library",
+              "note": "Show how communities share books and other services, with rules that vary by library."
+            }
+          ]
+        },
+        {
+          "id": "places-and-communities-shared-decisions",
+          "name": "Rules and shared decisions",
+          "topics": [
+            {
+              "id": "local-government",
+              "name": "Local Government",
+              "wiki": "Local government",
+              "note": "Compare who looks after shared places in different local systems without assuming cities all use the same titles."
+            },
+            {
+              "id": "elections",
+              "name": "Elections",
+              "wiki": "Election",
+              "note": "Use a pretend class choice to show voting while noting that real elections follow different rules."
+            },
+            {
+              "id": "mayors",
+              "name": "Mayors",
+              "wiki": "Mayor",
+              "note": "Compare a few jobs a mayor might do and note that some local governments have no mayor."
+            },
+            {
+              "id": "laws",
+              "name": "Laws",
+              "wiki": "Law",
+              "note": "Contrast a household rule with a law and note that laws can change when people organize."
+            },
+            {
+              "id": "democracy",
+              "name": "Democracy",
+              "wiki": "Democracy",
+              "note": "Show voting as one part of shared government alongside participation and rights; systems differ."
+            },
+            {
+              "id": "constitutions",
+              "name": "Constitutions",
+              "wiki": "Constitution",
+              "note": "Introduce a set of basic government rules without suggesting every country puts them in one document."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "celebrations-and-cultures",
+      "name": "Celebrations and Cultures",
+      "blurb": "Explore how people mark special days, remember stories, and welcome one another.",
+      "color": "#855736",
+      "chapters": [
+        {
+          "key": "s1",
+          "label": "Who and where",
+          "labelEs": "Quién y dónde"
+        },
+        {
+          "key": "s2",
+          "label": "When it happens",
+          "labelEs": "Cuándo se celebra"
+        },
+        {
+          "key": "s3",
+          "label": "What people do",
+          "labelEs": "Qué hace la gente"
+        },
+        {
+          "key": "s4",
+          "label": "What it means",
+          "labelEs": "Qué significa"
+        },
+        {
+          "key": "s5",
+          "label": "Ways it varies",
+          "labelEs": "Cómo varía"
+        }
+      ],
+      "groups": [
+        {
+          "id": "celebrations-and-cultures-new-beginnings",
+          "name": "New beginnings",
+          "topics": [
+            {
+              "id": "lunar-new-year",
+              "name": "Lunar New Year",
+              "wiki": "Lunar New Year",
+              "note": "Distinguish traditions such as Tết, Seollal, and Chinese New Year, and note that names and customs differ."
+            },
+            {
+              "id": "nowruz",
+              "name": "Nowruz",
+              "wiki": "Nowruz",
+              "note": "Connect spring and renewal across many communities without presenting one family’s table as universal."
+            },
+            {
+              "id": "songkran",
+              "name": "Songkran",
+              "wiki": "Songkran (Thailand)",
+              "note": "Introduce Thai New Year through respect, family, and water traditions rather than only street water play."
+            },
+            {
+              "id": "rosh-hashanah",
+              "name": "Rosh Hashanah",
+              "wiki": "Rosh Hashanah",
+              "note": "Describe Jewish New Year, reflection, and varied customs without assuming all Jewish families observe alike."
+            },
+            {
+              "id": "matariki",
+              "name": "Matariki",
+              "wiki": "Matariki",
+              "note": "Connect the star cluster with Māori remembrance and renewal, noting iwi variation and other seasonal markers."
+            }
+          ]
+        },
+        {
+          "id": "celebrations-and-cultures-light-and-gathering",
+          "name": "Light and gathering",
+          "topics": [
+            {
+              "id": "diwali",
+              "name": "Diwali",
+              "wiki": "Diwali",
+              "note": "Name distinct Hindu, Jain, and Sikh observances and varied meanings rather than telling one universal story."
+            },
+            {
+              "id": "hanukkah",
+              "name": "Hanukkah",
+              "wiki": "Hanukkah",
+              "note": "Explore the lighting of candles over eight nights without describing it as Jewish Christmas."
+            },
+            {
+              "id": "lantern-festival",
+              "name": "Lantern Festival",
+              "wiki": "Lantern Festival",
+              "note": "Place this festival in Chinese calendar traditions and note that lanterns, riddles, and foods vary."
+            },
+            {
+              "id": "saint-lucia-day",
+              "name": "Saint Lucia Day",
+              "wiki": "Saint Lucy's Day",
+              "note": "Describe candles and songs in several settings and avoid reenacting candle use without adults."
+            },
+            {
+              "id": "kwanzaa",
+              "name": "Kwanzaa",
+              "wiki": "Kwanzaa",
+              "note": "Explain its African American origins and focus on heritage and community; not all Black families observe it."
+            }
+          ]
+        },
+        {
+          "id": "celebrations-and-cultures-faith-and-family",
+          "name": "Faith and family",
+          "topics": [
+            {
+              "id": "ramadan",
+              "name": "Ramadan",
+              "wiki": "Ramadan",
+              "note": "Explain fasting and community meals as parts of a Muslim holy month; young children do not need to try fasting."
+            },
+            {
+              "id": "eid-al-fitr",
+              "name": "Eid al-Fitr",
+              "wiki": "Eid al-Fitr",
+              "note": "Describe celebrating the end of Ramadan and how dates and customs can vary among communities."
+            },
+            {
+              "id": "christmas",
+              "name": "Christmas",
+              "wiki": "Christmas",
+              "note": "Separate Christian religious meanings from varied family and public customs and note that some families do not celebrate."
+            },
+            {
+              "id": "passover",
+              "name": "Passover",
+              "wiki": "Passover",
+              "note": "Explain that the Seder retells the Exodus story in Jewish tradition and that customs differ across communities."
+            },
+            {
+              "id": "vesak",
+              "name": "Vesak",
+              "wiki": "Vesak",
+              "note": "Introduce a Buddhist observance honoring the Buddha and acknowledge that dates and traditions vary."
+            }
+          ]
+        },
+        {
+          "id": "celebrations-and-cultures-season-and-harvest",
+          "name": "Seasons and harvests",
+          "topics": [
+            {
+              "id": "mid-autumn-festival",
+              "name": "Mid-Autumn Festival",
+              "wiki": "Mid-Autumn Festival",
+              "note": "Explore gathering and moon traditions while distinguishing celebrations in different countries."
+            },
+            {
+              "id": "chuseok",
+              "name": "Chuseok",
+              "wiki": "Chuseok",
+              "note": "Introduce Korean harvest and family traditions without assuming everyone travels or observes the same customs."
+            },
+            {
+              "id": "pongal",
+              "name": "Pongal",
+              "wiki": "Pongal (festival)",
+              "note": "Connect the Tamil harvest festival and the dish of the same name, with room for regional and family variation."
+            },
+            {
+              "id": "holi",
+              "name": "Holi",
+              "wiki": "Holi",
+              "note": "Introduce colorful festivities and religious meanings without suggesting children throw powders at others."
+            },
+            {
+              "id": "sukkot",
+              "name": "Sukkot",
+              "wiki": "Sukkot",
+              "note": "Explain the Jewish festival through harvest, shelter, and remembrance, and show that practice varies."
+            }
+          ]
+        },
+        {
+          "id": "celebrations-and-cultures-memory-and-belonging",
+          "name": "Memory and belonging",
+          "topics": [
+            {
+              "id": "dia-de-muertos",
+              "name": "Día de Muertos",
+              "wiki": "Day of the Dead",
+              "note": "Explain remembering people who have died with love; avoid calling it Mexican Halloween."
+            },
+            {
+              "id": "juneteenth",
+              "name": "Juneteenth",
+              "wiki": "Juneteenth",
+              "note": "Date the 1865 announcement in Galveston and explain that freedom came unevenly, not all at once."
+            },
+            {
+              "id": "obon",
+              "name": "Obon",
+              "wiki": "Obon",
+              "note": "Introduce Japanese traditions for remembering ancestors and distinguish regional dates and practices."
+            },
+            {
+              "id": "powwows",
+              "name": "Powwows",
+              "wiki": "Powwow",
+              "note": "Describe living Indigenous gatherings, explain that some are public and some are not, and follow host rules on photos and participation."
+            },
+            {
+              "id": "international-mother-language-day",
+              "name": "International Mother Language Day",
+              "wiki": "International Mother Language Day",
+              "note": "Celebrate home languages and explain its roots in the Bengali Language Movement without describing violence in detail."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "health-and-feelings",
+      "name": "Health and Feelings",
+      "blurb": "Learn what bodies do, how to care for them, and how to handle big feelings together.",
+      "color": "#8C4F55",
+      "chapters": [
+        {
+          "key": "s1",
+          "label": "Get to know it",
+          "labelEs": "Conócelo"
+        },
+        {
+          "key": "s2",
+          "label": "Why it matters",
+          "labelEs": "Por qué importa"
+        },
+        {
+          "key": "s3",
+          "label": "Daily habits",
+          "labelEs": "Hábitos diarios"
+        },
+        {
+          "key": "s4",
+          "label": "Who can help",
+          "labelEs": "Quién puede ayudar"
+        },
+        {
+          "key": "s5",
+          "label": "Try a step",
+          "labelEs": "Prueba un paso"
+        }
+      ],
+      "groups": [
+        {
+          "id": "health-and-feelings-body-team",
+          "name": "Body systems at work",
+          "topics": [
+            {
+              "id": "bones",
+              "name": "Bones",
+              "wiki": "Human skeleton",
+              "note": "Explore how bones support and protect bodies and avoid comparing children by size or ability."
+            },
+            {
+              "id": "muscles",
+              "name": "Muscles",
+              "wiki": "Muscular system",
+              "note": "Show muscles working together and include motions that people can do in different ways."
+            },
+            {
+              "id": "the-heart",
+              "name": "The Heart",
+              "wiki": "Heart",
+              "note": "Follow the heart pumping blood; feeling a pulse is optional and not a health test."
+            },
+            {
+              "id": "lungs",
+              "name": "Lungs",
+              "wiki": "Lung",
+              "note": "Trace a breath and mention that people sometimes use tools or medicine to help them breathe."
+            },
+            {
+              "id": "the-brain",
+              "name": "The Brain",
+              "wiki": "Brain",
+              "note": "Show how it helps with movement, senses, and thinking without assigning whole skills to one side."
+            },
+            {
+              "id": "digestion",
+              "name": "Digestion",
+              "wiki": "Human digestive system",
+              "note": "Follow food from mouth through the digestive system without using shame or gross-out detail."
+            },
+            {
+              "id": "skin",
+              "name": "Skin",
+              "wiki": "Skin",
+              "note": "Describe protection and touch and show examples across a range of skin tones."
+            },
+            {
+              "id": "teeth",
+              "name": "Teeth",
+              "wiki": "Tooth",
+              "note": "Compare different tooth shapes and explain that losing baby teeth happens on different schedules."
+            }
+          ]
+        },
+        {
+          "id": "health-and-feelings-food-and-movement",
+          "name": "Food, rest, and movement",
+          "topics": [
+            {
+              "id": "what-food-does-for-us",
+              "name": "What Food Does for Us",
+              "wiki": "Human nutrition",
+              "note": "Talk about varied foods providing energy and building materials without labeling foods or bodies as good or bad."
+            },
+            {
+              "id": "drinking-water",
+              "name": "Drinking Water",
+              "wiki": "Drinking water",
+              "note": "Explain that water helps bodies work and that access to safe drinking water varies."
+            },
+            {
+              "id": "fiber-in-food",
+              "name": "Fiber in Food",
+              "wiki": "Dietary fiber",
+              "note": "Use familiar beans, grains, fruits, and vegetables without giving intake targets or advice for a medical condition."
+            },
+            {
+              "id": "protein-in-food",
+              "name": "Protein in Food",
+              "wiki": "Protein (nutrient)",
+              "note": "Show different culturally familiar sources of building materials for bodies; no diet rules or targets."
+            },
+            {
+              "id": "food-allergies",
+              "name": "Food Allergies",
+              "wiki": "Food allergy",
+              "note": "Explain why children should tell trusted adults and not share food when a friend has an allergy."
+            },
+            {
+              "id": "moving-our-bodies",
+              "name": "Moving Our Bodies",
+              "wiki": "Exercise",
+              "note": "Offer varied ways to move for pleasure and well-being, including seated and supported movement."
+            },
+            {
+              "id": "sleep-and-rest",
+              "name": "Sleep and Rest",
+              "wiki": "Sleep",
+              "note": "Describe rest as helpful for body and attention without blaming children for sleep difficulties."
+            },
+            {
+              "id": "the-bodys-daily-clock",
+              "name": "The Body’s Daily Clock",
+              "wiki": "Circadian rhythm",
+              "note": "Use light and familiar routines as clues, not as rules that fit every family or schedule."
+            }
+          ]
+        },
+        {
+          "id": "health-and-feelings-clean-and-cared-for",
+          "name": "Daily care",
+          "topics": [
+            {
+              "id": "washing-hands",
+              "name": "Washing Hands",
+              "wiki": "Hand washing",
+              "note": "Describe ordinary soap and water, including after using the toilet and before eating."
+            },
+            {
+              "id": "brushing-teeth",
+              "name": "Brushing Teeth",
+              "wiki": "Tooth brushing",
+              "note": "Describe gentle brushing with caregiver help and avoid personalized dental advice."
+            },
+            {
+              "id": "cleaning-between-teeth",
+              "name": "Cleaning Between Teeth",
+              "wiki": "Dental floss",
+              "note": "Explain how adults can help clean between teeth without inviting children to use unfamiliar tools alone."
+            },
+            {
+              "id": "bathing-and-washing",
+              "name": "Bathing and Washing",
+              "wiki": "Bathing",
+              "note": "Talk about washing sweat and dirt while respecting cultures, privacy, and different body needs."
+            },
+            {
+              "id": "nose-and-tissue-care",
+              "name": "Nose and Tissue Care",
+              "wiki": "Nose blowing",
+              "note": "Introduce gentle nose care, tissues, and handwashing without treatment instructions."
+            },
+            {
+              "id": "gear-that-helps-protect",
+              "name": "Gear That Helps Protect",
+              "wiki": "Personal protective equipment",
+              "note": "Compare familiar helmets and other gear by purpose, without suggesting gear makes risky play safe."
+            },
+            {
+              "id": "sun-protection",
+              "name": "Sun Protection",
+              "wiki": "Sunscreen",
+              "note": "Put adult-applied sunscreen alongside shade, clothing, and hats, without relying on watching skin change color."
+            },
+            {
+              "id": "vaccines",
+              "name": "Vaccines",
+              "wiki": "Vaccination",
+              "note": "Explain that vaccines help bodies practice recognizing germs and direct personal questions to caregivers and health workers."
+            }
+          ]
+        },
+        {
+          "id": "health-and-feelings-safe-places",
+          "name": "Safe choices and trusted help",
+          "topics": [
+            {
+              "id": "home-fire-safety",
+              "name": "Home Fire Safety",
+              "wiki": "Fire safety",
+              "note": "Plan getting out and meeting a trusted adult outside; never go back in for belongings."
+            },
+            {
+              "id": "being-safe-near-water",
+              "name": "Being Safe Near Water",
+              "wiki": "Water safety",
+              "note": "Emphasize close adult supervision and that floating toys are not lifesaving gear."
+            },
+            {
+              "id": "bike-helmets",
+              "name": "Bike Helmets",
+              "wiki": "Bicycle helmet",
+              "note": "Focus on a trusted adult helping with fit and safe routes, not a guarantee against injury."
+            },
+            {
+              "id": "getting-help-when-someone-is-hurt",
+              "name": "Getting Help When Someone Is Hurt",
+              "wiki": "First aid",
+              "note": "Teach children to alert an adult and follow local emergency guidance, not to attempt procedures."
+            },
+            {
+              "id": "things-adults-keep-out-of-reach",
+              "name": "Things Adults Keep Out of Reach",
+              "wiki": "Childproofing",
+              "note": "Explain that children never taste unknown pills or liquids and should tell an adult if they find them."
+            },
+            {
+              "id": "calling-for-emergency-help",
+              "name": "Calling for Emergency Help",
+              "wiki": "Emergency telephone number",
+              "note": "Use pretend practice and the local number; never have children dial for practice or publish private addresses."
+            },
+            {
+              "id": "my-body-and-my-boundaries",
+              "name": "My Body and My Boundaries",
+              "wiki": "Bodily integrity",
+              "note": "Explain that children can tell trusted adults about unsafe or confusing touch and are never to blame."
+            },
+            {
+              "id": "staying-safe-online",
+              "name": "Staying Safe Online",
+              "wiki": "Internet safety",
+              "note": "Encourage children to ask a trusted adult before sharing information or answering unknown messages."
+            }
+          ]
+        },
+        {
+          "id": "health-and-feelings-feelings-and-friends",
+          "name": "Feelings and friendship",
+          "topics": [
+            {
+              "id": "naming-feelings",
+              "name": "Naming Feelings",
+              "wiki": "Emotion",
+              "note": "Show that people can feel several things at once and may show the same feeling differently."
+            },
+            {
+              "id": "feeling-angry",
+              "name": "Feeling Angry",
+              "wiki": "Anger",
+              "note": "Separate feelings from actions and practice getting space or help instead of hurting someone."
+            },
+            {
+              "id": "feeling-scared",
+              "name": "Feeling Scared",
+              "wiki": "Fear",
+              "note": "Normalize fear, suggest a trusted adult, and do not require children to share scary experiences."
+            },
+            {
+              "id": "feeling-sad",
+              "name": "Feeling Sad",
+              "wiki": "Sadness",
+              "note": "Describe ways to seek comfort without setting a timetable for feeling better."
+            },
+            {
+              "id": "noticing-how-others-feel",
+              "name": "Noticing How Others Feel",
+              "wiki": "Empathy",
+              "note": "Practice asking rather than assuming what someone feels or needs."
+            },
+            {
+              "id": "being-a-friend",
+              "name": "Being a Friend",
+              "wiki": "Friendship",
+              "note": "Show shared play, listening, and repair without requiring anyone to share hugs or private things."
+            },
+            {
+              "id": "taking-turns",
+              "name": "Taking Turns",
+              "wiki": "Turn-taking",
+              "note": "Practice turns in games and conversation with room for different communication styles."
+            },
+            {
+              "id": "when-someone-keeps-being-mean",
+              "name": "When Someone Keeps Being Mean",
+              "wiki": "Bullying",
+              "note": "Distinguish bullying from ordinary disagreement and show how to seek help without blaming the targeted child."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arts-and-music",
+      "name": "Arts and Music",
+      "blurb": "Play with marks, materials, sounds, and movement to tell stories and share ideas.",
+      "color": "#704E87",
+      "chapters": [
+        {
+          "key": "s1",
+          "label": "Notice",
+          "labelEs": "Observa"
+        },
+        {
+          "key": "s2",
+          "label": "Materials",
+          "labelEs": "Materiales"
+        },
+        {
+          "key": "s3",
+          "label": "How it’s made",
+          "labelEs": "Cómo se hace"
+        },
+        {
+          "key": "s4",
+          "label": "Try an idea",
+          "labelEs": "Prueba una idea"
+        },
+        {
+          "key": "s5",
+          "label": "Look or listen",
+          "labelEs": "Mira o escucha"
+        }
+      ],
+      "groups": [
+        {
+          "id": "arts-and-music-marks-and-colors",
+          "name": "Marks and colors",
+          "topics": [
+            {
+              "id": "drawing",
+              "name": "Drawing",
+              "wiki": "Drawing",
+              "note": "Make different lines and marks to show an idea without ranking drawings by realism."
+            },
+            {
+              "id": "painting",
+              "name": "Painting",
+              "wiki": "Painting",
+              "note": "Compare ways paint can be applied using age-appropriate washable materials."
+            },
+            {
+              "id": "collage",
+              "name": "Collage",
+              "wiki": "Collage",
+              "note": "Arrange and layer safe paper shapes to tell a story without requiring a particular picture."
+            },
+            {
+              "id": "printmaking",
+              "name": "Printmaking",
+              "wiki": "Printmaking",
+              "note": "Explore repeating a mark with a safe stamp instead of sharp tools or chemicals."
+            },
+            {
+              "id": "mixing-colors",
+              "name": "Mixing Colors",
+              "wiki": "Color theory",
+              "note": "Compare mixing paint with mixing light and avoid suggesting the same primaries apply to both."
+            }
+          ]
+        },
+        {
+          "id": "arts-and-music-shapes-and-materials",
+          "name": "Shapes and materials",
+          "topics": [
+            {
+              "id": "sculpture",
+              "name": "Sculpture",
+              "wiki": "Sculpture",
+              "note": "Notice how an artwork looks from several sides and model it with safe soft materials."
+            },
+            {
+              "id": "art-from-clay",
+              "name": "Art from Clay",
+              "wiki": "Ceramic art",
+              "note": "Compare shaping and decorating with kiln firing done only by trained adults."
+            },
+            {
+              "id": "paper-folding",
+              "name": "Paper Folding",
+              "wiki": "Origami",
+              "note": "Try simple folds and acknowledge Japanese origami alongside other paper-folding traditions."
+            },
+            {
+              "id": "weaving",
+              "name": "Weaving",
+              "wiki": "Weaving",
+              "note": "Try wide paper strips over and under and acknowledge weaving traditions across many cultures."
+            },
+            {
+              "id": "mosaics",
+              "name": "Mosaics",
+              "wiki": "Mosaic",
+              "note": "Create an image from paper pieces; look at historic stone or glass mosaics without using sharp pieces."
+            }
+          ]
+        },
+        {
+          "id": "arts-and-music-sound-makers",
+          "name": "Making music",
+          "topics": [
+            {
+              "id": "rhythm",
+              "name": "Rhythm",
+              "wiki": "Rhythm",
+              "note": "Clap or tap a pattern and notice spaces between sounds without requiring everybody to keep pace."
+            },
+            {
+              "id": "fast-and-slow-music",
+              "name": "Fast and Slow Music",
+              "wiki": "Tempo",
+              "note": "Try the same pattern at different tempos and distinguish speed from loudness."
+            },
+            {
+              "id": "melody",
+              "name": "Melody",
+              "wiki": "Melody",
+              "note": "Hum or trace a tune’s ups and downs without requiring singing aloud."
+            },
+            {
+              "id": "percussion-instruments",
+              "name": "Percussion Instruments",
+              "wiki": "Percussion instrument",
+              "note": "Compare striking, shaking, and scraping sounds with attention to comfortable listening levels."
+            },
+            {
+              "id": "orchestras",
+              "name": "Orchestras",
+              "wiki": "Orchestra",
+              "note": "Listen for groups of instruments and compare ensembles without making one tradition the standard."
+            }
+          ]
+        },
+        {
+          "id": "arts-and-music-stories-in-motion",
+          "name": "Story, stage, and movement",
+          "topics": [
+            {
+              "id": "dance",
+              "name": "Dance",
+              "wiki": "Dance",
+              "note": "Offer seated or standing ways to explore shape and movement and note that dances have different meanings."
+            },
+            {
+              "id": "puppets",
+              "name": "Puppets",
+              "wiki": "Puppetry",
+              "note": "Compare moving a puppet by hand, strings, or shadow; treat distinct traditions as their own arts."
+            },
+            {
+              "id": "theatre",
+              "name": "Theatre",
+              "wiki": "Theatre",
+              "note": "Explain how people on stage and behind it create an imagined story or event together."
+            },
+            {
+              "id": "telling-a-story-without-words",
+              "name": "Telling a Story Without Words",
+              "wiki": "Mime artist",
+              "note": "Use gesture and expression without assuming there is one universal meaning for a gesture."
+            },
+            {
+              "id": "telling-stories",
+              "name": "Telling Stories",
+              "wiki": "Storytelling",
+              "note": "Compare oral, signed, and written stories while respecting community rules about who can share some stories."
+            }
+          ]
+        },
+        {
+          "id": "arts-and-music-making-and-sharing",
+          "name": "Making and sharing ideas",
+          "topics": [
+            {
+              "id": "illustration",
+              "name": "Illustration",
+              "wiki": "Illustration",
+              "note": "Show how pictures can add information or mood alongside words, not only repeat them."
+            },
+            {
+              "id": "animation",
+              "name": "Animation",
+              "wiki": "Animation",
+              "note": "Follow how small changes across successive drawings can look like movement."
+            },
+            {
+              "id": "photographs-as-art",
+              "name": "Photographs as Art",
+              "wiki": "Photograph",
+              "note": "Compare framing from different viewpoints and ask permission before taking anyone’s picture."
+            },
+            {
+              "id": "architecture",
+              "name": "Architecture",
+              "wiki": "Architecture",
+              "note": "Notice how shapes, spaces, and entrances can work for different users and needs."
+            },
+            {
+              "id": "art-museums",
+              "name": "Art Museums",
+              "wiki": "Art museum",
+              "note": "Explore how displays invite looking and questions; mention that museums can have gaps in whose art they show."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "Technology",
+      "blurb": "Explore tools people make to solve problems, from turning gears to sharing information.",
+      "color": "#4F608C",
+      "chapters": [
+        {
+          "key": "s1",
+          "label": "Meet the tool",
+          "labelEs": "Conoce la herramienta"
+        },
+        {
+          "key": "s2",
+          "label": "The job",
+          "labelEs": "Su función"
+        },
+        {
+          "key": "s3",
+          "label": "How it works",
+          "labelEs": "Cómo funciona"
+        },
+        {
+          "key": "s4",
+          "label": "Use it wisely",
+          "labelEs": "Úsala con cuidado"
+        },
+        {
+          "key": "s5",
+          "label": "What’s next",
+          "labelEs": "Qué sigue"
+        }
+      ],
+      "groups": [
+        {
+          "id": "technology-designed-to-help",
+          "name": "Designing helpful tools",
+          "topics": [
+            {
+              "id": "what-is-technology",
+              "name": "What Is Technology?",
+              "wiki": "Technology",
+              "note": "Compare a pencil and a computer to show that technology can be simple or digital."
+            },
+            {
+              "id": "design-try-improve",
+              "name": "Design, Try, Improve",
+              "wiki": "Engineering design process",
+              "note": "Build a paper model, notice what worked, and try another version without requiring one correct solution."
+            },
+            {
+              "id": "first-try-models",
+              "name": "First Try Models",
+              "wiki": "Prototype",
+              "note": "Compare a quick model and a finished tool; simple models help people test one idea at a time."
+            },
+            {
+              "id": "tools-that-support-access",
+              "name": "Tools That Support Access",
+              "wiki": "Assistive technology",
+              "note": "Show captions, communication devices, or mobility tools as options that users choose for their needs."
+            },
+            {
+              "id": "designing-for-reuse-and-recycling",
+              "name": "Designing for Reuse and Recycling",
+              "wiki": "Recycling",
+              "note": "Compare reuse and recycling and explain that local programs accept different materials."
+            }
+          ]
+        },
+        {
+          "id": "technology-inside-machines",
+          "name": "Inside digital machines",
+          "topics": [
+            {
+              "id": "computers",
+              "name": "Computers",
+              "wiki": "Computer",
+              "note": "Trace input, processing, and output using a familiar noncommercial example."
+            },
+            {
+              "id": "keyboards",
+              "name": "Keyboards",
+              "wiki": "Computer keyboard",
+              "note": "Compare types of keyboards and other input options without assuming all users type or all layouts match."
+            },
+            {
+              "id": "touchscreens",
+              "name": "Touchscreens",
+              "wiki": "Touchscreen",
+              "note": "Describe sensing a touch rather than guessing what someone wants and compare other access options."
+            },
+            {
+              "id": "saving-digital-information",
+              "name": "Saving Digital Information",
+              "wiki": "Computer data storage",
+              "note": "Compare saving a drawing with keeping a paper copy and distinguish local and remote storage."
+            },
+            {
+              "id": "programs",
+              "name": "Programs",
+              "wiki": "Computer program",
+              "note": "Follow an ordered set of instructions using an off-screen example and discuss checking an unexpected result."
+            }
+          ]
+        },
+        {
+          "id": "technology-signal-trails",
+          "name": "Sending and finding information",
+          "topics": [
+            {
+              "id": "the-internet",
+              "name": "The Internet",
+              "wiki": "Internet",
+              "note": "Picture networks passing information and distinguish the internet from individual sites or services."
+            },
+            {
+              "id": "web-pages-and-links",
+              "name": "Web Pages and Links",
+              "wiki": "World Wide Web",
+              "note": "Follow an imaginary link trail and ask a trusted adult when a page is unfamiliar."
+            },
+            {
+              "id": "radio-signals",
+              "name": "Radio Signals",
+              "wiki": "Radio",
+              "note": "Trace a message from transmitter to receiver without showing how to intercept private communication."
+            },
+            {
+              "id": "satellites-that-pass-messages",
+              "name": "Satellites That Pass Messages",
+              "wiki": "Communications satellite",
+              "note": "Follow a signal to a satellite and back, without suggesting every call or message uses one."
+            },
+            {
+              "id": "finding-a-location-by-satellite",
+              "name": "Finding a Location by Satellite",
+              "wiki": "Satellite navigation",
+              "note": "Show how a receiver uses multiple signals and remind children not to share location publicly."
+            }
+          ]
+        },
+        {
+          "id": "technology-helpers-that-follow-rules",
+          "name": "Machines that follow instructions",
+          "topics": [
+            {
+              "id": "robots",
+              "name": "Robots",
+              "wiki": "Robot",
+              "note": "Notice sensors, movement, and controls without saying that robots feel or think like people."
+            },
+            {
+              "id": "sensors",
+              "name": "Sensors",
+              "wiki": "Sensor",
+              "note": "Compare a light sensor with human senses and note that sensors can make mistakes or miss things."
+            },
+            {
+              "id": "step-by-step-instructions",
+              "name": "Step-by-Step Instructions",
+              "wiki": "Algorithm",
+              "note": "Try directions for sorting colored blocks, and test what happens when two blocks are alike."
+            },
+            {
+              "id": "artificial-intelligence",
+              "name": "Artificial Intelligence",
+              "wiki": "Artificial intelligence",
+              "note": "Explain that some tools find patterns and can make mistakes; children should check important answers with trusted adults."
+            },
+            {
+              "id": "printing-a-shape-in-layers",
+              "name": "Printing a Shape in Layers",
+              "wiki": "3D printing",
+              "note": "Compare a stacked paper model with a printed object; real printers need appropriate adult supervision."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

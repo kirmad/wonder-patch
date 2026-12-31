@@ -1,0 +1,114 @@
+{
+  "digest": "9d3bcea38add37deebff0946b314b32b9c76eb0a1eaca455e98ee4b42be2080f",
+  "entries": {
+    "tsintaosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Tsintaosaurus overview (Wikipedia REST summary)",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Tsintaosaurus"
+        },
+        {
+          "title": "Prieto-Marquez and Wagner (2013): The 'Unicorn' Dinosaur That Wasn't",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0082268"
+        },
+        {
+          "title": "Parasaurolophus: comparative feeding and crest-acoustics evidence",
+          "url": "https://en.wikipedia.org/wiki/Parasaurolophus"
+        }
+      ],
+      "fixes": [
+        "Qualified the Level 2 hollow crest and air route as a reconstruction, consistent with the missing anatomy and explicit hypotheses in Prieto-Marquez and Wagner (2013).",
+        "Added a separately read comparative source for packed chewing teeth and possible acoustic effects; Parasaurolophus evidence is not treated as a recording of Tsintaosaurus calls.",
+        "Replaced anatomically nonsensical quiz distractors with misconceptions about sound and the hollow crest; retained the supported answer."
+      ],
+      "uncertain": [
+        "The 2013 study supports a broader crest built from nasal and front upper-jaw bones, but its complete outline and internal air route remain reconstructed.",
+        "Possible effects on calls are comparative inferences; the exact sounds and growth-related changes in the air passage are unknown."
+      ],
+      "level1Differences": []
+    },
+    "velafrons": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Velafrons: anatomy, discovery, growth, and stratigraphic position",
+          "url": "https://en.wikipedia.org/wiki/Velafrons"
+        },
+        {
+          "title": "Gates and colleagues (2007): Velafrons coahuilensis description (OpenAlex-indexed abstract)",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1671%2F0272-4634%282007%2927%5B917%3AVCANLH%5D2.0.CO%3B2"
+        },
+        {
+          "title": "Parasaurolophus: comparative feeding and crest-acoustics evidence",
+          "url": "https://en.wikipedia.org/wiki/Parasaurolophus"
+        }
+      ],
+      "fixes": [
+        "Used juvenile in Level 3 and its glossary to match the original description's abstract, without implying a precisely established near-adult growth stage.",
+        "Scoped the approximately 73.5-million-year estimate to the fossil-bearing rocks rather than making it sound like the entire formation formed at once.",
+        "Added comparative support for feeding and possible acoustic effects, keeping Velafrons calls explicitly unknown.",
+        "Replaced implausible reconstruction and growth-question distractors while preserving varied answer positions and reasoning-based Level 3 questions."
+      ],
+      "uncertain": [
+        "The original description's abstract confirms incomplete crest development and an unusually large immature skull; adult crest proportions and final body size remain unresolved.",
+        "The approximately 335-meter stratigraphic position was checked in the Wikipedia account; the original description was independently read as an indexed abstract, not full text."
+      ],
+      "level1Differences": []
+    },
+    "acristavus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Acristavus: specimens, diagnostic anatomy, and classification",
+          "url": "https://en.wikipedia.org/wiki/Acristavus"
+        },
+        {
+          "title": "Freedman Fowler and Horner (2015): A New Brachylophosaurin Hadrosaur with an Intermediate Nasal Crest",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0141304"
+        },
+        {
+          "title": "Parasaurolophus: comparative evidence for hadrosaur feeding",
+          "url": "https://en.wikipedia.org/wiki/Parasaurolophus"
+        }
+      ],
+      "fixes": [
+        "Added a separately read comparative reference for the plant-processing teeth described in both levels.",
+        "Replaced implausible age and ancestry distractors with recognizable misconceptions about growth, evolutionary relationships, and evaluating conflicting dates.",
+        "Refocused the unresolved Level 3 question on whether Acristavus itself was ancestral, preserving the 2015 paper's distinction between a proposed lineage and proven descent."
+      ],
+      "uncertain": [
+        "The Wikipedia account repeats approximately 79 million years for the Montana specimen, while Freedman Fowler and Horner (2015) place the lower Two Medicine Acristavus beds at approximately 81-80 million years; Level 3 appropriately attributes both estimates.",
+        "The crest sequence is consistent with the evolutionary hypothesis in the 2015 study but does not demonstrate direct ancestry among the named species."
+      ],
+      "level1Differences": [
+        "Review Level 1 s4's unqualified statement that the Montana find dates to about 79 million years ago. Freedman Fowler and Horner (2015), Abstract and Background, place the Montana Acristavus beds at approximately 81-80 million years. Revise the date to reflect that published estimate or explicitly acknowledge the differing estimates; do not confuse it with the separately dated Utah specimen. Level 1 was left unchanged."
+      ]
+    },
+    "adelolophus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Adelolophus: preserved maxilla, diagnostic ridge, and relationships",
+          "url": "https://en.wikipedia.org/wiki/Adelolophus"
+        },
+        {
+          "title": "Hutchison and Holroyd (2016): Fauna and setting of the Adelolophus hutchisoni type locality (OpenAlex-indexed abstract)",
+          "url": "https://api.openalex.org/works/https://doi.org/10.5070/P9331031196"
+        },
+        {
+          "title": "Parasaurolophus: comparative evidence for hadrosaur feeding",
+          "url": "https://en.wikipedia.org/wiki/Parasaurolophus"
+        }
+      ],
+      "fixes": [
+        "Added a separately read comparative reference for packed plant-processing teeth; retained the distinction between preserved jaw features and feeding inferred from relatives."
+      ],
+      "uncertain": [
+        "Only the broken right maxilla can confidently be assigned to Adelolophus; nearby body bones cannot establish its body length or crest shape.",
+        "The publisher landing page returned HTTP 403. The independently read OpenAlex-indexed primary abstract confirms the low upper-member locality and associated fish and turtles; anatomical details were independently checked in the Wikipedia account."
+      ],
+      "level1Differences": []
+    }
+  }
+}

@@ -1,0 +1,141 @@
+.pp-controls { max-width: 816px; margin: 0 auto 28px; }
+.pp-controls h1 { margin: 8px 0 4px; }
+.pp-controls p { margin: 0; color: var(--soft); }
+.pp-link { display: inline-block; padding: 6px 0; font-size: .9rem; }
+.pp-controls nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0; }
+.pp-controls nav a { display: inline-flex; align-items: center; min-height: 48px; padding: 4px 14px; border: 2px solid var(--line); border-radius: 10px; background: var(--card); text-decoration: none; font-size: .95rem; }
+.pp-controls nav a:hover { border-color: var(--ink); }
+.pp-controls nav a[aria-current] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.pp-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.pp-actions button { min-height: 72px; padding: 10px 28px; border: 3px solid var(--ink); border-radius: 14px; background: var(--card); font-weight: bold; font-size: 1.35rem; }
+.pp-actions .pp-print { background: var(--sun); }
+.pp-actions button:disabled { opacity: .6; cursor: wait; }
+.pp-controls .pp-status { min-height: 1.5em; margin-top: 8px; color: var(--ink); font-weight: bold; }
+.pp-controls .pp-tip { font-size: .9rem; }
+
+/* Every measurement inside a sheet is in inches or points so the preview and paper match. */
+.pp-stage { display: grid; justify-content: center; gap: 28px; }
+.pp-sheet { zoom: var(--pp-zoom, 1); width: 8.5in; height: 11in; padding: .5in .55in; background: #fff; box-shadow: 0 2px 14px #3b254930; }
+.pp-in { width: 7.4in; height: 10in; display: flex; flex-direction: column; color: var(--ink); font: 14pt/1.4 "Trebuchet MS", "Segoe UI", sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.pp-top { flex: none; display: flex; align-items: center; justify-content: space-between; gap: .3in; height: .4in; margin-bottom: .12in; }
+.pp-brand { display: flex; align-items: center; gap: .08in; font: bold 12pt Georgia, serif; }
+.pp-brand svg { width: .3in; height: .3in; }
+.pp-name { display: flex; align-items: flex-end; gap: .1in; font-size: 13pt; line-height: 1; }
+.pp-name i { width: 3in; height: .34in; border-bottom: 1.5pt solid var(--ink); }
+.pp-body { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: .16in; }
+.pp-body > * { flex: none; }
+.pp-fit { font-size: calc(var(--pp-size, 15pt) * var(--pp-fit, 1)); }
+.pp-in p, .pp-in dl, .pp-in dd, .pp-in ul, .pp-in ol { margin: 0; padding: 0; }
+.pp-in ul, .pp-in ol { list-style: none; }
+.pp-in p, .pp-in dd, .pp-in h1, .pp-in h2, .pp-in li { overflow-wrap: anywhere; }
+.pp-in h1 { font-size: 2.3em; line-height: 1.08; }
+.pp-in h2 { font-size: 1.3em; line-height: 1.2; margin-bottom: .25em; }
+.pp-foot { flex: none; padding-top: .08in; font-size: 7pt; line-height: 1.3; color: var(--soft); }
+.pp-num { height: 1.3em; overflow: hidden; font-size: 8.5pt; text-align: right; text-overflow: ellipsis; white-space: nowrap; }
+.pp-credit { color: var(--soft); }
+.pp-title > p { color: var(--coral-dark); font-weight: bold; line-height: 1.3; }
+.pp-patch { width: .85em; height: .85em; margin-right: .35em; vertical-align: -.06em; }
+.pp-how { font-size: .95em; }
+
+.pp-pic { display: grid; grid-template: 100% / 100%; place-items: center; border-radius: .14in; }
+.pp-pic img { display: block; max-width: 100%; max-height: 100%; border-radius: .14in; }
+.pp-alt { display: none; }
+.pp-nopic { border: 2pt solid var(--tint); }
+.pp-nopic img { display: none; }
+.pp-nopic .pp-alt { display: grid; place-items: center; width: 100%; height: 100%; font-size: 80pt; line-height: 1; }
+.pp-alt i { font-style: normal; }
+
+.pp-facts { border-top: 1.5pt solid var(--ink); }
+.pp-facts div { padding: .3em 0; border-bottom: .75pt solid var(--ink); line-height: 1.3; }
+.pp-facts dt { font-weight: bold; }
+.pp-lead { display: grid; grid-template-columns: 4.1in 1fr; gap: .25in; align-items: start; }
+.pp-lead .pp-pic { justify-items: start; height: calc(2.9in * var(--pp-fit, 1)); }
+
+.pp-article .pp-body { --pp-size: 16pt; gap: .2in; }
+.pp-chapter p { line-height: 1.5; }
+.pp-more { font-size: .8em; color: var(--soft); }
+.pp-gloss dl div { margin-bottom: .2em; line-height: 1.35; }
+.pp-gloss dt, .pp-gloss dd { display: inline; }
+.pp-gloss dt { font-weight: bold; color: var(--coral-dark); }
+.pp-gloss dt::after { content: ": "; }
+.pp-source { font-size: 11pt; }
+
+.pp-four { display: grid; grid-template-columns: 1fr 1fr; gap: .16in .3in; line-height: 1.35; }
+.pp-four p { margin-bottom: .25em; }
+.pp-wow { border: 3pt solid var(--sun); border-radius: .16in; padding: .12in .18in; }
+.pp-wow p { font-size: 1.15em; line-height: 1.3; }
+
+.pp-draw div { height: calc(3in * var(--pp-fit, 1)); border: 2pt solid var(--ink); border-radius: .16in; }
+.pp-bank b { display: inline-block; margin-left: .12in; padding: 0 .14in; border: 1.5pt solid var(--ink); border-radius: .1in; }
+.pp-gaps dl div { display: grid; grid-template-columns: .75in 1fr; gap: .1in; align-items: baseline; margin-top: .08in; line-height: 1.6; }
+.pp-gaps dt { font-weight: bold; color: var(--coral-dark); }
+.pp-gap { display: inline-block; width: 1.5in; height: 1.3em; margin: 0 .05in; vertical-align: -.15em; border-bottom: 1.5pt solid var(--ink); }
+.pp-wide { width: 5.5in; }
+.pp-lines { display: grid; gap: .16in; margin-top: .08in; }
+.pp-line { position: relative; height: calc(.52in * var(--pp-fit, 1)); border-top: .75pt solid #a9b8f5; border-bottom: 1.5pt solid var(--ink); }
+.pp-line::after { content: ""; position: absolute; inset: 50% 0 auto; border-top: 1pt dashed #a9b8f5; }
+
+.pp-grid { display: block; width: calc(6in * var(--pp-fit, 1)); height: calc(6in * var(--pp-fit, 1)); margin: 0 auto; }
+.pp-grid text { font: 27px "Trebuchet MS", "Segoe UI", sans-serif; text-anchor: middle; }
+.pp-grid text[font-weight] { font-weight: bold; }
+.pp-in .pp-words { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: .03in .3in; padding: 0 .3in; font-weight: bold; }
+
+.pp-headpic { display: grid; grid-template-columns: 1fr 2in; gap: .25in; align-items: center; }
+.pp-headpic .pp-pic { height: 1.45in; }
+.pp-headpic .pp-alt { font-size: 50pt; }
+.pp-in .pp-quiz { display: grid; gap: .28in; counter-reset: q; }
+.pp-quiz > li { counter-increment: q; break-inside: avoid; }
+.pp-quiz h2::before { content: counter(q) ". "; color: var(--coral-dark); }
+.pp-quiz ul { display: grid; gap: .1in; padding-left: .3in; }
+.pp-quiz ul li, .pp-answers li p:first-of-type { display: flex; align-items: center; gap: .15in; font-size: 1.1em; line-height: 1.25; }
+.pp-quiz i { flex: none; display: grid; place-items: center; width: .4in; height: .4in; border: 1.5pt solid var(--ink); border-radius: 50%; font-style: normal; font-size: 13pt; }
+.pp-answers p { margin-bottom: .06in; }
+.pp-answers li p:last-child { padding-left: .55in; }
+.pp-score { margin-top: auto; }
+.pp-score div { display: flex; gap: .3in; margin-top: .1in; }
+.pp-score .pp-patch { width: 1in; height: 1in; margin: 0; overflow: visible; }
+.pp-score .pp-patch * { fill: #fff; stroke: var(--ink); stroke-width: .6; }
+
+.pp-cards .pp-body { gap: .1in; }
+.pp-cards .pp-how { font-size: 11.5pt; }
+.pp-card { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); height: 2.62in; border: 1.5pt dashed var(--ink); }
+.pp-card::after { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; border-left: 1pt dotted var(--soft); }
+.pp-front { display: flex; flex-direction: column; min-height: 0; padding: .13in; }
+.pp-front .pp-pic { flex: none; height: 1.72in; padding-bottom: .06in; border-bottom: 5pt solid var(--tint); border-radius: 0; }
+.pp-front > .pp-fit { --pp-size: 14pt; height: .64in; padding-top: .07in; text-align: center; line-height: 1.15; }
+.pp-front h2, .pp-back h2 { margin: 0; font-size: 1.15em; line-height: 1.1; }
+.pp-front p { font-size: .75em; color: var(--soft); }
+.pp-back { --pp-size: 12.5pt; min-width: 0; height: 2.57in; border: solid transparent; border-width: .11in .16in; }
+.pp-back .pp-facts { margin-top: .06in; }
+.pp-back .pp-facts div { display: grid; grid-template-columns: 4.6em 1fr; padding: .2em 0; line-height: 1.22; }
+.pp-in .pp-fun { margin-top: .07in; line-height: 1.25; }
+.pp-cards .pp-foot { font-size: 6pt; line-height: 1.2; }
+
+.pp-puppet { display: flex; flex-direction: column; align-items: center; }
+.pp-cut { padding: .13in; border: 2pt dashed var(--ink); border-radius: 27% 31% 29% 33% / 33% 29% 35% 31%; }
+.pp-cut .pp-pic { height: calc(4.1in * var(--pp-fit, 1)); aspect-ratio: var(--pp-ratio, 1.33); border-radius: 26% 30% 28% 32% / 32% 28% 34% 30%; }
+.pp-cut img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; border-radius: inherit; }
+.pp-cut .pp-nopic { border: 0; }
+.pp-cut .pp-alt { font: 17pt/1.4 Georgia, serif; text-align: center; color: var(--soft); padding: 0 .6in; }
+.pp-tab { position: relative; width: 2.9in; margin-top: -2.5pt; padding: .06in .1in .1in; border: 2pt dashed var(--ink); border-top: 2.5pt solid #fff; border-radius: 0 0 .2in .2in; background: #fff; text-align: center; font: bold 12pt/1.2 Georgia, serif; }
+.pp-tab small { display: block; font: 9pt "Trebuchet MS", "Segoe UI", sans-serif; color: var(--soft); }
+.pp-in .pp-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: .2in; counter-reset: s; font-size: .85em; line-height: 1.25; }
+.pp-steps li { counter-increment: s; display: flex; gap: .1in; }
+.pp-steps li::before { content: counter(s); font: bold 2em/1 Georgia, serif; color: var(--coral-dark); }
+.pp-tale p { line-height: 1.3; }
+.pp-tale i { display: block; height: calc(.36in * var(--pp-fit, 1)); margin-bottom: .06in; border-bottom: 1.5pt solid var(--ink); }
+
+.pp-cite p { padding: .16in .16in .16in .66in; text-indent: -.5in; border: 2pt solid var(--ink); border-radius: .14in; font: 1.1em/1.7 Georgia, serif; }
+.pp-cite p i { font-style: italic; }
+.pp-sheet .pp-facts dd { min-width: 0; }
+.pp-note { font-size: .9em; color: var(--soft); }
+
+@page { margin: .4in; }
+@media print {
+  /* Leaves only the printable, its pages and the elements around them. */
+  body:has(.pp-root) :not(:has(.pp-root), .pp-root, .pp-root *), .pp-controls { display: none !important; }
+  html:has(.pp-root), body:has(.pp-root), :has(> .pp-root) { display: block; width: auto; max-width: none; min-height: 0; margin: 0; padding: 0; background: #fff; }
+  .pp-stage { display: block; }
+  .pp-sheet { zoom: 1; width: 7.4in; height: 10in; margin: 0 auto; padding: 0; box-shadow: none; break-after: page; break-inside: avoid; }
+  .pp-sheet:last-child { break-after: auto; }
+}

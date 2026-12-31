@@ -1,0 +1,94 @@
+{
+  "digest": "95575810e63a60a9b4e94608522d7b12af94d3897c17855a2132441fc440c9bf",
+  "entries": {
+    "byronosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Byronosaurus (Wikipedia, article text read through MediaWiki)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Byronosaurus&format=json"
+        },
+        {
+          "title": "Osteology and relationships of Byronosaurus jaffei (AMNH repository abstract)",
+          "url": "https://digitallibrary.amnh.org/server/api/discover/search/objects?query=Osteology%20and%20relationships%20of%20Byronosaurus&size=3"
+        }
+      ],
+      "fixes": [
+        "Changed the Level 2 feeding-mechanics statement from a definite effect to a possibility. The references support a proposed dietary difference, not direct observations of feeding."
+      ],
+      "uncertain": [
+        "The 1.5-2-meter length is an estimate from incomplete remains; the AMNH abstract describes well-preserved skull material but fragmentary body bones.",
+        "Diet remains unresolved. Wikipedia summarizes competing dietary interpretations rather than direct evidence of meals.",
+        "The very young skulls remain disputed: Wikipedia reports the 2017 objection based on skull differences, including fewer upper-jaw teeth. Both levels avoid treating those skulls as secure adult evidence."
+      ],
+      "level1Differences": []
+    },
+    "changyuraptor": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Changyuraptor (Wikipedia, article text read through MediaWiki)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Changyuraptor&format=json"
+        },
+        {
+          "title": "Han and colleagues, 2014: A new raptorial dinosaur with exceptionally long feathering provides insights into dromaeosaurid flight performance (Europe PMC abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:25025742&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Qualified the Level 2 largest-four-winged-dinosaur record as applying when described in 2014, matching the historical scope of the study.",
+        "Explained pennaceous feathers without introducing the unexplained word vanes.",
+        "Replaced weak landing and takeoff distractors with distinct misconceptions about aerial forces and body angle; checked that the original answer positions remain correct."
+      ],
+      "uncertain": [
+        "Pitch control and slower descent are modeled functions, not observed behavior. The research abstract supports the proposed landing mechanism.",
+        "Neither source establishes powered takeoff. The question remains open rather than being inferred from feather preservation.",
+        "The approximately four-kilogram mass is an estimate. Nearly 30-centimeter tail feathers represent about 30 percent of skeletal length, not 30 percent of feather-inclusive total length."
+      ],
+      "level1Differences": []
+    },
+    "albertaceratops": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Albertaceratops (Wikipedia, article text read through MediaWiki)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Albertaceratops&format=json"
+        },
+        {
+          "title": "Albertaceratops (Open Paleo genus record)",
+          "url": "https://open-paleo.org/genus/albertaceratops/"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible Level 2 horn-comparison distractors with plausible classification mistakes. The correct answer remains that close relatives can differ in horn length."
+      ],
+      "uncertain": [
+        "The roughly 5.8-meter body length is an estimate; Open Paleo lists an almost complete type skull without associated body bones, while Wikipedia also mentions fragmentary material.",
+        "The specific plants eaten and the functions of the frill hooks are not established by the references. The text retains these limits.",
+        "The approximately 77.5-million-year age is retained as an approximation supported by Wikipedia, not an exact age measurement of the skull."
+      ],
+      "level1Differences": []
+    },
+    "anchiceratops": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Anchiceratops (Wikipedia, article text read through MediaWiki)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Anchiceratops&format=json"
+        }
+      ],
+      "fixes": [
+        "Removed the OpenAlex source citation from both levels because the endpoint did not provide readable study content during this check. Retained the independently read Wikipedia account.",
+        "Replaced the precise 1.5-2-million-year duration and its sedimentation-rate attribution because the underlying study could not be independently read. Added an explanation of how fossil layers and uncertain identifications constrain a known time range.",
+        "Updated the linked Level 3 reasoning question to test the effect of removing a misidentified oldest fossil rather than the removed sedimentation-rate example."
+      ],
+      "uncertain": [
+        "The original skull-variation paper was inaccessible through the attempted metadata services, publisher, BioOne, and JSTOR endpoints. Its findings are checked against Wikipedia's account, not against the original measurements.",
+        "Wikipedia links the 4.3-meter estimate to specimen NMC 8547, whose assignment to Anchiceratops is disputed. Both levels and Level 1 already make this uncertainty explicit.",
+        "The available skull comparisons do not establish two distinct forms or their sexes. Individual differences and growth remain possible contributors to skull variation.",
+        "The approximately 72-million-year statement describes some fossil-bearing layers, not a precise date for every specimen or the entire genus."
+      ],
+      "level1Differences": []
+    }
+  }
+}

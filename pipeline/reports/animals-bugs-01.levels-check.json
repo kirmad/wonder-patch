@@ -1,0 +1,203 @@
+{
+  "digest": "c27fadbc4ebf337ef4e6987eb3401c7e8b794b353fa3d7fd9a617fbc437a1f37",
+  "entries": {
+    "blue-morpho-butterfly": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Morpho peleides",
+          "url": "https://en.wikipedia.org/w/rest.php/v1/page/Morpho_peleides/html"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Morpho peleides",
+          "url": "https://api.gbif.org/v1/species/match?name=Morpho%20peleides"
+        },
+        {
+          "title": "Butterflies of America: Morpho helenor peleides",
+          "url": "https://www.butterfliesofamerica.com/L/morpho_helenor_peleides.htm"
+        },
+        {
+          "title": "Structural colors from Morpho peleides butterfly wing scales: publisher abstract in Crossref",
+          "url": "https://api.crossref.org/works/10.1063/1.3239513"
+        },
+        {
+          "title": "What does a butterfly hear? Physiological characterization of auditory afferents in Morpho peleides: abstract in Europe PMC",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1007/s00359-018-1280-2&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Made the GBIF species treatment explicit and distinguished it from the narrower Butterflies of America subspecies listing, whose stated range is Panama to Colombia.",
+        "Replaced the claim that the two taxonomies necessarily cover the same form with a warning that their population coverage can differ.",
+        "Replaced an unread Level 2 reference with the independently verified GBIF record; microscopy, optical measurements and hearing results were checked against study abstracts."
+      ],
+      "uncertain": [
+        "Taxonomic rank and geographic coverage differ between GBIF and Butterflies of America; the text retains this disagreement rather than imposing one universal range.",
+        "The hearing abstract supports nerve responses, with greatest sensitivity around 1-3 kilohertz, but does not demonstrate escape behavior in wild butterflies."
+      ],
+      "level1Differences": [
+        "Clarify the scope behind 'blue morpho' and its Mexico-to-South-America range: GBIF accepts Morpho peleides as a species, while Butterflies of America lists Morpho helenor peleides only from Panama to Colombia. The broader range must not be assigned silently to that narrower subspecies."
+      ]
+    },
+    "luna-moth": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Luna moth",
+          "url": "https://en.wikipedia.org/w/rest.php/v1/page/Luna_moth/html"
+        },
+        {
+          "title": "Florida Museum: Luna moths evolved long spinning tails to defend against bats",
+          "url": "https://www.floridamuseum.ufl.edu/science/luna-moths-evolved-long-spinning-tails-to-defend-against-bats/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Actias luna",
+          "url": "https://api.gbif.org/v1/species/match?name=Actias%20luna"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible Level 3 quiz distractors with misconceptions about development and stored energy; correct answer positions remain unchanged.",
+        "Confirmed the 2015 experiment's 55-percent tail-targeting figure, keeping it scoped to recorded interactions rather than wild survival."
+      ],
+      "uncertain": [
+        "The cited bat experiment does not establish a single protection rate across bat species and natural habitats; the open question preserves that limitation."
+      ],
+      "level1Differences": []
+    },
+    "atlas-moth": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Attacus atlas",
+          "url": "https://en.wikipedia.org/w/rest.php/v1/page/Attacus_atlas/html"
+        },
+        {
+          "title": "Florida Museum: Creature Corner: Atlas Moths at the McGuire Center",
+          "url": "https://www.floridamuseum.ufl.edu/mcguire/news/2026/01/creature-corner-the-atlas-moth-attacus-atlas-at-the-mcguire-center/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Attacus atlas",
+          "url": "https://api.gbif.org/v1/species/match?name=Attacus%20atlas"
+        }
+      ],
+      "fixes": [
+        "Changed Level 2 howWeKnow to attribute captive food-plant records to museum accounts, rather than claiming museum staff personally raised the caterpillars.",
+        "Replaced the sunlight-energy quiz distractor with a misconception about obtaining food from the cocoon."
+      ],
+      "uncertain": [
+        "The museum describes snake resemblance as an experimentally untested explanation; both levels correctly avoid presenting predator deception as established.",
+        "A precise maximum pheromone-detection distance was not independently established by the institutional account.",
+        "The whole-cocoon coin-purse claim remains unverified: Wikipedia marks it citation-needed, while the museum documents silk products and cocoon crafts more generally."
+      ],
+      "level1Differences": [
+        "Qualify 'smell a female from miles away' or provide a measured-distance reference: the Florida Museum supports long-distance pheromone detection but gives no distance.",
+        "Replace the unsupported whole-cocoon coin-purse assertion with the museum-supported use of cocoons in crafts, unless a direct reference for the specific practice is supplied."
+      ]
+    },
+    "bumblebee": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Bumblebee",
+          "url": "https://en.wikipedia.org/w/rest.php/v1/page/Bumblebee/html"
+        },
+        {
+          "title": "Bumblebees acquire alternative puzzle-box solutions via social learning",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3002019"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Bombus",
+          "url": "https://api.gbif.org/v1/species/match?name=Bombus"
+        }
+      ],
+      "fixes": [
+        "Defined genus explicitly at first use and named Bombus terrestris as the species tested in 2023, without narrowing the general Bombus entry.",
+        "Replaced 'a few' untrained-control solvers with the documented comparison: some bees solved without a trained demonstrator, but their box-opening proficiency was lower.",
+        "Expanded social learning to include information from other animals or their traces; the paper discusses local and stimulus enhancement rather than establishing direct imitation.",
+        "Aligned the reasoning quiz with the actual red and blue tabs and improved distractors; linked the taxonomy citation to the GBIF response independently read."
+      ],
+      "uncertain": [
+        "The experiment supports social transmission under laboratory conditions, not a particular copying mechanism or persistent traditions in wild colonies."
+      ],
+      "level1Differences": [
+        "Qualify the queen-starts-a-nest account as applying to many nest-building species, not every bumblebee: the Bumblebee reference documents cuckoo species that use other colonies.",
+        "Revise 'eggs hatch into worker bees' to include larval growth and pupation before adult workers emerge; the reference distinguishes eggs, larvae, pupae and adults.",
+        "Prefer 'learned with information from other bees' to an exclusive 'by watching' explanation: the PLOS study discusses multiple social-learning mechanisms and also records control solvers."
+      ]
+    },
+    "damselfly": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Damselfly",
+          "url": "https://en.wikipedia.org/w/rest.php/v1/page/Damselfly/html"
+        },
+        {
+          "title": "University of Puget Sound: World Odonata List",
+          "url": "https://www.pugetsound.edu/puget-sound-museum-natural-history/biodiversity-resources/insects/dragonflies/world-odonata-list"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Lestidae",
+          "url": "https://api.gbif.org/v1/species/match?name=Lestidae"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Coenagrionidae",
+          "url": "https://api.gbif.org/v1/species/match?name=Coenagrionidae"
+        },
+        {
+          "title": "US EPA: Indicators: Benthic Macroinvertebrates",
+          "url": "https://www.epa.gov/national-aquatic-resource-surveys/indicators-benthic-macroinvertebrates"
+        }
+      ],
+      "fixes": [
+        "Qualified aquatic-development statements and the nymph definition because the Damselfly reference records a few terrestrial exceptions.",
+        "Defined nymph at its first Level 3 occurrence, kept aquatic emergence explicitly scoped, and added the absence of a pupal stage.",
+        "Added EPA evidence for assessing aquatic communities rather than inferring water quality from a lone flying adult.",
+        "Improved reasoning-question distractors and explained the mating loop through the actual attachment points.",
+        "Verified Zygoptera as a suborder spanning multiple families using the World Odonata List and two GBIF family records; retained family 'multiple'."
+      ],
+      "uncertain": [
+        "The broad entry cannot assign one habitat tolerance to all species; local water quality and drought responses require species-specific evidence."
+      ],
+      "level1Differences": [
+        "Change the blanket claim that young damselflies live underwater to 'most': the Damselfly reference documents terrestrial young in a few species, including Megalagrion oahuense.",
+        "Qualify the clean-water inference: EPA evaluates the abundance, variety and pollution tolerances of aquatic communities, not a single adult sighting.",
+        "Separate emergence from flight in the life section: the Damselfly reference describes wing expansion and hardening after the adult leaves its old skin."
+      ]
+    },
+    "periodical-cicada": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "University of Connecticut: General Periodical Cicada Information",
+          "url": "https://cicadas.uconn.edu/"
+        },
+        {
+          "title": "Penn State Extension: Periodical Cicada",
+          "url": "https://extension.psu.edu/periodical-cicada"
+        },
+        {
+          "title": "How 17-year cicadas keep track of time: publisher abstract in Crossref",
+          "url": "https://api.crossref.org/works/10.1046/j.1461-0248.2000.00164.x"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Magicicada",
+          "url": "https://api.gbif.org/v1/species/match?name=Magicicada"
+        },
+        {
+          "title": "Periodical cicadas",
+          "url": "https://en.wikipedia.org/w/rest.php/v1/page/Periodical_cicadas/html"
+        }
+      ],
+      "fixes": [
+        "Added xylem with an immediate plain-language explanation and glossary entry to deepen the Level 3 account of root feeding.",
+        "Added the independently read Periodical cicadas reference supporting xylem feeding.",
+        "Confirmed all seven Magicicada species remain in scope, adults feed, and broods are not species; checked the temperature-depth conversion and the local 1956 density estimate."
+      ],
+      "uncertain": [
+        "The 2000 abstract supports altered tree seasons advancing emergence, but neither it nor the UConn account identifies the exact signal sensed by nymphs.",
+        "UConn describes soil temperature as an important emergence cue while noting uncertainty about the particular night; the text therefore retains approximate values."
+      ],
+      "level1Differences": []
+    }
+  }
+}

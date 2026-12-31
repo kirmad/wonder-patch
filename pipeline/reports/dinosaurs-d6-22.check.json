@@ -1,0 +1,85 @@
+{
+  "palaeoscincus": {
+    "checked": true,
+    "fixes": [
+      "Those other fossils now go by different names. -> Many of those fossils now have different names. Avoids suggesting every historical assignment has a settled replacement; https://en.wikipedia.org/wiki/Palaeoscincus (English Wikipedia text fetched through the API).",
+      "The tooth alone does not show what makes this dinosaur different. -> One tooth leaves doubts about giving this dinosaur its own name. Makes the doubtful name explicit without denying that the tooth has visible features; https://en.wikipedia.org/wiki/Palaeoscincus and https://open-paleo.org/genus/palaeoscincus/."
+    ],
+    "unsure": [
+      "The original tooth does not securely identify a distinct genus. Its ridges and marginal points are described by Open Paleo; diet and armor are inferences from ankylosaur relationships, not preserved meals or body armor. Exact plants and armor shape remain unknown."
+    ]
+  },
+  "priconodon": {
+    "checked": true,
+    "fixes": [
+      "The first Priconodon fossil was a big, worn tooth. -> Scientists first named Priconodon from one big, worn tooth. Distinguishes the name-bearing specimen from an unverified claim about discovery order; https://en.wikipedia.org/wiki/Priconodon and https://www.si.edu/object/nmnhpaleobiology_3448818.",
+      "Publisher-page tooth-study citation -> accessible Crossref abstract for the same study. The publisher returned HTTP 403; the fetched abstract independently supports tooth measurements and a nodosaurid relationship; https://api.crossref.org/works/10.1093/zoolinnean/zlag068."
+    ],
+    "unsure": [
+      "Researchers disagree about whether the teeth justify a distinct genus. The 2026 Cross and colleagues abstract supports nodosaurid relationships but does not by itself settle genus validity. Compare https://open-paleo.org/genus/priconodon/ with the fetched Wikipedia article and Crossref abstract.",
+      "Body size and particular food plants are not established by these teeth. The plant diet remains a qualified inference. The Smithsonian independently confirms a Maryland tooth holotype and an Early Cretaceous age; no exact numerical age is asserted."
+    ]
+  },
+  "tatisaurus": {
+    "checked": true,
+    "fixes": [
+      "relatives: animals from the same family or larger group -> animals that share ancestors from long ago. Describes biological relatedness rather than mere membership in a group; the proposed thyreophoran relationship is discussed in https://en.wikipedia.org/wiki/Tatisaurus and https://open-paleo.org/genus/tatisaurus/."
+    ],
+    "unsure": [
+      "The damaged left lower jaw lacks enough distinctive evidence to establish a separate genus securely. The downward bend near the front supports a possible early thyreophoran relationship. Wikipedia describes the front of the dentary, and Open Paleo specifically describes its tooth row. Both freshly fetched accounts support the retained child-facing description.",
+      "Armor and exact food plants are unknown. Plant eating is stated cautiously. The missing jaw tip, worn teeth, Early Jurassic age, Yunnan locality, village-based name, and all quiz answers agree with the fetched accounts."
+    ]
+  },
+  "zhejiangosaurus": {
+    "checked": true,
+    "fixes": [
+      "No clear difference in the bones supports a separate name. -> Some scientists find too few clues for a separate name. Attributes the assessment rather than presenting a taxonomic judgment as universal; https://en.wikipedia.org/wiki/Zhejiangosaurus and https://open-paleo.org/genus/zhejiangosaurus/.",
+      "Why do scientists doubt the name? / The bones do not show a clear difference. -> Why do some scientists doubt the name? / These scientists found no clear features that set it apart. Keeps the quiz consistent with the attributed assessment; https://open-paleo.org/genus/zhejiangosaurus/."
+    ],
+    "unsure": [
+      "Its precise family placement remains disputed, and a published review treats the name as doubtful. Both fetched sources list two complete hindlimbs, hip material, and fourteen tail vertebrae, supporting the retained inventory and number quiz.",
+      "The retained early Late Cretaceous wording follows the published Cenomanian attribution reported by both sources. Open Paleo notes an older date elsewhere in the formation but does not connect that dated rock to this fossil locality; it is not used to redate this animal. Four-footed walking and plant eating remain qualified reconstructions."
+    ]
+  },
+  "brachypodosaurus": {
+    "checked": true,
+    "fixes": [
+      "But the name comes from a find of just one bone. -> Scientists chose the name after finding just one bone. Separates the discovery evidence from the name's meaning about short feet; https://en.wikipedia.org/wiki/Brachypodosaurus and https://open-paleo.org/genus/brachypodosaurus/."
+    ],
+    "unsure": [
+      "Even the identification of the single bone as a dinosaur upper arm bone is questioned. The flat shape and crests, proposed armored-dinosaur identity, doubtful name, Late Cretaceous age, Chota Simla Hill near Jabalpur, and quiz answers agree with the fetched sources. Diet is conditional, not an observed fact."
+    ]
+  },
+  "heishansaurus": {
+    "checked": true,
+    "fixes": [
+      "A piece of armor fooled the scientist who named Heishansaurus. -> Heishansaurus's puzzling name may come from an armor piece. Removes mocking language and qualifies the interpretation; https://en.wikipedia.org/wiki/Heishansaurus.",
+      "The piece that fooled him probably came from its armor. -> He probably mistook body armor for thick skull bone. Keeps the anatomical explanation without implying deception; https://en.wikipedia.org/wiki/Heishansaurus.",
+      "Which piece likely fooled the scientist who named Heishansaurus? -> What probably looked like thick skull bone? Keeps the quiz neutral and consistent with the corrected explanation; https://en.wikipedia.org/wiki/Heishansaurus."
+    ],
+    "unsure": [
+      "The fetched sources disagree about age: Wikipedia assigns the material to the Late Cretaceous Minhe Formation, whereas Open Paleo discusses an Early Cretaceous Xinminpu attribution and the conflicting published assignments. The text correctly retains Cretaceous with uncertainty instead of the job lead's precise range; https://open-paleo.org/genus/heishansaurus/.",
+      "The originals are lost, limiting reassessment of identity and the proposed armor-versus-skull error. Both sources confirm a surviving cast of one back vertebra. Skull pieces, teeth, vertebrae, armor, Gansu provenance, cast meaning, and the remaining quiz answers agree with the fetched accounts."
+    ]
+  },
+  "lusitanosaurus": {
+    "checked": true,
+    "fixes": [
+      "The teeth can give clues about what animals ate. -> Tooth shapes give scientists clues about an animal's food. Uses a shorter, concrete statement while retaining uncertainty about this animal's diet; https://en.wikipedia.org/wiki/Lusitanosaurus."
+    ],
+    "unsure": [
+      "A recent analysis questions even a dinosaur identity, as reported in the fetched Wikipedia article. The older Costa and Mateus review supports the historical armored-dinosaur comparison and the loss in the Lisbon museum fire, not that newer reassessment; https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0224263.",
+      "Exact collection locality and geological age are uncertain. The probable Early Jurassic wording is retained. The upper jaw fragment, seven teeth, fire loss, and quiz answers match the fetched article and historical review; the newer placement is presented as doubt, not certainty."
+    ]
+  },
+  "maleevus": {
+    "checked": true,
+    "fixes": [
+      "At first, their finder thought they came from the lower jaw. -> At first, scientists thought these were lower jaw pieces. The naming scientist made the anatomical identification, but the fetched account credits expeditions with discovery, not necessarily that individual; https://en.wikipedia.org/wiki/Maleevus."
+    ],
+    "unsure": [
+      "The shared tooth-base zigzag does not securely distinguish a separate genus. The fetched Wikipedia article confirms the similarity to Pinacosaurus; Open Paleo independently describes the W-shaped tooth-base ridge and both upper jaw fragments; https://open-paleo.org/genus/maleevus/.",
+      "Published age assignments differ in precision, so the retained Cretaceous wording avoids an unsupported exact date. Mongolia provenance, jaw identification, glossary meanings, and quiz answers agree with the fetched accounts. Armor shape and particular foods remain unknown; plant eating is qualified."
+    ]
+  }
+}

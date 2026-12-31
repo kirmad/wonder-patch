@@ -1,0 +1,90 @@
+{
+  "gasosaurus": {
+    "checked": true,
+    "fixes": [
+      "Unlike its relatives, Gasosaurus was named for a gas company. -> Gasosaurus got its unusual name from a gas company. Removed an unsupported claim that this naming pattern separates it from all relatives. Independently fetched the complete English Wikipedia article through the API and checked the gas-facility discovery, one partial skeleton, missing skull, limb and backbone material, strong legs, short arms, carnivory, inferred two-legged walking, Middle Jurassic age, Sichuan locality, uncertain relationships, and all three quiz answers: https://en.wikipedia.org/wiki/Gasosaurus. The museum independently supports the age, country and meat diet: https://www.nhm.ac.uk/discover/dino-directory/gasosaurus.html"
+    ],
+    "unsure": [
+      "The closest relatives remain uncertain; did not adopt the job lead's definite Megalosauridae assignment. The partial fossil does not establish particular prey. Both uncertainties remain explicit in the lesson; https://en.wikipedia.org/wiki/Gasosaurus",
+      "Checked the contextual skeleton definition against the API introduction to https://en.wikipedia.org/wiki/Skeleton and partial against https://dictionary.cambridge.org/dictionary/english/partial. The bone-based skeleton definition describes this dinosaur, not every kind of animal skeleton."
+    ]
+  },
+  "genyodectes": {
+    "checked": true,
+    "fixes": [
+      "Genyodectes had more teeth up front than Ceratosaurus. -> Genyodectes had four teeth at each upper jaw tip. / Its relative Ceratosaurus had three teeth in that spot. Specified that the comparison concerns each premaxilla, not the total number of teeth. Added the redescription as a source. The complete Wikipedia API text and the indexed text of Rauhut's original paper agree on four versus three premaxillary teeth, overlapping arrangement, large protruding teeth, incomplete snout, upper and lower jaw elements, Chubut in Argentina, Early Cretaceous age, and ceratosaur relationships: https://en.wikipedia.org/wiki/Genyodectes and https://www.jstor.org/stable/4524783. JSTOR's direct page showed a loading notice; the paper text was available through web search. Checked all three quiz answers and retained meat eating as an inference from its teeth."
+    ],
+    "unsure": [
+      "Its exact size and specific food animals are unknown; published size estimates do not amount to a complete body measurement. Kept the general Early Cretaceous age instead of implying a fossil lived at precisely 112.0 million years ago; https://en.wikipedia.org/wiki/Genyodectes",
+      "Checked snout against the English Wikipedia API introduction to https://en.wikipedia.org/wiki/Snout and overlapped against https://dictionary.cambridge.org/dictionary/english/overlap. The drawing activity models overlap, not a reconstruction of every tooth."
+    ]
+  },
+  "guemesia": {
+    "checked": true,
+    "fixes": [
+      "Rows of little holes marked the front of its skull. -> Rows of little holes marked its forehead. Located the openings on the preserved upper skull rather than suggesting that a snout was found. Independently fetched the complete Wikipedia article through the API and the museum discovery account. Checked the nearly complete small braincase, lack of horns on the skull roof, possible immaturity, possible cooling function, inferred meat diet, missing arm bones, northern Argentina and Salta locality, Late Cretaceous age, and all three quiz answers: https://en.wikipedia.org/wiki/Guemesia and https://www.nhm.ac.uk/discover/news/2022/february/new-armless-abelisaur-dinosaur-species-discovered-argentina.html"
+    ],
+    "unsure": [
+      "Whether this individual was fully grown and whether the holes helped cooling remain hypotheses, not observations. The museum gives a broad rock-age range, so retained Late Cretaceous without a falsely precise 72-million-year date. No arm bones establish this animal's exact arm length.",
+      "Checked braincase and skull meanings against the API text of https://en.wikipedia.org/wiki/Skull. The definitions concern the dinosaur's bony head and brain enclosure."
+    ]
+  },
+  "huinculsaurus": {
+    "checked": true,
+    "fixes": [
+      "Huinculsaurus had unusually long joints between some back bones. -> Some back bones had unusually long surfaces at their joints. The diagnostic feature is elongated articular facets, not an unusually long whole joint; https://en.wikipedia.org/wiki/Huinculsaurus, https://ri.conicet.gov.ar/handle/11336/146978 and https://open-paleo.org/genus/huinculsaurus/",
+      "Three came from its back and two from above its hips. -> Three came from its back. / Two came from the backbone above its hips. Split the description into short sentences while preserving the verified three dorsal and two sacral vertebrae; https://ri.conicet.gov.ar/handle/11336/146978",
+      "The gaps in the bones hint it was still growing. -> The unjoined parts hint it was still growing. Clarified that the clue is lack of fusion between vertebral parts, not unspecified holes or damage. Scientists are still sorting out which dinosaurs were its closest relatives. -> Scientists still debate which dinosaurs were its closest relatives. Shortened without resolving the genuine uncertainty; https://en.wikipedia.org/wiki/Huinculsaurus",
+      "Secondary fossil-record source alone -> Added the original discovery-study record. Independently checked the complete Wikipedia API text, the research abstract returned by search, and the Open Paleo record for five partial vertebrae, their positions, immature bone fusion, inferred bipedality, unknown diet without teeth, Neuquen locality, nearby Ilokelesia, and all quiz answers. Retained early Late Cretaceous despite the fetched Wikipedia article's conflicting Early Cretaceous wording: the research publication explicitly identifies lower Upper Cretaceous rocks, and the fossil record gives Cenomanian-Turonian; https://ri.conicet.gov.ar/handle/11336/146978 and https://open-paleo.org/genus/huinculsaurus/. The direct CONICET page required JavaScript; its abstract was available through web search."
+    ],
+    "unsure": [
+      "Exact family placement remains unsettled because so little of the skeleton is known. Did not turn the job lead's Noasauridae assignment into a settled child-facing fact or use its unsupported 106.2-million-year date.",
+      "Checked joints, backbone and diet against fresh English Wikipedia API introductions: https://en.wikipedia.org/wiki/Joint, https://en.wikipedia.org/wiki/Vertebral_column and https://en.wikipedia.org/wiki/Diet_(nutrition)."
+    ]
+  },
+  "iberospinus": {
+    "checked": true,
+    "fixes": [
+      "Iberospinus had a straight edge along its lower jaw. -> The bottom edge of Iberospinus's lower jaw was straight. Identified the diagnostic ventral edge, matching the existing quiz rather than leaving the edge unspecified; https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0262614",
+      "More fossils and closer study helped them tell the dinosaurs apart. -> More bones and closer study showed important differences. Shortened the sentence without changing the discovery sequence. Independently compared the complete Wikipedia API article and the original PLOS paper's abstract, locality, material and diagnosis sections. Checked internal jaw channels, replacement teeth, tail and toe clues, possible fish diet, Early Cretaceous age, Cabo Espichel in Portugal, coastal deposits, a single individual's remains, initial Baryonyx assignment, and all three quiz answers; https://en.wikipedia.org/wiki/Iberospinus and https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0262614",
+      "jaw: a bone that holds teeth -> the bony frame around an animal's mouth. Avoided defining every jaw as one tooth-bearing bone; checked against the fresh API introduction to https://en.wikipedia.org/wiki/Jaw. Checked coastal against https://dictionary.cambridge.org/dictionary/english/coastal."
+    ],
+    "unsure": [
+      "The bones suggest a possible partly aquatic lifestyle, but do not establish swimming time or an exclusive fish diet. Preserved may and hint rather than presenting these reconstructions as observed behavior; https://en.wikipedia.org/wiki/Iberospinus and https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0262614"
+    ]
+  },
+  "ichthyovenator": {
+    "checked": true,
+    "fixes": [
+      "Ichthyovenator had a dip that other spinosaur sails lacked. / Its sail dipped over the hips, then rose again. -> Ichthyovenator's sail had an unusual dip above its hips. / That dip split its sail into two raised parts. Preserved the distinctive divided sail without an unqualified claim about every spinosaur, including unknown ones; https://en.wikipedia.org/wiki/Ichthyovenator",
+      "They still do not have a whole skull. -> They still have no skull bones from this dinosaur. The source reports no skull remains, not a partial skull. Later teeth do not establish a recovered bony skull; https://en.wikipedia.org/wiki/Ichthyovenator",
+      "Europe PMC abstract-page link -> Original discovery-study DOI. The original abstract page returned 403, but its abstract was independently retrieved from the Europe PMC REST API. It supports the Early Cretaceous Laos discovery, partial postcranial remains and distinctive sail: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:22528021%20AND%20SRC:MED&format=json&resultType=core and https://doi.org/10.1007/s00114-012-0911-7. The complete English Wikipedia API article also supports the pointed conical teeth, later tooth and bone discoveries, red sandstone, Savannakhet locality, fish-hunter name meaning, and all three quiz answers."
+    ],
+    "unsure": [
+      "Fish catching and tail-assisted swimming remain inferences; the sail's function remains uncertain. Kept probably and may. Did not convert these ideas into directly observed behavior; https://en.wikipedia.org/wiki/Ichthyovenator",
+      "Checked sail and cones against fresh English Wikipedia API introductions to https://en.wikipedia.org/wiki/Sail_(anatomy) and https://en.wikipedia.org/wiki/Cone. The simple cone definition describes ordinary circular cones, as intended by the tooth comparison."
+    ]
+  },
+  "ilokelesia": {
+    "checked": true,
+    "fixes": [
+      "Some tail bones stuck out sideways and widened at their tips. -> Some tail bones had side branches with widened tips. Distinguished the projecting parts of vertebrae from the whole bones, matching the discovery study's expanded transverse processes; https://bicyt.conicet.gov.ar/fichas/produccion/685151",
+      "They cannot measure its full length from these pieces. -> Its full length is only an estimate. Clarified that published estimates exist even though the fragmentary specimen does not preserve a complete length; https://en.wikipedia.org/wiki/Ilokelesia and https://open-paleo.org/genus/ilokelesia/",
+      "Secondary fossil-record source alone -> Added the discovery-study record. Independently fetched the complete English Wikipedia API text, CONICET's original-study abstract and the Open Paleo record. Checked the distinctive tail branches, T-shaped postorbital, ridge above the eye, inferred bipedal meat eating, skull/neck/tail material, Aguada Grande in Argentina, nearby Huinculsaurus, and all quiz answers. Retained early Late Cretaceous rather than adopting the fetched Wikipedia article's conflicting Albian wording: the Cenomanian-Turonian fossil horizon and Huincul research sources support the lesson; https://open-paleo.org/genus/ilokelesia/, https://bicyt.conicet.gov.ar/fichas/produccion/685151 and https://ri.conicet.gov.ar/handle/11336/146978"
+    ],
+    "unsure": [
+      "The precise prey and full body size remain unknown. Avoided the job lead's misleading single date of 106.2 million years ago.",
+      "Checked ridge against https://dictionary.cambridge.org/dictionary/english/ridge. The activity models the letter shape, not the entire skull."
+    ]
+  },
+  "indosaurus": {
+    "checked": true,
+    "fixes": [
+      "Old descriptions as the final fossil limitation -> Added Scientists still debate how to identify this dinosaur. The lost type specimen and doubts about its diagnostic identity warrant an explicit limit. Independently fetched the complete English Wikipedia article through the API and checked the thick incomplete skull roof, lack of a frontal dome in comparison with Majungasaurus, ridge behind and above the eye, inferred two-legged meat eating, missing original specimen, Jabalpur locality, approximately 69-66-million-year Maastrichtian age, and all three quiz answers: https://en.wikipedia.org/wiki/Indosaurus",
+      "dome: a smooth, rounded bump -> a rounded bump shaped like half a ball. Made the shape more concrete rather than describing any rounded bump. Checked against https://dictionary.cambridge.org/dictionary/english/dome. Checked eye socket against the fresh English Wikipedia API introduction to https://en.wikipedia.org/wiki/Orbit_(anatomy)."
+    ],
+    "unsure": [
+      "The original specimen is missing and some researchers question the name's diagnostic validity. Skull statements rely on published descriptions, not a newly examinable complete skull. Specific prey and exact body dimensions cannot be established; https://en.wikipedia.org/wiki/Indosaurus"
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "digest": "2ffc16f1974151c866db8510c85ee2dc01d14b43a68a68d5e9eeea4e2e64d695",
+  "entries": {
+    "falcarius": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A primitive therizinosauroid dinosaur from the Early Cretaceous of Utah (Nature abstract, NCBI)",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=15875020&retmode=xml"
+        },
+        {
+          "title": "Falcarius (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Falcarius"
+        }
+      ],
+      "fixes": [
+        "Replaced the unsupported generalization that flatter teeth necessarily have longer cutting edges with the documented small tooth-edge bumps and a qualified cutting function; Wikipedia describes finely serrated, leaf-shaped teeth.",
+        "Clarified that reconstruction compares both bone shapes and sizes, not size alone; Wikipedia describes a disarticulated bonebed containing different growth stages.",
+        "Corrected the original paper's title and replaced its blocked Nature page with the independently read NCBI abstract, which supports the Utah formation, basal therizinosaur placement, and evolutionary comparison.",
+        "Replaced weak quiz distractors while preserving the verified answer positions and explanations."
+      ],
+      "uncertain": [
+        "Tooth shapes support plant eating but do not establish an exact diet or confirm animal foods; the Wikipedia account presents omnivory as a possibility.",
+        "The original paper was accessible only as an abstract through NCBI; detailed size, tooth, and growth-stage claims were independently checked against Wikipedia rather than an unread full paper."
+      ],
+      "level1Differences": []
+    },
+    "jianchangosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "An Unusual Basal Therizinosaur Dinosaur with an Ornithischian Dental Arrangement from Northeastern China (PLOS ONE)",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0063423"
+        },
+        {
+          "title": "Jianchangosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Jianchangosaurus"
+        }
+      ],
+      "fixes": [
+        "Replaced sliding-edge shearing with the original study's proposed meeting of opposing tooth tips to cut plant fibers; introduced and defined occlusion and aligned the reasoning question with that mechanism.",
+        "Clarified that parts within back vertebrae remained unfused, rather than suggesting neighboring backbones normally joined together; the study identifies open neurocentral sutures.",
+        "Avoided describing the whole skull as well-preserved without qualification because the study reports crushed, displaced, and missing elements.",
+        "Corrected the PLOS paper title and improved quiz distractors without changing the answer positions."
+      ],
+      "uncertain": [
+        "The two-meter length is an estimate for a juvenile with an incomplete tail, not an adult size; the original description supplies no adult growth series.",
+        "The original study proposes plant-fiber cutting from jaw and tooth geometry, not observed feeding or preserved meals.",
+        "Wikipedia records a proposed synonymy with Beipiaosaurus in 2024 and support for separation in 2026; the retained genus follows the original description and the later treatment summarized there."
+      ],
+      "level1Differences": [
+        "Revise Level 1 s5 and its tail quiz answer/explanation: 'tail tip' understates the missing portion. The original paper's Figure 1 describes the distal half of the tail as absent, and the description records only the first eleven tail vertebrae. Use 'much of the tail' or 'the far half of the tail' rather than implying only its tip was missing."
+      ]
+    },
+    "nothronychus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "The Slothful Claw: Osteology and Taphonomy of Nothronychus mckinleyi and N. graffami (Dinosauria: Theropoda) and Anatomical Considerations for Derived Therizinosaurids (PLOS ONE)",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0129449"
+        },
+        {
+          "title": "Kane County (Natural History Museum of Utah)",
+          "url": "https://nhmu.utah.edu/explorer-corps/marker/kane"
+        }
+      ],
+      "fixes": [
+        "Added the anatomical study's warning that burial flattened the Utah pelvis, limiting reconstruction of its original spread.",
+        "Changed 'more pieces' to greater preservation of the body so completeness is not confused with fragmentation.",
+        "Qualified the two-species statement as the current recognition and replaced the open question with the study's explicitly unresolved possibility that undistorted fossils could change that distinction.",
+        "Replaced implausible quiz distractors and sharpened the ammonoid question around comparing species' time ranges; all answer keys remain consistent."
+      ],
+      "uncertain": [
+        "The approximate 100-kilometer transport inference depends on a reconstructed coastline; burial at sea is not evidence that the dinosaur lived there.",
+        "The anatomical paper supports an older Utah animal and a younger New Mexico animal, but reports approximate temporal separations; the text deliberately avoids a precise gap.",
+        "The museum page gives an approximate age of 95 million years, whereas the anatomical study assigns the Utah fossil to early Turonian beds around 93.5-92 million years old. The levels retain the primary study's interval rather than the museum's number.",
+        "Branch gathering remains a plausible claw function rather than an observed behavior, and the study allows that apparent species differences could partly reflect deformation or individual variation."
+      ],
+      "level1Differences": []
+    },
+    "segnosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Specializations of the mandibular anatomy and dentition of Segnosaurus galbinensis (Theropoda: Therizinosauria) (PeerJ)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4824891/"
+        },
+        {
+          "title": "Segnosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Segnosaurus"
+        },
+        {
+          "title": "Segnosaurus (Natural History Museum, London)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/segnosaurus.html"
+        }
+      ],
+      "fixes": [
+        "Specified that the additional cutting edge occurs on some rear tooth crowns and added the PeerJ authors' caveat that an abnormal origin cannot be excluded.",
+        "Corrected the PeerJ source title and replaced an implausible quiz distractor; verified the 379-millimeter jaw, 24 sockets, and approximately five to six denticles per three millimeters against the original study."
+      ],
+      "uncertain": [
+        "The six-to-seven-meter reconstruction is an estimate summarized by Wikipedia, not a complete-skeleton measurement; the museum directory instead lists four meters, so published reference estimates differ.",
+        "The museum directory labels Segnosaurus carnivorous, conflicting with the detailed PeerJ study's evidence supporting plant eating. The levels follow the dental study and retain qualified dietary language.",
+        "Different tooth designs support possible differences in food processing or resources, but do not identify particular plants or prove direct coexistence at a particular place and time.",
+        "Third cutting edges could reflect abnormal growth; this uncertainty does not negate the separately documented folded edges and accessory denticles."
+      ],
+      "level1Differences": []
+    }
+  }
+}

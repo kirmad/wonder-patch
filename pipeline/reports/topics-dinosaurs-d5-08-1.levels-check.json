@@ -1,0 +1,110 @@
+{
+  "digest": "593df56aa056b8b82d55ca3006c33faa6639c7c6da2d27ef27c7c5907436938a",
+  "entries": {
+    "gobititan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Gobititan (Wikipedia, independently read through the plaintext API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Gobititan&format=json"
+        },
+        {
+          "title": "A New Basal Titanosaur from the Early Cretaceous of China (You, Tang and Luo, 2003; Crossref abstract)",
+          "url": "https://api.crossref.org/works/10.1111/j.1755-6724.2003.tb00123.x"
+        }
+      ],
+      "fixes": [
+        "Clarified that the original authors classified Gobititan as a titanosaur; the 2003 abstract supports this, while Wikipedia summarizes competing later placements.",
+        "Recast the fifth-toe comparison as evidence reported in comparative studies rather than an unrestricted claim about all titanosaurs.",
+        "Replaced the subjective 'biggest clue' with the diagnostic value of tail-bone shapes described by Wikipedia, and simplified the Level 2 relationship sentence.",
+        "Made several quiz distractors relevant competing interpretations of incomplete skeletons and comparative anatomy, preserving correct answers and varied positions."
+      ],
+      "uncertain": [
+        "Its exact position relative to Titanosauria remains disputed in the studies summarized by Wikipedia; the text and open question preserve that uncertainty.",
+        "The 41 vertebrae are a preserved series, not an established complete tail count; the comparison questions retain that distinction."
+      ],
+      "level1Differences": []
+    },
+    "gongxianosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A new species of sauropod from the Early Jurassic of Gongxian Co., Sichuan (He and colleagues, 1998; Smithsonian-hosted translation)",
+          "url": "https://naturalhistory.si.edu/sites/default/files/media/translated_publications/He%26amp%3B_98.pdf"
+        },
+        {
+          "title": "Gongxianosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Gongxianosaurus"
+        },
+        {
+          "title": "A New Sauropod, Gongxianosaurus, from the Lower Jurassic of Sichuan, China (Luo and Wang, 2000; Crossref abstract)",
+          "url": "https://api.crossref.org/works/10.1111/j.1755-6724.2000.tb00440.x"
+        }
+      ],
+      "fixes": [
+        "Strengthened quiz distractors about preservation, ankle evolution, adult length estimates and feeding evidence without changing the answer keys.",
+        "Retained the approximately 14-meter reconstruction, 70-75 percent forelimb-to-hindlimb proportion, four claw-bearing hind toes and ossified lower ankle bones after checking the original description.",
+        "Retained Early Jurassic rather than the older Toarcian assignment; Wikipedia summarizes later geological work revising the age."
+      ],
+      "uncertain": [
+        "The 1998 preliminary description estimates three individuals and acknowledges possible taxonomic mixing, while Wikipedia reports four specimens; the 2000 abstract does not resolve an exact count of individuals belonging to this species.",
+        "The rarity of ossified lower ankle bones may reflect incomplete preservation rather than their biological absence in other early sauropods, as discussed in Wikipedia."
+      ],
+      "level1Differences": [
+        "Level 1 s5 states an exact count of four dinosaurs. Qualify this as 'several dinosaurs' unless a reconciled specimen inventory is available: the independently read 1998 description estimates three individuals, whereas Wikipedia reports four. This is a source-count discrepancy, not proof that four is wrong; Levels 2 and 3 already use 'several'."
+      ]
+    },
+    "ibirania": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A New Nanoid Titanosaur from the Upper Cretaceous of Brazil (Navarro and colleagues, 2022; journal abstract)",
+          "url": "https://www.ameghiniana.org.ar/index.php/ameghiniana/article/view/3477"
+        },
+        {
+          "title": "Exquisite air sac histological traces in a hyperpneumatized nanoid sauropod dinosaur from South America (Aureliano and colleagues, 2021; Crossref abstract)",
+          "url": "https://api.crossref.org/works/10.1038/s41598-021-03689-8"
+        },
+        {
+          "title": "Ibirania (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Ibirania"
+        }
+      ],
+      "fixes": [
+        "Distinguished the 2021 air-space investigation from the 2022 naming study's assessment of maturity, and added the independently read air-sac abstract to both levels' sources.",
+        "Made the Level 2 titanosaur explanation more informative and replaced weak quiz distractors with alternatives about maturity, reconstruction and comparative evidence.",
+        "Confirmed the estimated 5.7-meter length and mature status directly in the naming abstract; the air-sac abstract independently supports CT observations and microscopic evidence of respiratory extensions."
+      ],
+      "uncertain": [
+        "Dry inland conditions are a proposed explanation for reduced body size, not an established cause; Wikipedia and the naming abstract support keeping that explanation tentative.",
+        "Length remains a reconstruction from partial remains, while tissue evidence independently supports maturity; neither level presents length as an exact measurement.",
+        "The air-sac paper's publisher and PMC pages presented browser challenges, and Europe PMC timed out; its substantive abstract was independently read through Crossref instead."
+      ],
+      "level1Differences": []
+    },
+    "ingentia": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Scientists find the first giant dinosaur of more than 200 million years in San Juan, Argentina (CONICET, 2018)",
+          "url": "https://www.conicet.gov.ar/scientists-find-a-giant-200-million-year-old-dinosaur-in-san-juan/"
+        },
+        {
+          "title": "Ingentia (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Ingentia"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible quiz distractors with competing explanations about limb posture, evolutionary timing, respiratory evidence and growth records.",
+        "Confirmed the Late Triassic Argentine occurrence, bent weight-supporting forelimbs and respiratory cavities against CONICET and Wikipedia.",
+        "Retained the broader sauropodomorph classification because Wikipedia explains that inclusion within Sauropoda depends on the group's definition.",
+        "Kept rapid cyclical growth and the order-of-10-metric-ton estimate scoped to the studied early-giant group, matching the CONICET account rather than claiming direct measurements of a complete Ingentia."
+      ],
+      "uncertain": [
+        "Neck cavities support respiratory extensions into bone but do not directly measure breathing efficiency; the text and reasoning question preserve this evidential limit.",
+        "The approximately 10-metric-ton figure is a group-level fossil-based estimate, and the relative contributions of growth rate and growth duration remain an open research question."
+      ],
+      "level1Differences": []
+    }
+  }
+}

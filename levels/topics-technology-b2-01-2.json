@@ -1,0 +1,509 @@
+{
+  "arrays-and-lists": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A game can use an array to keep equipment in numbered slots.",
+          "An index is the number of a slot.",
+          "If numbering starts at zero, a compass in the first slot has index zero.",
+          "The number names the slot, not the compass."
+        ],
+        "s2": [
+          "Order matters when the game uses the first item in your pack.",
+          "Put a lantern first if you want to light a dark room.",
+          "Swapping the lantern and compass changes which item the game uses first.",
+          "The pack still holds the same number of items."
+        ],
+        "s3": [
+          "A Python list keeps items in order and can change length.",
+          "To append an item means to add it at the end.",
+          "Appending a rope leaves the earlier items in their old slots.",
+          "Inserting the rope at the front shifts every old item one slot later."
+        ],
+        "s4": [
+          "If a list has three items, its slots run from zero through two.",
+          "Index three does not name an item in that list.",
+          "Before reading a slot, check that it exists.",
+          "An empty pack has no first item to look up."
+        ],
+        "s5": [
+          "A game can visit each slot in order to draw the pack on screen.",
+          "It draws the first slot before moving to the second.",
+          "After an item leaves, the game should use the new order.",
+          "Otherwise the screen could show equipment you no longer carry."
+        ]
+      },
+      "words": {
+        "array": "a way for code to store items in numbered slots",
+        "index": "the number used to select a slot",
+        "append": "to put a new item at the end"
+      },
+      "quiz": [
+        {"q": "A compass begins at index zero. What happens to its index after inserting a rope first?", "choices": ["It stays at zero", "It moves to one", "It moves to two"], "answer": 1, "why": "Adding one item ahead of the compass moves it one slot later."},
+        {"q": "Which action keeps every old item in its current slot?", "choices": ["Append a rope", "Insert a rope first", "Swap the first and last items"], "answer": 0, "why": "Adding at the end does not change the order or slots of earlier items."},
+        {"q": "What should the game do before trying to show the first item?", "choices": ["Sort the items by name", "Add an empty slot at the front", "Check whether the pack has any items"], "answer": 2, "why": "An empty list has no item in slot zero."},
+        {"q": "A game removes the first of three items. What becomes first?", "choices": ["The item that was last", "The item that was second", "Neither item until something is added"], "answer": 1, "why": "Removing the first item moves the following items one slot earlier."}
+      ],
+      "howWeKnow": [
+        "Wikipedia explains how slot numbers identify items in an array.",
+        "The Python tutorial shows how adding an item at the front differs from appending."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Array (data structure)", "url": "https://en.wikipedia.org/wiki/Array_(data_structure)"},
+        {"title": "Python Tutorial: Data Structures", "url": "https://docs.python.org/3/tutorial/datastructures.html"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "An array stores items in numbered slots for a program to look up.",
+          "An index is a number that identifies a slot.",
+          "With numbering from zero, a pack of five items has indexes zero through four.",
+          "A swap changes which item each of two indexes selects.",
+          "A saved slot number can therefore point to the wrong item after a swap."
+        ],
+        "s2": [
+          "A byte is a small unit for measuring computer storage.",
+          "Consider a simple array whose slots each occupy four bytes.",
+          "A slot's offset is its starting distance, in bytes, from the beginning of the array.",
+          "Index three has an offset of twelve bytes in this example.",
+          "The program can multiply rather than count through the preceding slots."
+        ],
+        "s3": [
+          "Some arrays have a fixed number of slots once created.",
+          "A Python list, by contrast, can change length.",
+          "To append means to add a new item after the last one.",
+          "An insertion adds an item at a chosen position.",
+          "An insertion at the front changes the index of every previous item."
+        ],
+        "s4": [
+          "Bounds are the limits on which slot numbers can be used.",
+          "For ordinary nonnegative indexes, the length itself is just outside the upper bound.",
+          "A Python list reports an error when you try to retrieve a slot beyond its end.",
+          "If the list is empty, there is no valid index for a first item.",
+          "Rechecking the length after a removal prevents using an old limit."
+        ],
+        "s5": [
+          "A grid can use one index for the row and another for the column.",
+          "With numbering from zero, row two is the third row.",
+          "A program can instead store the grid in one long array, row by row.",
+          "In a grid four columns wide, two full rows occupy eight slots.",
+          "That makes eight the index of the third row's first slot in the long array.",
+          "Some research tools predict an item's position to help find it.",
+          "Their designs must balance lookup speed against changes to the stored data."
+        ]
+      },
+      "words": {
+        "array": "an arrangement of items that code can select by position",
+        "index": "a number for selecting a position",
+        "byte": "a unit used to measure computer storage",
+        "offset": "the distance from a starting position in storage",
+        "append": "to add an item at the end of a list",
+        "bounds": "the limits on valid positions"
+      },
+      "quiz": [
+        {"q": "A zero-based array switches from four-byte slots to eight-byte slots. How does the offset at index three change?", "choices": ["It stays at twelve bytes", "It increases to sixteen bytes", "It doubles to twenty-four bytes"], "answer": 2, "why": "The start of slot three is three slot widths from the start of the array."},
+        {"q": "A game saves the compass's index, then inserts a lantern before it. Why might the saved index fail?", "choices": ["It still names the old slot, which now contains another item", "It follows the compass but changes the order", "It automatically becomes the length of the list"], "answer": 0, "why": "An index is a position, and inserting an earlier item changes the compass's position."},
+        {"q": "The last item is removed from a four-item Python list. What happens if code tries to read index three again?", "choices": ["It reads the new last item", "It reports an error", "It reads the item that was removed"], "answer": 1, "why": "With only three items left, the highest nonnegative index is two."},
+        {"q": "A grid becomes five columns wide. Where does the third row begin in the single-row arrangement now?", "choices": ["At index five", "At index eight", "At index ten"], "answer": 2, "why": "Two complete rows of five slots come before the third row."},
+        {"q": "A game must add a rope without changing existing slot numbers. Which operation fits?", "choices": ["Append the rope", "Insert the rope before the first item", "Insert the rope before the current last item"], "answer": 0, "why": "Adding the rope after all existing items leaves all their slots unchanged."}
+      ],
+      "howWeKnow": [
+        "The array reference gives a worked example connecting position numbers to distances in storage.",
+        "The Python tutorial documents which list operations add items at the front or back.",
+        "The ALEX study compares search tools on workloads with different mixes of reading and changing data."
+      ],
+      "openQuestion": "How can programs keep searches and updates fast when growing collections change in ways their prediction tools have not seen?",
+      "sources": [
+        {"title": "Wikipedia: Array (data structure)", "url": "https://en.wikipedia.org/wiki/Array_(data_structure)"},
+        {"title": "Python Tutorial: Data Structures", "url": "https://docs.python.org/3/tutorial/datastructures.html"},
+        {"title": "ALEX: An Updatable Adaptive Learned Index", "url": "https://arxiv.org/abs/1905.08898"}
+      ]
+    }
+  },
+  "debugging-code": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A bug is a problem that makes a program behave the wrong way.",
+          "Maybe your game sends a character left when the path goes right.",
+          "Debugging means finding the cause and working out a fix.",
+          "Code can run even when it gives the wrong instruction."
+        ],
+        "s2": [
+          "To reproduce a bug means to make the same problem happen again.",
+          "Start the character at the same square.",
+          "Press the same buttons in the same order.",
+          "If the bad turn happens again, you have a path you can test."
+        ],
+        "s3": [
+          "A debugger is a tool that can pause a running program.",
+          "Pause just before the character turns.",
+          "Look at the direction the program is about to use.",
+          "Then follow the next step to see whether that direction changes."
+        ],
+        "s4": [
+          "Change the instruction you think caused the wrong turn.",
+          "Leave the starting square and button presses the same.",
+          "If the turn now works, your change may have fixed the problem.",
+          "Changing several instructions together makes it harder to tell which change helped."
+        ],
+        "s5": [
+          "A fix for one corner might change how other corners work.",
+          "Try a corner where the character should still turn left.",
+          "Keep the original failed path as a test for later versions.",
+          "That test can warn you if the old problem comes back."
+        ]
+      },
+      "words": {
+        "bug": "a problem in how a program works",
+        "debugging": "looking for the cause of a bug and working out a fix",
+        "reproduce": "to make the same problem happen again",
+        "debugger": "a tool for pausing and examining a program"
+      },
+      "quiz": [
+        {"q": "Which replay gives the best chance of seeing the same wrong turn?", "choices": ["Start at a different corner", "Use the same path with different button presses", "Use the same start and button presses"], "answer": 2, "why": "Repeating the conditions that led to the bad turn makes it easier to study."},
+        {"q": "When would pausing the game best help you see which direction it plans to use?", "choices": ["Just before the problem turn", "After resetting the game", "After starting a different level"], "answer": 0, "why": "Pausing near the turn lets you inspect the direction while it matters."},
+        {"q": "Why test after changing only one instruction?", "choices": ["It makes every corner work", "It makes the effect of that change easier to see", "It removes the need to replay the path"], "answer": 1, "why": "Keeping other details the same makes the comparison more useful."},
+        {"q": "What is a useful extra test after fixing the right turn?", "choices": ["Check a corner that should still turn left", "Replay only the repaired corner", "Repeat the route without checking any turns"], "answer": 0, "why": "A left turn can show whether the fix accidentally changed other turns."}
+      ],
+      "howWeKnow": [
+        "The debugging reference explains why people repeat a problem before investigating it.",
+        "Python's debugger guide shows how to stop a program and follow its next steps."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Debugging", "url": "https://en.wikipedia.org/wiki/Debugging"},
+        {"title": "Python Documentation: pdb — The Python Debugger", "url": "https://docs.python.org/3/library/pdb.html"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Debugging means tracing unexpected behavior to its cause and finding a fix.",
+          "A character hitting a wall is a symptom, or an outward clue that something went wrong.",
+          "The instruction that caused the problem might have run before the character reached the wall.",
+          "A useful bug report distinguishes what happened from what was supposed to happen.",
+          "That difference gives you something concrete to check on the next run."
+        ],
+        "s2": [
+          "A test case is a set of steps and conditions used to check behavior.",
+          "Suppose a character turns left only after collecting a key.",
+          "Run the same route once with the key and once without it.",
+          "If the turn differs, the key is a clue rather than proof of the exact cause.",
+          "Simplifying a test case helps separate necessary steps from details that do not matter."
+        ],
+        "s3": [
+          "A debugger is a tool that lets you inspect a program while it runs.",
+          "A breakpoint is a chosen place where the debugger can pause the program.",
+          "Set a breakpoint before the turn to see what direction the game has stored.",
+          "Step through the next instructions to see which one first produces an unexpected direction.",
+          "Python added a built-in breakpoint function in version 3.7.",
+          "Pausing can change event timing, sometimes hiding failures that depend on events happening close together."
+        ],
+        "s4": [
+          "A hypothesis is a possible explanation you can test.",
+          "One hypothesis is that the game uses the wrong direction only when the key is present.",
+          "Inspect the direction after the game checks for the key.",
+          "If it already points left before that check begins, the wrong value may come from earlier code.",
+          "Make a small fix only after the evidence points to the cause."
+        ],
+        "s5": [
+          "A regression is a problem that appears in behavior that used to work.",
+          "A fix for the gated corner might accidentally change turns elsewhere.",
+          "Test the failed case again to check the repair.",
+          "Then test other paths to check for regressions.",
+          "A passing run shows only that the steps you tested worked that time."
+        ]
+      },
+      "words": {
+        "symptom": "a visible clue that something went wrong",
+        "test case": "a specific setup and set of steps for checking behavior",
+        "debugger": "a tool for inspecting a program as it runs",
+        "breakpoint": "a selected place to pause a program",
+        "hypothesis": "a possible explanation that can be tested",
+        "regression": "a new failure in something that had worked"
+      },
+      "quiz": [
+        {"q": "Which comparison best tests whether carrying the key affects the turn?", "choices": ["Use two routes without the key", "Use the same route with and without the key", "Always carry the key but change the route"], "answer": 1, "why": "Keeping the route fixed makes carrying the key the difference you are testing."},
+        {"q": "The direction is already wrong when the game reaches the turning instruction. What should you inspect next?", "choices": ["Only the drawing code that displays the wall", "The instructions that run after turning", "The earlier instructions that set the direction"], "answer": 2, "why": "The incorrect direction appeared before the turn, so the cause may be farther back."},
+        {"q": "Why remove a side trip from a test when the wrong turn still happens without it?", "choices": ["It narrows the steps you need to investigate", "It proves the side trip caused the bug", "It proves the game is now fixed"], "answer": 0, "why": "If the failure persists without the side trip, that trip was not necessary in this test."},
+        {"q": "The repaired corner passes once. Which evidence would better support keeping the change?", "choices": ["The repaired corner looks the same on screen", "The repaired corner and other expected turns pass", "The new code contains fewer lines"], "answer": 1, "why": "Passing the original case and nearby cases supports the fix without assuming every possible path works."},
+        {"q": "A bug shows up in normal play but not while the debugger pauses the game. What might explain the difference?", "choices": ["A passing paused run rules out the bug", "Normal and paused runs must take identical time", "Pausing could change when events happen"], "answer": 2, "why": "Some bugs depend on timing, so stopping the program can change the conditions that trigger them."}
+      ],
+      "howWeKnow": [
+        "The debugging article describes simplifying a repeatable failure before inspecting the program.",
+        "Python's manual documents pausing and stepping, including when its built-in breakpoint function appeared.",
+        "The timing-bug reference explains why pausing can hide failures."
+      ],
+      "openQuestion": "How can debugging tools record enough to explain rare timing bugs without changing when those bugs happen?",
+      "sources": [
+        {"title": "Wikipedia: Debugging", "url": "https://en.wikipedia.org/wiki/Debugging"},
+        {"title": "Python Documentation: pdb — The Python Debugger", "url": "https://docs.python.org/3/library/pdb.html"},
+        {"title": "Wikipedia: Heisenbug", "url": "https://en.wikipedia.org/wiki/Heisenbug"}
+      ]
+    }
+  },
+  "robot-actuators": {
+    "2": {
+      "sections": {
+        "s1": [
+          "An actuator uses energy to move part of a machine.",
+          "The motor on a robot cart turns a shaft.",
+          "That turning can make a wheel roll.",
+          "A different actuator can push a part in a straight line."
+        ],
+        "s2": [
+          "A sensor gathers information, such as how far away a wall is.",
+          "The robot's controls use that information to decide what to do.",
+          "A command tells a machine part what action to take.",
+          "The controls can command the motor to slow the cart."
+        ],
+        "s3": [
+          "An electric motor uses electricity to make its shaft turn.",
+          "Some actuators use air to push a moving part instead.",
+          "A gear is a toothed wheel that passes turning motion to another part.",
+          "A set of gears can make a wheel turn slower but with a stronger twist."
+        ],
+        "s4": [
+          "A robot may slow down when it starts climbing a ramp.",
+          "Its motor must work against the pull that draws the cart downhill.",
+          "A wheel sensor can report whether the wheels are turning as planned.",
+          "Use a drawing to follow the signals without touching any moving parts."
+        ],
+        "s5": [
+          "A cart needs a wheel to keep turning as it travels.",
+          "A robot arm may need to turn only partway before stopping.",
+          "A sliding door needs motion along a straight track instead.",
+          "The movement you need helps you choose the actuator and its moving parts."
+        ]
+      },
+      "words": {
+        "actuator": "a part that uses energy to make a machine move",
+        "sensor": "a part that measures or notices something",
+        "command": "an instruction sent to a machine part",
+        "gear": "a toothed wheel that passes along turning motion"
+      },
+      "quiz": [
+        {"q": "A cart sees a wall but its wheel does not slow. Which part directly turns the wheel?", "choices": ["The distance sensor", "The motor", "The controller"], "answer": 1, "why": "The sensor gives information, the controls choose commands, and the motor acts on the wheel."},
+        {"q": "What motion best fits a door that slides sideways along a track?", "choices": ["A straight push", "A wheel turning in place without moving the door", "A hinge swinging the door outward"], "answer": 0, "why": "The door needs to travel along the straight track."},
+        {"q": "What might help a motor turn a loaded wheel more strongly at a lower speed?", "choices": ["A larger wheel on the same motor", "A direct connection with no gears", "A set of gears that slows the wheel"], "answer": 2, "why": "Gears can trade some turning speed for a stronger twist."},
+        {"q": "Which clue would tell the controls whether the wheel really slowed?", "choices": ["The command that asked it to slow", "The new wheel speed measured by a sensor", "The original plan for the route"], "answer": 1, "why": "A measurement tells how fast the wheel turned, not just what the robot was told to do."}
+      ],
+      "howWeKnow": [
+        "The actuator article describes parts that make turning motion or motion in a straight line.",
+        "Northwestern's robotics lesson shows how gears change a motor's speed and turning strength."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Actuator", "url": "https://en.wikipedia.org/wiki/Actuator"},
+        {"title": "Wikipedia: Sensor", "url": "https://en.wikipedia.org/wiki/Sensor"},
+        {"title": "Northwestern University: Modern Robotics, Actuation, Gearing, and Friction", "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/8-9-actuation-gearing-and-friction/"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "An actuator uses stored or supplied energy to make part of a machine move.",
+          "Rotary motion is movement around an axis, like a wheel turning around its axle.",
+          "Linear motion is movement along a straight line, like a door sliding along a track.",
+          "A motor can turn a screw to move a part along a straight path.",
+          "The motion at the tool does not have to match the motion inside the motor."
+        ],
+        "s2": [
+          "A controller is the part that uses information to choose commands for a robot.",
+          "A wheel sensor can measure how fast the wheel turns.",
+          "Feedback is a measurement sent back to help guide the next command.",
+          "If the cart slows on a ramp, the controller can ask the motor for a stronger push.",
+          "Asking for a change is not the same as measuring the result."
+        ],
+        "s3": [
+          "Torque is the turning effect of a push or pull around an axis.",
+          "In an electric motor, current passing through a coil in a magnetic field can produce torque.",
+          "A gear ratio describes how the turning rates on the two sides of a gear set compare.",
+          "With a tenfold reduction, a motor spinning at 600 revolutions per minute drives the output at 60 revolutions per minute.",
+          "An ideal gear set in this example multiplies torque by ten.",
+          "Rubbing between real parts reduces the gain."
+        ],
+        "s4": [
+          "A pneumatic actuator uses gas pressure to make a part move.",
+          "A hydraulic actuator uses liquid pressure instead.",
+          "In one design, that pressure pushes a piston, a sliding piece inside a tube.",
+          "An actuator's power source matters when choosing a design for a robot.",
+          "A drawing can show where energy enters the system without anyone handling powered parts."
+        ],
+        "s5": [
+          "A robot joint may need a strong twist at a low speed.",
+          "A gear set can make a fast motor more useful for this job.",
+          "The same gearing can slow a joint more than a quick movement allows.",
+          "Engineers can compare movement times with the same load on different designs.",
+          "The best choice depends on what the joint has to do.",
+          "Researchers have tested controllers that adapt a walking robot's movements to unfamiliar surfaces.",
+          "Those tests cannot show how every future combination of terrain, load, and wear will affect movement."
+        ]
+      },
+      "words": {
+        "rotary motion": "movement around an axis",
+        "linear motion": "movement along a straight line",
+        "feedback": "a measurement sent back to guide a later command",
+        "torque": "the turning effect of a force",
+        "gear ratio": "a comparison of turning rates across a gear set",
+        "pneumatic actuator": "a mover powered by gas pressure",
+        "hydraulic actuator": "a mover powered by liquid pressure"
+      },
+      "quiz": [
+        {"q": "A robot needs a stronger twist and can move more slowly. Which change best fits?", "choices": ["Use gears that increase output speed", "Increase the interval between sensor readings", "Use gears that reduce output speed"], "answer": 2, "why": "Speed-reducing gears can deliver more torque at the output."},
+        {"q": "The cart receives a steady speed command on a ramp. What would show that its wheel slowed?", "choices": ["A lower wheel speed reported by its sensor", "The original speed command repeating", "A measurement of the preset speed target"], "answer": 0, "why": "Feedback measures what the wheel is actually doing."},
+        {"q": "A motor still runs at 600 revolutions per minute. What output speed follows from a fivefold rather than tenfold reduction?", "choices": ["30 revolutions per minute", "120 revolutions per minute", "60 revolutions per minute"], "answer": 1, "why": "Dividing 600 by five gives 120 instead of 60."},
+        {"q": "What feature would make a piston actuator hydraulic rather than pneumatic?", "choices": ["Pressurized air enters both sides of the piston", "The same air supply has a higher pressure", "Pressurized liquid drives the piston instead of air"], "answer": 2, "why": "Hydraulic actuation uses liquid rather than gas to transmit pressure."},
+        {"q": "Why can a real gear set deliver less torque than an ideal set with the same reduction?", "choices": ["Real gears lose some energy as heat, unlike the ideal model", "Real gears reduce speed, unlike the ideal model", "Real gears transmit forces, unlike the ideal model"], "answer": 0, "why": "Both sets reduce speed and transmit forces, but the ideal calculation leaves out mechanical energy losses."}
+      ],
+      "howWeKnow": [
+        "The actuator reference compares straight and turning motion and describes pistons driven by gas or liquid.",
+        "Northwestern's robotics lesson explains ideal gear ratios and why losses make the actual torque gain smaller.",
+        "The Rapid Motor Adaptation study reports walking-robot tests on varied surfaces, including sand and slippery ground."
+      ],
+      "openQuestion": "How can walking robots keep adapting safely when unfamiliar terrain, changing loads, and motor wear occur together?",
+      "sources": [
+        {"title": "Wikipedia: Actuator", "url": "https://en.wikipedia.org/wiki/Actuator"},
+        {"title": "Wikipedia: Sensor", "url": "https://en.wikipedia.org/wiki/Sensor"},
+        {"title": "Northwestern University: Modern Robotics, Actuation, Gearing, and Friction", "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/8-9-actuation-gearing-and-friction/"},
+        {"title": "RMA: Rapid Motor Adaptation for Legged Robots", "url": "https://arxiv.org/abs/2107.04034"}
+      ]
+    }
+  },
+  "robot-end-effectors": {
+    "2": {
+      "sections": {
+        "s1": [
+          "An end effector is the tool at the end of a robot arm.",
+          "The arm moves the tool to the right spot.",
+          "The tool does the job, such as picking up a block.",
+          "A different job could call for a different tool on the same arm."
+        ],
+        "s2": [
+          "A gripper is a tool that catches and holds an object.",
+          "Some grippers close two stiff fingers against opposite sides.",
+          "Soft fingers can bend to fit around an uneven shape.",
+          "A gripper for fruit should hold it without bruising it."
+        ],
+        "s3": [
+          "A suction cup can hold a smooth lid without fingers around its sides.",
+          "A seal is a tight join that slows air from leaking in.",
+          "When air leaves the cup, the air outside presses harder than the air inside.",
+          "That difference helps the cup stay against the lid.",
+          "If air leaks back in, the grip weakens."
+        ],
+        "s4": [
+          "A rough surface can leave tiny gaps under the edge of a cup.",
+          "A piece of mesh lets air pass through its holes.",
+          "Gripping the edges might work better than suction for a piece of mesh.",
+          "Compare the shape and surface before deciding how to pick something up."
+        ],
+        "s5": [
+          "Researchers built a soft tool that curls like an octopus arm.",
+          "Small cups on the tool help it stay in contact with an object.",
+          "The curling tool and the cups can work together.",
+          "The researchers showed their tool holding objects as different as eggs and balls."
+        ]
+      },
+      "words": {
+        "end effector": "the tool on the working end of a robot arm",
+        "gripper": "a tool that catches and holds things",
+        "suction cup": "a cup that holds when air presses harder outside than inside",
+        "seal": "a tight join that slows leaks"
+      },
+      "quiz": [
+        {"q": "Which object is the best match for a suction cup that needs a tight rim?", "choices": ["A flat plastic lid", "A flat piece of open mesh", "A flat, deeply grooved block"], "answer": 0, "why": "The smooth lid gives the rim a better chance to keep outside air from leaking in."},
+        {"q": "What happens if air leaks back under a cup that is holding a lid?", "choices": ["The hold gets stronger", "The hold gets weaker", "The hold stays the same"], "answer": 1, "why": "The air inside presses more like the air outside, leaving less difference to keep the cup attached."},
+        {"q": "Which gripper design is a good first choice for a delicate fruit with an uneven shape?", "choices": ["Stiff fingers that pinch hard", "A hard cup that cannot fit the surface", "Soft fingers that bend around the fruit"], "answer": 2, "why": "Bending around the fruit can help hold it without pinching hard in one spot."},
+        {"q": "The same arm needs to apply color instead of moving boxes. What is the most useful change?", "choices": ["Fit a tool that sprays paint", "Fit a bigger box gripper", "Fit a stronger suction cup"], "answer": 0, "why": "A paint sprayer does the new job at the end of the arm."}
+      ],
+      "howWeKnow": [
+        "The suction cup reference explains what makes a cup stick and why leaks matter.",
+        "Harvard's Wyss Institute describes what its curling tool held in demonstrations.",
+        "Cornell reports a sensor-guided soft gripper that handled strawberries without bruising them."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Robot end effector", "url": "https://en.wikipedia.org/wiki/Robot_end_effector"},
+        {"title": "Wikipedia: Suction cup", "url": "https://en.wikipedia.org/wiki/Suction_cup"},
+        {"title": "Harvard Wyss Institute: The Tentacle Bot", "url": "https://wyss.harvard.edu/news/the-tentacle-bot/"},
+        {"title": "Cornell Chronicle: Handle with care: Soft robot gripper picks ripe fruit without bruising", "url": "https://news.cornell.edu/stories/2026/04/handle-care-soft-robot-gripper-picks-ripe-fruit-without-bruising"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "An end effector is the working tool mounted at the end of a robot arm.",
+          "A gripper is an end effector built to hold objects.",
+          "The arm and tool have different jobs.",
+          "The arm positions the gripper near an object.",
+          "The gripper must keep hold of the object as the arm moves it."
+        ],
+        "s2": [
+          "Friction is a force that resists surfaces sliding past each other.",
+          "Soft pads can help a gripper keep a slippery object from sliding.",
+          "Compliance describes how easily a part bends or changes shape under a force.",
+          "Soft fingers with more compliance can bend around uneven objects.",
+          "Bending around an object can spread the grip across more of its surface."
+        ],
+        "s3": [
+          "Pressure tells how much pushing force there is for each unit of area.",
+          "A pressure difference across a suction cup helps hold it against an object.",
+          "A seal is a close fit that limits air leaks around the cup's rim.",
+          "Air leaking past the seal reduces the pressure difference unless the pump removes it fast enough.",
+          "At equal pressure differences, doubling the sealed area ideally doubles resistance to a straight pull away from the surface.",
+          "For example, the ideal holding force doubles when the sealed area grows from five to ten square centimeters.",
+          "That comparison assumes both cups maintain their seals."
+        ],
+        "s4": [
+          "A porous surface has openings that can let air pass through it.",
+          "A cup may leak on such a surface even when its rim fits well.",
+          "A gripper that holds the edges does not need to seal the surface.",
+          "Starting, stopping, or changing direction quickly can demand a firmer grip than holding the object still.",
+          "A fair comparison can use the same object and the same arm movement for both tools."
+        ],
+        "s5": [
+          "A research team built a soft gripper inspired by an octopus arm.",
+          "A valve controls the flow of air through part of the tool.",
+          "The prototype uses two valves to control separate parts of the grasp.",
+          "One controls the air pressure that bends the arm.",
+          "The other controls the suction cups.",
+          "Holding an egg and a large exercise ball showed versatility, not that it can grip every possible object.",
+          "A separate Cornell gripper senses finger bending and fingertip pressure to guide its hold on strawberries.",
+          "Its reported tests do not establish safe grips for every kind of unfamiliar fruit."
+        ]
+      },
+      "words": {
+        "end effector": "the tool that does the work at the end of a robot arm",
+        "friction": "a force that opposes sliding between surfaces",
+        "compliance": "how readily a part gives way under a force",
+        "pressure": "pushing force per unit area",
+        "seal": "a close fit that blocks or slows leaks",
+        "porous": "having openings that can let air or liquid through",
+        "valve": "a part that controls the flow of a gas or liquid"
+      },
+      "quiz": [
+        {"q": "A suction cup keeps the same pressure difference while its sealed area doubles. What happens to its ideal resistance to a straight pull away from the surface?", "choices": ["It halves", "It doubles", "It stays the same"], "answer": 1, "why": "The same pressure difference acts over twice as much area."},
+        {"q": "A cup fits tightly around its rim but still loses suction on a smooth-looking foam block. Which explanation fits?", "choices": ["The seal increased the pressure difference, weakening the grip", "Outside air pressed harder, weakening the grip", "Air entered through openings in the foam"], "answer": 2, "why": "A tight rim cannot stop air from passing through a porous object."},
+        {"q": "Two pads squeeze a smooth block equally hard. Which pad is likelier to keep it from sliding?", "choices": ["A pad with more friction against the block", "A pad with less friction against the block", "Either pad, because squeezing force is the only factor"], "answer": 0, "why": "Greater friction can resist more sliding at the same squeeze."},
+        {"q": "Which test best compares two grippers for carrying a fragile object quickly?", "choices": ["Move a different object at a different speed with each gripper", "Move the same kind of object along the same fast path with each gripper", "Let both grippers squeeze the object without moving it"], "answer": 1, "why": "Matching the object and movement helps reveal differences in holding and possible damage."},
+        {"q": "The octopus-inspired prototype lifted an egg and a ball. What conclusion is justified?", "choices": ["The prototype will lift every size of object", "The balls proved suction alone did all the work", "The prototype held different shapes in those demonstrations"], "answer": 2, "why": "The reported demonstrations show range in tested cases, not a guarantee for all objects or proof about one feature alone."}
+      ],
+      "howWeKnow": [
+        "The suction cup reference connects holding force with pressure difference and explains how leaks weaken a seal.",
+        "The robot tool article describes friction grips, while the Wyss Institute reports how its two-valve prototype grasped different objects.",
+        "Cornell's fruit-gripper report describes sensing fingertip pressure and finger bending to guide a gentle grasp."
+      ],
+      "openQuestion": "How can a soft gripper choose a fast but gentle grasp for unfamiliar objects whose surfaces may leak or bruise?",
+      "sources": [
+        {"title": "Wikipedia: Robot end effector", "url": "https://en.wikipedia.org/wiki/Robot_end_effector"},
+        {"title": "Wikipedia: Suction cup", "url": "https://en.wikipedia.org/wiki/Suction_cup"},
+        {"title": "Harvard Wyss Institute: The Tentacle Bot", "url": "https://wyss.harvard.edu/news/the-tentacle-bot/"},
+        {"title": "Cornell Chronicle: Handle with care: Soft robot gripper picks ripe fruit without bruising", "url": "https://news.cornell.edu/stories/2026/04/handle-care-soft-robot-gripper-picks-ripe-fruit-without-bruising"}
+      ]
+    }
+  }
+}

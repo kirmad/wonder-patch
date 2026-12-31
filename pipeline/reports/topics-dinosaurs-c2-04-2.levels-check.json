@@ -1,0 +1,101 @@
+{
+  "digest": "9270a2aa8eedb86333777c1a5772255cb0f585c597f2dab3eb376ad68274ef73",
+  "entries": {
+    "agilisaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Agilisaurus (Wikipedia; independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Agilisaurus"
+        },
+        {
+          "title": "Agilisaurus (Natural History Museum)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/agilisaurus.html"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "Wikipedia documents competing placements within Ornithischia; the levels appropriately avoid a definite narrower classification.",
+        "The museum page labels its 169-159-million-year range Late Jurassic, whereas the Wikipedia account places the Lower Shaximiao specimen in the Middle Jurassic. Retained the broad Middle Jurassic placement without adding a numerical age.",
+        "The single known skeleton supports limb measurements, not a measured running speed, adult size range, or particular preferred plants."
+      ],
+      "level1Differences": []
+    },
+    "heterodontosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Heterodontosaurus (Wikipedia; independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Heterodontosaurus"
+        },
+        {
+          "title": "Taxonomy, morphology, masticatory function and phylogeny of heterodontosaurid dinosaurs",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3491919/fullTextXML"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "Sereno's 2012 study supports predominant or exclusive herbivory and proposes lower-jaw rotation from tooth wear; the levels correctly distinguish that proposed mechanism from direct observation.",
+        "Tusk function remains unresolved. Level 1's tentative suggestion of occasional animal food is an alternative dietary hypothesis, not established feeding behavior.",
+        "The 1.18-meter adult is one specimen; the larger partial skull requires proportional assumptions and does not establish a uniform adult size."
+      ],
+      "level1Differences": []
+    },
+    "hypsilophodon": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Hypsilophodon (Wikipedia; independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Hypsilophodon"
+        },
+        {
+          "title": "Palaeoenvironment and taphonomy of the Hypsilophodon Bed, Lower Cretaceous Wessex Formation, Isle of Wight (publisher-deposited abstract)",
+          "url": "https://api.crossref.org/works/10.1144/jgs2024-046"
+        }
+      ],
+      "fixes": [
+        "Clarified at both levels that rock attached to collected fossils helped establish their positions within the bed; the research abstract describes matrix analysis, not simply observing every bone in place.",
+        "Attributed the approximately 1.8-meter largest supported length to the study that reassigned the larger isolated thigh bone to Valdosaurus, rather than presenting it as an unqualified maximum.",
+        "Checked the floodplain-to-marsh-to-lagoon-margin sequence and gradual accumulation against the publisher-deposited research abstract, which supersedes Wikipedia's older single-event interpretation."
+      ],
+      "uncertain": [
+        "Gradual accumulation does not establish solitary behavior or rule out occasional group movement.",
+        "Published length estimates differ; the 1.8-meter figure reflects the specimen reassessment summarized in Wikipedia, not a demonstrated biological size limit.",
+        "The Hypsilophodon Bed paper was checked through its publisher-deposited abstract; its full text was not independently accessed."
+      ],
+      "level1Differences": [
+        "Revise s5's suggestion that several skeletons at one site support group living. The abstract for DOI 10.1144/jgs2024-046 reports remains distributed through the bed and favors accumulation over time, so this association is not strong evidence of a living group.",
+        "Clarify the Level 1 size range of 1.5-2 meters as an estimate rather than a measured maximum. Wikipedia's description summarizes the 2009 reassessment as about 1.5 meters typically and about 1.8 meters for the largest accepted specimen, while also reporting a separate 2-meter estimate."
+      ]
+    },
+    "jeholosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Jeholosaurus (Wikipedia; independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Jeholosaurus"
+        },
+        {
+          "title": "Tooth replacement in the early-diverging neornithischian Jeholosaurus shangyuanensis and implications for dental evolution and herbivorous adaptation in Ornithischia",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11020315/fullTextXML"
+        },
+        {
+          "title": "Anatomical description and digital reconstruction of the skull of Jeholosaurus shangyuanensis (Dinosauria, Ornithopoda) from China",
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0312519&type=manuscript"
+        }
+      ],
+      "fixes": [
+        "Distinguished measured tooth formation times from inferred replacement intervals in Level 3. The study counted daily growth lines and explicitly could not directly calculate differences between successive teeth's formation times.",
+        "Scoped 46 days to one sampled upper cheek tooth and 25 versus 33 days to sampled front upper teeth from younger and older animals, rather than implying universal measured replacement schedules.",
+        "Added a plain-language explanation and glossary definition of dentine, plus the growth-line evidence used for timing.",
+        "Revised the numerical reasoning question and explanation to compare formation times with similar daily tissue growth rather than treating those values as directly measured replacement intervals."
+      ],
+      "uncertain": [
+        "The study infers replacement intervals similar to or slightly shorter than formation times; the small tooth sample does not establish exact schedules for every individual.",
+        "The juvenile holotype does not establish adult maximum length, and tooth shape alone does not demonstrate occasional animal eating.",
+        "The skull reconstruction paper documents sediment compression and immature skull features; narrower family-tree placement remains study-dependent."
+      ],
+      "level1Differences": []
+    }
+  }
+}

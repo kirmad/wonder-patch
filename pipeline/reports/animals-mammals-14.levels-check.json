@@ -1,0 +1,89 @@
+{
+  "digest": "c24853debe08f35747b7790cb49b301925fe546045792cf3282ea646d1c2ed40",
+  "entries": {
+    "crabeater-seal": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian Antarctic Program: Crabeater seal",
+          "url": "https://www.antarctica.gov.au/about-antarctica/animals/seals/crabeater-seals/"
+        },
+        {
+          "title": "Animal Diversity Web: Lobodon carcinophaga",
+          "url": "https://animaldiversity.org/accounts/Lobodon_carcinophaga/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Lobodon carcinophaga",
+          "url": "https://api.gbif.org/v1/species/match?name=Lobodon%20carcinophaga"
+        },
+        {
+          "title": "Society for Marine Mammalogy: List of Marine Mammal Species and Subspecies",
+          "url": "https://marinemammalscience.org/science-and-publications/list-marine-mammal-species-subspecies/"
+        },
+        {
+          "title": "World Register of Marine Species: Lobodon carcinophagus",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Lobodon%20carcinophagus?like=false&marine_only=true"
+        },
+        {
+          "title": "Wikipedia: Crabeater seal, plain-text article through MediaWiki",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Crabeater_seal&format=json"
+        }
+      ],
+      "fixes": [
+        "Removed the unverified seven-seal haulout example, its 38%/20% figures, and related age/predator conclusions. The publisher presented an access challenge, and alternative bibliographic records supplied no abstract supporting those details.",
+        "Replaced that example with an explanation of underwater seals being missed by ice counts, consistent with the Australian Antarctic Program's account of ice use and Wikipedia's discussion of population-survey limitations.",
+        "Reworked the dependent reasoning questions and evidence notes to use tooth observations and captive suction feeding described by Animal Diversity Web; replaced the open question with an unresolved question about future sea ice and krill access.",
+        "Aligned the haulout definition with a period spent out of water rather than only the act of climbing out. Retained the independently supported size, feeding-depth, birth-weight, and nursing-duration information."
+      ],
+      "uncertain": [
+        "GBIF and the Society for Marine Mammalogy accept Lobodon carcinophaga; WoRMS and the Australian Antarctic Program use Lobodon carcinophagus for the same species. Retained the GBIF/Society spelling, not a different species scope. Taxonomy sources agree on Mammalia, Carnivora, and Phocidae.",
+        "The removed haulout statistics were not independently verified; their removal does not establish that they were false. The revised text makes no age-specific haulout claim."
+      ],
+      "level1Differences": []
+    },
+    "leopard-seal": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian Antarctic Program: Leopard seal",
+          "url": "https://www.antarctica.gov.au/about-antarctica/animals/seals/leopard-seals/"
+        },
+        {
+          "title": "Animal Diversity Web: Hydrurga leptonyx",
+          "url": "https://animaldiversity.org/accounts/Hydrurga_leptonyx/"
+        },
+        {
+          "title": "GBIF Backbone Taxonomy: Hydrurga leptonyx",
+          "url": "https://api.gbif.org/v1/species/match?name=Hydrurga%20leptonyx"
+        },
+        {
+          "title": "World Register of Marine Species: Hydrurga leptonyx",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Hydrurga%20leptonyx?like=false&marine_only=true"
+        },
+        {
+          "title": "Europe PMC: Abstract of Genomic analyses reveal trans-generational haul out site fidelity in leopard seals",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41286078&resultType=core&format=json"
+        },
+        {
+          "title": "Crossref: Abstract of Individual Specialization in a Generalist Apex Predator: The Leopard Seal",
+          "url": "https://api.crossref.org/works/10.1002/ece3.71593"
+        },
+        {
+          "title": "Crossref: Abstract of Individual variation in the acoustic behaviour of the adult male leopard seal, Hydrurga leptonyx",
+          "url": "https://api.crossref.org/works/10.1163/156853902321104154"
+        }
+      ],
+      "fixes": [
+        "Replaced vague whisker chemical signatures with a plain first-use definition of isotopes and an explanation of carbon and nitrogen isotope ratios. The diet-study abstract reports 46 whiskers from 34 seals; the evidence note now distinguishes samples from animals.",
+        "Replaced inaccessible article links for the genomic and dietary studies with the independently read abstract API records. The genomic abstract confirms 88 tissue samples and some females returning across spans of up to eight years.",
+        "Retained the call-sequence result of approximately 83% identification certainty after checking the acoustic-study abstract, while preserving the distinction between researcher identification and recognition by seals."
+      ],
+      "uncertain": [
+        "Whisker isotope ratios support inferred feeding differences in the sampled Antarctic Peninsula seals, not direct identification of every meal or a universal specialization rate.",
+        "The acoustic study suggests that call sequences could convey identity, but does not demonstrate that wild seals recognize individuals by sound order; this remains an open question.",
+        "GBIF and WoRMS agree on Hydrurga leptonyx, Mammalia, Carnivora, and Phocidae. The page covers that single species without narrowing its geographic scope."
+      ],
+      "level1Differences": []
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "clay-pots-in-daily-life": {
+    "checked": true,
+    "fixes": [
+      "Deep cooking pots with pointed bottoms -> deep cooking pots with wide openings; replaced a detail not established by the sources inspected with the documented shape of a cooking vessel, and updated the matching quiz choice and explanation. https://www.clevelandart.org/art/1998.32",
+      "Stacking coils and a general claim about working without a wheel -> joined clay coils and a fact limited to some cooking pots; independently checked the construction method against the museum's object description and rewrote it. https://www.clevelandart.org/art/1998.32",
+      "Generic narrow storage openings and wide stirring openings -> Greek amphoras with narrow necks, two handles, and stored olive oil; provides a specific, sourced storage comparison alongside water carrying and cooking. https://en.wikipedia.org/wiki/Amphora",
+      "Unverified supporting links -> fetched Cleveland and British Museum object descriptions plus Hydria and Amphora; verified Greek handle functions, Jomon cooking and cord decoration, and the glossary and all quiz answers against these sources and the Pottery API text. https://artsandculture.google.com/asset/j%C5%8Dmon-pot/wwH20Sk2hq8xmQ ; https://en.wikipedia.org/wiki/Hydria ; https://en.wikipedia.org/wiki/Pottery"
+    ],
+    "unsure": []
+  },
+  "saving-grain": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "roads-in-the-roman-world": {
+    "checked": true,
+    "fixes": [
+      "Local digging and an unspecified claim about compulsory road work -> other road builders and repair workers, followed by forced grain carrying; Tacitus, Agricola 19, explicitly describes imposed supply journeys in Britain. This preserves the coercion point without claiming that all civilian construction workers were enslaved or compelled. https://sourcebooks.fordham.edu/ancient/tacitus-agricola.asp ; https://en.wikipedia.org/wiki/Roman_roads",
+      "HistoriaRomana supporting link -> Tacitus hosted by Fordham; checked the 312 BCE date, road age, milestone meaning, users, and gravel surfaces against the Roman roads API text, and British routes, ports, trade, and surviving alignments against English Heritage. https://www.english-heritage.org.uk/learn/story-of-england/romans/roman-roads/ ; https://en.wikipedia.org/wiki/Roman_roads"
+    ],
+    "unsure": []
+  },
+  "roman-public-baths": {
+    "checked": true,
+    "fixes": [
+      "Variation described only through rooms and routes -> added that some baths charged an entry fee, making differences in access explicit. https://en.wikipedia.org/wiki/Thermae",
+      "Scraper defined as a rubbing tool -> a tool that scrapes material from a surface; checked oil cleaning against the Roman Baths description. https://www.romanbaths.co.uk/roman-bathing-complex-0"
+    ],
+    "unsure": []
+  },
+  "life-around-a-castle": {
+    "checked": true,
+    "fixes": [
+      "Walter went to another house to help -> Walter fitted shoes onto horses' hooves; the source identifies his actual role as farrier rather than a general helper. https://www.english-heritage.org.uk/visit/places/goodrich-castle/history-and-stories/life-medieval-household/",
+      "Bakers went ahead to get bread ready -> bakers prepared bread at Joan's next home before her arrival; recast wording that tracked the source too closely. https://www.english-heritage.org.uk/visit/places/goodrich-castle/history-and-stories/life-medieval-household/",
+      "Supplies came from other homes -> some food came from stores on her other lands; the household account specifically records food from stores at Shrivenham. https://www.english-heritage.org.uk/visit/places/goodrich-castle/history-and-stories/life-medieval-household/"
+    ],
+    "unsure": []
+  },
+  "meals-in-medieval-europe": {
+    "checked": true,
+    "fixes": [
+      "Rich families paid extra for cinnamon -> wealthy families bought costly cinnamon; removed the misleading suggestion of a special surcharge and updated the related quiz. https://uwm.edu/news/feasting-in-medieval-england-pottage-boiled-beef-and-no-forks/",
+      "In parts of Spain, Muslim food rules forbade pork -> Muslims in medieval Spain followed rules against eating pork; avoided suggesting that the religious restriction applied only in particular Spanish regions. https://en.wikipedia.org/wiki/Medieval_cuisine",
+      "Uninspected Durham PDF citation -> removed; the fetched Medieval cuisine API text supports the Islamic dietary distinction, while UWM and the fetched Forme of Cury pear recipe support the other specific examples. https://en.wikipedia.org/wiki/Medieval_cuisine ; https://foodsofengland.info/book1390cury.html"
+    ],
+    "unsure": []
+  },
+  "schools-with-one-classroom": {
+    "checked": true,
+    "fixes": [
+      "Unqualified statement that laws separated Black and white children -> explicitly located the statement in Delaware, noted unequal funding and distance barriers, and limited Iron Hill attendance to some children. https://www.nps.gov/articles/iron-hill-school-an-african-american-one-room-school-teaching-with-historic-places.htm",
+      "Growing towns built schools with more classrooms -> small schools joined into larger schools; reflects the documented rural consolidation process rather than implying urban growth was the general cause. https://en.wikipedia.org/wiki/One-room_school",
+      "Iron Hill opened in 1923 -> its schoolhouse was built in 1923, matching the source's precise claim. Replaced the blocked home.nps.gov link with the fetched www.nps.gov version; also independently checked Freeman's 1872 opening, age grouping, seating, and scratched letters and years. https://www.nps.gov/articles/iron-hill-school-an-african-american-one-room-school-teaching-with-historic-places.htm ; https://www.nps.gov/articles/000/an-1872-one-room-schoolhouse-reveals-secrets-at-homestead-national-historical-park.htm"
+    ],
+    "unsure": []
+  },
+  "washing-clothes-long-ago": {
+    "checked": true,
+    "fixes": [
+      "Washboard bumps show where hands rubbed -> rough surface helped remove dirt from wet cloth; described the documented function without implying the ridges are individual use marks. https://www.nps.gov/fosc/learn/education/laundress3.htm",
+      "What does a washing machine do -> what do many washing machines do; aligned the quiz with the qualified text rather than implying every machine has identical functions. https://en.wikipedia.org/wiki/Laundry",
+      "Blocked Smithsonian citation -> fetched NPS tools and methods pages and Job Carr Cabin Museum; checked manual washing, rinsing, wringing, drying, time and effort, and museum tools, with glass and metal washboard surfaces and continuing handwashing also checked against the Laundry API text. https://www.nps.gov/fosc/learn/education/laundress3.htm ; https://www.nps.gov/fosc/learn/education/laundress6.htm ; https://www.jobcarrmuseum.org/blog/log-cabin-living-laundry-tools ; https://en.wikipedia.org/wiki/Laundry"
+    ],
+    "unsure": []
+  }
+}

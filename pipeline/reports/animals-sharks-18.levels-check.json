@@ -1,0 +1,216 @@
+{
+  "digest": "4ae691c828f8aaa4d053993d3a9d447abce3daadd079fc847d4d376e96523f59",
+  "entries": {
+    "sand-tiger-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Sand Tiger Shark",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/carcharias-taurus/"
+        },
+        {
+          "title": "FAO Sharks of the World, volume 2: Carcharias taurus, pages 59-61",
+          "url": "https://www.fao.org/docrep/pdf/009/x9293e/x9293e03.pdf"
+        },
+        {
+          "title": "Publisher abstract via Crossref: Predictions of southern migration timing in coastal sharks under future ocean warming",
+          "url": "https://api.crossref.org/works/10.1111/cobi.70080"
+        },
+        {
+          "title": "Wikipedia: Sand tiger shark, article read through MediaWiki",
+          "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Sand+tiger+shark&prop=text%7Cexternallinks&format=json&formatversion=2"
+        },
+        {
+          "title": "WoRMS REST: accepted Carcharias taurus record and classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Carcharias%20taurus?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Added the independently read FAO account to Level 2 sources; it explicitly supports greater nighttime activity, air gulping and seasonal movements.",
+        "Added the migration study's day-length and temperature predictors and approximately one-day median predicted delay for sand tigers under its future-warming scenarios, explicitly distinguishing forecasts from observations.",
+        "Replaced weak quiz distractors with competing explanations or incomplete evidence while retaining the verified answer positions."
+      ],
+      "uncertain": [
+        "The future migration delay is conditional on the study's models and warming scenarios, not a measured change already experienced by every sand tiger population.",
+        "The effect of changing prey timing on departures remains an open question; the abstract identifies day length and temperature, not prey timing, as modeled predictors."
+      ],
+      "level1Differences": []
+    },
+    "smalltooth-sand-tiger": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "FAO Sharks of the World, volume 2: Odontaspis ferox, pages 64-66",
+          "url": "https://www.fao.org/docrep/pdf/009/x9293e/x9293e03.pdf"
+        },
+        {
+          "title": "FishBase: Odontaspis ferox",
+          "url": "https://www.fishbase.se/summary/Odontaspis-ferox.html"
+        },
+        {
+          "title": "Publisher abstract via Crossref: Northerly range expansion and first confirmed records of the smalltooth sand tiger shark in the United Kingdom and Ireland",
+          "url": "https://api.crossref.org/works/10.1111/jfb.15529"
+        },
+        {
+          "title": "Wikipedia: Smalltooth sand tiger, article read through MediaWiki",
+          "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Smalltooth+sand+tiger&prop=text%7Cexternallinks&format=json&formatversion=2"
+        },
+        {
+          "title": "WoRMS REST: accepted Odontaspis ferox record and classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Odontaspis%20ferox?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Made the Level 2 tooth comparison explicitly refer to the related sand tiger shark rather than leaving the comparison species ambiguous.",
+        "Replaced unrelated quiz choices with plausible density comparisons, indirect reproductive evidence and alternative sampling methods."
+      ],
+      "uncertain": [
+        "FAO infers egg feeding from hundreds of ovarian eggs and leaves litter size unknown; FishBase states egg feeding and two young more firmly. The checked levels retain the distinction between an inference and direct evidence.",
+        "Maximum-length references differ: Level 1 and Wikipedia give 5.2 meters, FishBase lists 4.5 meters, and the older FAO account establishes at least 4.1 meters. The later primary measurement cited by Wikipedia was not independently read, so this audit does not resolve the maximum.",
+        "The cause of the Lebanese reef gatherings remains unresolved. Wikipedia corroborates Level 1's repeated summer visits; the FAO sightings alone would not demonstrate individual returns."
+      ],
+      "level1Differences": []
+    },
+    "bigeye-sand-tiger": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "FAO Sharks of the World, volume 2: Odontaspis noronhai, pages 66-67",
+          "url": "https://www.fao.org/docrep/pdf/009/x9293e/x9293e03.pdf"
+        },
+        {
+          "title": "Publisher abstract via Crossref: A new record of the rare Bigeye Sand Tiger shark from the northwestern Pacific, with notes on dentition",
+          "url": "https://api.crossref.org/works/10.11646/zootaxa.5094.1.3"
+        },
+        {
+          "title": "Wikipedia: Bigeye sand tiger, article read through MediaWiki",
+          "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Bigeye+sand+tiger&prop=text%7Cexternallinks&format=json&formatversion=2"
+        },
+        {
+          "title": "WoRMS REST: accepted Odontaspis noronhai record and classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Odontaspis%20noronhai?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Reworked the Level 2 identification question to test the use of multiple features instead of offering an implausible claim that back fins appear only in adults.",
+        "Improved Level 3 choices about tracking, capture depth, preservation of stomach remains and maturity sampling without changing the independently confirmed answers."
+      ],
+      "uncertain": [
+        "The FAO nighttime capture at 75 meters suggests, but does not establish, regular vertical migration.",
+        "One stomach containing squid beaks and fish otoliths cannot establish the proportions of the whole species' diet.",
+        "Usual litter size, growth and lifespan remain poorly known; the two reported female lengths cannot establish a population-wide maturity threshold."
+      ],
+      "level1Differences": [
+        "Add Asia to the Level 1 where list. The independently read 2022 study abstract documents a 312-centimeter shark caught off northeastern Taiwan in December 2019, at 100 meters over water more than 2,100 meters deep; Level 1 currently lists only North and South America as continents."
+      ]
+    },
+    "crocodile-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "FAO Sharks of the World, volume 2: Pseudocarcharias kamoharai, pages 71-74",
+          "url": "https://www.fao.org/docrep/pdf/009/x9293e/x9293e04.pdf"
+        },
+        {
+          "title": "Publisher abstract via Crossref: Aspects of the reproductive biology of two pelagic sharks in the eastern Atlantic Ocean",
+          "url": "https://api.crossref.org/works/10.1111/jfb.14526"
+        },
+        {
+          "title": "Wikipedia: Crocodile shark, article read through MediaWiki",
+          "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Crocodile+shark&prop=text%7Cexternallinks&format=json&formatversion=2"
+        },
+        {
+          "title": "WoRMS REST: accepted Pseudocarcharias kamoharai record and classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Pseudocarcharias%20kamoharai?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Made Level 2's approximate 40-centimeter newborn measurement explicitly run to the tail tip, keeping it distinct from the eastern Atlantic study's 39.5-centimeter fork-length estimate.",
+        "Preserved FAO's maximum-size lower bound of at least 110 centimeters rather than implying an established 110-centimeter ceiling.",
+        "Described jaw protrusion as moving the bite forward, without asserting an unsupported distance beyond the snout.",
+        "Replaced unrelated or implausible quiz options with alternative feeding mechanisms, sampling strategies and buoyancy outcomes."
+      ],
+      "uncertain": [
+        "FAO describes day-night movement as possible rather than demonstrated; depth ranges and large eyes alone do not prove a regular daily migration.",
+        "FAO's dietary account includes food in only three of seven examined stomachs, which cannot establish the dominant food across oceans."
+      ],
+      "level1Differences": [
+        "Qualify Level 1's definite claim that crocodile sharks spend every day below 200 meters and rise at night. FAO's directly read account treats this diel movement as a possibility inferred from anatomy and activity; it does not establish a universal 200-meter daytime boundary."
+      ]
+    },
+    "goblin-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Goblin Shark",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/mitsukurina-owstoni/"
+        },
+        {
+          "title": "FAO Sharks of the World, volume 2: Mitsukurinidae and Mitsukurina owstoni, pages 68-71",
+          "url": "https://www.fao.org/docrep/pdf/009/x9293e/x9293e04.pdf"
+        },
+        {
+          "title": "Publisher abstract via Crossref: Slingshot feeding of the goblin shark",
+          "url": "https://api.crossref.org/works/10.1038/srep27786"
+        },
+        {
+          "title": "Sascha Pare, June 16, 2023: Rare goblin shark pregnant with six pups, syndicated report on Yahoo",
+          "url": "https://www.yahoo.com/lifestyle/rare-1-760-pound-goblin-103422560.html"
+        },
+        {
+          "title": "Publisher abstract via Crossref: Preliminary age and growth of the deep-water goblin shark",
+          "url": "https://api.crossref.org/works/10.1071/MF19370"
+        },
+        {
+          "title": "Wikipedia: Goblin shark, article read through MediaWiki",
+          "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Goblin+shark&prop=text%7Cexternallinks&format=json&formatversion=2"
+        },
+        {
+          "title": "WoRMS REST: accepted Mitsukurina owstoni record and classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Mitsukurina%20owstoni?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Replaced outdated reproductive framing in both levels with the reported 2023 Taiwanese female carrying six pups, supporting Level 1 rather than implying its pregnancy record lacked evidence.",
+        "Removed the obsolete collection-minimum focus and kept actual birth size uncertain, distinguishing a free-swimming juvenile from a verified newborn.",
+        "Added the preliminary male lifespan estimate of up to 60 years with its one-male backbone sample and mathematical-model limitations, independently supporting Level 1's qualified statement.",
+        "Changed the Level 3 reproduction question to test typical litter size using several mothers rather than treating internal development as wholly unobserved.",
+        "Explained Cretaceous at its first appearance and removed the unjustified exclusion of newborns from the juvenile definition.",
+        "Replaced fantastical Level 2 quiz distractors and updated evidence summaries and source lists."
+      ],
+      "uncertain": [
+        "The six-pup account is a 2023 news report attributed to the Taiwan Ocean Artistic Museum, not a peer-reviewed estimate of typical litter size or an observed birth.",
+        "Birth size remains unconfirmed in the sources checked. Level 1's probable 80-centimeter value is an estimate, not a measurement of a documented newborn.",
+        "The 60-year male lifespan is a preliminary growth-model estimate informed by one examined male, not an observed maximum lifespan."
+      ],
+      "level1Differences": []
+    },
+    "horn-shark": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Horn Shark",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/heterodontus-francisci/"
+        },
+        {
+          "title": "Publisher abstract via Crossref: Analysis of the bite force and mechanical design of the feeding mechanism of the durophagous horn shark",
+          "url": "https://api.crossref.org/works/10.1242/jeb.01816"
+        },
+        {
+          "title": "WoRMS REST: accepted Heterodontus francisci record and classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Heterodontus%20francisci?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Rephrased the rear-tooth mechanism as surfaces suited to crushing shells, avoiding an unsupported implication that spreading pressure is itself what breaks shells.",
+        "Replaced implausible egg-case and tooth-color distractors and made the hatching question compare temperature histories recorded during development.",
+        "Retained the verified 95-newton average of maximum free-swimming bites, distinct from the study's larger theoretical rear-tooth force."
+      ],
+      "uncertain": [
+        "The 95-newton result is an average of maximum voluntary bites in one study, not the species' absolute maximum bite force.",
+        "The specific cues causing the age-related habitat shift are not established by the museum summary; the open question retains that uncertainty."
+      ],
+      "level1Differences": []
+    }
+  }
+}

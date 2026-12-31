@@ -1,0 +1,742 @@
+{
+  "air-resistance": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A falling sheet of paper must make room for itself in the air.",
+          "The air pushes back on the sheet as it falls.",
+          "That push is called drag.",
+          "A paper ball faces the air with a smaller shape than a flat sheet."
+        ],
+        "s2": [
+          "Gravity is the pull that draws both pieces of paper toward the ground.",
+          "Drag pushes upward when the paper falls straight down through still air.",
+          "A sheet falling flat usually feels more drag than a paper ball at the same speed.",
+          "The stronger push from the air makes it harder for the flat sheet to speed up."
+        ],
+        "s3": [
+          "A parachute is a cover that opens wide to slow a fall.",
+          "Before it opens, the folded cover takes up little space across the air.",
+          "Once open, it catches much more air.",
+          "That extra drag helps a load land at a lower speed."
+        ],
+        "s4": [
+          "Use two equal sheets so one does not start out heavier.",
+          "Crumple one sheet and drop both from the same height.",
+          "Repeat the drop because a flat sheet can tip differently each time.",
+          "Look for which shape usually reaches the floor first."
+        ],
+        "s5": [
+          "Try dropping another flat sheet with its edge pointing down.",
+          "That position shows less of the paper to the air below.",
+          "The sheet may fall faster at first without getting heavier.",
+          "It can slow again if it tips and shows its wide face to the air."
+        ]
+      },
+      "words": {
+        "drag": "a push that goes against motion through air or another fluid",
+        "gravity": "the pull that draws things toward Earth",
+        "parachute": "a cover that opens in the air to slow a fall"
+      },
+      "quiz": [
+        {"q":"Why use two equal sheets in the drop test?","choices":["To make both shapes face the same way","To compare shape without changing how much paper falls","To stop either sheet from turning"],"answer":1,"why":"Starting with matching sheets keeps the amount of paper the same."},
+        {"q":"What pushes upward on a sheet falling straight down in still air?","choices":["Drag","Gravity","The sheet's weight"],"answer":0,"why":"Drag pushes against the sheet's motion through the air."},
+        {"q":"Why does a parachute slow a fall after it opens?","choices":["The load becomes lighter","The air below becomes warmer","The open cover feels more drag"],"answer":2,"why":"Spreading the cover out increases the push from the air."},
+        {"q":"What may happen when a sheet turns edge first?","choices":["It may fall faster because it faces less air","It may fall slower because gravity pulls less","It must fall at the same speed because its weight stays the same"],"answer":0,"why":"Turning changes drag even when the sheet's weight stays the same."}
+      ],
+      "howWeKnow": [
+        "NASA describes how engineers measure the push from moving air in wind tunnels.",
+        "Those measurements help explain why size, shape, and direction can change drag."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"NASA Glenn Research Center: The Drag Equation","url":"https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/"},
+        {"title":"Parachute","url":"https://en.wikipedia.org/wiki/Parachute"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Drag is a force that opposes an object's motion relative to the air.",
+          "Relative speed means how fast the object and the nearby air pass each other.",
+          "A headwind increases a cyclist's relative speed at the same speed over the ground.",
+          "Frontal area is the size of the outline an object presents to the oncoming air.",
+          "A crouching cyclist usually presents less frontal area to a headwind."
+        ],
+        "s2": [
+          "Air density is the amount of air mass in a given volume.",
+          "An object typically experiences less drag in less dense air at the same relative speed.",
+          "A drag coefficient is a number that describes how strongly a shape resists airflow for a chosen reference area.",
+          "When that number, the area, and air density stay fixed, doubling relative speed can raise drag about fourfold.",
+          "That estimate is less useful when conditions change enough to alter how the air flows around the object."
+        ],
+        "s3": [
+          "A falling object initially speeds up when its weight is greater than the upward drag force.",
+          "Greater downward speed generally means stronger upward drag.",
+          "Terminal speed is the steady falling speed reached when upward forces balance weight.",
+          "Opening a drag parachute increases the upward force at the same falling speed.",
+          "The load slows toward a lower terminal speed in steady air."
+        ],
+        "s4": [
+          "Hold a matching pair of paper sheets 1 metre above the floor.",
+          "Crumple one sheet to change its shape without changing its mass.",
+          "Ask a partner to record both sheets falling side by side.",
+          "Compare the times from release to landing over several drops.",
+          "A short drop may show a difference in falling time without either sheet reaching a steady speed."
+        ],
+        "s5": [
+          "The broad face of a flat sheet usually presents more frontal area than its edge does.",
+          "Flutter is the back-and-forth motion you may see as the falling sheet tips repeatedly.",
+          "Tipping changes the forces on the sheet during its fall.",
+          "Parachute designers also have to think about unwanted swinging, not just how fast a load falls.",
+          "Some round parachutes have an opening at the top to help reduce swinging."
+        ]
+      },
+      "words": {
+        "drag": "a force that opposes motion relative to a surrounding fluid",
+        "relative speed": "how fast two things pass each other",
+        "frontal area": "the area of an object's outline viewed from the oncoming flow",
+        "air density": "the amount of air mass in a given volume",
+        "drag coefficient": "a number comparing drag for a stated reference area and flow conditions",
+        "terminal speed": "the steady falling speed reached when upward forces balance weight",
+        "flutter": "a repeated back-and-forth motion in air"
+      },
+      "quiz": [
+        {"q":"A cyclist keeps the same speed over the road as a headwind starts. What usually happens to drag?","choices":["It decreases because the cyclist is not speeding up","It stays fixed because the road speed is fixed","It increases because the air passes the cyclist faster"],"answer":2,"why":"Drag depends on speed relative to the air, not speed relative to the road."},
+        {"q":"A wind tunnel team doubles airspeed while the drag coefficient, area, and density stay fixed. What drag should they expect?","choices":["About four times the original drag","About twice the original drag","About half the original drag"],"answer":0,"why":"In this model the speed factor is multiplied by itself."},
+        {"q":"Two matching loads fall through steady air. One opens a drag parachute. What should happen after both settle to steady speeds?","choices":["Both settle at the same speed because their loads match","The load with the open parachute settles at a lower speed","The load with the open parachute settles at a higher speed"],"answer":1,"why":"The spread canopy can supply balancing drag at a lower speed."},
+        {"q":"The crumpled sheet lands first on every short drop. What conclusion best fits that evidence?","choices":["Both sheets reached terminal speed","Gravity pulled harder on the crumpled sheet","The crumpled sheet fell faster on average over the tested distance"],"answer":2,"why":"Equal drop distances and different times show a difference in average speed, not necessarily in terminal speed."},
+        {"q":"A flat sheet happens to fall edge first for much of one trial. Why might that trial be quicker?","choices":["The sheet presents less area to the oncoming air","The air around the edge is always denser","Gravity depends on which way the sheet faces"],"answer":0,"why":"An edge-first sheet typically presents a smaller outline to the air."}
+      ],
+      "howWeKnow": [
+        "NASA uses wind tunnel measurements to estimate drag coefficients under specified flow conditions.",
+        "The parachute reference describes vents as one way to address swinging in round canopies."
+      ],
+      "openQuestion": "How can future parachutes for lightweight research instruments limit swinging in gusts without sacrificing too much drag?",
+      "sources": [
+        {"title":"NASA Glenn Research Center: The Drag Equation","url":"https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/"},
+        {"title":"Drag (physics)","url":"https://en.wikipedia.org/wiki/Drag_(physics)"},
+        {"title":"Parachute","url":"https://en.wikipedia.org/wiki/Parachute"}
+      ]
+    }
+  },
+  "energy": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Energy helps us explain changes, like a dark wall becoming bright.",
+          "A flashlight sends energy to the wall as light.",
+          "Its battery is a small device that stores energy until it is needed.",
+          "You see light from the flashlight, not the energy stored in its battery."
+        ],
+        "s2": [
+          "A circuit is the path that electricity follows through the flashlight.",
+          "Turning on the switch joins the path into a loop.",
+          "Electric current is the flow of electric charge around that loop.",
+          "As current flows, the battery supplies energy to the lamp.",
+          "The lamp gives out light and warms up."
+        ],
+        "s3": [
+          "A toy fan also uses energy from a battery.",
+          "Instead of making a bright spot, its motor turns the blades.",
+          "The moving blades push the air around them.",
+          "Some energy warms the motor instead of moving the air."
+        ],
+        "s4": [
+          "Aim a flashlight at plain paper rather than at anyone's eyes.",
+          "Notice when the spot appears as you use the switch.",
+          "The spot disappears when the switch leaves a gap in the loop.",
+          "If it lights again, the battery still had energy to supply."
+        ],
+        "s5": [
+          "A flashlight does not create energy when you turn it on.",
+          "It changes stored energy into other forms, including light.",
+          "Some of the light reflects off the wall and reaches your eyes.",
+          "Some is taken in by the wall and warms it by a tiny amount."
+        ]
+      },
+      "words": {
+        "energy": "what can be transferred or changed in form when things move, warm, or give light",
+        "battery": "a device that stores energy in its materials and supplies it to a circuit",
+        "circuit": "a path for electric charge to flow when the loop is complete",
+        "electric current": "the flow of electric charge"
+      },
+      "quiz": [
+        {"q":"Why can flipping a flashlight off stop the light?","choices":["The switch cools the lamp before it can shine","The switch opens a gap in the circuit","The switch empties the battery"],"answer":1,"why":"Charge cannot keep flowing around the broken loop."},
+        {"q":"How does a toy fan mainly use energy from its battery?","choices":["It makes its blades heavier","It keeps its blades still","It turns its blades"],"answer":2,"why":"The motor uses energy to spin the blades."},
+        {"q":"A switched-off flashlight lights again. What does that show?","choices":["The battery could still supply energy","The gap made fresh energy","The lamp stored all its light"],"answer":0,"why":"Opening the circuit stopped the current without emptying the battery."},
+        {"q":"What besides light can you get from a working flashlight lamp?","choices":["Stored energy added back to the battery","Warmth in nearby parts","A stronger pull from gravity"],"answer":1,"why":"Some of the energy supplied by the battery warms the flashlight."}
+      ],
+      "howWeKnow": [
+        "Battery researchers study how materials change while batteries supply energy.",
+        "The energy reference explains why tracking light and warmth both matters."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"U.S. Department of Energy: DOE Explains Batteries","url":"https://www.energy.gov/science/doe-explainsbatteries"},
+        {"title":"Energy","url":"https://en.wikipedia.org/wiki/Energy"},
+        {"title":"Electrical network","url":"https://en.wikipedia.org/wiki/Electrical_network"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A flashlight makes it possible to follow energy from its battery to the surrounding room.",
+          "Chemical energy is energy associated with how the materials in the battery can react.",
+          "A joule is a standard unit for measuring energy.",
+          "The same unit measures what the battery supplies and what the lamp sends out.",
+          "Even when a device stops shining, the energy it has already released does not disappear."
+        ],
+        "s2": [
+          "A circuit is a connected path that lets charge flow around a loop.",
+          "Closing the switch completes that loop.",
+          "Electric current is the flow of charge through the circuit.",
+          "Reactions inside the battery help keep that flow going.",
+          "Energy reaches the lamp through the electrical circuit.",
+          "Radiant energy travels in waves, such as the visible light leaving the lamp."
+        ],
+        "s3": [
+          "A motor in a battery-powered toy uses electrical energy to turn a shaft.",
+          "The spinning shaft can move blades that send air across the room.",
+          "Thermal energy is energy associated with the tiny movements and interactions of particles in a material.",
+          "Operating the motor can increase the thermal energy of its parts.",
+          "What counts as useful output depends on what the device is meant to do."
+        ],
+        "s4": [
+          "Make an energy diagram for a flashlight without taking it apart.",
+          "Draw an arrow from the battery to the lamp for the energy supplied through the circuit.",
+          "Draw an arrow from the lamp toward the wall for the energy carried by light.",
+          "Draw a separate arrow for energy that warms nearby materials.",
+          "A wall spot lets you track when light arrives, but not how many joules the battery supplies."
+        ],
+        "s5": [
+          "Conservation of energy means the total stays the same when you account for every transfer and change of form.",
+          "Suppose a toy receives 10 joules and transfers 6 joules to a moving load.",
+          "The other 4 joules must be somewhere else in the energy account.",
+          "For instance, part of that energy might have warmed the toy's motor.",
+          "Rechargeable batteries can store energy again, but repeated charging can gradually change their materials."
+        ]
+      },
+      "words": {
+        "chemical energy": "energy associated with the ways substances can react",
+        "joule": "the standard unit used to measure energy",
+        "circuit": "a connected path for charge to flow",
+        "electric current": "the flow of electric charge",
+        "radiant energy": "energy carried by waves such as light",
+        "thermal energy": "energy associated with the tiny motion and interactions of particles",
+        "conservation of energy": "the rule that total energy stays the same when all forms and transfers are counted"
+      },
+      "quiz": [
+        {"q":"A flashlight goes dark immediately when its switch opens. Which explanation best fits?","choices":["The circuit was interrupted before the battery necessarily ran out","The battery lost all its chemical energy at that instant","The lamp gave off the same light but it traveled more slowly"],"answer":0,"why":"A gap stops the current even when the battery can still supply energy."},
+        {"q":"A toy receives 10 joules and gives 6 joules to its moving load. How much energy must be accounted for elsewhere?","choices":["6 joules","16 joules","4 joules"],"answer":2,"why":"The total input minus the energy given to the load is 4 joules."},
+        {"q":"Two lamps shine equally brightly on a page, but one warms its case more. What does the warmth show?","choices":["Both lamps must take exactly the same energy from their batteries","A brightness comparison does not account for all energy transfers","The warmer lamp must transfer less energy to everything around it"],"answer":1,"why":"Energy can leave by routes other than the light reaching the page."},
+        {"q":"A toy motor's blades are replaced with wheels. What changes most directly in its energy diagram?","choices":["Which object receives the energy of motion","Which unit measures the battery's energy","Whether energy is conserved"],"answer":0,"why":"The same motor can transfer energy to a different moving load."},
+        {"q":"A rechargeable battery runs the same lamp for less time after many charges. Which test best checks whether the battery is the cause?","choices":["Use the older battery with a dimmer lamp","Compare the lamps' cases with both switches off","Compare the older battery and a matching newer one in the same lamp under the same conditions"],"answer":2,"why":"Keeping the lamp and conditions fixed makes the batteries the main difference."}
+      ],
+      "howWeKnow": [
+        "The energy reference connects the conservation rule to energy transfers and explains the use of joules.",
+        "The Department of Energy describes research on changes inside rechargeable batteries after repeated use."
+      ],
+      "openQuestion": "Which battery materials can store more energy without wearing out as quickly over many charges?",
+      "sources": [
+        {"title":"U.S. Department of Energy: DOE Explains Batteries","url":"https://www.energy.gov/science/doe-explainsbatteries"},
+        {"title":"Energy","url":"https://en.wikipedia.org/wiki/Energy"},
+        {"title":"Electrical network","url":"https://en.wikipedia.org/wiki/Electrical_network"}
+      ]
+    }
+  },
+  "energy-of-motion": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A rolling ball can move another ball out of its way.",
+          "Moving things have kinetic energy, which is energy of motion.",
+          "The same ball has more kinetic energy when it rolls faster.",
+          "A ball resting on the floor has no energy of motion compared with the floor."
+        ],
+        "s2": [
+          "A push can pass energy from your hand to a ball.",
+          "Speed tells how much distance the ball covers in a given time.",
+          "Mass tells how much matter the ball contains.",
+          "At the same rolling speed, a heavier ball of the same kind has more kinetic energy."
+        ],
+        "s3": [
+          "A bicycle wheel still has moving parts when it spins in place.",
+          "The rim goes around even when the center stays put.",
+          "Those moving parts have kinetic energy.",
+          "A bicycle moving down a path has energy from traveling forward as well."
+        ],
+        "s4": [
+          "Set two matching soft balls on the floor.",
+          "Roll one gently toward the center of the other.",
+          "A collision happens when the balls bump.",
+          "Watch both balls to see how their movement changes."
+        ],
+        "s5": [
+          "The second ball can start rolling even though your hand never touches it.",
+          "The first ball passes some energy to it during the bump.",
+          "Soft balls may squash for a moment when they meet.",
+          "Some of the motion energy can end up as sound or warmth instead."
+        ]
+      },
+      "words": {
+        "kinetic energy": "the energy something has because it is moving",
+        "speed": "how much distance something travels in a given time",
+        "mass": "how much matter something contains",
+        "collision": "a bump between objects"
+      },
+      "quiz": [
+        {"q":"Which of two matching balls has more kinetic energy?","choices":["The faster ball","The slower ball","Both have the same because they match"],"answer":0,"why":"For matching balls, higher rolling speed means more energy of motion."},
+        {"q":"How can a wheel spinning in place have kinetic energy?","choices":["It has weight","Its rim is moving around its center","It stores energy only because its center is high"],"answer":1,"why":"The rim moves even when the wheel's center stays put."},
+        {"q":"Why can the second ball roll without a push from your hand?","choices":["The first ball makes the floor tilt","Both balls get energy from the same air","The first ball passes energy to it in the bump"],"answer":2,"why":"The moving ball can transfer energy when it bumps the resting ball."},
+        {"q":"Two balls of the same kind roll equally fast, but one has more mass. Which has more energy of motion?","choices":["The ball with more mass","The ball with less mass","Neither, because speed is the only thing that matters"],"answer":0,"why":"At the same speed, more mass means more kinetic energy for these balls."}
+      ],
+      "howWeKnow": [
+        "Collision observations show that moving balls can set resting balls moving.",
+        "Comparing their masses and speeds helps us track changes in energy of motion."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"Kinetic energy","url":"https://en.wikipedia.org/wiki/Kinetic_energy"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Kinetic energy is energy an object has because it is moving.",
+          "A reference frame is the viewpoint from which an observer measures motion.",
+          "A bag can be still relative to a train seat but moving relative to the platform.",
+          "In the platform's reference frame, the bag has energy of motion as the train goes by.",
+          "In the train's reference frame, the same bag has no energy of motion while resting on the seat."
+        ],
+        "s2": [
+          "Mass is a measure of how much matter an object contains.",
+          "For a nonspinning object at everyday speeds, kinetic energy equals half its mass times its speed multiplied by itself.",
+          "A joule is a standard unit for measuring that energy.",
+          "A 1 kilogram object moving at 2 metres per second has 2 joules of kinetic energy.",
+          "At 4 metres per second, that same object has 8 joules."
+        ],
+        "s3": [
+          "Rotational kinetic energy is the energy of parts moving around a center line.",
+          "A flywheel is a wheel that can store energy by spinning.",
+          "A motor can supply energy to spin a flywheel faster.",
+          "A generator can draw energy from the spinning wheel to supply electricity.",
+          "Removing most of the air around a flywheel reduces the energy it loses to air drag."
+        ],
+        "s4": [
+          "A collision is an event in which objects bump and push on one another.",
+          "Roll one soft ball along the floor toward a matching ball at rest.",
+          "A video from the side can show each ball's speed before and after the collision.",
+          "Repeat with a somewhat faster roll while keeping the balls and floor the same.",
+          "To compare total kinetic energy accurately, you would need to count the spin of the balls too."
+        ],
+        "s5": [
+          "Some collision energy can briefly go into changing the shape of a ball.",
+          "A springy ball can turn some of that stored energy back into motion.",
+          "In an inelastic collision, the objects have less total kinetic energy afterward.",
+          "The missing motion energy can warm the balls or travel away as sound.",
+          "A louder bump alone does not tell you how much kinetic energy the balls lost."
+        ]
+      },
+      "words": {
+        "kinetic energy": "energy that comes from motion",
+        "reference frame": "a viewpoint used to measure position and motion",
+        "mass": "a measure of the amount of matter",
+        "joule": "the standard unit of energy",
+        "rotational kinetic energy": "the energy of motion of parts turning around a center line",
+        "flywheel": "a wheel that stores energy by spinning",
+        "inelastic collision": "a bump that leaves the objects with less total kinetic energy"
+      },
+      "quiz": [
+        {"q":"Who measures more kinetic energy for a bag resting on a moving train seat?","choices":["A passenger sitting beside the bag","A person standing on the platform","Neither, because both see the same bag"],"answer":1,"why":"The bag moves relative to the platform but not relative to the seat."},
+        {"q":"Two nonspinning carts move equally fast. What happens to kinetic energy if one cart has twice the mass?","choices":["Its kinetic energy is twice as large","Its kinetic energy is half as large","Its kinetic energy is four times as large"],"answer":0,"why":"When speed stays fixed, doubling mass doubles kinetic energy."},
+        {"q":"A nonspinning cart speeds up from 2 to 4 metres per second. How does its kinetic energy change?","choices":["It doubles","It stays the same","It becomes four times as large"],"answer":2,"why":"The speed appears twice in the multiplication, so doubling it multiplies energy by four."},
+        {"q":"Which flywheel should lose less energy to air drag if their starting speeds and shapes match?","choices":["The wheel in a chamber with much less air","The wheel in a chamber filled with ordinary air","They must lose the same because they start equally fast"],"answer":0,"why":"With much less air to push aside, the wheel loses less energy to the air."},
+        {"q":"The balls make a louder sound in one trial. What else would help determine whether they lost more kinetic energy?","choices":["Knowing which ball left your hand first","Measuring both balls' motion before and after the bump","Counting the number of times the sound echoes"],"answer":1,"why":"The before-and-after motion lets you compare the energy remaining in the balls."}
+      ],
+      "howWeKnow": [
+        "Historical tests compared impact dents from weights dropped from different heights.",
+        "Their results supported energy increasing with speed squared, rather than only in proportion to speed.",
+        "The flywheel reference describes systems that reduce air drag and bearing friction to keep wheels spinning longer."
+      ],
+      "openQuestion": "Which low-friction flywheel designs can keep useful amounts of energy stored longer without becoming too expensive to run?",
+      "sources": [
+        {"title":"Kinetic energy","url":"https://en.wikipedia.org/wiki/Kinetic_energy"},
+        {"title":"Flywheel energy storage","url":"https://en.wikipedia.org/wiki/Flywheel_energy_storage"}
+      ]
+    }
+  },
+  "stored-energy": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Hold a toy car still at the top of a ramp.",
+          "It has stored energy because of its height above the floor.",
+          "Potential energy is stored energy that depends on position or shape.",
+          "The same car has less of this energy when it rests on the floor."
+        ],
+        "s2": [
+          "Gravity is the pull that draws the car toward Earth.",
+          "When you lift the car, you push upward against that pull.",
+          "Your push gives energy to the car and Earth together.",
+          "When the car rolls downhill, some stored energy becomes energy of motion."
+        ],
+        "s3": [
+          "A park slide makes the same change easy to notice.",
+          "Climbing takes energy because you lift yourself higher.",
+          "As you slide down, the change in height can make you speed up.",
+          "Friction is a rubbing force that can slow your motion and cause warming."
+        ],
+        "s4": [
+          "Make a low ramp on the floor with a book and stiff cardboard.",
+          "Let the same toy car roll from halfway up without a push.",
+          "Start again near the top and watch where the car reaches the floor.",
+          "On a smooth ramp, the car usually has more speed at the bottom after starting higher."
+        ],
+        "s5": [
+          "Height is not the only way to store potential energy.",
+          "A spring is a piece that pushes back when squeezed out of its usual shape.",
+          "Squeezing a spring can store energy even if the spring stays at the same height.",
+          "A spring inside a click pen can move parts when it gets room to expand."
+        ]
+      },
+      "words": {
+        "potential energy": "energy stored because of position or arrangement",
+        "gravity": "the pull between things with mass, such as Earth and a toy car",
+        "friction": "a force between touching surfaces that resists sliding or slipping",
+        "spring": "a part that pushes or pulls back when bent, stretched, or squeezed"
+      },
+      "quiz": [
+        {"q":"Where does the same still toy car have more energy stored from its height?","choices":["On the floor","At the top of the ramp","At both places equally because it is still"],"answer":1,"why":"Lifting the car farther above the floor increases the energy stored because of height."},
+        {"q":"What usually happens when you release the toy car on a smooth ramp?","choices":["Its stored energy from height increases","It must keep the same speed","Some stored energy becomes motion"],"answer":2,"why":"The car loses height and gains speed as it rolls down."},
+        {"q":"Which setup stores energy without lifting anything higher?","choices":["Squeezing a spring sideways","Resting an unsqueezed spring on a desk","Rolling a ball along a flat floor"],"answer":0,"why":"Squeezing changes the spring's shape and stores energy."},
+        {"q":"Why use the same car for two starting heights?","choices":["To make it start at the same height each time","To keep the car's mass and wheels the same","To make the floor smoother"],"answer":1,"why":"Using one car makes it easier to compare the effect of starting higher."}
+      ],
+      "howWeKnow": [
+        "The potential energy reference explains how lifting an object or squeezing a spring stores energy.",
+        "It compares the energy gained with the effort applied through a distance."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"Potential energy","url":"https://en.wikipedia.org/wiki/Potential_energy"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Potential energy is energy stored because of the positions or shapes of interacting objects.",
+          "A system is the set of objects we choose to study together.",
+          "To follow the energy of a lifted toy, include both Earth and the toy in the system.",
+          "Gravitational potential energy is the energy stored because objects are separated against their gravitational pull.",
+          "A reference level is the height we choose to count as zero for this energy."
+        ],
+        "s2": [
+          "Work is energy transferred when a force acts along an object's movement.",
+          "When you lift a book steadily, your upward force does work on the book.",
+          "The increase in gravitational potential energy near Earth's surface depends on mass and vertical height gained.",
+          "A joule is the standard unit of energy.",
+          "Lifting a 1 kilogram book by 1 metre increases its gravitational potential energy by about 9.8 joules.",
+          "Shifting the zero level changes the energy values you assign, but not the difference between the two heights."
+        ],
+        "s3": [
+          "A higher water reservoir is a large store of water held above a lower one.",
+          "Pumped storage uses electricity to move water uphill when that electricity is available.",
+          "The uphill trip increases the gravitational potential energy of the water and Earth.",
+          "When electricity is needed, water flowing downhill can turn a turbine, a wheel moved by flowing water.",
+          "The turbine drives a generator that supplies electricity."
+        ],
+        "s4": [
+          "Release a toy car without a push from two marked points on the same low ramp.",
+          "Compare how fast the car is moving when it reaches the bottom.",
+          "Measure the vertical drop instead of the distance along the cardboard.",
+          "For the same mass, a larger vertical drop means a larger decrease in gravitational potential energy.",
+          "Real wheels and surfaces can warm up slightly, so not all the available energy becomes rolling motion."
+        ],
+        "s5": [
+          "Elastic potential energy is energy stored when an object is stretched, squeezed, or bent away from its usual shape.",
+          "A spring in a pen can store this energy even when neither end changes height.",
+          "Compression means how far the spring has been shortened.",
+          "In an ideal spring model, doubling compression from the relaxed length doubles the force needed to hold it.",
+          "This model predicts four times as much stored energy when that compression doubles.",
+          "Real springs follow this model only over a limited range of shape changes."
+        ]
+      },
+      "words": {
+        "potential energy": "energy stored in the positions or shapes of interacting objects",
+        "system": "the set of objects being studied together",
+        "gravitational potential energy": "energy stored because of position in a gravitational pull",
+        "reference level": "a height chosen as the zero for measuring energy from height",
+        "work": "energy transferred by the part of a force acting along an object's movement",
+        "pumped storage": "a way to store energy by pumping water to a higher place",
+        "elastic potential energy": "energy stored by changing an object's shape so it tends to spring back"
+      },
+      "quiz": [
+        {"q":"A 1 kilogram book is lifted 2 metres instead of 1 metre near Earth's surface. How much energy does it gain?","choices":["About 9.8 joules, because its mass is unchanged","About 39 joules, because height is squared","About 20 joules, because the height change doubles"],"answer":2,"why":"For a small height change near Earth, energy gained is proportional to vertical height gained."},
+        {"q":"A team changes its zero level from the ground floor to a basement. How does that change the energy a toy loses falling between two marked points?","choices":["It does not change the loss","It makes the loss larger","It makes the loss smaller"],"answer":0,"why":"The two assigned energy values shift together, leaving the difference the same."},
+        {"q":"Two tracks have different lengths but the same vertical drop. How does the decrease in gravitational potential energy compare for the same car?","choices":["The longer track causes a larger decrease","Both cause the same decrease","The steeper track causes a larger decrease"],"answer":1,"why":"The endpoints' height difference matters, not the length or steepness of the track."},
+        {"q":"A reservoir releases the same mass of water through a larger vertical drop. What changes before losses are counted?","choices":["Less gravitational energy is available","The same gravitational energy is available because water mass is fixed","More gravitational energy is available"],"answer":2,"why":"The same amount of water gives up more stored energy over a greater vertical drop."},
+        {"q":"An ideal spring needs twice the holding force when compressed twice as far from its relaxed length. What happens to its stored energy?","choices":["It becomes four times as large","It becomes twice as large","It stays the same"],"answer":0,"why":"In this model, both the average resisting force and the compression distance double, giving four times the energy."}
+      ],
+      "howWeKnow": [
+        "The potential energy reference derives the height rule from the nearly constant force of gravity over a small lift.",
+        "The Department of Energy describes installations that use two reservoirs to put the height rule to work."
+      ],
+      "openQuestion": "Which sites can store enough energy in pumped water while using little land and limiting harm to nearby habitats?",
+      "sources": [
+        {"title":"Potential energy","url":"https://en.wikipedia.org/wiki/Potential_energy"},
+        {"title":"U.S. Department of Energy: Pumped Storage Hydropower","url":"https://www.energy.gov/cmei/water/pumped-storage-hydropower"}
+      ]
+    }
+  },
+  "moving-heat": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A warm mug has a higher temperature than the room around it.",
+          "Temperature tells how warm or cool something is.",
+          "Heat is energy moving because of a temperature difference.",
+          "Heat naturally flows overall from warmer places toward cooler places."
+        ],
+        "s2": [
+          "Conduction moves heat through touching materials.",
+          "A warm hand can pass energy to a cool spoon where they touch.",
+          "Convection carries energy along with moving air or water.",
+          "Air warmed beside a mug can rise and carry energy away."
+        ],
+        "s3": [
+          "Radiation can carry energy across a space without anything touching.",
+          "Sunlight carries energy to a sunny patch of floor.",
+          "The floor can warm when it takes in some of that energy.",
+          "Once warmed, the floor can pass heat to cooler air and objects nearby."
+        ],
+        "s4": [
+          "Hold the end of a dry spoon that has been sitting in the room.",
+          "Wait a little, then touch the part you held with your other hand.",
+          "Compare it with the part you did not hold.",
+          "The warmer spot shows where energy entered the spoon from your hand."
+        ],
+        "s5": [
+          "A mug usually cools faster when it is much warmer than the room.",
+          "As the gap in temperature shrinks, the mug tends to cool more slowly.",
+          "In a steady room, a dry mug can come to the same temperature as its surroundings.",
+          "Then it no longer loses more energy than it gains."
+        ]
+      },
+      "words": {
+        "temperature": "a measure of how hot or cold something is",
+        "heat": "energy moving because of a temperature difference",
+        "conduction": "heat moving through a material or between materials that touch",
+        "convection": "heat carried by moving liquids or gases",
+        "radiation": "energy carried by waves, such as sunlight"
+      },
+      "quiz": [
+        {"q":"Which way does heat mainly move when you hold a cool spoon?","choices":["From the spoon into your warmer hand","From your hand into the cooler spoon","From both at equal rates even while their temperatures differ"],"answer":1,"why":"Heat flows naturally from the warmer hand toward the cooler spoon."},
+        {"q":"Which example shows moving air carrying heat?","choices":["A warm spoon passes heat to a hand that touches it","Sunlight warms a patch of floor","Air that warmed beside a mug rises"],"answer":2,"why":"Rising air carries energy it picked up near the mug."},
+        {"q":"How does sunlight carry energy across the space between a window and the floor?","choices":["It travels as radiation","It travels only in rising air","It must travel along the window frame"],"answer":0,"why":"Light waves carry energy without needing moving air or a solid connection."},
+        {"q":"What usually happens to the cooling rate as a dry mug gets close to room temperature?","choices":["It speeds up as the difference shrinks","It slows down as the difference shrinks","It stays the same until it stops suddenly"],"answer":1,"why":"A smaller temperature difference usually drives less heat transfer."}
+      ],
+      "howWeKnow": [
+        "The heat transfer reference describes energy moving by contact, moving fluids, and waves.",
+        "A cooling model explains why heat loss often slows as the temperature difference shrinks."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"Heat transfer","url":"https://en.wikipedia.org/wiki/Heat_transfer"},
+        {"title":"Newton's law of cooling","url":"https://en.wikipedia.org/wiki/Newton%27s_law_of_cooling"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Heat transfer is energy moving from one place to another because of a temperature difference.",
+          "Net transfer means the overall amount that moves one way after subtracting any amount that moves back.",
+          "A warmer mug normally transfers more energy to a cooler room than it receives.",
+          "Thermal equilibrium means there is no net heat transfer between things at the same temperature.",
+          "A dry mug left long enough in a steady room can reach thermal equilibrium with it."
+        ],
+        "s2": [
+          "Conduction is heat transfer through neighboring particles without the material as a whole having to move.",
+          "Particles can transfer energy by interacting with nearby particles.",
+          "In a metal spoon, mobile electrons can also carry energy through the metal.",
+          "Thermal conductivity measures how easily a material passes heat by conduction.",
+          "Metal usually has higher thermal conductivity than wood, so it can draw heat from a warm hand faster."
+        ],
+        "s3": [
+          "Convection is heat transfer that involves the movement of a liquid or gas.",
+          "A small pocket of air warmed by a mug can expand and become less dense than nearby cooler air.",
+          "The less dense air can rise as cooler air moves in to replace it.",
+          "Radiation transfers energy in waves that do not need a material to travel through.",
+          "A warm mug gives off infrared radiation, a kind of light our eyes cannot see."
+        ],
+        "s4": [
+          "Compare metal and wooden spoons left together long enough to reach room temperature.",
+          "Touch each briefly with a warm hand.",
+          "The metal can feel cooler even if the spoons begin at the same temperature.",
+          "Check their starting temperatures with a surface thermometer, if available.",
+          "Matching readings would support an explanation based on transfer rates rather than different starting temperatures."
+        ],
+        "s5": [
+          "One simple cooling model estimates heat loss rate from the temperature difference between an object and its surroundings.",
+          "Imagine a dry object at 40 degrees Celsius in a room at 20 degrees Celsius.",
+          "At 30 degrees Celsius, the object's temperature difference from the room is half as large.",
+          "The model predicts about half the heat loss rate if the transfer conditions stay the same.",
+          "Changing airflow around the object can change heat loss even at the same temperature difference.",
+          "Evaporation changes liquid into gas.",
+          "A wet object can cool below air temperature as escaping vapor carries energy away."
+        ]
+      },
+      "words": {
+        "heat transfer": "energy moving because of a difference in temperature",
+        "net transfer": "the overall amount transferred after subtracting what flows the other way",
+        "thermal equilibrium": "the state in which there is no overall heat flow between things at the same temperature",
+        "conduction": "transfer of heat through interactions between nearby particles",
+        "thermal conductivity": "a measure of how easily a material passes heat by conduction",
+        "convection": "heat transfer involving moving liquid or gas",
+        "radiation": "energy transfer by waves that can travel through empty space"
+      },
+      "quiz": [
+        {"q":"Metal and wood at the same room temperature feel different to your warm hand. Why might metal feel cooler?","choices":["Metal draws heat from your hand faster","Wood always keeps a higher temperature than the room","Metal sends extra heat into your hand"],"answer":0,"why":"Touch can detect a difference in heat transfer rate even without a difference in starting temperature."},
+        {"q":"A dry object in a steady 20 degree Celsius room cools from 40 to 30 degrees Celsius. What does the simple model predict for its heat loss rate?","choices":["Twice its earlier rate","About half its earlier rate if conditions stay fixed","The same rate because the room has not changed"],"answer":1,"why":"The temperature difference fell from 20 to 10 degrees, so the model predicts half the rate."},
+        {"q":"A fan moves room air past a warm mug without changing the room's temperature. Why can the mug cool faster?","choices":["The fan lowers the mug's starting temperature before it moves any air","The fan stops the mug from giving off radiation","The new airflow carries warmed air away more quickly"],"answer":2,"why":"Air motion can change convection even when the temperature of the room stays fixed."},
+        {"q":"Which example shows why radiation cannot be explained by moving air alone?","choices":["Sunlight travels through nearly empty space to Earth","A metal spoon warms at the end you hold","Air warmed beside a mug rises"],"answer":0,"why":"Radiation can carry energy across space without a stream of air."},
+        {"q":"A dry mug and its surroundings reach the same temperature. Which prediction best fits?","choices":["The mug keeps losing net heat because it was warmer earlier","There is no net heat flow between the mug and its surroundings","The mug begins to warm because convection always reverses at room temperature"],"answer":1,"why":"At thermal equilibrium, there is no temperature difference to drive a net transfer."}
+      ],
+      "howWeKnow": [
+        "The heat transfer reference describes how particles, moving fluids, and waves carry energy in different situations.",
+        "The cooling law reference explains when a fixed relationship between temperature difference and heat loss is a useful approximation.",
+        "Street-canyon studies combine wind-tunnel tests and field measurements to investigate how buildings alter airflow."
+      ],
+      "openQuestion": "How can engineers better predict heat transfer from sun-warmed buildings when wind speed and direction keep changing between them?",
+      "sources": [
+        {"title":"Heat transfer","url":"https://en.wikipedia.org/wiki/Heat_transfer"},
+        {"title":"Newton's law of cooling","url":"https://en.wikipedia.org/wiki/Newton%27s_law_of_cooling"},
+        {"title":"Urban canyon","url":"https://en.wikipedia.org/wiki/Urban_canyon"},
+        {"title":"Evaporative cooler","url":"https://en.wikipedia.org/wiki/Evaporative_cooler"}
+      ]
+    }
+  },
+  "keeping-heat-in-or-out": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Two ice cubes in matching cups can melt at different rates.",
+          "Wrap one cup all the way around with a dry towel.",
+          "The towel acts as insulation, which slows the movement of heat.",
+          "With less heat reaching it each minute, the wrapped ice usually melts more slowly."
+        ],
+        "s2": [
+          "Heat transfer is energy moving because one place is warmer than another.",
+          "In the cup test, energy moves from the warm room toward the cold ice.",
+          "Loose towel fibers hold pockets of trapped air.",
+          "Still air is a poor conductor, so energy moves through it slowly.",
+          "Small pockets also keep air from moving around and carrying energy with it."
+        ],
+        "s3": [
+          "A coat slows heat leaving a warm body on a cold day.",
+          "A thick lunch bag slows heat entering food that starts out cold.",
+          "The coat and the bag work in the same basic way.",
+          "The direction of heat transfer depends on which side starts warmer."
+        ],
+        "s4": [
+          "Use matching ice cubes and cups to compare a wrapped cup with a bare cup.",
+          "Keep both cups side by side, away from sunlight, for the same amount of time.",
+          "Unwrap the covered cup and compare the solid ice left in each cup.",
+          "Repeat with fresh cubes to see if the difference happens again."
+        ],
+        "s5": [
+          "Insulation slows heat transfer, but it does not stop it completely.",
+          "A towel cannot keep ice frozen forever in a warm room.",
+          "If you squeeze a fluffy layer flat, its air pockets become smaller.",
+          "A thinner, flattened layer may not slow heat as much as the fluffy layer."
+        ]
+      },
+      "words": {
+        "insulation": "a layer or design that slows the movement of heat",
+        "heat transfer": "energy moving because of a temperature difference",
+        "trapped air": "air held in pockets so it cannot easily move around"
+      },
+      "quiz": [
+        {"q":"Why does ice usually last longer inside a towel-wrapped cup?","choices":["The towel makes cold energy for the ice","The towel slows heat from the room","The towel makes the air in the whole room colder"],"answer":1,"why":"Less energy reaches the ice in the same amount of time."},
+        {"q":"How are a winter coat and an insulated lunch bag alike?","choices":["Both slow heat transfer","Both make the inside warm","Both keep energy moving only outward"],"answer":0,"why":"Each slows heat moving from the warmer side toward the cooler side."},
+        {"q":"What makes the test with two ice cups a fairer comparison?","choices":["Wrapping a larger cube","Putting the bare cup in the sun","Starting with matching cubes and waiting the same amount of time"],"answer":2,"why":"Keeping the ice and waiting time alike helps show what the towel changes."},
+        {"q":"Why will the wrapped ice still melt in a warm room?","choices":["The wrap eventually begins to make heat","Some energy can still get through the wrap","The warm room makes heat flow outward from the ice"],"answer":1,"why":"Insulation slows the transfer but cannot stop all the energy from getting through."}
+      ],
+      "howWeKnow": [
+        "The insulation reference describes how small air pockets limit heat transfer.",
+        "That gives us a reason to compare fluffy wrapping with thin, flattened wrapping."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"Thermal insulation","url":"https://en.wikipedia.org/wiki/Thermal_insulation"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Thermal insulation is a layer or design that slows heat transfer between places at different temperatures.",
+          "An insulated bag can slow heat entering a cold lunch on a warm day.",
+          "A winter coat can slow heat leaving a warm body on a cold day.",
+          "In the ice cup comparison, the warm room remains the source of incoming heat for both cups.",
+          "The insulating layer changes the rate of transfer rather than its direction."
+        ],
+        "s2": [
+          "Conduction is heat transfer through interactions between nearby particles in a material.",
+          "Thermal conductivity measures how readily a material transfers heat by conduction.",
+          "Metal usually has higher thermal conductivity than still air.",
+          "Convection is heat transfer involving the movement of a gas or liquid.",
+          "Small pockets in a towel restrain air movement, which limits convection through the layer."
+        ],
+        "s3": [
+          "Thermal resistance describes how strongly an entire layer resists heat flow.",
+          "Resistance depends on the layer's thickness as well as what it is made from.",
+          "For conduction through an even flat layer, increasing thickness from 1 to 2 centimetres doubles its thermal resistance.",
+          "That comparison assumes the material and the area of the layer stay the same.",
+          "Gaps in a real lunch bag can let air carry heat past the insulating layer."
+        ],
+        "s4": [
+          "Begin with matching cups at room temperature and equal ice cubes at the same starting temperature.",
+          "Wrap just one cup completely with a dry towel.",
+          "Keep the cups side by side away from direct sunlight.",
+          "Compare how much ice remains after the same number of minutes.",
+          "If both cubes melt completely, repeat with fresh ice and use a shorter wait.",
+          "Pure ice melting at ordinary air pressure stays close to 0 degrees Celsius.",
+          "More melting suggests more energy reached the ice if both cubes started at the same temperature."
+        ],
+        "s5": [
+          "Aerogel is a solid web with many tiny spaces filled with gas.",
+          "An aerogel's tiny spaces can limit heat carried by moving gas.",
+          "Some aerogels have very low thermal conductivity.",
+          "Radiation is energy carried by waves, so limiting air movement alone does not block it.",
+          "An insulation design must account for all the routes heat can take."
+        ]
+      },
+      "words": {
+        "thermal insulation": "a layer or design that slows heat transfer",
+        "conduction": "heat transfer through interactions between nearby particles",
+        "thermal conductivity": "a measure of how readily a material conducts heat",
+        "convection": "heat transfer involving moving liquid or gas",
+        "thermal resistance": "a measure of how strongly a whole layer resists heat flow",
+        "aerogel": "a solid web made from a gel with gas filling its tiny spaces",
+        "radiation": "energy carried by waves such as infrared light"
+      },
+      "quiz": [
+        {"q":"Two flat panels have the same face area and material. How does their resistance to conduction compare if one is twice as thick?","choices":["It is half as large in the thicker panel","It is the same because the material matches","It is twice as large in the thicker panel"],"answer":2,"why":"For a flat layer with the same area and material properties, resistance increases in proportion to thickness."},
+        {"q":"Why might a thick lunch bag insulate poorly if the lid is left open?","choices":["Air can move through the opening and carry energy past the insulation","The opening changes which side is warmer immediately","The wall material instantly becomes a better conductor"],"answer":0,"why":"A large opening creates another path for energy to reach the food."},
+        {"q":"Both test cubes are gone by the time you look. What is the most useful next comparison?","choices":["Repeat with matching ice but wait longer","Repeat with fresh matching ice and check sooner","Repeat using less ice in the unwrapped cup"],"answer":1,"why":"Checking sooner may show differences that are hidden once both cubes have melted."},
+        {"q":"How can the same bag help keep a cool snack cool and a warm snack warm?","choices":["The bag actively moves heat toward the warmer side","The bag always keeps heat from moving outward","The bag slows transfer in either direction, depending on which side is warmer"],"answer":2,"why":"Insulation changes how quickly heat moves, not which side is warmer."},
+        {"q":"An aerogel already limits air movement well. What does that tell you about energy carried by radiation through it?","choices":["You would still need to test how much radiation passes through","It blocks all radiation because the air cannot move","The radiation must now move from the cold side toward the warm side"],"answer":0,"why":"Waves can carry energy without air moving through the material."}
+      ],
+      "howWeKnow": [
+        "The insulation reference connects conductivity, thickness, and trapped air to the resistance of a layer.",
+        "The aerogel reference distinguishes limits on gas movement from the separate problem of heat transfer by radiation.",
+        "The latent heat reference explains why melting can reveal energy transfer even without a temperature rise."
+      ],
+      "openQuestion": "Which aerogel designs can keep heat from crossing thin building panels while staying affordable and effective over years of use?",
+      "sources": [
+        {"title":"Thermal insulation","url":"https://en.wikipedia.org/wiki/Thermal_insulation"},
+        {"title":"Aerogel","url":"https://en.wikipedia.org/wiki/Aerogel"},
+        {"title":"Latent heat","url":"https://en.wikipedia.org/wiki/Latent_heat"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "adynomosaurus": {
+    "checked": true,
+    "fixes": [
+      "Smaller front leg muscles -> possibly smaller shoulder muscles, keeping the inference close to the shoulder-blade evidence; https://en.wikipedia.org/wiki/Adynomosaurus (English Wikipedia API extract, Description)."
+    ],
+    "unsure": [
+      "The roughly 70-million-year age is supported by the Wikipedia fossil-range markup, fetched through the API. The article inconsistently describes its Maastrichtian position, so no finer age is claimed.",
+      "Its closest relatives remain disputed. The shoulder blade suggests reduced muscles but does not establish their size or strength. No supported whole-body length was found."
+    ]
+  },
+  "ahshislesaurus": {
+    "checked": true,
+    "fixes": [
+      "The main skull fossil is missing that part -> the first skull find does not include its snout, making the missing evidence explicit; https://en.wikipedia.org/wiki/Ahshislesaurus (English Wikipedia API extract, History and Description)."
+    ],
+    "unsure": [
+      "The low snout bump is inferred from relatives, not preserved in the main skull. The text correctly presents it as probable.",
+      "The estimate of up to 11 meters, approximately 36 feet, is reported in the fetched article, not a measurement of a complete skeleton. The school-bus comparison remains tentative.",
+      "Some additional body fossils are only tentatively assigned to this dinosaur; the page does not present them as confirmed."
+    ]
+  },
+  "ajnabia": {
+    "checked": true,
+    "fixes": [
+      "Estimated length about 3 meters (10 feet) -> about 3 to 3.5 meters (10 to 11 feet), reflecting differing published estimates rather than implying one settled measurement; https://en.wikipedia.org/wiki/Ajnabia (English Wikipedia API extract, Description) and https://www.bath.ac.uk/announcements/the-first-duckbill-dinosaur-fossil-from-africa-hints-at-how-dinosaurs-once-crossed-oceans/."
+    ],
+    "unsure": [
+      "The 2020 Bath release gives 3 meters; the current Wikipedia text compares Ajnabia with a relative estimated at 3.5 meters. The displayed range summarizes these approximate estimates, not a measured range of individuals.",
+      "A sea crossing is inferred from its relationships and ancient geography. Swimming, drifting, and riding floating material remain possible routes, not observed events.",
+      "Its jaw fossils do not preserve a crest. The page correctly distinguishes this inference from the actual finds."
+    ]
+  },
+  "altirhinus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "The fetched English Wikipedia API text supports the Mongolian location, Early Cretaceous age, partial skeletons, nasal arch, thumb spikes, plant diet, limb proportions, and both length estimates. Its 6.5-to-8-meter figures come from different estimates, not measured variation among complete animals.",
+      "Feeding on four legs is an anatomical inference, retained as probable. The function of its nasal arch is not established."
+    ]
+  },
+  "ampelognathus": {
+    "checked": true,
+    "fixes": [
+      "It may have weighed less than a medium-sized dog -> its weight was perhaps like a dog's, or less, avoiding the museum release's distinctive wording while retaining an uncertain dog-sized weight comparison; https://perot-m.imgix.net/wp-content/uploads/11.1.23-New-Dinosaur-Perot-Museum-Press-Release.docx.pdf (fetched and read as PDF text).",
+      "This piece of lower jaw is about two inches long -> the jaw piece measures about two inches, separating the wording from the museum release without changing the measurement; https://perot-m.imgix.net/wp-content/uploads/11.1.23-New-Dinosaur-Perot-Museum-Press-Release.docx.pdf."
+    ],
+    "unsure": [
+      "The Perot Museum release supports the approximate 96-million-year age, two-inch lower-left jaw, Texas location, volunteer discoverer, plant diet, and tentative size estimates. Length and weight are not measurements of a complete animal.",
+      "The English Wikipedia API extract supports only one named specimen and documents changing proposed relationships. Its exact position among plant-eating dinosaurs remains uncertain."
+    ]
+  },
+  "anabisetia": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "The fetched English Wikipedia API text supports the roughly 95-to-92-million-year age, Argentine location, four specimens, farmer discoverer, two-legged plant-eating interpretation, partial skull, complete hindlimb and foot, nearly complete tail, and approximately 2-meter length. The couch comparison is approximate.",
+      "Its exact plant foods are not identified in the fetched source; the page does not invent a menu."
+    ]
+  },
+  "anasazisaurus": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "The fetched English Wikipedia API text supports the roughly 74-million-year age, New Mexico location, one partial skull, missing beak and lower jaw, crest position, and approximately 7.5-meter length. The two-car comparison is approximate.",
+      "Whether it belongs within Kritosaurus remains disputed. Walking posture and diet are inferred from its duck-billed relatives, not demonstrated by leg bones of this animal."
+    ]
+  },
+  "angulomastacator": {
+    "checked": true,
+    "fixes": [],
+    "unsure": [
+      "The fetched English Wikipedia API text supports the name meaning, partial left upper jaw, downward bend and matching tooth row, plant-eating inference, tooth replacement, and Big Bend location. Its approximately 76.6-million-year age reasonably rounds to 77 million years.",
+      "The National Park Service source independently supports swampy conditions during deposition of the Aguja Formation; https://www.nps.gov/bibe/learn/nature/dino.htm.",
+      "A single identified jaw does not establish its whole-body size or the function of its unusual bend. No unsupported length or chewing explanation is supplied."
+    ]
+  }
+}

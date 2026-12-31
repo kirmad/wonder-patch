@@ -1,0 +1,116 @@
+{
+  "digest": "a1bc4f7d31bc5523f066526b1e78fd18bf0eac00d4edda90d72f8d34f6277b69",
+  "entries": {
+    "kulindadromeus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "University of Bristol report on the Kulinda fossils",
+          "url": "https://www.bristol.ac.uk/news/2014/july/fossils-found-in-siberia-suggest-all-dinosaurs-had-feathers.html"
+        },
+        {
+          "title": "PeerJ study dating the Kulinda fossil beds",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6361000/"
+        },
+        {
+          "title": "Review of fossil and developmental evidence for feather origins",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11837858/"
+        },
+        {
+          "title": "Kulindadromeus anatomy, classification, and size estimates",
+          "url": "https://en.wikipedia.org/wiki/Kulindadromeus"
+        }
+      ],
+      "fixes": [
+        "Clarified that dated mineral grains formed before deposition and provide an older limit, not the fossil beds' direct age. The PeerJ study reports about 172.8 million years for the youngest mineral population and uses pollen comparisons to support a likely 168-166-million-year age for the beds.",
+        "Revised the dating question and evidence summaries to distinguish mineral formation from sediment deposition; kept the fossil-bed age explicitly probable.",
+        "Improved insulation-question distractors and replaced unavailable Europe PMC XML citations with the corresponding PMC articles independently read."
+      ],
+      "uncertain": [
+        "The feather-origin review leaves the shared ancestry of ornithischian filaments and theropod feathers unresolved; retained a qualified homology discussion and open question rather than adopting the Bristol release's strongest ancestral-feather claims.",
+        "Insulation and signaling remain possible functions, not demonstrated behaviors of Kulindadromeus."
+      ],
+      "level1Differences": []
+    },
+    "lesothosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Natural History Museum dinosaur directory: Lesothosaurus",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/lesothosaurus.html"
+        },
+        {
+          "title": "PeerJ study reconstructing the Lesothosaurus skull",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4690377/"
+        },
+        {
+          "title": "PeerJ study of tooth replacement and wear in an adult Lesothosaurus jaw",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5335715/"
+        },
+        {
+          "title": "Science Advances study comparing early dinosaur teeth",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9757754/"
+        },
+        {
+          "title": "Lesothosaurus classification, size, and fossil record",
+          "url": "https://en.wikipedia.org/wiki/Lesothosaurus"
+        }
+      ],
+      "fixes": [
+        "Removed unsupported claims that plants necessarily formed most of the diet and that small animals were only occasional food. The tooth-model study predicts herbivory or omnivory, while the adult-jaw study proposes flexible feeding without establishing dietary proportions.",
+        "Aligned the Level 2 diet answer and explanation and the Level 3 open question with uncertainty about food proportions and seasonal changes.",
+        "Explained ornithischian classification at first use, added its glossary definition, and described tooth wear without implying demonstrated grinding.",
+        "Replaced Europe PMC XML links with the corresponding independently read PMC papers."
+      ],
+      "uncertain": [
+        "Teeth and wear constrain feeding possibilities but do not identify exact meals or establish how frequently insects were eaten.",
+        "The museum directory displays an inconsistent 213-200-million-year interval labeled Early Jurassic and calls the teeth grinding teeth. The text instead follows the primary papers' Lower Jurassic context and cutting interpretation with little systematic tooth-to-tooth wear."
+      ],
+      "level1Differences": []
+    },
+    "oryctodromeus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Original Royal Society study of Oryctodromeus and its Montana burrow",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2176205/"
+        },
+        {
+          "title": "Oryctodromeus classification, Idaho discoveries, and age range",
+          "url": "https://en.wikipedia.org/wiki/Oryctodromeus"
+        }
+      ],
+      "fixes": [
+        "Replaced weak tunnel-preservation distractors with alternatives about an unfilled passage and bone-defined walls.",
+        "Qualified the care-duration discussion and reasoning question with 'exactly': the original study uses juvenile size to suggest extended care, but preservation together does not measure its precise duration."
+      ],
+      "uncertain": [
+        "Passage dimensions, bone preservation, and digging anatomy jointly support Oryctodromeus as the builder; the inferred nursery function does not establish a daily underground schedule or lifelong burrow use.",
+        "The roughly 105-96-million-year interval describes the reported fossil range across Montana and Idaho, not a direct date for every skeleton or for the Montana tunnel."
+      ],
+      "level1Differences": []
+    },
+    "thescelosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NC State University report and research abstract on Willo's skull and senses",
+          "url": "https://news.ncsu.edu/2023/11/dig-this-neglected-dinosaur-had-super-senses/"
+        },
+        {
+          "title": "Thescelosaurus anatomy, classification, fossil localities, and environments",
+          "url": "https://en.wikipedia.org/wiki/Thescelosaurus"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible Level 2 smell-question distractors with alternatives about scent availability and interpretations of anatomy; preserved the correct answer positions."
+      ],
+      "uncertain": [
+        "The research abstract supports sensory inferences from reconstructed skull spaces, not measured hearing or smelling performance in a living dinosaur.",
+        "The study leaves unresolved whether the sensory combination reflects burrowing adaptations or inherited traits; neither strong smell nor similarity to living diggers proves that Thescelosaurus built tunnels.",
+        "Willo's 3.6-meter length and skull measurements describe one Thescelosaurus neglectus individual, not every species or individual in the genus."
+      ],
+      "level1Differences": []
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "seeds": {
+    "checked": true,
+    "fixes": [
+      "A pea seed is nearly round. -> A pea seed can look almost round. Avoids implying that all pea seeds have exactly the same shape. Source: https://en.wikipedia.org/wiki/Pea (English Wikipedia API extract).",
+      "A bean seed can look like a little kidney. -> Some bean seeds curve inward along one side. Replaces an unfamiliar body-part comparison with a visible feature. Source: https://en.wikipedia.org/wiki/Seed (English Wikipedia API extract, shape and appearance).",
+      "Look for the thin line around the seed. / That line shows the seed coat, the protective layer. -> Find the layer around the seed's outside. / This seed coat helps protect the plant inside. Does not assume every cutaway uses a thin line or every coat is thin. Source: https://en.wikipedia.org/wiki/Seed (English Wikipedia API extract, seed coat).",
+      "Stored food helps the tiny plant grow. / Stored food helps the young plant get started. -> Many seeds hold food for the tiny plant. / Many seeds hold food for the growing plant. Qualifies the generalization because some seeds, including orchid seeds, lack significant food reserves. Source: https://en.wikipedia.org/wiki/Seed (English Wikipedia API extract, size and food reserves).",
+      "Pine seeds grow between the scales of a cone. -> Pine seeds grow on the scales of cones. Names the actual attachment surface. Source: https://en.wikipedia.org/wiki/Pine (English Wikipedia API extract).",
+      "Which seeds are flat and wide? -> Which seeds have the flat shape described here? Anchors the quiz to this comparison rather than implying no bean seeds are flattened. The answer remains pumpkin seeds. Sources: https://en.wikipedia.org/wiki/Pumpkin_seed and https://en.wikipedia.org/wiki/Seed (English Wikipedia API extracts).",
+      "Seed and OpenStax source list -> also lists the fetched Pea, Pumpkin seed, Apple, and Pine articles supporting the specific shape and seed-location examples."
+    ],
+    "unsure": []
+  },
+  "sprouting": {
+    "checked": true,
+    "fixes": [
+      "A new plant is called a seedling. -> A young plant grown from seed is a seedling. Excludes young plants grown from cuttings or other plant parts. Source: https://en.wikipedia.org/wiki/Germination (English Wikipedia API extract, seedling establishment).",
+      "A seedling uses stored food while it grows leaves. -> A bean seedling uses stored food while growing leaves. Keeps the explanation tied to the bean example instead of all seedlings. Sources: https://en.wikipedia.org/wiki/Germination (English Wikipedia API extract) and https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization (seed development and germination).",
+      "shoot: the young part that grows toward the light -> a young stem with its leaves. Defines the structure rather than only a possible growth direction. Sources: https://en.wikipedia.org/wiki/Germination and https://en.wikipedia.org/wiki/Plant_stem (English Wikipedia API extracts)."
+    ],
+    "unsure": []
+  },
+  "stems": {
+    "checked": true,
+    "fixes": [
+      "Its little dents are called eyes. -> Its eyes hold buds that can grow. Distinguishes the buds from mere dents. Source: https://openstax.org/books/biology-2e/pages/30-2-stems (stem modifications).",
+      "The eyes are spots where shoots can grow. -> Buds in the eyes can grow into new shoots. Makes the quiz explanation match the corrected anatomy; answer remains new shoots. Source: https://openstax.org/books/biology-2e/pages/30-2-stems.",
+      "xylem: the plant's water-carrying tissue -> plant parts with tiny tubes that carry water. Replaces a four-word technical definition with an eight-word concrete explanation. Sources: https://en.wikipedia.org/wiki/Plant_stem (English Wikipedia API extract) and https://openstax.org/books/biology-2e/pages/30-2-stems (vascular tissue).",
+      "Wikipedia-only source list -> adds the fetched OpenStax Stems chapter supporting soft and woody stems, water transport, growth, and underground stem buds."
+    ],
+    "unsure": []
+  },
+  "roots": {
+    "checked": true,
+    "fixes": [
+      "A root gets longer at its tip. -> A root gets longer just behind its tip. Locates lengthening behind the protective root cap. Source: https://openstax.org/books/biology-2e/pages/30-3-roots (root growth and anatomy).",
+      "Tiny root hairs grow a little behind the tip. -> Tiny root hairs grow farther behind the tip. Separates the hair-bearing region from the lengthening region. Sources: https://en.wikipedia.org/wiki/Root (English Wikipedia API extract) and https://openstax.org/books/biology-2e/pages/30-3-roots.",
+      "Which plant has many thin roots? -> Which plant has many roots without one thick taproot? Removes the ambiguity that carrots also have thin side roots; grass remains the sole correct choice. Source: https://openstax.org/books/biology-2e/pages/30-3-roots (types of root systems)."
+    ],
+    "unsure": []
+  },
+  "leaves": {
+    "checked": true,
+    "fixes": [
+      "Look for the lines that branch across a leaf. -> Look for the thin lines across a leaf. Does not imply all leaf veins form an obvious branching net; grass leaves often have parallel main veins. Sources: https://en.wikipedia.org/wiki/Leaf (English Wikipedia API extract, veins) and https://openstax.org/books/biology-2e/pages/30-4-leaves.",
+      "bud: a small part that can open into new growth -> a small growing tip with young leaves or flowers inside. Gives a concrete meaning rather than a vague reference to growth. Sources: https://en.wikipedia.org/wiki/Bud (English Wikipedia API extract) and https://openstax.org/books/biology-2e/pages/30-2-stems.",
+      "Wikipedia-only source list -> adds the fetched OpenStax Leaves chapter and University of Missouri Summer Color from Trees article. These support leaf structures, water and sugar transport, floating leaves, red or purple summer leaves, and green-and-white leaves. Sources: https://openstax.org/books/biology-2e/pages/30-4-leaves and https://ipm.missouri.edu/MEG/2021/7/trees-DT/."
+    ],
+    "unsure": []
+  },
+  "plants-make-food": {
+    "checked": true,
+    "fixes": [
+      "Plants use light to make their own food. / A plant makes sugars from water and carbon dioxide. / It needs light to make those sugars. -> Most plants make their own food using light. / Most plants make sugars from water and carbon dioxide. / They use light to make those sugars. Avoids teaching that every plant photosynthesizes. Source: https://en.wikipedia.org/wiki/Photosynthesis (English Wikipedia API extract, most plants); the nonphotosynthetic orchid examples are confirmed in https://en.wikipedia.org/wiki/Orchid (English Wikipedia API extract).",
+      "Plants make their food instead of eating soil. -> These minerals help plants grow and stay healthy. / Soil itself is not food for plants. Distinguishes necessary minerals from food without repeating an all-plants generalization. Sources: https://en.wikipedia.org/wiki/Photosynthesis and https://en.wikipedia.org/wiki/Root (English Wikipedia API extracts).",
+      "Plants need light, water, and carbon dioxide. -> Most plants use light, water, and carbon dioxide. Aligns the fact box with the qualified explanation. Source: https://en.wikipedia.org/wiki/Photosynthesis (English Wikipedia API extract).",
+      "Plants make sugars and give off oxygen. -> During photosynthesis, plants make sugars and oxygen. Specifies the process rather than suggesting continuous oxygen release. Source: https://en.wikipedia.org/wiki/Photosynthesis (English Wikipedia API extract, oxygenic photosynthesis and cellular respiration)."
+    ],
+    "unsure": []
+  },
+  "the-green-in-leaves": {
+    "checked": true,
+    "fixes": [
+      "Green light bounces off the leaf toward your eyes. -> Green light can bounce from leaves toward your eyes. Preserves the reflection explanation without implying that every leaf looks green. Sources: https://en.wikipedia.org/wiki/Chlorophyll (English Wikipedia API extract) and https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis (understanding pigments)."
+    ],
+    "unsure": []
+  },
+  "water-leaving-leaves": {
+    "checked": true,
+    "fixes": [
+      "vapor: water in the air that you cannot see -> water in its gas form, which we cannot see. Distinguishes vapor from tiny liquid droplets suspended in air. Sources: https://www.usgs.gov/water-science-school/science/evapotranspiration-and-water-cycle and https://www.usgs.gov/water-science-school/science/evaporation-and-water-cycle.",
+      "stomata: tiny openings that can open and close -> tiny leaf openings that let gases move through. Gives their location and function; closure and water conservation remain explained in the sections. Sources: https://en.wikipedia.org/wiki/Transpiration (English Wikipedia API extract) and https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants.",
+      "Where does a plant take in water? -> Where does a plant take in water from soil? Makes roots the unambiguous answer for this water pathway rather than implying plants never absorb water elsewhere. Sources: https://en.wikipedia.org/wiki/Root (English Wikipedia API extract) and https://www.usgs.gov/water-science-school/science/evapotranspiration-and-water-cycle.",
+      "Existing source list -> adds the fetched USGS Evapotranspiration and the Water Cycle page supporting root uptake, leaf release, invisible vapor, and faster water loss in dry air."
+    ],
+    "unsure": []
+  }
+}

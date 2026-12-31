@@ -1,0 +1,111 @@
+{
+  "digest": "b1caa27a4dc767da6891e2c4e5f87e39b054b80a0a02bcad78513859751c4b77",
+  "entries": {
+    "fusuisaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Fusuisaurus fossil record and published diagnosis (Open Paleo)",
+          "url": "https://open-paleo.org/genus/fusuisaurus/"
+        },
+        {
+          "title": "Fusuisaurus (Wikipedia, read through the MediaWiki API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Fusuisaurus"
+        }
+      ],
+      "fixes": [
+        "Scoped the missing-neck statement to the described skeleton. The fossil inventory lists hip bones, three incomplete articulated anterior tail vertebrae, ribs, and a distal femur.",
+        "Replaced vague Level 3 classification with an immediately explained titanosauriform placement, consistent with the original description summarized by both references.",
+        "Revised two Level 3 quiz items' distractors while preserving their verified answer positions and reasoning."
+      ],
+      "uncertain": [
+        "The listed material cannot establish neck flexibility or feeding height; diet remains an inference from sauropod relatives.",
+        "Open Paleo assigns the fossil horizon to the Aptian. Its approximately 121-113 million-year boundaries describe that interval, not a measured age or lifespan for this individual."
+      ],
+      "level1Differences": []
+    },
+    "gandititan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A new titanosaurian sauropod, Gandititan cavocaudatus: original research abstract and supporting data (Taylor & Francis Figshare)",
+          "url": "https://api.figshare.com/v2/articles/25013593"
+        },
+        {
+          "title": "Gandititan (Wikipedia, read through the MediaWiki API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Gandititan"
+        }
+      ],
+      "fixes": [
+        "Described the split neural spines as upward bony projections rather than ridges. The research abstract specifies bifurcation in the first six tail vertebrae.",
+        "Reworded the neck-feeding explanation to avoid implying that the neck stretched in length.",
+        "Updated the anatomical comparison question and strengthened several Level 3 distractors without changing the answer keys."
+      ],
+      "uncertain": [
+        "The research analysis supports a possible Asian-South American evolutionary connection, not a demonstrated dispersal route or direction.",
+        "No skull is listed in the described skeleton, so feeding mechanics and preferred plants remain unresolved."
+      ],
+      "level1Differences": []
+    },
+    "gannansaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A New Somphospondylan Sauropod from the Late Cretaceous of Ganzhou: original study abstract (Crossref)",
+          "url": "https://api.crossref.org/works/10.1111/1755-6724.12079"
+        },
+        {
+          "title": "Gannansaurus (Wikipedia, read through the MediaWiki API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Gannansaurus"
+        },
+        {
+          "title": "Gannansaurus anatomical diagnosis and research references (Open Paleo)",
+          "url": "https://open-paleo.org/genus/gannansaurus/"
+        }
+      ],
+      "fixes": [
+        "Added the middle-tail position to Level 3, matching the original abstract and the existing Level 2 account.",
+        "Revised Level 3 evidence-comparison distractors to contrast repeated observations with independent traits and equivalent anatomical positions."
+      ],
+      "uncertain": [
+        "The original abstract suggests a close relationship with Euhelopus; the later analysis summarized by Wikipedia and Open Paleo instead places Gannansaurus among basal titanosauriforms. Close kinship is therefore presented as a hypothesis.",
+        "Only a nearly complete back vertebra and a middle-tail vertebra support the entry; neck anatomy and feeding motions remain unknown.",
+        "Open Paleo's abbreviated material field omits the tail vertebra. The original research abstract, rather than that abbreviated field, governs the two-bone inventory."
+      ],
+      "level1Differences": []
+    },
+    "garumbatitan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Garumbatitan discovery report (University of Lisbon Faculty of Sciences)",
+          "url": "https://sciencesources.eurekalert.org/news-releases/1003035"
+        },
+        {
+          "title": "New sauropod dinosaur from the Lower Cretaceous of Morella: original study abstract (Crossref)",
+          "url": "https://api.crossref.org/works/10.1093/zoolinnean/zlad124"
+        },
+        {
+          "title": "Garumbatitan anatomical diagnosis (Open Paleo)",
+          "url": "https://open-paleo.org/genus/garumbatitan/"
+        },
+        {
+          "title": "Garumbatitan (Wikipedia, read through the MediaWiki API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Garumbatitan"
+        }
+      ],
+      "fixes": [
+        "Attributed the three-individual species assignment to the 2023 study; the institutional discovery report distinguishes those remains from at least four sauropod individuals at the site.",
+        "Added a plain-language explanation of Somphospondyli and cited the independently read original study abstract at both levels.",
+        "Reframed the Level 2 species-assignment question to avoid assuming every unassigned bone has a known identity; improved its distractors and the Level 3 size-estimate distractors."
+      ],
+      "uncertain": [
+        "The institutional report describes three individuals assigned to Garumbatitan, whereas Wikipedia's current account mentions at least four. The entry explicitly preserves the dated 2023 assignment rather than treating it as a settled current total.",
+        "The approximately two-meter femur is an estimate for a particularly large individual, not a species average; the approximately 122-million-year date is also approximate.",
+        "Open Paleo calls the namesake a river, contrary to the institutional report's Mola de la Garumba landform. The entry follows the institutional account.",
+        "Effects of the elongated middle foot bones on weight distribution remain an open question, not an established walking mechanism."
+      ],
+      "level1Differences": []
+    }
+  }
+}

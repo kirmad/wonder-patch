@@ -1,0 +1,107 @@
+{
+  "digest": "b072adb783a5407f5a90c28494dd8d610c3e2df3879fe5f2d612d9cd402e822a",
+  "entries": {
+    "erketu": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Erketu (Wikipedia, independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Erketu"
+        },
+        {
+          "title": "Erketu ellisoni, a long-necked sauropod from Bor Guve (AMNH, 2006 abstract)",
+          "url": "https://digitallibrary.amnh.org/server/api/core/items/2580682b-8f5f-46a9-b5a4-2e6b4b19b96a"
+        },
+        {
+          "title": "New material of Erketu ellisoni and a phylogenetic reappraisal of basal Titanosauriformes (AMNH, 2010 abstract)",
+          "url": "https://digitallibrary.amnh.org/server/api/core/items/5a21f57b-86ed-4804-8313-19707d91fd06"
+        },
+        {
+          "title": "Calcite U-Pb age of the Bayn Shire Formation (Terra Nova abstract via Crossref)",
+          "url": "https://api.crossref.org/works/10.1111/ter.12456"
+        }
+      ],
+      "fixes": [
+        "Changed Level 2's broad eastern-Mongolia wording to the eastern Gobi Desert, matching the AMNH locality description.",
+        "Added the dating study's uncertainties: 95.9 +/- 6.0 and 89.6 +/- 4.0 million years, rounded in the lesson; retained the distinction between mineral dates and the individual fossil's age.",
+        "Replaced the unverified Level 2 PLOS reference with the independently read calcite-dating abstract.",
+        "Clarified the bone-mass comparison and revised mineral-dating quiz distractors without changing correct answer positions."
+      ],
+      "uncertain": [
+        "The complete neck, total cervical count, neck-to-trunk ratio, habitual feeding posture, and exact plant foods remain unknown; the lessons distinguish preserved anatomy from feeding possibilities.",
+        "The 2006 AMNH abstract calls the locality Lower Cretaceous, whereas the current synthesis and later Bayn Shire dating support the retained Late Cretaceous placement; the mineral dates have substantial uncertainty."
+      ],
+      "level1Differences": []
+    },
+    "euhelopus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Euhelopus (Wikipedia, independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Euhelopus"
+        },
+        {
+          "title": "Photographic atlas and three-dimensional reconstruction of the holotype skull of Euhelopus zdanskyi (PLOS ONE full text via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3836988/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Added a material limitation from the skull paper: CT data could not reliably separate bone from plaster and matrix, so some modeled surfaces include repairs.",
+        "Included that limitation in howWeKnow and consolidated citations around the independently read full-text paper and current synthesis.",
+        "Improved quiz distractors about reach, rock ages, kinship, competing reconstructions, and tooth angle while preserving answer positions."
+      ],
+      "uncertain": [
+        "The missing braincase and repaired skull elements limit reconstruction; the full-text paper explicitly notes these constraints.",
+        "The current secondary synthesis supports an approximately four-meter, seventeen-bone neck and an approximately 143-133-million-year formation age; that bracket is not a direct date of the animal.",
+        "The synthesis describes competing placements near titanosaurs or Mamenchisaurus-like sauropods, so the lesson retains uncertainty about closest relatives and does not infer a precise diet from tooth tilt."
+      ],
+      "level1Differences": []
+    },
+    "europatitan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Europatitan eastwoodi, a new sauropod from the lower Cretaceous of Iberia (PeerJ full text via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5490465/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Explicitly identified Europatitan as a four-legged plant-eating sauropod before explaining its titanosauriform membership; added the matching glossary definition.",
+        "Clarified the hypothetical second-skeleton quiz question and improved distractors concerning tooth evidence and river transport."
+      ],
+      "uncertain": [
+        "The primary paper confirms one tooth crown measuring 20 millimeters high and 9 millimeters wide, five neck vertebrae, and the divided scapular bump; one crown cannot establish variation throughout the jaws.",
+        "Joined tail bones and nearby body parts support little transport, not certainty about every event before burial.",
+        "The main sauropod remains were assigned to one individual, but the site also contained an iguanodontian hip bone and theropod teeth; the lesson keeps site membership separate from skeleton membership."
+      ],
+      "level1Differences": []
+    },
+    "fukuititan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Fukuititan (Wikipedia, independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Fukuititan"
+        },
+        {
+          "title": "Fukuititan nipponensis, a new titanosauriform sauropod from Fukui Prefecture (original abstract via Crossref)",
+          "url": "https://api.crossref.org/works/10.1111/j.1755-6724.2010.00268.x"
+        }
+      ],
+      "fixes": [
+        "Removed naming-priority assertions from both higher levels and the related quiz; retained the independently supported 2010 description date and clarified that naming dates do not date living animals.",
+        "Removed the unverified third-expedition detail and unread museum citations; replaced the museum-based howWeKnow sentence with the original abstract's anatomical comparisons.",
+        "Expressed the approximately 48-percent metacarpal-to-radius comparison explicitly as a ratio of lengths and explained radius as a forearm bone; the original abstract also confirms the approximately 32-percent humerus-width ratio.",
+        "Clarified the duplicate-bone quiz option as an upper front leg bone and improved distractors about proportions, jaw evidence, and relatedness."
+      ],
+      "uncertain": [
+        "The museum page and full publisher article could not be accessed noninteractively; neither is presented as an independently read source.",
+        "The accessible original abstract establishes the first relatively complete titanosauriform skeleton found in Japan, but does not independently establish priority as Japan's first formally named sauropod.",
+        "The current synthesis supports an incomplete skeleton scattered over about 150 square meters without repeated elements; exact adult size and closest relatives remain uncertain."
+      ],
+      "level1Differences": [
+        "Review the summary and s1 claim that Fukuititan was Japan's first named sauropod. This audit could not independently confirm that priority: the original abstract instead claims the first relatively complete titanosauriform skeleton found in Japan. The higher levels now use the verified 2010 description date. This is an evidence gap, not a demonstrated false claim; Level 1 remains unchanged."
+      ]
+    }
+  }
+}

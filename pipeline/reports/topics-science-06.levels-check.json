@@ -1,0 +1,178 @@
+{
+  "digest": "251c4df64a1e9f98b6a24ea80d744402b380290054f3df7ee1b1a684b689538b",
+  "entries": {
+    "vibrations": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Vibration",
+          "url": "https://en.wikipedia.org/wiki/Vibration"
+        },
+        {
+          "title": "OpenStax Physics: Speed of Sound, Frequency, and Wavelength",
+          "url": "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength"
+        }
+      ],
+      "fixes": [
+        "Made Level 2 amplitude explicitly the greatest displacement during a cycle, consistent with the vibration model.",
+        "Replaced the comparison between different cars with two damper settings on the same model car and similar first bounces; Vibration identifies both mass and stiffness as influences on motion.",
+        "Added a warning about insufficient camera sampling and replaced weak quiz distractors with misconceptions about motion, energy, and cycle timing.",
+        "Reworked howWeKnow around the spring model and OpenStax's vibrating-string pressure diagrams rather than generic descriptions of references."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "high-and-low-sounds": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "UNSW Music Acoustics: Strings, Harmonics and Standing Waves",
+          "url": "https://www.phys.unsw.edu.au/jw/strings.html"
+        },
+        {
+          "title": "Wikipedia: Pitch (music)",
+          "url": "https://en.wikipedia.org/wiki/Pitch_(music)"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible tuning-peg distractors with changes to string length and tension; UNSW relates frequency to length, tension, and mass per unit length.",
+        "Revised howWeKnow to identify fixed-end wave models and listening evidence for missing-fundamental pitch.",
+        "Verified the octave ratios, ideal half-length prediction, heavier-string comparison, and 200-hertz repetition of the 400/600/800-hertz example against UNSW's string model and the pitch reference."
+      ],
+      "uncertain": [
+        "Pitch (music) describes competing explanations of neural pitch coding; the missing-fundamental example remains a possible listener response, not a guarantee."
+      ],
+      "level1Differences": []
+    },
+    "loud-and-soft-sounds": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax Physics: Sound Intensity and Sound Level",
+          "url": "https://openstax.org/books/physics/pages/14-2-sound-intensity-and-sound-level"
+        },
+        {
+          "title": "OpenStax Physics: Speed of Sound, Frequency, and Wavelength",
+          "url": "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength"
+        },
+        {
+          "title": "NIDCD: Noise-Induced Hearing Loss",
+          "url": "https://www.nidcd.nih.gov/health/noise-induced-hearing-loss"
+        },
+        {
+          "title": "NIDCD: Age-Related Hearing Loss",
+          "url": "https://www.nidcd.nih.gov/health/hearing-loss-older-adults"
+        }
+      ],
+      "fixes": [
+        "Corrected the Level 3 decibel definition to compare quantities such as sound intensities rather than ratios of already logarithmic levels; used a plain-language tenfold-intensity definition.",
+        "Specified unchanged wave shape and material for the pressure-amplitude-squared comparison, consistent with OpenStax's wave model.",
+        "Made Level 2 amplitude explicitly the maximum displacement and improved distance and exposure quiz distractors.",
+        "Retained the approximate 6-decibel distance reduction only within the stated ideal spreading model; verified the one-ninth intensity and hundredfold intensity-ratio answers.",
+        "Replaced the unsupported early-test research question with a question about inherited susceptibility and long-term noise exposure, supported by NIDCD's discussion of genetic differences.",
+        "Revised howWeKnow to describe equations, hearing tests, and exposure histories; checked the 85 A-weighted decibel wording against NIDCD."
+      ],
+      "uncertain": [
+        "NIDCD identifies inherited susceptibility but does not provide an individual risk prediction; the genetic-risk question is intentionally unresolved.",
+        "The 85 dBA statement is a warning about long or repeated exposure, not a promise that every lower level or shorter exposure is safe."
+      ],
+      "level1Differences": []
+    },
+    "echoes": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Echo",
+          "url": "https://en.wikipedia.org/wiki/Echo"
+        },
+        {
+          "title": "Wikipedia: Reverberation",
+          "url": "https://en.wikipedia.org/wiki/Reverberation"
+        },
+        {
+          "title": "OpenStax Physics: Speed of Sound, Frequency, and Wavelength",
+          "url": "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength"
+        }
+      ],
+      "fixes": [
+        "Changed the seat-comparison answer from an early return to a delayed return so that it does not misleadingly associate distinct echoes only with early reflections.",
+        "Improved reflection and reverberation distractors and revised howWeKnow around two-way travel calculations and measured sound decays.",
+        "Verified the approximate 340 meters-per-second model, 34-meter wall and 0.20-second round trip, 17-meter quiz answer, and 60-decibel reverberation-time definition."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "how-instruments-make-sound": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "UNSW Music Acoustics: Strings, Harmonics and Standing Waves",
+          "url": "https://www.phys.unsw.edu.au/jw/strings.html"
+        },
+        {
+          "title": "UNSW Music Acoustics: Flute Acoustics",
+          "url": "https://www.phys.unsw.edu.au/jw/fluteacoustics.html"
+        },
+        {
+          "title": "UNSW Music Acoustics: Open vs Closed Pipes (Flutes vs Clarinets)",
+          "url": "https://www.phys.unsw.edu.au/jw/flutes.v.clarinets.html"
+        },
+        {
+          "title": "Wikipedia: Koto (instrument)",
+          "url": "https://en.wikipedia.org/wiki/Koto_(instrument)"
+        },
+        {
+          "title": "Wikipedia: Quena",
+          "url": "https://en.wikipedia.org/wiki/Quena"
+        },
+        {
+          "title": "Wikipedia: Ewe Drumming",
+          "url": "https://en.wikipedia.org/wiki/Ewe_drumming"
+        },
+        {
+          "title": "Wikipedia: Timbre",
+          "url": "https://en.wikipedia.org/wiki/Timbre"
+        }
+      ],
+      "fixes": [
+        "Clarified that the plucked string's vibrating length stays unchanged while its note fades; holding the string itself could damp the note.",
+        "Added a numerical harmonic-series example and removed an unexplained fundamental from the harmonics glossary definition.",
+        "Replaced the stronger-playing claim with the changing frequency mixture during a fading note, directly supported by UNSW's plucked-string discussion.",
+        "Added the independently read timbre reference for sound quality, frequency mixtures, and attack; revised howWeKnow to distinguish model evidence from instrument descriptions.",
+        "Improved energy-supply and timbre quiz distractors while retaining the verified koto, quena, and paired iron-bell descriptions."
+      ],
+      "uncertain": [
+        "Level 1's specific larger-gankogui-bell/lower-pitch claim could not be independently confirmed from a readable institutional description: Grinnell's item page and API returned HTTP 403. The accessible Ewe Drumming reference confirms paired low- and high-pitched iron bells but does not explicitly compare their sizes. This is an unverified detail, not evidence that Level 1 is wrong."
+      ],
+      "level1Differences": []
+    },
+    "sound-under-water": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NOAA Ocean Service: How Far Does Sound Travel in the Ocean?",
+          "url": "https://oceanservice.noaa.gov/facts/sound.html"
+        },
+        {
+          "title": "Wikipedia: Underwater Acoustics",
+          "url": "https://en.wikipedia.org/wiki/Underwater_acoustics"
+        },
+        {
+          "title": "OpenStax Physics: Speed of Sound, Frequency, and Wavelength",
+          "url": "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength"
+        }
+      ],
+      "fixes": [
+        "Corrected the Level 2 pressure explanation to compare force on equal-sized surface patches and aligned the compression definition with a high-pressure region.",
+        "Clarified the drawn wave lines as simultaneous higher-pressure regions rather than separate objects traveling with the water.",
+        "Replaced implausible underwater-sound distractors with misconceptions about currents, energy supply, spreading, and source strength.",
+        "Revised howWeKnow to identify measured sound speeds, channel-guided recordings, and propagation-loss measurements.",
+        "Verified approximate seawater speed, two- and four-second model calculations, pressure/temperature/salinity influences, and refraction toward a sound-speed minimum; retained the warning that earlier arrival does not establish shorter straight-line distance."
+      ],
+      "uncertain": [
+        "NOAA and Underwater Acoustics describe variable sound-speed profiles and bending paths; the 1,500 meters-per-second travel calculations are explicitly simplified models, not exact predictions for every ocean route."
+      ],
+      "level1Differences": []
+    }
+  }
+}

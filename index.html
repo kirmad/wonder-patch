@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-root="">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Wonder Patch</title>
+  <meta name="description" content="A field of discoveries to wander through: animals, plants, science, bodies and feelings, people and history, and our world.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='20' cy='20' r='18' fill='%23b9a4ff' stroke='%2316243b' stroke-width='4'/%3E%3Cpath d='M20 20c2-3 6 0 4 4-3 5-11 3-11-4 0-9 13-12 18-3' fill='none' stroke='%2316243b' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="map.css">
+  <link rel="stylesheet" href="print.css">
+  <link rel="stylesheet" href="play.css">
+  <link rel="stylesheet" href="teach.css">
+  <link rel="stylesheet" href="draw.css">
+  <link rel="stylesheet" href="print-topics.css">
+  <link rel="stylesheet" href="play-topics.css">
+  <link rel="stylesheet" href="css/trail.css">
+  <link rel="stylesheet" href="css/patch.css">
+  <link rel="stylesheet" href="css/rooms.css">
+</head>
+<body data-subject="all">
+  <a class="skip" href="#main" id="skip">Skip to the page</a>
+  <header class="bar">
+    <a class="brand" href="#/" aria-label="Wonder Patch home"><span>Wonder Patch</span></a>
+    <form class="search" role="search" id="searchForm"><label for="search" data-icon="search"><span class="sr">Find anything</span></label><input id="search" type="search" placeholder="Find anything" autocomplete="off" enterkeyhint="search"></form>
+    <button type="button" class="level-btn" id="levelBtn" aria-expanded="false" aria-controls="levelMenu"></button>
+    <div class="level-menu" id="levelMenu" hidden></div>
+    <nav class="menu" aria-label="Main">
+      <a href="#/map" data-icon="map"><span>Map</span></a>
+      <a href="#/games" data-icon="games"><span>Games</span></a>
+      <a href="#/draw" data-icon="draw"><span>Draw</span></a>
+      <a href="#/stickers" data-icon="stickers"><span>Stickers</span><b data-sticker-count hidden>0</b></a>
+      <button type="button" data-random data-icon="surprise"><span>Surprise</span></button>
+    </nav>
+  </header>
+  <nav class="trail" id="trail" aria-label="You are here" hidden></nav>
+  <main id="main" tabindex="-1"><noscript><p>Wonder Patch needs JavaScript to open its pages.</p></noscript></main>
+  <footer><a href="#/grownups">For grown-ups</a><a href="#/credits">Credits</a><span>Made at home for curious kids.</span></footer>
+  <div class="word-card" id="wordCard" role="dialog" aria-label="Word meaning" hidden></div>
+  <script src="data.js" defer></script>
+  <script src="topics.js" defer></script>
+  <script src="tree-data.js" defer></script>
+  <script src="map.js" defer></script>
+  <script src="js/art.js" defer></script>
+  <script src="js/core.js" defer></script>
+  <script src="js/pages.js" defer></script>
+  <script src="js/shelves.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

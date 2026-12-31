@@ -1,0 +1,135 @@
+{
+  "digest": "8a139d1eacc027a6909389386b5e320be562d0034d0bb05c64db7bc85069de25",
+  "entries": {
+    "ph-scale": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax: pH and pOH",
+          "url": "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh"
+        },
+        {
+          "title": "Wikipedia: pH",
+          "url": "https://en.wikipedia.org/wiki/PH"
+        },
+        {
+          "title": "USGS: Acid Rain and Water",
+          "url": "https://www.usgs.gov/water-science-school/science/acid-rain-and-water"
+        },
+        {
+          "title": "PubChem: Sodium Bicarbonate pH Data",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/516892/JSON?heading=pH"
+        }
+      ],
+      "fixes": [
+        "Scoped Level 2's tenfold hydrogen-ion count comparison to water with little dissolved material and matched its quiz wording. Wikipedia defines pH through activity, with concentration an approximation for dilute solutions.",
+        "Clarified hydronium as water with an extra hydrogen ion and a positive charge. Separated the Level 3 hydroxide definition from the neutrality explanation.",
+        "Replaced an unexplained mole-per-liter measurement with neutral pH 7.00 at 25 degrees Celsius. Independently confirmed OpenStax's pH 6.31 at 80 degrees Celsius and its air-saturated-water example at pH 5.70.",
+        "Checked logarithmic answer keys, calibration reasoning, rain evidence, and Level 1's baking-soda range. PubChem reports pH 8.3 for a freshly prepared 0.1 molar solution at 25 degrees Celsius."
+      ],
+      "uncertain": [
+        "The pH 5.70 example is not a universal value for rain. The sources explain natural acidity and sampling, but do not forecast which future headwater streams will experience the largest changes."
+      ],
+      "level1Differences": [
+        "Clarify Level 1 s2's 'ten times as acidic' by naming the quantity: one lower pH unit means tenfold hydrogen ion activity, approximately tenfold concentration in dilute water. Wikipedia's activity definition and OpenStax's logarithmic calculations support this clarification; it does not mean tenfold total acid. Level 1 was not edited."
+      ]
+    },
+    "acid-base-indicators": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: pH indicator",
+          "url": "https://en.wikipedia.org/wiki/PH_indicator"
+        },
+        {
+          "title": "OpenStax: Acid-Base Titrations",
+          "url": "https://openstax.org/books/chemistry-2e/pages/14-7-acid-base-titrations"
+        },
+        {
+          "title": "Wikipedia: pH",
+          "url": "https://en.wikipedia.org/wiki/PH"
+        }
+      ],
+      "fixes": [
+        "Named the hydrogen ions transferred to pigment forms in Level 2. OpenStax explains how proton transfer changes the relative amounts of differently colored indicator forms.",
+        "Replaced implausible Level 2 distractors and clarified that different readings beyond the same side of a transition range can share a color. Verified the phenolphthalein range near pH 8.3 to 10 against Wikipedia's indicator table.",
+        "Rewrote Level 3's photograph-based evidence sentence to describe the observed acidic-to-basic color differences without claiming the photograph establishes color uniqueness at every possible pH.",
+        "Checked the five Level 3 reasoning keys against indicator transition ranges, mixed-form absorption, reference comparisons, and titration curves. The Level 1 examples remain appropriately qualified as possible, approximate colors."
+      ],
+      "uncertain": [
+        "Cabbage extract is a pigment mixture, so a shade is not a unique identifier or an exact pH measurement. The references do not establish a storage method guaranteeing unchanged long-term sensitivity."
+      ],
+      "level1Differences": []
+    },
+    "acid-base-neutralization": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax: Bronsted-Lowry Acids and Bases",
+          "url": "https://openstax.org/books/chemistry-2e/pages/14-1-bronsted-lowry-acids-and-bases"
+        },
+        {
+          "title": "OpenStax: Acid-Base Titrations",
+          "url": "https://openstax.org/books/chemistry-2e/pages/14-7-acid-base-titrations"
+        },
+        {
+          "title": "University of Minnesota Extension: Liming Materials for Minnesota Soils",
+          "url": "https://extension.umn.edu/liming/liming-materials-minnesota-soils"
+        },
+        {
+          "title": "University of Minnesota Extension: Soil Test pH and Liming",
+          "url": "https://blog-crop-news.extension.umn.edu/2024/03/soil-test-ph-and-liming-common.html"
+        }
+      ],
+      "fixes": [
+        "Clarified hydronium's extra proton and positive charge, and added the independently read acid-base definitions reference at both levels.",
+        "Explicitly set the strong-acid example's neutral pH 7.00 at 25 degrees Celsius. OpenStax's titration comparison confirms 25.00 milliliters of equally concentrated base and equivalence pH values 7.00 and 8.72 for the stated examples.",
+        "Replaced Level 3's nearly restated proton-count question with a prediction about a weaker proton-accepting product, holding concentration and temperature equal.",
+        "Verified acetate's effect on water, excess-base reasoning, limestone neutralization, and the distinction between water pH and buffer-based lime estimates. Level 1 correctly avoids promising neutral pH or recommending lime for every garden."
+      ],
+      "uncertain": [
+        "Lime needs depend on the soil, crop, and testing method. Minnesota Extension distinguishes mineral soils from organic or peat soils; these references do not supply a universal lime prescription or field-scale climate forecast."
+      ],
+      "level1Differences": []
+    },
+    "metals": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax: The Solid State of Matter",
+          "url": "https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter"
+        },
+        {
+          "title": "OpenStax: Model of Conduction in Metals",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/9-2-model-of-conduction-in-metals"
+        },
+        {
+          "title": "Royal Society of Chemistry: Copper",
+          "url": "https://periodic-table.rsc.org/element/29/copper"
+        },
+        {
+          "title": "Royal Society of Chemistry: Aluminium",
+          "url": "https://periodic-table.rsc.org/element/13/aluminium"
+        },
+        {
+          "title": "Royal Society of Chemistry: Iron",
+          "url": "https://periodic-table.rsc.org/element/26/iron"
+        },
+        {
+          "title": "Exploratorium: Eddy Currents",
+          "url": "https://www.exploratorium.edu/snacks/eddy-currents"
+        }
+      ],
+      "fixes": [
+        "Defined electrons before their first use in the Level 3 metallic-bonding explanation, preserving the shared-electron mechanism supported by OpenStax.",
+        "Added the independently read conduction reference for the distinction between rapid electrical signals and slow electron drift.",
+        "Replaced implausible Level 3 distractors with misconceptions about atomic rearrangement, trapped air, and ordinary magnetic attraction.",
+        "Confirmed RSC densities of 8.96 and 2.70 grams per cubic centimeter, giving approximately 30 percent mass at equal volume. Verified wire and foil uses and the Exploratorium's metal-versus-nonmetal tube comparison and opposing eddy-current effect."
+      ],
+      "uncertain": [
+        "The density calculation applies to equal solid volumes of the pure metals. RSC notes the importance of aluminum alloys in aircraft; pure-metal density alone cannot predict a finished part's strength or bending lifetime."
+      ],
+      "level1Differences": []
+    }
+  }
+}

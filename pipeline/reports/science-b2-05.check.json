@@ -1,0 +1,68 @@
+{
+  "decomposers": {
+    "checked": true,
+    "fixes": [
+      "Roots can pick up nutrients from old leaves. -> Roots take up nutrients released into soil. Clarified that roots absorb released nutrients, not leaf pieces; Wikipedia Decomposer, introductory and terrestrial-decomposer sections, independently fetched through the English Wikipedia API: https://en.wikipedia.org/wiki/Decomposer",
+      "Sources without a direct reference for bacterial size -> Added Wikipedia Bacteria, independently fetched through the API: https://en.wikipedia.org/wiki/Bacteria. Also checked leaf and wood breakdown, soil nutrient reuse, glossary meanings, and all three quiz answers against Decomposer and Fungus (https://en.wikipedia.org/wiki/Fungus). Checked sunlight-driven food production, directional energy flow, and heat loss against the independently fetched OpenStax section: https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems. The leaf observation gives no guaranteed decomposition deadline."
+    ],
+    "unsure": []
+  },
+  "mutualism": {
+    "checked": true,
+    "fixes": [
+      "When both kinds get something helpful, we call it mutualism. / A way two kinds of living things help each other -> When both species benefit, we call this mutualism. / A link between two species that benefits both. Made the between-species benefit explicit without implying a deliberate agreement; Wikipedia Mutualism (biology), independently fetched through the API: https://en.wikipedia.org/wiki/Mutualism_(biology)",
+      "Broad mutualism wording -> Species-based wording, with the original cleaner-client example retained after independent checking. Verified reef habitat, parasite removal, client terminology, food benefits, dead tissue in the cleaner's diet, bee food, pollen transfer, seed production, glossary meanings, and all quiz answers against the API texts of Mutualism (biology) and Bluestreak cleaner wrasse: https://en.wikipedia.org/wiki/Bluestreak_cleaner_wrasse. The page illustrates a beneficial cleaning encounter, not a claim that every cleaner bite benefits its client."
+    ],
+    "unsure": []
+  },
+  "competition-for-resources": {
+    "checked": true,
+    "fixes": [
+      "When neighbors leave less for each other, that's competition. -> Competition happens when neighbors need the same scarce resources. Added the missing limitation: merely reducing an abundant resource does not establish competition; Wikipedia Competition (biology), introduction and exploitation-competition section, independently fetched through the API: https://en.wikipedia.org/wiki/Competition_(biology). Also checked plant shading, shared soil water, competition within and between species, glossary meanings, and all quiz answers. The source explicitly describes indirect competition without fighting. Plant food production was cross-checked against https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems."
+    ],
+    "unsure": []
+  },
+  "biodiversity": {
+    "checked": true,
+    "fixes": [
+      "The schoolyard has more kinds you can see. / Which place has more kinds you can see? -> Our schoolyard picture shows more kinds of plants. / Which picture shows more kinds of plants? Limited the comparison to the imagined visible plant community, rather than suggesting that appearance establishes total biodiversity. Retained the warning about unseen soil life; Wikipedia Biodiversity and Bacteria, independently fetched through the API: https://en.wikipedia.org/wiki/Biodiversity and https://en.wikipedia.org/wiki/Bacteria",
+      "One kind of living thing, like a honey bee -> One kind of living thing, such as a snowshoe hare. Used a single-species example rather than a common name covering multiple honey bee species; https://www.adfg.alaska.gov/index.cfm?adfg=snowshoehare.main. Even cracks in sidewalks can hold living things. -> Small plants can grow between sidewalk slabs. Reworded the example independently of the source's opening; https://www.nps.gov/subjects/biodiversity/index.htm",
+      "Sources without direct flower-color inheritance evidence -> Added Wikipedia Mendelian inheritance, independently fetched through the API: https://en.wikipedia.org/wiki/Mendelian_inheritance. Checked genetic differences within species as well as differences among species, the hypothetical plant comparison, habitat examples, glossary meanings, and all quiz answers. Ten ants belonging to one species is a possibility, not a claim that counting individuals counts species."
+    ],
+    "unsure": []
+  },
+  "adaptations": {
+    "checked": true,
+    "fixes": [
+      "Deep snow is where wide hare feet help most. -> Wide feet help hares travel across deep snow. Removed an unsupported comparison of where the feet help most; independently fetched Alaska Department of Fish and Game snowshoe hare profile: https://www.adfg.alaska.gov/index.cfm?adfg=snowshoehare.main. Checked broad furry hind feet and seasonal brown and white coats against the same source.",
+      "Inherited features that help living things survive or have young in their surroundings -> Inherited features that help survival or having young in particular surroundings. Shortened the glossary meaning to eleven words while retaining inheritance, survival, reproduction, and environmental context; Wikipedia Adaptation, independently fetched through the API: https://en.wikipedia.org/wiki/Adaptation",
+      "Sources without a direct duck-foot reference -> Added Wikipedia Webbed foot, independently fetched through the API: https://en.wikipedia.org/wiki/Webbed_foot. Verified skin between toes and water propulsion. Also checked the non-choice wording, snow camouflage comparison, glossary meanings, and all quiz answers; the page distinguishes inherited features from an individual's choices."
+    ],
+    "unsure": []
+  },
+  "natural-selection": {
+    "checked": true,
+    "fixes": [
+      "In natural selection, some inherited traits help leave more offspring. -> In natural selection, inherited traits help some mice have more young. Named the reproducing animals rather than leaving the grammatical subject unclear; independently fetched Wikipedia Natural selection through the API and UC Museum of Paleontology Natural Selection: https://en.wikipedia.org/wiki/Natural_selection and https://evolution.berkeley.edu/evolution-101/mechanisms-the-processes-of-evolution/natural-selection/",
+      "Sources without direct mouse evidence -> Added Wikipedia Rock pocket mouse, independently fetched through the API: https://en.wikipedia.org/wiki/Rock_pocket_mouse. Checked inherited coat-color variation, light and dark backgrounds, owl predation, and selection. The pale-sand and dark-soil scenes remain explicitly imagined and conditional, not a report of a particular experiment. Verified differential reproduction across generations, dependence on surroundings, lack of planning, glossary meanings, and all quiz answers."
+    ],
+    "unsure": []
+  },
+  "evolution-over-generations": {
+    "checked": true,
+    "fixes": [
+      "A change in a group's inherited traits across generations -> Changes in how common inherited traits are across generations. Made changing trait frequencies explicit, matching the plant example rather than implying that every plant changes; Wikipedia Evolution, introduction and heredity text, independently fetched through the API: https://en.wikipedia.org/wiki/Evolution",
+      "Only a general evolution source -> Added API-checked Wikipedia Mendelian inheritance and Bird vocalization for inherited flower colors and learned birdsong: https://en.wikipedia.org/wiki/Mendelian_inheritance and https://en.wikipedia.org/wiki/Bird_vocalization. Checked growth versus population evolution, glossary meanings, and all quiz answers. Independently checked the illustrative arithmetic: two yellow plants out of ten become six out of ten, so yellow increases from one-fifth to three-fifths while the example group size remains ten. These are hypothetical counts, not measured historical data."
+    ],
+    "unsure": []
+  },
+  "speciation": {
+    "checked": true,
+    "fixes": [
+      "The groups might change enough that they cannot have young together. -> Even together, they may no longer have young. / Or their young may not have young themselves. Distinguished reproductive separation from merely being on different riverbanks and included offspring infertility as another possible barrier; Wikipedia Speciation, introductory and allopatric sections, independently fetched through the API: https://en.wikipedia.org/wiki/Speciation. Geographic barriers were independently cross-checked against https://evolution.berkeley.edu/evolution-101/speciation/causes-of-speciation/.",
+      "Two groups might still stay the same species. -> Separated groups do not always become different species. Made clear that isolation does not guarantee speciation; https://evolution.berkeley.edu/evolution-101/speciation/causes-of-speciation/",
+      "One shell difference does not instantly make a new species. / No, one difference is not enough. -> A different shell does not always mean a different species. / No, shell patterns can vary. Reframed the matching quiz around whether shell appearance proves species identity, avoiding a universal claim about how many inherited changes speciation requires. Added independently API-checked Wikipedia Grove snail, documenting variable shell colors and bands within one species: https://en.wikipedia.org/wiki/Grove_snail. Checked the imagined river scenario, ocean and mountain barriers, generation wording, glossary meanings, and all quiz answers."
+    ],
+    "unsure": []
+  }
+}

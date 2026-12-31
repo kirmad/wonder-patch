@@ -1,0 +1,98 @@
+{
+  "digest": "118ed055bba49630e2c44aa3cd1ab4a6642a3e2d52a33d864ed2f5d52cb95afa",
+  "entries": {
+    "variables-in-code": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Python Language Reference: Assignment statements",
+          "url": "https://docs.python.org/3/reference/simple_stmts.html#assignment-statements"
+        },
+        {
+          "title": "Python Language Reference: Binding of names",
+          "url": "https://docs.python.org/3/reference/executionmodel.html#binding-of-names"
+        },
+        {
+          "title": "Python Language Reference: Resolution of names",
+          "url": "https://docs.python.org/3/reference/executionmodel.html#resolution-of-names"
+        }
+      ],
+      "fixes": [
+        "Replaced weak quiz distractors with plausible assignment and testing mistakes; specified a zero starting score to make the double-count answer unambiguous. Python's assignment rules support the predicted updates."
+      ],
+      "uncertain": [
+        "The most helpful trace display for new learners remains an untested design question here; the references establish Python behavior, not comparative teaching effectiveness."
+      ],
+      "level1Differences": []
+    },
+    "coding-decisions": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Python Language Reference: The if statement",
+          "url": "https://docs.python.org/3/reference/compound_stmts.html#the-if-statement"
+        },
+        {
+          "title": "Python Language Reference: Comparisons",
+          "url": "https://docs.python.org/3/reference/expressions.html#comparisons"
+        }
+      ],
+      "fixes": [
+        "Corrected Level 3's overlapping-check explanation: after the earlier condition passes, Python skips the later elif check rather than running it afterward, as the if reference specifies.",
+        "Replaced an implausible negative-key quiz distractor and clarified alternative misconceptions about resetting a test and executing branches."
+      ],
+      "uncertain": [
+        "The best hint for distinguishing key quantity from key type is an untested interface-design question, not a result established by the Python references."
+      ],
+      "level1Differences": []
+    },
+    "coding-loops": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Python Library Reference: Turtle graphics tutorial",
+          "url": "https://docs.python.org/3/library/turtle.html#tutorial"
+        },
+        {
+          "title": "Python Language Reference: The while statement",
+          "url": "https://docs.python.org/3/reference/compound_stmts.html#the-while-statement"
+        },
+        {
+          "title": "Python Language Reference: The for statement",
+          "url": "https://docs.python.org/3/reference/compound_stmts.html#the-for-statement"
+        },
+        {
+          "title": "Python Tutorial: The range() function",
+          "url": "https://docs.python.org/3/tutorial/controlflow.html#the-range-function"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "The best visual clue for detecting a retraced extra pass requires learner testing; the references support the movement and loop predictions, not a ranking of visual clues."
+      ],
+      "level1Differences": []
+    },
+    "functions-in-code": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Python Tutorial: Defining functions",
+          "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+        },
+        {
+          "title": "Python Library Reference: Turtle graphics tutorial",
+          "url": "https://docs.python.org/3/library/turtle.html#tutorial"
+        }
+      ],
+      "fixes": [
+        "Replaced the claim that None means no useful result was supplied with a precise description of implicit None returns, preserving the distinction between returned information and drawing effects documented in the Python tutorial.",
+        "Separated the numeric perimeter result, 100, from the steps used to measure the input; the returned Python number does not itself carry a unit.",
+        "Replaced weak quiz distractors with misconceptions about input-dependent side counts and the difference between defining and executing a function."
+      ],
+      "uncertain": [
+        "The most helpful editor cue for separating return values from screen changes remains an untested teaching-design question; the references establish the distinction, not the best cue."
+      ],
+      "level1Differences": []
+    }
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "digest": "67b62c386d487ea94fcb475cdd3927c32cb62de89c07baa2158d7156d099d696",
+  "entries": {
+    "boxfish": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian Museum: Yellow Boxfish",
+          "url": "https://australian.museum/learn/animals/fishes/yellow-boxfish-ostracion-cubicus/"
+        },
+        {
+          "title": "Wikipedia: Yellow boxfish",
+          "url": "https://en.wikipedia.org/wiki/Yellow_boxfish"
+        },
+        {
+          "title": "Boxfish swimming paradox resolved: forces by the flow of water around the body promote manoeuvrability",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4305415/"
+        },
+        {
+          "title": "WoRMS API: accepted Ostracion cubicum classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Ostracion%20cubicum?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Replaced irrelevant quiz distractors with competing anatomical or experimental explanations while preserving the correct answer positions.",
+        "Made Level 2 evidence specific to scan-derived models: the 2015 paper tested models of yellow boxfish and smooth trunkfish, not freely swimming animals.",
+        "Checked settlement, spot changes and varied bottom-feeding against the museum account; retained the paper's distinction between destabilizing shell forces and active fin control."
+      ],
+      "uncertain": [
+        "Naming and rank conventions differ: the museum and 2015 paper use Ostracion cubicus and the museum lists Actinopterygii; the science field follows WoRMS's accepted Ostracion cubicum and class Teleostei."
+      ],
+      "level1Differences": [
+        "Qualify the unsupported 'mostly algae' statement and algae-as-main-food quiz answer. The Australian Museum lists benthic animals and algae; neither that account nor the checked Wikipedia diet section establishes algae as the largest dietary share."
+      ]
+    },
+    "tuna": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Tuna group overview",
+          "url": "https://en.wikipedia.org/wiki/Tuna"
+        },
+        {
+          "title": "NOAA Fisheries: Western Atlantic bluefin tuna",
+          "url": "https://www.fisheries.noaa.gov/species/western-atlantic-bluefin-tuna"
+        },
+        {
+          "title": "Wikipedia: Atlantic bluefin tuna",
+          "url": "https://en.wikipedia.org/wiki/Atlantic_bluefin_tuna"
+        },
+        {
+          "title": "Animal Diversity Web: Thunnus thynnus",
+          "url": "https://animaldiversity.org/accounts/Thunnus_thynnus/"
+        },
+        {
+          "title": "Europe PMC: Electronic tagging and population structure of Atlantic bluefin tuna, abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Electronic%20tagging%20and%20population%20structure%20of%20Atlantic%20bluefin%20tuna%22&resultType=core&format=json"
+        },
+        {
+          "title": "WoRMS API: Scombridae classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Scombridae?like=false&marine_only=true"
+        },
+        {
+          "title": "WoRMS API: accepted Thunnus thynnus classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Thunnus%20thynnus?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Clarified countercurrent heat transfer as recycling heat from blood leaving warm muscles into blood arriving from the gills; corrected the quiz explanation accordingly.",
+        "Added the 330 fish with movement records from the 2005 electronic-tagging study, distinguishing this from its 772 total tag deployments.",
+        "Added the tagging study to both source lists and improved distractors without changing the broad multiple-species tuna scope or Atlantic-bluefin example."
+      ],
+      "uncertain": [
+        "The older Animal Diversity Web account includes Pacific distribution under Thunnus thynnus. Atlantic range and current taxonomic scope were checked instead against NOAA, the Atlantic species account and WoRMS; the older Pacific statements were not adopted."
+      ],
+      "level1Differences": [
+        "Clarify that the three-ocean location list describes tuna collectively, not Atlantic bluefin. The Level 1 metadata points to Atlantic bluefin while its location list includes the Pacific and Indian oceans; NOAA and the checked Atlantic species account restrict that example to the Atlantic and Mediterranean."
+      ]
+    },
+    "swordfish": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Swordfish",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/xiphias-gladius/"
+        },
+        {
+          "title": "NOAA Fisheries: North Atlantic swordfish",
+          "url": "https://www.fisheries.noaa.gov/species/north-atlantic-swordfish/"
+        },
+        {
+          "title": "Europe PMC: Warm eyes provide superior vision in swordfishes, abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22swordfish%22%20AND%20TITLE_ABS%3A%22warm%20eyes%22&resultType=core&format=json"
+        },
+        {
+          "title": "Europe PMC: swordfish diel vertical movement study abstracts, including Georges Bank foraging study",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3Aswordfish%20AND%20TITLE_ABS%3A%22diel%20vertical%22&resultType=core&pageSize=4&format=json"
+        },
+        {
+          "title": "WoRMS API: accepted Xiphias gladius classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Xiphias%20gladius?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Removed the suggestion that lacking teeth enables swallowing whole; Level 2 now explains that adults swallow without chewing, consistent with Florida Museum anatomy and feeding descriptions.",
+        "Reworked the Level 3 identification item into a comparison of anatomical evidence with shared habitat rather than simple bill-shape recall.",
+        "Added locally scoped evidence from six electronically tagged Georges Bank swordfish: daytime depths of 300-400 metres and surface residence at night.",
+        "Added primary vision and movement references and an evidence sentence about the six tagged fish; retained NOAA's size-dependent one-million-to-29-million egg range."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "sailfish": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Florida Museum: Sailfish",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/istiophorus-platypterus/"
+        },
+        {
+          "title": "Wikipedia: Sailfish taxonomy overview",
+          "url": "https://en.wikipedia.org/wiki/Sailfish"
+        },
+        {
+          "title": "Europe PMC: abstracts of 2014 bill-use and 2020 comparative hunting studies",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:25505133%20OR%20EXT_ID:24759865%20OR%20EXT_ID:31937224&resultType=core&format=json"
+        },
+        {
+          "title": "Europe PMC: Maximum swimming speeds of sailfish and three other large marine predatory fish species, abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Maximum%20swimming%20speeds%20of%20sailfish%22&resultType=core&format=json"
+        },
+        {
+          "title": "WoRMS API: Istiophorus classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Istiophorus?like=false&marine_only=true"
+        },
+        {
+          "title": "WoRMS API: accepted Atlantic sailfish",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Istiophorus%20albicans?like=false&marine_only=true"
+        },
+        {
+          "title": "WoRMS API: accepted Indo-Pacific sailfish",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Istiophorus%20platypterus?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Simplified the Level 2 explanation of disagreement over sailfish species boundaries without narrowing the worldwide page to Indo-Pacific fish.",
+        "Replaced Level 3 hatchling-size recall with reasoning about body-length evidence and developmental stage; retained the museum's approximate three-millimetre hatchling and six-millimetre jaw-development measurements.",
+        "Improved distractors, used the genus-wide Wikipedia reference, and corrected the 2020 paper's source title.",
+        "Checked stealthy bill entry, tapping and lateral slashing against the 2014 study abstract and less disruptive approaches against the 2020 comparison."
+      ],
+      "uncertain": [
+        "WoRMS currently accepts Istiophorus albicans and Istiophorus platypterus separately, while other authorities combine them. Retained multiple in the science name and explicitly disclosed the disagreement.",
+        "The 2016 speed estimates are model-based and compare four species, not every ocean fish. The levels do not assert a record swimming speed or confuse bill-tip speed with whole-body swimming speed.",
+        "The evidence checked demonstrates bill use and approach differences, not an isolated causal effect of raising the sail on prey-school spacing; that effect remains the Level 3 open question."
+      ],
+      "level1Differences": [
+        "Soften the definitive claim that raised sails herd prey into a tight ball unless direct supporting evidence is supplied. The checked 2014 and 2020 studies establish bill strikes and approach strategies, not a controlled comparison of raised and folded sails.",
+        "Clarify the metadata scope: the page includes Atlantic, Indian and Pacific sailfish, but its Wikipedia label says Indo-Pacific sailfish. WoRMS distinguishes Atlantic and Indo-Pacific species, so the worldwide page should identify its broader scope."
+      ]
+    },
+    "flying-fish": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Flying fish family",
+          "url": "https://en.wikipedia.org/wiki/Flying_fish"
+        },
+        {
+          "title": "Wikipedia: Atlantic flyingfish",
+          "url": "https://en.wikipedia.org/wiki/Atlantic_flyingfish"
+        },
+        {
+          "title": "MediaWiki API: Atlantic flyingfish extract, including reproduction",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Atlantic_flyingfish%7CTuna"
+        },
+        {
+          "title": "Wikipedia: Tropical two-wing flyingfish",
+          "url": "https://en.wikipedia.org/wiki/Tropical_two-wing_flyingfish"
+        },
+        {
+          "title": "Europe PMC: Aerodynamic characteristics of flying fish in gliding flight, abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:25643743%20OR%20EXT_ID:20833919&resultType=core&format=json"
+        },
+        {
+          "title": "NOAA: How far does light travel in the ocean?",
+          "url": "https://oceanservice.noaa.gov/facts/light_travel.html"
+        },
+        {
+          "title": "WoRMS API: Exocoetidae classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Exocoetidae?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible egg, fin and glide distractors while preserving the distinction between attached Atlantic flyingfish eggs and open-water tropical two-wing flyingfish eggs.",
+        "Added NOAA support for the approximate 200-metre sunlit-ocean boundary.",
+        "Verified that the aerodynamic experiment used darkedged-wing flying fish models with different fin configurations; retained its findings of greater lift and longitudinal stability with pelvic fins spread and the explicit one-species scope."
+      ],
+      "uncertain": [
+        "The cited model experiment does not establish which species glides farthest under wild wave conditions; the comparative wave-performance question is intentionally left open."
+      ],
+      "level1Differences": []
+    },
+    "ocean-sunfish": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Australian Museum: Ocean Sunfish",
+          "url": "https://australian.museum/learn/animals/fishes/ocean-sunfish-mola-mola/"
+        },
+        {
+          "title": "Animal Diversity Web: Mola mola",
+          "url": "https://animaldiversity.org/accounts/Mola_mola/"
+        },
+        {
+          "title": "Europe PMC: Ocean sunfish rewarm at the surface after deep excursions to forage for siphonophores, abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:25643743%20OR%20EXT_ID:20833919&resultType=core&format=json"
+        },
+        {
+          "title": "Wikipedia: Ocean sunfish",
+          "url": "https://en.wikipedia.org/wiki/Ocean_sunfish"
+        },
+        {
+          "title": "WoRMS API: accepted Mola mola classification",
+          "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Mola%20mola?like=false&marine_only=true"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible quiz distractors with competing measurement, developmental and swimming explanations.",
+        "Checked the 100-200-metre daytime foraging observations and direct cooling-and-rewarming measurements against the 2015 study abstract; retained their study-specific wording.",
+        "Confirmed the museum's contrasting Atlantic tracking result and larval DNA-identification discussion, and retained the distinction between common mola and the related heaviest-bony-fish record holder."
+      ],
+      "uncertain": [
+        "Surfacing need not have one universal purpose: the 2015 study recorded actual body-temperature recovery, while the Atlantic study summarized by the museum found no simple relationship between cold-water exposure and surface time.",
+        "Early Mola species can lack adult identifying features; the museum describes ongoing use of DNA and morphology to resolve larval identification. The levels do not assign every photographed larva to Mola mola."
+      ],
+      "level1Differences": [
+        "Qualify the habitat statement and quiz explanation that sunfish return to the surface to warm up. The 2015 study supports warming in its measured fish, but the Australian Museum also describes an Atlantic study without the predicted cold-exposure/surface-time relationship; use 'some' or 'may' rather than one universal reason."
+      ]
+    }
+  }
+}

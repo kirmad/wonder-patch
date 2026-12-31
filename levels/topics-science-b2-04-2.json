@@ -1,0 +1,498 @@
+{
+  "biomes": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A biome groups places that have similar climates and kinds of living things.",
+          "Climate describes what the weather is usually like over many years.",
+          "One storm is weather, not a sign that the climate has changed.",
+          "For clues to a biome, look at which kinds of plants grow across many places."
+        ],
+        "s2": [
+          "Desert plants have to get by with little rain.",
+          "Some cacti store water in their stems for dry days.",
+          "In tropical rainforests, warmth and frequent rain support thick plant growth.",
+          "Treetops form a canopy that shades much of the ground.",
+          "Some vines climb tree trunks to reach brighter light."
+        ],
+        "s3": [
+          "The Sahara in northern Africa is a desert.",
+          "Much of the Amazon region in South America is tropical rainforest.",
+          "Other continents have tropical rainforests too.",
+          "Places can share a biome even when different kinds of trees grow there."
+        ],
+        "s4": [
+          "Compare pictures of a desert and a tropical rainforest.",
+          "In each picture, look for where sunlight can reach bare ground.",
+          "A thick canopy makes a darker floor in many forests.",
+          "Check a map or caption before judging a biome from one picture."
+        ],
+        "s5": [
+          "A thin line on a map can stand for a wide area on the ground.",
+          "At some forest edges, grass and trees grow in patches among each other.",
+          "These patches can stretch beyond what a small map can show.",
+          "Other edges are sharp, such as where people have cleared trees for a field."
+        ]
+      },
+      "words": {
+        "biome": "a broad type of living region",
+        "climate": "the usual weather pattern over many years",
+        "canopy": "the leafy roof made by the tops of trees"
+      },
+      "quiz": [
+        {"q": "Which clue tells you more about a place's climate?", "choices": ["One wet afternoon", "Rain records from many years", "The temperature at noon today"], "answer": 1, "why": "Climate describes patterns over many years, not single events."},
+        {"q": "Why might a rainforest vine climb a tree?", "choices": ["To reach brighter light", "To take food directly from the tree's bark", "To draw water through the tree's roots"], "answer": 0, "why": "The tree supports the vine as it grows toward brighter light above the shaded ground."},
+        {"q": "Two distant forests have different kinds of trees but both stay warm and rainy. What could be true?", "choices": ["They must have identical yearly rain totals.", "Their different tree species rule out a shared biome.", "They could belong to the same biome."], "answer": 2, "why": "A biome can include places with similar climates and plant growth but different species."},
+        {"q": "What would show that a map line hides a broad transition between grassland and forest?", "choices": ["An abrupt change from grass to trees", "A wide mixture of grassy and wooded patches", "A narrow cleared path between the two areas"], "answer": 1, "why": "A wide mixture shows a transition area rather than a sharp boundary."}
+      ],
+      "howWeKnow": [
+        "NASA's tables compare monthly rain and temperatures at a desert site and a rainforest site.",
+        "Descriptions of forest edges show that some boundaries spread across a mix of plants."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "NASA: Desert", "url": "https://science.nasa.gov/kids/earth/mission-biomes/biodesert/"},
+        {"title": "NASA: Rainforest", "url": "https://science.nasa.gov/kids/earth/mission-biomes/biorainforest/"},
+        {"title": "Wikipedia: Biome", "url": "https://en.wikipedia.org/wiki/Biome"},
+        {"title": "Wikipedia: Ecotone", "url": "https://en.wikipedia.org/wiki/Ecotone"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A biome is a broad type of region grouped by climate and the kinds of life it supports.",
+          "Climate is the usual pattern of weather over many years.",
+          "Precipitation is water that falls from the sky as rain, snow, or other forms.",
+          "The timing of precipitation matters because the same yearly total can come steadily or in short bursts.",
+          "Scientists compare the structure of vegetation when grouping land into biomes."
+        ],
+        "s2": [
+          "Water is often the main limit on plant growth in deserts.",
+          "Some cacti can draw on water stored in their stems between rains.",
+          "In a wet tropical forest, the canopy is the upper layer formed by tree crowns.",
+          "This layer intercepts much of the sunlight before it can reach the forest floor.",
+          "A climbing vine can reach stronger light by using a tree for support."
+        ],
+        "s3": [
+          "NASA's climate tables give monthly averages for Cairo, Egypt, and Manaus, Brazil, from 1970 to 2000.",
+          "Adding Cairo's monthly averages gives 28 millimeters of precipitation per year for this desert site.",
+          "The Manaus rainforest example totals 2,323 millimeters per year.",
+          "These figures describe the places in the tables rather than every desert or rainforest.",
+          "Tropical rainforests on different continents can have similar layers even when the tree species differ."
+        ],
+        "s4": [
+          "Plot the monthly precipitation for both NASA examples using the same scale.",
+          "Keeping the scale fixed makes the contrast between the two sites visible.",
+          "Look for the wettest and driest months at each site.",
+          "Compare the desert site's wettest month with the rainforest site's driest month.",
+          "Use a second site from each biome before treating the first pair as typical."
+        ],
+        "s5": [
+          "An ecotone is a transition area where neighboring groups of plants and animals meet.",
+          "The change from forest to grassland can stretch across a patchwork of trees and grasses.",
+          "A forest edge next to cleared land can be much sharper.",
+          "A line on a map can stand for either kind of boundary.",
+          "Repeated observations can help tell whether a boundary is shifting over time."
+        ]
+      },
+      "words": {
+        "biome": "a large category of regions with similar climate and life",
+        "climate": "the usual weather patterns of a place over many years",
+        "precipitation": "rain, snow, or other water falling from the atmosphere",
+        "canopy": "the layer formed by the crowns of trees",
+        "ecotone": "the transition zone where two living communities meet"
+      },
+      "quiz": [
+        {"q": "Two sites get the same yearly precipitation, but one gets nearly all of it in two months. What would help explain differences in plant growth?", "choices": ["The yearly total without checking monthly amounts", "One afternoon's rainfall instead of the seasonal record", "How long each site goes without rain"], "answer": 2, "why": "The yearly total hides how long plants must get by without fresh rain."},
+        {"q": "Why plot the desert and rainforest examples on the same vertical scale?", "choices": ["It makes bar heights directly comparable.", "It removes differences in when rain falls.", "It makes the yearly totals equal."], "answer": 0, "why": "On a shared scale, the same bar height represents the same amount of precipitation."},
+        {"q": "What change would you predict on the ground if a small gap opened in a dense canopy?", "choices": ["Less sunlight would reach the gap.", "More sunlight would reach the ground below the gap.", "Light at the forest floor would stay the same everywhere."], "answer": 1, "why": "With fewer leaves in the way, more sunlight can reach the floor directly below."},
+        {"q": "What would best show that a mapped forest boundary is actually a broad ecotone?", "choices": ["A forest survey made far from its edge", "A temperature reading from the middle of the forest", "A series of field observations showing grass and trees mixed over a wide stretch"], "answer": 2, "why": "Field observations across the edge reveal the width and pattern of the transition."},
+        {"q": "A second desert site is cooler than NASA's desert example. What would best explain why it still counts as desert?", "choices": ["It also gets very little precipitation.", "Its warmest month is the same.", "Its plants receive exactly the same hours of daylight."], "answer": 0, "why": "Low precipitation is a stronger clue to a desert than high temperature."}
+      ],
+      "howWeKnow": [
+        "NASA's monthly climate records let us compare the size and timing of precipitation at two example sites.",
+        "Descriptions of ecotones include both gradual and abrupt edges, so one map symbol cannot show how every boundary behaves."
+      ],
+      "openQuestion": "How quickly will different forest and grassland boundaries shift as dry seasons change?",
+      "sources": [
+        {"title": "NASA: Desert", "url": "https://science.nasa.gov/kids/earth/mission-biomes/biodesert/"},
+        {"title": "NASA: Rainforest", "url": "https://science.nasa.gov/kids/earth/mission-biomes/biorainforest/"},
+        {"title": "Wikipedia: Biome", "url": "https://en.wikipedia.org/wiki/Biome"},
+        {"title": "Wikipedia: Ecotone", "url": "https://en.wikipedia.org/wiki/Ecotone"}
+      ]
+    }
+  },
+  "freshwater-wetlands": {
+    "2": {
+      "sections": {
+        "s1": [
+          "In a wetland, water can soak the ground without making a pond.",
+          "Freshwater has very little salt compared with seawater.",
+          "Long wet stretches make life hard for plants that need drier ground.",
+          "Plants that grow well in soggy soil can find room to spread there."
+        ],
+        "s2": [
+          "A marsh often has soft-stemmed plants such as cattails.",
+          "Cattail leaves can stand in the light above shallow water.",
+          "Trees and shrubs are more common in a swamp.",
+          "Some swamp trees, such as cypresses, can grow with their roots in soggy ground."
+        ],
+        "s3": [
+          "A wetland can form where land beside a lake is shallow and often flooded.",
+          "Rain can collect in a low dip that drains slowly.",
+          "Some wetlands get water from below the ground.",
+          "Ducks can find food and cover among marsh plants."
+        ],
+        "s4": [
+          "Find two pictures of the same wetland taken in different seasons.",
+          "Look for the same tree or clump of plants in both pictures.",
+          "Use that spot to compare where the water reaches.",
+          "A muddy picture may show the same wetland at a lower water level."
+        ],
+        "s5": [
+          "Some freshwater wetlands hold extra water during a flood.",
+          "That storage can leave less water rushing downstream at once.",
+          "Wetlands can also lose their surface pools during dry spells.",
+          "The plants and soil still give clues about how wet the place usually gets."
+        ]
+      },
+      "words": {
+        "wetland": "land where water often covers or soaks the ground",
+        "freshwater": "water that contains very little salt",
+        "marsh": "a wetland with mostly soft-stemmed plants",
+        "swamp": "a wetland with mostly trees or shrubs"
+      },
+      "quiz": [
+        {"q": "A wet area has many trees and shrubs. Which name fits it best?", "choices": ["Swamp", "Marsh", "Open pond"], "answer": 0, "why": "A swamp is a wetland where woody plants make up most of the plant cover."},
+        {"q": "Why might a dip in a field stay wet longer than the slope beside it?", "choices": ["Water drains out of low ground faster.", "The dip receives less water from nearby ground.", "Water collects in the dip and may drain away slowly."], "answer": 2, "why": "Water runs downhill and can collect where the land is lowest."},
+        {"q": "A summer photo shows no standing water. What would help decide whether the place is a wetland?", "choices": ["Another photo taken on the same dry day", "Pictures and notes from wetter months", "A picture of a nearby hill instead"], "answer": 1, "why": "A seasonal wetland can look dry in one photo, so evidence from other months helps."},
+        {"q": "What can happen when a wetland has room to hold floodwater?", "choices": ["Less water may rush downstream at once.", "The stored water must all disappear underground.", "The stored water reaches downstream sooner."], "answer": 0, "why": "Water held in the wetland does not all move downstream at the same time."}
+      ],
+      "howWeKnow": [
+        "The EPA describes wetlands using signs of water, soil conditions, and plants that tolerate wet ground.",
+        "Its marsh examples include shallow pools that sometimes dry up."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "U.S. EPA: What is a Wetland?", "url": "https://www.epa.gov/wetlands/what-wetland"},
+        {"title": "U.S. EPA: Classification and Types of Wetlands", "url": "https://www.epa.gov/wetlands/classification-and-types-wetlands"},
+        {"title": "U.S. EPA: Why Are Wetlands Important?", "url": "https://www.epa.gov/wetlands/why-are-wetlands-important"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Soil reaches saturation when water fills the spaces between its particles.",
+          "In wetlands, saturation can last long enough to change the soil even when surface pools later disappear.",
+          "The hydroperiod describes when a wetland gets wet and how long it stays that way.",
+          "Some wetlands stay saturated through much of the year.",
+          "Others have shorter hydroperiods and dry out for part of the year."
+        ],
+        "s2": [
+          "Groundwater is water stored beneath the surface in soil or rock.",
+          "A wetland can form where groundwater rises close enough to soak the surface soil.",
+          "Other wetlands collect runoff, which is water flowing over the land after rain or snowmelt.",
+          "A low spot can keep wet when water arrives faster than it drains away.",
+          "Water in the soil spaces slows the movement of oxygen to plant roots.",
+          "Roots need oxygen to release energy from food."
+        ],
+        "s3": [
+          "Emergent plants are rooted in wet ground and extend their stems or leaves above the water.",
+          "Cattails are one example of emergent plants in freshwater marshes.",
+          "Freshwater swamps instead have mostly woody plants, such as cypresses or buttonbush.",
+          "Prairie potholes are shallow basins that can hold marshes.",
+          "The EPA describes non-tidal marsh depths ranging from a few inches to roughly two or three feet.",
+          "Some marshes in that group periodically have no standing water at all."
+        ],
+        "s4": [
+          "Use a series of dated photos to compare water levels without walking into the wetland.",
+          "Find a fixed marker, such as the base of a large tree, in each photo.",
+          "Look for the marker to show whether the water rose or fell.",
+          "A gap between photos leaves the exact day of flooding unknown.",
+          "A water-level record taken regularly would narrow down when the change happened."
+        ],
+        "s5": [
+          "A floodplain is low land beside a river that can flood when the river rises.",
+          "A wetland on a floodplain can take in water when a river spreads beyond its banks.",
+          "Holding some floodwater can slow its passage downstream.",
+          "A wetland that is already full may have little room to store more.",
+          "How much water a wetland can hold depends partly on its shape and starting water level."
+        ]
+      },
+      "words": {
+        "saturation": "the state of soil when water fills the spaces between particles",
+        "hydroperiod": "the timing and length of a wetland's wet periods",
+        "groundwater": "water below the land surface in soil or rock",
+        "runoff": "water flowing across the ground",
+        "emergent plants": "plants rooted in wet ground that grow above the water",
+        "floodplain": "low land beside a river that can flood"
+      },
+      "quiz": [
+        {"q": "A basin keeps getting water during a rainless stretch. Which clue would most strongly point to groundwater?", "choices": ["A line of dry leaves above the basin", "Water seeping from the soil at its edge", "A tall plant in the basin"], "answer": 1, "why": "Water visibly seeping out of the ground supports a supply from below the surface."},
+        {"q": "Two similar wetlands get the same storm, but one is already full. Which is likely to store more extra water?", "choices": ["The one with room below its overflow level", "The full one because it is wetter already", "Both must store the same amount because they get the same rain"], "answer": 0, "why": "A wetland with more space below its overflow level can hold more incoming water."},
+        {"q": "A basin has no water in August but holds water through spring in most years. What does this suggest?", "choices": ["The basin is never wet for long.", "The basin holds surface water all year.", "The basin has a seasonal hydroperiod."], "answer": 2, "why": "A regular wet season and a dry season describe a seasonal pattern."},
+        {"q": "A photo on May 1 shows mud and a photo on May 15 shows water. Which extra evidence best narrows down the first day of flooding?", "choices": ["A map showing the basin's outer edge", "Daily water-level readings between those dates", "A sharper copy of the May 15 photo"], "answer": 1, "why": "Daily readings can show when water first rose above the ground."},
+        {"q": "Suppose only drainage changes, becoming faster after rain. What would you predict?", "choices": ["Its shallow pools disappear sooner.", "Its pools last longer after each storm.", "Its shallow pools last exactly as long as before."], "answer": 0, "why": "With other conditions unchanged, faster drainage shortens the time water remains."}
+      ],
+      "howWeKnow": [
+        "The EPA uses water, characteristic soils, and wetland plants as evidence because one dry visit can miss seasonal flooding.",
+        "Its examples of marsh depths and drying show why one water measurement cannot describe the whole year."
+      ],
+      "openQuestion": "How will changes in the timing of spring rain affect how long different prairie potholes hold water?",
+      "sources": [
+        {"title": "U.S. EPA: What is a Wetland?", "url": "https://www.epa.gov/wetlands/what-wetland"},
+        {"title": "U.S. EPA: Classification and Types of Wetlands", "url": "https://www.epa.gov/wetlands/classification-and-types-wetlands"},
+        {"title": "U.S. EPA: Why Are Wetlands Important?", "url": "https://www.epa.gov/wetlands/why-are-wetlands-important"},
+        {"title": "Wikipedia: Wetland", "url": "https://en.wikipedia.org/wiki/Wetland"}
+      ]
+    }
+  },
+  "food-chains": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A food chain follows one path that energy takes through meals.",
+          "A green plant uses sunlight to make sugar.",
+          "A living thing that makes its own food is called a producer.",
+          "Energy stored in the plant's sugar helps the plant grow."
+        ],
+        "s2": [
+          "A caterpillar takes in some of the plant's stored energy when it eats a leaf.",
+          "A consumer gets food from other living things or material from them, including dead remains.",
+          "A black-capped chickadee is a consumer when it catches and eats the caterpillar.",
+          "The arrows show where energy goes, so they lead from food to eater."
+        ],
+        "s3": [
+          "A chickadee can search branches and leaves for insects.",
+          "A caterpillar may also become food for another kind of bird.",
+          "A single chain follows only one of those paths.",
+          "It leaves out other meals, such as the seeds a chickadee can eat."
+        ],
+        "s4": [
+          "Draw a leaf, a caterpillar, and a chickadee.",
+          "Start an arrow at the leaf and point it toward the caterpillar.",
+          "Check your arrow by asking which living thing receives energy from this meal.",
+          "Use that same check when you draw the arrow to the bird."
+        ],
+        "s5": [
+          "Tiny algae can be producers in a lake.",
+          "Small water animals can feed on the algae.",
+          "Fish can get energy by eating those small animals.",
+          "At each step some energy goes into life activities instead of into the next meal."
+        ]
+      },
+      "words": {
+        "food chain": "a single path showing where food energy goes",
+        "producer": "a living thing that makes its own food",
+        "consumer": "a living thing that feeds on other living things or material from them",
+        "algae": "living things often found in water that can use light to make food"
+      },
+      "quiz": [
+        {"q": "Which arrow shows the way energy travels when a caterpillar eats a leaf?", "choices": ["Caterpillar to leaf", "Arrows pointing both ways", "Leaf to caterpillar"], "answer": 2, "why": "The caterpillar gets energy stored in the leaf."},
+        {"q": "A lake chain has algae, small water animals, and fish. Which makes food using light?", "choices": ["Algae", "Small water animals", "Fish"], "answer": 0, "why": "Many algae use light to make sugar, which can then feed other living things."},
+        {"q": "Why does the leaf-to-bird chain leave out the chickadee's seed meals?", "choices": ["Seeds cannot pass stored energy to birds.", "A chain shows only one route to the bird.", "A chain includes only foods the bird eats most often."], "answer": 1, "why": "Seeds can provide food on a different route; this chain follows the caterpillar route."},
+        {"q": "Why can't all the energy in a leaf eaten by a caterpillar reach a bird?", "choices": ["The caterpillar uses some of it to live.", "Energy stays in the leaf after it is eaten.", "The bird receives only energy from seeds."], "answer": 0, "why": "Only some of the energy becomes caterpillar tissue that a bird can eat."}
+      ],
+      "howWeKnow": [
+        "Audubon's chickadee account lists caterpillars and seeds among the bird's foods.",
+        "OpenStax shows lake feeding paths and compares energy at different feeding steps."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax Biology 2e: Ecology of Ecosystems", "url": "https://openstax.org/books/biology-2e/pages/46-1-ecology-of-ecosystems"},
+        {"title": "OpenStax Biology 2e: Energy Flow through Ecosystems", "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems"},
+        {"title": "Audubon: Black-capped Chickadee", "url": "https://www.audubon.org/field-guide/bird/black-capped-chickadee"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A food chain is a model that traces energy along just one sequence of meals.",
+          "A producer is an organism that makes its own food rather than eating other organisms.",
+          "Photosynthesis is the process by which a plant uses light energy to make sugars.",
+          "A plant stores some of that energy in the tissues it builds.",
+          "That stored energy can enter the chain when a caterpillar eats a leaf."
+        ],
+        "s2": [
+          "A consumer gets energy by feeding on other organisms or material from them.",
+          "A trophic level is a feeding step counted from the producer.",
+          "The caterpillar is at the second step when it feeds on the plant.",
+          "A black-capped chickadee that eats the caterpillar is at the third step on this route.",
+          "An arrow points toward the organism that receives energy from the meal."
+        ],
+        "s3": [
+          "Phytoplankton are tiny organisms that drift in water and use light to make food.",
+          "Some phytoplankton are algae.",
+          "The Lake Ontario chain illustrated by OpenStax starts with green algae.",
+          "Three feeding transfers connect the algae to Chinook salmon in that example.",
+          "This diagram traces a possible route to the salmon rather than listing all its meals."
+        ],
+        "s4": [
+          "Sketch the path from a leaf through a caterpillar to a chickadee.",
+          "Read each arrow as a transfer of energy to the eater.",
+          "Sketch a second path that goes directly from a seed to the chickadee.",
+          "The same bird now occupies different feeding steps on the two paths.",
+          "The two paths say what can be eaten, not how much of each food is eaten."
+        ],
+        "s5": [
+          "Not all the energy in a meal becomes new body tissue.",
+          "Some of the energy used to keep an animal alive is released as heat.",
+          "Only a fraction of the producers' energy ends up in the tissue of the animals that eat them.",
+          "At Florida's Silver Springs, plant eaters' yearly tissue growth held about 14 percent of the energy in producers' yearly growth.",
+          "Some food also leaves an animal as waste without becoming new tissue.",
+          "That percentage describes one measured system and is not a fixed rule.",
+          "Less energy is generally available to support life at higher feeding steps."
+        ]
+      },
+      "words": {
+        "food chain": "one sequence of feeding transfers",
+        "producer": "an organism that makes its own food",
+        "photosynthesis": "using light energy to make sugar",
+        "consumer": "an organism that feeds on other organisms or material from them",
+        "trophic level": "a feeding step counted from the producers",
+        "phytoplankton": "tiny drifting organisms that use light to make food"
+      },
+      "quiz": [
+        {"q": "A chickadee eats a seed instead of a caterpillar. How does its role change on that path?", "choices": ["It feeds one step closer to the producer.", "It stays at the same step because it is the same species.", "It feeds one step farther from the producer."], "answer": 0, "why": "The seed comes directly from the plant, so no animal feeding step comes between them."},
+        {"q": "An energy-flow diagram shows an arrow from a fish to the algae it eats. What correction makes sense?", "choices": ["Remove the arrow because only animal prey transfer energy.", "Keep the arrow because the fish looks for algae.", "Reverse the arrow to show energy entering the fish."], "answer": 2, "why": "The arrow follows the stored energy from the food to the eater."},
+        {"q": "What would you predict for a lake chain if algae made less new tissue and no other food replaced it?", "choices": ["More energy would enter the chain through the algae.", "Less food energy would be available to animals that eat the algae.", "The same energy would remain available regardless of algal growth."], "answer": 1, "why": "Less new algal tissue can mean less stored food energy at the start of that route."},
+        {"q": "Researchers find a different transfer percentage in another spring. What is the best explanation to consider?", "choices": ["Only the water depth determines the transfer percentage.", "Both springs must transfer exactly 14 percent.", "Feeding and energy use can differ between springs."], "answer": 2, "why": "The Silver Springs percentage describes that ecosystem, not a rule for every system."},
+        {"q": "Why can adding feeding steps make it harder to support another predator?", "choices": ["Each step leaves only part of its energy in new tissue for the next step.", "Each step stores all the energy used for movement in new tissue.", "Each step moves all the producer's energy unchanged."], "answer": 0, "why": "Energy used for life processes or released as heat is not all stored in tissue for the next eater."}
+      ],
+      "howWeKnow": [
+        "OpenStax compares estimated energy in new growth across feeding steps at Silver Springs, rather than assuming transfers are equal.",
+        "Its Lake Ontario diagram gives a separate example of what one chain can represent."
+      ],
+      "openQuestion": "As lake temperatures change, which feeding transfers will change most in efficiency, and by how much?",
+      "sources": [
+        {"title": "OpenStax Biology 2e: Ecology of Ecosystems", "url": "https://openstax.org/books/biology-2e/pages/46-1-ecology-of-ecosystems"},
+        {"title": "OpenStax Biology 2e: Energy Flow through Ecosystems", "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems"},
+        {"title": "Audubon: Black-capped Chickadee", "url": "https://www.audubon.org/field-guide/bird/black-capped-chickadee"}
+      ]
+    }
+  },
+  "food-webs": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A food web connects several feeding paths in one place.",
+          "One food chain follows just one path through the web.",
+          "Several arrows can point to an animal that eats several kinds of food.",
+          "Several arrows can also leave a food that different animals eat."
+        ],
+        "s2": [
+          "A caterpillar gets food energy from a leaf.",
+          "A black-capped chickadee can get some of that energy by eating the caterpillar.",
+          "The bird can eat a seed instead, taking a shorter path from plant to bird.",
+          "The two paths meet at the bird."
+        ],
+        "s3": [
+          "A spider is a predator when it catches an insect for food.",
+          "The insect it catches is its prey.",
+          "A chickadee can eat spiders, so the spider can be prey too.",
+          "One animal's role can change depending on which meal you trace."
+        ],
+        "s4": [
+          "Draw a leaf, a caterpillar, seeds, and a chickadee.",
+          "Connect the leaf to the caterpillar and the caterpillar to the bird.",
+          "Draw a separate arrow from the seeds to the bird.",
+          "Cover one arrow to see which paths to the bird remain on your drawing."
+        ],
+        "s5": [
+          "Black-capped chickadees eat many insects in summer.",
+          "Seeds and fruits can make up more of their food in winter.",
+          "Those records combine seeds and fruits, so they cannot show how the seed share changes.",
+          "Two webs can have matching arrows even when the meals happen at different rates."
+        ]
+      },
+      "words": {
+        "food web": "a set of connected paths showing who eats what",
+        "food chain": "one route that food energy follows",
+        "predator": "an animal that catches and eats other animals",
+        "prey": "an animal that another animal catches for food"
+      },
+      "quiz": [
+        {"q": "If caterpillars become scarce, which path could feed a chickadee without caterpillars?", "choices": ["Leaf to caterpillar to chickadee", "Seed to chickadee", "Chickadee to seed"], "answer": 1, "why": "The chickadee can eat seeds without needing caterpillars on that path."},
+        {"q": "A spider eats an insect and then a bird eats the spider. What can the spider be?", "choices": ["Only prey because birds eat it", "Only a predator because it hunts", "A predator in one meal and prey in the other"], "answer": 2, "why": "It catches the insect, but it is the food in the bird's meal."},
+        {"q": "Two arrows point to the same chickadee. What does that show?", "choices": ["More than one food can supply it with energy.", "The two foods must be eaten equally often.", "The chickadee is food for both organisms."], "answer": 0, "why": "An incoming arrow shows what the bird can eat, not how often it eats it."},
+        {"q": "Why can't combined seed-and-fruit totals tell us whether birds eat more seeds in winter?", "choices": ["The totals measure the number of birds instead of their foods.", "A larger combined share could come from fruit rather than seeds.", "A food eaten in summer must have the same winter share."], "answer": 1, "why": "We need separate seed and fruit records to know which food's share changed."}
+      ],
+      "howWeKnow": [
+        "Audubon's chickadee account compares summer and winter foods, including seeds and insects.",
+        "The food-web models in OpenStax connect paths that share foods or eaters."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax Biology 2e: Ecology of Ecosystems", "url": "https://openstax.org/books/biology-2e/pages/46-1-ecology-of-ecosystems"},
+        {"title": "Audubon: Black-capped Chickadee", "url": "https://www.audubon.org/field-guide/bird/black-capped-chickadee"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A food web is a model of connected feeding paths within a community.",
+          "A link is one connection showing that an organism eats a particular food.",
+          "The direction of each arrow follows energy from food to eater.",
+          "A web can represent several meals without claiming that every possible meal has been observed.",
+          "A web with identical arrows can describe different amounts of feeding at different times."
+        ],
+        "s2": [
+          "An omnivore is an animal that eats both plant material and animals.",
+          "A black-capped chickadee qualifies because it eats both seeds and insects.",
+          "A trophic level is a feeding step counted from the organism that makes food.",
+          "The seed puts the bird one step away from the plant.",
+          "A leaf-eating insect puts the bird two steps away from the plant."
+        ],
+        "s3": [
+          "Diet composition means the share of an animal's diet made up by each kind of food.",
+          "Audubon's account reports that plant foods may make up no more than about 10 percent of a chickadee's summer diet.",
+          "The same account reports that plant foods can reach about 50 percent in winter.",
+          "Those plant foods include fruits as well as seeds.",
+          "The figures describe a seasonal pattern, not a rule for every bird or forest."
+        ],
+        "s4": [
+          "Make separate sketches for summer and winter using the same set of foods.",
+          "Keep the arrows pointing from each food to the animal that eats it.",
+          "Beside the winter web, note that plant foods can supply a larger share of meals.",
+          "Do not give seeds and fruits separate percentages unless your evidence distinguishes them.",
+          "Repeated records of what wild birds eat would help you compare the sketches with a real woodland."
+        ],
+        "s5": [
+          "An indirect effect happens when a change reaches an organism through one or more other organisms.",
+          "If birds reduce the number of leaf-eating caterpillars, plants may lose fewer leaves.",
+          "Birds do not have to eat the leaves to affect how much leaf tissue remains.",
+          "Other animals in the web may eat the same leaves.",
+          "A feeding diagram alone cannot tell you whether the plants will grow more overall.",
+          "The result depends partly on how strongly each eater affects its food."
+        ]
+      },
+      "words": {
+        "food web": "a model of feeding paths that intersect",
+        "link": "one feeding connection in a web",
+        "omnivore": "an animal that eats both plants and animals",
+        "trophic level": "a step on a feeding path counted from the producer",
+        "diet composition": "how much of a diet each type of food makes up",
+        "indirect effect": "a change that reaches an organism through other organisms"
+      },
+      "quiz": [
+        {"q": "A summer and a winter web have the same arrows. Which evidence could still show an important difference?", "choices": ["Both sketches include seeds among the bird's possible foods.", "The same feeding links are confirmed in both seasons.", "Observations show plant foods make up a larger share of winter meals."], "answer": 2, "why": "An arrow can stay in place even when the importance of that food changes."},
+        {"q": "A bird eats a seed and later eats a leaf-eating insect. What does this show about its place in the web?", "choices": ["It must feed at the same step on both paths.", "It can feed at different steps on different paths.", "Only its first meal can be shown on the web."], "answer": 1, "why": "The seed comes directly from a plant, while the insect adds a feeding step."},
+        {"q": "If birds eat more leaf-eating caterpillars, what observation would support an indirect effect on plants?", "choices": ["Fewer caterpillars are followed by less leaf chewing.", "Birds sing more often before the leaves open.", "Plants grow more while caterpillar numbers and leaf damage stay the same."], "answer": 0, "why": "Reduced chewing after caterpillars decline fits a path from birds through caterpillars to plants."},
+        {"q": "Why is counting the arrows leading to a bird not enough to tell which food matters most?", "choices": ["Every arrow represents the same number of meals.", "A food with a longer arrow must supply more energy.", "Arrows show feeding links, not the amount of each food eaten."], "answer": 2, "why": "You need evidence about the diet, not just a list of possible foods."},
+        {"q": "If one insect becomes scarce, which evidence best supports a prediction that chickadees could switch foods?", "choices": ["The birds are often seen near the trees where the insect lived.", "Records show they eat other foods that are still plentiful.", "The web assigns more names to insects than to plants."], "answer": 1, "why": "An alternative must be available and be something the birds will eat."}
+      ],
+      "howWeKnow": [
+        "Audubon's diet account separates seasons and groups seeds with fruits, so its percentages cannot tell us the share from seeds alone.",
+        "OpenStax shows how several foods can link to one eater.",
+        "The trophic cascade reference explains why a change in predators can reach beyond their immediate prey."
+      ],
+      "openQuestion": "How will changes in the timing of spring insect activity affect which foods chickadees rely on in different woodlands?",
+      "sources": [
+        {"title": "OpenStax Biology 2e: Ecology of Ecosystems", "url": "https://openstax.org/books/biology-2e/pages/46-1-ecology-of-ecosystems"},
+        {"title": "Wikipedia: Food web", "url": "https://en.wikipedia.org/wiki/Food_web"},
+        {"title": "Wikipedia: Trophic cascade", "url": "https://en.wikipedia.org/wiki/Trophic_cascade"},
+        {"title": "Audubon: Black-capped Chickadee", "url": "https://www.audubon.org/field-guide/bird/black-capped-chickadee"}
+      ]
+    }
+  }
+}

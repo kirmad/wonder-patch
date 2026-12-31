@@ -1,0 +1,95 @@
+{
+  "gobivenator": {
+    "checked": true,
+    "fixes": [
+      "A pointed skull bone -> a bone on top of the skull with a pointed end, avoiding confusion with the snout; https://en.wikipedia.org/wiki/Gobivenator and the Tsuihiji et al. abstract at https://colab.ws/articles/10.1007%2Fs00114-014-1143-9",
+      "jaw: a bone that holds teeth -> the upper or lower part of a mouth, avoiding a definition that excludes toothless jaws; skull and lower-jaw anatomy in https://en.wikipedia.org/wiki/Gobivenator"
+    ],
+    "unsure": [
+      "About 72 million years is an approximate age, not an exact lifespan. The Wikipedia English extract was fetched through the API and supports the age, Mongolia locality, Troodontidae, one nearly complete but incomplete skeleton, missing snout tip, jaw depression, and comparisons of mouth-roof bones with birds.",
+      "Diet remains unknown; two-legged movement is a cautious inference from its dinosaur group, not a directly observed behavior. All three quiz keys and explanations agree with the fetched anatomy and locality."
+    ]
+  },
+  "graciliraptor": {
+    "checked": true,
+    "fixes": [
+      "It was about as long as a yardstick -> Scientists estimate it was about as long as a yardstick, marking a reconstructed length as an estimate; https://en.wikipedia.org/wiki/Graciliraptor",
+      "The fossil does not show any feathers -> Much of its body is still unknown, removing an absence claim not explicitly established in the fetched specimen description; https://en.wikipedia.org/wiki/Graciliraptor",
+      "joints: places where bones meet -> places where two or more bones meet; partial: missing some parts -> missing some of its original parts; the articulated tail joints and incomplete specimen are described in https://en.wikipedia.org/wiki/Graciliraptor"
+    ],
+    "unsure": [
+      "The English Wikipedia API extract supports the single partial skeleton, toothed upper-jaw fragment, slender leg and tail bones, stiffening tail structures, Lujiatun locality in northeastern China, younger Microraptor comparison, and Microraptorinae. Its API wikitext gives approximately 126 million years. The 90-centimeter estimate is one of several estimates around 90 centimeters to one meter.",
+      "Running speed and the missing body parts remain unknown. All three quiz keys follow the fetched text; the complete original Xu and Wang paper was not accessible, so no additional claims from that paper were assumed."
+    ]
+  },
+  "halszkaraptor": {
+    "checked": true,
+    "fixes": [
+      "sandstone: rock made from tiny grains of sand -> rock made from sand grains stuck together, making the rock definition clearer; the specimen's sandstone matrix is described in https://en.wikipedia.org/wiki/Halszkaraptor",
+      "Europe PMC Brownstein link -> the fetched full-text PubMed Central link, https://pmc.ncbi.nlm.nih.gov/articles/PMC6848195/"
+    ],
+    "unsure": [
+      "Swimming and feeding ecology remain disputed. The English Wikipedia API extract and Brownstein's 2019 study support keeping the competing interpretations separate rather than saying it certainly swam or ate fish. The 2020 correction at https://pmc.ncbi.nlm.nih.gov/articles/PMC7028710/ concerns figure legends, not this disagreement.",
+      "The precise collecting site is uncertain because of the specimen's collection history; likely sandstone in southern Mongolia remains appropriately qualified. The fetched Wikipedia text supports the roughly 75-million-year age, Halszkaraptorinae, spoon-shaped snout, crowded front teeth, joined skeleton, X-ray investigation, and neck longer than its back. All three quiz keys are supported."
+    ]
+  },
+  "hesperonychus": {
+    "checked": true,
+    "fixes": [
+      "Its hip fossil came from Dinosaur Provincial Park in Canada -> Its hip fossil came from near Dinosaur Provincial Park, Canada; the original description places the holotype about 20 kilometers east of the park, despite Wikipedia's less precise account; https://pmc.ncbi.nlm.nih.gov/articles/PMC2664043/",
+      "fossil: a piece or mark left by ancient life -> remains or traces of life from long ago, covering both body and trace fossils; the body fossil examples are documented in https://pmc.ncbi.nlm.nih.gov/articles/PMC2664043/",
+      "Bath research listing -> the fetched original study at https://pmc.ncbi.nlm.nih.gov/articles/PMC2664043/"
+    ],
+    "unsure": [
+      "A meter-long adult is an estimate based on incomplete remains. Joined pelvic bones support maturity. The original paper verifies Elizabeth Nicholls as discoverer, Alberta provenance, approximately 75-million-year age, tiny size, carnivorous interpretation, and tentative assignment of isolated toe bones.",
+      "Microraptorinae is not settled: the original study supports it, but the English Wikipedia API extract describes later conflicting placements. The possible-group label and explicit disagreement remain. Specific prey and hunting behavior are unknown. All three quiz keys and glossary meanings were reviewed against the documented anatomy."
+    ]
+  },
+  "hesperornithoides": {
+    "checked": true,
+    "fixes": [
+      "Lori was a little shorter than a meter -> Scientists estimate Lori was a little shorter than a meter; the original study reconstructs the specimen at 89 centimeters rather than measuring a complete animal; https://pmc.ncbi.nlm.nih.gov/articles/PMC6626525/",
+      "birdlike: like a bird in some ways -> similar to a bird in some ways; partial: missing some parts -> missing some of its original parts, retaining simple meanings consistent with the specimen description; https://pmc.ncbi.nlm.nih.gov/articles/PMC6626525/",
+      "PeerJ landing page -> the fetched full-text study at https://pmc.ncbi.nlm.nih.gov/articles/PMC6626525/"
+    ],
+    "unsure": [
+      "The exact numerical age is not settled in the original study; Late Jurassic is safer than importing the job's numerical range. The English Wikipedia API extract and original paper verify Wyoming near Douglas, the Lori nickname, discovery during Supersaurus excavation, small size, near-equal second and third hand claws, partial jaw/arm/tail remains, and folded resting posture.",
+      "Troodontidae is the original study's preferred placement, but nearby alternatives have support. Limb proportions support a ground-dwelling, non-flying interpretation; wetland occupation is inferred from deposition, and diet is not established. All three quiz keys are consistent with these sources."
+    ]
+  },
+  "hulsanpes": {
+    "checked": true,
+    "fixes": [
+      "overlap: the part that covers part of something else -> a place where one thing partly covers another, clarifying the spatial relationship of adjacent foot bones; https://pmc.ncbi.nlm.nih.gov/articles/PMC5978397/",
+      "Europe PMC study link -> the fetched full-text study at https://pmc.ncbi.nlm.nih.gov/articles/PMC5978397/"
+    ],
+    "unsure": [
+      "The English Wikipedia API extract supports the approximate 75-to-72-million-year range. Cau and Madzia's redescription uses a cautiously assigned mid-to-late Campanian age rather than an exact date.",
+      "The original study confirms the unusually extensive third-over-second foot-bone overlap, three long right-foot bones with the middle longest, tiny braincase fragment, Khulsan locality, Halszkaraptorinae placement, and rough surfaces suggesting immaturity. More land-based movement is an interpretation, not a direct observation; diet remains unknown. All three quiz keys and glossary meanings agree with the described specimen."
+    ]
+  },
+  "hypnovenator": {
+    "checked": true,
+    "fixes": [
+      "Hypnovenator is the only known dinosaur of its family from Japan -> Hypnovenator had unusual grooves along one finger bone, opening with a diagnostic anatomical difference rather than a potentially time-sensitive discovery count; the original diagnosis describes paired depressions on manual phalanx I-1; https://pmc.ncbi.nlm.nih.gov/articles/PMC11272788/",
+      "Europe PMC abstract link -> the fetched complete original study at https://pmc.ncbi.nlm.nih.gov/articles/PMC11272788/"
+    ],
+    "unsure": [
+      "The roughly 112-to-106-million-year interval brackets the fossil-bearing formation using dated layers; it is not an exact age or a demonstrated six-million-year lifespan for the species. The English Wikipedia API extract and original paper support Early Cretaceous, Japan, Troodontidae, and Tamba-Sasayama provenance.",
+      "The original study confirms the sleep-hunter name, folded arm, tightly bent ankles, claws and toe bones, absence of the head, public-park construction discovery, later museum excavation of the same individual, and river deposits. A sleep-like posture does not prove the animal was asleep. All three quiz keys and glossary meanings are supported."
+    ]
+  },
+  "imperobator": {
+    "checked": true,
+    "fixes": [
+      "One Imperobator toe bone was thicker than in similar-sized relatives -> One Imperobator toe bone was unusually wide for its length, expressing the actual relative breadth comparison; Motta et al. report a length-to-width ratio near two rather than three in comparison taxa; https://bioone.org/journals/ameghiniana/volume-62/issue-1/AMGH.13.11.2024.3604/Unenlagiid-Affinities-for-Imperobator-antarcticus-Paraves--Theropoda--Paleobiogeographical/10.5710/AMGH.13.11.2024.3604.full",
+      "The foot bones suggest it grew several meters long -> Scientists estimate it was about two to three meters long, matching the qualified estimate in the fact box and 2025 revision; https://en.wikipedia.org/wiki/Imperobator and https://www.ameghiniana.org.ar/index.php/ameghiniana/article/view/3604",
+      "Quiz about a thicker toe bone -> quiz about a toe bone wide for its length, preserving answer index 1 and matching the revised anatomical wording; Motta et al., DOI 10.5710/AMGH.13.11.2024.3604",
+      "fossil: a piece or mark left by ancient life -> remains or traces of life from long ago, consistent with the preserved limb remains described in https://www.ameghiniana.org.ar/index.php/ameghiniana/article/view/3604"
+    ],
+    "unsure": [
+      "The English Wikipedia API extract verifies approximately 71 million years, James Ross Island in Antarctica rather than a United States discovery, fragmentary hindlimb and claw material, surface weathering, and a warmer past climate. The revised 2-to-3-meter length is an estimate, not a complete-body measurement.",
+      "The 2025 paper's publisher abstract and indexed primary-text excerpts support unenlagiid affinities and the robust toe proportions; some worn elements have disputed identities. The page appropriately avoids an unqualified Dromaeosauridae assignment. Exact diet remains unknown and two-legged walking is an inference. All three final quiz keys and glossary meanings were reviewed."
+    ]
+  }
+}

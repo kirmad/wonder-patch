@@ -1,0 +1,490 @@
+{
+  "heat-pumps": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A heat pump can warm a room even when the air outside feels cold.",
+          "The trick is to make part of the machine colder than the outdoor air.",
+          "Heat then moves from the outdoor air into the colder machine.",
+          "The machine carries that heat indoors instead of leaving it outside."
+        ],
+        "s2": [
+          "A refrigerant is a substance that picks up and drops off heat.",
+          "It travels around a sealed path, so the same refrigerant can carry heat again.",
+          "Electricity runs the parts that keep the heat moving.",
+          "The house can get more heat than an ordinary electric heater using the same electricity."
+        ],
+        "s3": [
+          "Outside, the refrigerant soaks up heat and boils into a gas.",
+          "A compressor squeezes the gas, making it hotter.",
+          "Indoors, the hot gas gives heat to the room and turns back into liquid.",
+          "A valve lets the pressure drop, cooling the refrigerant before it goes outside again."
+        ],
+        "s4": [
+          "A reversible heat pump can cool the house, too.",
+          "In cooling mode, the refrigerant picks up heat inside the house.",
+          "The machine lets that heat go outside, even on a hot day.",
+          "It still needs electricity to move heat in that direction."
+        ],
+        "s5": [
+          "Some heat pumps trade heat with the ground through buried pipes.",
+          "Deep enough underground, temperatures change less with the seasons than outdoor air temperatures do.",
+          "In winter, the ground can be warmer than the air and easier to collect heat from.",
+          "In summer, the cooler ground can take heat from the house."
+        ]
+      },
+      "words": {
+        "refrigerant": "A substance that carries heat around the machine",
+        "compressor": "A part that squeezes gas",
+        "valve": "A part that controls how a liquid or gas flows",
+        "reversible": "Able to switch between heating and cooling"
+      },
+      "quiz": [
+        {"q":"How can cold outdoor air warm the refrigerant?","choices":["The refrigerant is even colder than the air.","The refrigerant is hotter than the air.","They are at the same temperature."],"answer":0,"why":"Heat goes from the warmer air to the colder refrigerant."},
+        {"q":"Why does the compressor squeeze the gas?","choices":["To cool it before it goes indoors","To make it hot enough to give heat indoors","To turn it into liquid before it releases heat"],"answer":1,"why":"Squeezing the gas raises its temperature."},
+        {"q":"Where does a reversible heat pump drop off the heat it collects in summer cooling mode?","choices":["In the room it just cooled","In the electricity supply","Outside the house"],"answer":2,"why":"Moving heat out of the house cools the room."},
+        {"q":"Why can buried pipes help a heat pump in winter?","choices":["The ground around them can be warmer than outdoor air.","The pipes carry cold outdoor air indoors.","The ground changes temperature faster than the air."],"answer":0,"why":"The ground can hold a steadier temperature through cold weather."}
+      ],
+      "howWeKnow": [
+        "The Heat pump article traces the refrigerant as it changes from liquid to gas and back.",
+        "The Department of Energy compares underground temperatures with seasonal air temperatures."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"Wikipedia: Heat pump","url":"https://en.wikipedia.org/wiki/Heat_pump"},
+        {"title":"U.S. Department of Energy: Geothermal Heat Pumps","url":"https://www.energy.gov/hgeo/geothermal/geothermal-heat-pumps"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A heat pump uses electricity to move heat where it would not travel on its own.",
+          "On its own, heat flows from a warmer object or space to a cooler one.",
+          "A refrigerant is a substance that carries heat as it travels through the machine.",
+          "A heat exchanger lets heat pass between the refrigerant and its surroundings without mixing them.",
+          "In heating mode, the outdoor heat exchanger must be colder than the air around it."
+        ],
+        "s2": [
+          "An electric heater supplies heat by converting electricity directly into heat.",
+          "A heat pump delivers heat from outdoors as well as heat added by running the machine.",
+          "The coefficient of performance tells how many units of heat the machine delivers per unit of electricity used.",
+          "At a coefficient of performance of four, one kilowatt-hour of electricity delivers four kilowatt-hours of heat.",
+          "Colder outdoor air generally makes the pump work harder for each unit of heat it delivers."
+        ],
+        "s3": [
+          "The refrigerant absorbs heat from outdoor air and evaporates, meaning it changes from liquid to gas.",
+          "The compressor is a machine that squeezes the gas into a smaller space.",
+          "Compressing the gas raises its temperature above the indoor temperature.",
+          "As it gives up heat indoors, the refrigerant condenses, meaning it turns back into liquid.",
+          "An expansion valve is a narrow passage that controls flow and lowers the refrigerant's pressure.",
+          "The pressure drop cools the refrigerant enough to collect outdoor heat again."
+        ],
+        "s4": [
+          "In a reversible system, a reversing valve reroutes the refrigerant so the coils swap jobs.",
+          "The indoor coil becomes the cool surface that absorbs heat.",
+          "The outdoor coil must get hotter than the outdoor air to release that heat.",
+          "A larger temperature gap makes heat harder to move, whether the system is heating or cooling.",
+          "A single performance figure cannot tell you how a model will work in every kind of weather."
+        ],
+        "s5": [
+          "A ground-source heat pump exchanges heat with the earth rather than directly with outdoor air.",
+          "Across much of the United States, temperatures about nine meters underground stay near 10 to 15 degrees Celsius.",
+          "Temperatures at that depth vary less through the year than outdoor air temperatures do.",
+          "A shared underground pipe network can serve heat pumps in several buildings.",
+          "Buried pipes add to installation costs, which can change whether a ground-source system makes sense at a site."
+        ]
+      },
+      "words": {
+        "refrigerant": "A substance moved through a system to absorb and release heat",
+        "heat exchanger": "A part that lets heat pass between substances without mixing them",
+        "coefficient of performance": "Heat delivered divided by electricity used, when measuring heating",
+        "compressor": "A machine that raises gas pressure by squeezing the gas",
+        "expansion valve": "A flow control that lowers the pressure of refrigerant passing through it"
+      },
+      "quiz": [
+        {"q":"What changes if the outdoor coil becomes warmer than the outdoor air in heating mode?","choices":["The coil takes in outdoor heat faster.","Heat tends to leave the coil instead of entering it.","The outdoor air and coil stop exchanging all heat."],"answer":1,"why":"Heat moves from the warmer coil toward the cooler air."},
+        {"q":"How can a heat pump deliver four units of heat for one unit of electricity?","choices":["It counts the same heat twice.","It gets extra electricity from the outdoor air.","It moves in heat from outdoors as well as using electricity."],"answer":2,"why":"The outdoor heat contributes to the total heat delivered."},
+        {"q":"Why might a model tested in mild weather use more electricity for the same heating job on a freezing day?","choices":["It must move heat across a larger temperature gap.","It must move heat across a smaller temperature gap.","It automatically begins cooling the house."],"answer":0,"why":"A colder source generally means more work per unit of heat delivered."},
+        {"q":"Which observation would best show that a reversible heat pump has switched to cooling?","choices":["The indoor coil releases heat.","The outdoor coil releases heat.","The compressor uses no electricity."],"answer":1,"why":"Cooling moves indoor heat to the outdoor coil, where it is released."},
+        {"q":"What would help compare a ground-source system with an air-source system for a particular building?","choices":["Outdoor temperature on one mild afternoon","The maximum temperature either unit can produce","Electricity use for the same heating and cooling needs across seasons"],"answer":2,"why":"A season-by-season comparison shows how both heat sources perform through changing conditions."}
+      ],
+      "howWeKnow": [
+        "The Heat pump article explains how the refrigerant changes state and reports performance under different outdoor temperatures.",
+        "The Department of Energy reports ground temperatures at a stated depth and describes shared underground loops."
+      ],
+      "openQuestion": "How should communities share underground heating loops when the buildings they serve have very different heating and cooling needs?",
+      "sources": [
+        {"title":"Wikipedia: Heat pump","url":"https://en.wikipedia.org/wiki/Heat_pump"},
+        {"title":"U.S. Department of Energy: Geothermal Heat Pumps","url":"https://www.energy.gov/hgeo/geothermal/geothermal-heat-pumps"}
+      ]
+    }
+  },
+  "fuel-cells": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A fuel cell uses a chemical change to make electric current.",
+          "A typical battery keeps the materials for its chemical changes inside.",
+          "A fuel cell gets fresh supplies from outside instead.",
+          "That lets it keep working without a battery recharge as long as its supplies keep coming."
+        ],
+        "s2": [
+          "Hydrogen is a light gas that can feed a fuel cell.",
+          "A tank can send hydrogen to one side of the cell.",
+          "Air supplies oxygen, a gas the cell needs on the other side.",
+          "Both gases are needed to keep the cell making electricity."
+        ],
+        "s3": [
+          "When hydrogen reacts, it gives up tiny charged particles called electrons.",
+          "The cell's middle layer lets another part of hydrogen through, but it blocks the electrons.",
+          "The electrons take a path through a wire that can power a motor.",
+          "At the far side, oxygen reacts with the arriving hydrogen parts to make water."
+        ],
+        "s4": [
+          "Water and heat come out along with electricity when this kind of cell runs.",
+          "If either supply runs out, the cell cannot keep its reaction going.",
+          "The cell uses energy already carried by the fuel.",
+          "The water coming out tells us little about how the fuel was made."
+        ],
+        "s5": [
+          "Some buses carry hydrogen tanks to feed fuel cells during a trip.",
+          "Electricity from the cells can run the motors that turn the wheels.",
+          "A battery can save some energy from slowing down for the next start.",
+          "Bus operators need a place to refill the tanks between trips."
+        ]
+      },
+      "words": {
+        "hydrogen": "A very light gas that can supply energy as a fuel",
+        "oxygen": "A gas in air that reacts with hydrogen in this cell",
+        "electrons": "Tiny particles with a negative electric charge"
+      },
+      "quiz": [
+        {"q":"What lets a fuel cell keep working after a typical battery runs down?","choices":["It saves a larger supply of materials inside the cell.","It can take in fresh supplies.","It reuses the water from the reaction as fuel."],"answer":1,"why":"Unlike the battery, the fuel cell gets the materials for its reaction from outside."},
+        {"q":"What would happen if no air reached the oxygen side?","choices":["It would keep working at full power while hydrogen was flowing.","It would keep working at lower power using hydrogen alone.","It would stop supplying electricity after its oxygen ran out."],"answer":2,"why":"The reaction needs oxygen as well as hydrogen."},
+        {"q":"How can a wire outside the cell help power a motor?","choices":["Electrons move through the wire and the motor.","Electrons cross the middle layer instead of entering the wire.","The wire carries the positively charged part of hydrogen to the motor."],"answer":0,"why":"The moving electrons supply an electric current the motor can use."},
+        {"q":"Why might a fuel cell bus also have a battery?","choices":["To store hydrogen between the tank and the cell","To save some energy from braking","To supply oxygen when air cannot reach the cell"],"answer":1,"why":"The battery can store electricity recovered while the bus slows down."}
+      ],
+      "howWeKnow": [
+        "The Department of Energy describes where hydrogen, oxygen, and electrons travel inside a fuel cell.",
+        "Its vehicle guide explains how a battery can save energy while a vehicle slows."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"U.S. Department of Energy: Fuel Cells","url":"https://www.energy.gov/cmei/fuels/fuel-cells"},
+        {"title":"Alternative Fuels Data Center: Fuel Cell Electric Vehicles","url":"https://afdc.energy.gov/vehicles/fuel-cell"},
+        {"title":"Wikipedia: Fuel cell","url":"https://en.wikipedia.org/wiki/Fuel_cell"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A fuel cell turns the chemical energy of its supplies directly into electrical energy.",
+          "A reactant is a starting substance that changes during a chemical reaction.",
+          "Unlike most batteries, a fuel cell does not need to store all the reactants inside.",
+          "Hydrogen and oxygen are the reactants in the type of cell often used in vehicles.",
+          "This type can keep supplying current while both reactants reach it."
+        ],
+        "s2": [
+          "The anode is the electrical contact where hydrogen gives up electrons.",
+          "A catalyst is a material that speeds a reaction without being used up by that reaction.",
+          "A proton is a positively charged particle at the center of an ordinary hydrogen atom.",
+          "Platinum helps hydrogen split into electrons and protons at the anode.",
+          "The cathode is the electrical contact on the oxygen side."
+        ],
+        "s3": [
+          "A membrane is a thin layer that lets protons through but blocks electrons in this type of cell.",
+          "Electrons travel around the membrane through an outside circuit, a complete path for electric current.",
+          "A motor in that circuit can use the current to do work.",
+          "At the cathode, oxygen reacts with arriving protons and electrons.",
+          "This reaction forms water and releases heat."
+        ],
+        "s4": [
+          "Vehicle fuel cells with this kind of membrane often operate around 80 degrees Celsius.",
+          "That temperature is low compared with some other types of fuel cells.",
+          "It helps these cells start without a long warm-up.",
+          "Even small amounts of carbon monoxide in the hydrogen supply can interfere with a platinum catalyst.",
+          "When comparing fuels, count emissions from making the hydrogen as well as what leaves the vehicle."
+        ],
+        "s5": [
+          "A vehicle can carry hydrogen for the fuel cell and a battery for short bursts of extra power.",
+          "Regenerative braking means using the motor as a generator when the vehicle slows.",
+          "The battery stores some of that recovered energy for later use.",
+          "Routes and station locations matter because vehicles must stop where they can get hydrogen.",
+          "Platinum adds cost, so cheaper catalysts would help if they could keep cells working just as well."
+        ]
+      },
+      "words": {
+        "reactant": "A starting material that changes in a chemical reaction",
+        "anode": "The electrical contact where the fuel releases electrons",
+        "catalyst": "A material that speeds a reaction without being consumed by it",
+        "proton": "A particle with a positive electric charge",
+        "cathode": "The electrical contact where oxygen reacts in this cell",
+        "membrane": "A thin layer that lets some particles pass and blocks others",
+        "regenerative braking": "Slowing a vehicle while recovering some of its energy as electricity"
+      },
+      "quiz": [
+        {"q":"What happens to the useful current if the wire outside a working cell is disconnected?","choices":["The protons replace the electrons in the wire.","The same current crosses through the membrane.","The current through the wire stops because its path is broken."],"answer":2,"why":"The electrons need a complete outside path to supply current."},
+        {"q":"What would happen if the membrane blocked protons as well as electrons?","choices":["The cell could no longer sustain the reaction that forms water.","The oxygen side would make the same amount of water.","The cell would shift water formation to the hydrogen tank."],"answer":0,"why":"Water formation at the cathode needs protons arriving through the membrane."},
+        {"q":"Which difference could explain why two buses with the same water output have different total emissions?","choices":["One releases its water as a liquid and the other as a vapor.","Their hydrogen was made using different energy sources.","One sends its water through a different tailpipe design."],"answer":1,"why":"Making the fuel can produce emissions that do not appear at the vehicle."},
+        {"q":"What is the strongest test of whether a cheaper catalyst is a useful replacement?","choices":["Compare how quickly the cells start with each catalyst.","Check which catalyst makes more power in a single brief test.","Compare useful power and how well it holds up over repeated use."],"answer":2,"why":"A practical replacement must make enough power and remain effective over time."},
+        {"q":"Which trip gives regenerative braking more chances to recover energy?","choices":["A route with frequent stops","A route at steady speed with no stops","A route that climbs steadily without slowing"],"answer":0,"why":"Each slowdown gives the motor a chance to recover some energy."}
+      ],
+      "howWeKnow": [
+        "The Department of Energy traces separate proton and electron paths in its description of a hydrogen fuel cell.",
+        "Its fuel-cell types guide gives the operating temperature and explains why carbon monoxide matters for platinum.",
+        "The Alternative Fuels Data Center describes how fuel cell vehicles use regenerative braking."
+      ],
+      "openQuestion": "Which lower-cost catalysts can match platinum's performance and durability through years of everyday vehicle use?",
+      "sources": [
+        {"title":"U.S. Department of Energy: Fuel Cells","url":"https://www.energy.gov/cmei/fuels/fuel-cells"},
+        {"title":"U.S. Department of Energy: Types of Fuel Cells","url":"https://www.energy.gov/cmei/fuels/types-fuel-cells"},
+        {"title":"Alternative Fuels Data Center: Fuel Cell Electric Vehicles","url":"https://afdc.energy.gov/vehicles/fuel-cell"},
+        {"title":"Wikipedia: Fuel cell","url":"https://en.wikipedia.org/wiki/Fuel_cell"}
+      ]
+    }
+  },
+  "flywheel-energy-storage": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A flywheel saves energy by spinning around a center line.",
+          "A spinning wheel has energy because its material is moving.",
+          "The same wheel stores more energy when it turns faster.",
+          "A stopped wheel holds none of this spinning energy."
+        ],
+        "s2": [
+          "To store energy, electricity runs a motor attached to the wheel.",
+          "The motor can start the wheel and make it turn faster.",
+          "Its turning force adds energy to the spin.",
+          "When the motor stops pushing, the wheel keeps turning but slowly loses energy."
+        ],
+        "s3": [
+          "A generator changes some of the wheel's motion into electricity.",
+          "A single machine can act as the motor first and the generator later.",
+          "As the generator sends out electricity, it pushes back against the spin.",
+          "The wheel slows because it is giving up stored energy."
+        ],
+        "s4": [
+          "Friction is a force that resists motion when things rub.",
+          "Air also pushes against the spinning wheel and slows it down.",
+          "A vacuum has very little air, so a wheel can spin longer inside it.",
+          "A strong outer case helps protect people if a fast wheel breaks."
+        ],
+        "s5": [
+          "Electric lines need a supply that keeps up as people switch devices on and off.",
+          "A flywheel can quickly give back energy during a brief jump in demand.",
+          "It can speed up again when there is electricity to spare.",
+          "A wheel that loses energy while waiting is less useful for saving energy for much later."
+        ]
+      },
+      "words": {
+        "flywheel": "A wheel that stores energy while it spins",
+        "generator": "A machine that uses motion to make electricity",
+        "friction": "A force that resists motion when surfaces rub",
+        "vacuum": "A space with very little air or other gas"
+      },
+      "quiz": [
+        {"q":"Which of two identical wheels holds more spinning energy?","choices":["The slower wheel","The stopped wheel","The faster wheel"],"answer":2,"why":"The material in the faster wheel is moving faster, so it has more energy."},
+        {"q":"What happens to a flywheel when its generator supplies electricity?","choices":["It slows down.","It speeds up.","It holds its speed without any energy coming in."],"answer":0,"why":"Some of the wheel's stored motion energy leaves as electricity."},
+        {"q":"Why might a flywheel lose less energy inside a vacuum?","choices":["The vacuum lets the wheel draw electricity from its case.","Less air pushes against the wheel.","The wheel gets heavier."],"answer":1,"why":"With very little air, there is less air resistance to slow it."},
+        {"q":"Which job is the best fit for a flywheel that can send bursts of power?","choices":["Saving spare summer electricity until winter","Supplying constant power for days without a recharge","Helping electric lines meet a sudden brief rise in demand"],"answer":2,"why":"It can supply electricity quickly when the need does not last long."}
+      ],
+      "howWeKnow": [
+        "The Flywheel energy storage article describes machines that use the same equipment for charging and generating.",
+        "It also describes cases with very little air and explains why they reduce energy loss."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"Wikipedia: Flywheel energy storage","url":"https://en.wikipedia.org/wiki/Flywheel_energy_storage"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A flywheel stores rotational energy, the energy an object has because it spins.",
+          "The rotor is the part of the system that spins.",
+          "Material near the rim moves faster than material near the center during the same turn.",
+          "Moving the same amount of material farther from the center can increase energy storage at the same turning speed.",
+          "For an unchanged wheel, doubling the turning speed quadruples the stored rotational energy."
+        ],
+        "s2": [
+          "To charge a flywheel, electricity drives a motor that turns the rotor faster.",
+          "A bearing is a support that lets a moving part spin while holding it in place.",
+          "Some bearings use magnetic force to hold the rotor without rubbing during normal operation.",
+          "A vacuum chamber is a sealed space with most of the air removed.",
+          "Removing air reduces the drag, or resistance from air, that slows the rotor."
+        ],
+        "s3": [
+          "A motor-generator is one machine that can use electricity to turn or use turning to make electricity.",
+          "To send electricity out, the spinning rotor drives the machine in generator mode.",
+          "The generator resists the spin as it sends electrical energy away.",
+          "The falling rotation speed shows that the wheel is losing stored energy.",
+          "The generator returns less electrical energy than charging required because some energy becomes heat."
+        ],
+        "s4": [
+          "Standby loss is energy lost while a charged machine waits to be used.",
+          "Even with little air in the chamber, some energy can still be lost in the bearings and electrical equipment.",
+          "Spinning faster puts more stress on the rotor material.",
+          "Some high-strength designs can exceed 50,000 revolutions per minute.",
+          "Engineers use a strong enclosure to contain parts if a rotor fails."
+        ],
+        "s5": [
+          "The electric grid needs supply and demand to stay closely matched.",
+          "Flywheels can absorb power or send it back quickly when that balance shifts.",
+          "A flywheel facility in Minto, Ontario, opened in 2014 to help balance the grid.",
+          "A megawatt measures power, meaning how quickly energy is supplied.",
+          "The facility's rated output is two megawatts for 15 minutes.",
+          "A megawatt-hour is the energy delivered at one megawatt for one hour.",
+          "Two megawatts for 15 minutes delivers half a megawatt-hour of energy."
+        ]
+      },
+      "words": {
+        "rotational energy": "Energy an object has because it spins",
+        "rotor": "The part of a machine that turns",
+        "bearing": "A support that guides a spinning part",
+        "vacuum chamber": "A sealed space from which most of the air has been removed",
+        "motor-generator": "A machine that can turn using electricity or produce electricity when turned",
+        "standby loss": "Stored energy that becomes unavailable while a system waits to be used"
+      },
+      "quiz": [
+        {"q":"If an unchanged wheel spins twice as fast, what happens to its stored rotational energy?","choices":["It doubles.","It quadruples.","It stays the same."],"answer":1,"why":"The energy grows with the square of turning speed for the same wheel."},
+        {"q":"How could you tell whether taking air out of a chamber reduced energy losses?","choices":["Record how much electricity it takes to pump the air out.","Compare how fast two wheels with different starting speeds stop.","Start the same wheel at the same speed and compare how much it slows while idle before and after removing air."],"answer":2,"why":"Keeping the wheel and starting speed the same helps isolate the effect of air."},
+        {"q":"What change would you expect when a generator draws energy from the wheel without the motor driving it?","choices":["The rotor slows more quickly than it does while idle.","The rotor speeds up because it is making electricity.","The rotor keeps the same speed until all energy is gone."],"answer":0,"why":"Electrical output removes stored energy in addition to any losses while spinning."},
+        {"q":"Which duration requires half the stored energy of a 15-minute burst if power stays the same?","choices":["30 minutes","Seven and a half minutes","One hour"],"answer":1,"why":"At fixed power, energy delivered is proportional to the time spent delivering it."},
+        {"q":"What evidence would best show that a design is useful after a long wait?","choices":["Its highest speed at the end of charging","Its highest power immediately after charging","How much usable electricity it returns after sitting idle for that long"],"answer":2,"why":"Energy left after the wait is what matters for that storage job."}
+      ],
+      "howWeKnow": [
+        "OpenStax shows that a wheel's rotational energy depends on its mass distribution and the square of its turning speed.",
+        "The Flywheel energy storage article documents both magnetic bearings and low-air chambers, which reduce different sources of resistance.",
+        "The Minto project operator reports the plant's power rating and when it started operating."
+      ],
+      "openQuestion": "Which flywheel designs can keep standby losses low enough for longer storage without making installation or maintenance too expensive?",
+      "sources": [
+        {"title":"Wikipedia: Flywheel energy storage","url":"https://en.wikipedia.org/wiki/Flywheel_energy_storage"},
+        {"title":"OpenStax: Moment of Inertia and Rotational Kinetic Energy","url":"https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy"},
+        {"title":"NRStor: Minto Flywheel Facility","url":"https://nrstor.com/project/minto-flywheel-facility/"}
+      ]
+    }
+  },
+  "pumped-storage-hydropower": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A pumped-storage plant has two pools of water at different heights.",
+          "A reservoir is a place that holds a supply of water.",
+          "Water in the higher reservoir can flow downhill to the lower one.",
+          "The higher water stores energy because gravity can pull it downhill later."
+        ],
+        "s2": [
+          "When electricity is available to spare, the plant can run its pump.",
+          "The pump uses that electricity to lift water from the lower reservoir.",
+          "The water can wait in the upper reservoir until electricity is needed.",
+          "Lifting more water to the same height stores more energy."
+        ],
+        "s3": [
+          "When the plant releases water downhill, the moving water pushes against blades.",
+          "The blades spin a machine called a turbine.",
+          "The turbine turns a generator, which makes electricity from motion.",
+          "The water collects below and can be pumped up again."
+        ],
+        "s4": [
+          "The plant gets back less electricity than it uses to pump the same water uphill.",
+          "Some of the energy warms moving water and machine parts during the trip.",
+          "Even with that loss, the plant can help when people need electricity at another time.",
+          "Some plants use a river or lake, while others keep their pools separate from waterways."
+        ],
+        "s5": [
+          "Wind and sunlight do not always supply electricity when people need it.",
+          "Extra electricity from a windy afternoon could pump water to the higher reservoir.",
+          "The plant could send electricity back on a calmer evening.",
+          "New plants need room for reservoirs and enough height between them."
+        ]
+      },
+      "words": {
+        "reservoir": "A place that holds water for later use",
+        "turbine": "A machine with blades that moving water can spin",
+        "generator": "A machine that turns motion into electricity"
+      },
+      "quiz": [
+        {"q":"Why does the plant lift water instead of leaving it in the lower pool?","choices":["Water can release more energy by falling from higher up.","Water makes electricity while sitting still.","The higher reservoir prevents energy losses in the machines."],"answer":0,"why":"Lifting water gives gravity a longer downhill drop to act over."},
+        {"q":"What would happen if downhill water went around the turbine instead of through it?","choices":["The turbine would turn faster.","The water would not turn the turbine to generate electricity.","The generator would begin lifting the water."],"answer":1,"why":"The turbine needs the moving water to push its blades."},
+        {"q":"Why does less electricity come out than went into pumping the same water?","choices":["Stored water loses its weight as it waits.","Some electricity stays permanently stored in the water.","Some energy spreads as heat instead of returning as electricity."],"answer":2,"why":"Some of the energy warms the equipment and water instead of returning through the generator."},
+        {"q":"When might a plant use extra wind electricity to store energy?","choices":["When the wind is strong and there is room in the upper reservoir","When the upper reservoir is full and no water can be added","When the wind has stopped and people need electricity right away"],"answer":0,"why":"Surplus electricity runs the pumps, but the upper pool needs space to receive water."}
+      ],
+      "howWeKnow": [
+        "The Department of Energy describes where water goes during pumping and during electricity generation.",
+        "Its guide compares plants connected to natural waterways with those that are not."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title":"U.S. Department of Energy: Pumped Storage Hydropower","url":"https://www.energy.gov/cmei/water/pumped-storage-hydropower"},
+        {"title":"Wikipedia: Pumped-storage hydroelectricity","url":"https://en.wikipedia.org/wiki/Pumped-storage_hydroelectricity"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A pumped-storage plant shifts electricity use and supply between different times.",
+          "A reservoir is a body of water held for use later.",
+          "Gravitational potential energy is the energy water has because gravity can pull it down from a height.",
+          "Lifting water from the lower reservoir to the upper one increases that energy.",
+          "The head here is the difference in height between the two water surfaces.",
+          "For equal amounts of water, a greater head means more energy is stored."
+        ],
+        "s2": [
+          "When electricity is plentiful, a motor drives a pump to lift water.",
+          "A turbine is a machine whose blades are turned by moving water.",
+          "Some plants use one reversible machine that can do the jobs of both a pump and a turbine.",
+          "In pumping mode, the machine uses electricity instead of supplying it.",
+          "The reservoir can store the raised water until the plant is asked to supply electricity."
+        ],
+        "s3": [
+          "To generate electricity, the plant sends water back down through the turbine.",
+          "The turbine spins a generator, a machine that converts motion into electricity.",
+          "Flow rate is the volume of water passing a point in a set time.",
+          "With the same head and similar losses, a greater flow rate lets the plant deliver more power.",
+          "Higher power empties the same usable store of water faster at the same head."
+        ],
+        "s4": [
+          "Round-trip efficiency is the share of the electricity used to store energy that comes back when it is released.",
+          "Many pumped-storage plants recover roughly 70 to 80 percent of the electricity used for pumping.",
+          "Friction in pipes and losses in machines account for some of the difference.",
+          "Water can also leave a reservoir by evaporation, meaning liquid water becomes water vapor.",
+          "How much water a reservoir loses depends in part on local weather."
+        ],
+        "s5": [
+          "A closed-loop plant has no ongoing connection between its reservoirs and a natural body of water.",
+          "Open-loop plants do have such a connection.",
+          "A closed-loop plant still needs water for its first fill and to replace losses.",
+          "Suitable sites need enough height difference and space to hold water.",
+          "Old mines are one option where existing spaces might be reused."
+        ]
+      },
+      "words": {
+        "reservoir": "A body of water held for later use",
+        "gravitational potential energy": "Energy stored because something can fall from a higher place",
+        "head": "Here, the height difference between the upper and lower water surfaces",
+        "turbine": "A machine with blades that moving water can turn",
+        "flow rate": "How much water passes a point in a given time",
+        "round-trip efficiency": "The fraction of charging energy recovered as useful electricity",
+        "evaporation": "The change of liquid water into water vapor"
+      },
+      "quiz": [
+        {"q":"Two sites lift the same amount of water. Which stores more energy?","choices":["The site with the bigger surface area, regardless of height","The site with the greater height difference","The site with the longer connecting pipe, regardless of height"],"answer":1,"why":"The same amount of water gains more energy when lifted farther vertically."},
+        {"q":"What happens if a plant increases flow while the head and efficiency stay roughly the same?","choices":["It generates less power because the water is moving faster.","It generates the same power for longer.","It generates more power but uses the stored water faster."],"answer":2,"why":"More water moves through the turbine each second, so more energy is delivered each second."},
+        {"q":"At 75 percent round-trip efficiency, what would 100 kilowatt-hours of pumping electricity return?","choices":["About 75 kilowatt-hours","About 25 kilowatt-hours","About 100 kilowatt-hours"],"answer":0,"why":"Seventy-five percent of 100 kilowatt-hours is 75 kilowatt-hours."},
+        {"q":"Why can a pumped-storage plant still be useful if it returns less electricity than it uses?","choices":["The plant can make extra energy simply by repeating the cycle.","It can use spare electricity now and return some when supplies are tight.","It returns all the original electricity if the water waits long enough."],"answer":1,"why":"Moving energy to the hours when it is needed can be valuable even with losses."},
+        {"q":"What evidence best shows whether a proposed closed-loop plant could keep enough water during dry years?","choices":["The maximum volume of the upper reservoir","How much water it would take to fill both reservoirs the first time","Likely evaporation losses and how much replacement water is available"],"answer":2,"why":"A closed loop reuses water, but evaporation can still leave it needing a refill."}
+      ],
+      "howWeKnow": [
+        "The Department of Energy compares open-loop and closed-loop layouts and describes what the machines do in each mode.",
+        "The Pumped-storage hydroelectricity article reports an efficiency range and describes evaporation losses and possible mine reuse."
+      ],
+      "openQuestion": "Which former mine sites could store useful amounts of electricity without putting too much pressure on local water supplies?",
+      "sources": [
+        {"title":"U.S. Department of Energy: Pumped Storage Hydropower","url":"https://www.energy.gov/cmei/water/pumped-storage-hydropower"},
+        {"title":"Wikipedia: Pumped-storage hydroelectricity","url":"https://en.wikipedia.org/wiki/Pumped-storage_hydroelectricity"}
+      ]
+    }
+  }
+}

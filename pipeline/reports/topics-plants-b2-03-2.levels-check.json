@@ -1,0 +1,116 @@
+{
+  "digest": "5e81654eb39fe443dbfb58912ae926bb2e90c87af624229c077e7c3bf1909f62",
+  "entries": {
+    "moso-bamboo": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Missouri Botanical Garden: Phyllostachys edulis",
+          "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285363"
+        },
+        {
+          "title": "Wikipedia: Phyllostachys edulis",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Phyllostachys_edulis&format=json"
+        },
+        {
+          "title": "Plant Physiology: Comprehensive profiling of epigenetic modifications in fast-growing Moso bamboo shoots",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1093/plphys/kiac525&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Replaced weak quiz distractors with growth-related alternatives while preserving answer positions; Missouri Botanical Garden supports shorter growth in colder sites.",
+        "Aligned the Level 3 open question with unresolved cellular regulation discussed in the research abstract, rather than implying that study compared climates.",
+        "Updated citations to the independently read Wikipedia extract and research abstract. The abstract confirms microscopy of the eighteenth internode in 2-meter and 4-meter shoots.",
+        "Verified grass-family membership, solid nodes, hollow internodes, spreading rhizomes, habitat and harvested products against Missouri Botanical Garden; the Wikipedia extract supports the approximately 28-meter maximum and naturalization in Japan."
+      ],
+      "uncertain": [
+        "The bamboo study reports associations between growth and chemical modifications of genetic material, not proof of how those modifications control cell stretching; the open question retains that uncertainty."
+      ],
+      "level1Differences": []
+    },
+    "english-lavender": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NC State Extension: English lavender",
+          "url": "https://plants.ces.ncsu.edu/plants/lavandula-angustifolia/"
+        },
+        {
+          "title": "Industrial Crops and Products: Ontogenesis and harvest time are crucial for high quality lavender",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:IND607290512%20AND%20SRC:AGR&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Changed the width comparison to describe the whole clump, not the direction of individual branches; NC State gives mature dimensions of up to 2 feet tall and 3 feet wide.",
+        "Reworked two Level 2 quiz items to compare relevant observations about scent and flower structure instead of relying on unrelated distractors.",
+        "Cited the independently read study abstract and retained its species-specific scope: four English lavender cultivars in Budapest during 2018 and 2019, not the three hybrid-lavender cultivars also studied.",
+        "Verified mint-family membership, Mediterranean origin, opposite hairy leaves, flower size, propagation, evergreen habit and drainage needs against NC State."
+      ],
+      "uncertain": [
+        "The abstract supports peak oil content at the end of flowering only for the English lavender cultivars and years studied. It suggests rainfall may matter but does not establish a general climate response; the open question remains exploratory."
+      ],
+      "level1Differences": []
+    },
+    "florists-tulip": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Tulipa gesneriana",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Tulipa_gesneriana&format=json"
+        },
+        {
+          "title": "Illinois Extension: Bulbs",
+          "url": "https://extension.illinois.edu/flowers/bulbs"
+        },
+        {
+          "title": "Illinois Extension: Planting Bulbs",
+          "url": "https://extension.illinois.edu/flowers/planting-bulbs"
+        },
+        {
+          "title": "Plant Physiology: Carbohydrate Status of Tulip Bulbs during Cold-Induced Flower Stalk Elongation and Flowering",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1104/pp.104.2.515&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Replaced unrelated wet-soil quiz distractors with contrasting planting sites and replaced implausible offset distractors with misconceptions about seed offspring.",
+        "Updated citations to the independently read Wikipedia extract and cooling-study abstract.",
+        "Verified basal plate, storage scales, protective tunic, offsets, autumn rooting, drainage and post-flowering leaf function against Illinois Extension.",
+        "The cooling-study abstract confirms dry storage for 12 weeks at 5 or 17 degrees Celsius, flowering after the colder treatment, and enhanced mobilization of stored carbohydrates. Kept the claims scoped to Apeldoorn.",
+        "The Wikipedia extract supports lily-family membership, the usual single flower, hybrid treatment and naturalization in central and southern Europe."
+      ],
+      "uncertain": [
+        "The tulip's exact ancestry and taxonomic treatment are not settled by these sources. Retained the qualified complex-hybrid description and the open question about ancestral contributions without assigning a definite wild origin."
+      ],
+      "level1Differences": []
+    },
+    "venus-flytrap": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "U.S. Fish and Wildlife Service: Venus Fly Trap",
+          "url": "https://www.fws.gov/species/venus-fly-trap-dionaea-muscipula"
+        },
+        {
+          "title": "Current Biology: The Venus Flytrap Dionaea muscipula Counts Prey-Induced Action Potentials to Induce Sodium Uptake",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4751343/fullTextXML"
+        },
+        {
+          "title": "NC State Extension: Dionaea muscipula",
+          "url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/"
+        }
+      ],
+      "fixes": [
+        "Reworded the ant quiz item around crawling rather than asserting that ants cannot fly; FWS documents substantial crawling prey, including ants and spiders.",
+        "Replaced the final Level 3 quiz distractors with contrasting signal-threshold explanations that directly test the distinction between closure and digestion.",
+        "Added NC State as evidence for leaf-tip traps, hinged lobes, the low leaf arrangement and elevated white flowers; replaced the generic research title with the actual article title.",
+        "Verified the approximately 15-20-second signal window, rapid closure, further signaling, digestive glands, enzymes and gene-response measurements against the research full text.",
+        "Used FWS for native range, nutrient supplementation, wet longleaf-pine habitat and fire-suppression threats. Used the primary research for signaling rather than NC State's simplified two-hair account."
+      ],
+      "uncertain": [
+        "FWS explicitly says lifespan in the wild is unknown; retained this as the Level 3 open question.",
+        "NC State's conservation label differs from the FWS federal-status account. Neither level makes a conservation-status claim; no unsupported status label was added."
+      ],
+      "level1Differences": []
+    }
+  }
+}

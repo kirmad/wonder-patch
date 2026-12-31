@@ -1,0 +1,70 @@
+{
+  "convergent-evolution": {
+    "checked": true,
+    "fixes": [
+      "Over many generations, each branch developed that shape separately. -> Long ago, dolphin ancestors lived on land. Over many generations, their bodies became suited to swimming again. This explains the return to a swimming shape without implying that herrings also recently developed it; https://en.wikipedia.org/wiki/Convergent_evolution and https://en.wikipedia.org/wiki/Dolphin",
+      "Neither swimmer got this shape from a recent shared ancestor. -> Matching shapes need not come from a recent shared ancestor. Avoids claiming that all shared body features have separate origins; https://en.wikipedia.org/wiki/Convergent_evolution",
+      "ancestor: A member of your family from long ago -> A living thing that later generations come from. Distinguishes ancestors from other relatives; https://en.wikipedia.org/wiki/Convergent_evolution",
+      "Sources listing only convergence and the NOAA dolphin profile -> Added Dolphin and Fish locomotion for breathing, land ancestry, and swimming motion; https://en.wikipedia.org/wiki/Dolphin and https://en.wikipedia.org/wiki/Fish_locomotion"
+    ],
+    "unsure": []
+  },
+  "camouflage": {
+    "checked": true,
+    "fixes": [
+      "Some katydid wings have lines like those on leaves. -> Some katydid wings have leaf-like shapes and colors. Uses the camouflage features directly described in the fetched katydid text; https://en.wikipedia.org/wiki/Tettigoniidae",
+      "Sources listing only Camouflage -> Added Tettigoniidae for the leaf-like katydid example; https://en.wikipedia.org/wiki/Tettigoniidae"
+    ],
+    "unsure": []
+  },
+  "animal-life-cycles": {
+    "checked": true,
+    "fixes": [
+      "A dolphin's young does not hatch from a laid egg. -> A dolphin calf does not hatch from a laid egg. Uses the concrete name for the live-born young; https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin",
+      "Draw arrows from salmon egg to young fish to adult. -> Draw arrows from egg to young salmon to adult and egg. Closes the cycle across generations instead of ending at adulthood; https://en.wikipedia.org/wiki/Biological_life_cycle and https://www.fisheries.noaa.gov/species/atlantic-salmon"
+    ],
+    "unsure": []
+  },
+  "complete-metamorphosis": {
+    "checked": true,
+    "fixes": [
+      "The insect stays alive and changes inside its chrysalis. -> The living pupa changes into an adult butterfly. Makes clear that a chrysalis is the pupa, not a separate cocoon; https://en.wikipedia.org/wiki/Holometabolism and https://en.wikipedia.org/wiki/Butterfly",
+      "Inside, the insect's body takes a new shape. -> The pupa's body changes beneath its outer covering. Keeps the living stage distinct from its covering; https://en.wikipedia.org/wiki/Holometabolism and https://en.wikipedia.org/wiki/Butterfly",
+      "larva: The young form that hatches from an egg -> An insect's young form before becoming a pupa. Avoids calling every egg-hatched young animal a larva; https://en.wikipedia.org/wiki/Holometabolism",
+      "pupa: The stage between a caterpillar and an adult butterfly -> A living stage between larva and adult. Covers the stage beyond butterflies and emphasizes life; https://en.wikipedia.org/wiki/Holometabolism",
+      "Quiz asks what happens inside a chrysalis -> Quiz asks what happens during the butterfly's pupa stage, with corresponding choices and explanation. Preserves answer index 1 while removing the container implication; https://en.wikipedia.org/wiki/Holometabolism and https://en.wikipedia.org/wiki/Butterfly"
+    ],
+    "unsure": []
+  },
+  "incomplete-metamorphosis": {
+    "checked": true,
+    "fixes": [],
+    "unsure": []
+  },
+  "atoms": {
+    "checked": true,
+    "fixes": [
+      "Even a spoon holds more atoms than you can count. -> A metal spoon contains a huge number of atoms. Replaces an untestable personal counting claim with the supported scale comparison; https://en.wikipedia.org/wiki/Atom and https://www.energy.gov/science/doe-explainsnuclei"
+    ],
+    "unsure": []
+  },
+  "protons-neutrons-and-electrons": {
+    "checked": true,
+    "fixes": [
+      "Protons sit in the nucleus and have positive charge. -> Protons have positive charge and are in the nucleus. Also replaces sits with is in the quiz explanation, avoiding an implication that protons are stationary; https://en.wikipedia.org/wiki/Atom and https://www.energy.gov/science/doe-explainsnuclei",
+      "Neutrons have no charge / no charge of its own -> Neutrons have no overall charge / no overall electric charge. Updates the lesson, quiz choice, and explanation to describe net charge precisely; https://en.wikipedia.org/wiki/Subatomic_particle",
+      "charge: A feature that makes particles pull or push each other -> A property that causes electric pushes and pulls. Distinguishes electric forces from other pushes and pulls; https://en.wikipedia.org/wiki/Atom"
+    ],
+    "unsure": []
+  },
+  "chemical-elements": {
+    "checked": true,
+    "fixes": [
+      "Each group with the same proton count is an element. -> Atoms with matching proton counts belong to the same element. Distinguishes an element from a physical pile of atoms; https://en.wikipedia.org/wiki/Chemical_element",
+      "An atom with eight protons always goes with oxygen. -> An atom with eight protons is always oxygen. States identity rather than suggesting a partnership with oxygen; https://en.wikipedia.org/wiki/Chemical_element",
+      "compound: A substance made from different elements joined together -> A substance with different elements joined in set amounts. Clarifies the fixed-composition model used for water rather than arbitrary mixtures; https://en.wikipedia.org/wiki/Chemical_compound and https://en.wikipedia.org/wiki/Water",
+      "Sources listing elements, atoms, and water -> Added Chemical compound for the glossary distinction from mixtures; https://en.wikipedia.org/wiki/Chemical_compound"
+    ],
+    "unsure": []
+  }
+}
