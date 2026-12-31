@@ -1,0 +1,504 @@
+{
+  "free-fall-orbits": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A satellite is an object that travels around another object in space.",
+          "The path it follows is called an orbit.",
+          "Some satellites stay nearly the same distance from Earth.",
+          "Others swing closer to Earth during part of each trip."
+        ],
+        "s2": [
+          "Gravity pulls a satellite toward Earth's center.",
+          "Left alone, the satellite would keep moving straight ahead.",
+          "The inward pull changes its direction little by little.",
+          "If it moves sideways fast enough, the ground curves away as it falls.",
+          "Then it can keep falling without landing."
+        ],
+        "s3": [
+          "The Moon follows a much bigger path around Earth than the space station does.",
+          "The station takes about an hour and a half to circle Earth.",
+          "It moves very fast to make that trip.",
+          "Even the thin air up there can slow the station a little."
+        ],
+        "s4": [
+          "Draw Earth with a dot above its surface.",
+          "Draw a straight arrow from the dot pointing sideways.",
+          "The arrow shows where the satellite would head without gravity.",
+          "Now draw a path that starts in that direction but bends toward Earth.",
+          "Keep bending the path until it loops around the planet."
+        ],
+        "s5": [
+          "Astronauts can let go of a pencil and watch it hang beside them.",
+          "The pencil, astronauts, and station are all falling together.",
+          "When other pushes and pulls hardly matter, this motion is called free fall.",
+          "The floor does not need to hold the astronauts up like it does on Earth."
+        ]
+      },
+      "words": {
+        "satellite": "An object that goes around another object in space",
+        "orbit": "A path around an object in space",
+        "gravity": "The attraction between objects that have mass",
+        "free fall": "Falling motion with no important force besides gravity"
+      },
+      "quiz": [
+        {"q": "Why does the path bend instead of staying straight?", "choices": ["Sideways motion creates an inward pull", "Gravity pulls the satellite inward", "Thin air turns the satellite toward Earth"], "answer": 1, "why": "Gravity keeps changing the direction of the satellite's motion."},
+        {"q": "Ignoring other forces, what would the satellite do if Earth's pull suddenly vanished?", "choices": ["Head straight along its current direction", "Fall straight toward Earth", "Keep following the same loop"], "answer": 0, "why": "Without the inward pull, nothing in this model turns the satellite."},
+        {"q": "Why can a pencil stay beside an astronaut after being let go?", "choices": ["The pencil is too light for gravity", "The station blocks gravity inside", "The pencil and astronaut fall together"], "answer": 2, "why": "They share nearly the same fall, so the pencil hardly moves relative to the astronaut."},
+        {"q": "Which observation would rule out a circular orbit centered on Earth?", "choices": ["The satellite takes the same time each trip", "The satellite passes nearer Earth on one side", "The satellite keeps changing direction"], "answer": 1, "why": "A circle centered on Earth would keep the satellite the same distance away throughout."}
+      ],
+      "howWeKnow": [
+        "NASA describes how crew members and loose objects float together aboard the station.",
+        "NOAA reports that thin air changes the orbits of spacecraft flying near Earth."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "NASA: What Is an Orbit?", "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-an-orbit/"},
+        {"title": "NASA: What Is Microgravity?", "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-2/"},
+        {"title": "NOAA Space Weather Prediction Center: Satellite Drag", "url": "https://www.swpc.noaa.gov/impacts/satellite-drag"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "An orbit is the path that an object follows around another under gravity.",
+          "In a simple gravity model, a repeating orbit follows an ellipse, a closed curve that can resemble a stretched circle.",
+          "Earth sits away from the middle of a satellite's elliptical orbit unless the orbit is circular.",
+          "The orbital period is the time needed for one full trip around the path.",
+          "The International Space Station completes a trip in roughly 90 minutes."
+        ],
+        "s2": [
+          "Velocity describes both speed and direction of motion.",
+          "Without any force, the station would keep the same velocity.",
+          "Earth's gravity changes the station's velocity toward the planet at every point along its path.",
+          "In a circular orbit, gravity changes the direction of motion without changing the speed.",
+          "Starting from the same height, a much slower sideways speed could produce a path that intersects Earth's surface."
+        ],
+        "s3": [
+          "Drag is a force from surrounding air that resists a spacecraft's motion through it.",
+          "The station still encounters thin air hundreds of kilometers above Earth.",
+          "Drag takes energy from its orbit.",
+          "The station can use rocket thrust to raise its orbit again.",
+          "During some solar storms, the upper atmosphere swells and the station encounters denser air."
+        ],
+        "s4": [
+          "Mark four equally spaced locations on a drawing of a circular satellite orbit.",
+          "At each mark, draw an arrow along the path to show the direction of travel.",
+          "Each of these arrows should stand at a right angle to the line from the mark to Earth's center.",
+          "Use a different color for arrows showing gravity pulling from each location toward Earth's center.",
+          "Compare the two colors to see why gravity turns the path rather than directly opposing the motion."
+        ],
+        "s5": [
+          "Free fall is motion in which gravity is the only significant force.",
+          "The crew and the station are both approximately in free fall.",
+          "Gravity at the station is still about 90 percent as strong as at Earth's surface.",
+          "Microgravity is the condition in which objects inside seem almost weightless because they fall along with the station.",
+          "Small effects such as air drag on the station keep this shared motion from being perfectly identical."
+        ]
+      },
+      "words": {
+        "ellipse": "A closed oval curve whose special round case is a circle",
+        "orbital period": "The time for one circuit of an orbit",
+        "velocity": "The speed and direction of motion",
+        "drag": "A force resisting motion through a gas or liquid",
+        "free fall": "Motion with no significant force besides gravity",
+        "microgravity": "A condition in which objects experience very little apparent weight"
+      },
+      "quiz": [
+        {"q": "Which flight record supports a circular path in the simple model?", "choices": ["Speed changes while direction stays fixed", "Speed stays steady while direction changes around Earth", "Speed and direction both stay fixed"], "answer": 1, "why": "An inward force continuously turns circular motion without changing its speed."},
+        {"q": "Which prediction fits a satellite briefly pushed sideways by a rocket?", "choices": ["It must return to the same orbit once the rocket stops", "Its orbit changes only if Earth's gravity changes too", "Its changed velocity can put it on a different orbit"], "answer": 2, "why": "Gravity bends the spacecraft's motion from its new velocity, not the old one."},
+        {"q": "What would support drag as the cause of a newly measured loss of orbital height?", "choices": ["The air at the spacecraft's height became denser after a solar storm", "The spacecraft fired engines to raise its orbit", "The crew saw a loose object float"], "answer": 0, "why": "Denser air can exert more drag, taking energy out of the orbit."},
+        {"q": "Why would a regular scale under an astronaut give nearly zero aboard the station?", "choices": ["The astronaut loses most of their mass", "The astronaut and scale are both falling", "Earth pulls equally hard in every direction"], "answer": 1, "why": "The astronaut and scale share nearly the same fall, so the astronaut barely presses on it."},
+        {"q": "A satellite's distance from Earth changes over a repeating trip. Which conclusion fits that evidence?", "choices": ["Its path is a circle centered on Earth", "Its velocity never changes", "Its path is not a circle centered on Earth"], "answer": 2, "why": "A circle centered on Earth would have the same radius all the way around."}
+      ],
+      "howWeKnow": [
+        "NASA compares the strong gravity predicted at station height with observations of crew members floating inside.",
+        "NOAA reports that satellite paths shift when storms increase the density of the air they travel through."
+      ],
+      "openQuestion": "How accurately can scientists predict the extra orbital height a satellite will lose during a particular solar storm?",
+      "sources": [
+        {"title": "NASA: What Is an Orbit?", "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-an-orbit/"},
+        {"title": "NASA: What Is Microgravity?", "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-2/"},
+        {"title": "NOAA Space Weather Prediction Center: Satellite Drag", "url": "https://www.swpc.noaa.gov/impacts/satellite-drag"}
+      ]
+    }
+  },
+  "magnetic-fields": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A compass has a tiny magnet that can turn.",
+          "Hold a bar magnet nearby and the compass needle may swing.",
+          "Moving the compass to another spot can change where its needle points.",
+          "The needle can move even when there is a gap between the two magnets."
+        ],
+        "s2": [
+          "A magnetic field describes how a magnet can act at different places around it.",
+          "The field can turn a compass needle without touching it.",
+          "Hold the compass flat to read the part of the field that points across its face.",
+          "The needle's marked north tip shows that direction.",
+          "A single compass reading tells you about one spot, not the whole field."
+        ],
+        "s3": [
+          "Earth also has a magnetic field.",
+          "Away from nearby magnets, a compass can help you find north.",
+          "The direction it shows can differ from north on a map.",
+          "A magnet near the compass can turn the needle another way."
+        ],
+        "s4": [
+          "On paper, draw an arrow showing where a compass needle's north tip points.",
+          "On the same page, sketch arrows for readings at several spots around a magnet.",
+          "Draw a smooth curve that follows those arrows.",
+          "Curves like this are called field lines."
+        ],
+        "s5": [
+          "Each end of a bar magnet is a magnetic pole.",
+          "Outside the magnet, the field lines lead from its north pole toward its south pole.",
+          "The lines continue through the magnet to make loops.",
+          "The field exists between the curves too, because the lines are only part of the drawing."
+        ]
+      },
+      "words": {
+        "compass": "A tool with a magnetic needle that can swivel",
+        "magnetic field": "A description of magnetic strength and direction at different places",
+        "field lines": "Curves drawn to show the direction of a field",
+        "magnetic pole": "Either end of a bar magnet, called north or south"
+      },
+      "quiz": [
+        {"q": "How could you find the field's direction along a flat page at a marked spot?", "choices": ["Put a compass flat at the spot and look at its north tip", "Measure the distance to the nearest drawn line", "Read a compass at one end of the room"], "answer": 0, "why": "The north tip follows the part of the field lying along the page."},
+        {"q": "What might happen as you move a magnet close to a compass?", "choices": ["The needle must keep pointing the same way", "The needle can turn to a new direction", "The needle can turn only after touching the magnet"], "answer": 1, "why": "The magnet's field can turn the needle from a distance."},
+        {"q": "What would a compass held flat between two drawn field lines show?", "choices": ["No direction, because the lines are missing there", "The same direction as at every other spot", "The direction of the field's part along the page"], "answer": 2, "why": "The drawing only samples a field that is present between the lines."},
+        {"q": "Why are several compass readings better than one for drawing a field map?", "choices": ["They show how the direction changes from spot to spot", "They also measure field strength without another kind of measurement", "They let one spot's direction stand for the whole field"], "answer": 0, "why": "One needle cannot show the way the field turns across the whole page."}
+      ],
+      "howWeKnow": [
+        "OpenStax shows how small compass needles turn at different places around a bar magnet.",
+        "NOAA makes maps that help people compare compass north with north on a map."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax: Magnetic Fields and Magnetic Field Lines", "url": "https://openstax.org/books/college-physics-2e/pages/22-3-magnetic-fields-and-magnetic-field-lines"},
+        {"title": "NOAA: World Magnetic Model", "url": "https://www.ncei.noaa.gov/products/world-magnetic-model"},
+        {"title": "NOAA: Magnetic Declination", "url": "https://www.ngdc.noaa.gov/geomag/declination.shtml"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A magnetic field gives the strength and direction of a magnetic effect at each point in space.",
+          "A small compass needle acts as a probe, a tool that tests what is happening at one spot.",
+          "The field gives the needle a torque, a turning effect, when the needle is out of line.",
+          "Once the needle settles, its north tip points along the field it detects.",
+          "A compass held flat shows the direction of the part of the field that lies in its plane.",
+          "The needle's final angle alone does not tell you the field strength."
+        ],
+        "s2": [
+          "Field lines are drawn curves that follow the local field direction.",
+          "Outside a bar magnet, a line points away from the north pole.",
+          "That line returns toward the south pole.",
+          "It continues through the magnet to make a closed loop.",
+          "In a consistently drawn map, closer lines represent a stronger field.",
+          "Two lines cannot cross at a point with a nonzero field because it has only one direction there."
+        ],
+        "s3": [
+          "A compass near a bar magnet still responds to Earth's field as well.",
+          "The two fields combine as arrows, so their directions matter.",
+          "Magnetic declination is the angle between the horizontal direction of Earth's magnetic field and geographic north.",
+          "Navigators can use that angle to correct a compass heading.",
+          "The World Magnetic Model released in December 2024 estimates how the main field changes through late 2029.",
+          "NOAA compares it with an updated field model each year to check how well it holds up."
+        ],
+        "s4": [
+          "Imagine moving one small compass across a grid near a bar magnet.",
+          "Record its north tip direction at every grid point.",
+          "Sketch curves that follow those directions where measurements are available.",
+          "The curves between measured points are estimates, not additional readings.",
+          "A finer grid can reveal changes that a coarse grid misses.",
+          "Keeping the magnet in the same place makes the readings easier to compare."
+        ],
+        "s5": [
+          "One needle direction can come from more than one combination of fields.",
+          "Two fields pointing the same way reinforce each other without changing the needle's final direction.",
+          "A needle can look steady even when the combined strength changes.",
+          "A magnetometer is an instrument that measures magnetic field strength, direction, or both.",
+          "A strength reading adds evidence that a compass direction alone cannot provide."
+        ]
+      },
+      "words": {
+        "magnetic field": "Magnetic strength and direction described at each location",
+        "probe": "A tool that measures or tests a local condition",
+        "torque": "The turning effect of a force",
+        "field lines": "Drawing guides that follow a field's direction point by point",
+        "magnetic declination": "The angle between compass north and geographic north due to Earth's field",
+        "magnetometer": "An instrument that measures a magnetic field"
+      },
+      "quiz": [
+        {"q": "A second field is added in the same direction as the first. What should a compass show?", "choices": ["A turn of about 90 degrees", "The same final direction", "A reversal of the needle"], "answer": 1, "why": "Fields in the same direction reinforce each other without turning the combined field."},
+        {"q": "Which additional measurement could reveal a difference between two spots where the compass points the same way?", "choices": ["Another reading of the same angle", "The number of arrows already drawn", "A measurement of field strength at each spot"], "answer": 2, "why": "Equal directions do not guarantee equal strength."},
+        {"q": "Two drawn lines cross where a compass settles in one direction. What should you do?", "choices": ["Recheck the drawing against nearby readings", "Add an arrow in each of the crossing directions", "Treat the crossing as evidence of a stronger field"], "answer": 0, "why": "A crossing wrongly suggests two directions for a single nonzero field."},
+        {"q": "How could you check whether a coarse grid missed a sharp bend in the field?", "choices": ["Redraw the old curves with thicker lines", "Measure at more points between the old marks", "Repeat only the reading farthest from the magnet"], "answer": 1, "why": "New points within the gap can reveal changes the original grid missed."},
+        {"q": "Why might a compass correction from an old map become less accurate?", "choices": ["Magnetic north must always match geographic north", "The correction depends only on the map's scale", "Earth's field direction can change over time"], "answer": 2, "why": "The angle between magnetic and geographic north can change as Earth's field changes."}
+      ],
+      "howWeKnow": [
+        "OpenStax compares compass readings around a bar magnet with a field map built from those directions.",
+        "NOAA compares its published navigation model with newer descriptions of Earth's field to assess the changing estimates."
+      ],
+      "openQuestion": "How far ahead can researchers reliably forecast changes in magnetic declination in regions where Earth's field direction shifts rapidly?",
+      "sources": [
+        {"title": "OpenStax: Magnetic Fields and Magnetic Field Lines", "url": "https://openstax.org/books/college-physics-2e/pages/22-3-magnetic-fields-and-magnetic-field-lines"},
+        {"title": "NOAA: World Magnetic Model", "url": "https://www.ncei.noaa.gov/products/world-magnetic-model"},
+        {"title": "NOAA: Magnetic Declination", "url": "https://www.ngdc.noaa.gov/geomag/declination.shtml"}
+      ]
+    }
+  },
+  "electromagnets": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Electric current is the flow of charges through a path such as a wire.",
+          "A wire carrying current can turn a nearby compass needle.",
+          "Bend that wire into a row of loops and you have a coil.",
+          "The loops can work together to make a stronger magnetic effect inside."
+        ],
+        "s2": [
+          "An electromagnet uses current to produce its magnetic field.",
+          "The field from each loop points much the same way near the coil's middle.",
+          "Together, these fields make a strong field through the coil's middle.",
+          "Reversing the current swaps which end acts like the north end."
+        ],
+        "s3": [
+          "A scrapyard crane can use an electromagnet to lift pieces of steel.",
+          "The operator switches the current on to pick up the metal.",
+          "Turning off the current weakens the magnet so the load can come loose.",
+          "A permanent magnet could not be switched off that way."
+        ],
+        "s4": [
+          "Sketch two identical coils as rows of loops.",
+          "Add arrows going around the loops of the first drawing.",
+          "Draw arrows going the opposite way on the second drawing.",
+          "Imagine a compass at the middle of each powered coil.",
+          "If the coils' fields dominate, their needles should point opposite ways."
+        ],
+        "s5": [
+          "A coil can produce a field even when its center is empty.",
+          "An iron piece placed inside is called a core.",
+          "The coil's field can magnetize the iron and strengthen the combined field.",
+          "Some core materials stay a little magnetic after the current stops."
+        ]
+      },
+      "words": {
+        "current": "The flow of electric charge",
+        "coil": "A wire wound into loops",
+        "electromagnet": "A magnet that gets its field from electric current",
+        "core": "Material placed inside the loops of a coil"
+      },
+      "quiz": [
+        {"q": "What makes the looped wire magnetic when switched on?", "choices": ["The iron core alone, even without current", "Electric charge moving through it", "The wire's loop shape alone, even without current"], "answer": 1, "why": "Moving charge produces a magnetic field around the wire."},
+        {"q": "What can reversing the current do to a powered coil?", "choices": ["Swap its magnetic ends", "Remove the loops' field entirely", "Leave the direction unchanged"], "answer": 0, "why": "Reversing the flow reverses the magnetic field made by the loops."},
+        {"q": "What happens if you remove the iron but keep the same current?", "choices": ["The field must reverse", "The field must disappear", "The coil still makes a field"], "answer": 2, "why": "The current makes a field with or without the iron."},
+        {"q": "What should happen when a crane's electromagnet is switched off?", "choices": ["Its pull must stay exactly as strong", "Its pull weakens enough to help release the steel", "Its pull must reverse direction at once"], "answer": 1, "why": "The switch can stop the current that makes most of the lifting field."}
+      ],
+      "howWeKnow": [
+        "OpenStax describes how Oersted saw a compass needle turn near a wire carrying current.",
+        "OpenStax also compares the field of a single loop with the field inside a coil."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax: Ferromagnets and Electromagnets", "url": "https://openstax.org/books/college-physics-2e/pages/22-2-ferromagnets-and-electromagnets"},
+        {"title": "OpenStax: Magnetic Fields Produced by Currents", "url": "https://openstax.org/books/college-physics-2e/pages/22-9-magnetic-fields-produced-by-currents-amperes-law"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Electric current is the flow of electric charge.",
+          "A straight wire carrying current produces a field that circles the wire.",
+          "A solenoid is a long coil made from many loops of wire.",
+          "Near its middle, the fields of the loops reinforce one another along the length of the coil.",
+          "Near the ends, the field spreads out and changes direction."
+        ],
+        "s2": [
+          "Turn density means the number of wire loops in each unit of coil length.",
+          "Packing more turns into the same length strengthens the central field of a long air-filled coil at fixed current.",
+          "Doubling the current doubles that field if the turn density stays fixed.",
+          "Reversing the current reverses the field direction.",
+          "These comparisons assume the coil's overall shape stays the same."
+        ],
+        "s3": [
+          "A core is material placed inside a coil to change its field.",
+          "A scrapyard lifting magnet can use iron in its core to produce a stronger pull on steel.",
+          "The coil's field lines up tiny magnetic regions in the iron, strengthening the combined field.",
+          "Stopping the current takes away the field made by the wire.",
+          "Some core materials retain a weak magnetic field with the current off.",
+          "A lifting magnet needs to lose enough of its pull to let go of the load."
+        ],
+        "s4": [
+          "Compare drawings of two equally long air-filled coils with the same current.",
+          "Put twice as many turns on the second drawing.",
+          "In the long-coil model, the second coil has twice the central field strength.",
+          "A field map near the ends would not look like a row of straight, evenly spaced lines.",
+          "Compare measurements at matching locations to avoid mistaking end effects for a difference in turn density."
+        ],
+        "s5": [
+          "Ordinary wires have resistance, meaning they oppose the flow of electric current.",
+          "Energy transferred to ordinary wires can warm them as current flows.",
+          "A superconductor is a material that carries current without electrical resistance under suitable conditions.",
+          "CERN's Large Hadron Collider uses superconducting coils in its main steering magnets.",
+          "A tesla is a unit for measuring magnetic field strength.",
+          "CERN reports a field strength of 8.3 teslas for its main steering magnets.",
+          "Strong fields bend the paths of charged particles so they can follow the tunnel's curves."
+        ]
+      },
+      "words": {
+        "current": "The flow of electric charge",
+        "solenoid": "A long coil of wire with many loops",
+        "turn density": "The number of loops in a given length of coil",
+        "core": "Material inside a coil that changes its magnetic field",
+        "resistance": "Opposition to the flow of electric current",
+        "superconductor": "Material with zero electrical resistance under suitable conditions",
+        "tesla": "The standard unit of magnetic field strength"
+      },
+      "quiz": [
+        {"q": "Two equally long air-filled coils carry the same current. Coil A has more turns. Which prediction fits the long-coil model?", "choices": ["Coil A has the weaker central field", "Coil A has the stronger central field", "Both central fields must be equally strong"], "answer": 1, "why": "More turns per unit length reinforce the field more strongly when the current is unchanged."},
+        {"q": "Coil A has twice the turn density of coil B but carries half its current. How do their central fields compare in the long air-coil model?", "choices": ["Coil A has twice the field strength", "Coil B has twice the field strength", "Their field strengths are equal"], "answer": 2, "why": "The field scales with the product of turn density and current, so the two changes cancel."},
+        {"q": "A crane magnet still attracts a small steel piece after its current stops. What best explains the observation?", "choices": ["The core retained some magnetism", "The stopped charge keeps making the same field", "The wire's loop shape produces a field without current"], "answer": 0, "why": "The wire's field ends with the current, but the core can remain partly magnetized."},
+        {"q": "To compare two long coils fairly, where should you measure their central fields?", "choices": ["At one coil's end and the other's middle", "At the middle of each coil", "Where each field first spreads out"], "answer": 1, "why": "Matching central positions avoids differences caused by the shape of the field near an end."},
+        {"q": "Why does using a superconductor help a steering magnet carry a very large current?", "choices": ["It produces the same field with no current", "It removes the need to keep the coil sufficiently cold", "It avoids heating caused by electrical resistance in the coil"], "answer": 2, "why": "A superconducting coil has no electrical resistance while it stays in the right conditions."}
+      ],
+      "howWeKnow": [
+        "Oersted's compass deflection, described by OpenStax, gave researchers evidence that flowing charge produces a magnetic field.",
+        "OpenStax's long-coil model predicts how the central field changes with loop spacing and current.",
+        "CERN publishes the field strength of working electromagnets used to steer particles."
+      ],
+      "openQuestion": "Which superconducting materials and coil designs will let future particle colliders use stronger fields reliably?",
+      "sources": [
+        {"title": "OpenStax: Ferromagnets and Electromagnets", "url": "https://openstax.org/books/college-physics-2e/pages/22-2-ferromagnets-and-electromagnets"},
+        {"title": "OpenStax: Magnetic Fields Produced by Currents", "url": "https://openstax.org/books/college-physics-2e/pages/22-9-magnetic-fields-produced-by-currents-amperes-law"},
+        {"title": "CERN: Pulling Together: Superconducting Electromagnets", "url": "https://home.cern/science/engineering/pulling-together-superconducting-electromagnets"}
+      ]
+    }
+  },
+  "pressure-and-area": {
+    "2": {
+      "sections": {
+        "s1": [
+          "The size of the patch where a shoe meets the ground is its contact area.",
+          "Snowshoes make that patch wider than ordinary shoes do.",
+          "Your weight is the force of gravity pulling on you.",
+          "Switching shoes does not change your own weight."
+        ],
+        "s2": [
+          "A force is a push or a pull.",
+          "Pressure tells how much pushing force there is for each bit of area.",
+          "A snowshoe spreads the downward force across a larger patch.",
+          "That leaves less push for each equally sized piece of the patch, on average."
+        ],
+        "s3": [
+          "Picture two people with equal weight standing on similar soft snow.",
+          "The one in narrow shoes presses down harder on each small patch, on average.",
+          "That person may make deeper tracks.",
+          "On hard snow, both people might leave only shallow prints."
+        ],
+        "s4": [
+          "Draw a shoe covering four squares and a snowshoe covering eight squares.",
+          "Use eight pencil dots to stand for the push on each whole shoe.",
+          "Spread two dots into each square of the smaller drawing.",
+          "Put one dot in each square of the larger drawing.",
+          "The dots per square show how the average pressure changes."
+        ],
+        "s5": [
+          "A small contact patch can be useful when you want a dent.",
+          "Imagine pressing a flat block against soft dough, first on its wide side.",
+          "With the same push, the narrow side makes more pressure.",
+          "The narrow side may sink farther, even though the block has not changed."
+        ]
+      },
+      "words": {
+        "contact area": "The size of the surface patch where two things touch",
+        "weight": "Gravity's pull on an object",
+        "force": "A push or a pull",
+        "pressure": "The pushing force for each unit of area"
+      },
+      "quiz": [
+        {"q": "What happens if you keep the push the same but spread it over twice as much area?", "choices": ["The average pressure doubles", "The average pressure stays the same", "The average pressure halves"], "answer": 2, "why": "The same push is shared by twice as much surface."},
+        {"q": "Why might the narrow side of a block leave a deeper mark?", "choices": ["The push is spread over less dough", "The block gets heavier when turned", "The narrow side has more contact area"], "answer": 0, "why": "A smaller contact area gives a larger average pressure for the same push."},
+        {"q": "A person stands on one snowshoe instead of two identical snowshoes. What happens to average pressure?", "choices": ["It goes down because less snow is touched", "It goes up because one shoe supports the person", "It stays the same because the person weighs the same"], "answer": 1, "why": "Nearly the same weight presses on about half the area."},
+        {"q": "Why might both kinds of shoes leave shallow marks on hard snow?", "choices": ["Both shoes must touch the same area whenever snow is hard", "Neither shoe pushes on snow unless it starts sinking", "Hard snow can hold up both shoes without much sinking"], "answer": 2, "why": "The depth also depends on how easily the snow gives way."}
+      ],
+      "howWeKnow": [
+        "OpenStax compares equal pushes applied over contact patches of different sizes.",
+        "Snow researchers measured how far a round plate sank as they changed the load."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax: Pressure", "url": "https://openstax.org/books/college-physics-2e/pages/11-3-pressure"},
+        {"title": "Machines: Simulation of Load–Sinkage Relationship and Parameter Inversion of Snow Based on Coupled Eulerian–Lagrangian Method", "url": "https://www.mdpi.com/2075-1702/13/1/8"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Contact area measures the size of the patch where two surfaces actually touch.",
+          "The size of a snowshoe's outline can be larger than the area that touches the snow.",
+          "A normal force pushes at a right angle to a surface.",
+          "On level ground, the snow's upward normal forces balance the weight of a still person and their gear.",
+          "Spreading that support over more snow does not require a change in total weight."
+        ],
+        "s2": [
+          "Average pressure is the force pushing straight into a surface divided by its contact area.",
+          "A newton is a unit used to measure force.",
+          "One pascal is the pressure of one newton of force spread evenly over one square meter.",
+          "A 600-newton load spread across 0.30 square meters produces an average pressure of 2,000 pascals.",
+          "The same load on 0.15 square meters produces 4,000 pascals.",
+          "Doubling the area halves the average pressure only when the force stays the same."
+        ],
+        "s3": [
+          "Sinkage means how far an object settles into a surface such as snow.",
+          "A wider snowshoe usually lowers the average pressure by increasing the area in contact.",
+          "The pressure calculation alone cannot say how far a shoe will sink.",
+          "Snow with different temperatures or ice crystal structures can respond differently to the same average pressure.",
+          "Researchers studying snow used a round plate to measure sinkage at different loads.",
+          "Those measurements describe the snow in the test rather than every natural snowpack."
+        ],
+        "s4": [
+          "Compare two drawings of a level platform with the same load on top.",
+          "Keep the total number of squares in contact the same in both drawings.",
+          "In the second drawing, shift the load toward one end without tipping the platform.",
+          "The same total downward force and contact area give the same average pressure in both.",
+          "The end nearer the shifted load can still press harder than the other end.",
+          "An average can hide differences from one part of a surface to another."
+        ],
+        "s5": [
+          "A walking step differs from standing still because the downward force at the feet can change.",
+          "At some moments, only one foot touches the snow.",
+          "At others, only part of a sole makes contact.",
+          "Using the contact area from a standing pose can therefore mislead you about pressure during a step.",
+          "Estimating the pressure at one moment requires knowing the force and area at that moment."
+        ]
+      },
+      "words": {
+        "contact area": "The size of the patch where surfaces actually touch",
+        "normal force": "A force acting at a right angle to a surface",
+        "average pressure": "The straight-in force divided by the area it acts on",
+        "newton": "The standard unit used to measure force",
+        "pascal": "A unit equal to one newton per square meter",
+        "sinkage": "The depth an object settles into a surface"
+      },
+      "quiz": [
+        {"q": "Two people apply the same force to the same kind of snow. One has twice the contact area. What changes?", "choices": ["The larger area gives half the average pressure", "The larger area gives half the total force", "The larger area gives twice the average pressure"], "answer": 0, "why": "At fixed force, doubling the area divides the average pressure by two."},
+        {"q": "What happens to average pressure if both the downward force and the contact area double?", "choices": ["It halves", "It stays the same", "It doubles"], "answer": 1, "why": "The force and area grow by the same factor, so their ratio does not change."},
+        {"q": "A load shifts to one side without changing the platform's total contact area. Which result is possible?", "choices": ["Average pressure rises only because the load moved", "Every patch must still carry exactly the same pressure", "Local pressure rises on one side while the average stays the same"], "answer": 2, "why": "Shifting the load can redistribute force without changing the total force or the total contact area."},
+        {"q": "Two snow patches sink different amounts at the same calculated pressure. What conclusion fits best?", "choices": ["Snow properties can affect sinkage", "Pressure has no effect on either patch", "The patch with the deeper mark had the larger force"], "answer": 0, "why": "The pressure can match even when the snow responds differently."},
+        {"q": "Why could using a shoe's full outline underestimate pressure during a step?", "choices": ["The outline includes too little of the contact area", "Only part of the sole may touch the snow", "A smaller actual contact area lowers pressure at fixed force"], "answer": 1, "why": "The outline can overestimate the area carrying the force at a particular moment."}
+      ],
+      "howWeKnow": [
+        "OpenStax defines pressure from the right-angle force and the area it acts across.",
+        "In one snow study, sensors tracked both load and plate movement as researchers pressed a round plate into snow."
+      ],
+      "openQuestion": "How accurately can one snow model predict sinkage across snowpacks with different temperatures and crystal structures?",
+      "sources": [
+        {"title": "OpenStax: Pressure", "url": "https://openstax.org/books/college-physics-2e/pages/11-3-pressure"},
+        {"title": "Machines: Simulation of Load–Sinkage Relationship and Parameter Inversion of Snow Based on Coupled Eulerian–Lagrangian Method", "url": "https://www.mdpi.com/2075-1702/13/1/8"}
+      ]
+    }
+  }
+}

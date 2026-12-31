@@ -1,0 +1,107 @@
+{
+  "digest": "1095a603f0f7befa2058cd3396c428e196bc2718e77fb874e263e6079f54a3d0",
+  "entries": {
+    "qijianglong": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "University of Alberta: Qijianglong discovery and neck mechanics",
+          "url": "https://www.sciencedaily.com/releases/2015/01/150128160506.htm"
+        },
+        {
+          "title": "Qijianglong: fossil inventory and disputed formation age, read through MediaWiki",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Qijianglong&format=json"
+        }
+      ],
+      "fixes": [
+        "Replaced the trivial head-end explanation with the evidential value of associated skull and neck bones; the Alberta report explains why such associations are unusual.",
+        "Reworked weak quiz alternatives into competing anatomical or geological interpretations while preserving the verified answer keys."
+      ],
+      "uncertain": [
+        "The MediaWiki account reports conflicting Late Jurassic and Early Cretaceous assignments for the Suining Formation; neither level presents a settled age.",
+        "The approximately 15-meter length is an estimate for a possibly immature individual, not a measured adult maximum. Joint shapes constrain possible motion but do not establish habitual feeding height or living flexibility."
+      ],
+      "level1Differences": []
+    },
+    "rayososaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Rayososaurus: specimen inventory, rebbachisaurid classification, and relocated quarry",
+          "url": "https://en.wikipedia.org/wiki/Rayososaurus"
+        },
+        {
+          "title": "Maniel and colleagues, 2026: Candeleros and Huincul zircon ages, abstract read through OpenAlex",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.gr.2026.06.020"
+        }
+      ],
+      "fixes": [
+        "Added the Candeleros ash age of 111.4 million years and its reported 1.1-million-year uncertainty from the Maniel abstract.",
+        "Removed quiz wording implying that the dated ash was directly below the Rayososaurus quarry. The date supplies lower-formation context, not a direct date for this upper-formation fossil layer.",
+        "Replaced missing-bone and unrelated quiz distractors with plausible alternative interpretations of diet, relationships, anatomy, and rock-layer evidence."
+      ],
+      "uncertain": [
+        "The dated lower Candeleros ash does not establish an exact age for the higher Rayososaurus layer. The account therefore avoids assigning the dinosaur the ash's precise age.",
+        "The single specimen lacks teeth and most of its skeleton, so specific foods, complete proportions, and special locomotor adaptations are not established."
+      ],
+      "level1Differences": []
+    },
+    "rhomaleopakhus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Upchurch and colleagues, 2021: reassessment of Hudiesaurus and original description of Rhomaleopakhus",
+          "url": "https://discovery.ucl.ac.uk/id/eprint/10135460/7/Mannion_02724634.2021.pdf"
+        }
+      ],
+      "fixes": [
+        "Clarified the Level 2 inventory as bones above and below the elbow and specified the nearly complete front foot, matching the primary paper's holotype inventory.",
+        "Added the primary description's ulna proportion: maximum upper-end width is about half the bone's length.",
+        "Improved quiz distractors and the muscle-leverage explanation; retained the paper's bent-elbow and forward-weight ideas as hypotheses.",
+        "Removed the secondary citation from Level 3 in favor of the independently read original description."
+      ],
+      "uncertain": [
+        "The paper retains a latest Jurassic Kalazha Formation assignment pending further stratigraphic work and notes uncertainty in correlations between basins.",
+        "The paper uses Mamenchisauridae conventionally while discussing debated membership and naming. Its functional proposals do not establish this animal's living posture, weight distribution, or feeding height."
+      ],
+      "level1Differences": []
+    },
+    "shingopana": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "National Science Foundation: Shingopana discovery, relationships, and insect traces",
+          "url": "https://www.sciencedaily.com/releases/2017/08/170825163934.htm"
+        },
+        {
+          "title": "Widlansky and colleagues, 2018: Paleomagnetism of the Cretaceous Galula Formation and implications for vertebrate evolution",
+          "url": "https://par.nsf.gov/servlets/purl/10079084"
+        },
+        {
+          "title": "Shingopana: skeletal inventory and neck expansions",
+          "url": "https://en.wikipedia.org/wiki/Shingopana"
+        },
+        {
+          "title": "Gorscak and colleagues, 2017: original Shingopana description, abstract read through OpenAlex",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1080/02724634.2017.1343250"
+        },
+        {
+          "title": "Angular bone anatomy, read through MediaWiki",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Angular_bone&format=json"
+        }
+      ],
+      "fixes": [
+        "Replaced the confusing comparison with a row of tooth-bearing bones by identifying the actual jaw fragment as an angular; added its plain-language definition at first use and in the glossary.",
+        "Explained that minerals preserve magnetic directions, connecting the dating mechanism to Widlansky's three reversed intervals in the Namba Member.",
+        "Added the independently read original description's abstract as a source for the jaw inventory and South American relationship evidence.",
+        "Reworked implausible quiz alternatives while retaining reasoning about inherited traits, family-tree revision, neck mechanics, and independent dating."
+      ],
+      "uncertain": [
+        "The neck expansions' function remains unresolved; strengthening is presented only as a possibility.",
+        "Widlansky and colleagues support a Late Cretaceous Namba age but discuss alternative magnetic correlations. The narrow numerical range displayed by Wikipedia is not treated as an established fossil date.",
+        "The South American affinity is an inference from sampled skeletal traits, not proof of an ancestral travel route. Insect borings are interpreted as changes after death, not inherited dinosaur features."
+      ],
+      "level1Differences": []
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "digest": "34d29df0cd6f23956dc8f608f8b9918f5ad27049a883c727debb82d5eb4a83e0",
+  "entries": {
+    "polacanthus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Polacanthus | Natural History Museum",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/polacanthus.html"
+        },
+        {
+          "title": "Polacanthus | Wikipedia article API",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/html/Polacanthus"
+        }
+      ],
+      "fixes": [
+        "Improved Level 2 quiz distractors while retaining the verified answer keys.",
+        "Replaced an unsupported explanation for disagreement among length estimates with the observable limitation of an incomplete skeleton.",
+        "Removed the unverified force-spreading mechanism for the hip shield; retained protection as a qualified inference.",
+        "Checked the 4-5-meter length, 108-by-90-centimeter shield, approximately 56-centimeter thighbone, 1865 discovery, and missing head against the article; the museum independently supports a 5-meter herbivorous ankylosaur."
+      ],
+      "uncertain": [
+        "The skull, front-body spike arrangement, and exact plant foods remain unknown; the article's account of the 2020 review restricts confident identification to the holotype.",
+        "Its precise family placement remains debated, so the text appropriately uses the broader ankylosaur classification."
+      ],
+      "level1Differences": []
+    },
+    "scelidosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Scelidosaurus: ready for its closeup at last | University of Cambridge",
+          "url": "https://www.cam.ac.uk/stories/scelidosaurus"
+        },
+        {
+          "title": "Scelidosaurus | Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Scelidosaurus"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible quiz distractors with competing interpretations of plates, limb support, associated skeletons, and evolutionary evidence.",
+        "Verified the approximately 4-meter length, mostly four-footed posture, rear skull horns, interlocking neck armor, vertical jaw action, marine burial, and Harrison discovery history.",
+        "Checked the approximately 191-million-year specimen age against the article; Level 1's broader 193-190-million-year range also accommodates the source estimates."
+      ],
+      "uncertain": [
+        "The neck armor's connection across the midline remains unresolved, supporting the Level 3 open question.",
+        "Different analyses place Scelidosaurus either closer to ankylosaurs or outside the ankylosaur-stegosaur split; retained this disagreement instead of asserting direct ancestry."
+      ],
+      "level1Differences": []
+    },
+    "scutellosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "The anatomy and palaeobiology of the early armoured dinosaur Scutellosaurus lawleri from the Kayenta Formation of Arizona | Royal Society Open Science",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8292774/"
+        },
+        {
+          "title": "Scutellosaurus | Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Scutellosaurus"
+        }
+      ],
+      "fixes": [
+        "Removed the unqualified 196-million-year age from both levels. The 2021 primary study reports preliminary mineral dating of 183.7 plus or minus 2.7 million years from rock enclosing Sarahsaurus within the fossil-bearing sequence.",
+        "Level 2 now retains Early Jurassic with dating uncertainty; Level 3 distinguishes the rounded 184-million-year mineral result from the ages of all Scutellosaurus specimens.",
+        "Explained biped in Level 2 and separated the Level 3 definition of bipedality from its supporting limb evidence.",
+        "Added the primary study's minimum count of 304 osteoderms for the first described skeleton and explained the layered, poorly vascularized bone evidence behind slow-growth inference.",
+        "Improved quiz distractors and reframed the growth question around evidence rather than a misleading size-based assumption.",
+        "Verified the approximately 1.3-meter size, Navajo Nation locality, fragmentary skull, more than 70 specimens, two-legged posture, and uncertain armor arrangement."
+      ],
+      "uncertain": [
+        "The 196-million-year summary age conflicts with the younger preliminary dating discussed in the primary study; neither number should be assigned confidently to every specimen.",
+        "The osteoderms were detached in the original skeletons, leaving their exact body arrangement uncertain.",
+        "The tail's counterbalancing role and particular plant foods remain interpretations rather than directly recorded behavior or meals."
+      ],
+      "level1Differences": []
+    },
+    "zuul": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A new ankylosaurine dinosaur from the Judith River Formation of Montana, USA, based on an exceptional skeleton with soft tissue preservation | Royal Society Open Science",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5451805/"
+        },
+        {
+          "title": "Zuul original description, full-text XML | Europe PMC",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5451805/fullTextXML"
+        },
+        {
+          "title": "Palaeopathological evidence for intraspecific combat in ankylosaurid dinosaurs | Biology Letters",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9727678/"
+        },
+        {
+          "title": "Zuul | Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Zuul"
+        }
+      ],
+      "fixes": [
+        "Replaced the purported 2.8-meter tail measurement with the directly reported minimum 2.1-meter length of the stiff handle and knob. The primary description gives 287 centimeters for the containing tail block, not a 278-centimeter total tail.",
+        "Added the independently read original description to both levels' sources.",
+        "Improved the tail-flexibility question's distractors without changing its correct answer.",
+        "Verified the approximate 6-meter body estimate, 501-millimeter dorsal skull length, 2014 discovery, 76.2-75.2-million-year host-rock estimate, knob construction, and skin preservation.",
+        "Compared the healed flank-armor interpretation with the 2022 study; retained same-species combat as supported but not directly witnessed."
+      ],
+      "uncertain": [
+        "Healed armor and its distribution support sideways impacts but do not identify the attacker or establish how frequently Zuul fought.",
+        "Evidence for same-species combat does not exclude defensive use against predators.",
+        "The host-rock age is an estimate, and the original description notes that the regional chronology was subject to revision."
+      ],
+      "level1Differences": []
+    }
+  }
+}

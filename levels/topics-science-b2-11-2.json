@@ -1,0 +1,485 @@
+{
+  "pressure-underwater": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Imagine two windows in the wall of a tank full of still water.",
+          "The lower window has more water above it.",
+          "Water has weight, even when it is not moving.",
+          "An equal patch on the lower window feels a stronger push."
+        ],
+        "s2": [
+          "Pressure tells how much push acts on a certain amount of surface.",
+          "Depth is the distance straight down from the water surface.",
+          "A greater depth means a taller stack of water weighing down from above.",
+          "Water passes that push along in every direction."
+        ],
+        "s3": [
+          "A dam holds back water, so its lower parts have to handle more pressure.",
+          "The same pattern happens in the sea.",
+          "A deep ocean vehicle has a tough outer shell called a hull.",
+          "The hull keeps the water from squeezing the space inside."
+        ],
+        "s4": [
+          "Sketch a wide tank and a narrow tank with the same kind of still water.",
+          "Make the water equally deep in both tanks and leave both tops open.",
+          "Mark a window halfway down each tank.",
+          "The wider tank holds more water, but the pressure at the two windows matches."
+        ],
+        "s5": [
+          "Air presses on the top of a lake.",
+          "That push is passed through the water, too.",
+          "The pressure just beneath the surface includes nearly the same push as the air above.",
+          "Farther down, the weight of the water adds a bigger push."
+        ]
+      },
+      "words": {
+        "pressure": "Push measured for a given amount of surface",
+        "depth": "Distance straight down from the surface",
+        "hull": "The main outer shell of a vessel"
+      },
+      "quiz": [
+        {"q": "Which equal patch of tank wall feels the stronger push?", "choices": ["The deeper patch", "The shallower patch", "Both feel the same push"], "answer": 0, "why": "More water weighs down above the deeper patch."},
+        {"q": "What changes if you widen a tank but keep its water surface at the same height?", "choices": ["Pressure rises at the bottom", "The tank holds more water", "Pressure falls at the bottom"], "answer": 1, "why": "A wider tank holds more water at the same depth without changing the pressure there."},
+        {"q": "Which way does water push on the underside of a float?", "choices": ["Down into the pool", "Along the underside", "Up toward the float"], "answer": 2, "why": "Water presses against the underside from below."},
+        {"q": "What happens to the pressure at a window that stays underwater as the water level drops?", "choices": ["It goes down", "It stays the same", "It goes up"], "answer": 0, "why": "A shorter column of water weighs down above the window."}
+      ],
+      "howWeKnow": [
+        "OpenStax calculates a dam's water load using the link between pressure and depth.",
+        "NOAA gives the approximate pressure increase for each ten meters of seawater."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax: Fluids, Density, and Pressure", "url": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure"},
+        {"title": "NOAA: How does pressure change with ocean depth?", "url": "https://oceanservice.noaa.gov/facts/pressure.html"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Hydrostatic pressure is the push per unit area from a liquid or gas at rest.",
+          "The pressure increases as you go down in a tank of still water.",
+          "A pascal is the pressure from one newton of force spread evenly over one square meter.",
+          "Pressure at one point in still water is the same in every direction.",
+          "Water pushes straight into a surface, even if the surface is tilted."
+        ],
+        "s2": [
+          "Density measures how much mass fits in a given volume.",
+          "A deeper point has a taller column of water above it.",
+          "A column of denser water weighs more than an equally tall and wide column of less dense water.",
+          "At equal depths under equal air pressure, denser water produces higher pressure.",
+          "In water of uniform density, doubling depth doubles the extra pressure from the water."
+        ],
+        "s3": [
+          "In seawater, each ten meters of depth adds roughly one atmosphere, about 100,000 pascals.",
+          "Absolute pressure is total pressure measured from zero pressure in a perfect vacuum.",
+          "At ten meters underwater, absolute pressure is roughly two atmospheres when surface air pressure is one atmosphere.",
+          "If a submersible keeps its cabin near surface air pressure, its hull faces more pressure outside than inside.",
+          "That difference grows as the vehicle descends."
+        ],
+        "s4": [
+          "Gauge pressure is the pressure you get after subtracting the surrounding air pressure.",
+          "A simple gauge can use a clear tube bent into a U and partly filled with liquid.",
+          "Keep one end open to the air as a reference.",
+          "Greater pressure at the other end pushes the liquid lower on that side.",
+          "The vertical gap between the two liquid levels shows the size of the pressure difference."
+        ],
+        "s5": [
+          "Pressure can change the shape of proteins, molecules that do many jobs in cells.",
+          "Some fish carry a small molecule that helps their proteins keep working under pressure.",
+          "Researchers measured unusually high amounts of that molecule in snailfish caught at 7,000 meters.",
+          "Those measurements helped researchers estimate how deep bony fish might survive.",
+          "That estimate is not a direct measurement of the deepest depth any fish can live at."
+        ]
+      },
+      "words": {
+        "hydrostatic pressure": "Push per unit area from a liquid or gas at rest",
+        "pascal": "Unit of pressure equal to one newton per square meter",
+        "density": "Mass in a given amount of space",
+        "absolute pressure": "Pressure compared with a perfect vacuum",
+        "gauge pressure": "Pressure measured relative to the surrounding air pressure"
+      },
+      "quiz": [
+        {"q": "Two windows have equal areas, but one is deeper in the same tank. Which feels more force?", "choices": ["The shallower window", "The deeper window", "Both feel equal force"], "answer": 1, "why": "The areas match, so higher pressure at the deeper window gives it a greater force."},
+        {"q": "At the same depth, which tank has higher pressure if both have the same air pressure above them?", "choices": ["The wider freshwater tank", "Both have equal pressure", "The narrower tank of denser salt water"], "answer": 2, "why": "The denser water weighs more per volume, creating more pressure at the same depth."},
+        {"q": "A submerged vessel has lower pressure inside than outside. If its cabin pressure drops at the same depth, what happens to the difference?", "choices": ["The difference grows", "The difference shrinks", "The difference stays the same"], "answer": 0, "why": "Outside pressure holds steady, but the opposing pressure inside gets smaller."},
+        {"q": "Both ends of a U-shaped gauge start at equal pressure. What happens to the liquid levels if pressure rises at one end?", "choices": ["The levels stay equal but both rise", "The levels separate", "The levels stay equal but both fall"], "answer": 1, "why": "The higher pressure pushes its side down and forces the other side up."},
+        {"q": "What would best test a proposed depth limit for bony fish?", "choices": ["Measure water pressure alone at the proposed limit", "Count fish at the sea surface", "Look for living fish below the proposed limit"], "answer": 2, "why": "A fish living deeper would directly challenge the proposed limit."}
+      ],
+      "howWeKnow": [
+        "The OpenStax diagrams show how a pressure difference holds the two sides of a liquid gauge at different heights.",
+        "The snailfish study used chemical measurements from fish caught at known depths to estimate a possible depth limit."
+      ],
+      "openQuestion": "What besides pressure sets the deepest habitat that different species of snailfish can occupy?",
+      "sources": [
+        {"title": "OpenStax: Fluids, Density, and Pressure", "url": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure"},
+        {"title": "OpenStax: Measuring Pressure", "url": "https://openstax.org/books/university-physics-volume-1/pages/14-2-measuring-pressure"},
+        {"title": "NOAA: How does pressure change with ocean depth?", "url": "https://oceanservice.noaa.gov/facts/pressure.html"},
+        {"title": "Yancey and colleagues: Marine fish may be biochemically constrained from inhabiting the deepest ocean depths (abstract)", "url": "https://api.crossref.org/works/10.1073/pnas.1322003111"}
+      ]
+    }
+  },
+  "archimedes-principle": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Lower a spoon into a clear cup that is only half full.",
+          "The part under water takes up space that water had filled.",
+          "We say the spoon displaces water because it moves the water aside.",
+          "The water level rises to make room for the spoon."
+        ],
+        "s2": [
+          "Water presses harder against the bottom of a submerged block than against its top.",
+          "That difference gives the block an upward push called buoyancy.",
+          "The upward push matches the weight of the water the block moves aside.",
+          "A heavy block can still sink if its weight is greater than that push."
+        ],
+        "s3": [
+          "A lump of modeling clay usually sinks in water.",
+          "Shape the same clay into a hollow bowl and it can float.",
+          "The bowl can push aside more water before water reaches its rim.",
+          "The extra space helps the bowl get enough upward push to hold up its weight."
+        ],
+        "s4": [
+          "Imagine hanging a small stone from a spring scale that measures its pull.",
+          "Lower the stone under water without letting it rest on the bottom.",
+          "Once the stone is still, the scale shows a smaller pull.",
+          "Water now holds up part of the stone's weight."
+        ],
+        "s5": [
+          "A floating boat moves aside just enough water to match its weight.",
+          "Put a pebble in the boat and the boat gets heavier.",
+          "The boat settles lower and displaces more water.",
+          "It can stay afloat if the rim still keeps the water out."
+        ]
+      },
+      "words": {
+        "displaces": "Takes space and moves water or something else aside",
+        "buoyancy": "Upward support from a liquid or gas",
+        "spring scale": "A tool that measures a pull by how far a spring stretches"
+      },
+      "quiz": [
+        {"q": "Why can a clay bowl float when the same clay in a lump sinks?", "choices": ["Shaping the clay makes it lighter", "The bowl can move aside more water before going under", "The clay stops pushing down on the water"], "answer": 1, "why": "The hollow shape can move aside enough water to support the clay's weight."},
+        {"q": "Why does the scale show less pull when a hanging stone is under water?", "choices": ["The stone loses some clay or rock", "The stone takes up less space", "The water supports some of its weight"], "answer": 2, "why": "The water pushes upward, so the scale does not have to pull as hard."},
+        {"q": "What happens when you put a small pebble in a boat that stays afloat?", "choices": ["The boat moves aside more water", "The boat moves aside less water", "The boat moves aside the same amount of water"], "answer": 0, "why": "The heavier boat sits deeper until the added upward push balances the extra weight."},
+        {"q": "What if an object weighs more than the water it moves aside when fully covered?", "choices": ["It floats higher", "It sinks", "It hangs at the same depth"], "answer": 1, "why": "Its downward weight is greater than the upward push."}
+      ],
+      "howWeKnow": [
+        "OpenStax explains why a hanging object pulls less on a scale when water supports it.",
+        "It shows how the missing pull can be compared with the weight of displaced water."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax: Archimedes' Principle and Buoyancy", "url": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Displacement is the moving aside of a liquid or gas to make room for something else.",
+          "A fully submerged block displaces a volume of water equal to the block's volume.",
+          "A floating block displaces only as much water as its underwater part takes up.",
+          "A buoyant force is the overall upward push from the surrounding liquid or gas.",
+          "Archimedes' principle connects that force to the weight of the displaced material."
+        ],
+        "s2": [
+          "Pressure increases with depth in still water.",
+          "Water therefore pushes harder on the bottom of a submerged cube than on its top.",
+          "The water's sideways pushes on opposite faces cancel each other.",
+          "The remaining upward force equals the weight of the water the cube replaces.",
+          "In freshwater, replacing one liter gives an upward force of about ten newtons near Earth's surface."
+        ],
+        "s3": [
+          "Density is mass divided by volume, or how much matter fits into a given space.",
+          "A hollow boat occupies much more space than its building material alone.",
+          "That extra space lowers the boat's average density as long as it holds air instead of water.",
+          "The boat can float when its average density is lower than the water's.",
+          "A boat at rest floats lower when cargo adds weight.",
+          "The deeper position lets it displace enough extra water to balance that new weight."
+        ],
+        "s4": [
+          "Apparent weight is the force a scale reads, which can differ from the object's weight.",
+          "Imagine recording the scale reading for a stone hanging in air.",
+          "Record the reading again with the stone fully underwater and clear of the container.",
+          "Subtract the underwater reading from the reading in air to estimate the upward force from water.",
+          "Compare your result with the weight of water that spilled from a brimful container as the stone entered.",
+          "A cup rim that holds extra water could make the spill measurement too small."
+        ],
+        "s5": [
+          "A coating of living things can change the average density of a tiny plastic fragment at sea.",
+          "Researchers used a computer model to explore how those coatings affect the fragments' motion.",
+          "In the model, some fragments repeatedly sank and rose instead of staying at one depth.",
+          "That outcome depended on the size and density of the plastic.",
+          "Field measurements are needed to see how often that pattern happens outside the model."
+        ]
+      },
+      "words": {
+        "displacement": "Moving water, air, or another fluid aside",
+        "buoyant force": "The net upward push from a liquid or gas",
+        "density": "Mass divided by volume",
+        "apparent weight": "The weight a scale seems to show when other forces also act"
+      },
+      "quiz": [
+        {"q": "Two same-sized cubes are held fully underwater. One is heavier. How do their upward forces compare?", "choices": ["The lighter cube gets a greater force", "The heavier cube gets a greater force", "Both get the same force"], "answer": 2, "why": "Both cubes displace the same volume of the same water."},
+        {"q": "A boat moves from a freshwater lake to denser seawater without changing its cargo. What happens?", "choices": ["It floats higher in the seawater", "It floats lower in the seawater", "Its underwater volume stays the same"], "answer": 0, "why": "In denser water, the boat displaces less volume to match its weight."},
+        {"q": "A stone touches the bottom during the underwater weighing. How will the calculated upward force from water probably compare with the actual one?", "choices": ["It will be too small", "It will be too large", "It will be unchanged"], "answer": 1, "why": "The bottom supports part of the stone, so the drop in the reading includes more than water's push."},
+        {"q": "A floating fragment gets a coating that increases its average density above seawater's. What should happen in calm water?", "choices": ["It should float higher", "It should stay at the same height", "It should tend to sink"], "answer": 2, "why": "Even when fully underwater, it weighs more than the seawater it displaces."},
+        {"q": "Which evidence would best test whether coated fragments repeatedly rise and sink in the ocean?", "choices": ["Track individual coated fragments at different depths over time", "Collect a single sample at the surface", "Measure the density of uncoated plastic in a lab"], "answer": 0, "why": "Tracking motion over time can reveal repeated depth changes for the same fragments."}
+      ],
+      "howWeKnow": [
+        "OpenStax compares the forces on a submerged object with the forces on water that would occupy the same space.",
+        "The plastic study used a model of coating growth and ocean conditions, so its depth patterns are predictions."
+      ],
+      "openQuestion": "How often do tiny plastic fragments rise again after coatings of living things make them sink in the open ocean?",
+      "sources": [
+        {"title": "OpenStax: Archimedes' Principle and Buoyancy", "url": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy"},
+        {"title": "Kooi and colleagues: Ups and Downs in the Ocean (abstract)", "url": "https://api.crossref.org/works/10.1021/acs.est.6b04702"}
+      ]
+    }
+  },
+  "surface-tension": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A raindrop on a waxy leaf often looks more like a bead than a puddle.",
+          "A round bead exposes less water to the air than a thin spread does.",
+          "If the surface grabs the water strongly, the drop can spread instead.",
+          "That is why equal drops can look different on different materials."
+        ],
+        "s2": [
+          "Molecules are the tiny pieces that make up water.",
+          "Water molecules tug on their neighbors.",
+          "The water surface is harder to stretch because the molecules attract one another.",
+          "Surface tension is the name for that resistance to stretching."
+        ],
+        "s3": [
+          "A water strider is an insect that can stand on a pond.",
+          "Its long legs spread its weight across several places on the water.",
+          "Its legs do not get wet easily, so the feet can make shallow dents.",
+          "The pull along the bent surface helps support the insect."
+        ],
+        "s4": [
+          "Put a drop of plain water onto a piece of wax paper.",
+          "Place an equal drop of water mixed with a little dish soap nearby.",
+          "Look at both drops from the side and compare their shapes.",
+          "Soap lowers surface tension, so the soapy drop may spread farther."
+        ],
+        "s5": [
+          "Adhesion is the pull between water and another material.",
+          "You can see adhesion when a drop clings to a window.",
+          "On clean glass, water often spreads wider than it does on wax paper.",
+          "In both places, water molecules still pull on each other."
+        ]
+      },
+      "words": {
+        "molecules": "Tiny pieces that make up substances such as water",
+        "surface tension": "A liquid surface's resistance to being stretched",
+        "water strider": "An insect that can stand and move on water",
+        "adhesion": "Attraction between different materials"
+      },
+      "quiz": [
+        {"q": "What helps a small plain water drop stay rounded on wax paper?", "choices": ["The wax pulls strongly on the edge of the drop", "The drop sinks into the paper", "Water molecules pull on one another"], "answer": 2, "why": "Their attraction makes it harder to stretch the drop's surface."},
+        {"q": "Which would help a water strider stand on water?", "choices": ["Spreading its weight over several feet", "Putting all its weight on one foot", "Having feet that soak up water"], "answer": 0, "why": "Spreading its weight means less push at each spot."},
+        {"q": "What change in surface tension could help a soapy drop spread farther than a plain drop?", "choices": ["The soap raises surface tension", "The soap lowers surface tension", "The soap leaves surface tension unchanged"], "answer": 1, "why": "A soapy water surface resists stretching less than a plain water surface."},
+        {"q": "What explains why clean glass and wax paper can make equal drops look different?", "choices": ["The drops have different amounts of water", "Water has no surface tension on glass", "Water sticks to each material differently"], "answer": 2, "why": "The surface beneath a drop affects how far the water spreads."}
+      ],
+      "howWeKnow": [
+        "The USGS describes how a water strider's feet interact with the pond surface.",
+        "OpenStax lists lower measured surface tension for typical soapy water than for plain water."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "USGS: Surface Tension and Water", "url": "https://www.usgs.gov/water-science-school/science/surface-tension-and-water"},
+        {"title": "USGS: Adhesion and Cohesion of Water", "url": "https://www.usgs.gov/special-topics/water-science-school/science/adhesion-and-cohesion-water"},
+        {"title": "OpenStax: Cohesion and Adhesion in Liquids", "url": "https://openstax.org/books/college-physics-2e/pages/11-8-cohesion-and-adhesion-in-liquids-surface-tension-and-capillary-action"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "The boundary where two materials meet, such as water and air, is an interface.",
+          "Water molecules deep inside a drop have water neighbors in all directions.",
+          "Molecules at the interface have fewer water neighbors.",
+          "Cohesion is the attraction between molecules of the same substance.",
+          "Because of cohesion, bringing more water molecules to the interface takes energy.",
+          "Surface tension is the force per unit length that resists stretching the surface."
+        ],
+        "s2": [
+          "An almost spherical drop has a small surface area for the amount of water it contains.",
+          "Gravity matters more for larger drops because weight increases faster with size than the pull from surface tension.",
+          "Adhesion is the attraction between different materials, such as water and glass.",
+          "On clean glass, adhesion helps water spread into a wider drop.",
+          "On wax, water tends to bead up because it is less strongly attracted to the surface."
+        ],
+        "s3": [
+          "Water striders have hydrophobic legs, meaning water does not spread easily over them.",
+          "The insect's long legs spread its weight across the surface.",
+          "The surface curves down where a leg pushes on it.",
+          "Surface tension pulls along the sloping water surface beside the leg.",
+          "That pull has an upward part that helps support the insect."
+        ],
+        "s4": [
+          "A surfactant is a substance that collects at a boundary and can lower surface tension.",
+          "Dish soap contains surfactants.",
+          "Compare equal drops of plain water and lightly soapy water on the same sheet of wax paper.",
+          "Look from the side to compare how flat the drops become.",
+          "Repeat the comparison with fresh spots to avoid leaving soap under a plain drop.",
+          "Drop shape depends on adhesion as well as surface tension, so this comparison does not measure surface tension directly."
+        ],
+        "s5": [
+          "At 20 degrees Celsius, pure water has a surface tension of about 73 millinewtons per meter.",
+          "A millinewton is one thousandth of a newton, a unit of force.",
+          "The OpenStax table lists about 37 millinewtons per meter for a typical soapy mixture.",
+          "That example does not predict an exact value for every soap mixture.",
+          "Even without soap, a change in water temperature can change surface tension."
+        ]
+      },
+      "words": {
+        "interface": "The boundary where two materials meet",
+        "cohesion": "Attraction between parts of the same substance",
+        "surface tension": "Force per unit length that resists expanding a liquid surface",
+        "adhesion": "Attraction between different materials",
+        "hydrophobic": "Not easily wetted by water",
+        "surfactant": "A substance that gathers at a boundary and can lower surface tension"
+      },
+      "quiz": [
+        {"q": "A small and a large drop rest on the same waxy surface. Which is more likely to flatten under its own weight?", "choices": ["The larger drop", "The smaller drop", "Both will flatten equally"], "answer": 0, "why": "Gravity has a greater effect relative to surface tension for a larger drop."},
+        {"q": "Equal plain water drops look different on clean glass and wax at the same temperature. Which explanation fits best?", "choices": ["Cohesion within the water is stronger on glass", "Adhesion differs between the two materials", "The drops weigh different amounts"], "answer": 1, "why": "The water meets different solid surfaces, so its attraction to the material underneath changes."},
+        {"q": "Why might a patch of low surface tension make standing harder for a water strider?", "choices": ["The insect suddenly weighs more", "The water pushes its feet higher for the same bend", "The surface pulls upward less for the same bend"], "answer": 2, "why": "At a given slope and contact length, weaker surface tension means less upward pull."},
+        {"q": "Which change would best isolate the effect of soap in the drop comparison?", "choices": ["Use equal volumes at the same temperature on fresh spots of the same material", "Put plain water on wax and soapy water on glass", "Compare a cold plain drop with a warm soapy drop"], "answer": 0, "why": "Keeping the volume, temperature, and surface alike makes the soap the main difference."},
+        {"q": "Why should you avoid using the listed value for soapy water as an exact prediction for your mixture?", "choices": ["Surface tension has no units", "A different soap amount or kind can change the value", "The value applies only to plain water"], "answer": 1, "why": "The table describes a typical mixture, not every combination of soap and water."}
+      ],
+      "howWeKnow": [
+        "USGS uses observations of water striders to explain how water repellent feet and body weight distribution help them stay above water.",
+        "OpenStax compares measured values for water at several temperatures and gives a separate value for a typical soapy mixture."
+      ],
+      "openQuestion": "How much do natural surface films that gather in different parts of a pond affect where water striders can stand?",
+      "sources": [
+        {"title": "USGS: Surface Tension and Water", "url": "https://www.usgs.gov/water-science-school/science/surface-tension-and-water"},
+        {"title": "USGS: Adhesion and Cohesion of Water", "url": "https://www.usgs.gov/special-topics/water-science-school/science/adhesion-and-cohesion-water"},
+        {"title": "OpenStax: Cohesion and Adhesion in Liquids", "url": "https://openstax.org/books/college-physics-2e/pages/11-8-cohesion-and-adhesion-in-liquids-surface-tension-and-capillary-action"}
+      ]
+    }
+  },
+  "wave-patterns": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Imagine a floating leaf on a quiet pond as a ripple reaches it.",
+          "The crest is the highest part of the ripple.",
+          "The crest lifts the leaf as it passes.",
+          "The leaf comes back down while the crest keeps going."
+        ],
+        "s2": [
+          "Tap the water and the patch beneath your finger starts to move.",
+          "Moving water sets nearby water in motion.",
+          "The change in water height spreads outward from the tap.",
+          "The wave carries energy from the tap even though most water stays nearby."
+        ],
+        "s3": [
+          "Wind can pass energy to water and make waves.",
+          "A wave can keep going beyond the windy part of a lake.",
+          "Look for the trough, or low part, between two crests.",
+          "A float rides lower when a trough goes by."
+        ],
+        "s4": [
+          "Float a small piece of cork in a shallow tray of still water.",
+          "Tap the surface gently near one end of the tray.",
+          "Compare the cork's motion with the motion of a crest.",
+          "The cork may drift a little, but the crest travels on beyond it."
+        ],
+        "s5": [
+          "Waves can travel in air as well as water.",
+          "A speaker shakes nearby air as it plays a note.",
+          "A sound wave is a traveling pattern of pushes in the air.",
+          "The air near the speaker does not have to travel all the way to you."
+        ]
+      },
+      "words": {
+        "crest": "The highest part of a wave",
+        "trough": "The lowest part of a wave",
+        "sound wave": "A moving pattern of squeezes and releases that can carry sound"
+      },
+      "quiz": [
+        {"q": "What could show that a wave travels farther than the water near the surface?", "choices": ["A crest passes a leaf that mostly bobs in place", "A leaf drifts along beside a crest at the same speed", "A leaf drifts when the water is flat"], "answer": 0, "why": "The crest keeps traveling even though the leaf makes mostly local movements."},
+        {"q": "Why can a wave lift a leaf that is far from where a drop landed?", "choices": ["The drop makes wind that pushes the leaf up", "The wave brings energy to the leaf", "The same drop of water slides all the way under the leaf"], "answer": 1, "why": "The motion spreads from one part of the water to the next."},
+        {"q": "When will a float ride lowest as a small wave goes past?", "choices": ["At the crest", "Halfway up the front of the wave", "At the trough"], "answer": 2, "why": "The trough is the lowest part of the wave."},
+        {"q": "How can you hear a speaker without feeling a breeze from it?", "choices": ["Changes in pressure travel through nearby air from place to place", "The speaker sends one batch of air straight to your ear", "Sound waits for a gust of wind to carry it"], "answer": 0, "why": "Air can pass along a pattern of pushes without flowing from the speaker to your ear."}
+      ],
+      "howWeKnow": [
+        "OpenStax compares the rise and fall of a floating bird with the wave moving past it.",
+        "NOAA describes wind passing energy into surface waves that can travel across oceans."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax: Traveling Waves", "url": "https://openstax.org/books/university-physics-volume-1/pages/16-1-traveling-waves"},
+        {"title": "NOAA: Why does the ocean have waves?", "url": "https://oceanservice.noaa.gov/facts/wavesinocean.html"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A disturbance is a change from the way things were before, such as a brief lift in a resting rope.",
+          "A wave carries a disturbance away from where it started.",
+          "A piece of tape on a rope moves up and down as a pulse passes.",
+          "The pulse moves along the rope instead of staying beside the tape.",
+          "The pulse carries energy away from the hand that moved the rope."
+        ],
+        "s2": [
+          "A crest is a high point in a wave pattern.",
+          "Wavelength is the distance from one crest to the next in a repeating pattern.",
+          "Frequency is the number of wave cycles that pass a spot each second.",
+          "One cycle per second is one hertz.",
+          "A regularly repeating wave advances one wavelength in the time between successive crests passing a spot.",
+          "If neighboring crests are two meters apart and three pass each second, the crests travel six meters per second."
+        ],
+        "s3": [
+          "A transverse wave makes material move at right angles to the direction the pattern travels.",
+          "A pulse moving along a rope is an example when each part of the rope moves up and down.",
+          "In a longitudinal wave, material moves back and forth along the same line that the pattern travels.",
+          "Sound in air is longitudinal.",
+          "As sound passes, crowded patches of air alternate with patches where the air particles are farther apart."
+        ],
+        "s4": [
+          "Watch a small floating marker as waves pass it in a shallow tray.",
+          "Use a ruler beside the tray to track how far a crest travels.",
+          "Use the same ruler to estimate the marker's horizontal change in position.",
+          "Compare the two distances after the crest has moved past the marker.",
+          "The marker may move forward and back as well as up and down.",
+          "Small drift does not mean that the marker travels with the crest."
+        ],
+        "s5": [
+          "When crests from different wave patterns arrive together, they can briefly make a higher crest.",
+          "A crest arriving with a low part of another wave can instead reduce the total height.",
+          "NOAA describes wave patterns piling up as one possible way to produce an unusually large rogue wave.",
+          "An ocean current running against the waves can also concentrate wave energy.",
+          "Knowing several possible causes does not tell us exactly when the next rogue wave will appear."
+        ]
+      },
+      "words": {
+        "disturbance": "A change from an earlier state, such as a bump on a resting rope",
+        "crest": "A high point in a wave",
+        "wavelength": "Distance between matching points in neighboring cycles, such as two crests",
+        "frequency": "Number of cycles passing one spot each second",
+        "transverse wave": "A wave with local motion at right angles to its travel",
+        "longitudinal wave": "A wave with local motion along the line it travels"
+      },
+      "quiz": [
+        {"q": "Two regular wave patterns pass a marker at the same speed. One has crests closer together. Which sends more crests past each second?", "choices": ["The pattern with wider spacing", "They send equal numbers", "The pattern with closer spacing"], "answer": 2, "why": "At the same speed, closer crests arrive with less time between them."},
+        {"q": "A pulse goes along a rope from left to right while a knot on it moves up and down. Which observation identifies the motion as transverse?", "choices": ["The knot moves across the line of travel", "The pulse can reach the end of the rope", "The knot stays on the rope"], "answer": 0, "why": "The up and down motion is at right angles to the direction the pulse travels."},
+        {"q": "A crest moves 30 centimeters across a tray while a float ends up one centimeter from its starting point. What does this support?", "choices": ["The float moved with the crest all the way", "The wave traveled farther than the float's net shift", "The float could not move sideways at all"], "answer": 1, "why": "A small net shift of the float is different from a crest moving across the tray."},
+        {"q": "Two wave patterns meet, then pass through each other. When would you expect the highest combined crest?", "choices": ["When a crest lines up with a trough", "When one crest has already passed the other", "When both crests line up"], "answer": 2, "why": "Both water heights are above the resting level at that spot, so the rises add."},
+        {"q": "Which comparison would best test whether an opposing current makes large waves more likely?", "choices": ["Measure similar incoming waves with and without an opposing current", "Compare waves only on windy days without measuring currents", "Measure current speeds only after the waves have passed"], "answer": 0, "why": "Keeping incoming waves similar makes it easier to tell what difference the current makes."}
+      ],
+      "howWeKnow": [
+        "OpenStax diagrams compare local motion with the direction a pattern moves in ropes, springs, and water.",
+        "NOAA reviews reports of rogue waves and describes more than one mechanism that could help explain them."
+      ],
+      "openQuestion": "Which features of waves and ocean currents would best help forecasters predict a rogue wave before it forms?",
+      "sources": [
+        {"title": "OpenStax: Traveling Waves", "url": "https://openstax.org/books/university-physics-volume-1/pages/16-1-traveling-waves"},
+        {"title": "NOAA: What is a rogue wave?", "url": "https://oceanservice.noaa.gov/facts/roguewaves.html"}
+      ]
+    }
+  }
+}

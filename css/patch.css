@@ -49,7 +49,7 @@ main[aria-busy=true]::before { content: ""; position: fixed; z-index: 15; left: 
 .btn.dark { background: var(--ink); color: #fff; }
 [data-subject=science] :is(.flood, .quiz-call) .btn.dark { background: var(--sun); color: var(--ink); }
 .btn.next { background: var(--flood); color: var(--on); }
-.btn.more { margin-top: 24px; }
+.more-row { margin-top: 24px; }
 .hear { flex: none; display: grid; place-items: center; width: 56px; height: 56px; padding: 0; border: 3px solid var(--ink); border-radius: 50%; background: #fff; color: var(--ink); }
 @media (hover: hover) { .btn:hover, .hover:hover { background: var(--sun); color: var(--ink); } .hear:hover { background: var(--sun); } }
 .btn:active, .hear:active { transform: scale(.95); }

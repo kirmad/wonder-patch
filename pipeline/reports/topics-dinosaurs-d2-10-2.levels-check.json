@@ -1,0 +1,97 @@
+{
+  "digest": "6f3074d8693f0e3c2643af57d665b4af5764ab5a70c9437472e3278f11e6a4cb",
+  "entries": {
+    "chaoyangsaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Chaoyangsaurus article text (Wikipedia API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Chaoyangsaurus&format=json&formatversion=2"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "The reference supports Ceratopsia membership but reports debate over its precise early branching position; neither level presents it as a direct Triceratops ancestor.",
+        "The roughly one-meter length is a reconstruction estimate, not a complete-skeleton measurement. Tooth anatomy supports a plant-eating interpretation but does not identify particular foods."
+      ],
+      "level1Differences": []
+    },
+    "coahuilaceratops": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Coahuilaceratops article text (Wikipedia API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Coahuilaceratops&format=json&formatversion=2"
+        },
+        {
+          "title": "Stratigraphic Reassessment of the Mexican Chasmosaurine Coahuilaceratops magnacuerna (Diversity, 2024)",
+          "url": "https://mdpi-res.com/d_attachment/diversity/diversity-16-00390/article_deploy/diversity-16-00390.xml"
+        },
+        {
+          "title": "University of Utah discovery announcement (ScienceDaily, 2010)",
+          "url": "https://www.sciencedaily.com/releases/2010/05/100528124513.htm"
+        }
+      ],
+      "fixes": [
+        "Added explicit dating uncertainty in Level 2 and made Level 3's 71.5-70.5-million-year range provisional. The 2024 study gives an approximate range and states that the local outcrops lack exact dates.",
+        "Qualified the reported 503-meter quarry position with the study's warning that folded rocks may repeat parts of the measured sequence.",
+        "Kept the Cerro Huerta reassignment from the 2024 primary study rather than the older formation and age in the 2010 announcement; the older announcement supports only the historical size estimates used here."
+      ],
+      "uncertain": [
+        "The 2024 study supports Cerro Huerta membership using rock types and stratigraphic position, but cautions about precise thicknesses and boundaries.",
+        "Published body lengths of about 4 and 6.7 meters reflect different reconstructions. Missing horn ends prevent direct measurement of complete horn length, and horn function remains interpretive."
+      ],
+      "level1Differences": []
+    },
+    "coronosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Coronosaurus article text (Wikipedia API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Coronosaurus&format=json&formatversion=2"
+        },
+        {
+          "title": "Ryan and Russell's original description abstract (Crossref, 2005)",
+          "url": "https://api.crossref.org/works/10.1139/e05-029"
+        },
+        {
+          "title": "Oldman Formation article text (Wikipedia API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Oldman_Formation&format=json&formatversion=2"
+        }
+      ],
+      "fixes": [
+        "Replaced the original-description citation with the independently read Crossref abstract endpoint and identified its limited scope.",
+        "Added the independently read Oldman Formation reference for the approximate age. Its reported 77.5-76.5-million-year range supports roughly 77 million years, not an exact specimen date."
+      ],
+      "uncertain": [
+        "The original abstract supports diagnostic frill and brow-horn differences. The independently read Coronosaurus article supplies the growth-related spine fusion and the later classification history.",
+        "Frill signaling remains a hypothesis, and accumulated bones do not establish that the animals traveled together. The exact timing of spine development remains an appropriate open question."
+      ],
+      "level1Differences": []
+    },
+    "crittendenceratops": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Crittendenceratops article text (Wikipedia API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Crittendenceratops&format=json&formatversion=2"
+        },
+        {
+          "title": "Horned Dinosaur Crittendenceratops discovered in Arizona (New Mexico Museum of Natural History and Science, 2018)",
+          "url": "https://media.newmexicoculture.org/release/858/"
+        }
+      ],
+      "fixes": [
+        "Specified in Level 2 that the forward-curving hooks occupied the middle of the frill's upper edge, matching the anatomical diagnosis and Level 3."
+      ],
+      "uncertain": [
+        "The museum's roughly 11-foot length converts to about 3.4 meters; it is an estimate, not a complete-skeleton measurement.",
+        "The museum documents lake-margin burial deposits, not habitual swimming or daily habitat use. Frill function and growth variation remain uncertain.",
+        "Level 1's count of two individuals could not be independently confirmed from the readable references. The institutional primary PDF yielded no extractable text, and the author-hosted alternative denied access; neither was used as factual evidence."
+      ],
+      "level1Differences": [
+        "Clarify Level 1's 'middle of its frill' as the middle of its upper edge. The independently read Wikipedia diagnosis locates the forward-curving flanges along the central top margin, not the middle of the frill surface."
+      ]
+    }
+  }
+}

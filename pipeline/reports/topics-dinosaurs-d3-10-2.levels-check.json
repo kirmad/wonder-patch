@@ -1,0 +1,98 @@
+{
+  "digest": "d51a22c1baa7b9c8f39331ad7cab12b47164d62a6f4fd00e196c9b6230f13b28",
+  "entries": {
+    "dineobellator": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "New Dromaeosaurid Dinosaur (Theropoda, Dromaeosauridae) from New Mexico and Biodiversity of Dromaeosaurids at the end of the Cretaceous (Scientific Reports; full text through NCBI BioC)",
+          "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC7099077/unicode"
+        }
+      ],
+      "fixes": [
+        "Qualified the rib interpretation and its survival inference in both levels and the Level 2 quiz: Jasinski and colleagues describe remodeling suggestive of healing but request further confirmation.",
+        "Replaced a definite claim about stiffening projections with the study's more cautious inference of a relatively stiff outer tail.",
+        "Explained that the authors tentatively placed the unhealed claw mark near death, without treating its timing as established.",
+        "Reworked quiz distractors involving feather attachments, gripping and claw proportions to compare relevant anatomical explanations rather than unrelated effects."
+      ],
+      "uncertain": [
+        "Quill knobs support feathers, and the paper estimates 12 to 14 forearm feathers; no feathers or colors are directly preserved.",
+        "The verified 93 percent versus 77 percent claw-attachment proportions support a grip hypothesis, not a measured force; improved turning performance is also inferred.",
+        "The rib's healed-break interpretation and the cause and timing of the claw mark remain tentative in the original study.",
+        "The paper reports differing geological age indications; the levels appropriately retain a broad late Maastrichtian placement rather than a precise numerical age."
+      ],
+      "level1Differences": [
+        "Soften the healed-rib statements in s5 and the second quiz explanation to a possible healed break. The Scientific Reports description calls the remodeling suggestive, and its discussion says further evidence is needed to confirm the proposed pathology."
+      ]
+    },
+    "dinevenator": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Dinevenator, a New Genus of Troodontid Dinosaur from the Late Cretaceous of New Mexico (Fossil Studies)",
+          "url": "https://www.mdpi.com/2813-6284/4/3/21"
+        }
+      ],
+      "fixes": [
+        "Added the naming study's meaningful thickness comparison: about 5 millimeters anteriorly and 10 millimeters posteriorly along the midline suture.",
+        "Revised quiz alternatives about walking, body-size estimation, reassignment and variation to distinguish skeletal comparisons from unsupported inferences."
+      ],
+      "uncertain": [
+        "The naming study supports a distinct troodontid from one nearly complete, 62-millimeter left frontal, dated to approximately 73.4 to 73.0 million years ago.",
+        "Body length, diet and locomotor details cannot be established from this specimen; its two-legged posture is inferred from relatives.",
+        "Relationships among robust-skulled troodontids differ between analyses in the study, so the text does not claim a settled closest relative."
+      ],
+      "level1Differences": []
+    },
+    "dromaeosauroides": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Dromaeosauroides: discovery, description, classification and palaeoenvironment (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Dromaeosauroides"
+        }
+      ],
+      "fixes": [
+        "Made the usual dromaeosaurid assignment explicit, defined it at first use in Level 3 and added the term to its glossary.",
+        "Added the documented disagreement over whether isolated teeth diagnose a distinct species and noted that similar teeth can occur outside the raptor family.",
+        "Reframed the unresolved question so that it tests raptor membership and distinct identity rather than presupposing both.",
+        "Improved quiz distractors and avoided implying that nearby fish fossils alone demonstrate either shared living conditions or a particular meal."
+      ],
+      "uncertain": [
+        "The independently read account supports the 2000 and 2008 discoveries, 2003 naming, preserved lengths of 21.7 and about 15 millimeters, and approximately six denticles per millimeter on the holotype.",
+        "The account documents competing assessments of tooth-based identification; more skeletal evidence is needed to establish identity and relationships confidently.",
+        "Fish-bearing coprolites cannot be securely attributed to this dinosaur; turtles are another proposed producer."
+      ],
+      "level1Differences": [
+        "Clarify s1's collective wording about the first dinosaur fossils: the account identifies the tooth found in 2000 as Denmark's first dinosaur discovery and records the second tooth separately in 2008.",
+        "Extend s5's identification caveat explicitly to the summary and s2's assumed raptor membership. The account's classification section describes both indeterminate-dromaeosaur interpretations and warnings about similar teeth in other theropods; feather expectations depend on the raptor assignment."
+      ]
+    },
+    "epidexipteryx": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A bizarre Jurassic maniraptoran from China with elongate ribbon-like feathers (Nature abstract through Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:18948955%20AND%20SRC:MED&format=json&resultType=core"
+        },
+        {
+          "title": "Epidexipteryx: anatomy, classification and palaeobiology (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Epidexipteryx"
+        }
+      ],
+      "fixes": [
+        "Added its usual scansoriopterygid family assignment with a first-use explanation and matching Level 3 glossary term.",
+        "Replaced Level 3's paper-length comparison with the reported skeletal length of approximately 25 centimeters, explicitly excluding tail feathers.",
+        "Replaced the inaccessible publisher citation with the original abstract actually read through Europe PMC; retained the independently read Wikipedia source for detailed anatomy and later classification history.",
+        "Reworked quiz alternatives about displays, growth, feather interpretation and gliding to emphasize relevant competing explanations."
+      ],
+      "uncertain": [
+        "The original abstract confirms two pairs of long tail feathers and the absence of limb contour feathers for flight; it does not demonstrate gliding.",
+        "Display function remains an interpretation, and no gliding membrane is established for the named specimen.",
+        "The Wikipedia classification account reports changing evolutionary placements and Cau's 2024 proposal that the specimen represents a more mature Epidendrosaurus; the levels present this as a proposal, not consensus.",
+        "The Jurassic age remains approximate. Detailed anatomy and later synonymy were checked against Wikipedia because the original publisher full text returned an access challenge; its abstract was independently read through Europe PMC."
+      ],
+      "level1Differences": []
+    }
+  }
+}

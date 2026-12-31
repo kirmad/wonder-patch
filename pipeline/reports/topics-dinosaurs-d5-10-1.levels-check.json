@@ -1,0 +1,109 @@
+{
+  "digest": "ed440bcace08642b5d89a4ae04259d3f4fc11fc2dff7aa9320d21df229b7c440",
+  "entries": {
+    "panamericansaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Panamericansaurus (Wikipedia; independently read through the plaintext API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Panamericansaurus"
+        },
+        {
+          "title": "Panamericansaurus occurrence and original-description reference (Paleobiology Database)",
+          "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Panamericansaurus&show=loc,strat,ref"
+        }
+      ],
+      "fixes": [
+        "Softened the feeding limitation: absent teeth reduce feeding evidence rather than making every feeding inference impossible. The Wikipedia specimen inventory contains no skull or teeth.",
+        "Replaced weak quiz distractors with competing interpretations of bone comparisons, reconstruction proportions, and feeding reach.",
+        "Verified the five tail vertebrae, sacral vertebra, 123-centimeter humerus, 2003 discovery, 2010 description, and estimated eleven-meter length against the specimen summary; the database independently confirms the Allen Formation locality."
+      ],
+      "uncertain": [
+        "Eleven meters is an estimate for the incomplete individual, not a measured complete skeleton or a species-wide size limit.",
+        "The resemblance to Aeolosaurus supports a proposed relationship, not certainty about its closest relative; the missing skull also limits feeding reconstruction."
+      ],
+      "level1Differences": []
+    },
+    "pitekunsaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Pitekunsaurus macayai: original description (Filippi and Garrido, 2008)",
+          "url": "https://www.scielo.org.ar/scielo.php?script=sci_arttext&pid=S0002-70142008000300005"
+        },
+        {
+          "title": "Pitekunsaurus (Wikipedia; independently read through the plaintext API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Pitekunsaurus"
+        }
+      ],
+      "fixes": [
+        "Qualified the Level 2 tail-joint inference because the original description reports disarticulated bones, not an intact tail sequence.",
+        "Improved quiz distractors about neck identification, shared tail features, and what a jaw preserves.",
+        "Checked the grooves, braincase, frontal, single tooth, four neck and four tail vertebrae, right ulna, incomplete femur, six-kilometer locality, and floodplain interpretation against the original description.",
+        "Confirmed that limited dispersal, compatible bone sizes and shapes, and absence of duplicate parts support the authors' single-individual interpretation."
+      ],
+      "uncertain": [
+        "The authors inferred that the separated bones belonged to one individual; their association is evidence, not an articulated skeleton.",
+        "One tooth cannot establish the complete tooth arrangement or identify particular food plants. A shared tail pattern alone does not establish an exclusive close relationship with Rinconsaurus."
+      ],
+      "level1Differences": []
+    },
+    "protognathosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Protognathosaurus (Wikipedia; independently read through the plaintext API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Protognathosaurus"
+        },
+        {
+          "title": "Protognathosaurus occurrence at Dashanpu (Paleobiology Database)",
+          "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Protognathosaurus&show=loc,strat,ref"
+        },
+        {
+          "title": "Protognathosaurus name authorship and reference (Paleobiology Database)",
+          "url": "https://paleobiodb.org/data1.2/taxa/single.json?name=Protognathosaurus&show=attr,ref"
+        }
+      ],
+      "fixes": [
+        "Clarified that the jaw was assigned to a sauropod, rather than describing the fossil fragment itself as a whole dinosaur.",
+        "Separated the generally reported Middle Jurassic age from the database's broader locality range; a quarry-level range does not precisely date this jaw.",
+        "Revised the tooth-count question so its explanation distinguishes preserved positions from retained working teeth without implying replacements exclude working teeth.",
+        "Replaced weak distractors in questions about tooth renewal, diagnostic counts, and assigning isolated neck bones.",
+        "Verified the front left dentary, eighteen tooth positions, developing replacement teeth, 1988 description, 1991 replacement name, beetle-name conflict, and doubtful-name treatment."
+      ],
+      "uncertain": [
+        "Most researchers regard the name as a nomen dubium; the fragment may not reliably distinguish a separate dinosaur.",
+        "Wikipedia reports a Middle Jurassic, Bathonian-Callovian jaw; the database assigns the broader Dashanpu locality a Bajocian-Oxfordian range. This is a difference in dating scope, not evidence that Level 1's Middle Jurassic statement is wrong.",
+        "Replacement teeth demonstrate tooth renewal but do not determine its rate or identify the animal's particular food plants."
+      ],
+      "level1Differences": []
+    },
+    "punatitan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Two Late Cretaceous sauropods reveal titanosaurian dispersal across South America (Hechenleitner and colleagues, 2020; archived full text)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7591563/fullTextXML"
+        },
+        {
+          "title": "Looking for dinosaurs in the Andes of Argentina (Hechenleitner, 2020)",
+          "url": "https://communities.springernature.com/posts/looking-for-dinosaurs-in-the-andes-of-argentina"
+        }
+      ],
+      "fixes": [
+        "Replaced the inaccessible publisher full-text link with the independently read Europe PMC full-text archive of the same original paper.",
+        "Clarified that shell comparisons support titanosaurs as a group but do not identify Punatitan as the egg producer.",
+        "Made the separation between lower egg-bearing horizons and the higher skeleton explicit, avoiding an assumption that this individual and the eggs were contemporaneous.",
+        "Defined pores before describing their observed straight shape and retained the measured mean shell thickness of 1.67 millimeters with n = 30.",
+        "Improved flood-burial and egg-attribution distractors; explained that each egg-bearing layer may combine multiple nesting episodes.",
+        "Verified thirteen articulated tail vertebrae, the tentatively identified fifth tail position, partial neck and hip material, two back vertebrae, the 170-meter stratigraphic position, and at least three egg-bearing horizons."
+      ],
+      "uncertain": [
+        "The paper's first preserved tail position is tentative; the text retains that qualification.",
+        "No identified embryo ties these eggs to Punatitan. Other titanosaurs occurred in the area, and the egg horizons lie below the known skeleton.",
+        "The authors caution that each egg-bearing layer may be a time-averaged assemblage; three horizons do not establish exactly three nesting seasons."
+      ],
+      "level1Differences": []
+    }
+  }
+}

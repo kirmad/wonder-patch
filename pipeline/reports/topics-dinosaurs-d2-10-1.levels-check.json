@@ -1,0 +1,112 @@
+{
+  "digest": "0aa48193b2e50a41fd855d6adbddeec890bd606572d91b330c50d239869efa71",
+  "entries": {
+    "avaceratops": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Avaceratops: discovery, anatomy and classification (Wikipedia, read through MediaWiki extracts)",
+          "url": "https://en.wikipedia.org/wiki/Avaceratops"
+        },
+        {
+          "title": "Hedrick and colleagues: Filling in Gaps in the Ceratopsid Histologic Database (research abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A30773832&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Used the histology paper's 2020 journal publication year, consistent with its Europe PMC record; the record also carries a 2019 copyright.",
+        "Replaced the mixed-species abstract query with the independently read Avaceratops record and removed an unused comparative source.",
+        "Revised quiz distractors to compare relevant evidence and interpretations while retaining the verified answer positions."
+      ],
+      "uncertain": [
+        "The roughly 2.3-meter estimate applies to the growing reference individual, not a confirmed adult; the larger skull's assignment remains disputed, as the Avaceratops account explains.",
+        "Damage prevents certainty about a small frill opening, and the reference specimen lacks brow horn cores; both limits remain explicit.",
+        "Plant eating is supported by ceratopsian anatomy and relationships, but particular food plants are possibilities rather than direct dietary evidence."
+      ],
+      "level1Differences": []
+    },
+    "bravoceratops": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Bravoceratops: skull preservation and competing interpretations (Wikipedia, read through MediaWiki extracts)",
+          "url": "https://en.wikipedia.org/wiki/Bravoceratops"
+        },
+        {
+          "title": "Wick and Lehman: A new ceratopsian dinosaur from the Javelina Formation (research abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A23728202&format=json&resultType=core"
+        },
+        {
+          "title": "Fowler and Freedman Fowler: Transitional evolutionary forms in chasmosaurine ceratopsid dinosaurs (full text and supplementary figure caption)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7278894/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Replaced the mixed-species abstract query with the independently read original Bravoceratops description.",
+        "Improved quiz distractors to test skull reconstruction, shared traits and river-deposit evidence rather than unrelated changes in rock age or bone growth."
+      ],
+      "uncertain": [
+        "Wick and Lehman's original rear-frill interpretation conflicts with Fowler and Freedman Fowler's anterior-fragment reassignment; later support for validity is summarized in the independently read encyclopedia account.",
+        "A separate genus remains disputed, so neither the original proposed frill horn nor the 2020 rejection of diagnostic features is presented as settled.",
+        "The approximately 70-million-year age is rounded; the scattered, eroded fragments support river transport rather than an intact skull layout."
+      ],
+      "level1Differences": []
+    },
+    "breviceratops": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Breviceratops: accepted specimens, skull features and classification (Wikipedia, read through MediaWiki extracts)",
+          "url": "https://en.wikipedia.org/wiki/Breviceratops"
+        },
+        {
+          "title": "Czepinski: New protoceratopsid specimens improve the age correlation of the Upper Cretaceous Gobi Desert strata (research abstract)",
+          "url": "https://app.pan.pl/article/item/app007012019.html?view=full"
+        }
+      ],
+      "fixes": [
+        "Labeled the independently read Gobi paper page accurately as a research abstract rather than implying full-text access.",
+        "Revised distractors to focus on growth, fossil identification and rock-layer correlation; retained the correct reasoning answers."
+      ],
+      "uncertain": [
+        "The accepted juvenile specimens support the front-tooth and narrow-opening comparisons, but do not establish adult size or the final adult skull shape.",
+        "The Gobi research abstract supports fossil-based relative correlation, not an exact numerical date for Breviceratops; the text retains a later-Campanian assignment without invented precision.",
+        "Beak and tooth anatomy support plant handling, not identification of particular food plants."
+      ],
+      "level1Differences": []
+    },
+    "cerasinops": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Cerasinops: preservation, naming and historical ash-bed dates (Wikipedia, read through MediaWiki extracts)",
+          "url": "https://en.wikipedia.org/wiki/Cerasinops"
+        },
+        {
+          "title": "Appendicular skeleton of Protoceratops andrewsi: comparative morphology and implications for non-ceratopsid ceratopsian locomotion (PeerJ full text)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657679/?report=xml"
+        },
+        {
+          "title": "Updating the Upper Cretaceous Two Medicine Formation of Montana: lithostratigraphic revisions and calibrated dinosaur occurrences (2024 research abstract via Crossref)",
+          "url": "https://api.crossref.org/works/10.1130/B37498.1"
+        }
+      ],
+      "fixes": [
+        "Added counterevidence to bipedal walking at both levels. The comparative study discusses palm-down support from the bent forearm and thigh-to-shin proportions resembling quadrupeds.",
+        "Revised howWeKnow to acknowledge conflicting locomotor evidence instead of presenting only the case for two-legged movement.",
+        "Clarified that the updated 82.4-74.4-million-year dates describe deposition of the entire Two Medicine Formation, not the age range of Cerasinops.",
+        "Replaced the failing Europe PMC full-text endpoint with the independently read PMC version of the same study.",
+        "Improved the within-skeleton comparison question's distractors while preserving its answer key."
+      ],
+      "uncertain": [
+        "The usual gait remains unresolved: proposed bipedal adaptations conflict with features interpreted as supporting quadrupedal movement.",
+        "The approximately 2.5-meter reconstruction includes a missing tail and is not a complete end-to-end fossil measurement.",
+        "The 2024 formation-wide dating abstract does not establish a revised specimen-specific age; historical ash-bed brackets are labeled as earlier estimates."
+      ],
+      "level1Differences": [
+        "Level 1 s3 should acknowledge evidence for four-legged posture, not frame the question solely as whether proposed two-legged walking was usual. The independently read PeerJ study explicitly discusses forearm and hind-limb evidence supporting quadrupedality. Level 1 was not edited.",
+        "Level 1 s4 and its When fact should identify 77-80 million years as a historical approximate ash-bed bracket rather than an independently updated species range. The Cerasinops account reports the older 77-80.2-million-year bracket; the 2024 dating abstract revises formation-wide chronology but cannot supply a replacement species-specific range. Level 1 was not edited."
+      ]
+    }
+  }
+}

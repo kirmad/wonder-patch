@@ -1,0 +1,111 @@
+{
+  "digest": "4624317213048b33a0b9121812de232a8253c05d2c336f2bb537f7bcf613ca5c",
+  "entries": {
+    "malawisaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Gomani (2005): Malawisaurus limb bones and armor",
+          "url": "https://palaeo-electronica.org/2005_1/gomani27/system3.htm"
+        },
+        {
+          "title": "Gomani (2005): skull reconstruction and distinct sauropods in Malawi",
+          "url": "https://palaeo-electronica.org/2005_1/gomani27/discus.htm"
+        },
+        {
+          "title": "Gomani (2005): fossil locality and evidence for the Dinosaur Beds' age",
+          "url": "https://palaeo-electronica.org/2005_1/gomani27/intro.htm"
+        },
+        {
+          "title": "Malawisaurus: discovery and naming history, MediaWiki article extract",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Malawisaurus&format=json&formatversion=2"
+        }
+      ],
+      "fixes": [
+        "Distinguished the 1993 naming of the genus from the species' original description under another name in 1928, as recorded in the independently read MediaWiki extract.",
+        "Added Gomani's locality and dating discussion as direct support for the cautious Early Cretaceous age; retained the verified 190-millimeter osteoderm measurement and titanosaur classification.",
+        "Replaced unexplained Level 2 sauropod wording and improved quiz distractors; the identification question now uses the jaw and tooth differences documented by Gomani."
+      ],
+      "uncertain": [
+        "The Early Cretaceous age remains probable rather than precisely established: Gomani discusses fossil comparisons and dates from nearby volcanic rocks, not a direct date for each fossil.",
+        "The short, tall head is a reconstruction from incomplete skull material, and the number and arrangement of osteoderms remain unknown."
+      ],
+      "level1Differences": []
+    },
+    "mansourasaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Carnegie Museum of Natural History: New Egyptian dinosaur reveals ancient link between Africa and Europe",
+          "url": "https://carnegiemnh.org/press/new-egyptian-dinosaur-reveals-ancient-link-africa-europe/"
+        },
+        {
+          "title": "Mansourasaurus: preserved skeleton, jaw proportions and growth interpretation",
+          "url": "https://en.wikipedia.org/wiki/Mansourasaurus"
+        }
+      ],
+      "fixes": [
+        "Made the museum-supported titanosaur classification explicit in both levels and defined the term at its first appearance.",
+        "Replaced unrelated or implausible quiz distractors with alternatives about plate evidence, growth, proportions and present-day versus ancient surroundings.",
+        "Retained the verified one-third chin proportion, Campanian placement, 2018 naming, osteoderm fragments and unfused shoulder evidence."
+      ],
+      "uncertain": [
+        "The unfused shoulder bones support an immature individual but do not establish the species' maximum adult size.",
+        "Shared skeletal features support connections with Eurasian dinosaurs, but neither source establishes an exact dispersal route; the Level 3 question preserves that uncertainty."
+      ],
+      "level1Differences": []
+    },
+    "maraapunisaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Carpenter (2018): Maraapunisaurus fragillimus, a proposed basal rebbachisaurid from Colorado",
+          "url": "https://giw.utahgeology.org/index.php/giw/article/view/32"
+        },
+        {
+          "title": "Maraapunisaurus: missing specimen, measurement dispute and competing reconstructions",
+          "url": "https://en.wikipedia.org/wiki/Maraapunisaurus"
+        }
+      ],
+      "fixes": [
+        "Applied the reported 1.5-meter height to the preserved vertebral fragment rather than treating it as a directly checkable measurement of an isolated neural spine.",
+        "Used past tense for the lost holotype and made the roughly 30-to-32-meter length explicitly Carpenter's 2018 Limaysaurus-based estimate, not an established body measurement.",
+        "Defined sauropod before explaining the proposed rebbachisaurid relationship, simplified Level 2 comparison language and replaced weak quiz distractors."
+      ],
+      "uncertain": [
+        "The only known specimen is missing, so its dimensions and anatomical details cannot currently be checked against the fossil.",
+        "The original measurement has been disputed, Carpenter defended it, and both classification and total length depend on interpreting the surviving record and selecting comparison animals."
+      ],
+      "level1Differences": []
+    },
+    "maxakalisaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Franca and colleagues (2016): New lower jaw and teeth referred to Maxakalisaurus topai, Europe PMC full text",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4906671/fullTextXML"
+        },
+        {
+          "title": "Maxakalisaurus: naming, original skeletal material and classification",
+          "url": "https://en.wikipedia.org/wiki/Maxakalisaurus"
+        },
+        {
+          "title": "Instituto Socioambiental: Maxakali, self-name and homeland",
+          "url": "https://pib.socioambiental.org/en/Povo:Tikmu%27un_(Maxakali)"
+        }
+      ],
+      "fixes": [
+        "Clarified that the loose teeth came from the same site but were not attached to the lower jaw; the primary article describes them without associated skeletal remains.",
+        "Specified that 8.2 centimeters is the fragment's front-to-back length and included its size among the evidence for the tentative identification.",
+        "Defined genus accurately at first use and explicitly identified Maxakalisaurus as a plant-eating titanosaur in Level 3.",
+        "Replaced blocked PMC page citations with the independently read Europe PMC full-text API; verified the twelve neck bones, single osteoderm and X-ray evidence of replacement teeth.",
+        "Improved distractors and narrowed the skin-bone question so that only one answer concerns missing evidence about the extent of skin covering."
+      ],
+      "uncertain": [
+        "The lower jaw and loose teeth were tentatively assigned to Maxakalisaurus using locality, size and anatomical similarities, not a preserved connection to the named skeleton.",
+        "A single osteoderm does not establish the extent or pattern of the skin bones, and tooth replacement evidence does not identify particular food plants."
+      ],
+      "level1Differences": []
+    }
+  }
+}

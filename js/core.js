@@ -215,18 +215,25 @@ window.WP = window.WP || {};
     const s = subjectOf(p);
     return `<li class="row-item" data-subject="${s}"><a href="${p.href}">${win(p.record, s)}<span><b>${esc(p.name)}</b>${where ? `<em>${esc(nodeOf.get(p)?.name || '')}</em>` : ''}<small>${esc(p.line)}</small>${seen(p) ? `<i class="done">${icon('tick')}Explored</i>` : ''}</span></a>${hear(`${p.name}. ${p.line}`, 'Hear about ' + p.name)}</li>`;
   };
-  // Long lists arrive a part at a time.
-  const lists = [];
+  // Long lists arrive a part at a time. A list a child has opened stays open when they come back to it.
+  const lists = [], opened = {};
+  function moreButtons(id) {
+    const { items, size, at } = lists[id], left = items.length - at;
+    if (left <= 0) return '';
+    return `<div class="row more-row"><button type="button" class="btn" data-more="${id}">${icon('more')}<span>Show more (${left} left)</span></button>${left > size ? `<button type="button" class="btn" data-more="${id}" data-all><span>Show all ${items.length}</span></button>` : ''}</div>`;
+  }
   function rows(items, { size = 24, where = false } = {}) {
     if (!items.length) return '';
-    const id = lists.push({ items, size, where, at: size }) - 1;
-    return `<ul class="rows" id="list-${id}">${items.slice(0, size).map(p => row(p, where)).join('')}</ul>${items.length > size ? `<button type="button" class="btn more" data-more="${id}">${icon('more')}<span>Show more (${items.length - size} left)</span></button>` : ''}`;
+    const id = lists.length, key = `${location.hash}|${id}`, at = Math.max(size, opened[key] || 0);
+    lists.push({ items, size, where, at, key });
+    return `<ul class="rows" id="list-${id}">${items.slice(0, at).map(p => row(p, where)).join('')}</ul>${moreButtons(id)}`;
   }
   function showMore(b) {
-    const l = lists[b.dataset.more], ul = $('#list-' + b.dataset.more), from = ul.children.length;
-    ul.insertAdjacentHTML('beforeend', l.items.slice(l.at, l.at += l.size).map(p => row(p, l.where)).join(''));
-    const left = l.items.length - l.at;
-    if (left > 0) b.querySelector('span').textContent = `Show more (${left} left)`; else b.remove();
+    const id = b.dataset.more, l = lists[id], ul = $('#list-' + id), from = ul.children.length;
+    const to = 'all' in b.dataset ? l.items.length : l.at + l.size;
+    ul.insertAdjacentHTML('beforeend', l.items.slice(l.at, to).map(p => row(p, l.where)).join(''));
+    l.at = opened[l.key] = to;
+    b.closest('.more-row').outerHTML = moreButtons(id);
     ul.children[from]?.querySelector('a').focus({ preventScroll: true });
   }
   // Pages without a place in the tree still get a trail back.

@@ -1,0 +1,118 @@
+{
+  "digest": "3abe9447e75bd02325390b4a63da402abd8bf6322c1e175e0b6815f6ddfd7f14",
+  "entries": {
+    "free-fall-orbits": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NASA: What Is an Orbit?",
+          "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-an-orbit/"
+        },
+        {
+          "title": "NASA: What Is Microgravity?",
+          "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-2/"
+        },
+        {
+          "title": "NOAA Space Weather Prediction Center: Satellite Drag",
+          "url": "https://www.swpc.noaa.gov/impacts/satellite-drag"
+        }
+      ],
+      "fixes": [
+        "Clarified that free fall neglects other significant pushes and pulls, consistent with NASA's gravity-only acceleration explanation.",
+        "Explicitly scoped elliptical repeating paths to a simple gravity model and the straight-path hypothetical to negligible other forces.",
+        "Replaced weak quiz distractors with misconceptions about orbital motion and made the rocket-thrust item a prediction question; retained varied, verified answer positions.",
+        "Verified the roughly 90-minute circuit and approximately 90-percent surface gravity examples against NASA, and storm-enhanced drag against NOAA."
+      ],
+      "uncertain": [
+        "NOAA identifies variable atmospheric drag as a major uncertainty in low-Earth-orbit predictions; exact height loss during an individual storm remains forecast-dependent."
+      ],
+      "level1Differences": []
+    },
+    "magnetic-fields": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax: Magnetic Fields and Magnetic Field Lines",
+          "url": "https://openstax.org/books/college-physics-2e/pages/22-3-magnetic-fields-and-magnetic-field-lines"
+        },
+        {
+          "title": "OpenStax: Magnetic Fields Produced by Currents: Ampere's Law",
+          "url": "https://openstax.org/books/college-physics-2e/pages/22-9-magnetic-fields-produced-by-currents-amperes-law"
+        },
+        {
+          "title": "NOAA: World Magnetic Model",
+          "url": "https://www.ncei.noaa.gov/products/world-magnetic-model"
+        },
+        {
+          "title": "NOAA: Magnetic Declination",
+          "url": "https://www.ngdc.noaa.gov/geomag/declination.shtml"
+        }
+      ],
+      "fixes": [
+        "Qualified Level 2 flat-compass readings and related quiz answers as measurements of the field component along the compass face, matching Level 3 and NOAA's horizontal-component explanation.",
+        "Restricted the glossary's end-based magnetic-pole definition to bar magnets rather than implying every magnet has that shape.",
+        "Changed the field-strength quiz to ask what could reveal a difference: equal directions alone do not guarantee different strengths.",
+        "Improved distractors about field maps and compass corrections; independently confirmed the December 2024 model release, late-2029 validity, and annual model comparisons on NOAA's product page.",
+        "Added the independently read NOAA declination reference to both levels."
+      ],
+      "uncertain": [
+        "NOAA specifies a model validity window and annual performance checks, not one universally reliable forecast horizon for every location."
+      ],
+      "level1Differences": [
+        "Qualify the unqualified needle-direction statements in s2 and quiz item 1: a compass held flat indicates the horizontal field component, not necessarily the complete three-dimensional field direction. NOAA's Magnetic Declination page explicitly explains this distinction; Level 1 remains unchanged."
+      ]
+    },
+    "electromagnets": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax: Ferromagnets and Electromagnets",
+          "url": "https://openstax.org/books/college-physics-2e/pages/22-2-ferromagnets-and-electromagnets"
+        },
+        {
+          "title": "OpenStax: Magnetic Fields Produced by Currents: Ampere's Law",
+          "url": "https://openstax.org/books/college-physics-2e/pages/22-9-magnetic-fields-produced-by-currents-amperes-law"
+        },
+        {
+          "title": "CERN: Pulling Together: Superconducting Electromagnets",
+          "url": "https://home.cern/science/engineering/pulling-together-superconducting-electromagnets"
+        }
+      ],
+      "fixes": [
+        "Removed the unsupported suggestion that loop reinforcement has one uniquely strongest location; OpenStax describes an approximately uniform central region in a long solenoid.",
+        "Added a plain-language explanation of iron-core strengthening through alignment of tiny magnetic regions, supported by OpenStax's domain model.",
+        "Separated the first explanation of resistance from its heating consequence to keep one new idea per Level 3 sentence.",
+        "Replaced implausible quiz distractors with misconceptions about current, remanent magnetism, polarity reversal, and superconducting operating conditions.",
+        "Verified proportionality to current and turn density within the long air-coil model, including the compensating-factor quiz answer; verified CERN's 8.3-tesla figure specifically for main LHC bending magnets."
+      ],
+      "uncertain": [
+        "The references explain present superconducting operation and field limits but do not determine the best material or coil design for future colliders."
+      ],
+      "level1Differences": []
+    },
+    "pressure-and-area": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax: Pressure",
+          "url": "https://openstax.org/books/college-physics-2e/pages/11-3-pressure"
+        },
+        {
+          "title": "Machines: Simulation of Load-Sinkage Relationship and Parameter Inversion of Snow Based on Coupled Eulerian-Lagrangian Method",
+          "url": "https://www.mdpi.com/2075-1702/13/1/8"
+        }
+      ],
+      "fixes": [
+        "Clarified that contact area measures patch size, and defined the newton before the pascal and numerical force examples.",
+        "Rechecked 600 newtons divided by 0.30 and 0.15 square meters as 2,000 and 4,000 pascals, respectively, using OpenStax's normal-force-per-area relation.",
+        "Grounded differing snow responses and the unresolved question in the snow paper's discussion of temperature, crystal structure, and further model testing.",
+        "Improved distractors about hard snow and made the shoe-outline question explicitly test why overestimated area can underestimate pressure.",
+        "Verified the evidence description against the study's force sensor, displacement sensor, circular plates, and load-sinkage measurements; retained the distinction between average and local pressure."
+      ],
+      "uncertain": [
+        "The snow study used particular local snow at about -4 degrees Celsius and slow plate loading; its calibration does not establish universal sinkage predictions for all temperatures, crystal structures, or moving snowshoe steps."
+      ],
+      "level1Differences": []
+    }
+  }
+}

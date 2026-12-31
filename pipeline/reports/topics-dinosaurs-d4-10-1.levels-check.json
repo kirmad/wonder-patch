@@ -1,0 +1,103 @@
+{
+  "digest": "c7ac14485ad8ace42b3999cb37283966bc03c4354cf0c983b73f0cc2f01d7889",
+  "entries": {
+    "losillasaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Losillasaurus article text, independently read through the MediaWiki API",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Losillasaurus&format=json"
+        },
+        {
+          "title": "Royo-Torres and colleagues (2021), Origin and evolution of turiasaur dinosaurs; abstract via Crossref",
+          "url": "https://api.crossref.org/works/10.1093/zoolinnean/zlaa091"
+        }
+      ],
+      "fixes": [
+        "Explained sauropod, turiasaurs, neural spine and formation more clearly at introduction, while preserving the distinction between tooth variation and unproven feeding functions.",
+        "Identified the 143-centimeter humerus as belonging to an individual that had not finished growing, as reported in the independently read article.",
+        "Strengthened reasoning-question distractors and added the independently read primary-study abstract to both levels' sources."
+      ],
+      "uncertain": [
+        "The article gives a Late Jurassic range with a possible Early Cretaceous extension; both levels retain that uncertainty rather than asserting Cretaceous survival.",
+        "The sources support different tooth shapes and positions, but not an exact plant diet or a demonstrated separate function for each shape."
+      ],
+      "level1Differences": []
+    },
+    "lourinhasaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Lourinhasaurus article text, independently read through the MediaWiki API",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Lourinhasaurus&format=json"
+        }
+      ],
+      "fixes": [
+        "Replaced the vague steeper-back statement with the relative upper-front-leg/thigh proportion underlying the posture inference described in the article.",
+        "Clarified that the quiz compares shinbone and fibula lengths within each dinosaur, not absolute leg lengths between different dinosaurs.",
+        "Replaced weak distractors while retaining the distinction between burial environment and living habitat, and between the Alenquer and Porto Dinheiro skeletons."
+      ],
+      "uncertain": [
+        "Posture and feeding height remain inferences from proportions, not observed behavior.",
+        "The article reports close affinity with Camarasaurus and continuing discussion of generic separation; the Level 3 research question remains unresolved."
+      ],
+      "level1Differences": []
+    },
+    "lusotitan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Lusotitan article text, independently read through the MediaWiki API",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Lusotitan&format=json"
+        },
+        {
+          "title": "Mannion and colleagues (2013), Osteology of Lusotitan atalaiensis; primary paper",
+          "url": "https://docentes.fct.unl.pt/omateus/files/mannion_et_al_2013_sauropod_lusotitan_portugal.pdf"
+        }
+      ],
+      "fixes": [
+        "Replaced an unqualified Tithonian age with the late Kimmeridgian through early Tithonian range given in the 2013 paper's locality-and-horizon section.",
+        "Added the usual brachiosaurid classification while retaining the 2013 study's uncertainty about precise evolutionary placement.",
+        "Moved the genus definition before its first use, explained the adjacent Jurassic intervals, and improved reasoning-question distractors."
+      ],
+      "uncertain": [
+        "The approximate two-meter humerus is a reconstructed whole-bone length, not a direct measurement of a complete fossil; the primary paper records only the upper halves.",
+        "The primary paper supports unusual backward-projecting tail processes and generic separation from Brachiosaurus, but its analyses disagree on exact family-tree placement.",
+        "High shoulders could affect reach; neither the known limbs nor the missing skull establish usual feeding height."
+      ],
+      "level1Differences": []
+    },
+    "magyarosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Magyarosaurus article text, independently read through the MediaWiki API",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Magyarosaurus&format=json"
+        },
+        {
+          "title": "Stein and colleagues (2010), Small body size and extreme cortical bone remodeling indicate phyletic dwarfism; full text",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2889090/"
+        },
+        {
+          "title": "Diez Diaz and colleagues (2025), Revision of Romanian sauropod dinosaurs; accepted manuscript",
+          "url": "https://discovery.ucl.ac.uk/id/eprint/10200130/3/Mannion_MS%20Transylvanian%20titanos_accepted.pdf"
+        }
+      ],
+      "fixes": [
+        "Distinguished evidence for small adult size from proof that every sampled individual had finished growing; revised sections, quizzes and evidence summaries accordingly.",
+        "Explained tissue replacement and the absence of a preserved outer growth-ending layer, following the full 2010 paper rather than relying only on its abstract.",
+        "Added the 2025 mass estimates of 660-972 kilograms with explicit specimen scope, instead of an undated general upper limit.",
+        "Added the need to verify bone assignments after the 2025 taxonomic revision, which separated other Romanian titanosaurs and left some previously sampled material unassigned.",
+        "Replaced the abstract-only growth citation with the independently read full text and added the newer primary manuscript."
+      ],
+      "uncertain": [
+        "The 2010 study supports dwarfism but found no preserved external fundamental system marking completed growth; remodeling or preparation could also remove that layer.",
+        "The 2025 revision leaves some bones sampled in 2010, including Groapa Assemblage J, without a confident assignment to Magyarosaurus; the manuscript still supports small-bodied Magyarosaurus.",
+        "Limited food is a possible selective pressure, not a demonstrated sole cause of dwarfism; the evolutionary contribution of island conditions remains unresolved."
+      ],
+      "level1Differences": [
+        "Qualify s5's statement that internal patterns showed even small bones came from adults. Stein and colleagues (2010), full-text histology discussion, support small adult size but report no preserved outer growth-ending layer, so mature-looking tissue does not prove every sampled individual had stopped growing. Suggested meaning: the patterns support small adults rather than only young animals of a giant species."
+      ]
+    }
+  }
+}

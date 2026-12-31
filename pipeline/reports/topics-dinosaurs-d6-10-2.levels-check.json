@@ -1,0 +1,105 @@
+{
+  "digest": "f1fc4ef996e02c097741cbe0aa1249cd108655326a640e46f0ce5a0f55b8962f",
+  "entries": {
+    "rhinorex": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Rhinorex (Wikipedia, independently read through the MediaWiki API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Rhinorex&format=json"
+        },
+        {
+          "title": "New Hadrosaur Noses into Spotlight, including the original study abstract (NC State University)",
+          "url": "https://news.ncsu.edu/2014/09/hadrosaur/"
+        },
+        {
+          "title": "Plant-eating dinosaurs evolved backup teeth to eat tough food (Natural History Museum)",
+          "url": "https://www.nhm.ac.uk/discover/news/2024/august/plant-eating-dinosaurs-evolved-backup-teeth-eat-tough-food.html"
+        }
+      ],
+      "fixes": [
+        "Replaced wording suggesting a nasal rise with a large bony nose and an explicit distinction from Gryposaurus's nasal arch; the original study abstract identifies absence of that arch.",
+        "Added the independently read university account and study abstract to both source lists.",
+        "Defined estuary before using it in the Level 3 sediment explanation and replaced unrelated feeding distractors.",
+        "Verified the articulated partial skeleton, pelvis, skin impressions, Utah locality and approximate age against the MediaWiki account; museum research supports tooth replacement only as comparative feeding evidence."
+      ],
+      "uncertain": [
+        "The MediaWiki account treats about 75 million years as approximate and reports suggestions that Rhinorex falls within Gryposaurus; the lessons retain both limits.",
+        "The university account explicitly leaves the large nose's function unresolved; neither source establishes particular foods."
+      ],
+      "level1Differences": []
+    },
+    "arstanosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Arstanosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Arstanosaurus"
+        },
+        {
+          "title": "Plant-eating dinosaurs evolved backup teeth to eat tough food (Natural History Museum)",
+          "url": "https://www.nhm.ac.uk/discover/news/2024/august/plant-eating-dinosaurs-evolved-backup-teeth-eat-tough-food.html"
+        }
+      ],
+      "fixes": [
+        "Split the first holotype and maxilla explanations into separate Level 3 sentences so each introduces one glossary idea.",
+        "Replaced quiz distractors involving skin color, impossible fossilization claims and the modern well with relevant anatomy, dating and measurement alternatives.",
+        "Verified the partial left upper jaw, tentative left femur referral, 1982 naming, Bostobe Formation and viewpoint-dependent identification against the fossil history account; retained a broad hadrosauroid identification rather than assigning a definite genus."
+      ],
+      "uncertain": [
+        "The fossil history account describes an uninformative femur and a nondiagnostic jaw; their association and a distinct genus remain unestablished.",
+        "Plant eating and tooth replacement are comparative inferences supported by related ornithopods, not evidence identifying this individual's meals."
+      ],
+      "level1Differences": []
+    },
+    "cionodon": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Cionodon (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Cionodon"
+        },
+        {
+          "title": "Plant-eating dinosaurs evolved backup teeth to eat tough food (Natural History Museum)",
+          "url": "https://www.nhm.ac.uk/discover/news/2024/august/plant-eating-dinosaurs-evolved-backup-teeth-eat-tough-food.html"
+        }
+      ],
+      "fixes": [
+        "Simplified the first explanation of nomen dubium without implying that broad hadrosaurid identification is impossible.",
+        "Replaced unrelated feeding and identification distractors with alternatives about chewing structures and shared fossil features.",
+        "Verified the 1873 collection, 1874 naming, spelling history, AMNH 3951 upper jaw and Uzbekistan vertebrae reassignment against the fossil account.",
+        "Confirmed that the museum's 50-day figure concerns tooth wear in other hadrosaurs; preserved the explicit warning that it is not a measurement for Cionodon."
+      ],
+      "uncertain": [
+        "The Colorado material remains insufficient to establish a distinct genus, and the historical Uzbekistan assignment does not establish a Cionodon range there.",
+        "The comparative wear estimate cannot determine this specimen's replacement rate or particular foods."
+      ],
+      "level1Differences": []
+    },
+    "eucercosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Eucercosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Eucercosaurus"
+        },
+        {
+          "title": "Plant-eating dinosaurs evolved backup teeth to eat tough food (Natural History Museum)",
+          "url": "https://www.nhm.ac.uk/discover/news/2024/august/plant-eating-dinosaurs-evolved-backup-teeth-eat-tough-food.html"
+        }
+      ],
+      "fixes": [
+        "Added the likely late Early Cretaceous age to Level 2 so reworking does not leave the dinosaur's own age unexplained.",
+        "Clarified that late Albian dates the probable age of the bones, rather than the whole Gault Formation.",
+        "Replaced the Semantic Scholar citation, which returned no readable article text, with the independently read museum account supporting the comparative plant-eating inference.",
+        "Revised reworking, classification and diet quiz distractors to address relevant scientific alternatives.",
+        "Verified the vertebral material, hexagonal outlines, Trumpington locality, older Gault source and iguanodontian reassessment against Wikipedia's account of the research; the full revision was not independently available."
+      ],
+      "uncertain": [
+        "The quarry and original association are not documented well enough to prove that every piece belongs to one individual; similar preservation and size only support that interpretation.",
+        "The reviewed account reports an iguanodontian identification without diagnostic evidence for a distinct genus; feeding details remain inferred because no skull is preserved."
+      ],
+      "level1Differences": []
+    }
+  }
+}
