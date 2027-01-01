@@ -1,0 +1,148 @@
+{
+  "digest": "f6637d9f7f0dbf0c1a1a0224618f5e9f6579bfe64b70ed0d3f8d31e77d88e6c2",
+  "entries": {
+    "thermal-expansion": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax: Thermal Expansion of Solids and Liquids",
+          "url": "https://openstax.org/books/college-physics-2e/pages/13-2-thermal-expansion-of-solids-and-liquids"
+        },
+        {
+          "title": "Wikipedia: Thermal expansion",
+          "url": "https://en.wikipedia.org/wiki/Thermal_expansion"
+        },
+        {
+          "title": "Wikipedia: Negative thermal expansion",
+          "url": "https://en.wikipedia.org/wiki/Negative_thermal_expansion"
+        },
+        {
+          "title": "Wikipedia: Properties of water",
+          "url": "https://en.wikipedia.org/wiki/Properties_of_water"
+        },
+        {
+          "title": "Wikipedia: Anharmonicity",
+          "url": "https://en.wikipedia.org/wiki/Anharmonicity"
+        },
+        {
+          "title": "Takenaka: Negative thermal expansion materials: technological key for control of thermal expansion",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5090290/"
+        }
+      ],
+      "fixes": [
+        "Made the worked estimate consistent with the stated coefficient: 12 millionths per degree Celsius times 10 meters times 20 degrees gives 2.4 millimeters (OpenStax, Table 13.2).",
+        "Explicitly linked warming steel to larger atomic vibrations and aligned the first definition of linear expansion with its glossary definition (OpenStax; Takenaka).",
+        "Scoped near-freezing water contraction to freshwater or pure water, with ordinary pressure explicit at Level 3; dissolved salt changes the density maximum (Properties of water).",
+        "Added references for water's open molecular arrangements and composite behavior, and replaced the space-design prompt with a research question about composite durability during temperature cycling (Properties of water; Takenaka)."
+      ],
+      "uncertain": [
+        "No universally best composite is established here: interfaces, voids, material stiffness, reactions, and temperature range affect performance (Takenaka)."
+      ],
+      "level1Differences": []
+    },
+    "electric-charge": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax: Electric Charge",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/5-1-electric-charge"
+        },
+        {
+          "title": "OpenStax: Conductors, Insulators, and Charging by Induction",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/5-2-conductors-insulators-and-charging-by-induction"
+        },
+        {
+          "title": "OpenStax: Coulomb's Law",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/5-3-coulombs-law"
+        },
+        {
+          "title": "OpenStax: Electric Field",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/5-4-electric-field"
+        },
+        {
+          "title": "Wikipedia: Oil drop experiment",
+          "url": "https://en.wikipedia.org/wiki/Oil_drop_experiment"
+        },
+        {
+          "title": "Wikipedia: Triboelectric effect",
+          "url": "https://en.wikipedia.org/wiki/Triboelectric_effect"
+        }
+      ],
+      "fixes": [
+        "Corrected the electric-field definition from a region to electric force per unit of positive charge at a location, in both the chapter and glossary (OpenStax: Electric Field).",
+        "Removed an unclear reference to 'the other object' when explaining why losing electrons makes a neutral object positive (OpenStax: Electric Charge).",
+        "Replaced the unread general Wikipedia citation with the independently read OpenStax explanation of molecular polarization, supporting attraction without charge transfer."
+      ],
+      "uncertain": [
+        "The detailed mechanisms and resulting charge signs when nominally identical materials rub remain incompletely settled; electron transfer is presented conditionally rather than as the only charging mechanism (Triboelectric effect)."
+      ],
+      "level1Differences": []
+    },
+    "electric-current": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax: Current",
+          "url": "https://openstax.org/books/college-physics-2e/pages/20-1-current"
+        },
+        {
+          "title": "Wikipedia: Electric current",
+          "url": "https://en.wikipedia.org/wiki/Electric_current"
+        },
+        {
+          "title": "Wikipedia: Persistent current",
+          "url": "https://en.wikipedia.org/wiki/Persistent_current"
+        },
+        {
+          "title": "Wikipedia: Room-temperature superconductor",
+          "url": "https://en.wikipedia.org/wiki/Room-temperature_superconductor"
+        }
+      ],
+      "fixes": [
+        "Explained ions as atoms or groups of atoms with extra or missing electrons when first naming them at Level 2 (OpenStax: Current; Electric current).",
+        "Made persistent current conditional on maintaining superconductivity and distinguished the absence of a driving battery from possible power needed for cooling (Persistent current; OpenStax: Current).",
+        "Scoped the superconducting comparison to ordinary wire loops and steady current without a battery or changing magnetic field, avoiding confusion with transient copper currents or mesoscopic persistent-current effects (Persistent current)."
+      ],
+      "uncertain": [
+        "Steady superconductivity at room temperature and ordinary air pressure remains an open research question; uncorroborated or retracted claims are not treated as established evidence (Room-temperature superconductor)."
+      ],
+      "level1Differences": []
+    },
+    "voltage": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Voltage",
+          "url": "https://en.wikipedia.org/wiki/Voltage"
+        },
+        {
+          "title": "OpenStax: Electric Potential Energy and Potential Difference",
+          "url": "https://openstax.org/books/college-physics-2e/pages/19-1-electric-potential-energy-potential-difference"
+        },
+        {
+          "title": "OpenStax: Electromotive Force and Terminal Voltage",
+          "url": "https://openstax.org/books/college-physics-2e/pages/21-2-electromotive-force-terminal-voltage"
+        },
+        {
+          "title": "OpenStax: Resistors in Series and Parallel",
+          "url": "https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel"
+        },
+        {
+          "title": "Wikipedia: Solid-state battery",
+          "url": "https://en.wikipedia.org/wiki/Solid-state_battery"
+        }
+      ],
+      "fixes": [
+        "Specified equal positive charges in the Level 2 energy comparison, consistent with the sign convention for electric potential (OpenStax: Electric Potential Energy and Potential Difference).",
+        "Explained joules and coulombs before using them in the Level 3 voltage relation, and clarified the six-joule worked example.",
+        "Made negligible wire voltage changes explicit when comparing lamp or resistor branches, and added the directly supporting parallel-circuit reference (OpenStax: Resistors in Series and Parallel).",
+        "Specified a digital meter for signed readings and stated that doubling current doubles the internal voltage drop only if internal resistance stays constant (Voltage; OpenStax: Electromotive Force and Terminal Voltage).",
+        "Reworded the unresolved battery-interface question to explain the solid charge-carrying layers without suggesting all batteries are entirely solid (Solid-state battery)."
+      ],
+      "uncertain": [
+        "Long-lived interface protection at high voltage remains a materials-dependent research problem; no coating is presented as a universal solution (Solid-state battery)."
+      ],
+      "level1Differences": []
+    }
+  }
+}

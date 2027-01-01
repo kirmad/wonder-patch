@@ -1,0 +1,108 @@
+{
+  "digest": "c0504a61e74939f53bcbc95c0d1644a9d73446c6a197b29324c8ddc9e3aa2cd3",
+  "entries": {
+    "shanag": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "American Museum of Natural History: original Shanag description, abstract and metadata",
+          "url": "https://digitallibrary.amnh.org/server/api/core/items/467d8ac0-3d92-4911-8bf0-15059a8d4981"
+        },
+        {
+          "title": "Shanag: anatomy and classification history, independently read through MediaWiki",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Shanag&format=json"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "The museum abstract supports the original dromaeosaurid assignment, but the later analyses summarized in the independently read article disagree. Both levels appropriately preserve that uncertainty.",
+        "The approximately 130-million-year age is tentative. The six-centimeter specimen span and roughly 70-percent tooth-root proportion were verified in the secondary anatomical summary, not by measuring the fossil."
+      ],
+      "level1Differences": []
+    },
+    "sinornithoides": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Russell and Dong: original Sinornithoides description, abstract",
+          "url": "https://api.crossref.org/works/10.1139/e93-187"
+        },
+        {
+          "title": "Sinornithoides: anatomy, locality and approximate age",
+          "url": "https://en.wikipedia.org/wiki/Sinornithoides"
+        },
+        {
+          "title": "Gao and colleagues: A Second Soundly Sleeping Dragon, comparative posture discussion",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3459897/"
+        }
+      ],
+      "fixes": [
+        "Corrected both levels and the affected quiz items to describe the head tucked back beside the body rather than beneath the hand. Gao and colleagues explicitly place the Sinornithoides skull behind the left elbow and above the hand.",
+        "Added the directly read comparative research paper to both source lists and revised Level 3 howWeKnow to identify the later posture comparison and its limits.",
+        "Kept sleep and heat conservation as interpretations rather than observed behavior; the comparative paper discusses both the heat-conservation hypothesis and alternative explanations for the preserved poses."
+      ],
+      "uncertain": [
+        "The roughly 113-million-year age is a stratigraphic estimate reported by the secondary reference, not a direct date from the bones.",
+        "The original abstract confirms erosion damage and a curled neck and tail. The later study says burial-context information is limited, so the fossil cannot establish sleep or the reason for curling up."
+      ],
+      "level1Differences": [
+        "Revise s1's snout-under-left-hand sentence and quiz item 1's answer and explanation. Although Wikipedia repeats that wording, the detailed peer-reviewed comparison by Gao and colleagues places the skull behind the left elbow and above the hand. Use a head tucked back beside the body, or that more precise bone-position description."
+      ]
+    },
+    "sinusonasus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Xu and Wang: original Sinusonasus description, abstract",
+          "url": "https://api.crossref.org/works/10.1111/j.1755-6724.2004.tb00671.x"
+        },
+        {
+          "title": "Sinusonasus: fossil anatomy, measurements and classification",
+          "url": "https://en.wikipedia.org/wiki/Sinusonasus"
+        }
+      ],
+      "fixes": [
+        "Explained vertebrae as spine bones when introducing chevrons in Level 3, avoiding unexplained technical language inside a glossary explanation."
+      ],
+      "uncertain": [
+        "The original abstract supports the wavy nasal profile, large teeth, tail band and missing shoulders and arms. The 141-millimeter femur measurement and running interpretation are supported by the independently read anatomical summary.",
+        "Leg proportions suggest running ability but do not establish speed. The effect of the chevron band on tail bending remains a question, not a demonstrated mechanism."
+      ],
+      "level1Differences": []
+    },
+    "tianyuraptor": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Zheng and colleagues: original Tianyuraptor description, full text",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2842677/"
+        },
+        {
+          "title": "Tianyuraptor: published age estimate, locality and classification history",
+          "url": "https://en.wikipedia.org/wiki/Tianyuraptor"
+        },
+        {
+          "title": "Yixian Formation: regional dates and stratigraphic correlation limits",
+          "url": "https://en.wikipedia.org/wiki/Yixian_Formation"
+        },
+        {
+          "title": "High-precision Yixian Formation dating in the Jin-Yang basin (2021), abstract",
+          "url": "https://api.crossref.org/works/10.1093/nsr/nwab063"
+        }
+      ],
+      "fixes": [
+        "Specified that 960 millimeters measures the preserved tail, not its complete original length. The original paper explicitly labels this a preserved length and reports 25 surviving tail vertebrae.",
+        "Clarified that the greater-than-1.3 leg ratio includes the lower leg and adjoining ankle bones, matching the paper's tibiotarsus-to-femur comparison.",
+        "Explained tail vertebrae as spine bones at first use in Level 3.",
+        "Replaced the unqualified 122-million-year estimate with Early Cretaceous and explained the limits of numerical dating and layer correlation. Added the original full-text paper and independently read dating references."
+      ],
+      "uncertain": [
+        "The species article retains an approximately 122-million-year Dawangzhangzi estimate. The 2021 dating abstract instead brackets the Yixian Formation in the Jin-Yang basin between 125.755 and 124.122 million years. Those basin-specific dates cannot automatically be assigned to this Lingyuan specimen; its precise numerical age was not independently resolved.",
+        "The original paper confirms 53-percent forelimb-to-hindlimb proportions, a subadult specimen and absent preserved soft tissues. Bone proportions support an inference about limited aerial ability, not proof about its feathers or everyday arm use."
+      ],
+      "level1Differences": [
+        "Review the approximately 122-million-year figure in s4 and facts. It is an older published layer estimate, not a direct specimen date, and newer regional Yixian dating requires attention to basin and layer correlation. Prefer Early Cretaceous pending locality-specific verification, or label 122 million years as an older estimate; do not simply substitute the Jin-Yang basin dates for the Lingyuan locality."
+      ]
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "digest": "bfb3f7496a9927ea722f5609f90144bf11169800688b6646788716742b45a43d",
+  "entries": {
+    "electromagnetic-spectrum": {
+      "checked": true,
+      "sources": [
+        {"title": "NASA Science: Introduction to the Electromagnetic Spectrum", "url": "https://science.nasa.gov/ems/01_intro/"},
+        {"title": "NASA Science: Anatomy of an Electromagnetic Wave", "url": "https://science.nasa.gov/ems/02_anatomy/"},
+        {"title": "NASA Science: Infrared Waves", "url": "https://science.nasa.gov/ems/07_infraredwaves/"},
+        {"title": "NASA Science: Radio Waves", "url": "https://science.nasa.gov/ems/05_radiowaves/"},
+        {"title": "NASA Science: Microwaves", "url": "https://science.nasa.gov/ems/06_microwaves/"},
+        {"title": "NASA Science: X-Rays", "url": "https://science.nasa.gov/ems/11_xrays/"},
+        {"title": "NASA Science: Gamma Rays", "url": "https://science.nasa.gov/ems/12_gammarays/"},
+        {"title": "NASA Science: Webb Science Overview", "url": "https://science.nasa.gov/mission/webb/science-overview/"}
+      ],
+      "fixes": [
+        "Expanded both levels beyond visible, infrared, and ultraviolet to locate radio, microwave, X-ray, and gamma-ray bands, using NASA's spectrum references.",
+        "Clarified that dust can absorb as well as scatter visible light; NASA's infrared reference identifies both processes in obscured star-forming regions."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "conduction-of-heat": {
+      "checked": true,
+      "sources": [
+        {"title": "OpenStax College Physics 2e: Conduction", "url": "https://openstax.org/books/college-physics-2e/pages/14-5-conduction"},
+        {"title": "OpenStax Physics: Heat, Specific Heat, and Heat Transfer", "url": "https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer"},
+        {"title": "OpenAlex: Abstract of Thermal Boundary Conductance Across Epitaxial Metal/Sapphire Interfaces", "url": "https://api.openalex.org/works/https://doi.org/10.1103/PhysRevB.102.205304"}
+      ],
+      "fixes": [
+        "Qualified copper's approximately 390 and stainless steel's approximately 14 watts per meter per kelvin as representative values, consistent with OpenStax Table 14.3.",
+        "Separated the electron definition from its energy-carrying role so each sentence introduces one idea.",
+        "Specified insulated slab edges and quantified the steady-state prediction: doubling thickness halves conduction with face areas and face temperatures unchanged, following OpenStax's slab equation.",
+        "Replaced the inaccessible publisher citation with the independently read OpenAlex abstract; it confirms three metal/sapphire pairs, approximately 80 to 500 kelvin measurements, and agreement with one model within the tested scope."
+      ],
+      "uncertain": [
+        "The publisher page returned HTTP 503 and its full-text API required authorization. The research comparison was verified from the indexed abstract, not the complete paper; no broader model-validity claim is made."
+      ],
+      "level1Differences": []
+    },
+    "convection": {
+      "checked": true,
+      "sources": [
+        {"title": "OpenStax College Physics 2e: Convection", "url": "https://openstax.org/books/college-physics-2e/pages/14-6-convection"},
+        {"title": "OpenStax Physics: Heat, Specific Heat, and Heat Transfer", "url": "https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer"},
+        {"title": "NOAA National Severe Storms Laboratory: Warn-on-Forecast", "url": "https://www.nssl.noaa.gov/projects/wof/"}
+      ],
+      "fixes": [
+        "Replaced 'lighter' air with 'less dense' air in both levels to distinguish expansion from losing mass, matching OpenStax's buoyancy explanation.",
+        "Reworded Level 2 howWeKnow to describe OpenStax's wind-speed and temperature comparisons without claiming the listed speeds were direct measurements.",
+        "Replaced an implausible quiz distractor with a mass-versus-density misconception while retaining the verified answer."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "thermal-radiation": {
+      "checked": true,
+      "sources": [
+        {"title": "OpenStax College Physics 2e: Radiation", "url": "https://openstax.org/books/college-physics-2e/pages/14-7-radiation"},
+        {"title": "OpenStax College Physics 2e: Temperature", "url": "https://openstax.org/books/college-physics-2e/pages/13-1-temperature"},
+        {"title": "NASA Science: Infrared Waves", "url": "https://science.nasa.gov/ems/07_infraredwaves/"},
+        {"title": "NASA Earth Observatory: Clouds and Radiation", "url": "https://science.nasa.gov/earth/earth-observatory/clouds-and-radiation/"}
+      ],
+      "fixes": [
+        "Explained an ideal emitter and the kelvin scale before applying the fourth-power emission rule; retained its restriction to emitted power per unit area rather than net heat transfer.",
+        "Changed the fourth-power quiz to predict the result of halving temperature, rather than repeat the doubling result already supplied.",
+        "Made the vacuum-transfer question explicitly compare unequal temperatures and improved distractors without changing the supported answer keys.",
+        "Corrected Level 3 howWeKnow to identify OpenStax's worked radiation calculation rather than describe idealized emission diagrams as observed measurements."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    }
+  }
+}

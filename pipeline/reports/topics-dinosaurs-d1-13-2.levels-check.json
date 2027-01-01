@@ -1,0 +1,104 @@
+{
+  "digest": "1465f97066ec50662f1a9766f409abad40d23732ddf16c882922dc6e5be71bf6",
+  "entries": {
+    "xingxiulong": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Chinese Academy of Sciences: Discovery of Xingxiulong yueorum",
+          "url": "https://ivpp.cas.cn/xwdt/kyjz/202502/t20250213_7527196.html"
+        },
+        {
+          "title": "Xingxiulong: Species, specimens, anatomy, and interpretation",
+          "url": "https://en.wikipedia.org/wiki/Xingxiulong"
+        }
+      ],
+      "fixes": [
+        "Reworded Level 2 howWeKnow to distinguish the directly measured 78-centimeter femur from estimated total length; the CAS account gives both measurements but does not explain a particular length-estimation method.",
+        "Separated the Level 3 definitions of sacrum and pelvis into individual sentences."
+      ],
+      "uncertain": [
+        "The CAS account supports estimated lengths of 4-5 meters and 8-10 meters, not complete-skeleton measurements.",
+        "The CAS account discusses possible weight support and four-legged walking as interpretations; four sacral vertebrae alone do not establish the larger species' gait."
+      ],
+      "level1Differences": []
+    },
+    "yimenosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Yimenosaurus: Discovery, original specimens, and size estimate",
+          "url": "https://en.wikipedia.org/wiki/Yimenosaurus"
+        },
+        {
+          "title": "Open Paleo: Yimenosaurus diagnosis and specimen record",
+          "url": "https://open-paleo.org/genus/yimenosaurus/"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "Nine meters is a published body-length estimate, not the measured length of a complete skeleton.",
+        "Spoon-shaped crowns and limb proportions support cautious dietary and locomotor interpretations, not a particular menu or proof of exclusively two-legged walking.",
+        "Open Paleo treats the family-level placement as provisional; both levels appropriately use the broader sauropodomorph classification."
+      ],
+      "level1Differences": []
+    },
+    "yunnanosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Yunnanosaurus: Specimens, tooth wear, and revised rock assignment",
+          "url": "https://en.wikipedia.org/wiki/Yunnanosaurus"
+        },
+        {
+          "title": "Open Paleo: Yunnanosaurus diagnoses, specimens, and original rock assignment",
+          "url": "https://open-paleo.org/genus/yunnanosaurus/"
+        },
+        {
+          "title": "Zhang and colleagues (2024): The largest sauropodomorph skull from the Lower Jurassic Lufeng Formation of China",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11646418/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Qualified the claimed absence of upper-jaw denticles: the independently read 2024 primary paper says damage or covering rock may explain their apparent absence.",
+        "Replaced the description of a well-preserved skull with nearly complete, separating completeness from the condition of individual surfaces.",
+        "Replaced the unqualified younger-rock assignment for Yunnanosaurus youngi with the independently observed disagreement: Open Paleo retains Middle Jurassic Zhanghe rocks, while Wikipedia assigns the specimen to Early Jurassic Fengjiahe rocks.",
+        "Revised the Level 2 tooth and dating questions and the Level 3 dating question so their answers do not depend on disputed claims.",
+        "Explained denticles before using the term in a claim and replaced an unexplained use of genus with species-level wording."
+      ],
+      "uncertain": [
+        "The 2024 primary paper explicitly questions several skull characters because of preservation, including apparent absence of maxillary tooth denticles; that absence is not secure.",
+        "The independently read references conflict over the formation and age of Yunnanosaurus youngi. Neither assignment is presented here as settled, and the original collection records and later geological reassessment were not independently examined.",
+        "The tooth-contact interpretation belongs to a juvenile referred to Yunnanosaurus robustus, not automatically to every species or adult in the genus."
+      ],
+      "level1Differences": [
+        "Revise s2's categorical statement that the teeth lacked tiny edge points, and the similar smooth-edge implication in tryIt. Zhang and colleagues (2024), in the independently read full text, warn that damage or covering rock could hide maxillary denticles.",
+        "Clarify that the Early Jurassic label is secure for Yunnanosaurus huangi rather than an unquestioned date for every assigned species. Open Paleo retains a Middle Jurassic assignment for Yunnanosaurus youngi, whereas Wikipedia reports an Early Jurassic reassignment; this is a scope and uncertainty issue, not evidence that the huangi date is wrong."
+      ]
+    },
+    "ignavusaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Knoll (2010): A primitive sauropodomorph from the upper Elliot Formation of Lesotho, publisher abstract",
+          "url": "https://doi.org/10.1017/S001675681000018X"
+        },
+        {
+          "title": "Ignavusaurus: Discovery, growth evidence, and classification debate",
+          "url": "https://en.wikipedia.org/wiki/Ignavusaurus"
+        },
+        {
+          "title": "Open Paleo: Ignavusaurus tooth anatomy and classification",
+          "url": "https://open-paleo.org/genus/ignavusaurus/"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "The approximately 1.5-meter length applies to the immature specimen, not an adult size; the independently read Wikipedia account reports rapid growth from humeral and femoral histology.",
+        "The original publisher abstract marks the Hettangian assignment as tentative, supporting the text's approximate date rather than an exact age.",
+        "The possible identification as juvenile Massospondylus remains disputed; other analyses retain Ignavusaurus, and neither level presents synonymy as settled."
+      ],
+      "level1Differences": []
+    }
+  }
+}

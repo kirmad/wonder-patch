@@ -1,0 +1,116 @@
+{
+  "digest": "9a3b912c269d22d6e5a7e52f618de4c377d698f85f00eef35ac9125125450031",
+  "entries": {
+    "wave-particle-duality": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Bach and colleagues: Controlled double-slit electron diffraction, experimental setup and results",
+          "url": "https://arxiv.org/html/1210.6243v1"
+        },
+        {
+          "title": "Physics World: The double-slit experiment",
+          "url": "https://physicsworld.com/a/the-double-slit-experiment/"
+        },
+        {
+          "title": "OpenStax University Physics Volume 3: Wave Functions",
+          "url": "https://openstax.org/books/university-physics-volume-3/pages/7-1-wave-functions"
+        },
+        {
+          "title": "Fein and colleagues: Quantum superposition of molecules beyond 25 kDa, publisher abstract supplied through INSPIRE",
+          "url": "https://inspirehep.net/api/literature/2732299"
+        }
+      ],
+      "fixes": [
+        "Corrected the movable mask to behind the slits, following Bach's setup and results rather than the inconsistent abstract; identified the report by its 2012 preprint date.",
+        "Distinguished mathematical probability amplitudes from water waves, explained their squared-size relationship to hit chances, and defined the added glossary term on first use.",
+        "Made the absence of which-slit records explicit at both levels and improved the quiz comparison that rules out electron-electron collisions.",
+        "Replaced the inaccessible Nature page with its independently read INSPIRE abstract, which confirms the 2019 experiment and molecules containing up to 2,000 atoms."
+      ],
+      "uncertain": [
+        "The molecule result constrains proposed collapse models; it does not determine whether an intrinsic loss of interference occurs at greater masses."
+      ],
+      "level1Differences": []
+    },
+    "quantum-energy-levels": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax College Physics 2e: Bohr's Theory of the Hydrogen Atom",
+          "url": "https://openstax.org/books/college-physics-2e/pages/30-3-bohrs-theory-of-the-hydrogen-atom"
+        },
+        {
+          "title": "NIST: Strong Lines of Hydrogen",
+          "url": "https://physics.nist.gov/PhysRefData/Handbook/Tables/hydrogentable2.htm"
+        },
+        {
+          "title": "Potvliege and colleagues: Deuterium spectroscopy for enhanced bounds on physics beyond the Standard Model",
+          "url": "https://arxiv.org/html/2309.03732v2"
+        }
+      ],
+      "fixes": [
+        "Added the wavelength-energy relationship to Level 2 before asking learners to reason about lower-energy photons; improved identification and photon-energy quiz distractors.",
+        "Defined nanometers before the hydrogen measurements; checked that the NIST air wavelengths correspond to approximately 656 and 486 nanometers.",
+        "Expanded the isotope explanation to connect nuclear mass with shared electron-nucleus motion and small transition shifts.",
+        "Replaced ambiguous references to a weak force with hypothetical additional interactions and stated that the 2023 analysis did not discover a force.",
+        "Used an accessible, independently read OpenStax reference and included the 2023 model analysis in the evidence explanation."
+      ],
+      "uncertain": [
+        "Additional interactions are a research possibility, not an observed explanation for the ordinary hydrogen-deuterium wavelength difference."
+      ],
+      "level1Differences": []
+    },
+    "investigable-questions": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "UC Berkeley Understanding Science: Observation beyond our eyes",
+          "url": "https://undsci.berkeley.edu/understanding-science-101/how-science-works/observation-beyond-our-eyes/"
+        },
+        {
+          "title": "Beuster and colleagues: (Slim) Shady - The relative role of buildings and trees in urban shade provision for pedestrians, unreviewed preprint",
+          "url": "https://www.researchsquare.com/article/rs-6966874/v1"
+        }
+      ],
+      "fixes": [
+        "Specified a top-down grid representing equal seat areas and clarified that each counted square adds five percentage points to an estimated shaded fraction.",
+        "Identified the ten-city shade study as an unreviewed preprint and made clear that its shadows were modeled using images and maps.",
+        "Replaced the unread PDF citation with the independently read abstract page and framed the open question around future walking-route shade across cities."
+      ],
+      "uncertain": [
+        "The preprint reports modeled shade rather than direct observations of every shadow; the bench investigation remains an illustrative method without reported results."
+      ],
+      "level1Differences": []
+    },
+    "testable-hypotheses": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "UC Berkeley Understanding Science: Testing scientific ideas",
+          "url": "https://undsci.berkeley.edu/understanding-science-101/how-science-works/testing-scientific-ideas/"
+        },
+        {
+          "title": "NOAA: What is coral bleaching?",
+          "url": "https://oceanservice.noaa.gov/facts/coral_bleach.html"
+        },
+        {
+          "title": "Liu and Crooks (2011): Three-dimensional paper microfluidic devices assembled using the principles of origami, Europe PMC abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Three-dimensional%20paper%20microfluidic%20devices%20assembled%20using%20the%20principles%20of%20origami%22&format=json&resultType=core&pageSize=2"
+        }
+      ],
+      "fixes": [
+        "Defined crease and consistently described testing reopened, flat sheets rather than leaving one sheet folded.",
+        "Aligned the Level 2 prediction and observation with distance past the crease or matching position after ten seconds, including recording when water never reaches it.",
+        "Replaced implausible quiz distractors with competing outcomes or recognizable mistakes about fair comparisons.",
+        "Checked the roughly 1,200-meter coral-deposit example against Berkeley's account and the heat-stress and recovery statements against NOAA."
+      ],
+      "uncertain": [
+        "The towel activity is a proposed investigation, not a reported result; the cited sources do not establish whether a crease slows spreading in paper towels.",
+        "NOAA supports heat stress and possible coral recovery, not a universal recovery interval between warm events; the species-specific interval question remains open."
+      ],
+      "level1Differences": [
+        "Level 1 s2-s3 leaves one towel folded and treats a smaller visible wet spot as evidence of slower spreading. Folding also changes exposed area and creates contacting layers. Liu and Crooks demonstrate multilayer fluid networks assembled by folding paper, supporting this alternative-path concern without establishing any towel result. Revise Level 1 to reopen the creased sheet flat, fix drop size, starting position and timing, and compare a defined distance. This better follows Berkeley's requirement that observations distinguish competing explanations. Level 1 was not edited."
+      ]
+    }
+  }
+}

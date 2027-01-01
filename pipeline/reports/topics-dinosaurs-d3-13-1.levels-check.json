@@ -1,0 +1,110 @@
+{
+  "digest": "a2aed4001475c310b6d9c10805e0539c7472e27742f57de3e46b97b275dc0849",
+  "entries": {
+    "nuthetes": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Nuthetes: fossil material, provenance, and competing classifications",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/html/Nuthetes"
+        },
+        {
+          "title": "Rauhut, Milner, and Moore-Fay: Proceratosaurus anatomy and relationships (primary abstract via OpenAlex)",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1111/j.1096-3642.2009.00591.x"
+        }
+      ],
+      "fixes": [
+        "Used the source-supported Lulworth Formation and Berriasian provenance instead of a single numerical age for the jaw bed.",
+        "Clarified that a predator hunts other animals and that cutting teeth, rather than unequal denticle sizes specifically, support slicing animal tissue.",
+        "Changed the classification explanation to testing proposed relationships rather than implying that only two placements are possible; the Proceratosaurus study documents similar uneven serrations outside dromaeosaurids."
+      ],
+      "uncertain": [
+        "Dromaeosaurid versus tyrannosauroid affinity remains unresolved because tooth features overlap between these groups.",
+        "The French tooth assignments remain tentative; the known jaw and teeth cannot establish particular prey or hunting behavior."
+      ],
+      "level1Differences": []
+    },
+    "ornithodesmus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Howse and Milner (1993): Ornithodesmus, a maniraptoran theropod dinosaur (primary abstract)",
+          "url": "https://www.palass.org/publications/palaeontology-journal/archive/36/2/article_pp425-437"
+        },
+        {
+          "title": "Ornithodesmus: sacral anatomy, classification history, and Wessex environment",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/html/Ornithodesmus"
+        }
+      ],
+      "fixes": [
+        "Clarified that the vertebral hollows may have held air-sac extensions and defined air sacs through their breathing role, rather than describing them as merely small air pockets.",
+        "Replaced weak Level 3 distractors with anatomical comparisons and competing burial interpretations, preserving the verified answer keys."
+      ],
+      "uncertain": [
+        "The probable raptor placement depends on a single sacrum and comparisons with other dinosaurs; the 1993 study originally proposed an uncertain troodontid assignment.",
+        "Air sacs are inferred from bone openings, while movement and diet are inferred from proposed relatives rather than preserved limbs or jaws."
+      ],
+      "level1Differences": [
+        "In s3, replace 'Its hip bones cannot show which animals it ate' with wording about its joined spine bones. Howse and Milner describe the sole specimen as a sacrum, not a set of pelvic bones; the anatomical synthesis likewise identifies six fused vertebrae."
+      ]
+    },
+    "overoraptor": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Motta and colleagues (2020): Original Overoraptor description (primary abstract via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1007%2Fs00114-020-01682-1&resultType=core&format=json"
+        },
+        {
+          "title": "Overoraptor: specimens, forearm and foot anatomy, and alternative evolutionary trees",
+          "url": "https://en.wikipedia.org/wiki/Overoraptor"
+        },
+        {
+          "title": "CONICET: Preparandose para despegar, with researchers' arm-folding and balancing hypotheses",
+          "url": "https://www.conicet.gov.ar/preparandose-para-despegar/"
+        },
+        {
+          "title": "Maniel and colleagues (2026): Albian zircon dates for Candeleros and Huincul tuffs (primary abstract via OpenAlex)",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.gr.2026.06.020"
+        }
+      ],
+      "fixes": [
+        "Added the independently read CONICET explanation and clarified the possible arm-folding mechanism, retaining balancing as a hypothesis rather than observed behavior.",
+        "Replaced implausible quiz distractors with alternative interpretations of growth, flight-related joints, and evidence for shared ancestry.",
+        "Updated the anatomical source URL to the actual article read; independently confirmed the existing 106.8-million-year Huincul ash age and its reported 2.2-million-year uncertainty."
+      ],
+      "uncertain": [
+        "The Huincul ash date supports a formation-scale Albian, Early Cretaceous revision, not an exact age for the Overoraptor-bearing bed. The anatomical synthesis contains inconsistent stage labels, so the primary dating abstract governs the age discussion.",
+        "Arm use, the smaller individual's growth stage, and the precise relationship to Rahonavis and birds remain hypotheses, not direct observations."
+      ],
+      "level1Differences": [
+        "Revise s4 and the 'When' fact, which currently state Late Cretaceous without qualification. Motta's 2020 description used that age, but Maniel and colleagues (2026) report a Huincul tuff age of 106.8 +/- 2.2 million years and interpret the formation as Albian, Early Cretaceous. Explain the revision without treating the ash date as an exact date for the dinosaur bed."
+      ]
+    },
+    "ferenceratops": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Maidment and colleagues (2026): A hidden diversity of ceratopsian dinosaurs in Late Cretaceous Europe (primary abstract via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038%2Fs41586-025-09897-w&resultType=core&format=json"
+        },
+        {
+          "title": "Ferenceratops: named specimens, diagnostic shoulder and hip features, and Maastrichtian island setting",
+          "url": "https://en.wikipedia.org/wiki/Ferenceratops"
+        }
+      ],
+      "fixes": [
+        "Removed claims of exactly one retained tooth because neither accessible source establishes that count; retained the verified incomplete lower jaw.",
+        "Added convergent chewing-related jaw similarities as an explanation for classification difficulties, supported by the primary study's abstract and the anatomical synthesis.",
+        "Clarified that matching hip anatomy links the second specimen to the original skeleton, rather than implying that similarity between left and right bones establishes the referral.",
+        "Replaced weak or implausible quiz alternatives while retaining reasoning about independent traits, hornless relatives, and identification of isolated fossils.",
+        "Replaced the inaccessible publisher citation and illustration claim with the sources and anatomical descriptions actually read."
+      ],
+      "uncertain": [
+        "The surviving specimens do not establish upper-skull horns or particular food plants; other previously referred fragments require reassessment.",
+        "The publisher page returned a browser challenge and both institutional repositories returned 403 responses. Detailed anatomy was checked against the read synthesis; the independently read primary abstract supports the revised ceratopsian classification."
+      ],
+      "level1Differences": []
+    }
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "digest": "22911b975a81a0ecd1b7f1b31eea91d50413a61b562924259726bdbf5cb15020",
+  "digest": "d71b1bbeaafc192fc520902fd6a17109380219daa44e680294a589a75e86c9b9",
   "entries": {
     "itapeuasaurus": {
       "checked": true,
@@ -17,10 +17,6 @@
           "url": "https://en.wikipedia.org/wiki/Sauropoda"
         },
         {
-          "title": "Biostratinomic aspects of Itapeuasaurus cajapioensis: Crossref metadata",
-          "url": "https://api.crossref.org/works/10.1016/j.cretres.2026.106495"
-        },
-        {
           "title": "A new rebbachisaurid from northern Brazil: original-description metadata",
           "url": "https://api.crossref.org/works/10.1016/j.cretres.2019.104191"
         }
@@ -28,8 +24,10 @@
       "fixes": [
         "Matched the discovery account's roughly four working hours each day at low tide, rather than implying four hours for every tidal cycle.",
         "Specified that 40 centimeters describes the largest preserved vertebra, not the animal's overall size.",
-        "Replaced the geological-study citation with references actually supplying the discovery and anatomy claims. The Crossref record has no abstract and lists a February 2027 issue date; its title supports the formation and stage only.",
-        "Added the independently read Sauropoda reference for inferred plant feeding and possible neck reach, and improved quiz distractors."
+        "Retained references actually supplying the discovery and anatomy claims; the original-description Crossref record and publisher API provide metadata rather than substantive anatomical text.",
+        "Retained the independently read Sauropoda reference for inferred plant feeding and possible neck reach.",
+        "Named Itapeuasaurus explicitly in the Level 2 introduction.",
+        "Replaced a generic comparison sentence with the diagnostic division of deep vertebral recesses by bony ridges, supported by Open Paleo's research-linked diagnosis."
       ],
       "uncertain": [
         "Direct access to the original description's anatomical text was unavailable. The hollow-and-ridge diagnosis was checked against Open Paleo's research-linked record; discovery details were checked against Wikipedia.",
@@ -54,9 +52,9 @@
         }
       ],
       "fixes": [
-        "Added the 2019 description date, independently confirmed in the burial paper's references.",
-        "Replaced implausible identification and floodplain distractors while preserving the reasoning questions and correct answer positions.",
-        "Added the Sauropoda reference for broad diet and neck-function inferences. The 2024 study directly supports adult size, floodplain clay, associated but separated bones, weathering, and mineral infilling."
+        "Verified the 2019 description date in the burial paper's references; no further content correction was needed.",
+        "Confirmed the quiz answer keys and reasoning against the independently read sources.",
+        "Verified broad diet and neck-function inferences against Sauropoda. The 2024 study directly supports adult size, floodplain clay, associated but separated bones, weathering, and mineral infilling."
       ],
       "uncertain": [
         "The preserved front neck bones do not establish how far the split spines extended along the neck.",
@@ -85,7 +83,8 @@
         "Removed the numerical mass range because the accessible abstract does not confirm its units; retained the evidence-based distinction between bone measurements and model-dependent mass estimates.",
         "Called the limb lengths published values rather than implying both complete bones can be measured directly; Wikipedia also describes the femur as incomplete.",
         "Changed later discoveries to later study, consistent with the abstract's preparation, fieldwork, and revision of existing material.",
-        "Improved mass-estimation and classification distractors and added the independently read general diet reference."
+        "Confirmed the mass-estimation and classification answer keys against the independently read references.",
+        "Separated the tooth-row observation from the explanation of maxilla so the Level 3 sentences introduce one idea at a time."
       ],
       "uncertain": [
         "The 166-centimeter femur and 149-centimeter humerus values are independently corroborated by the encyclopedia, but their measurement or reconstruction conventions were not available in the abstract.",
@@ -106,18 +105,14 @@
           "url": "https://digital.csic.es/handle/10261/452809"
         },
         {
-          "title": "A new African titanosaurian sauropod dinosaur: comparative Lohuecotitan tail illustration",
-          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0211412"
-        },
-        {
           "title": "Sauropoda: plant feeding, necks, and internal air spaces",
           "url": "https://en.wikipedia.org/wiki/Sauropoda"
         }
       ],
       "fixes": [
-        "Defined titanosaur and braincase in the Level 3 sections and dated the reported braincase reassignment to 2019.",
-        "Improved identification, air-space, and railway quiz distractors without changing correct answer positions.",
-        "Added the independently read Sauropoda reference for plant feeding and lighter pneumatic bones. The CSIC abstract directly verifies the distinctive middle-tail patches and upper Campanian-lower Maastrichtian age."
+        "Retained the plain-language explanations of titanosaur and braincase, and made the reported 2019 braincase attribution explicitly a proposal.",
+        "Removed an unread comparative-paper citation; retained independently read sources.",
+        "Confirmed the quiz answer keys. The CSIC abstract directly verifies the distinctive middle-tail patches and upper Campanian-lower Maastrichtian age; Sauropoda supports plant feeding and lighter pneumatic bones."
       ],
       "uncertain": [
         "The isolated braincase attribution is indirect, as described in Wikipedia, rather than an attachment to the reference skeleton.",

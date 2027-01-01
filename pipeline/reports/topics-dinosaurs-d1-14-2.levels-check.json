@@ -1,0 +1,102 @@
+{
+  "digest": "243b8a32d013969ac03a78501f523f875c84a12cb6698ab3e06797bfe5272eba",
+  "entries": {
+    "corythoraptor": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "High diversity of the Ganzhou Oviraptorid Fauna increased by a new cassowary-like crested species (Lü and colleagues, full text)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5532250/fullTextXML"
+        },
+        {
+          "title": "A new oviraptorid theropod fossil from the Upper Cretaceous of Southern China (Hao and Xu, abstract)",
+          "url": "https://api.crossref.org/works/10.1093/zoolinnean/zlag049"
+        },
+        {
+          "title": "Corythoraptor (Wikipedia article extract)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Corythoraptor&format=json"
+        }
+      ],
+      "fixes": [
+        "Corrected the Level 3 shell thickness to about 2 millimeters: Lü and colleagues distinguish this outer shell from the roughly 3.5-millimeter upper crest measurement.",
+        "Acknowledged the missing portion of the crest and the reconstructed outline; the original description documents incomplete preservation.",
+        "Explicitly identified Corythoraptor as a dinosaur in Level 2 and linked the original study to its independently read full-text mirror."
+      ],
+      "uncertain": [
+        "The original paper proposes display and heat-related functions; resemblance to cassowaries does not establish a particular function.",
+        "Hao and Xu's 2026 abstract proposes that Corythoraptor and Huanansaurus represent one species; this remains a taxonomic interpretation.",
+        "Retained the original study's estimate of at least eight years and continued growth; the Wikipedia extract gives inconsistent age summaries."
+      ],
+      "level1Differences": []
+    },
+    "incisivosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "An unusual oviraptorosaurian dinosaur from China (Xu and colleagues, abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A12239565&resultType=core&format=json"
+        },
+        {
+          "title": "Cranial osteology of Incisivosaurus gauthieri (Balanoff and colleagues, museum-hosted abstract)",
+          "url": "https://digitallibrary.amnh.org/server/api/core/items/3c94e3c0-ce8f-46e3-8d48-04fe4d080fb4"
+        },
+        {
+          "title": "Incisivosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Incisivosaurus"
+        }
+      ],
+      "fixes": [
+        "Added a plain explanation of incisor and clarified scans in Level 2.",
+        "Replaced the unreadable DigiMorph reference with the independently read museum-hosted abstract, which explicitly confirms the concealed replacement tooth and brain-space reconstruction.",
+        "Reworded the Level 3 evidence statement to describe the verified CT findings without claiming verification through DigiMorph."
+      ],
+      "uncertain": [
+        "Xu and colleagues infer plant eating from tooth form and wear; these observations do not establish an exclusively plant-based diet.",
+        "The Wikipedia account distinguishes the named skull from two feathered juveniles only tentatively assigned to Incisivosaurus.",
+        "The approximately 126-million-year age is a rounded locality estimate, not a direct measurement of the skull's age."
+      ],
+      "level1Differences": []
+    },
+    "infernogallus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Fruit-eating adaptations in a Late Cretaceous oviraptorosaur (Funston and colleagues, abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-026-78343-w&resultType=core&format=json"
+        },
+        {
+          "title": "Infernogallus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Infernogallus"
+        }
+      ],
+      "fixes": [
+        "Expressed the reported body-mass estimate as a roughly 9-to-15-kilogram range instead of assigning an unspecified statistical meaning to a 3-kilogram uncertainty.",
+        "Simplified the first explanation of caenagnathid and removed an unverified direction of jaw crushing.",
+        "Replaced the inaccessible full-text citation with the independently read original abstract; the detailed secondary account supports the 18.5-centimeter femur, fourteen neck vertebrae, localities, and bone evidence for maturity."
+      ],
+      "uncertain": [
+        "The original abstract supports sliding oral processing of soft food and proposes substantial fruit consumption; it does not identify a preserved meal.",
+        "Full-text retrieval routes were unavailable; detailed measurements and maturity were independently checked against Wikipedia, while the original indexed abstract corroborates the feeding mechanism."
+      ],
+      "level1Differences": []
+    },
+    "anomalipes": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A new caenagnathid dinosaur from the Upper Cretaceous Wangshi Group of Shandong, China (Yu and colleagues, full text)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5864915/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Simplified the first-use explanation and glossary definition of caenagnathid to avoid defining it through another unexplained technical group name.",
+        "Linked the study to its independently read full-text mirror; confirmed the measured 167-millimeter metatarsal, estimated 300-millimeter femur, sub-0.3-square-meter cluster, and two analyses linking it with Gigantoraptor."
+      ],
+      "uncertain": [
+        "The original study's classification relies on incomplete hindlimb material; the shared features support a relationship rather than proving a particular locomotor function.",
+        "The isolated hindlimb provides no direct evidence of diet or a secure full-body length; shared burial does not demonstrate interactions with Shantungosaurus."
+      ],
+      "level1Differences": []
+    }
+  }
+}

@@ -1,0 +1,502 @@
+{
+  "electrical-resistance": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A copper wire and a rubber strip can look alike in size.",
+          "Their materials give moving charge very different paths.",
+          "A conductor like copper lets charge move easily.",
+          "An insulator like rubber lets very little charge move through it."
+        ],
+        "s2": [
+          "Current tells how much charge passes a spot each second.",
+          "Resistance tells how strongly a path holds back that flow.",
+          "Voltage is the electrical push across the path.",
+          "With the same push, the path with more resistance carries less current."
+        ],
+        "s3": [
+          "A cord uses two kinds of material for different jobs.",
+          "Copper inside the cord carries current along the wire.",
+          "The insulating cover makes it harder for charge to leave the wire.",
+          "A part called a resistor can limit current on purpose inside a device."
+        ],
+        "s4": [
+          "On paper, draw two copper wires with the same thickness.",
+          "Make one wire twice as long as the other.",
+          "At the same temperature, the long wire has twice the resistance.",
+          "Draw a smaller current arrow on the long wire to show what equal voltages would do."
+        ],
+        "s5": [
+          "A thicker copper wire can carry more current at the same voltage.",
+          "Its wider cross section gives moving charges more room.",
+          "Compare the wires at the same length and temperature to see thickness matter.",
+          "Even the thick wire has some resistance."
+        ]
+      },
+      "words": {
+        "conductor": "A material that lets charge flow easily",
+        "insulator": "A material that lets very little charge flow",
+        "current": "The amount of charge passing a spot each second",
+        "resistance": "How much a part holds back current",
+        "voltage": "The electrical push between two points"
+      },
+      "quiz": [
+        {"q": "Which equal-sized strip would carry less current at the same voltage?", "choices": ["The copper strip", "The rubber strip", "Both would carry the same current"], "answer": 1, "why": "Rubber holds back moving charge much more than copper does."},
+        {"q": "Which copper wire has the most resistance if all three are the same thickness and temperature?", "choices": ["The one-meter wire", "The two-meter wire", "The three-meter wire"], "answer": 2, "why": "With everything else the same, the longest path has the most resistance."},
+        {"q": "Which change would lower a copper wire's resistance without shortening it?", "choices": ["Use a thicker wire", "Use a thinner wire", "Cover it with thicker rubber"], "answer": 0, "why": "More copper across the wire gives charge more room to flow."},
+        {"q": "Why put an insulating cover around a copper wire?", "choices": ["To make the copper carry no current", "To keep charge on its intended path", "To make current flow through the cover instead"], "answer": 1, "why": "The cover offers a much harder path for charge than the metal does."}
+      ],
+      "howWeKnow": [
+        "OpenStax lists measured values that show how differently copper and hard rubber carry charge.",
+        "Its wire model explains why changing length or thickness changes resistance."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax University Physics Volume 2: Resistivity and Resistance", "url": "https://openstax.org/books/university-physics-volume-2/pages/9-3-resistivity-and-resistance"},
+        {"title": "Wikipedia: Electrical resistance and conductance", "url": "https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Electrical resistance measures how strongly a particular object opposes current.",
+          "Current is the rate at which electric charge passes a point.",
+          "An ohm is the unit of resistance.",
+          "Resistivity measures how strongly a material itself opposes current at a given temperature.",
+          "A copper rod and a copper thread have different resistances even when their material has the same resistivity."
+        ],
+        "s2": [
+          "Voltage is the difference in electrical energy available per unit of charge between two points.",
+          "In metals, electrons drift when there is a voltage across the wire.",
+          "Scattering happens when interactions with the material change an electron's direction of motion.",
+          "A longer uniform wire offers more chances for scattering along the path.",
+          "A wider wire gives more room for charges to move side by side.",
+          "Ohm's law says that current is voltage divided by resistance for a part whose resistance stays constant."
+        ],
+        "s3": [
+          "Copper has low resistivity, which makes it useful for wiring.",
+          "At 20 degrees Celsius, copper's resistivity is about 0.000000017 ohm meters.",
+          "Hard rubber has a much higher resistivity than copper.",
+          "A wire cover uses an insulating material to limit current between the copper and nearby objects.",
+          "Some thermometers use a material whose resistance changes noticeably with temperature."
+        ],
+        "s4": [
+          "On paper, compare two uniform copper wires at the same temperature.",
+          "Give the second wire twice the length of the first.",
+          "Also give the second wire twice the cross section, the area of a slice across the wire.",
+          "The extra length doubles resistance, but doubling the area halves it again.",
+          "The model therefore predicts equal currents when equal voltages are applied."
+        ],
+        "s5": [
+          "In ordinary copper wires, heating makes the atoms vibrate more strongly.",
+          "Electrons scatter more as they travel through the warmer metal.",
+          "Near room temperature, warming copper by ten degrees Celsius raises its resistivity by about four percent.",
+          "An extremely narrow copper wire need not have the same resistivity as a thick one.",
+          "Researchers measured abrupt changes in resistance at some boundaries between tiny copper crystals."
+        ]
+      },
+      "words": {
+        "resistance": "Opposition to current in a particular object",
+        "ohm": "The unit of electrical resistance",
+        "resistivity": "A material's opposition to current apart from the object's shape",
+        "voltage": "Difference in electrical energy per unit of charge between two points",
+        "scattering": "Changes in the motion of electrons as they interact with a material",
+        "cross section": "The area of a slice taken across an object"
+      },
+      "quiz": [
+        {"q": "A copper wire is replaced with one of the same length but twice the cross section. What happens at the same voltage and temperature?", "choices": ["Current halves", "Current stays the same", "Current doubles"], "answer": 2, "why": "Twice the cross section halves the resistance, so the same voltage drives twice the current."},
+        {"q": "A copper wire warms slightly while the voltage across it stays fixed. Which reading would you expect?", "choices": ["A slightly smaller current", "A slightly larger current", "Exactly the same current"], "answer": 0, "why": "The warmer copper has higher resistivity, so less current flows."},
+        {"q": "Which comparison best tests whether the choice of metal affects resistance?", "choices": ["Compare long copper and short aluminum wires", "Compare copper and aluminum wires with matching dimensions and temperatures", "Compare identical copper wires at different temperatures"], "answer": 1, "why": "Keeping dimensions and temperature matched isolates the difference in material."},
+        {"q": "A designer doubles a copper wire's length and halves its cross section. What happens to resistance at the same temperature?", "choices": ["It stays the same", "It doubles", "It becomes four times as large"], "answer": 2, "why": "Each change doubles resistance on its own, so together they multiply it by four."},
+        {"q": "Two equally narrow copper wires have different resistance jumps where their crystals meet. Which explanation best fits?", "choices": ["The crystal boundaries affect how electrons move", "The wires must be at different voltages for a jump to exist", "The overall width alone explains the difference"], "answer": 0, "why": "Matching the widths doesn't remove differences in the structure of the crystal boundaries."}
+      ],
+      "howWeKnow": [
+        "OpenStax combines a model for uniform wires with measured resistivities and temperature coefficients.",
+        "A copper nanowire study paired individual resistance measurements with observations of where neighboring crystals met."
+      ],
+      "openQuestion": "Which materials could best replace copper in future chips when the connecting wires become even narrower?",
+      "sources": [
+        {"title": "OpenStax University Physics Volume 2: Resistivity and Resistance", "url": "https://openstax.org/books/university-physics-volume-2/pages/9-3-resistivity-and-resistance"},
+        {"title": "Wikipedia: Electrical resistance and conductance", "url": "https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance"},
+        {"title": "Large Discrete Resistance Jump at Grain Boundary in Copper Nanowire (research abstract)", "url": "https://doi.org/10.1021/nl101734h"},
+        {"title": "Topological Metal MoP Nanowire for Interconnect (research abstract)", "url": "https://doi.org/10.1002/adma.202208965"}
+      ]
+    }
+  },
+  "series-circuits": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Imagine a battery and two lamps connected in a loop.",
+          "A series circuit puts both lamps along the same path.",
+          "Charge must pass through both lamps to travel around the loop.",
+          "There is no branch that carries charge around either lamp."
+        ],
+        "s2": [
+          "Current measures how much charge passes a spot each second.",
+          "Once the lamps are shining steadily, both carry the same current.",
+          "The battery supplies energy to the circuit.",
+          "Each lamp takes energy from the circuit without using up charge."
+        ],
+        "s3": [
+          "A string of lights wired in series has just one path.",
+          "If a lamp leaves a gap in that path, the whole string goes dark.",
+          "Other designs put lamps on separate paths in parallel.",
+          "In that arrangement, an unbroken path can still carry current when another path breaks."
+        ],
+        "s4": [
+          "Draw one battery and two lamps in a single loop.",
+          "Mark a switch anywhere on the loop.",
+          "Draw the switch open by leaving a gap.",
+          "Try tracing a path around the loop without lifting your pencil across that gap."
+        ],
+        "s5": [
+          "Resistance tells how much a part holds back current.",
+          "Adding another lamp in series adds resistance to the only path.",
+          "With the same battery voltage, the additional resistance makes the current smaller.",
+          "Matching lamps typically glow less brightly than a single lamp would on that battery."
+        ]
+      },
+      "words": {
+        "series circuit": "A circuit with all its parts along a single path",
+        "branch": "One path in a circuit where the route splits",
+        "current": "The amount of charge passing a spot each second",
+        "parallel": "On separate paths connected to the same two points",
+        "resistance": "How much a part holds back current"
+      },
+      "quiz": [
+        {"q": "What happens if a switch opens between two lamps in one series loop?", "choices": ["Only the first lamp goes out", "Both lamps go out", "Only the second lamp goes out"], "answer": 1, "why": "The open switch cuts the only route through both lamps."},
+        {"q": "How does the current at the second lamp compare with the current at the first in a steady series circuit?", "choices": ["It is smaller", "It is larger", "It is the same"], "answer": 2, "why": "The lamps take energy, but the same flow of charge passes both."},
+        {"q": "You want either lamp to keep working if the other leaves a gap. How should you draw them?", "choices": ["On separate branches", "Side by side on the same path", "At opposite ends of the same loop"], "answer": 0, "why": "Separate branches give the working lamp a path that doesn't go through the broken one."},
+        {"q": "What happens to current when another matching lamp is added in series and the battery voltage stays the same?", "choices": ["It increases", "It decreases", "It stays the same"], "answer": 1, "why": "The extra lamp adds resistance to the only path."}
+      ],
+      "howWeKnow": [
+        "OpenStax diagrams show whether charge has one route or several routes between points.",
+        "Its circuit model accounts for charge flow and the energy each part receives."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax College Physics 2e: Resistors in Series and Parallel", "url": "https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A series circuit has just one path through its parts.",
+          "Current measures the charge crossing a point each second.",
+          "A steady current cannot be larger before a lamp than after it.",
+          "If more charge entered the lamp than left it, charge would build up there.",
+          "Steady current means there is no continuing buildup of charge."
+        ],
+        "s2": [
+          "A resistor is a part that opposes the flow of charge.",
+          "Equivalent resistance is the resistance one part would need to draw the same current at the same voltage.",
+          "The equivalent resistance of resistors in series is the sum of their resistances.",
+          "A voltage drop measures how much electrical energy each unit of charge transfers as it passes through a part.",
+          "The voltage drops in a simple series loop add up to the battery's terminal voltage.",
+          "The larger resistor has the larger voltage drop because both resistors carry the same current."
+        ],
+        "s3": [
+          "An open circuit is a path broken by a gap.",
+          "A broken connection in a simple series light string makes an open circuit for every lamp.",
+          "A parallel connection puts parts on separate paths between the same two points.",
+          "If a gap opens in one branch, the other branch can still be complete.",
+          "The placement of a break matters as much as the number of lamps."
+        ],
+        "s4": [
+          "Sketch a loop with a battery supplying a fixed terminal voltage of 6 volts.",
+          "Put a 2-ohm resistor and a 4-ohm resistor on the path.",
+          "Their total resistance is 6 ohms if we ignore wire resistance.",
+          "Dividing 6 volts by 6 ohms predicts a current of 1 ampere.",
+          "The 4-ohm resistor has a 4-volt drop.",
+          "The 2-ohm resistor accounts for the remaining 2 volts."
+        ],
+        "s5": [
+          "Battery cells can also be connected in series.",
+          "The same current passes through every cell in a simple series chain.",
+          "Even so, some cells can store less charge than their neighbors.",
+          "Discharge should stop when the first cell reaches its lower voltage limit, even if other cells still hold usable charge.",
+          "Researchers test whether early records of how cells discharge can reveal which cell will become the weakest."
+        ]
+      },
+      "words": {
+        "series circuit": "A circuit with a single path through its parts",
+        "resistor": "A part that opposes the flow of charge",
+        "equivalent resistance": "The value one resistor would need to replace a group without changing the current at the same voltage",
+        "voltage drop": "Electrical energy transferred per unit of charge across a part",
+        "open circuit": "A path with a break that prevents steady current",
+        "parallel connection": "An arrangement with separate paths joining the same two points"
+      },
+      "quiz": [
+        {"q": "What changes if the 2 ohm and 4 ohm resistors swap places in the same loop?", "choices": ["The 4 ohm resistor loses its larger voltage drop", "The total current increases", "Neither the current nor either resistor's voltage drop changes"], "answer": 2, "why": "Changing the order leaves the total resistance and the current through each resistor unchanged."},
+        {"q": "What happens when a third resistor is added to the same loop at a fixed battery voltage?", "choices": ["Current decreases everywhere", "Current decreases only after the new resistor", "Current increases everywhere"], "answer": 0, "why": "The added resistance reduces the one current shared by the entire loop."},
+        {"q": "Two lamps are on separate branches, but a break opens in the wire feeding both branches. What happens?", "choices": ["Only the lamp closest to the break goes out", "Both lamps go out", "Both stay lit because they are in parallel"], "answer": 1, "why": "A break on their shared wire leaves neither branch with a complete path to the battery."},
+        {"q": "Two equal resistors in series share a 6 volt supply. If one resistor now has twice the resistance of the other, how are the voltage drops divided?", "choices": ["3 volts across each", "5 volts across the larger and 1 across the smaller", "4 volts across the larger and 2 across the smaller"], "answer": 2, "why": "At the same current, doubling resistance doubles the voltage drop, and the two drops still add to 6 volts."},
+        {"q": "Why can cells in series reach their lower voltage limits at different times?", "choices": ["They can start with different amounts of usable charge", "The first cell takes part of the current away", "Current skips some cells automatically as they age"], "answer": 0, "why": "Sharing one current does not make cells equally charged or equally able to store charge."}
+      ],
+      "howWeKnow": [
+        "OpenStax derives the rules for series resistors by accounting for both charge and energy around a loop.",
+        "A battery study compared predictions from early discharge records with later measurements of cell aging."
+      ],
+      "openQuestion": "How reliably can early discharge records reveal which cell will become weakest when a battery pack faces changing temperatures and loads?",
+      "sources": [
+        {"title": "OpenStax College Physics 2e: Resistors in Series and Parallel", "url": "https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel"},
+        {"title": "Lifetime and Aging Degradation Prognostics for Lithium-ion Battery Packs Based on a Cell to Pack Method (research abstract)", "url": "https://doi.org/10.1186/s10033-021-00668-y"},
+        {"title": "Wikipedia: Battery balancing", "url": "https://en.wikipedia.org/wiki/Battery_balancing"}
+      ]
+    }
+  },
+  "transformers": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Picture an iron ring with two wires wrapped around it.",
+          "Each wrapped wire forms a coil.",
+          "The ring is the core that links the coils magnetically.",
+          "In this design, the two wires do not join."
+        ],
+        "s2": [
+          "Alternating current changes direction over and over in the first coil.",
+          "It makes a changing magnetic field, the invisible region where magnetic effects occur.",
+          "Changes in that field create a voltage across the second coil.",
+          "Voltage is the electrical push that can move charge around a complete path.",
+          "A steady current makes a steady field, which cannot keep producing that push."
+        ],
+        "s3": [
+          "Power lines can lose energy as heat along the way.",
+          "A transformer raises voltage so the lines can deliver power with less current.",
+          "Less current means the lines waste less energy as heat.",
+          "Other transformers bring the voltage down for local use."
+        ],
+        "s4": [
+          "Draw a ring with a separate coil on each side.",
+          "Draw three wraps on the input coil and six on the output coil.",
+          "Add a dashed line around the ring to show where the magnetic field mainly goes.",
+          "Label the output coil with a higher voltage because it has more wraps."
+        ],
+        "s5": [
+          "The first coil can transfer energy without sharing a wire with the second.",
+          "The changing magnetic field links the two coils instead.",
+          "A transformer can also keep the voltage close to the same.",
+          "That happens when the two coils have equal numbers of wraps in a simple design."
+        ]
+      },
+      "words": {
+        "coil": "A wire wound into loops",
+        "core": "A piece inside the coils that helps link them magnetically",
+        "alternating current": "Electric current that repeatedly changes direction",
+        "magnetic field": "A region where magnetic effects can act",
+        "voltage": "The electrical push between two points"
+      },
+      "quiz": [
+        {"q": "What keeps producing voltage in the second coil?", "choices": ["A steady magnetic field", "A changing magnetic field", "A wire joining the two coils"], "answer": 1, "why": "The changing field links the coils and creates the output voltage."},
+        {"q": "Which simple design would lower voltage?", "choices": ["Equal wraps on both coils", "More wraps on the output coil", "Fewer wraps on the output coil"], "answer": 2, "why": "The output voltage is lower when the output coil has fewer wraps than the input coil."},
+        {"q": "Why raise voltage before sending power along a long line?", "choices": ["The line can carry the same power with less current", "The line no longer needs to carry any current", "The line can carry the same power with more current"], "answer": 0, "why": "Sending the same power with less current wastes less energy warming the line."},
+        {"q": "The current in the first coil has settled to a steady value. What happens in the second coil?", "choices": ["Its voltage keeps growing", "It has no continuing voltage from the first coil", "It produces the same voltage as with alternating current"], "answer": 1, "why": "Once the first coil's field holds steady, it no longer produces voltage in the second coil."}
+      ],
+      "howWeKnow": [
+        "OpenStax uses a coil diagram to explain why the number of wraps matters.",
+        "It shows why a steady input cannot keep producing a voltage in the second coil."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax College Physics 2e: Transformers", "url": "https://openstax.org/books/college-physics-2e/pages/23-7-transformers"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "The primary coil is the set of wire loops connected to the input.",
+          "The secondary coil is the set of loops where the output voltage appears.",
+          "A core is a piece of material that guides the magnetic field through both coils.",
+          "In a simple two-coil design, the primary and secondary do not need a direct electrical connection.",
+          "Energy can pass to a device connected to the secondary even though charge does not cross between the coils."
+        ],
+        "s2": [
+          "Magnetic flux describes how much magnetic field passes through a loop.",
+          "Alternating current in the primary produces a magnetic flux that changes over time.",
+          "Induction is the production of voltage when the magnetic flux through a coil changes.",
+          "More rapid changes in flux produce a larger induced voltage for the same number of turns.",
+          "With steady direct current in the primary, the flux stops changing after a brief transition.",
+          "The secondary then has no continuing induced voltage."
+        ],
+        "s3": [
+          "Some long-distance transmission lines operate above 200 kilovolts.",
+          "For a given amount of power, a higher line voltage allows a lower current under otherwise comparable conditions.",
+          "Resistive heating in the line depends on the square of the current.",
+          "Halving current cuts that heating to one quarter if line resistance stays the same.",
+          "Transformers nearer the user lower voltage in stages."
+        ],
+        "s4": [
+          "An ideal transformer is a model that assumes no energy is lost.",
+          "Sketch one with 300 turns on its primary and 100 turns on its secondary.",
+          "The turns ratio compares the number of secondary turns with the number of primary turns.",
+          "The output voltage is one third of the input voltage in this model.",
+          "An alternating input voltage of 12 volts therefore gives an output of 4 volts on the same measurement basis.",
+          "If the secondary supplies a device, the ideal model predicts equal input and output power."
+        ],
+        "s5": [
+          "A changing magnetic field can also drive loops of current inside a metal core.",
+          "These eddy currents, or circulating currents within the core, waste energy as heat.",
+          "Thin insulated sheets in a metal core interrupt large loops of current.",
+          "Heat can also gradually weaken paper insulation used around windings in some large transformers.",
+          "Engineers study chemicals in insulating liquid for clues to paper condition without removing a sample of the paper."
+        ]
+      },
+      "words": {
+        "primary coil": "The wire loops on the input side",
+        "secondary coil": "The wire loops on the output side",
+        "magnetic flux": "A measure of the magnetic field passing through an area",
+        "induction": "Production of voltage from changing magnetic flux",
+        "ideal transformer": "A simplified transformer model with no energy losses",
+        "turns ratio": "The number of output turns divided by the number of input turns",
+        "eddy currents": "Loops of current circulating inside a conducting material"
+      },
+      "quiz": [
+        {"q": "An ideal transformer has twice as many turns on its output coil as on its input coil. What happens to the voltage?", "choices": ["It halves", "It doubles", "It stays the same"], "answer": 1, "why": "In the ideal model, the output voltage scales by the same ratio as the number of turns."},
+        {"q": "Two identical lines deliver the same power under comparable conditions. One uses twice the voltage. How does its resistive heating compare?", "choices": ["It is twice as high", "It is half as high", "It is one quarter as high"], "answer": 2, "why": "Doubling voltage halves the current here, and heating depends on current squared."},
+        {"q": "Why would a change from zero to a steady primary current cause only a brief secondary voltage?", "choices": ["The flux changes at first, then holds steady", "The core runs out of magnetism once it has a steady field", "The secondary runs out of charge"], "answer": 0, "why": "Only changing flux induces voltage, so the effect ends when the flux settles."},
+        {"q": "Why might a core made of insulated metal sheets waste less energy than a solid metal core?", "choices": ["The sheets let larger currents circle inside the core", "The sheets interrupt loops of unwanted current", "The sheets push the output voltage down to zero"], "answer": 1, "why": "Breaking up the current paths reduces heating from currents circulating in the core."},
+        {"q": "A loaded ideal transformer triples the voltage. What happens to the output current compared with the input current?", "choices": ["It triples", "It stays the same", "It falls to one third"], "answer": 2, "why": "In the ideal model the power is unchanged, so a higher voltage is paired with a lower current."}
+      ],
+      "howWeKnow": [
+        "OpenStax derives the voltage ratio by comparing how the same changing magnetic flux acts on each coil.",
+        "An insulation review describes measurements linking chemicals in transformer liquid to changes in paper condition."
+      ],
+      "openQuestion": "How accurately can engineers estimate the remaining life of paper insulation from liquid samples without testing the paper itself?",
+      "sources": [
+        {"title": "OpenStax College Physics 2e: Transformers", "url": "https://openstax.org/books/college-physics-2e/pages/23-7-transformers"},
+        {"title": "Performance Assessment of Cellulose Paper Impregnated in Nanofluid for Power Transformer Insulation Application: A Review (research abstract)", "url": "https://doi.org/10.3390/en16042002"}
+      ]
+    }
+  },
+  "convex-lenses": {
+    "2": {
+      "sections": {
+        "s1": [
+          "The clear part of a magnifier bulges in the middle.",
+          "Its shape makes it a convex lens.",
+          "A ray is a line we draw to show the direction light travels.",
+          "A ray can change direction when it crosses from air into glass."
+        ],
+        "s2": [
+          "Imagine rays entering a lens straight on, side by side.",
+          "The curved surfaces bend those rays toward each other.",
+          "The spot they head toward is called the focus.",
+          "Focal length is the distance from the middle of a thin lens to its focus."
+        ],
+        "s3": [
+          "Hold a magnifier close to print indoors.",
+          "When the page is closer than the focal length, the letters look bigger and upright.",
+          "The outgoing rays only seem to come from the bigger letters.",
+          "A screen cannot catch that view because the rays do not meet there.",
+          "Never look at the Sun through a lens.",
+          "Keep the lens away from direct sunlight, which it can concentrate into a hot spot."
+        ],
+        "s4": [
+          "Draw a bulging lens and a straight line through its middle.",
+          "Draw two light rays entering the lens parallel to the middle line.",
+          "Aim the outgoing rays toward one point on the middle line.",
+          "Label that point where the paths meet as the focus."
+        ],
+        "s5": [
+          "A page farther than the focal length can make a different kind of picture.",
+          "Rays from each spot on the page can meet behind the lens.",
+          "A screen placed where the rays meet shows an upside-down picture.",
+          "That picture is called a real image.",
+          "A camera puts a light sensor where the picture comes into focus."
+        ]
+      },
+      "words": {
+        "convex lens": "A lens that is thicker in the middle than at its edges",
+        "ray": "A line showing the direction light travels",
+        "focus": "The spot where parallel rays aimed straight into a converging lens come together",
+        "focal length": "The distance from a thin lens to its focus",
+        "real image": "A picture formed where light rays actually meet"
+      },
+      "quiz": [
+        {"q": "What happens to rays that enter a magnifier parallel to its middle line?", "choices": ["They spread farther apart", "They bend toward a common spot", "They stay parallel"], "answer": 1, "why": "The lens bends these rays toward its focus."},
+        {"q": "Why can't a screen catch the enlarged view of print very close to a magnifier?", "choices": ["The lens blocks most of the light", "The rays meet too close to the lens", "The rays only appear to come from the enlarged picture"], "answer": 2, "why": "The rays do not actually meet where that picture seems to be."},
+        {"q": "What picture can a screen catch from a page farther than the focal length?", "choices": ["An upside-down picture", "An upright enlarged picture", "An upright picture the same size"], "answer": 0, "why": "Rays from the top and bottom cross to opposite sides as they make a real image."},
+        {"q": "Two thin lenses focus straight-on rays at different distances. Which has the shorter focal length?", "choices": ["The lens whose focus is farther away", "The lens whose focus is closer", "Both have the same focal length"], "answer": 1, "why": "Focal length is the distance from the lens to that focus."}
+      ],
+      "howWeKnow": [
+        "OpenStax uses ray drawings to show how a lens changes light's direction.",
+        "Its screen examples distinguish a picture made by meeting rays from one that only appears enlarged."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax College Physics 2e: Image Formation by Lenses", "url": "https://openstax.org/books/college-physics-2e/pages/25-6-image-formation-by-lenses"},
+        {"title": "OpenStax University Physics Volume 3: Thin Lenses", "url": "https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Consider a thin convex lens made of glass and surrounded by air.",
+          "Its optical axis is the imaginary line through its center around which the lens is symmetric.",
+          "Refraction is the bending of light as it crosses at an angle between materials where it travels at different speeds.",
+          "The curved surfaces meet rays at different angles across the lens.",
+          "For rays arriving parallel to the axis, the combined bending directs them inward."
+        ],
+        "s2": [
+          "The focal point is where incoming rays parallel to the optical axis meet in the thin lens model.",
+          "Focal length is the distance from the center of a thin lens to that point.",
+          "A stronger converging lens brings parallel rays together over a shorter distance.",
+          "A real image forms where rays from each point on an object actually meet.",
+          "A screen shows a sharp picture when it sits where those rays meet."
+        ],
+        "s3": [
+          "A magnifier works with the object closer than one focal length.",
+          "The outgoing rays from each point spread out instead of meeting.",
+          "The rays look as if they come from a larger object on the same side of the lens as the print.",
+          "This apparent picture is a virtual image, which cannot be caught on a screen.",
+          "In a camera, a lens system instead makes a real image on a sensor."
+        ],
+        "s4": [
+          "Ray tracing means drawing light paths to predict where an image will form.",
+          "On paper, place an object 20 centimeters from a thin lens with a focal length of 10 centimeters.",
+          "Draw a ray from the object's tip parallel to the axis until it reaches the lens.",
+          "Bend that ray through the far focal point.",
+          "Draw a second ray from the same tip straight through the lens center.",
+          "The two rays meet 20 centimeters beyond the lens at the tip of an upside-down image.",
+          "Because the tip is equally far from the axis on both sides, the image matches the object's height.",
+          "Moving a distant object farther away shifts its real image closer to the focal point."
+        ],
+        "s5": [
+          "An ordinary glass lens does not bend all colors by the same amount.",
+          "Violet light typically focuses closer to the lens than red light does.",
+          "Chromatic aberration is image blur or colored edging caused by colors coming to focus differently.",
+          "Combining curved lenses made of different materials can bring the focal points for different colors closer together.",
+          "Researchers have also used patterned surfaces to focus a wide range of colors with a tiny flat lens."
+        ]
+      },
+      "words": {
+        "optical axis": "The center line used to describe light paths through a lens",
+        "refraction": "Bending as light crosses at an angle between materials where it travels at different speeds",
+        "focal length": "Distance from a thin lens to its focus for rays entering parallel to the axis",
+        "real image": "A picture at a place where light rays from the object meet",
+        "virtual image": "A picture seen where light rays appear to come from but do not actually meet",
+        "ray tracing": "Drawing light paths to work out where an image forms",
+        "chromatic aberration": "Blur or colored fringes caused by different colors focusing differently"
+      },
+      "quiz": [
+        {"q": "An object starts just outside a converging lens's focal length and moves just inside it. What changes?", "choices": ["The screen image becomes sharper", "The image remains real but flips upright", "The projected image gives way to a virtual image"], "answer": 2, "why": "Inside the focal length, the outgoing rays spread out instead of meeting on the far side."},
+        {"q": "Two lenses receive parallel rays at equal distances from their axes. One focuses at 10 centimeters, the other at 20. Which bends those rays more strongly?", "choices": ["The 10 centimeter lens", "The 20 centimeter lens", "They bend the rays equally strongly"], "answer": 0, "why": "Bringing equally spaced rays together over a shorter distance requires stronger bending."},
+        {"q": "The drawn object moves from 20 to 30 centimeters away from the 10-centimeter lens. How should the screen move to keep its image sharp?", "choices": ["Farther from the lens", "Toward the lens", "It should stay in place"], "answer": 1, "why": "Moving the object farther away moves its real image closer to the far focal point."},
+        {"q": "A distant object forms a sharp violet image through the glass lens. Where should the screen move to sharpen red?", "choices": ["Toward the lens", "Nowhere, because red and violet focus together", "Farther from the lens"], "answer": 2, "why": "Ordinary glass bends red light less strongly, so this distant object's red image forms farther from the lens."},
+        {"q": "Which observation best distinguishes a real image from a virtual one?", "choices": ["A screen directly catches the sharp image", "The image looks larger than the object", "The image can be seen by looking through glass"], "answer": 0, "why": "A screen can directly capture a real image because the rays actually meet there."}
+      ],
+      "howWeKnow": [
+        "OpenStax uses ray diagrams and geometry to predict where a screen will catch a sharp image.",
+        "A flat lens study demonstrated focusing across wavelengths from 460 to 700 nanometers in a lens 26.4 micrometers wide."
+      ],
+      "openQuestion": "How can flat lenses best balance size, light-gathering efficiency, and sharp focus across many colors?",
+      "sources": [
+        {"title": "OpenStax University Physics Volume 3: Thin Lenses", "url": "https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses"},
+        {"title": "OpenStax College Physics 2e: Aberrations", "url": "https://openstax.org/books/college-physics-2e/pages/26-6-aberrations"},
+        {"title": "A broadband achromatic polarization-insensitive metalens consisting of anisotropic nanostructures (research abstract)", "url": "https://doi.org/10.1038/s41467-019-08305-y"}
+      ]
+    }
+  }
+}

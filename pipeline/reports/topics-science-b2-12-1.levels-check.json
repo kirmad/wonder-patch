@@ -1,0 +1,84 @@
+{
+  "digest": "a87dca4bda79c008c65e72684ebf6cf6e6752b3e3d20ea4f0608f9b8226041f2",
+  "entries": {
+    "wavelength": {
+      "checked": true,
+      "sources": [
+        {"title": "Wikipedia: Wavelength", "url": "https://en.wikipedia.org/wiki/Wavelength"},
+        {"title": "OpenStax: Types of Waves", "url": "https://openstax.org/books/physics/pages/13-1-types-of-waves"},
+        {"title": "OpenStax: Wave Properties: Speed, Amplitude, Frequency, and Period", "url": "https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period"},
+        {"title": "NASA: Anatomy of an Electromagnetic Wave", "url": "https://science.nasa.gov/ems/02_anatomy/"},
+        {"title": "NASA: Visible Light", "url": "https://science.nasa.gov/ems/09_visiblelight/"},
+        {"title": "NOAA National Data Buoy Center: How spectral wave data are derived from buoy motion", "url": "https://www.ndbc.noaa.gov/wave.shtml"},
+        {"title": "Internal Waves Observations from the Surface Water Ocean Topography Mission (preprint abstract via Crossref)", "url": "https://api.crossref.org/works/10.22541%2Fessoar.174043032.29111777%2Fv1"}
+      ],
+      "fixes": [
+        "Replaced the specific buoy frequency interval with NOAA's directly verified method: converting vertical buoy motion into wave-energy estimates by frequency.",
+        "Explained internal waves and identified the satellite evidence as preliminary; the preprint abstract reports 3-50 kilometer patterns off the Amazon Shelf.",
+        "Replaced the temperature distractor with a plausible wave-height measurement; NOAA distinguishes height records from measurements needed for direction.",
+        "Updated citations to independently read references, including NASA's visible-light guide and the research abstract obtained through Crossref after the DOI landing page was blocked."
+      ],
+      "uncertain": [
+        "The internal-wave example is supported by a 2025 preprint abstract, not an independently reviewed full study here; its 3-50 kilometer range is specific to the reported Amazon Shelf observations."
+      ],
+      "level1Differences": []
+    },
+    "wave-interference": {
+      "checked": true,
+      "sources": [
+        {"title": "OpenStax: Wave Interaction: Superposition and Interference", "url": "https://openstax.org/books/physics/pages/13-3-wave-interaction-superposition-and-interference"},
+        {"title": "Wikipedia: Active noise control", "url": "https://en.wikipedia.org/wiki/Active_noise_control"},
+        {"title": "The effect of head-tracking resolution on the stability and performance of a local active noise control headrest system (abstract via Europe PMC)", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1121%2F10.0035576&format=json&resultType=core"}
+      ],
+      "fixes": [
+        "Scoped the ripple example to small disturbances and made the speaker example use a shared steady tone, consistent with the superposition model in OpenStax.",
+        "Clarified that the headrest study concerns a controller-stability frequency limit affected by tracking detail, initial head position, and movement type.",
+        "Removed an unsupported description of the head movements as modeled and added a directly read source for microphone-based headphone cancellation."
+      ],
+      "uncertain": [
+        "The headrest study was checked through its abstract; its assumptions and system-specific frequency limit do not establish performance for all headphones or moving listeners."
+      ],
+      "level1Differences": [
+        "Revise Level 1 s5's unconditional claim that crossing a crest and trough restores the usual water level. Specify equal upward and downward changes at that spot; OpenStax 13.3 requires equal amplitudes and opposing phase for complete cancellation. A crest meeting a shallower trough leaves a nonzero rise, as both higher levels explain."
+      ]
+    },
+    "wave-diffraction": {
+      "checked": true,
+      "sources": [
+        {"title": "OpenStax: Single-Slit Diffraction", "url": "https://openstax.org/books/university-physics-volume-3/pages/4-1-single-slit-diffraction"},
+        {"title": "OpenStax: Diffraction Gratings", "url": "https://openstax.org/books/university-physics-volume-3/pages/4-4-diffraction-gratings"},
+        {"title": "NASA: Wave Behaviors", "url": "https://science.nasa.gov/ems/03_behaviors/"},
+        {"title": "NASA: Visible Light", "url": "https://science.nasa.gov/ems/09_visiblelight/"},
+        {"title": "NASA: Roman Space Telescope Coronagraph", "url": "https://science.nasa.gov/mission/roman-space-telescope/coronagraph/"}
+      ],
+      "fixes": [
+        "Replaced the implication that even illumination guarantees matching phase with an explicit matching-timing condition, following OpenStax's single-slit assumptions.",
+        "Specified a distant screen for the single-slit model and simulation comparison; independently recalculated the first minimum as approximately 0.573 degrees for 500-nanometer light and a 50-micrometer slit.",
+        "Explained nanometers and micrometers in separate plain-language sentences.",
+        "Replaced physically implausible planet-temperature and orbital-motion distractors with plausible mask modifications; NASA identifies controlling diffracted starlight as the relevant mechanism.",
+        "Updated citations to independently read diffraction, grating, visible-light, and coronagraph references."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "doppler-effect": {
+      "checked": true,
+      "sources": [
+        {"title": "OpenStax: Doppler Effect and Sonic Booms", "url": "https://openstax.org/books/physics/pages/14-3-doppler-effect-and-sonic-booms"},
+        {"title": "NASA: Visible Light", "url": "https://science.nasa.gov/ems/09_visiblelight/"},
+        {"title": "NASA: How We Find and Characterize Exoplanets", "url": "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/"},
+        {"title": "Mitigating stellar activity in radial velocity measurements through the spectral tracking of starspots (abstract via Crossref)", "url": "https://api.crossref.org/works/10.1051%2F0004-6361%2F202347859"}
+      ],
+      "fixes": [
+        "Made still-air and below-sound-speed assumptions explicit for the wave-spacing model and constrained the comparison quiz to a stationary listener.",
+        "Reworded the evidence statement around measurable spectral-line positions rather than implying direct spatial measurement of light-wave spacing.",
+        "Changed the unresolved question from Earth-sized to Earth-mass planets, since radial-velocity signals depend on gravitationally induced stellar motion rather than planet radius.",
+        "Updated citations to independently read sources, using the starspot paper's Crossref abstract after its DOI landing page was blocked; confirmed NASA's 1995 date for 51 Pegasi b and recalculated the sound examples as 531.25 and 472.22 cycles per second."
+      ],
+      "uncertain": [
+        "The starspot paper tests simulated spectra with one spot; its abstract explicitly says that method alone does not reach the precision needed for Earth-like planets. The broader separation problem remains unresolved."
+      ],
+      "level1Differences": []
+    }
+  }
+}

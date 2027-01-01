@@ -1,0 +1,93 @@
+{
+  "digest": "99d5e1405a443d4d4942f0a8f8dba38919aba1a4491b5d6e0b3696fbf6783ade",
+  "entries": {
+    "mirischia": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Mirischia (Wikipedia, read through MediaWiki extracts API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Mirischia&format=json"
+        },
+        {
+          "title": "Reassessing the anatomy and affinities of Mirischia asymmetrica (2025 conference abstract, CONICET)",
+          "url": "https://bicyt.conicet.gov.ar/fichas/produccion/12886486"
+        },
+        {
+          "title": "The coelurosaur theropods of the Romualdo formation: Santanaraptor placidus meets Mirischia asymmetrica (2025 journal abstract, Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A41251549&resultType=core&format=json"
+        }
+      ],
+      "fixes": [
+        "Clarified that competing relationship results can come from different trait-weighting analyses, rather than necessarily separate studies. The journal abstract prefers an early maniraptoromorph grouping; the conference abstract reports an ornithomimosaur result, and the Wikipedia synthesis distinguishes the weighting methods.",
+        "Added the journal revision to Level 2 sources so its alternative relationship hypotheses have direct support.",
+        "Reworded the Level 2 intestine explanation and glossary to include waste transport rather than implying the possible terminal intestine was chiefly a site of further food breakdown. The CONICET abstract identifies the structure tentatively as rectal remains."
+      ],
+      "uncertain": [
+        "The approximately 2.1-meter length reconstructs a partial, subadult skeleton; it does not establish adult size, as documented in the Wikipedia description.",
+        "The CONICET abstract treats the rectum and overlying scale impressions as interpretations, not confirmed tissue identifications; any inferred scales concern the pelvic region only.",
+        "Closest relationships remain analysis-dependent. Sources also differ between Albian and Aptian dating of the Romualdo material; both levels and Level 1 appropriately retain the broader Early Cretaceous age."
+      ],
+      "level1Differences": []
+    },
+    "nedcolbertia": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Nedcolbertia (Wikipedia, read through MediaWiki extracts API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Nedcolbertia&format=json"
+        },
+        {
+          "title": "Description of Arundel Clay ornithomimosaur material and a reinterpretation of Nedcolbertia justinhofmanni as an Ostrich Dinosaur (PeerJ, full text)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5345386/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Corrected the flattened-underside comparison to concern the bony cores of the toe claws themselves, not the bones supporting those claws. The PeerJ study explicitly describes the pedal unguals.",
+        "Defined tooth wear immediately at its first Level 3 occurrence and replaced the delayed definition with the separate limitation imposed by missing tooth shapes."
+      ],
+      "uncertain": [
+        "The three incomplete, skull-less specimens do not establish adult size or diet; Wikipedia identifies the approximately 1.5-meter individual as juvenile and the approximately 3-meter individuals as subadults.",
+        "PeerJ argues for an ornithomimosaur identification, while Wikipedia records alternative later placements. Retained the uncertainty rather than assigning a settled narrow classification.",
+        "The sources use different finer age assignments for the Yellow Cat material; the shared Early Cretaceous wording avoids claiming a disputed stage."
+      ],
+      "level1Differences": []
+    },
+    "newtonsaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "New dinosaur from Wales identified in museum drawer (University of Bristol research release, EurekAlert)",
+          "url": "https://sciencesources.eurekalert.org/news-releases/1098019"
+        },
+        {
+          "title": "Newtonsaurus (Wikipedia, read through MediaWiki extracts API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Newtonsaurus&format=json"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "The 5-7-meter body length is inferred from a jaw fragment, not measured from a skeleton. Wikipedia reports a reconstructed jaw of about 56 centimeters plus or minus 5 centimeters; the Bristol release rounds this to 60 centimeters.",
+        "The approximately 202-million-year age and Cotham Member provenance are qualified in Wikipedia. The coastal sandstone records burial conditions and possible transport, not a demonstrated hunting location.",
+        "The 2025 reconstruction supports theropod identity, but the proposed coelophysoid placement remains tentative; both sources emphasize the limited jaw evidence."
+      ],
+      "level1Differences": []
+    },
+    "notatesseraeraptor": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A Triassic averostran-line theropod from Switzerland and the early evolution of dinosaurs (2019 original description, full text)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6669044/fullTextXML"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "The original description assigns the 2.6-3-meter specimen to an immature individual; it does not establish adult size.",
+        "The Clevosaurus maxilla in the reported stomach contents supports one feeding event, not habitual prey choice or active hunting.",
+        "The reported skull completeness exceeds 90 percent of skeletal elements, often represented on only one side; Level 3 correctly distinguishes this from a complete, articulated skull.",
+        "The original analyses differ over whether proposed dilophosaurids form one group or successive branches near Averostra. The levels appropriately avoid presenting an exact family placement as settled."
+      ],
+      "level1Differences": []
+    }
+  }
+}

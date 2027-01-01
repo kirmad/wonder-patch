@@ -27,7 +27,7 @@ jobs:
       - name: Check syntax
         run: |
           for f in *.js; do node --check "$f"; done
-          for f in js/*.js scripts/{build,topics,topic-assets}.mjs; do node --check "$f"; done
+          for f in js/*.js scripts/{build,topics,topic-assets,seo,seo-words}.mjs; do node --check "$f"; done
 
       - name: Check data and photos
         run: |
@@ -79,6 +79,11 @@ jobs:
           cp -R levels-data js css _site/
           node scripts/topic-assets.mjs _site
           if [ -d media ]; then cp -R media _site/; fi
+
+      - name: Add pages for search engines, sitemap and robots file
+        env:
+          SITE_DOMAIN: ${{ vars.SITE_DOMAIN }}
+        run: node scripts/seo.mjs _site
 
       - uses: actions/upload-pages-artifact@v5
         with:

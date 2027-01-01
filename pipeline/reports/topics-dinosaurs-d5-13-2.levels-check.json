@@ -1,0 +1,101 @@
+{
+  "digest": "f08db2cb511603f67a0f880917afad000cf441f4dea8e194665bae58fda7c2ae",
+  "entries": {
+    "tochisaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Kurzanov and Osmolska (1991): original Tochisaurus description abstract",
+          "url": "https://www.app.pan.pl/article/item/app36-069.html"
+        },
+        {
+          "title": "Wikipedia API: Tochisaurus specimen, measurements, and discovery history",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Tochisaurus&format=json"
+        }
+      ],
+      "fixes": [
+        "Defined formation at its first Level 3 occurrence and replaced vague geological intervals with the late Campanian or early Maastrichtian estimate explicitly attributed to the 1991 abstract.",
+        "Replaced weak quiz distractors and clarified that an associated skeleton would link skull teeth to the identifying foot, rather than suggesting teeth attach directly to a foot."
+      ],
+      "uncertain": [
+        "The original abstract infers a reduced second toe from the reduced second metatarsal; the toe itself, exact weight distribution, running speed, and diet are not directly preserved.",
+        "The original abstract gives an upper Campanian or lower Maastrichtian age, whereas the Wikipedia account assigns the fossil to the Maastrichtian; the text distinguishes the original estimate from an exact date."
+      ],
+      "level1Differences": []
+    },
+    "tsaagan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "UT Austin DigiMorph: Tsaagan mangas specimen, study abstract, and CT scan parameters",
+          "url": "https://www.digimorph.org/specimens/Tsaagan_mangas/"
+        },
+        {
+          "title": "American Museum of Natural History: original Tsaagan description metadata and abstract",
+          "url": "https://digitallibrary.amnh.org/server/api/core/items/38f90e92-7aaf-4983-b7e2-b65d3090538c"
+        },
+        {
+          "title": "Wikipedia API: Tsaagan discovery, preserved bones, and age",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Tsaagan&format=json"
+        }
+      ],
+      "fixes": [
+        "Replaced weak quiz distractors with misconceptions about anatomical evidence, CT imaging, shared formations, and fossil damage; retained the verified answer positions.",
+        "Confirmed the dromaeosaurid classification and distinguishing skull features against the museum abstract, and the 116 slices and 0.5-millimeter slice thickness against DigiMorph."
+      ],
+      "uncertain": [
+        "Neither the skull nor occurrence in the same formation establishes usual prey, competition, or direct encounters with Velociraptor.",
+        "The roughly 75-million-year age is an approximation from the Wikipedia account; DigiMorph independently identifies the site as Campanian.",
+        "The museum abstract and DigiMorph were readable, but the museum full-text endpoint denied access and the public PDF download returned no content; the ten-neck-bone count was checked against the Wikipedia account."
+      ],
+      "level1Differences": []
+    },
+    "urbacodon": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wang and colleagues (2024): Urbacodon norelli study abstract and publication metadata",
+          "url": "https://api.crossref.org/works/10.1111/cla.12592"
+        },
+        {
+          "title": "Wikipedia API: Urbacodon species, tooth edges, and Uzbek dentary measurements",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Urbacodon&format=json"
+        }
+      ],
+      "fixes": [
+        "Added an explicit, plainly explained troodontid classification to Level 2.",
+        "Distinguished the twelve associated replacement teeth reported in the study abstract from the developing teeth detected within the jaw by radiographs; no longer implies all twelve were hidden inside the bone.",
+        "Changed a claim about inferring replacement timing to the supported observation of a replacement pattern, without implying a measured replacement rate.",
+        "Improved quiz distractors involving replacement, fossil distributions, and evidence needed to compare both species."
+      ],
+      "uncertain": [
+        "The radiographs support alternating replacement in the Chinese specimen, not an exact interval in days or proof of the same pattern in both species.",
+        "The diet and the route connecting the known Asian occurrences remain unestablished by these jaw fossils."
+      ],
+      "level1Differences": []
+    },
+    "variraptor": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Chanthasit and Buffetaut (2009): southern French dromaeosaurid study abstract",
+          "url": "https://api.crossref.org/works/10.2113/gssgfbull.180.2.145"
+        },
+        {
+          "title": "Wikipedia API: Variraptor specimen inventory and classification debate",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Variraptor&format=json"
+        }
+      ],
+      "fixes": [
+        "Reworked weak quiz distractors around specimen association, comparable skeletal parts, reconstruction, and dietary inference.",
+        "Checked the five fused sacral vertebrae against the specimen inventory, and the probable ilium association, regional age range, and unresolved synonymy against the 2009 abstract."
+      ],
+      "uncertain": [
+        "The 2009 authors considered the ilium and sacrum probably associated, not certainly from one individual.",
+        "The validity, referred material, and family placement remain disputed; the 2009 comparison did not resolve whether Variraptor and Pyroraptor are synonymous.",
+        "A meat-inclusive diet remains an inference from the proposed family relationship, not direct feeding evidence from the hip-region bones."
+      ],
+      "level1Differences": []
+    }
+  }
+}

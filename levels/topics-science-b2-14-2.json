@@ -1,0 +1,499 @@
+{
+  "wave-particle-duality": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A detector is a tool that records where something lands.",
+          "When an electron arrives, the detector marks one small spot.",
+          "That spot does not tell you where the next electron will land.",
+          "After many arrivals, some narrow bands have more spots than others."
+        ],
+        "s2": [
+          "Scientists can send electrons toward a pair of thin openings called slits.",
+          "With both slits open, a wave model explains why the bands form.",
+          "Interference happens when overlapping waves make a stronger or weaker effect.",
+          "The model gives lower chances of a hit where the waves cancel.",
+          "In these tests, no instrument records which slit each electron passes through."
+        ],
+        "s3": [
+          "Water ripples can make interference easier to picture.",
+          "Two crests can meet and make the water rise higher.",
+          "A crest meeting a dip can make the water nearly flat.",
+          "The electron bands mark places with different chances, not hills and dips in water."
+        ],
+        "s4": [
+          "Draw three strips on paper and put a dot in each strip.",
+          "Add eight more dots to each outside strip.",
+          "Now the outside strips show a pattern that the first three dots did not show.",
+          "Your drawing shows how counts reveal a pattern, but it does not test electrons."
+        ],
+        "s5": [
+          "Researchers have kept the beam so weak that electrons pass through one at a time.",
+          "Even without another electron nearby, each arrival still marks only one spot.",
+          "The bands still build up as the detector records more arrivals.",
+          "That rules out a crowd of electrons bumping together to make the stripes."
+        ]
+      },
+      "words": {
+        "detector": "a tool that records a signal, such as where an electron lands",
+        "slits": "thin openings",
+        "interference": "a stronger or weaker effect where waves overlap"
+      },
+      "quiz": [
+        {"q": "What would make the crowded bands easier to see?", "choices": ["Record just the very first hit.", "Record many more hits in the same setup.", "Count all the hits without recording their places."], "answer": 1, "why": "More hits give a clearer comparison of how often electrons land in different places."},
+        {"q": "Which result shows the pattern does not need electrons to bump together?", "choices": ["Bands form when many electrons travel together.", "The pattern becomes clearer with a stronger beam.", "Bands form when electrons travel through one at a time."], "answer": 2, "why": "The pattern still forms when there is no second electron in the apparatus."},
+        {"q": "What would you expect where the waves nearly cancel in the model?", "choices": ["A band with relatively few hits.", "A band with relatively many hits.", "A band with wider detector spots."], "answer": 0, "why": "Near cancellation lowers the chance of a hit in that band."},
+        {"q": "Why is a page of pencil dots not proof about electrons?", "choices": ["Pencil dots are easier to see.", "The person drawing chooses where the dots go.", "The dots can be counted after drawing."], "answer": 1, "why": "The drawing illustrates a pattern instead of recording what real electrons do."}
+      ],
+      "howWeKnow": [
+        "Researchers recorded separate electron arrivals with two slits open.",
+        "The recorded positions showed bands when enough hits had collected."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Bach and colleagues: Controlled double-slit electron diffraction", "url": "https://arxiv.org/abs/1210.6243"},
+        {"title": "Physics World: The double-slit experiment", "url": "https://physicsworld.com/a/the-double-slit-experiment/"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A single electron detection gives one position on the screen.",
+          "A probability is a number that describes how likely an outcome is.",
+          "Scientists predict a probability for a hit in each region of the screen.",
+          "The measured pattern becomes clearer as the number of arrivals grows.",
+          "Wave-particle duality means that the same kind of object can show wave patterns and register as individual hits."
+        ],
+        "s2": [
+          "A slit is a narrow opening that lets part of the electron beam pass.",
+          "Each slit contributes a probability amplitude, a mathematical quantity used to calculate the chance of a hit.",
+          "Phase describes position within the repeating cycle of that mathematical wave.",
+          "Interference happens when the contributions combine to strengthen or weaken each other.",
+          "Matching phases strengthen the combined amplitude.",
+          "Equal contributions with opposite phases cancel.",
+          "For equal-sized small screen regions, hit chances are proportional to the squared size of the combined amplitude."
+        ],
+        "s3": [
+          "A 2012 research report described a movable mask placed behind two slits.",
+          "The mask let the team control which slits transmitted electrons.",
+          "The researchers compared the hit patterns with one slit open and with both open.",
+          "With both slits open, the pattern could not be explained by simply adding the two separate hit patterns.",
+          "The researchers also recorded individual arrivals as the two-slit pattern built up.",
+          "These interference tests did not record which slit each detected electron used."
+        ],
+        "s4": [
+          "Draw two rows with the same width and mark matching bins in both rows.",
+          "Make the first row a model of one open slit by putting dots mostly near the center.",
+          "In the second row, alternate crowded and sparse bins to model interference.",
+          "Keep the total number of dots the same in both rows.",
+          "The comparison shows why the distribution of hits matters more than the total alone."
+        ],
+        "s5": [
+          "Electron experiments are not the only way to look for wave behavior in matter.",
+          "In 2019, another team measured interference from molecules containing up to about 2,000 atoms.",
+          "Their apparatus used a different arrangement from the electron experiment.",
+          "The result shows that wave behavior is not limited to single electrons.",
+          "Some proposed theories predict that interference should disappear for large enough objects even when outside disturbances are controlled."
+        ]
+      },
+      "words": {
+        "probability": "a number for how likely something is to happen",
+        "wave-particle duality": "the appearance of wave patterns and individual hits in experiments with the same kind of object",
+        "slit": "a narrow opening",
+        "probability amplitude": "a mathematical quantity whose squared size helps calculate an outcome's chance",
+        "phase": "position within one repeating wave cycle",
+        "interference": "the strengthening or weakening that occurs when waves overlap"
+      },
+      "quiz": [
+        {"q": "If equal wave contributions arrive in opposite phases, what should the detector usually record there?", "choices": ["Fewer hits than where the waves reinforce.", "More hits than where the waves reinforce.", "The same number of hits as where the waves reinforce."], "answer": 0, "why": "Opposite phases cancel when the contributions are equal, reducing the chance of a hit."},
+        {"q": "Which comparison tests whether the two-slit pattern is just a mixture of separate paths?", "choices": ["Compare two halves of the screen after a single hit.", "Compare a two-slit run with another two-slit run of the same length.", "Compare the two-slit pattern with the sum of properly scaled single-slit patterns."], "answer": 2, "why": "If the paths simply mixed, the combined pattern would match that sum."},
+        {"q": "If you collect ten times as many hits without changing the setup, what should improve?", "choices": ["The spacing of the bands should increase.", "The estimate of where hits are more or less likely should improve.", "The positions of future individual hits should become certain."], "answer": 1, "why": "More arrivals make the pattern easier to estimate without fixing any individual outcome."},
+        {"q": "Why does the molecule experiment matter when comparing theories?", "choices": ["It tests whether wave predictions still work for objects made of many atoms.", "It shows that each atom in a molecule reached the detector separately.", "It fixes the exact size at which all objects stop interfering."], "answer": 0, "why": "A larger object extends the range over which competing theories must explain observed interference."},
+        {"q": "One run gives fewer hits everywhere, but the proportions in each bin stay similar. What most likely changed?", "choices": ["The waves began canceling only at the center.", "The band spacing doubled.", "The number of arrivals changed without much change in the pattern."], "answer": 2, "why": "A uniform decrease in counts can preserve the relative pattern across the screen."}
+      ],
+      "howWeKnow": [
+        "Bach and colleagues controlled which slits were open and compared the measured distributions of hits.",
+        "A separate study found interference bands with molecules containing up to about 2,000 atoms."
+      ],
+      "openQuestion": "Will tests with much heavier objects reveal a loss of interference that cannot be explained by disturbances from the surroundings?",
+      "sources": [
+        {"title": "Bach and colleagues: Controlled double-slit electron diffraction", "url": "https://arxiv.org/abs/1210.6243"},
+        {"title": "OpenStax University Physics Volume 3: Wave Functions", "url": "https://openstax.org/books/university-physics-volume-3/pages/7-1-wave-functions"},
+        {"title": "Fein and colleagues: Quantum superposition of molecules beyond 25 kDa (INSPIRE abstract)", "url": "https://inspirehep.net/api/literature/2732299"}
+      ]
+    }
+  },
+  "quantum-energy-levels": {
+    "2": {
+      "sections": {
+        "s1": [
+          "An electron held in an atom can have only certain amounts of energy.",
+          "These allowed amounts are called energy levels.",
+          "A sketch can show each level as a line at a different height.",
+          "The height on the page stands for energy, not a place inside the atom."
+        ],
+        "s2": [
+          "An atom can absorb a photon, a packet of light energy.",
+          "For a jump to a higher level, the photon must match the energy gap.",
+          "In a jump down that gives off light, a photon carries away the difference.",
+          "A larger drop gives more energy to that one photon."
+        ],
+        "s3": [
+          "Wavelength is the distance from one light wave peak to the next.",
+          "Light with a longer wavelength has less energy in each photon.",
+          "A spectrum shows how much light there is at each wavelength.",
+          "Individual colors from a glowing gas can show up as thin lines.",
+          "One kind of atom can give off several lines because it has several energy gaps.",
+          "A group of matching lines can help identify an atom in a glowing gas."
+        ],
+        "s4": [
+          "Draw three level lines with a small gap above a much bigger gap.",
+          "Draw an arrow from the top line to the middle one.",
+          "Draw another arrow from the middle line to the bottom one.",
+          "The longer arrow shows a change that could release a photon with more energy."
+        ],
+        "s5": [
+          "Not every photon from an atom has a color our eyes can see.",
+          "A small gap may produce a photon with less energy than visible light photons.",
+          "A large gap may produce a photon with more energy than visible light photons.",
+          "Scientists use instruments that can detect light outside the visible range."
+        ]
+      },
+      "words": {
+        "energy levels": "allowed amounts of energy in an atom",
+        "photon": "one packet of light energy",
+        "wavelength": "the distance between neighboring peaks of a wave",
+        "spectrum": "a display of light sorted by wavelength"
+      },
+      "quiz": [
+        {"q": "Which drawn arrow could represent the biggest photon energy?", "choices": ["The shortest downward arrow.", "Any downward arrow, since they all mean the same energy.", "The longest downward arrow."], "answer": 2, "why": "A photon released in the change carries the amount of energy the atom lost."},
+        {"q": "Why can one kind of atom give off several colors?", "choices": ["It has several different gaps between allowed energies.", "One energy gap gives every possible color.", "Each downward jump releases a rainbow of equal-energy photons."], "answer": 0, "why": "Different energy gaps can produce photons with different energies."},
+        {"q": "What could help identify the gas making an unknown glow?", "choices": ["A match in overall brightness alone.", "A match between several of its lines and a known spectrum.", "A match in the size of the glowing region."], "answer": 1, "why": "A match across several lines is a clue that the energy gaps come from the same kind of atom."},
+        {"q": "A gap releases photons with less energy than visible photons. What could detect them?", "choices": ["An instrument for photons with shorter wavelengths than visible light.", "Human eyes, because all photon energies are visible.", "An instrument for photons with longer wavelengths than visible light."], "answer": 2, "why": "Lower-energy photons have longer wavelengths, beyond the range human eyes can see."}
+      ],
+      "howWeKnow": [
+        "A NIST table lists measured hydrogen lines both inside and outside the visible range.",
+        "Measurements of lines let scientists check which energy differences fit the light."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax College Physics 2e: Bohr's Theory of the Hydrogen Atom", "url": "https://openstax.org/books/college-physics-2e/pages/30-3-bohrs-theory-of-the-hydrogen-atom"},
+        {"title": "NIST: Strong Lines of Hydrogen", "url": "https://physics.nist.gov/PhysRefData/Handbook/Tables/hydrogentable2.htm"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "The allowed energies of an atom are quantized, meaning they come in separate steps.",
+          "The ground state is the lowest allowed energy of the atom.",
+          "An excited state is an allowed state with more energy than the ground state.",
+          "A transition is a change from one allowed energy state to another.",
+          "A diagram puts higher energies farther up the page without showing the electron's path."
+        ],
+        "s2": [
+          "A photon is one packet of light energy.",
+          "Absorption happens when an atom takes in a photon.",
+          "For absorption between two levels of an electron held in an atom, the photon's energy must closely match the gap.",
+          "In a downward transition that emits light, the photon carries away nearly all of the energy difference.",
+          "A photon's wavelength is the distance between neighboring peaks of its light wave.",
+          "A larger transition gap produces a photon with a shorter wavelength."
+        ],
+        "s3": [
+          "A spectral line is a narrow feature at a particular wavelength in light sorted by wavelength.",
+          "A nanometer is one billionth of a meter.",
+          "NIST lists a prominent red hydrogen feature near 656 nanometers in air.",
+          "The table also lists a blue-green hydrogen feature near 486 nanometers in air.",
+          "The shorter wavelength of the blue-green feature points to a larger energy gap."
+        ],
+        "s4": [
+          "Draw three allowed energies at heights of zero, two, and five units.",
+          "Pick a downward arrow from the top to the bottom.",
+          "Now draw a route with two arrows that passes through the middle state.",
+          "If every arrow emits a photon, the two routes give different sets of photon energies.",
+          "Both routes release the same total energy in this model."
+        ],
+        "s5": [
+          "Even a small shift in a spectral line can give scientists information about an atom.",
+          "Deuterium is a form of hydrogen whose nucleus has an extra neutron.",
+          "That extra particle changes the mass of the nucleus.",
+          "The heavier nucleus changes the motion shared by the nucleus and electron.",
+          "Known physics therefore predicts slightly different transition wavelengths for hydrogen and deuterium.",
+          "A 2023 study explored how measurements of both atoms could tighten limits on possible additional forces.",
+          "It did not report discovering a new force."
+        ]
+      },
+      "words": {
+        "quantized": "limited to separate allowed values",
+        "ground state": "the state with the lowest allowed energy",
+        "excited state": "an allowed state with energy above the ground state",
+        "transition": "a change between allowed energy states",
+        "photon": "one packet of light energy",
+        "wavelength": "the distance between neighboring peaks of a wave",
+        "spectral line": "a narrow feature at a particular wavelength in a spectrum"
+      },
+      "quiz": [
+        {"q": "Which feature comes from a larger energy gap, the red one near 656 nanometers or the blue-green one near 486 nanometers?", "choices": ["The blue-green feature, because its wavelength is shorter.", "The red feature, because its wavelength is longer.", "Neither, because an atom's transitions all have equal gaps."], "answer": 0, "why": "A shorter wavelength means more energy per photon."},
+        {"q": "Two routes start and end at the same levels, but one includes a stop. How does the total energy released compare in the model?", "choices": ["The route with the stop releases more energy.", "Both routes release the same total energy.", "The route with the stop releases less energy."], "answer": 1, "why": "The partial drops add up to the same energy difference as the single drop."},
+        {"q": "An atom in the ground state meets a photon far below the gap to its first excited state. What happens to that transition?", "choices": ["It happens more slowly.", "It still happens and produces a longer wavelength.", "That photon cannot drive the transition."], "answer": 2, "why": "The photon does not provide enough energy to reach that allowed level."},
+        {"q": "A gas has one line close to hydrogen's red feature. What evidence would improve the identification?", "choices": ["Several other lines at the wavelengths expected for hydrogen.", "A brighter appearance for that one line.", "A wider band of unrelated wavelengths."], "answer": 0, "why": "Several matches test more of the energy pattern and make a chance match less likely."},
+        {"q": "A repeatable hydrogen and deuterium wavelength difference disagrees with a prediction. What should scientists check before proposing a new force?", "choices": ["Whether the two samples are equally bright.", "Whether measurement errors or known effects can explain the difference.", "Whether two visible lines look alike by eye."], "answer": 1, "why": "A disagreement can come from measurement limits or an incomplete calculation rather than a new force."}
+      ],
+      "howWeKnow": [
+        "NIST tabulates hydrogen measurements that let us compare the wavelengths of red and blue-green features.",
+        "The pattern can be checked against predicted energy differences instead of relying on one color alone.",
+        "A 2023 analysis examined how hypothetical interactions would shift transition frequencies in hydrogen and deuterium."
+      ],
+      "openQuestion": "Can more precise hydrogen and deuterium measurements reveal an additional interaction beyond those described by current atomic theory?",
+      "sources": [
+        {"title": "OpenStax College Physics 2e: Bohr's Theory of the Hydrogen Atom", "url": "https://openstax.org/books/college-physics-2e/pages/30-3-bohrs-theory-of-the-hydrogen-atom"},
+        {"title": "NIST: Strong Lines of Hydrogen", "url": "https://physics.nist.gov/PhysRefData/Handbook/Tables/hydrogentable2.htm"},
+        {"title": "Deuterium spectroscopy for enhanced bounds on physics beyond the Standard Model", "url": "https://arxiv.org/abs/2309.03732"}
+      ]
+    }
+  },
+  "investigable-questions": {
+    "2": {
+      "sections": {
+        "s1": [
+          "An investigable question is one you can answer by gathering information.",
+          "A question about the best playground means different things to different people.",
+          "A question about how much shade covers a bench gives you something clear to check.",
+          "A useful question tells you what to look at and what to compare."
+        ],
+        "s2": [
+          "Choose one bench and two times on the same sunny day.",
+          "A measurement uses a number to describe what you find.",
+          "You could measure how many centimeters of the seat's front edge are in shade.",
+          "Use the same rule for measuring both times so the numbers are fair to compare."
+        ],
+        "s3": [
+          "An observation is something you notice directly or with a tool.",
+          "Look at the seat from the same place each time.",
+          "Record the shaded length of that edge as well as the time.",
+          "Your notes are evidence when you use them to answer the question."
+        ],
+        "s4": [
+          "Pick a windowsill or another spot you can see from indoors.",
+          "Sketch its shadow at one time in the morning.",
+          "Make another sketch at a time you choose in the afternoon.",
+          "Write the times down so someone else knows which two moments you compared."
+        ],
+        "s5": [
+          "The bench might have the same amount of shade at both times.",
+          "That result still answers the question about those times.",
+          "Two checks cannot tell you which moment of the whole day was shadiest.",
+          "To find that out, you would need observations at more times."
+        ]
+      },
+      "words": {
+        "investigable question": "a question you can check by gathering and comparing information",
+        "measurement": "a number used to describe an observation",
+        "observation": "something you notice with your senses or a tool",
+        "evidence": "information used to support or challenge an answer"
+      },
+      "quiz": [
+        {"q": "Which question could two timed sketches of one bench help answer?", "choices": ["Which bench looks the nicest?", "Was more of this seat shaded at noon or at three?", "Which playground has the most benches?"], "answer": 1, "why": "The sketches let you compare the shade on that seat at the two recorded times."},
+        {"q": "What should stay the same when you compare the shade on one bench at two times?", "choices": ["The rule for measuring the shade.", "The time written next to each drawing.", "The position of the shade boundary."], "answer": 0, "why": "The same measuring rule makes the two observations comparable."},
+        {"q": "What can you conclude if the two measurements match?", "choices": ["The bench never gets more shade.", "The shade did not move anywhere all day.", "The measured shade lengths were equal at those two times."], "answer": 2, "why": "Your observations cover only the moments you checked."},
+        {"q": "How could you look for the shadiest time of day?", "choices": ["Measure the bench at more times across the day.", "Check another bench just once.", "Make a larger drawing of the morning shade."], "answer": 0, "why": "Measuring at more times gives you more of the daily pattern to compare."}
+      ],
+      "howWeKnow": [
+        "UC Berkeley gives examples of tools, such as thermometers, that give observations as numbers.",
+        "The bench example uses that approach but does not report results from a real bench."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "UC Berkeley Understanding Science: Observation beyond our eyes", "url": "https://undsci.berkeley.edu/understanding-science-101/how-science-works/observation-beyond-our-eyes/"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "An investigable question names something you can check with observations.",
+          "A broad question about shade becomes clearer when it names a surface and a time window.",
+          "For example, you might compare the shaded fraction of one seat at noon and at three.",
+          "An operational definition is the exact rule you use to decide what counts or how to measure it.",
+          "You could divide a top-down sketch of the seat into 20 squares representing equal areas."
+        ],
+        "s2": [
+          "Decide in advance how to count squares that are only partly shaded.",
+          "One rule would count a square when at least half of it is shaded.",
+          "Resolution is the smallest step your method can report.",
+          "With 20 equal squares, each counted square adds five percentage points to the estimated shaded fraction.",
+          "Small changes in the shade boundary may therefore go unrecorded."
+        ],
+        "s3": [
+          "A sample is the group of cases you actually observe.",
+          "In the bench study, the sample could include two time points on each of five clear days.",
+          "Comparing noon and three within each day helps separate differences between times from differences between days.",
+          "Clear days make the edge of a shadow easier to see.",
+          "A sample of only clear days does not tell you what the shade looks like under cloudy conditions."
+        ],
+        "s4": [
+          "Draw a seat grid and use it for each observation.",
+          "Make a tally from the same side of the bench each time.",
+          "Ask a partner to tally the same grid without seeing your count.",
+          "Agreement means two observers using the same rule get similar results.",
+          "If your counts often differ at the shadow edge, explain or revise the rule before starting a new series."
+        ],
+        "s5": [
+          "A description tells what happened in the observations.",
+          "A causal explanation proposes why the pattern happened.",
+          "The grid can show when the seat had more shade without identifying what blocked the light.",
+          "To narrow down the cause, you could observe whether a nearby tree or a wall casts the shadow.",
+          "Looking for the source of the shadow is a different investigation from comparing shade amounts.",
+          "A study not yet reviewed by a journal modeled shade along walking routes in ten cities.",
+          "It used aerial images and maps to predict shadows.",
+          "In those estimates, trees supplied much of the midday shade."
+        ]
+      },
+      "words": {
+        "investigable question": "a question you can check by collecting observations",
+        "operational definition": "an exact rule for counting or measuring something",
+        "resolution": "the smallest step a measurement method can report",
+        "sample": "the set of cases actually observed",
+        "agreement": "how closely different observers' results match",
+        "causal explanation": "an account of why something happened"
+      },
+      "quiz": [
+        {"q": "Why decide how to score partly shaded squares before looking at the bench?", "choices": ["It makes sun and shade equally bright.", "It allows a cause to be found from one count.", "It keeps the same decision rule for every observation."], "answer": 2, "why": "A rule set in advance makes it less likely that counting decisions change with the result."},
+        {"q": "Both counts are eight squares, but the shade edge moved slightly. How can both observations be right?", "choices": ["The movement may be too small for the counting rule to register.", "Every movement of the edge must change at least one count.", "Equal counts mean the edge must be in exactly the same place."], "answer": 0, "why": "The edge can move without any square passing the threshold for being counted."},
+        {"q": "Which plan gives the strongest evidence about how a park's benches compare?", "choices": ["Count one seat several times in a single minute.", "Measure multiple benches on the same schedule with the same counting rule.", "Measure a different bench at each time and compare the counts as if they were one seat."], "answer": 1, "why": "Using more benches and a common method makes differences between benches easier to interpret."},
+        {"q": "Two observers often disagree about the same squares. What should happen before comparing times?", "choices": ["Keep whichever count is larger.", "Average every pair of counts and assume the rule works.", "Find which decisions differ and clarify the rule."], "answer": 2, "why": "Clarifying the rule addresses a likely source of raw disagreement."},
+        {"q": "Which new observation would help explain why more of the seat fell into shade?", "choices": ["Track whether the shade comes from a tree or a wall.", "Count the same squares two extra times from the same place.", "Make a larger grid with the same number of squares."], "answer": 0, "why": "Tracking what blocks the sunlight addresses a possible cause rather than only the amount of shade."}
+      ],
+      "howWeKnow": [
+        "UC Berkeley uses a falling ball to show why an observation alone does not establish its cause.",
+        "The shade study used aerial images and maps to estimate where tree and building shadows would fall."
+      ],
+      "openQuestion": "How will future tree growth and tree loss change midday shade along walking routes in different cities?",
+      "sources": [
+        {"title": "UC Berkeley Understanding Science: Observation beyond our eyes", "url": "https://undsci.berkeley.edu/understanding-science-101/how-science-works/observation-beyond-our-eyes/"},
+        {"title": "Beuster and colleagues: The relative role of buildings and trees in urban shade provision for pedestrians (unreviewed preprint)", "url": "https://www.researchsquare.com/article/rs-6966874/v1"}
+      ]
+    }
+  },
+  "testable-hypotheses": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Water can spread into a wet patch on paper towel.",
+          "A crease is the line left after folding and reopening paper.",
+          "A hypothesis is an explanation you can check.",
+          "One idea is that a crease slows water spreading across that line.",
+          "To check the idea, compare creased paper with matching paper that was never folded."
+        ],
+        "s2": [
+          "A prediction says what result the explanation leads you to expect.",
+          "If a crease slows spreading, the wet patch should reach less far beyond it.",
+          "You can check the distance after the same number of seconds.",
+          "Measure across the fold, not along it, to check that particular prediction."
+        ],
+        "s3": [
+          "Start with matching pieces of towel and crease only one.",
+          "Open the creased piece so both pieces lie flat on a tray.",
+          "Place equally sized drops the same distance from the crease or the matching spot.",
+          "If you make one drop bigger, you cannot tell whether the crease caused the difference."
+        ],
+        "s4": [
+          "With a grown-up, compare how far water passes the crease after ten seconds.",
+          "For plain paper, measure past the matching place instead.",
+          "If water never reaches that place, record that too.",
+          "A trial is one run of the test.",
+          "Use fresh pieces of towel for each trial.",
+          "Repeat the test so a single unusual drop does not settle your answer."
+        ],
+        "s5": [
+          "Water might travel just as far on the creased paper.",
+          "That result gives you a reason to rethink your idea.",
+          "A match with your prediction supports your idea, but another explanation might also fit.",
+          "Write down what happened even when it differs from what you expected."
+        ]
+      },
+      "words": {
+        "crease": "a line left in paper after folding and reopening it",
+        "hypothesis": "a possible explanation you can check with evidence",
+        "prediction": "a result you expect if an idea is right",
+        "trial": "one run of a test"
+      },
+      "quiz": [
+        {"q": "If a crease slows spreading across it, which result should you expect?", "choices": ["Water travels less far across the creased piece.", "Water travels farther across the creased piece.", "Water travels equally far across both pieces."], "answer": 0, "why": "Slower spreading would leave the far edge of the wet patch closer to the crease."},
+        {"q": "Why should you use drops of the same size?", "choices": ["To ensure both wet patches must have the same size.", "To cancel any effect that the crease might have.", "To keep drop size from explaining any difference."], "answer": 2, "why": "A larger drop could change the wet patch even without a crease."},
+        {"q": "What could help you tell whether your first result was unusual?", "choices": ["Measure the same old stain tomorrow.", "Repeat with fresh pieces and matching drops.", "Change both the towel and the drop size."], "answer": 1, "why": "Repeating the comparison with fresh paper shows whether the result tends to recur."},
+        {"q": "What if several trials give the opposite result from your prediction?", "choices": ["Change the written prediction to match each result.", "Report the results and rethink the explanation.", "Stop repeating after a trial matches the prediction."], "answer": 1, "why": "An explanation must make room for what a fair test actually shows."}
+      ],
+      "howWeKnow": [
+        "UC Berkeley shows how different ideas about a reef led to different predictions.",
+        "The depth of the coral layer helped researchers decide which explanation fit better."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "UC Berkeley Understanding Science: Testing scientific ideas", "url": "https://undsci.berkeley.edu/understanding-science-101/how-science-works/testing-scientific-ideas/"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A hypothesis is a possible explanation that observations could support or challenge.",
+          "Suppose a wet patch spreads more slowly across creased paper than across flat paper.",
+          "One hypothesis is that pressing a crease changes the paths water can take through the paper.",
+          "A prediction is a result you expect to observe if the explanation fits.",
+          "Here the prediction is a shorter wet patch beyond the crease after a fixed time."
+        ],
+        "s2": [
+          "A variable is a feature that can change during an investigation.",
+          "In this test, the feature you deliberately change is whether the paper has a crease.",
+          "A control is a comparison that leaves out the change you want to test.",
+          "Use a matching piece without a crease as the control.",
+          "Drop size and starting position should be the same in both conditions."
+        ],
+        "s3": [
+          "Replication means repeating a test with fresh samples to see whether a result recurs.",
+          "Use fresh paper for several pairs of creased and uncreased pieces.",
+          "Place each drop the same distance from the crease or from the matching line on flat paper.",
+          "At ten seconds, measure how many millimeters the wet edge has traveled past that line.",
+          "Report when a wet edge never reached the line during the observation."
+        ],
+        "s4": [
+          "Different explanations can make predictions about something researchers cannot change directly.",
+          "At Eniwetok, one hypothesis said reef growth kept pace with a sinking volcanic island.",
+          "Another proposed that the reef formed as a thin layer over an underwater mound.",
+          "Drilling found about 1,200 meters of coral deposits above volcanic basalt.",
+          "That depth fit the sinking island explanation better than the thin reef explanation."
+        ],
+        "s5": [
+          "A result can fit a hypothesis without showing that it is the only explanation.",
+          "For example, a shorter wet patch beyond the crease could mean water spread sideways instead.",
+          "Measuring the patch in a second direction would help check that alternative.",
+          "An unexpected result can point to a condition your first prediction missed.",
+          "Unusually warm water can stress reef corals.",
+          "One explanation for poor recovery is that the next warm period arrives too soon.",
+          "Comparing recovery after shorter and longer breaks between warm periods could help test that idea."
+        ]
+      },
+      "words": {
+        "hypothesis": "a possible explanation that evidence can support or challenge",
+        "prediction": "an expected observation based on an explanation",
+        "variable": "a feature that can change in a study",
+        "control": "a comparison without the change being tested",
+        "replication": "repeating a test with fresh samples to check whether a result recurs"
+      },
+      "quiz": [
+        {"q": "The creased pieces always get larger drops than the plain pieces. Why is that a problem?", "choices": ["The effect of a crease cannot be separated from the effect of drop size.", "Equal timing automatically cancels the effect of unequal drops.", "Drop size matters only when both sheets have creases."], "answer": 0, "why": "Any difference could result from the crease, the drop size, or both."},
+        {"q": "An edge stops near the crease but spreads farther sideways. What does that suggest?", "choices": ["The crease must have stopped all water movement.", "The water may have spread in a different direction rather than simply spreading less.", "The two patches must have identical shapes."], "answer": 1, "why": "The direction of spread can change even when one distance gets shorter."},
+        {"q": "If the drilling had found only a thin coral layer, which explanation would have fit better?", "choices": ["The sinking island explanation, because it predicts a thick layer.", "Both equally well, because both predict the same thickness.", "The underwater mound explanation, because it predicts a thin layer."], "answer": 2, "why": "Thickness was a prediction that differed between the explanations."},
+        {"q": "One pair of towels fits the prediction and four fresh pairs do not. Which interpretation is best?", "choices": ["The single matching pair settles the question.", "The prediction did not hold consistently under these test conditions.", "The crease has the same effect on every kind of paper."], "answer": 1, "why": "Looking at all the trials gives less support than the single favorable trial suggests."},
+        {"q": "How could you test whether the effect depends on which way the water spreads?", "choices": ["Measure both across and along the crease in repeated trials.", "Use a different drop size on every sheet.", "Record only the longest distance in each trial."], "answer": 0, "why": "Measuring both directions lets you compare them without changing the amount of water."}
+      ],
+      "howWeKnow": [
+        "UC Berkeley describes how the depth of coral deposits at Eniwetok distinguished between two predictions.",
+        "NOAA reports that corals can recover after some bleaching events, while prolonged stress makes recovery harder."
+      ],
+      "openQuestion": "How does the time between marine heat waves affect recovery in different coral species on the same reef?",
+      "sources": [
+        {"title": "UC Berkeley Understanding Science: Testing scientific ideas", "url": "https://undsci.berkeley.edu/understanding-science-101/how-science-works/testing-scientific-ideas/"},
+        {"title": "NOAA: What is coral bleaching?", "url": "https://oceanservice.noaa.gov/facts/coral_bleach.html"}
+      ]
+    }
+  }
+}

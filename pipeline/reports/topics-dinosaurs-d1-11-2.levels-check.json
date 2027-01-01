@@ -1,0 +1,100 @@
+{
+  "digest": "38e806e913faf1a501e7bec7decfb826e196993b6ca52cacfa0a2dae0000fe6d",
+  "entries": {
+    "changchunsaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Tooth development, histology, and enamel microstructure in Changchunsaurus parvus: Implications for dental evolution in ornithopod dinosaurs",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0205206"
+        },
+        {
+          "title": "Changchunsaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Changchunsaurus"
+        }
+      ],
+      "fixes": [
+        "Clarified that a replacement grew beside the older tooth's root while the older tooth remained usable, rather than describing it simply as growing below (Chen et al., 2018, Results).",
+        "Revised quiz distractors and distinguished burial age from an individual's age or tooth-growth time; retained the verified answer keys."
+      ],
+      "uncertain": [
+        "Chen et al. (2018) discuss competing placements inside and outside Ornithopoda; the text appropriately avoids a settled narrow classification.",
+        "The dental study reports a broad Aptian-Cenomanian age, not an exact date for each jaw, and leaves the evolutionary origin and precise function of wavy enamel unresolved."
+      ],
+      "level1Differences": []
+    },
+    "parksosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Parksosaurus (Wikipedia): discovery, description, and paleobiology",
+          "url": "https://en.wikipedia.org/wiki/Parksosaurus"
+        }
+      ],
+      "fixes": [
+        "Revised quiz distractors to compare relevant anatomical clues and competing interpretations; clarified that the geological estimate concerns burial age."
+      ],
+      "uncertain": [
+        "The reference describes mud-walking as a proposed explanation for long toes, not a demonstrated adaptation; both levels retain that distinction.",
+        "The original quarry is uncertain. The reference gives approximately 69.6-70.9 million years for nearby beds and separately mentions about 69.5 million years for Unit 4; neither establishes an exact burial date.",
+        "The 2.5-meter length is a published estimate, not evidence of the typical adult size across a population."
+      ],
+      "level1Differences": []
+    },
+    "pulaosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A new neornithischian dinosaur from the Upper Jurassic Tiaojishan Formation of northern China (PeerJ; Europe PMC full text)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12258161/fullTextXML"
+        },
+        {
+          "title": "Pulaosaurus (Wikipedia; independently read through the MediaWiki extracts API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Pulaosaurus&format=json"
+        }
+      ],
+      "fixes": [
+        "Specified that approximately 72 centimeters is preserved snout-to-tail-bone length, not a complete adult measurement; the description measures 722 millimeters to the last preserved tail vertebra.",
+        "Replaced vague geological filler with the Tiaojishan Formation and its dating limits; the description reports differing dates from different parts of the formation.",
+        "Named and immediately explained the neornithischian classification, linking the Yanliao discovery claim to a specific dinosaur branch.",
+        "Revised quiz distractors and replaced the inaccessible PMC landing-page citation with the independently read Europe PMC full text."
+      ],
+      "uncertain": [
+        "The description interprets the individual as immature using skeletal and skull proportions, but acknowledges that unfused vertebral joints alone do not confirm immaturity.",
+        "Elongated arytenoids support a possible sound-modifying larynx, not a known call or a preserved syrinx; crushed jaw width limits acoustic comparisons.",
+        "The description treats the belly marks as possible seeds requiring further study, not confirmed food remains."
+      ],
+      "level1Differences": [
+        "Clarify 'may have made sounds like a bird' as possible bird-like sound modification. The 2025 description infers laryngeal function but does not identify the original sound-producing organ or reconstruct the calls.",
+        "The Level 1 age of about 159 million years is more specific than the primary description establishes for this specimen. Use a broader Jurassic estimate or explain that this is a formation-based approximation; the description reports regional dates including 164.3 +/- 2.6 and 153-162 million years, not a direct date for this skeleton."
+      ]
+    },
+    "abrictosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Taxonomy, morphology, masticatory function and phylogeny of heterodontosaurid dinosaurs (ZooKeys; Europe PMC full text)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3491919/fullTextXML"
+        },
+        {
+          "title": "Abrictosaurus (Wikipedia; independently read through the MediaWiki extracts API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Abrictosaurus&format=json"
+        }
+      ],
+      "fixes": [
+        "Limited the non-overlapping teeth to the lower front row and explained that most cheek teeth were closely packed. The anatomical review describes the first five lower crowns as non-overlapping, with the remaining lower crowns and all upper crowns closely spaced or touching.",
+        "Replaced minor skull and arm dimensions with directly checked preservation evidence and the review's measurement that some upper cheek crowns exceeded twice their width in height; defined crown before its first use.",
+        "Made the alternative identification of the South African skull explicit: the review assigns NHMUK RU A100 to Lycorhinus rather than securely to Abrictosaurus.",
+        "Revised quiz distractors and replaced the PMC landing-page citation with the independently read Europe PMC full text."
+      ],
+      "uncertain": [
+        "The 1.2-meter body length is approximate because the holotype lacks the middle and end of its tail.",
+        "Tooth shape and wear support plant processing but do not establish an exclusively plant-based diet.",
+        "The review discusses competing explanations for reduced caniniform teeth; growth-related changes remain unresolved without securely identified additional specimens."
+      ],
+      "level1Differences": [
+        "Qualify 'The teeth along its cheeks had spaces between them.' The anatomical review describes only the first five lower tooth crowns as non-overlapping; the other lower crowns and all upper crowns were closely spaced or touching. The general statement can misrepresent most of the cheek-tooth row."
+      ]
+    }
+  }
+}

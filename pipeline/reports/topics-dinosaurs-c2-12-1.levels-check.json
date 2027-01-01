@@ -1,0 +1,100 @@
+{
+  "digest": "d9a37e07cfa417b9990d6411ab258d86dd81631f1063f7ad696377607a268929",
+  "entries": {
+    "pinacosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Pinacosaurus (Wikipedia; independently read through the MediaWiki API)",
+          "url": "https://en.wikipedia.org/wiki/Pinacosaurus"
+        },
+        {
+          "title": "Postcrania of juvenile Pinacosaurus grangeri from Alag Teeg: implications for ontogenetic allometry in ankylosaurs (Journal of Paleontology; abstract)",
+          "url": "https://doi.org/10.1017/jpa.2014.14"
+        }
+      ],
+      "fixes": [
+        "Replaced unrelated quiz distractors with alternatives about skull preservation and tail flexibility. Wikipedia describes visible juvenile skull sutures and overlapping projections that stiffened the tail.",
+        "Retained the Level 3 growth inference: Burns and colleagues report that forelimb robustness increased disproportionately with bone length, consistent with weight bearing."
+      ],
+      "uncertain": [
+        "Juvenile clusters support possible grouping, not a conclusion about adult social behavior; Wikipedia also discusses how burial conditions could affect the age distribution.",
+        "The functions of the extra snout openings remain unresolved; Wikipedia notes possible growth-related differences and possible damage."
+      ],
+      "level1Differences": []
+    },
+    "saichania": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Saichania (Wikipedia; independently read through the MediaWiki API)",
+          "url": "https://en.wikipedia.org/wiki/Saichania"
+        },
+        {
+          "title": "Saichania (Natural History Museum, London)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/saichania.html"
+        }
+      ],
+      "fixes": [
+        "Qualified the approximately 73-million-year age in both levels because Wikipedia gives that estimate while the museum summary lists 80 million years.",
+        "Separated the first explanation of humerus from its measurement. Wikipedia reports a 30-centimeter humerus with an upper width of 212 millimeters, supporting the rounded 21-centimeter comparison.",
+        "Improved quiz distractors and clarified the skull-copy question. Wikipedia explains that a skeleton once assigned to Saichania had been mounted with a cast of a different specimen's skull.",
+        "Confirmed the ankylosaurid classification and retained the five-to-seven-meter estimate; the museum's 6.6-meter estimate lies within that range."
+      ],
+      "uncertain": [
+        "The independently read summaries disagree about absolute age; neither number should be presented as a precisely established date.",
+        "The identity of some Chinese fossils and other referred specimens remains disputed, as summarized by Wikipedia.",
+        "The holotype preserves the front of the animal, not its tail; an isolated club or an added skull copy cannot establish the missing anatomy."
+      ],
+      "level1Differences": []
+    },
+    "stegouros": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Stegouros (Wikipedia; independently read through the MediaWiki API)",
+          "url": "https://en.wikipedia.org/wiki/Stegouros"
+        },
+        {
+          "title": "Bizarre tail weaponry in a transitional ankylosaur from subantarctic Chile (Nature abstract, Europe PMC API)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34853468%20AND%20SRC:MED&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Described serrations as toothlike points rather than notches, keeping the proposed cutting function tentative. Wikipedia describes ridges ending in tooth-edge serrations.",
+        "Changed the first Level 3 quiz item from feature recall to reconstructing a tail from preserved joined armor, and improved other distractors.",
+        "Replaced the inaccessible Nature full-text citation with the independently read abstract through the Europe PMC API. The abstract confirms the approximately two-meter size, seven projecting armor pairs, and proposed relationships with Antarctopelta and Kunbarrasaurus.",
+        "Confirmed that Stegouros is an ankylosaur, without incorrectly placing it in Ankylosauridae. Wikipedia supports the five fused outer pairs and articulated rear skeleton."
+      ],
+      "uncertain": [
+        "The abstract was independently read, but the Nature full-text page was blocked; detailed anatomical checks also used the independently read Wikipedia article.",
+        "The exact use of the tail and the complete arrangement of Antarctopelta tail armor remain unresolved; the abstract proposes similarity rather than documenting an intact Antarctic tail."
+      ],
+      "level1Differences": []
+    },
+    "tarchia": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Tarchia (Wikipedia; independently read through the MediaWiki API)",
+          "url": "https://en.wikipedia.org/wiki/Tarchia"
+        },
+        {
+          "title": "A new ankylosaurid from the Upper Cretaceous Nemegt Formation of Mongolia and implications for paleoecology of armoured dinosaurs (Scientific Reports)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8616956/"
+        }
+      ],
+      "fixes": [
+        "Specified that the repaired ribs were near the hips. The primary paper identifies fracture healing on both first dorsosacral ribs, rather than unspecified injuries throughout the rib cage.",
+        "Improved quiz distractors about associated skulls, comparisons among clubs, and evidence for injury causes; replaced unexplained diagnostic with recognizable.",
+        "Confirmed the 2008 collection, 2021 description, sixteen dorsal ribs, associated skull and club, and shovel-shaped snout against the primary paper, while keeping specimen-specific claims tied to Tarchia tumanovae."
+      ],
+      "uncertain": [
+        "Healing demonstrates survival after injury, not its exact cause. The paper interprets the injury distribution as evidence for combat, but its discussion treats the mechanism as an inference.",
+        "The paper discusses both injury-restricted growth and possible side preferences when interpreting tail-club asymmetry; one specimen cannot establish the normal shape for the species.",
+        "Selective feeding is inferred from snout shape and comparisons, not directly identified stomach contents."
+      ],
+      "level1Differences": []
+    }
+  }
+}

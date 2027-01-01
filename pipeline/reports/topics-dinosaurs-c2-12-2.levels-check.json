@@ -1,0 +1,118 @@
+{
+  "digest": "99ee31a842695d032e38eb9afa0f61b46c028a39feaf7c57dfd292630e5ca312",
+  "entries": {
+    "buriolestes": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Buriolestes discovery and diet (Current Biology abstract via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22A%20Unique%20Late%20Triassic%20Dinosauromorph%20Assemblage%22&format=json&resultType=core"
+        },
+        {
+          "title": "Buriolestes braincase anatomy (Journal of Anatomy via PMC)",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7930773"
+        },
+        {
+          "title": "Buriolestes size and anatomical diagnosis (Open Paleo)",
+          "url": "https://open-paleo.org/genus/buriolestes/"
+        }
+      ],
+      "fixes": [
+        "Added the Journal of Anatomy study's warning that other tissues occupied the braincase cavity, limiting brain-size and behavior inferences.",
+        "Named and explained the flocculus at first use in Level 3, while keeping prey tracking a supported possibility rather than a demonstrated behavior.",
+        "Replaced the unread Wikipedia citation with the independently read discovery abstract and full braincase study.",
+        "Improved a classification-question distractor and replaced the open question's misleading vertebrate-versus-soft-bodied contrast with an unresolved question about actual prey."
+      ],
+      "uncertain": [
+        "The discovery paper supports animal feeding, and the braincase paper supports possible tracking of moving prey; neither identifies particular meals or hunting frequency.",
+        "About 233 million years is an approximate age, not a directly measured lifespan or exact date for the animal."
+      ],
+      "level1Differences": []
+    },
+    "gnathovorax": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Original description of Gnathovorax cabreirai (PeerJ via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6844243/fullTextXML"
+        },
+        {
+          "title": "Gnathovorax anatomy, discovery, and classification (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Gnathovorax"
+        },
+        {
+          "title": "Braincase reconstruction and its limits in early dinosaurs (Journal of Anatomy via PMC)",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7930773"
+        }
+      ],
+      "fixes": [
+        "Clarified that the three-versus-four tooth-position comparison applies to each front upper-jaw bone, not the entire upper jaw, following the PeerJ description.",
+        "Added the limitation that a braincase space could contain tissues other than brain tissue and cited the comparative braincase study.",
+        "Revised the tooth-count reasoning question to match the anatomical scope and replaced an implausible distractor."
+      ],
+      "uncertain": [
+        "The approximately 233-million-year age is inferred by correlation with dated nearby beds, as stated in the original description.",
+        "Claws, teeth, and the endocast support predatory feeding but do not establish particular prey, hunting routines, or measured head-turning speed."
+      ],
+      "level1Differences": []
+    },
+    "herrerasaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Herrerasaurus discovery, anatomy, and classification (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Herrerasaurus"
+        },
+        {
+          "title": "The complete skull and skeleton of an early dinosaur (Science abstract via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscience.258.5085.1137&format=json&resultType=core"
+        },
+        {
+          "title": "Comparative herrerasaurid anatomy and relationships (PeerJ via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6844243/fullTextXML"
+        },
+        {
+          "title": "Herrerasaurus size and fossil record (Open Paleo)",
+          "url": "https://open-paleo.org/genus/herrerasaurus/"
+        }
+      ],
+      "fixes": [
+        "Identified and explained theropods at first use, including living birds, rather than describing the disputed branch only through later meat eaters.",
+        "Replaced anatomically unrelated tail-balance distractors with alternatives about support and weight distribution."
+      ],
+      "uncertain": [
+        "The 1992 Science abstract classified Herrerasaurus as a theropod, whereas the 2019 PeerJ analysis placed herrerasaurids outside the theropod-sauropodomorph split; the lessons correctly retain uncertainty.",
+        "Six meters is an upper body-length estimate, and limb proportions do not establish an exact running speed.",
+        "The proposed gripping benefit of lower-jaw movement remains an interpretation, not a directly observed feeding behavior."
+      ],
+      "level1Differences": []
+    },
+    "mbiresaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Mbiresaurus discovery, dimensions, teeth, and fieldwork (Virginia Tech)",
+          "url": "https://news.vt.edu/articles/2022/09/science-mbiresaurus_raathi_zimbabwe_geosciences.html"
+        },
+        {
+          "title": "Africa's oldest dinosaurs reveal early suppression of dinosaur distribution (Nature abstract via Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-022-05133-x&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Replaced the inaccessible Nature page citation with the independently read primary-study abstract from Europe PMC.",
+        "Replaced unverified figure-specific hip and jaw comparisons with excavation dates and missing-bone details explicitly reported by Virginia Tech.",
+        "Adjusted the evidence summary and comparison question to discuss multiple skeletal regions without claiming an unverified specific comparison.",
+        "Explained latitude and clarified that the search targeted rocks formed at comparable ancient latitudes.",
+        "Improved the Level 2 tail-balance distractors while preserving the original answer key."
+      ],
+      "uncertain": [
+        "The teeth support plant feeding or omnivory; the checked sources do not identify actual plant species or animal meals.",
+        "About 1.8 meters is the rounded metric equivalent of Virginia Tech's six-foot length estimate, not a complete-skeleton measurement.",
+        "Climate-linked restrictions on early dinosaur distribution are a research interpretation; gaps in sampling remain a genuine alternative explanation to investigate.",
+        "The Nature full-text page was not readable in this audit, so verification used its Europe PMC abstract and the detailed institutional report."
+      ],
+      "level1Differences": []
+    }
+  }
+}

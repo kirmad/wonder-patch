@@ -1,0 +1,110 @@
+{
+  "digest": "1cd3666e30392da4a80b9b1c80cc8e1a36c63b81de420e16e93b0cad46b4c626",
+  "entries": {
+    "pressure-underwater": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax: Fluids, Density, and Pressure",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure"
+        },
+        {
+          "title": "OpenStax: Measuring Pressure",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/14-2-measuring-pressure"
+        },
+        {
+          "title": "NOAA: How does pressure change with ocean depth?",
+          "url": "https://oceanservice.noaa.gov/facts/pressure.html"
+        },
+        {
+          "title": "Yancey and colleagues: Marine fish may be biochemically constrained from inhabiting the deepest ocean depths (Crossref abstract)",
+          "url": "https://api.crossref.org/works/10.1073/pnas.1322003111"
+        }
+      ],
+      "fixes": [
+        "Dated the snailfish chemical measurements to the 2014 study, separating that historical evidence from current knowledge of fish depth limits.",
+        "Verified depth and density dependence, container-width independence, pressure-force direction, pascal units, and manometer behavior against OpenStax; NOAA supports approximately one additional atmosphere per ten meters of seawater."
+      ],
+      "uncertain": [
+        "The 2014 abstract estimates a biochemical depth limit by extrapolating TMAO measurements, not by observing an absolute survival boundary; the text retains this distinction.",
+        "The cited evidence does not settle which additional factors determine each snailfish species' deepest habitat."
+      ],
+      "level1Differences": []
+    },
+    "archimedes-principle": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax: Archimedes' Principle and Buoyancy",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy"
+        },
+        {
+          "title": "Kooi and colleagues: Ups and Downs in the Ocean: Effects of Biofouling on Vertical Transport of Microplastics (Crossref abstract)",
+          "url": "https://api.crossref.org/works/10.1021/acs.est.6b04702"
+        },
+        {
+          "title": "OpenStax: Cohesion and Adhesion in Liquids: Surface Tension and Capillary Action",
+          "url": "https://openstax.org/books/college-physics-2e/pages/11-8-cohesion-and-adhesion-in-liquids-surface-tension-and-capillary-action"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "Kooi and colleagues predict floating, sinking, or repeated vertical motion depending on particle size and density; their abstract does not establish how often repeated motion occurs in the open ocean.",
+        "Scale differences estimate water's upward force because air also provides a small buoyant force; the text correctly calls this an estimate, and Level 1 says the change is approximate.",
+        "Overflow measurements can be affected by water retained at a rim; the surface-tension reference supports this measurement caveat."
+      ],
+      "level1Differences": []
+    },
+    "surface-tension": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "USGS: Surface Tension and Water",
+          "url": "https://www.usgs.gov/water-science-school/science/surface-tension-and-water"
+        },
+        {
+          "title": "USGS: Adhesion and Cohesion of Water",
+          "url": "https://www.usgs.gov/special-topics/water-science-school/science/adhesion-and-cohesion-water"
+        },
+        {
+          "title": "OpenStax: Cohesion and Adhesion in Liquids: Surface Tension and Capillary Action",
+          "url": "https://openstax.org/books/college-physics-2e/pages/11-8-cohesion-and-adhesion-in-liquids-surface-tension-and-capillary-action"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "OpenStax lists 0.0728 newtons per meter for water at 20 degrees Celsius and 0.0370 for typical soapy water; the text correctly rounds these to 73 and 37 millinewtons per meter without assigning the typical mixture's value to every soap solution.",
+        "Drop shape depends on adhesion as well as surface tension, so the proposed comparison cannot directly measure surface tension.",
+        "The references support surface-tension effects on water strider support but do not quantify natural pond-film effects on where striders can stand."
+      ],
+      "level1Differences": []
+    },
+    "wave-patterns": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax: Traveling Waves",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/16-1-traveling-waves"
+        },
+        {
+          "title": "NOAA: Why does the ocean have waves?",
+          "url": "https://oceanservice.noaa.gov/facts/wavesinocean.html"
+        },
+        {
+          "title": "NOAA: What is a rogue wave?",
+          "url": "https://oceanservice.noaa.gov/facts/roguewaves.html"
+        }
+      ],
+      "fixes": [
+        "Scoped the outward-moving disturbance statement to traveling waves rather than waves generally.",
+        "Scoped particle-motion explanations to waves in matter and defined transverse and longitudinal glossary terms using disturbances, avoiding the implication that all waves require moving material; OpenStax distinguishes mechanical and electromagnetic waves.",
+        "Verified the two-meter wavelength and three-hertz example gives six meters per second; checked reasoning answers against local motion, interference, and opposing-current mechanisms."
+      ],
+      "uncertain": [
+        "OpenStax distinguishes idealized wave models from complex ocean waves; both levels appropriately allow marker drift rather than claiming that water never moves horizontally.",
+        "NOAA identifies interference and opposing-current focusing as possible rogue-wave mechanisms but says exactly how and when rogue waves form remains under investigation."
+      ],
+      "level1Differences": []
+    }
+  }
+}

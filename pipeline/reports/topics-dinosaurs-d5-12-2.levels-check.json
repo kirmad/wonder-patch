@@ -1,0 +1,107 @@
+{
+  "digest": "6cfa27ed43d3d811e008cf58efce292bea03037fa5a27b3e34f1411ce3cd6dd8",
+  "entries": {
+    "yunmenglong": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Yunmenglong: Wikipedia article read through the MediaWiki API",
+          "url": "https://en.wikipedia.org/wiki/Yunmenglong"
+        },
+        {
+          "title": "Crossref bibliographic record for the 2013 Yunmenglong description",
+          "url": "https://api.crossref.org/works/10.1016/j.cretres.2013.04.009"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "Wikipedia reports a measured 1.92-meter femur and a 65-centimeter distal width; the 20- and 27-meter body lengths are separate published estimates, not direct measurements.",
+        "The original relationship with Qiaowanlong is correctly attributed to the original analysis rather than presented as a settled modern classification. Feeding height and missing neck and tail proportions remain unresolved.",
+        "Crossref independently confirms the description's title, authors and 2013 publication, but supplies no abstract; anatomical details were checked against the Wikipedia article, not an independently read full description."
+      ],
+      "level1Differences": []
+    },
+    "zapalasaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Salgado, Carvalho and Garrido: Zapalasaurus bonapartei description, Smithsonian-hosted translation",
+          "url": "https://naturalhistory.si.edu/sites/default/files/media/translated_publications/Salgado%26amp%3B%252006.pdf"
+        },
+        {
+          "title": "Carballido and colleagues: Comahuesaurus and rebbachisaurid relationships, abstract read through OpenAlex",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1080/08912963.2012.672416"
+        },
+        {
+          "title": "Zapalasaurus: Wikipedia article read through the MediaWiki API",
+          "url": "https://en.wikipedia.org/wiki/Zapalasaurus"
+        }
+      ],
+      "fixes": [
+        "Qualified the tail sequence at both levels: the original description says the seventeen bones were not articulated and only probably form a continuous series.",
+        "Separated the measured increase in centrum length from the inferred placement within the first twenty tail positions.",
+        "Introduced rock member before the formal member name and replaced a vague transition date with the description's late Barremian through early Aptian assignment.",
+        "Added the independently read Wikipedia article to support the cautious low-feeding discussion, which the original anatomical description does not establish.",
+        "Replaced a weak Level 3 quiz distractor with anatomical alternatives while retaining the correct answer."
+      ],
+      "uncertain": [
+        "The order and continuity of the tail series remain inferred; the original authors explicitly could not confirm continuity.",
+        "One neck vertebra does not establish habitual feeding height. The low-feeding interpretation is appropriately tentative, including Level 1's use of probably.",
+        "The original description places the specimen in the upper Piedra Parada Member. Wikipedia's paleoenvironment paragraph instead generalizes about the fossil-rich lower Puesto Antigual Member; the entry correctly follows the specimen-specific primary description.",
+        "The 2012 abstract supports rebbachisaurid membership, contrasting with the more basal diplodocoid placement in the original description."
+      ],
+      "level1Differences": []
+    },
+    "zigongosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Zigongosaurus: Wikipedia article read through the MediaWiki API",
+          "url": "https://en.wikipedia.org/wiki/Zigongosaurus"
+        },
+        {
+          "title": "Paleobiology Database: referenced classification opinions for Zigongosaurus",
+          "url": "https://paleobiodb.org/data1.2/taxa/opinions.json?name=Zigongosaurus&show=ref"
+        }
+      ],
+      "fixes": [
+        "Split the Level 3 genus and synonym explanations into shorter sentences, defining each term before applying it.",
+        "Replaced implausible naming-history distractors with competing anatomical interpretations in the Level 3 evidence question."
+      ],
+      "uncertain": [
+        "The database records conflicting published placements, including synonymy with Omeisaurus or Mamenchisaurus and treatment as a separate genus; the text correctly avoids choosing a settled identity.",
+        "Wikipedia distinguishes the jaw and braincase type material from additional bones representing several individuals. Linking the split neural spines to the type material remains a limitation.",
+        "The broad Jurassic date avoids unnecessary precision for the Shaximiao fossils."
+      ],
+      "level1Differences": []
+    },
+    "scansoriopteryx": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Scansoriopteryx: Wikipedia article read through the MediaWiki API",
+          "url": "https://en.wikipedia.org/wiki/Scansoriopteryx"
+        },
+        {
+          "title": "Zhang and colleagues: A juvenile coelurosaurian theropod from China indicates arboreal habits, abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1007%2Fs00114-002-0353-8&resultType=core&format=json"
+        },
+        {
+          "title": "Dececchi and colleagues: Aerodynamics Show Membrane-Winged Theropods Were a Poor Gliding Dead-end, summary",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7756141/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Changed some researchers to most researchers at both levels when discussing synonymy with Epidendrosaurus, matching the independently read overview.",
+        "Replaced unrelated Level 3 toe-question distractors with alternative foot and footprint evidence."
+      ],
+      "uncertain": [
+        "The precise collecting site and rock layer are undocumented; the text and Level 1 appropriately qualify the proposed Jurassic age.",
+        "The juvenile does not establish adult size. Grasping and climbing are anatomical interpretations, and a reversed first toe is not assumed to be certain.",
+        "The gliding study summary concerns Yi and Ambopteryx and reports limited modeled gliding; it does not demonstrate a membrane or gliding ability in Scansoriopteryx.",
+        "Synonymy with Epidendrosaurus is widely accepted but not unanimous; the text does not settle naming priority or assume every difference between juveniles identifies a separate species."
+      ],
+      "level1Differences": []
+    }
+  }
+}

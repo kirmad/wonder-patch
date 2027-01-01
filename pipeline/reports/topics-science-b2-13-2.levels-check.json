@@ -1,0 +1,123 @@
+{
+  "digest": "b2e2786c8d65234d7495373e0696d8d3303a1b544422db92986df4e041e3d84b",
+  "entries": {
+    "electrical-resistance": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax University Physics Volume 2: Resistivity and Resistance",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/9-3-resistivity-and-resistance"
+        },
+        {
+          "title": "Wikipedia: Electrical resistance and conductance",
+          "url": "https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance"
+        },
+        {
+          "title": "Europe PMC: Large discrete resistance jump at grain boundary in copper nanowire (abstract)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1021/nl101734h&format=json&resultType=core"
+        },
+        {
+          "title": "Crossref: Topological Metal MoP Nanowire for Interconnect (abstract)",
+          "url": "https://api.crossref.org/works/10.1002/adma.202208965"
+        }
+      ],
+      "fixes": [
+        "Specified 20 degrees Celsius for copper's quoted resistivity. OpenStax Table 9.1 gives 1.68 times 10^-8 ohm meters, consistent with the rounded value retained.",
+        "Replaced the resistance citations with references independently read in this check. OpenStax verifies the length and area model, copper-versus-rubber comparison, and temperature coefficient.",
+        "Confirmed the approximately four-percent increase for ten degrees of warming using OpenStax's coefficient of 0.0039 per degree Celsius. The Europe PMC abstract supports spatial resistance jumps at individual crystal boundaries; all quiz keys agree with the wire model."
+      ],
+      "uncertain": [
+        "The MoP abstract supports investigation of alternatives to nanoscale copper, not a universally best replacement. The future-materials question remains open."
+      ],
+      "level1Differences": []
+    },
+    "series-circuits": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax College Physics 2e: Resistors in Series and Parallel",
+          "url": "https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel"
+        },
+        {
+          "title": "Wikipedia: Series and parallel circuits",
+          "url": "https://en.wikipedia.org/wiki/Series_and_parallel_circuits"
+        },
+        {
+          "title": "Wikipedia: Battery balancing",
+          "url": "https://en.wikipedia.org/wiki/Battery_balancing"
+        },
+        {
+          "title": "Crossref: Lifetime and Aging Degradation Prognostics for Lithium-ion Battery Packs Based on a Cell to Pack Method (abstract)",
+          "url": "https://api.crossref.org/works/10.1186/s10033-021-00668-y"
+        }
+      ],
+      "fixes": [
+        "Made the worked example's fixed battery terminal voltage explicit. OpenStax supports the 6-ohm total, 1-ampere current, and 2-volt and 4-volt drops.",
+        "Clarified that discharge should stop when the first cell reaches its lower voltage limit, rather than suggesting a depleted cell automatically disconnects the chain. Battery balancing explains the limitation despite charge remaining in other cells.",
+        "Replaced the review citation lacking a readable abstract with the independently read battery-balancing reference. The aging-study abstract supports predictions from early discharge data and identification of a weakest cell.",
+        "Verified shared current, conserved charge, additive voltage drops, branch-break conditions, and every quiz key against OpenStax and the circuit topology."
+      ],
+      "uncertain": [
+        "The aging-study abstract describes experimental prediction results, not guaranteed performance under arbitrary temperatures and loads. That generalization remains an open question."
+      ],
+      "level1Differences": []
+    },
+    "transformers": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax College Physics 2e: Transformers",
+          "url": "https://openstax.org/books/college-physics-2e/pages/23-7-transformers"
+        },
+        {
+          "title": "Crossref: Performance Assessment of Cellulose Paper Impregnated in Nanofluid for Power Transformer Insulation Application: A Review (abstract)",
+          "url": "https://api.crossref.org/works/10.3390/en16042002"
+        }
+      ],
+      "fixes": [
+        "Removed the remaining-lifetime citation whose Crossref record supplied no readable abstract; the independently read insulation-review abstract supports heat-related paper deterioration and chemical indicators in insulating liquid.",
+        "Confirmed changing-flux induction, the steady-current limitation, separate coil paths, laminated-core loss reduction, and transmission voltages above 200 kilovolts against OpenStax.",
+        "Independently checked the 300-to-100 turn example, 12-to-4 volt prediction, inverse current ratio, and quarter-heating prediction. All quiz keys are consistent with the stated ideal or fixed-resistance assumptions."
+      ],
+      "uncertain": [
+        "The insulation review supports chemical indicators of paper condition, not an exact universal conversion from a liquid sample to remaining lifetime. The estimation question is retained as unresolved."
+      ],
+      "level1Differences": []
+    },
+    "convex-lenses": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax University Physics Volume 3: Thin Lenses",
+          "url": "https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses"
+        },
+        {
+          "title": "OpenStax College Physics 2e: Image Formation by Lenses",
+          "url": "https://openstax.org/books/college-physics-2e/pages/25-6-image-formation-by-lenses"
+        },
+        {
+          "title": "OpenStax College Physics 2e: Aberrations",
+          "url": "https://openstax.org/books/college-physics-2e/pages/26-6-aberrations"
+        },
+        {
+          "title": "Crossref: A broadband achromatic polarization-insensitive metalens consisting of anisotropic nanostructures (abstract)",
+          "url": "https://api.crossref.org/works/10.1038/s41467-019-08305-y"
+        }
+      ],
+      "fixes": [
+        "Defined optical axis using the lens's symmetry rather than an unspecified right angle to a curved lens.",
+        "Replaced the Level 3 worked-example recall item with an object-distance prediction and added its underlying relationship. OpenStax's thin-lens equation gives image distances of 20 and 15 centimeters for object distances of 20 and 30 centimeters with a 10-centimeter focal length.",
+        "Specified equal ray heights for the bending-strength comparison and a distant object for the red-versus-violet screen question. Without the latter condition, red light might form a virtual image that no screen position could sharpen.",
+        "Added a direct-sunlight precaution to the indoor magnifier activity, supported by OpenStax's explanation of concentrated sunlight.",
+        "Reframed the flat-lens question around balancing performance rather than implying larger flat lenses do not exist. Crossref's research abstract confirms the demonstrated 460-to-700-nanometer range and 26.4-micrometer diameter.",
+        "Checked real and virtual image distinctions, the inverted equal-size example, glossary introductions, and all quiz keys against the independently read optics references."
+      ],
+      "uncertain": [
+        "The flat-lens measurements were verified in the research abstract, not the inaccessible full article. They describe that experiment, not present-day size or efficiency records; no such record is asserted."
+      ],
+      "level1Differences": [
+        "In Level 1 s2 and the focus glossary, specify that incoming parallel rays are aimed along the lens's center line. OpenStax Thin Lenses explains that oblique parallel rays meet elsewhere in the focal plane, not at the axial focal point. The focal-length definition could also specify the center of a thin lens. Level 1 was not edited."
+      ]
+    }
+  }
+}

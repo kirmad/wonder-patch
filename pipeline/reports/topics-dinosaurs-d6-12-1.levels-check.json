@@ -1,0 +1,116 @@
+{
+  "digest": "9fad917ab50651488091570239200f8628952005aa39e667e65549f3251498ce",
+  "entries": {
+    "diclonius": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Diclonius (Wikipedia; independently read through its plaintext API)",
+          "url": "https://en.wikipedia.org/wiki/Diclonius"
+        },
+        {
+          "title": "Natural History Museum: Edmontosaurus",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/edmontosaurus.html"
+        },
+        {
+          "title": "Histological study of hadrosaurid dental batteries (Europe PMC full text)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5693932/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Removed specimen-specific assertions that AMNH 3972 lacks its root and has chipped outer coating: the accessible Diclonius account confirms a single tooth but does not document those preservation details.",
+        "Kept crown and root anatomy as general explanations rather than unsupported observations of this specimen.",
+        "Changed a quiz explanation from unrelated teeth to unconfirmed specimens; exclusion from name-bearing material alone does not establish biological unrelatedness.",
+        "Improved distractors while preserving varied answer positions and reasoning-based Level 3 questions.",
+        "Checked the 1876 naming, AMNH 3972, Judith River provenance, possible Dog Creek locality and 1988 revision against the independently read historical account. Dental histology supports replacement and separate rather than fused teeth, not a reconstruction of this isolated tooth's original jaw."
+      ],
+      "uncertain": [
+        "Species identity and the precise collecting locality remain unresolved; the broad hadrosaurid identification is better supported.",
+        "Coombs's original paper was blocked by a JavaScript challenge. The historical details were checked against Wikipedia's account of that revision, not directly against the paper."
+      ],
+      "level1Differences": [
+        "Recheck Level 1 s2 and the Fossil clue fact before retaining the missing-root assertion, and verify s2's chipped-coating statement. Neither detail is substantiated by the accessible Diclonius account; the original Coombs paper could not be inspected. Levels 2 and 3 no longer assert those details, pending specimen-level evidence."
+      ]
+    },
+    "glishades": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Glishades (Wikipedia; independently read through its plaintext API)",
+          "url": "https://en.wikipedia.org/wiki/Glishades"
+        },
+        {
+          "title": "Prieto-Marquez: Glishades ericksoni, a new hadrosauroid (Zootaxa; abstract and publication details)",
+          "url": "https://mapress.com/zt/article/view/zootaxa.2452.1.1"
+        },
+        {
+          "title": "Natural History Museum: Edmontosaurus",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/edmontosaurus.html"
+        }
+      ],
+      "fixes": [
+        "Improved quiz distractors about growth-stage comparisons, shared beak openings and species counts.",
+        "Confirmed paired partial premaxillae, the 2010 description and the original non-hadrosaurid interpretation against the original abstract. Independently checked the reported 2012 juvenile saurolophine reassessment against Wikipedia's detailed historical account.",
+        "Retained roughly 74.5-74 million years as an estimate for the likely source beds rather than a directly measured fossil age. The 1915 collection date and probable Landslide Butte connection agree with the historical account."
+      ],
+      "uncertain": [
+        "The specimen's species, juvenile interpretation and exact source beds are not settled; the lessons retain qualifying language.",
+        "The 2012 reassessment's publisher page presented a JavaScript challenge, so its conclusions were verified through the accessible historical summary rather than its full text."
+      ],
+      "level1Differences": []
+    },
+    "loncosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Loncosaurus (Wikipedia; independently read through its plaintext API)",
+          "url": "https://en.wikipedia.org/wiki/Loncosaurus"
+        },
+        {
+          "title": "Paleobiology Database: Loncosaurus occurrence, locality, stratigraphy and reference",
+          "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Loncosaurus&show=loc,strat,ref"
+        }
+      ],
+      "fixes": [
+        "Connected the first-use explanation of stratigraphy to the unresolved rock-unit assignments rather than leaving it as an isolated definition.",
+        "Replaced weak quiz distractors and clarified that a complete thighbone supplies its own direct length, not an exact whole-body measurement.",
+        "Verified the 1899 naming, proximal femur, removal of the associated tooth and provisional ornithopod or iguanodont identification against the historical account. Retained five meters only as a published reconstruction.",
+        "Independently confirmed the existing Cardiel versus Mata Amarilla discrepancy: Wikipedia uses Cardiel Formation, whereas the PBDB occurrence records Mata Amarilla Formation and a Cenomanian-Coniacian age range. Both support the broad Late Cretaceous wording."
+      ],
+      "uncertain": [
+        "A distinct species and a precise position within ornithopods cannot be established from the fragment; historical interpretations have varied.",
+        "The collecting horizon remains uncertain because the independently read references use different rock-unit assignments. The lesson does not select one as settled."
+      ],
+      "level1Differences": []
+    },
+    "microhadrosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Microhadrosaurus (Wikipedia; independently read through its plaintext API)",
+          "url": "https://en.wikipedia.org/wiki/Microhadrosaurus"
+        },
+        {
+          "title": "Paleobiology Database: Microhadrosaurus occurrence, locality, stratigraphy and reference",
+          "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Microhadrosaurus&show=loc,strat,ref"
+        },
+        {
+          "title": "Histological study of hadrosaurid dental batteries (Europe PMC full text)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5693932/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Added the distinction between Wikipedia's Nanxiong Formation and PBDB's broader Nanxiong Group instead of presenting the two records as identical stratigraphic assignments.",
+        "Qualified the roughly 72-66-million-year database bracket: PBDB lists Maastrichtian, but Wikipedia allows Campanian or Maastrichtian, so the precise age is unresolved.",
+        "Improved distractors about juvenile comparisons, tooth replacement and the limits of counting columns in a fragment.",
+        "Verified IVPP V4732, a 37-centimeter juvenile lower-jaw fragment and 18 preserved tooth columns against the independently read description summary. Kept adult size unknown and did not treat the column count as a whole-mouth total.",
+        "Checked replacement mechanisms against the full-text histological study, explicitly using other hadrosaurids as comparative evidence rather than claiming that Microhadrosaurus itself was sectioned."
+      ],
+      "uncertain": [
+        "Adult size and species identity remain unknown because the reference specimen is a juvenile jaw fragment.",
+        "The references differ in rock-unit rank and age precision; the broad Late Cretaceous placement in Guangdong is supported by both."
+      ],
+      "level1Differences": []
+    }
+  }
+}

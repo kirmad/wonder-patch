@@ -1,0 +1,132 @@
+{
+  "digest": "66647dc63bd0ad64997aa5bf89d24567fa5827d89ece0891d43faffad55ab243",
+  "entries": {
+    "coloradisaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Apaldetti, Pol and Yates: Postcranial anatomy and relationships of Coloradisaurus",
+          "url": "https://staff.mef.org.ar/images/investigadores/diego_pol/papers/57.pdf"
+        },
+        {
+          "title": "Apaldetti and colleagues: Redescription of the Coloradisaurus skull",
+          "url": "https://staff.mef.org.ar/images/investigadores/diego_pol/papers/68.pdf"
+        },
+        {
+          "title": "Kent and colleagues: Los Colorados magnetochronology, abstract in Europe PMC",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3APMC4050597&format=json&resultType=core"
+        },
+        {
+          "title": "Open Paleo: Coloradisaurus size, anatomy and river environment",
+          "url": "https://open-paleo.org/genus/coloradisaurus/"
+        },
+        {
+          "title": "Wikipedia: Coloradisaurus, independently read through MediaWiki extracts",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Coloradisaurus&format=json"
+        }
+      ],
+      "fixes": [
+        "Replaced the blocked PMC page citation with the independently read Europe PMC abstract; retained 227 to 213 million years as a formation-scale correlation, not an exact skeleton age.",
+        "Added the independently read 2014 skull study alongside the 2013 body-skeleton study; checked the better-preserved right skull side against the separately read encyclopedia account.",
+        "Generalized the river-deposit wording to sediment rather than asserting a particular sandstone lithology from sources not fully accessible.",
+        "Replaced a Level 3 recall question with reasoning about formation-wide versus specimen-specific dates, and improved skull-comparison distractors."
+      ],
+      "uncertain": [
+        "The approximately three-meter length is an estimate, not a direct measurement of a complete skeleton.",
+        "The 2013 and 2014 studies support massospondylid relationships, including similarities to Lufengosaurus, but missing or distorted anatomy limits precise placement.",
+        "The magnetochronology abstract was accessible; attempted full-text endpoints were blocked or unusable. Exact plant foods and feeding posture remain unestablished."
+      ],
+      "level1Differences": []
+    },
+    "huayracursor": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "CONICET: Huayracursor discovery, preservation, age, size and site elevation",
+          "url": "https://www.conicet.gov.ar/cientificos-del-conicet-hallan-uno-de-los-dinosaurios-mas-antiguos-del-mundo-en-la-rioja/"
+        },
+        {
+          "title": "Hechenleitner and colleagues: Huayracursor study abstract in Europe PMC",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-025-09634-3&format=json&resultType=core"
+        },
+        {
+          "title": "Wikipedia: Huayracursor naming and classification, MediaWiki extracts",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Huayracursor&format=json"
+        }
+      ],
+      "fixes": [
+        "Replaced the inaccessible Nature page citation with its independently read research abstract in Europe PMC.",
+        "Confirmed the approximate adult estimates of two meters and 18 kilograms, the 230 to 225 million-year estimate, preserved skull pieces, articulated skeleton, and modern elevation above three kilometers against CONICET.",
+        "Reworked neck-length and comparative-anatomy distractors while preserving varied answer positions and the distinction between modern elevation and ancient habitat."
+      ],
+      "uncertain": [
+        "CONICET presents the age and adult dimensions as estimates; neither the site's modern elevation nor neck proportions establishes ancient elevation or feeding height.",
+        "The primary abstract supports early neck elongation and an intermediate set of proportions, not direct ancestry. Specific foods and the original advantage of a longer neck remain uncertain."
+      ],
+      "level1Differences": []
+    },
+    "ruehleia": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Sues and Schoch: Synopsis of the Triassic reptiles from Germany, full-text XML",
+          "url": "https://fr.pensoft.net/article/164405/download/xml/"
+        },
+        {
+          "title": "Open Paleo: Ruehleia size estimate, specimen inventory and competing relationships",
+          "url": "https://open-paleo.org/genus/ruehleia/"
+        },
+        {
+          "title": "Dutch Wikipedia: Ruehleia excavation and publication history, MediaWiki extracts",
+          "url": "https://nl.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Ruehleia&format=json"
+        }
+      ],
+      "fixes": [
+        "Removed 1952 as a discovery date in both levels. The 2025 review identifies Lang and von Huene's 1952 publication as an earlier assignment to Plateosaurus; Ruehleia was named in 2001.",
+        "Explicitly acknowledged additional assigned specimens rather than leaving the impression that all evidence comes from one skeleton. The review lists holotype MB.R. 4718, referred MB.R. 4719, and other separately numbered postcranial sets.",
+        "Checked the nine neck vertebrae, hand and hindlimb bones, absence of skull material, and Norian age against the primary review's inventory.",
+        "Identified 7.6 meters as a published estimate reported by Open Paleo, replaced the unreliable encyclopedia history citation with the review, and improved reasoning-question distractors."
+      ],
+      "uncertain": [
+        "The primary review does not give an excavation year. Dutch Wikipedia reports excavation in 1932 to 1933, whereas English Wikipedia says 1952; the revised levels avoid claiming an exact excavation date.",
+        "Length estimates differ between secondary accounts because the skeleton is incomplete; about 7.6 to eight meters must not be presented as a measured complete-body length.",
+        "Precise relationships remain disputed: the 2025 review discusses a placement outside Plateosauridae, while Open Paleo summarizes another analysis pairing Ruehleia with Plateosauravus. Diet and habitual posture remain interpretations."
+      ],
+      "level1Differences": [
+        "Revise s4's 'Workers found the bones in central Germany in 1952.' Sues and Schoch cite 1952 for the earlier published identification as Plateosaurus, not for excavation; Dutch Wikipedia instead reports excavation in 1932 to 1933. Safest replacement: 'The bones came from central Germany.' Leave an exact excavation year out unless supported by a stronger historical source."
+      ]
+    },
+    "unaysaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Leal and colleagues: Original description of Unaysaurus, publisher abstract",
+          "url": "https://mapress.com/zt/article/view/zootaxa.690.1.1"
+        },
+        {
+          "title": "Muller and colleagues: Skeletally immature Unaysaurus, abstract in Europe PMC",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A37409690%20AND%20SRC%3AMED&format=json&resultType=core"
+        },
+        {
+          "title": "Open Paleo: Unaysaurus size, anatomical inventory and juvenile specimen",
+          "url": "https://open-paleo.org/genus/unaysaurus/"
+        },
+        {
+          "title": "Wikipedia: Unaysaurus roadside discovery and classification, MediaWiki extracts",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Unaysaurus&format=json"
+        }
+      ],
+      "fixes": [
+        "Clarified that both first-metatarsal lengths are approximate values: the juvenile study reports about 41.7 and 75.9 millimeters, rounded to 42 and 76.",
+        "Specified that the growth-related sutures are seams between parts of backbone bones, matching the study's neurocentral-suture evidence.",
+        "Replaced the Level 3 measurement-recall question with reasoning about why one foot-bone comparison cannot establish whole-body growth proportions.",
+        "Improved growth-evidence distractors; checked duplicate elements, juvenile assignment, common locality, 1998 excavation, approximate 225-million-year age, skull preservation, and the diagnostic upper-arm ridge against the independently read sources."
+      ],
+      "uncertain": [
+        "The original description and juvenile study were read as abstracts, not inaccessible full articles. The juvenile abstract explicitly supports the measurements, repeated elements, growth evidence and assignment by locality plus shared anatomy.",
+        "A juvenile and larger individual do not establish exact individual ages, a complete growth trajectory, or social behavior; exact foods also remain unknown."
+      ],
+      "level1Differences": []
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "digest": "6a6976b90d98858c325d846dd57da44f2d8b25db9bec2136638fd92f1a525b57",
+  "entries": {
+    "cryolophosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Cryolophosaurus (English Wikipedia; article text read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Cryolophosaurus"
+        },
+        {
+          "title": "Focus: Polar Studies - Research (Field Museum)",
+          "url": "https://www.fieldmuseum.org/page/focus-polar-studies-research"
+        }
+      ],
+      "fixes": [
+        "Qualified the specimen's inferred immature status as probable, including the quiz explanation, consistent with Wikipedia's discussion of a possible subadult.",
+        "Replaced an impact-resistance inference not established by the material independently read with a proposed comparison of crests across growth stages.",
+        "Used about 190 million years rather than a narrowly stated age interval because Wikipedia presents inconsistent numerical ranges."
+      ],
+      "uncertain": [
+        "Wikipedia gives different numerical age ranges in its summary and taxobox; the Field Museum independently confirms the Early Jurassic Hanson Formation.",
+        "Crest function, changes during growth, adult maximum size and precise relationships within Theropoda remain uncertain; the wording does not treat display as observed behavior."
+      ],
+      "level1Differences": []
+    },
+    "juravenator": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Juravenator (English Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Juravenator"
+        },
+        {
+          "title": "Epidermal complexity in the theropod dinosaur Juravenator from the Upper Jurassic of Germany (publisher-deposited abstract, Crossref)",
+          "url": "https://api.crossref.org/works/10.1111/pala.12517"
+        }
+      ],
+      "fixes": [
+        "Added an explicit Level 2 introduction identifying Juravenator as a two-legged meat-eating dinosaur, consistent with Wikipedia's description.",
+        "Reworked three Level 3 questions' distractors to contrast plausible limits of growth comparisons, sensory interpretations and tissue identification."
+      ],
+      "uncertain": [
+        "Wikipedia reports competing interpretations of some tail markings as scales or altered fat; Bell and Hendrickx's abstract supports diverse scales, filaments and interpreted sensory structures.",
+        "Possible feathers, sensory function and aquatic feeding remain interpretations, not established observations of behavior.",
+        "The only known specimen is juvenile, so its approximately 75-centimeter length does not establish adult size; disputed family-level assignments are not asserted."
+      ],
+      "level1Differences": []
+    },
+    "ornitholestes": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Ornitholestes (English Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Ornitholestes"
+        },
+        {
+          "title": "Ornitholestes (Natural History Museum)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/ornitholestes.html"
+        }
+      ],
+      "fixes": [
+        "Added and immediately explained theropod in Level 3, consistent with both independently read references.",
+        "Explained how bending the elbows moved the forearms inward and could aid two-handed grasping, using Wikipedia's account of Senter's forelimb study.",
+        "Identified the horned reconstruction as dating to 1988, rather than vaguely calling it early; Wikipedia attributes that interpretation to Paul."
+      ],
+      "uncertain": [
+        "Wikipedia places the fossil at about 154 million years ago, while the museum page gives 150 to 144 million years; retained the explicitly approximate Wikipedia date.",
+        "The particular prey eaten and variation among individuals remain unknown; a single partial skeleton and functional comparisons do not establish specialization on birds."
+      ],
+      "level1Differences": []
+    },
+    "scipionyx": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Scipionyx (English Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Scipionyx"
+        },
+        {
+          "title": "Scipionyx samniticus from the Lower Cretaceous of Italy: account of the 2011 monograph (Italian Geological Society)",
+          "url": "https://www.socgeol.it/N29/scipionyx-samniticus-theropoda-compsognathidae-from-the-lower-cretaceous-of-italy.html"
+        }
+      ],
+      "fixes": [
+        "Removed the disputed discovery year while retaining the agreed 1998 naming date: the Geological Society says 1980, whereas Wikipedia says 1981.",
+        "Added uncertainty about its position within the meat-eating dinosaur family tree, as discussed in Wikipedia's classification account.",
+        "Explained the large-prey-fragment argument for possible parental feeding and its dependence on uncertain prey-size estimates, rather than treating parental feeding as an unsupported possibility."
+      ],
+      "uncertain": [
+        "Wikipedia gives around 113 million years in its introduction and about 110 million years elsewhere; the Geological Society also uses 110 million. Retained an approximate 113-million-year date, not an exact measurement.",
+        "Discovery accounts disagree between 1980 and 1981; neither disputed year is now taught.",
+        "Adult size, detailed family relationships and parental feeding remain unresolved; the fossil directly records ingested food, not who supplied it."
+      ],
+      "level1Differences": [
+        "Revise the length fact's 'including the missing tail tip' to 'including the reconstructed missing tail section.' Wikipedia reports only nine preserved tail vertebrae out of likely fifty or more, so much of the tail, not merely its tip, is missing. Its approximately 24-centimeter preserved length and 46-centimeter reconstructed length also support this distinction. Level 1 was not edited."
+      ]
+    }
+  }
+}

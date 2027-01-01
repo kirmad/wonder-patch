@@ -1,0 +1,93 @@
+{
+  "digest": "29d67bed77f7eba4741290f0cbec0deb63487a58ffb006308041cf980df5647c",
+  "entries": {
+    "patagosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Patagosaurus (Wikipedia; independently read through the MediaWiki API)",
+          "url": "https://en.wikipedia.org/wiki/Patagosaurus"
+        },
+        {
+          "title": "Osteological revision of the Patagosaurus holotype (HAL study abstract)",
+          "url": "https://hal.science/hal-02977029"
+        }
+      ],
+      "fixes": [
+        "Moved the Level 3 definition of formation before its first use and identified zircon as a mineral.",
+        "Replaced a Level 3 skull-absence recall question with reasoning about the smaller skeleton linking body-bone and jaw comparisons, as described in Wikipedia's specimen-assignment account."
+      ],
+      "uncertain": [
+        "Wikipedia treats differences between the smaller and larger jaws as potentially related to growth; the text retains that qualification rather than claiming proof.",
+        "The HAL preprint retains an older Middle Jurassic label; Wikipedia reports revised zircon ages of roughly 179-178 million years, supporting the Early Jurassic age used here."
+      ],
+      "level1Differences": []
+    },
+    "pellegrinisaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Pellegrinisaurus (Wikipedia; independently read through the MediaWiki API)",
+          "url": "https://en.wikipedia.org/wiki/Pellegrinisaurus"
+        },
+        {
+          "title": "Salgado's original Pellegrinisaurus description (Ameghiniana abstract)",
+          "url": "https://www.ameghiniana.org.ar/index.php/ameghiniana/article/view/2340"
+        }
+      ],
+      "fixes": [
+        "Introduced sauropods and titanosaurs in plain words at Level 3 instead of assuming prior knowledge.",
+        "Specified that the approximately two-to-one width-to-height comparison concerns the lower faces of posterior trunk vertebrae, following Salgado's abstract.",
+        "Changed tail-tip wording to farther along the tail: Salgado identifies mid-posterior and posterior caudal projections, not specifically terminal vertebrae.",
+        "Qualified the evidence summary and unresolved question so that proposed extra bone contacts are not presented as demonstrated joints in the living animal."
+      ],
+      "uncertain": [
+        "Wikipedia reports Salgado's proposed extra articulation as an interpretation of bone shapes; living tail movement remains uncertain without soft tissues.",
+        "Wikipedia reports differing placements near Alamosaurus within titanosaurs; the text does not select one narrower family placement."
+      ],
+      "level1Differences": [
+        "Clarify s1's 'near the tail tip' to 'farther along the tail': Salgado's Ameghiniana abstract locates the distinctive projections on mid-posterior and posterior vertebrae, without establishing preservation of the terminal tail tip."
+      ]
+    },
+    "perijasaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Perijasaurus (Wikipedia; independently read through the MediaWiki API)",
+          "url": "https://en.wikipedia.org/wiki/Perijasaurus"
+        },
+        {
+          "title": "Original Perijasaurus study abstract and supporting-data record (read through the Figshare API)",
+          "url": "https://tandf.figshare.com/articles/dataset/A_sauropod_from_the_Lower_Jurassic_La_Quinta_formation_Dept_Cesar_Colombia_and_the_initial_diversification_of_eusauropods_at_low_latitudes/20464696"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "The original study places Perijasaurus in an unresolved position near the base of Eusauropoda; no closest branch is asserted.",
+        "Wikipedia gives the preserved vertebra's approximate 55-centimeter height and 45-centimeter length; these do not establish whole-body dimensions.",
+        "The study interprets a tropical lowland forest habitat; neck shape and plant feeding remain inferences from relatives rather than directly preserved feeding anatomy."
+      ],
+      "level1Differences": []
+    },
+    "petrobrasaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Original Petrobrasaurus description (Geologica Acta abstract)",
+          "url": "https://revistes.ub.edu/index.php/GEOACTA/article/view/2095"
+        },
+        {
+          "title": "Petrobrasaurus (Wikipedia; independently read through the MediaWiki API)",
+          "url": "https://en.wikipedia.org/wiki/Petrobrasaurus"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "The original description leaves the animal's narrower placement within Titanosauria unresolved despite possible similarities to Lognkosauria.",
+        "The Coniacian-Santonian assignment dates the containing rock unit, not an individual's lifespan; missing bones prevent direct measurement of full length or feeding reach.",
+        "Preserved teeth and titanosaur relationships support plant feeding without identifying particular food plants."
+      ],
+      "level1Differences": []
+    }
+  }
+}

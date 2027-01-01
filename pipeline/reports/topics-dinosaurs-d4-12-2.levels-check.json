@@ -1,0 +1,99 @@
+{
+  "digest": "c80bf9bbee6a9e0ac6c0e771fa2b94c71d75ae2745606c0c3eb16ac68bb54eb3",
+  "entries": {
+    "ohmdenosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Ohmdenosaurus: discovery, anatomy, classification, and burial evidence",
+          "url": "https://en.wikipedia.org/wiki/Ohmdenosaurus"
+        }
+      ],
+      "fixes": [
+        "Added Level 3 classification uncertainty: the independently read reference reports analyses placing Ohmdenosaurus outside Sauropoda and doubts about whether the incomplete remains identify a distinct taxon."
+      ],
+      "uncertain": [
+        "Relationships and the distinctness of the named dinosaur remain disputed; the traditional sauropod interpretation is not unanimous.",
+        "The reference supports the 405-millimeter tibia and approximate 182-million-year age, but full body length is reconstructed.",
+        "The approximately 100-kilometer distance to land is a paleogeographic reconstruction; currents and scavengers remain alternative transport explanations."
+      ],
+      "level1Differences": []
+    },
+    "overosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Coria and colleagues, 2013: original Overosaurus description, abstract",
+          "url": "https://api.crossref.org/works/10.11646/zootaxa.3683.4.2"
+        },
+        {
+          "title": "Filippi and colleagues, 2024: sauropod diversity of Cerro Overo–La Invernada",
+          "url": "https://doi.org/10.5710/peapa.24.02.2024.484"
+        },
+        {
+          "title": "Overosaurus: discovery and preserved skeleton inventory",
+          "url": "https://en.wikipedia.org/wiki/Overosaurus"
+        }
+      ],
+      "fixes": [
+        "Separated the description date, classification, and relative size into individual Level 3 sentences.",
+        "Separated definitions of sacrum and ilium from their specimen-specific preservation details.",
+        "Replaced the undefined word sauropods in the first titanosaur explanation with plain anatomical language."
+      ],
+      "uncertain": [
+        "The original description and a stale Wikipedia discovery passage use Anacleto/Campanian; the 2024 study independently supports Bajo de la Carpa/Santonian instead. Retained the newer assignment and approximate 86–84-million-year range.",
+        "The preserved neck joints constrain possible movement but do not establish living head posture or feeding height.",
+        "The 2024 study supports additional local titanosaur forms, while more complete specimens are needed to resolve their diversity and growth-related differences."
+      ],
+      "level1Differences": []
+    },
+    "paludititan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Csiki and colleagues, 2010: original Paludititan description, publisher abstract",
+          "url": "https://www.schweizerbart.de/papers/njgpa/detail/258/75466/A_partial_titanosaur_Sauropoda_Dinosauria_skeleton"
+        },
+        {
+          "title": "Paludititan: fossil inventory, tail variation, and comparisons with Magyarosaurus",
+          "url": "https://en.wikipedia.org/wiki/Paludititan"
+        }
+      ],
+      "fixes": [
+        "Completed the Level 3 tail description: flat-ended vertebrae are followed farther back by vertebrae with inward-curving front ends, as reported in the independently read inventory.",
+        "Separated the chevron definition from the count of twelve recovered chevrons.",
+        "Made the first Maastrichtian explanation explicit and separated the mudstone definition from the specimen's burial setting.",
+        "Replaced the undefined word sauropods in the first titanosaur explanation with plain anatomical language."
+      ],
+      "uncertain": [
+        "The six-meter length is an estimate from incomplete remains, not a measured whole skeleton; small size alone does not demonstrate island dwarfism.",
+        "The publisher abstract describes a partly articulated skeleton, whereas Wikipedia says the remains were disarticulated but closely associated. The lessons conservatively describe close association without asserting joined bones.",
+        "The relationship to Magyarosaurus remains incompletely resolved; overlapping bones and the shared flat-ended tail feature do not independently establish a separate species."
+      ],
+      "level1Differences": []
+    },
+    "paralititan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Smith and colleagues, 2001: A giant sauropod dinosaur from an Upper Cretaceous mangrove deposit in Egypt, Europe PMC abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscience.1060561&resultType=core&format=json"
+        },
+        {
+          "title": "Paralititan: anatomy, size estimates, and coastal burial evidence",
+          "url": "https://en.wikipedia.org/wiki/Paralititan"
+        }
+      ],
+      "fixes": [
+        "Separated the scavenging interpretation from the limitation that a nearby tooth cannot establish cause of death.",
+        "Replaced the undefined word sauropods in the first titanosaur explanation with plain anatomical language."
+      ],
+      "uncertain": [
+        "The original abstract independently confirms a 1.69-meter humerus and an associated skeleton interpreted as locally buried; whole-body mass and length remain reconstructions.",
+        "The sources support a vegetated tidal-flat burial setting, but do not establish how frequently living Paralititan entered that habitat.",
+        "The approximately 100–94-million-year interval describes the Cenomanian stage, not a precisely dated individual or demonstrated full species duration."
+      ],
+      "level1Differences": []
+    }
+  }
+}

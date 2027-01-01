@@ -1,0 +1,508 @@
+{
+  "lens-focal-length": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A ray is a line that shows the direction light travels.",
+          "Rays from a very distant object arrive almost parallel, like lines on ruled paper.",
+          "A thin convex lens in air is thicker in the middle than at its edges.",
+          "It brings nearby parallel rays aimed straight at it together at a point called the focus."
+        ],
+        "s2": [
+          "Light changes speed as it moves from air into glass.",
+          "A ray entering at a slant changes direction, a bend called refraction.",
+          "The curved surfaces make rays on both sides bend toward the middle.",
+          "Rays that turn more sharply meet sooner if they start equally far from the middle.",
+          "Focal length is the distance from the center of this thin lens to its focus."
+        ],
+        "s3": [
+          "A camera lens can form a picture on a light detector.",
+          "Light from each point on a distant building lands near one point in the picture.",
+          "With the same detector, a longer focal length makes that building look larger.",
+          "The larger picture leaves room for less of the scene around the building."
+        ],
+        "s4": [
+          "Sketch two thin lenses of equal width on separate rows of squared paper.",
+          "Mark a focus two squares past one lens and four squares past the other.",
+          "Draw matching parallel rays on the left of both lenses.",
+          "Connect each ray to its focus and compare the two turns.",
+          "The shorter focal length needs a sharper turn in this sketch."
+        ],
+        "s5": [
+          "A thin concave glass lens in air is thinner centrally than at its edges.",
+          "Instead of coming together, parallel rays spread apart after leaving this lens.",
+          "Extend those paths backward with dotted lines to see where they meet.",
+          "No light actually gathers at that point, called a virtual focus."
+        ]
+      },
+      "words": {
+        "ray": "A line showing which way light travels",
+        "focus": "The point where rays meet or seem to come from",
+        "refraction": "A change in direction when light crosses between materials at a slant",
+        "focal length": "How far the focus is from the center of a thin lens",
+        "virtual focus": "A point where rays seem to start but do not actually gather"
+      },
+      "quiz": [
+        {"q": "Two same-width lenses bend matching rays inward by different amounts. Which has the closer focus?", "choices": ["The lens that bends them more sharply", "The lens that bends them less sharply", "Neither lens, since they have the same width"], "answer": 0, "why": "A sharper inward turn brings rays together over a shorter distance."},
+        {"q": "What changes when a camera uses a longer focal length to photograph the same distant tower?", "choices": ["The tower gets smaller in the picture", "Less of the scene around the tower fits", "The same scene fits because the camera stays put"], "answer": 1, "why": "On the same detector, the tower's image takes up more room."},
+        {"q": "Which sketch shows a concave lens's virtual focus?", "choices": ["Solid rays meeting beyond the lens", "Dotted lines meeting beyond the lens", "Backward dotted lines meeting before the lens"], "answer": 2, "why": "The outgoing rays spread, so only their backward extensions meet."},
+        {"q": "What property is measured along the middle of the lens sketch rather than across the glass?", "choices": ["The lens width", "The focal length", "The gap between incoming rays"], "answer": 1, "why": "Focal length runs from the lens center to the focus."}
+      ],
+      "howWeKnow": [
+        "OpenStax diagrams show which way light turns at each glass surface.",
+        "For one detector, a narrower view of a distant scene indicates a longer focal length."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax College Physics 2e: Image Formation by Lenses", "url": "https://openstax.org/books/college-physics-2e/pages/25-6-image-formation-by-lenses"},
+        {"title": "Wikipedia: Focal length", "url": "https://en.wikipedia.org/wiki/Focal_length"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Light arriving from a distant point can be drawn as a bundle of nearly parallel rays.",
+          "The optical axis is an imaginary line through the middle of a centered lens.",
+          "Imagine the bundle traveling parallel to that axis, with its rays passing near the center.",
+          "A converging lens directs those rays toward a real focus, where light actually comes together.",
+          "For a thin lens in air, focal length is measured along the axis from the lens center to that point."
+        ],
+        "s2": [
+          "The refractive index tells how much slower light travels in a material than in empty space.",
+          "A ray changes direction at an angled boundary between materials with different refractive indices.",
+          "The direction of the glass surface changes from the center of a curved lens to its edge.",
+          "For thin convex lenses of the same glass, more strongly curved surfaces generally produce a shorter focal length.",
+          "At equal distances from the axis, sharper inward bends make rays cross the axis sooner."
+        ],
+        "s3": [
+          "A camera lens brings rays from different parts of a scene to different points on its detector.",
+          "The angle of view is the span of the scene that fits in the picture.",
+          "On the same detector, increasing focal length narrows that angle.",
+          "A distant bird's image is about twice as tall at 100 millimeters as at 50 millimeters, from the same spot.",
+          "Moving the camera to fit the bird in the frame would also change the viewpoint."
+        ],
+        "s4": [
+          "A ray diagram uses lines to show where light travels.",
+          "Start one by drawing a thin convex lens facing a distant building.",
+          "Choose a point where the building meets the optical axis.",
+          "Draw its rays meeting slightly beyond the focus on the other side.",
+          "Now move that point much closer to the lens but keep it outside the focal length.",
+          "The closer point sends a more widely spreading bundle toward the lens.",
+          "After passing through the same lens, that bundle comes together farther back, so the sharp image needs a different screen position."
+        ],
+        "s5": [
+          "A thin concave lens in air spreads a parallel bundle outward.",
+          "Tracing the outgoing rays backward reveals a virtual focus, a point the light only seems to come from.",
+          "A negative focal length marks this focus on the incoming side for the concave lens.",
+          "Ordinary glass can give different colors different focal positions because its refractive index varies with color.",
+          "A metalens is a flat lens that focuses light using a pattern of tiny structures.",
+          "Harvard researchers tested a flat lens with paired structures designed to bring many visible colors to one focus."
+        ]
+      },
+      "words": {
+        "optical axis": "The line through the center used to line up a lens and its light paths",
+        "real focus": "A point where light rays actually gather",
+        "refractive index": "A number comparing light's speed in empty space with its speed in a material",
+        "angle of view": "How wide a span of the scene a camera can fit in its picture",
+        "ray diagram": "A drawing that traces the directions light travels",
+        "virtual focus": "A point rays appear to come from when traced backward",
+        "metalens": "A flat lens that uses a pattern of tiny structures to focus light"
+      },
+      "quiz": [
+        {"q": "Two equally wide convex lenses are made of the same glass. Which evidence points to stronger bending?", "choices": ["Parallel rays cross closer to the lens", "Both lenses pass a ray along the center line", "An image was made using a wider detector"], "answer": 0, "why": "With the same starting positions, the rays must turn more sharply to meet sooner."},
+        {"q": "A fixed camera doubles its focal length while photographing a distant nest. What changes?", "choices": ["The nest's image shrinks and the view widens", "The nest's image grows and the view narrows", "The nest's image grows while the view stays equally wide"], "answer": 1, "why": "The enlarged image fills more of the same detector, leaving less room for the surroundings."},
+        {"q": "A sharp image forms on a screen. The object moves closer but stays outside the focal length. What adjustment restores sharpness?", "choices": ["Move the screen closer to the lens", "Keep the screen in place and widen it", "Move the screen farther from the lens"], "answer": 2, "why": "Rays from the closer object spread more before reaching the lens and meet farther behind it."},
+        {"q": "A parallel beam spreads after a lens. Which test locates its focus in the ray model?", "choices": ["Extend the outgoing rays backward", "Slide a screen farther down the outgoing beam", "Extend only the incoming parallel rays"], "answer": 0, "why": "The outgoing rays appear to originate where their backward extensions cross."},
+        {"q": "Which bench result best shows that a new lens corrects color focus?", "choices": ["Both colors enter at the same angle", "Both colors make their smallest spots at the same screen position", "Both colors make equally bright spots at different screen positions"], "answer": 1, "why": "The smallest spot marks the focus for each color, so matching positions show a shared focus."}
+      ],
+      "howWeKnow": [
+        "OpenStax traces rays through both surfaces and uses their crossings to predict where a screen image can form.",
+        "The Harvard team examined how well a patterned flat lens brought different colors to the same spot."
+      ],
+      "openQuestion": "How large can a flat metalens get while keeping many colors in focus across a wide view?",
+      "sources": [
+        {"title": "OpenStax College Physics 2e: Image Formation by Lenses", "url": "https://openstax.org/books/college-physics-2e/pages/25-6-image-formation-by-lenses"},
+        {"title": "Wikipedia: Focal length", "url": "https://en.wikipedia.org/wiki/Focal_length"},
+        {"title": "Harvard SEAS: Single metalens focuses all colors of the rainbow in one point", "url": "https://seas.harvard.edu/news/single-metalens-focuses-all-colors-rainbow-one-point"}
+      ]
+    }
+  },
+  "relativity-and-time": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Imagine setting two matching clocks side by side.",
+          "One stays home while the other takes a fast trip and returns.",
+          "For this story, leave out the effects of gravity.",
+          "The two clocks take different journeys between the same start and finish."
+        ],
+        "s2": [
+          "The clock that takes the fast trip counts fewer ticks before the reunion.",
+          "This difference in clock rates is an example of time dilation.",
+          "Neither clock needs fixing, and neither seems slow to a person beside it.",
+          "The clocks count time for their own journeys, not for a single clock shared by everyone."
+        ],
+        "s3": [
+          "An atomic clock uses steady signals from atoms to keep time.",
+          "At NIST, researchers made an atom in one clock move faster.",
+          "That clock ran a little slower than its partner.",
+          "The change was so small that everyday clocks would miss it."
+        ],
+        "s4": [
+          "Draw a straight line up the page for the clock that stays home.",
+          "Start another line at the same spot and draw it slanting away.",
+          "Bend that line back to meet the first one at the top.",
+          "The reunion is the meeting point where the clocks can be checked side by side.",
+          "Label the traveling clock with fewer ticks rather than measuring the lines with a ruler."
+        ],
+        "s5": [
+          "A light signal takes time to travel from a faraway clock.",
+          "That delay can change when you see a tick.",
+          "It cannot change the saved readings when the clocks meet.",
+          "Gravity can change clock rates too, so height matters when scientists compare clocks on Earth."
+        ]
+      },
+      "words": {
+        "time dilation": "A difference in clock rates that can come from motion or gravity",
+        "atomic clock": "A clock that keeps time using steady signals from atoms",
+        "reunion": "The moment the clocks meet again",
+        "light signal": "A pulse or flash of light that carries information"
+      },
+      "quiz": [
+        {"q": "Which clock has counted fewer ticks when the clocks meet in the story?", "choices": ["The one that stays home", "The one that takes the fast trip", "Neither, because they started together"], "answer": 1, "why": "In this story, less time passes on the fast out-and-back journey."},
+        {"q": "Which comparison avoids the delay from watching a faraway clock?", "choices": ["Watch the traveling clock through a telescope", "Compare the times at which distant flashes arrive", "Read both clocks side by side after the trip"], "answer": 2, "why": "At the reunion, both readings are in front of you."},
+        {"q": "Why did researchers use atomic clocks to compare rates?", "choices": ["To detect a difference too small for everyday clocks", "To make the difference in time much larger", "To keep the moving atom from affecting the clock"], "answer": 0, "why": "Atomic clocks can reveal very small differences in elapsed time."},
+        {"q": "What did the lab clock do when its atom moved faster?", "choices": ["It ran slightly faster", "It ran slightly slower", "Its rate stayed exactly the same"], "answer": 1, "why": "The measured change was a slight slowing due to motion."}
+      ],
+      "howWeKnow": [
+        "NIST measured two atomic clocks before and during an increase in one atom's motion.",
+        "The more rapidly moving atom gave a slightly slower clock rate."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "NIST: Aluminum atomic clocks reveal relativity on a personal scale", "url": "https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale"},
+        {"title": "Wikipedia: Time dilation", "url": "https://en.wikipedia.org/wiki/Time_dilation"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Imagine two clocks starting together in a story where gravity has no effect.",
+          "One stays at rest in the same reference frame, a viewpoint used to describe positions and motion.",
+          "The other leaves at high speed, turns, and returns.",
+          "Proper time is the elapsed time a clock records along its own path.",
+          "The traveling clock records less proper time between departure and reunion in this setup."
+        ],
+        "s2": [
+          "A light clock is a model that counts a tick each time a pulse makes a round trip between mirrors.",
+          "Viewed from beside the clock, the pulse goes straight up and down.",
+          "Viewed from home while the clock moves sideways, the pulse traces a longer zigzag.",
+          "Both viewers measure light in empty space moving at the same speed.",
+          "Covering the longer path at the same speed takes more time between ticks in the home frame.",
+          "This difference in a moving clock's measured tick rate is called time dilation."
+        ],
+        "s3": [
+          "An atomic clock gets its steady beat from a particular change in an atom's energy.",
+          "In 2010, NIST researchers increased the motion of an aluminum ion, an atom with an electric charge.",
+          "The increased motion slowed that clock by a measurable amount.",
+          "The tested speeds were comparable to about 20 miles per hour, or 32 kilometers per hour.",
+          "The lab compared tick rates rather than sending one clock away on a trip."
+        ],
+        "s4": [
+          "Draw a single departure and a single reunion on a diagram of the trip.",
+          "Join them with one straight path for the clock at home.",
+          "Use two slanted segments for the clock that leaves and returns.",
+          "The bend marks a switch from an outbound to an inbound reference frame for the traveler.",
+          "The two clocks are not interchangeable because only one switches frames.",
+          "A ruler on the paper does not measure their proper times."
+        ],
+        "s5": [
+          "Signal delay is the time a message takes to reach the person reading it.",
+          "A side-by-side comparison at reunion separates saved elapsed times from delays in receiving messages.",
+          "Even without relative motion, gravity can make clocks at different heights on Earth tick at different rates.",
+          "In 2022, a JILA experiment measured this effect between parts of an atom sample about a millimeter apart.",
+          "Satellite navigation needs corrections for changes in clock rates from motion and gravity."
+        ]
+      },
+      "words": {
+        "reference frame": "A viewpoint and set of coordinates for describing where and when things happen",
+        "proper time": "The elapsed time recorded by a clock along its own route",
+        "light clock": "A model clock that uses a pulse bouncing between two mirrors",
+        "time dilation": "A difference in elapsed time or clock rates related to motion or gravity",
+        "atomic clock": "A very precise clock timed by a change in an atom's energy",
+        "ion": "An atom that has gained or lost electrons and has an electric charge",
+        "signal delay": "The time a message needs to travel from sender to receiver"
+      },
+      "quiz": [
+        {"q": "The same light clock passes home at a higher speed. What does the home-frame diagram predict?", "choices": ["A shorter pulse path and faster ticks", "A longer pulse path and slower ticks", "A longer pulse path but the same tick rate"], "answer": 1, "why": "The mirrors move farther sideways during a tick, but the pulse speed stays fixed."},
+        {"q": "Which result best rules out signal delay as the only cause of a clock difference?", "choices": ["Flashes arrive farther apart as a clock recedes", "Flashes arrive closer together as a clock approaches", "The elapsed times differ when both clocks are read at reunion"], "answer": 2, "why": "Reading the saved times together does not require waiting for a distant signal."},
+        {"q": "Why can't we swap the clocks' roles in the out-and-back story just by changing the viewpoint?", "choices": ["Only the traveler changes velocity to return", "Only the home clock measures proper time", "The clocks are no longer identical after the trip"], "answer": 0, "why": "Changing the viewpoint does not change which clock turns around."},
+        {"q": "What comparison would best isolate the effect of motion on clock rates in an Earth lab?", "choices": ["Raise one clock while leaving both at rest", "Change an atom's motion in one clock while keeping the heights fixed", "Raise one clock and change its atom's motion at the same time"], "answer": 1, "why": "Keeping the heights fixed prevents a change in the gravitational contribution from obscuring the motion test."},
+        {"q": "What would a height test at equal speeds near Earth's surface predict?", "choices": ["The lower clock ticks faster", "They must tick equally because their speeds match", "The higher clock ticks faster"], "answer": 2, "why": "The difference from height remains even when relative motion does not contribute."}
+      ],
+      "howWeKnow": [
+        "NIST changed an aluminum ion's motion and compared the clock's rate with that of a second clock.",
+        "JILA mapped tiny differences in ticking frequency between the top and bottom of one atom cloud."
+      ],
+      "openQuestion": "How does gravity affect a quantum clock when its atoms are in a state spread across different heights?",
+      "sources": [
+        {"title": "Wikipedia: Time dilation", "url": "https://en.wikipedia.org/wiki/Time_dilation"},
+        {"title": "NIST: Aluminum atomic clocks reveal relativity on a personal scale", "url": "https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale"},
+        {"title": "NIST: JILA atomic clocks measure general relativity at the millimeter scale", "url": "https://www.nist.gov/news-events/news/2022/02/jila-atomic-clocks-measure-einsteins-general-relativity-millimeter-scale"}
+      ]
+    }
+  },
+  "curved-spacetime": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Imagine light from a faraway star passing near the Sun on its way to Earth.",
+          "Its path bends a little before it reaches a telescope.",
+          "A ray passing farther outside the same Sun bends less.",
+          "The bend can shift where a star seems to sit in a picture."
+        ],
+        "s2": [
+          "Spacetime is a way of describing space and time together.",
+          "A star changes the shape of spacetime around it.",
+          "The word curvature describes how that shape differs from a flat one.",
+          "Light follows that shape, so its path can bend without passing through glass."
+        ],
+        "s3": [
+          "A galaxy cluster is a group of galaxies held together by gravity.",
+          "A cluster can bend light coming from a galaxy far behind it.",
+          "This is called gravitational lensing because gravity changes the image like a lens does.",
+          "In a Hubble picture, a background galaxy can show up as a stretched arc.",
+          "An arc is a curved streak, like part of a circle."
+        ],
+        "s4": [
+          "Draw a dot for a star and two light paths that pass it.",
+          "Let one line pass closer to the dot than the other.",
+          "Give the closer line a bigger turn as it passes.",
+          "Draw a dotted line backward from each path's far end.",
+          "Those lines show where someone might think the light started if they expected straight paths."
+        ],
+        "s5": [
+          "Sometimes light from one distant galaxy takes several paths to a telescope.",
+          "Each path can point back to a different spot in the sky.",
+          "That can make one galaxy look like several galaxies.",
+          "Astronomers compare details in the images to check whether they come from one source."
+        ]
+      },
+      "words": {
+        "spacetime": "Space and time described together",
+        "curvature": "How much a shape differs from being flat",
+        "galaxy cluster": "A group of galaxies held together by gravity",
+        "gravitational lensing": "A change in an image caused by gravity bending light's path"
+      },
+      "quiz": [
+        {"q": "Which light path usually bends more near the same star?", "choices": ["The one that passes farther away", "Both paths bend equally", "The one that passes closer"], "answer": 2, "why": "A path that passes closer to the star gets a larger turn."},
+        {"q": "Which object bends the light in the galaxy cluster example?", "choices": ["The cluster between the source and us", "The telescope behind the observer", "The distant galaxy whose picture is stretched"], "answer": 0, "why": "The light passes near the nearer cluster on the way from the background galaxy."},
+        {"q": "How could one galaxy appear in two places in the same picture?", "choices": ["Its whole image moves across the sky during the exposure", "Its light reaches the telescope along two differently bent paths", "Its light follows one straight path to both spots"], "answer": 1, "why": "The telescope receives the light from two directions even though it left the same galaxy."},
+        {"q": "What change would bent starlight make to an eclipse photograph?", "choices": ["The star would seem to change position", "The star would turn into a nearer star", "The star would keep its exact position but always dim"], "answer": 0, "why": "The arriving light comes from a slightly different direction than it would on a straight path."}
+      ],
+      "howWeKnow": [
+        "During a solar eclipse, astronomers photographed stars that appeared close to the Sun.",
+        "Hubble images also record curved streaks of light from galaxies behind clusters."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "NASA: Hubble's gravitational lenses", "url": "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubbles-gravitational-lenses/"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "An event is something that happens at a particular place and time.",
+          "Spacetime describes those places and times together.",
+          "General relativity is Einstein's theory that links gravity to the geometry of spacetime.",
+          "Einstein presented the completed theory in 1915.",
+          "Light passing a star provides an observable test because its direction can change on the way to Earth."
+        ],
+        "s2": [
+          "Curvature is a departure from flat geometry, where familiar rules for straight paths work everywhere.",
+          "Mass changes the geometry around it.",
+          "Energy and pressure also contribute to spacetime's curvature.",
+          "Light in empty space follows a geodesic, the path that is locally as straight as possible.",
+          "Such a path can still bend when viewed across a large region around a star.",
+          "For light passing outside the same nearly spherical star, the closer path bends more.",
+          "No extra space outside spacetime is needed to describe this curvature."
+        ],
+        "s3": [
+          "During a total eclipse, the Moon blocks the Sun's bright face.",
+          "That lets telescopes photograph background stars near the Sun's edge.",
+          "Teams in 1919 compared eclipse photographs with reference images of the same stars.",
+          "They tested whether the stars appeared shifted in the direction expected from light bending near the Sun.",
+          "The measurements supported general relativity, though later observations can test the prediction more precisely."
+        ],
+        "s4": [
+          "Sketch a distant source, a nearer galaxy cluster, and an observer.",
+          "Draw two light paths from the same source bending around different sides of the cluster.",
+          "Draw arrows showing the two directions from which the paths reach the observer.",
+          "Gravitational lensing is the distortion or splitting of images when gravity bends the light reaching an observer.",
+          "In 2014, Hubble images showed four appearances of one exploding star around a galaxy in a cluster."
+        ],
+        "s5": [
+          "The shape and position of lensed images carry clues to the mass in front of them.",
+          "A map based only on visible stars and gas can leave some of the bending unexplained.",
+          "Dark matter is unseen matter inferred from gravity rather than from light it gives off.",
+          "Astronomers use lensing measurements to estimate where that unseen mass is concentrated.",
+          "Those maps help locate the mass but do not identify what dark matter is made of."
+        ]
+      },
+      "words": {
+        "spacetime": "Space and time treated as one framework for describing events",
+        "general relativity": "Einstein's theory explaining gravity through the shape of spacetime",
+        "curvature": "A departure from flat geometry",
+        "geodesic": "A path that is as straight as possible in its immediate surroundings",
+        "gravitational lensing": "Distortion, brightening, or splitting of images because gravity bends light",
+        "dark matter": "Matter whose presence is inferred from gravity rather than seen by its light"
+      },
+      "quiz": [
+        {"q": "Two rays pass outside the same spherical star. Which prediction follows if one passes much closer?", "choices": ["Both rays turn equally because they travel at the same speed", "The farther ray turns more because it covers a wider path", "The closer ray changes direction more"], "answer": 2, "why": "For the same star, the light passing closer experiences a larger deflection."},
+        {"q": "Why compare eclipse photos with images of the same stars taken when the Sun was elsewhere?", "choices": ["To establish the stars' usual positions without nearby solar bending", "To make each star intrinsically brighter", "To check whether the Moon adds light to the stars"], "answer": 0, "why": "A reference position lets astronomers look for a shift associated with the Sun's position."},
+        {"q": "What most strongly suggests that two arcs show the same background galaxy?", "choices": ["They have exactly the same shape on the sky", "Their internal features match after accounting for the calculated lens distortion", "They lie at equal distances from the nearest visible star"], "answer": 1, "why": "A lens can reshape an image, but a consistent match after undoing that distortion supports a common source."},
+        {"q": "A cluster bends light more than its visible matter can explain. What can the gap support?", "choices": ["The cluster contains less mass than its stars suggest", "All the arcs must be separate galaxies in the cluster", "The cluster contains extra mass that is not seen directly"], "answer": 2, "why": "With the lens geometry accounted for, extra mass can explain extra bending."},
+        {"q": "How can one exploding star appear in four places without four separate explosions?", "choices": ["Four bent paths from the explosion reach us from different directions", "One path widens until it fills four parts of the sky", "Four parts of the cluster each produce a new explosion when the light arrives"], "answer": 0, "why": "Different paths through the lens can direct light from one event toward the same observer."}
+      ],
+      "howWeKnow": [
+        "NASA describes how eclipse photographs tested for a small shift in apparent star positions near the Sun.",
+        "Hubble photographs show multiple images of one exploding star and arcs used to infer mass in foreground clusters."
+      ],
+      "openQuestion": "What is the dark matter whose gravity helps bend light around galaxy clusters made of?",
+      "sources": [
+        {"title": "NASA: Hubble's gravitational lenses", "url": "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubbles-gravitational-lenses/"},
+        {"title": "NASA: Shining a light on dark matter", "url": "https://science.nasa.gov/mission/hubble/science/science-highlights/shining-a-light-on-dark-matter/"},
+        {"title": "Wikipedia: General relativity", "url": "https://en.wikipedia.org/wiki/General_relativity"}
+      ]
+    }
+  },
+  "photons": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Light can hand over energy in little packets called photons.",
+          "A dark rock in sunlight takes in many of those packets.",
+          "When the rock takes in light energy, we say it absorbs light.",
+          "Some of the energy makes the rock warmer."
+        ],
+        "s2": [
+          "A photon is not a glowing bead with a tiny surface.",
+          "A photon can give its energy to a material in one small transfer.",
+          "Light can spread in waves, even though its energy arrives in packets.",
+          "One transfer tells us where energy arrived, not the path it took."
+        ],
+        "s3": [
+          "A sensor is a tool that notices a change, such as light arriving.",
+          "Some sensors can send an electrical signal after absorbing one photon.",
+          "Not every photon that reaches a sensor is counted.",
+          "A signal without a photon is called a dark count.",
+          "Checking the sensor in darkness helps researchers see how often false signals happen."
+        ],
+        "s4": [
+          "Look for a shadow on a wall lit by a lamp.",
+          "Compare two nearby patches of the wall with the same paint.",
+          "The lamp sends fewer photons to the patch in shadow because something blocks their way.",
+          "Other light can still reach it, so the shadow need not be black."
+        ],
+        "s5": [
+          "A packet of light energy does not always hold the same amount.",
+          "One blue photon carries more energy than one red photon.",
+          "But a beam with many red photons can deliver more energy than a few blue photons.",
+          "Radio waves also carry energy in photons, even though we cannot see them."
+        ]
+      },
+      "words": {
+        "photons": "Individual packets of light energy",
+        "absorbs": "Takes in energy instead of sending it on",
+        "sensor": "A tool that notices a change and can report it",
+        "dark count": "A sensor signal that happens without a photon"
+      },
+      "quiz": [
+        {"q": "What happens to some of the energy a rock absorbs from sunlight?", "choices": ["It helps warm the rock", "It stays inside unchanged as light", "It is all reflected back out as sunlight"], "answer": 0, "why": "Absorbed energy can increase the rock's temperature."},
+        {"q": "A covered sensor still clicks sometimes. What should you check before counting very faint light?", "choices": ["Whether each click changes the light's color", "How often the sensor makes false clicks with no light", "Whether the sensor can count radio waves instead"], "answer": 1, "why": "Clicks in darkness help show how many signals could happen even without light."},
+        {"q": "Which carries more energy, one red photon or one blue photon?", "choices": ["The red photon", "They carry equal energy", "The blue photon"], "answer": 2, "why": "An individual blue photon has more energy than an individual red one."},
+        {"q": "Why can you usually still see the wall in a lamp's shadow?", "choices": ["The wall stores all the light that hits it", "Light from other directions can reach the wall", "Blocking the lamp makes each photon brighter"], "answer": 1, "why": "A shadow blocks light from one direction, not necessarily from every direction."}
+      ],
+      "howWeKnow": [
+        "At NIST, tiny wire sensors give electrical signals when they take in single photons.",
+        "Researchers also check for signals without light because a detector can click by mistake."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "U.S. Department of Energy: Photons", "url": "https://www.energy.gov/science/doe-explainsphotons"},
+        {"title": "NIST: Superconductive nanowire single-photon detectors", "url": "https://www.nist.gov/noac/technology/quantum-optics-and-radiometry/superconductive-nanowire-single-photon-detectors"},
+        {"title": "OpenStax Physics: Einstein and the photoelectric effect", "url": "https://openstax.org/books/physics/pages/21-2-einstein-and-the-photoelectric-effect"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A photon is one packet of the energy carried by light.",
+          "Absorption happens when matter takes up energy from light.",
+          "An absorbed photon no longer travels on as a separate photon.",
+          "Energy absorbed from sunlight can increase a rock's internal energy, the energy stored in its particles.",
+          "The rock can become warmer as a result.",
+          "A photon detector reveals where an interaction happened without showing a little ball's path through space."
+        ],
+        "s2": [
+          "Frequency is the number of wave cycles that pass a point each second.",
+          "A higher frequency means more energy per photon.",
+          "Wavelength is the distance between neighboring wave crests.",
+          "In empty space, a shorter wavelength means a higher frequency.",
+          "A nanometer is a billionth of a meter.",
+          "A blue photon at 450 nanometers carries about 44 percent more energy than a red photon at 650 nanometers."
+        ],
+        "s3": [
+          "A cold wire made of the right material can carry current without electrical resistance.",
+          "A photon can briefly heat a tiny section of the wire and make it resist the current.",
+          "The resulting voltage pulse marks a possible detection.",
+          "Detection efficiency is the share of incoming photons that a sensor actually counts.",
+          "A dark count is a recorded signal that does not come from an incoming photon.",
+          "A detector with few false signals can still miss many photons if its efficiency is low."
+        ],
+        "s4": [
+          "Imagine two beams of the same color reaching equal patches on a wall.",
+          "Suppose each beam lights its patch for the same time.",
+          "If one beam carries twice as many photons, it brings twice as much energy to its patch.",
+          "Now imagine blocking part of one beam with a piece of card.",
+          "The shadow receives less energy from that beam because fewer photons reach the wall.",
+          "Light from other directions can still reach the same patch."
+        ],
+        "s5": [
+          "An electron is a tiny particle with negative electric charge.",
+          "The photoelectric effect is the release of electrons from a material after it absorbs light.",
+          "An electron needs a minimum amount of energy to escape the surface.",
+          "In the single-photon regime, each escaping electron gets its needed energy from just one photon.",
+          "A brighter beam below the needed frequency supplies more photons, but each still carries too little energy.",
+          "Above the required frequency, increasing brightness can increase the number of electrons released.",
+          "Any energy left after escape becomes the electron's energy of motion."
+        ]
+      },
+      "words": {
+        "absorption": "Taking in energy carried by light",
+        "frequency": "The number of wave cycles that pass a point per second",
+        "wavelength": "The distance from one wave crest to the next",
+        "detection efficiency": "The fraction of incoming photons that register in a detector",
+        "dark count": "A detector signal not caused by an incoming photon",
+        "photoelectric effect": "The release of electrons from a material when it takes in light"
+      },
+      "quiz": [
+        {"q": "Equal numbers of blue and red photons reach a wall. Which beam brings more energy?", "choices": ["The blue beam", "The red beam", "Neither, because the counts match"], "answer": 0, "why": "Each blue photon carries more energy, so equal counts give the blue beam a larger total."},
+        {"q": "A detector clicks often even when its light input is blocked. How should you interpret a small count from a faint source?", "choices": ["Assume every click came from the source", "Compare the count with the false counts measured in darkness", "Treat the extra clicks as proof that the source photons carried more energy"], "answer": 1, "why": "A measurement in darkness shows how many clicks might occur without any source photons."},
+        {"q": "In a single-photon photoelectric test, red light is below a surface's threshold. What could make electrons escape?", "choices": ["Use brighter red light without leaving the single-photon regime", "Use the same red light for a little longer", "Use photons with a high enough frequency"], "answer": 2, "why": "Each photon must carry enough energy on its own in this setup."},
+        {"q": "Which comparison best estimates which detector misses fewer incoming photons?", "choices": ["Send the same known input to both and account for each detector's dark counts", "Block both inputs and pick the detector with more clicks", "Send a brighter beam to one detector and compare the raw totals"], "answer": 0, "why": "Matching the input and accounting for false counts makes a difference in real detections meaningful."},
+        {"q": "A filter cuts the number of photons in a single-color beam in half without changing their frequency. What happens?", "choices": ["Energy per photon halves, but the total stays the same", "Energy per photon stays the same, and the total halves", "Energy per photon doubles, and the total stays the same"], "answer": 1, "why": "Frequency sets the energy per photon, while the number of photons also affects the total."}
+      ],
+      "howWeKnow": [
+        "Photoelectric measurements show that the frequency of light sets the maximum energy of the electrons it releases from a given surface.",
+        "NIST's wire detectors convert single-photon absorption into electrical pulses, and tests without light reveal false signals."
+      ],
+      "openQuestion": "How can detectors catch more low-energy infrared photons while keeping false signals rare?",
+      "sources": [
+        {"title": "U.S. Department of Energy: Photons", "url": "https://www.energy.gov/science/doe-explainsphotons"},
+        {"title": "OpenStax Physics: Einstein and the photoelectric effect", "url": "https://openstax.org/books/physics/pages/21-2-einstein-and-the-photoelectric-effect"},
+        {"title": "NIST: Superconductive nanowire single-photon detectors", "url": "https://www.nist.gov/noac/technology/quantum-optics-and-radiometry/superconductive-nanowire-single-photon-detectors"}
+      ]
+    }
+  }
+}

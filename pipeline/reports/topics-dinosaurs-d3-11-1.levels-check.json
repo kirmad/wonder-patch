@@ -1,0 +1,129 @@
+{
+  "digest": "f1aee72ba318c28ba13c7d76e1e88329266b659c5d29e846d6bea84ae74db470",
+  "entries": {
+    "gobivenator": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Gobivenator skull study abstract (Tsuihiji and colleagues, Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:24441791&resultType=core&format=json"
+        },
+        {
+          "title": "Gobivenator (Wikipedia article via MediaWiki API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Gobivenator&prop=text&format=json"
+        }
+      ],
+      "fixes": [
+        "Added the approximate 72-million-year age reported in the independently read overview while retaining the original study's Campanian placement.",
+        "Clarified that reduced skull-bone contacts concern later flexibility in related lineages, not demonstrated descent from Gobivenator; Tsuihiji and colleagues infer an essentially immobile skull.",
+        "Replaced source links with the independently read article and research-abstract API responses."
+      ],
+      "uncertain": [
+        "Skull flexibility is inferred from preserved bone contacts rather than observed movement; the amount of flex remains unresolved.",
+        "The single known skeleton and its palate do not establish its actual foods. The original paper was checked through its abstract, supplemented by the full Wikipedia article."
+      ],
+      "level1Differences": []
+    },
+    "graciliraptor": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Graciliraptor description abstract (Xu and Wang, CBA record in Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:402940&resultType=core&format=json"
+        },
+        {
+          "title": "Graciliraptor (Wikipedia article via MediaWiki API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Graciliraptor&prop=text&format=json"
+        },
+        {
+          "title": "Yixian Formation dating study abstract (Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093/nsr/nwab063&resultType=core&format=json"
+        },
+        {
+          "title": "Microraptorine relationships in the Norellraptor study (full text, Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13623826/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Corrected Wang Xiaoling to Wang Xiaolin using the original description's Europe PMC author record.",
+        "Removed an unsupported claim about sideways loading; retained the more limited inference that the tail-bone plates provided bracing.",
+        "Replaced source links with independently read API responses. The original abstract supports partial hind limbs, despite the overview's less accurate statement that both limb pairs are nearly complete."
+      ],
+      "uncertain": [
+        "The 125.8-million-year figure rounds the dating study's 125.755-million-year onset estimate for the Jin-Yang basin, not a direct date of this skeleton.",
+        "The Norellraptor study confirms microraptorine membership but resolves nearby branches differently under equal and implied trait weighting.",
+        "Tail bracing does not establish a measured range of tail motion or running speed."
+      ],
+      "level1Differences": []
+    },
+    "halszkaraptor": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Halszkaraptor discovery study abstract (Cau and colleagues, Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29211712&resultType=core&format=json"
+        },
+        {
+          "title": "Reassessment of Halszkaraptor's anatomy and habits (Brownstein, full text)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6848195/fullTextXML"
+        },
+        {
+          "title": "Comparative study of raptor skulls and bites (Tse and colleagues, full text)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11020771/fullTextXML"
+        },
+        {
+          "title": "Halszkaraptor (Wikipedia article via MediaWiki API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Halszkaraptor&prop=text&format=json"
+        }
+      ],
+      "fixes": [
+        "Added a plain-language explanation of the jaw speed-force trade-off discussed by Tse and colleagues.",
+        "Introduced and immediately defined invertebrates in Level 3, including the term in its glossary.",
+        "Clarified that the suggested invertebrate diet combines modeled jaw performance with snout-shape comparisons rather than following from bite speed alone.",
+        "Replaced source links with independently read abstract and full-text API responses."
+      ],
+      "uncertain": [
+        "Cau and colleagues proposed swimming-related adaptations; Brownstein challenged that interpretation. Neither bone comparisons nor the later jaw model directly establish habitual swimming.",
+        "The invertebrate diet is a hypothesis, not a finding of preserved food remains; the usual feeding setting remains unresolved.",
+        "Ukhaa Tolgod is a likely origin, not a securely documented excavation locality. The approximately 75-million-year age follows that likely geological assignment."
+      ],
+      "level1Differences": []
+    },
+    "hesperonychus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Hesperonychus description abstract (Longrich and Currie, Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1073/pnas.0811664106&resultType=core&format=json"
+        },
+        {
+          "title": "Hesperonychus (Wikipedia article via MediaWiki API)",
+          "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Hesperonychus&prop=text&format=json"
+        },
+        {
+          "title": "Comparative raptor family tree in the Dineobellator study (full text)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7099077/fullTextXML"
+        },
+        {
+          "title": "Alternative Hesperonychus placement in the Hesperornithoides study (full text)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6626525/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Qualified raptor-family membership in both introductions and explained the competing family-tree results in Level 3.",
+        "Corrected the 2020 Dineobellator study's placement to sister to the Asian microraptorines, rather than describing it as another placement within that group.",
+        "Added the independently verified 2019 avialan placement to show that uncertainty extends beyond its nearest raptor relatives.",
+        "Replaced the unconfirmed forward hip projection with the pubic-bone fusion supported by the original abstract.",
+        "Removed the specific hip-length mass-estimation method, 20-kilometer locality detail, and formation-wide age range because they were not independently confirmed in the accessible sources; retained the supported approximately 1.9-kilogram estimate and 75-million-year context.",
+        "Updated the weight questions and evidence summaries to match the narrower claims and added the independently read classification sources."
+      ],
+      "uncertain": [
+        "The original paper's abstract was accessible, but its full anatomical text was not obtained; no specific mass-estimation formula is asserted.",
+        "Hip fusion supports maturity but does not directly measure body mass; 1.9 kilograms remains a reconstruction.",
+        "The separately found toes remain tentatively assigned, so their ownership and any hunting interpretation remain uncertain.",
+        "The fragmentary pelvis has yielded competing placements among microraptorines, beside them, and closer to birds. Level 1 already flags uncertain relatives and labels Microraptorinae as only possible."
+      ],
+      "level1Differences": []
+    }
+  }
+}

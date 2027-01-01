@@ -1,0 +1,100 @@
+{
+  "digest": "1e4f19dc39fbfb7769aa6ad2643d797c71a211142422d22f4cf87c01780e0529",
+  "entries": {
+    "lens-focal-length": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "OpenStax College Physics 2e: Image Formation by Lenses",
+          "url": "https://openstax.org/books/college-physics-2e/pages/25-6-image-formation-by-lenses"
+        },
+        {
+          "title": "Wikipedia: Focal length",
+          "url": "https://en.wikipedia.org/wiki/Focal_length"
+        },
+        {
+          "title": "Harvard SEAS: Single metalens focuses all colors of the rainbow in one point",
+          "url": "https://seas.harvard.edu/news/single-metalens-focuses-all-colors-rainbow-one-point"
+        }
+      ],
+      "fixes": [
+        "Corrected the Level 3 ray sketch to use an on-axis object point; an off-axis building top forms an off-axis image, not an image at the axial focus (OpenStax ray tracing).",
+        "Specified glass in air for the Level 2 concave lens and held detector size fixed in the evidence sentence about angle of view (OpenStax; Focal length).",
+        "Replaced the unreadable-output lens citation with the independently read OpenStax College Physics chapter."
+      ],
+      "uncertain": [
+        "Harvard's 2018 prototype report does not establish a current maximum metalens size; the open question asks about combined performance limits without claiming a numerical limit."
+      ],
+      "level1Differences": []
+    },
+    "relativity-and-time": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wikipedia: Time dilation",
+          "url": "https://en.wikipedia.org/wiki/Time_dilation"
+        },
+        {
+          "title": "NIST Pair of Aluminum Atomic Clocks Reveal Einstein's Relativity at a Personal Scale",
+          "url": "https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale"
+        },
+        {
+          "title": "JILA Atomic Clocks Measure Einstein's General Relativity at Millimeter Scale",
+          "url": "https://www.nist.gov/news-events/news/2022/02/jila-atomic-clocks-measure-einsteins-general-relativity-millimeter-scale"
+        }
+      ],
+      "fixes": [
+        "Made Level 3 howWeKnow describe JILA's mapped ticking-frequency differences within one atom cloud, matching the reported comparison rather than suggesting two separate clocks."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "curved-spacetime": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "NASA: Hubble's Gravitational Lenses",
+          "url": "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubbles-gravitational-lenses/"
+        },
+        {
+          "title": "NASA: Shining a Light on Dark Matter",
+          "url": "https://science.nasa.gov/mission/hubble/science/science-highlights/shining-a-light-on-dark-matter/"
+        },
+        {
+          "title": "Wikipedia: General relativity",
+          "url": "https://en.wikipedia.org/wiki/General_relativity"
+        }
+      ],
+      "fixes": [
+        "Restricted the Level 2 solar comparison to light paths outside the Sun, consistent with the eclipse geometry described by NASA.",
+        "Added energy and pressure as contributors to curvature and replaced the unrelated clock citation with the independently read general-relativity reference."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    },
+    "photons": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "DOE Explains...Photons",
+          "url": "https://www.energy.gov/science/doe-explainsphotons"
+        },
+        {
+          "title": "NIST: Superconductive Nanowire Single-Photon Detectors",
+          "url": "https://www.nist.gov/noac/technology/quantum-optics-and-radiometry/superconductive-nanowire-single-photon-detectors"
+        },
+        {
+          "title": "OpenStax Physics: Einstein and the Photoelectric Effect",
+          "url": "https://openstax.org/books/physics/pages/21-2-einstein-and-the-photoelectric-effect"
+        }
+      ],
+      "fixes": [
+        "Clarified that absorbed sunlight can increase a rock's stored internal energy and temperature; added the independently read DOE reference to Level 3.",
+        "Defined electron and the single-photon regime in plain language before using them to explain the threshold (OpenStax).",
+        "Explained the escaping electron's remaining energy as energy of motion, connecting the photoelectric mechanism with the stated measurement evidence (OpenStax)."
+      ],
+      "uncertain": [],
+      "level1Differences": []
+    }
+  }
+}

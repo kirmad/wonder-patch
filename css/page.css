@@ -1,0 +1,44 @@
+/* Plain pages for search engines and shared links. They reuse the site's own styles and add only what is missing. */
+.trail a, .trail b { text-decoration-thickness: 2px; }
+.page-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 340px); gap: 32px 64px; padding-block: 36px 0; }
+.page-text h2 { margin: 36px 0 10px; color: var(--deep); }
+.page-text h2:first-child { margin-top: 0; }
+.page-text h3 { margin: 24px 0 6px; font-size: 1.3rem; }
+.page-text p, .page-text li { max-width: 36em; font-size: 1.3rem; line-height: 1.6; }
+.page-text p + p { margin-top: 12px; }
+.page-text ol { margin: 0; padding-left: 1.3em; }
+.page-body aside { display: grid; align-content: start; gap: 36px; }
+.deeper { margin-top: 14px; border: 3px solid var(--line); border-radius: 26px; background: #fff; padding: 0 24px; }
+.deeper[open] { padding-bottom: 24px; }
+.deeper p { font-size: 1.15rem; }
+.deeper summary, .page-group summary { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 14px; min-height: 56px; padding: 14px 0; cursor: pointer; list-style: none; }
+.deeper summary::before, .page-group summary::before { content: "+"; font: 1.5rem/1 var(--hand); color: var(--deep); }
+.deeper[open] > summary::before, .page-group[open] > summary::before { content: "–"; }
+.deeper summary b, .page-group summary b { font: 1.3rem/1.2 var(--hand); }
+.deeper summary small, .page-group summary small { color: var(--soft); font-size: 1rem; }
+.page-group { border-bottom: 3px solid var(--line); }
+.page-group ul { columns: 240px; gap: 32px; margin: 0 0 20px; padding: 0; list-style: none; }
+.page-group li a { display: block; padding: 9px 0; break-inside: avoid; }
+.page-quiz { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px 48px; margin: 0 0 24px; padding-left: 1.3em; }
+.page-quiz ul { margin: 8px 0; padding-left: 1.1em; }
+.page-quiz summary { min-height: 44px; padding: 8px 0; cursor: pointer; text-decoration: underline; }
+.page-guide { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 24px 48px; }
+.page-guide h2 { font-size: 1.4rem; color: var(--deep); }
+.page-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 20px; margin: 0; padding: 0; list-style: none; }
+.page-gallery a { display: block; text-align: center; text-decoration: none; font-family: var(--hand); }
+.page-gallery b { font-weight: 400; }
+.page-gallery img { width: 100%; height: auto; margin-bottom: 8px; border: 3px solid var(--ink); border-radius: 20px; background: #fff; }
+.page-gallery a:hover b { text-decoration: underline; text-decoration-thickness: 3px; }
+.page-sheet img { width: min(100%, 820px); height: auto; margin-inline: auto; border: 3px solid var(--line); background: #fff; }
+.page-shot img { width: 100%; height: auto; border: 4px solid var(--ink); border-radius: 26px; }
+.shelf-top .row { margin-top: 24px; }
+.block > p { margin-top: 20px; }
+footer { flex-wrap: wrap; }
+@media (max-width: 860px) {
+  .page-body { grid-template-columns: minmax(0, 1fr); }
+  .page-shot { order: -1; }
+}
+@media print {
+  .bar, .trail, footer, .flood, .page-sheet ~ section { display: none; }
+}
+.page-note { margin-top: 12px; }

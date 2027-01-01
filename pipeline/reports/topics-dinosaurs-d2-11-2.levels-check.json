@@ -1,0 +1,103 @@
+{
+  "digest": "143cdebadc8b680b4a803293b75d3c2b5c53a0fefdead4b4a2773a82a10f4bfe",
+  "entries": {
+    "antarctopelta": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Antarctopelta (Wikipedia, independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Antarctopelta&format=json"
+        },
+        {
+          "title": "Soto-Acuna and colleagues (2021): Bizarre tail weaponry in a transitional ankylosaur from subantarctic Chile, abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41586-021-04147-1&resultType=core&format=json"
+        }
+      ],
+      "fixes": [
+        "Replaced the inaccessible Nature page with its independently read Europe PMC abstract; the abstract supports Parankylosauria and a Stegouros-like tail inferred from Antarctopelta's vertebrae and armor.",
+        "Improved quiz distractors and explanations to distinguish direct tail evidence from tooth shape, estimated size, and burial setting."
+      ],
+      "uncertain": [
+        "The Stegouros comparison supports a flattened armored tail tip, not a fully preserved Antarctopelta plate arrangement; plate count and precise function remain unresolved.",
+        "The institutional 2024 redescription link returned non-PDF content and the Nature page yielded no readable article text; neither is claimed as independently read."
+      ],
+      "level1Differences": []
+    },
+    "datai": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Xing and colleagues (2024): A new armored dinosaur with double cheek horns from the early Late Cretaceous of southeastern China",
+          "url": "https://journals.library.ualberta.ca/vamp/index.php/VAMP/article/download/29396/21455"
+        },
+        {
+          "title": "Datai (Wikipedia, independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Datai&format=json"
+        }
+      ],
+      "fixes": [
+        "Replaced the unsupported timing phrase 'long before' adult size with the directly supported observation that both horn-bearing specimens were still growing.",
+        "Added a plain-language tendon explanation at Level 2 and unclosed bone seams as growth evidence at Level 3, following the original description.",
+        "Revised weak reasoning-question distractors and added a comparison of repeated burial associations rather than treating one shared block as proof of group living."
+      ],
+      "uncertain": [
+        "The original description reports four interlocking distal tail vertebrae with ossified tendons, but no terminal knob; a tail club remains an inference.",
+        "Both specimens are immature, leaving adult size and adult horn development uncertain.",
+        "The original analyses recover different nearest relationships, so the text retains uncertainty within its ankylosaurine classification."
+      ],
+      "level1Differences": []
+    },
+    "dyoplosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Arbour and Currie (2013): Euoplocephalus tutus and the diversity of ankylosaurid dinosaurs in the Late Cretaceous of Alberta, Canada, and Montana, USA",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0062421"
+        },
+        {
+          "title": "Arbour (2009): Estimating impact forces of tail club strikes by ankylosaurid dinosaurs",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2726940/"
+        },
+        {
+          "title": "Dyoplosaurus (Wikipedia, independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Dyoplosaurus&format=json"
+        }
+      ],
+      "fixes": [
+        "Corrected the 216-centimeter span: Arbour's model combines ROM 784 with scaled evidence from UALVP 47273 and reconstructed missing or distorted parts, rather than directly measuring one complete preserved tail.",
+        "Updated the measurement quiz, answer explanation, and howWeKnow to preserve that composite-model scope and explain assumptions.",
+        "Introduced biomechanical model in plain words at first mention and made the skin-impression evidence explicit in Level 3 sections.",
+        "Improved distractors that previously relied on irrelevant river dimensions, rock-block size, or unsupported claims about club behavior."
+      ],
+      "uncertain": [
+        "Tail models test anatomically feasible movement under estimated muscle and bone properties; they do not establish the frequency or purpose of actual tail use.",
+        "The 2013 comparison treats the narrow knob as useful evidence alongside pelvic and foot anatomy, not proof that knob shape alone identifies every isolated specimen."
+      ],
+      "level1Differences": []
+    },
+    "europelta": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Kirkland and colleagues (2013): The basal nodosaurid ankylosaur Europelta carbonensis from the Lower Cretaceous Escucha Formation of northeastern Spain",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0080405"
+        },
+        {
+          "title": "Europelta (Wikipedia, independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Europelta&format=json"
+        }
+      ],
+      "fixes": [
+        "Clarified that palynomorphs indicate an Albian age, while the combined microfossil evidence supports early Albian dating; the original paper also uses freshwater fossils to interpret burial conditions.",
+        "Replaced 'tiny fossil grains' with 'tiny fossils' so the Level 2 wording includes more than pollen-like particles.",
+        "Clarified the Albian interval and explained the Escucha Formation as a body of rock at first mention.",
+        "Replaced an implausible diet-question choice set with a reasoning comparison between potential gut contents and nearby plant remains."
+      ],
+      "uncertain": [
+        "The roughly 113-million-year age is an approximate placement within the early Albian, not a direct numerical date measured from the dinosaur bones.",
+        "Nearby plant fossils do not establish Europelta's particular diet, and the original paper's armor placements rely partly on comparisons rather than a complete articulated covering."
+      ],
+      "level1Differences": []
+    }
+  }
+}

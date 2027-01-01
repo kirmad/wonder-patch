@@ -1,0 +1,83 @@
+{
+  "digest": "c5e1e99ecada9eee0d3847cdd7a54c221d41f8ce36a153b8e673f092620291a5",
+  "entries": {
+    "linhevenator": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A Short-Armed Troodontid Dinosaur from the Upper Cretaceous of Inner Mongolia and Its Implications for Troodontid Evolution (PLOS ONE, full-text XML)",
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0022916&type=manuscript"
+        }
+      ],
+      "fixes": [
+        "The original description labels the humerus and femur lengths as estimates; clarified the approximately 40-percent ratio and the Level 2 quiz explanation accordingly.",
+        "Added the paper's warning that vertebral fusion alone cannot establish maturity with certainty.",
+        "Improved classification-question distractors while retaining the paper's evidence from multiple skeletal features."
+      ],
+      "uncertain": [
+        "Xu and colleagues discuss prey capture, digging and climbing as possible arm functions, not demonstrated behaviors; the individual is only probably adult."
+      ],
+      "level1Differences": []
+    },
+    "luanchuanraptor": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Luanchuanraptor: specimen inventory, description, classification and paleoenvironment (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Luanchuanraptor"
+        }
+      ],
+      "fixes": [
+        "Made the shared raptor-family relationship with Velociraptor more explicit, consistent with the independently read reference's Dromaeosauridae classification.",
+        "Replaced an adult-size question's unrelated distractors with a comparison of possible new fossil evidence, using the reference's immature-specimen interpretation.",
+        "Made the name-origin quiz alternatives more relevant while preserving the correct Luanchuan County explanation."
+      ],
+      "uncertain": [
+        "The original journal endpoint timed out; verification used the independently read Wikipedia account, not the unread 2007 paper.",
+        "The reference supports an immature partial skeleton, not a measured adult size or identified prey; changes in tail stiffness during growth remain an open question.",
+        "The roughly 72-to-66-million-year interval is retained as a broad reference-reported geological window, not a direct date for this individual."
+      ],
+      "level1Differences": []
+    },
+    "natovenator": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Natovenator anatomy and swimming study (Communications Biology, 2022; Europe PMC full-text XML)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9715538/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Added the study's Dromaeosauridae classification and the count of 13 teeth in each front upper jaw bone, not 13 teeth in the entire mouth.",
+        "Clarified that the numbered rib-bearing bones are in the back region rather than the beginning of the entire backbone.",
+        "Explained streamlined at its first Level 2 appearance.",
+        "Revised the propulsion explanation and howWeKnow to identify comparison with Halszkaraptor as the basis for proposed arm-powered swimming.",
+        "Replaced the blocked publisher URL with the full-text API actually read and improved swimming-question distractors."
+      ],
+      "uncertain": [
+        "The study infers swimming ability from rib configuration and comparisons; the swimming stroke and time spent in water are not established.",
+        "Both the publisher page and PubMed Central returned browser challenges; the complete paper was independently read through Europe PMC instead."
+      ],
+      "level1Differences": []
+    },
+    "neuquenraptor": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Osteology of the unenlagiid theropod Neuquenraptor argentinus from the Late Cretaceous of Patagonia (Acta Palaeontologica Polonica, 2017)",
+          "url": "https://app.pan.pl/archive/published/app62/app003482017.pdf"
+        }
+      ],
+      "fixes": [
+        "Added the diagnostic bump on the fourth toe in both levels; Level 3 locates it on that toe's third bone, as described in the paper.",
+        "Kept the toe bump distinct from the underside crest of metatarsal IV and the overlapping projection of metatarsal II.",
+        "Improved reasoning-question distractors and reframed the size comparison to distinguish matching size from evidence of synonymy."
+      ],
+      "uncertain": [
+        "The 2017 comparison supports at least two similar-sized unenlagiids in the formation but cannot confirm or reject Neuquenraptor-Unenlagia synonymy.",
+        "The paper uses Unenlagiidae while discussing other authors' Unenlagiinae within Dromaeosauridae; the text uses the unenlagiid group without asserting a settled family rank."
+      ],
+      "level1Differences": []
+    }
+  }
+}

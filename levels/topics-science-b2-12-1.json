@@ -1,0 +1,499 @@
+{
+  "wavelength": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Imagine taking a picture of a row of ripples.",
+          "Each ripple has a high point called a crest.",
+          "The pattern repeats from one crest to the next.",
+          "The distance between those crests is one wavelength."
+        ],
+        "s2": [
+          "A ripple can move past a floating leaf without carrying the leaf along with it.",
+          "The leaf can bob up each time a crest passes.",
+          "Frequency tells how many complete bobs happen each second if the ripples are steady.",
+          "If the waves travel equally fast, crests must be closer together to arrive more often."
+        ],
+        "s3": [
+          "Wavelength can describe waves even when you cannot see their crests.",
+          "Sound moving through air makes repeated patches where the air squeezes together.",
+          "The spacing from one squeezed patch to the next gives the sound's wavelength.",
+          "In the same air, a higher note usually has a shorter wavelength."
+        ],
+        "s4": [
+          "Draw five matching bumps along a straight guide line.",
+          "Measure the distance along the guide between the first and last crests.",
+          "Divide that distance by four because there are four spaces.",
+          "Using several spaces helps if one pencil mark is a little off."
+        ],
+        "s5": [
+          "Even light has a wavelength.",
+          "Our eyes can see only a small range of light wavelengths.",
+          "Red light has a longer wavelength than blue light in empty space.",
+          "That difference has nothing to do with which light looks brighter."
+        ]
+      },
+      "words": {
+        "crest": "the highest point on a wave",
+        "wavelength": "the distance along which a wave pattern repeats once",
+        "frequency": "how many wave cycles pass a spot each second"
+      },
+      "quiz": [
+        {"q": "Five crests in a drawing span 20 centimeters from first to last. What is one wavelength?", "choices": ["4 centimeters", "5 centimeters", "10 centimeters"], "answer": 1, "why": "Five crests mark four spaces, so each space measures 5 centimeters."},
+        {"q": "Two sets of ripples move equally fast. Which set has more crests passing a leaf each second?", "choices": ["The set with closer crests", "The set with taller crests", "The set with wider spaces"], "answer": 0, "why": "At the same speed, closer crests reach the leaf more often."},
+        {"q": "A drawing has the same spacing between its lowest points as between its crests. Why?", "choices": ["The low points move faster", "The wave is drawn at half size", "Both distances span one repeat"], "answer": 2, "why": "You can measure one repeat between matching points in neighboring cycles."},
+        {"q": "A red lamp looks dimmer than a blue lamp. Which light has the longer wavelength in air?", "choices": ["The brighter blue light", "The dimmer red light", "They must have the same wavelength"], "answer": 1, "why": "Red light has a longer wavelength than blue light in air, regardless of how bright either looks."}
+      ],
+      "howWeKnow": [
+        "Comparing wave sketches shows that counting gaps works even when you start at different crests.",
+        "NASA's light guide compares wavelengths across kinds of light that instruments can detect."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Wavelength", "url": "https://en.wikipedia.org/wiki/Wavelength"},
+        {"title": "OpenStax: Types of Waves", "url": "https://openstax.org/books/physics/pages/13-1-types-of-waves"},
+        {"title": "OpenStax: Wave Properties: Speed, Amplitude, Frequency, and Period", "url": "https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period"},
+        {"title": "NASA: Anatomy of an Electromagnetic Wave", "url": "https://science.nasa.gov/ems/02_anatomy/"},
+        {"title": "NASA: Visible Light", "url": "https://science.nasa.gov/ems/09_visiblelight/"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "A wavelength is the shortest distance along a repeating wave pattern from one point to its next match.",
+          "In a regular set of ripples, each crest, or highest point, is one wavelength from the next crest.",
+          "To see that spacing directly, freeze the motion with a photograph taken from above.",
+          "Measure across straight crests at a right angle to their edges.",
+          "Measuring diagonally makes the spacing look larger because the ruler travels farther to reach the next crest."
+        ],
+        "s2": [
+          "Frequency is the number of wave cycles that pass a point per second.",
+          "A frequency of 4 hertz means that four cycles pass each second.",
+          "The period is the time needed for one full cycle to pass.",
+          "During one period, a crest travels a distance equal to one wavelength.",
+          "A wave moving at 12 centimeters per second with a frequency of 4 hertz has a wavelength of 3 centimeters."
+        ],
+        "s3": [
+          "A medium is the material through which a wave travels.",
+          "Light can travel through a medium such as glass or through empty space.",
+          "Steady light keeps the same frequency when it enters glass from air.",
+          "Ordinary glass slows visible light compared with air.",
+          "Each cycle travels a shorter distance in that glass, so the wavelength shrinks."
+        ],
+        "s4": [
+          "Draw four evenly spaced crests on paper.",
+          "Suppose the first and last crests are 18 centimeters apart.",
+          "Divide by three because the four crests make three gaps.",
+          "That gives an average wavelength of 6 centimeters.",
+          "If the spacings seem uneven, compare individual gaps to see whether one average hides that variation."
+        ],
+        "s5": [
+          "Ocean surfaces often carry several overlapping wave patterns.",
+          "A buoy record can show which frequencies contribute most to changes in sea surface height.",
+          "NOAA describes converting a buoy's up-and-down motion into estimates of wave energy at different frequencies.",
+          "One buoy's record does not directly measure distances between crests.",
+          "A view across the sea surface can add information about spacing and travel direction.",
+          "Internal waves travel within the ocean and can leave faint patterns at its surface.",
+          "A preliminary satellite study off the Amazon coast found patterns with wavelengths of 3 to 50 kilometers."
+        ]
+      },
+      "words": {
+        "wavelength": "distance along a wave between neighboring points at the same stage of a cycle",
+        "crest": "the highest point in a wave cycle",
+        "frequency": "number of cycles passing a point per second",
+        "period": "time taken for one cycle",
+        "medium": "material that a wave passes through"
+      },
+      "quiz": [
+        {"q": "A ruler crosses straight crests diagonally instead of at a right angle. How does that affect the reading?", "choices": ["It makes the gap look larger", "It makes the gap look smaller", "It leaves the gap unchanged"], "answer": 0, "why": "A diagonal route between the same two crest lines is longer."},
+        {"q": "A wave generator doubles its frequency while its waves keep the same speed. What happens to wavelength?", "choices": ["It doubles", "It stays fixed", "It halves"], "answer": 2, "why": "Each cycle takes half as long, so the wave travels half as far during that cycle."},
+        {"q": "Light keeps the same frequency but slows as it enters glass. Which reading would fit both observations?", "choices": ["A longer wavelength in glass", "A shorter wavelength in glass", "The same wavelength in glass"], "answer": 1, "why": "A crest covers less distance during an unchanged period when it travels more slowly."},
+        {"q": "Six penciled crests run from the 2-centimeter mark to the 17-centimeter mark. Which wavelength estimate fits?", "choices": ["2.5 centimeters", "3 centimeters", "3.4 centimeters"], "answer": 1, "why": "Subtract the two ruler readings and divide the 15-centimeter span by five gaps."},
+        {"q": "A buoy detects one strong frequency during two storms. What extra observation would best test whether waves approach from different directions?", "choices": ["A more precise wave-height record at the same fixed point", "A longer list of frequencies at the same point", "A time sequence of overhead views of the crests"], "answer": 2, "why": "Tracking crests across an area can reveal their direction, which a single height record does not directly give."}
+      ],
+      "howWeKnow": [
+        "The traveling wave model links measurements of crest spacing with measurements of how often crests pass.",
+        "NOAA describes how it analyzes buoy records to compare the contributions of different frequencies.",
+        "A preprint reports matching patterns in satellite measurements of surface height and radar echoes."
+      ],
+      "openQuestion": "How reliably can satellites detect waves below the surface from the patterns they leave when strong winds roughen the water?",
+      "sources": [
+        {"title": "Wikipedia: Wavelength", "url": "https://en.wikipedia.org/wiki/Wavelength"},
+        {"title": "NASA: Anatomy of an Electromagnetic Wave", "url": "https://science.nasa.gov/ems/02_anatomy/"},
+        {"title": "OpenStax: Wave Properties: Speed, Amplitude, Frequency, and Period", "url": "https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period"},
+        {"title": "NOAA National Data Buoy Center: How spectral wave data are derived from buoy motion", "url": "https://www.ndbc.noaa.gov/wave.shtml"},
+        {"title": "Internal Waves Observations from the Surface Water Ocean Topography Mission (preprint abstract via Crossref)", "url": "https://api.crossref.org/works/10.22541%2Fessoar.174043032.29111777%2Fv1"}
+      ]
+    }
+  },
+  "wave-interference": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Picture two sets of small ripples crossing on the surface of a puddle.",
+          "A high ridge on one ring is a crest.",
+          "A low dip between ridges is a trough.",
+          "Interference happens when two waves overlap and their changes add together."
+        ],
+        "s2": [
+          "If two crests arrive together, both lift the surface at that spot.",
+          "If two troughs arrive together, both lower it.",
+          "When a crest meets a shallower trough, the surface still rises a little.",
+          "A crest and an equally deep trough balance because they move the surface opposite ways."
+        ],
+        "s3": [
+          "Overlapping sound waves can change what you hear.",
+          "Two speakers playing one shared steady note can make some spots louder than others.",
+          "Sound from one speaker may travel farther to your ears than sound from the other.",
+          "Moving can change which parts of the sound waves reach you together."
+        ],
+        "s4": [
+          "Draw a row of repeating high and low spots on each of two paper strips.",
+          "Line up the high spots to picture where the water would rise most.",
+          "Slide one strip until its low spots line up with the other strip's high spots.",
+          "This model shows how changing the lineup changes the combined wave."
+        ],
+        "s5": [
+          "Some headphones use interference to make outside sounds quieter.",
+          "Their microphones pick up some of the noise around you.",
+          "The headphones play sound meant to partly balance that noise at your ears.",
+          "The room does not become quieter just because the sound is reduced at your ears."
+        ]
+      },
+      "words": {
+        "crest": "the high point of a wave",
+        "trough": "the low point of a wave",
+        "interference": "the change that happens where waves overlap and combine"
+      },
+      "quiz": [
+        {"q": "One ripple would raise a spot by 3 millimeters, and another would lower it by 1 millimeter. What happens together?", "choices": ["The spot rises by 4 millimeters", "The spot sinks by 2 millimeters", "The spot rises by 2 millimeters"], "answer": 2, "why": "The downward change subtracts from the upward change."},
+        {"q": "Two speakers keep playing the same note, but it sounds quieter when you step sideways. What might have changed?", "choices": ["Which parts of the waves reach your ears together", "The note both speakers are making", "The time between waves leaving each speaker"], "answer": 0, "why": "Your new position can change how long each sound takes to reach you."},
+        {"q": "What change would make the paper strips model bigger dips?", "choices": ["Put a high spot over an equal low spot", "Line up two low spots", "Line up two high spots"], "answer": 1, "why": "Two downward changes add up to a deeper dip."},
+        {"q": "Noise-canceling headphones reduce a hum at your ears. What might someone beside you hear?", "choices": ["The same reduction everywhere in the room", "No hum because the source stopped", "The hum may still be easy to hear"], "answer": 2, "why": "Sound can cancel at one place without canceling at another."}
+      ],
+      "howWeKnow": [
+        "OpenStax shows diagrams that add upward and downward changes where waves overlap.",
+        "The book's wave simulation lets learners compare patterns from one source and two sources."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Active noise control", "url": "https://en.wikipedia.org/wiki/Active_noise_control"},
+        {"title": "OpenStax: Wave Interaction: Superposition and Interference", "url": "https://openstax.org/books/physics/pages/13-3-wave-interaction-superposition-and-interference"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "For small water ripples, superposition means adding the changes in height that each wave would produce alone.",
+          "A change above still-water level counts as positive.",
+          "A change below still-water level counts as negative.",
+          "At one instant, a rise of 3 millimeters and a fall of 2 millimeters add to a rise of 1 millimeter.",
+          "A moment later, the same spot can have a different height as new parts of the waves arrive."
+        ],
+        "s2": [
+          "Phase tells how far a wave has progressed through its repeating cycle at a given place and time.",
+          "Constructive interference is strengthening that occurs when overlapping ripples both raise or both lower the surface.",
+          "Destructive interference is weakening that occurs when one ripple raises the surface while another lowers it.",
+          "For two matching regular waves, lining them up half a cycle apart puts every peak opposite a dip.",
+          "At a place with that lineup, the two waves cancel if their sizes match."
+        ],
+        "s3": [
+          "Two sources can start each cycle together but send waves along routes of different lengths.",
+          "The path difference is the difference between the distances the waves travel to the same spot.",
+          "An extra distance of one full wavelength delays a wave by one complete cycle.",
+          "That full cycle still leaves peaks lined up with peaks.",
+          "An extra half wavelength instead puts a peak opposite a dip."
+        ],
+        "s4": [
+          "In a ripple simulation, turn on two sources that keep the same rhythm and start each cycle together.",
+          "Compare the ripple heights along the line halfway between the sources with heights to either side.",
+          "Every point on that middle line is equally far from both sources.",
+          "Now turn one source off without moving your observation point.",
+          "If a quiet band disappears, that supports cancellation rather than a failure of either source to send waves there."
+        ],
+        "s5": [
+          "Engineers can use a speaker in a headrest to weaken unwanted sound near the ears.",
+          "The added sound needs the right timing at each ear.",
+          "Turning your head can change how far sound must travel from the speaker to each ear.",
+          "In one headrest study, tracking detail affected the frequency limit for keeping noise control stable.",
+          "That limit also depended on the listener's starting head position and type of movement.",
+          "That result describes the system studied, not every noise-canceling device."
+        ]
+      },
+      "words": {
+        "superposition": "addition of the changes that separate waves would make at the same place and time",
+        "phase": "position within a repeating wave cycle",
+        "constructive interference": "a stronger result where wave changes reinforce each other",
+        "destructive interference": "a weaker result where wave changes oppose each other",
+        "path difference": "how much farther one wave travels to a spot than another wave"
+      },
+      "quiz": [
+        {"q": "Two sources start each cycle together. One wave travels 20 centimeters farther, exactly one wavelength. What do matching peaks do?", "choices": ["Arrive half a cycle apart", "Arrive together", "Arrive a quarter cycle apart"], "answer": 1, "why": "The longer route adds one full cycle, which brings the wave back to the same phase."},
+        {"q": "At a spot where two waves cancel, one wave becomes weaker but its timing stays the same. What changes?", "choices": ["The waves still cancel completely", "Both waves become stronger there", "A nonzero wave remains there"], "answer": 2, "why": "The opposing changes are no longer equal, so part of the stronger wave remains."},
+        {"q": "A quiet band vanishes when one of two ripple sources is switched off. Which explanation does that support?", "choices": ["Two waves had been canceling there", "Neither source sent ripples there", "A wall permanently blocked the ripples"], "answer": 0, "why": "Removing one wave removes the opposing change that helped make the band quiet."},
+        {"q": "Two paths originally differ by half a wavelength. If the wavelength doubles but the paths stay fixed, what happens?", "choices": ["They still differ by exactly half a cycle", "They now differ by a quarter cycle", "They now differ by a whole cycle"], "answer": 1, "why": "The unchanged distance now makes up one-quarter of a larger repeat length."},
+        {"q": "A noise-control headrest works while a listener faces forward but less well after a head turn. What should engineers check first?", "choices": ["Whether the sound speed changed across the room", "Whether the original noise doubled in frequency", "Whether the added sound still reaches the ears at the right time"], "answer": 2, "why": "A head turn changes the distances from the speaker to the ears, changing the lineup of the waves."}
+      ],
+      "howWeKnow": [
+        "OpenStax compares aligned and opposed wave diagrams and offers a simulation for testing the resulting patterns.",
+        "The headrest study compared how tracking detail affected noise control during different head movements."
+      ],
+      "openQuestion": "How can noise-control headrests maintain quiet at both ears during quick, unpredictable head turns without tracking every tiny movement?",
+      "sources": [
+        {"title": "OpenStax: Wave Interaction: Superposition and Interference", "url": "https://openstax.org/books/physics/pages/13-3-wave-interaction-superposition-and-interference"},
+        {"title": "The effect of head-tracking resolution on the stability and performance of a local active noise control headrest system (abstract)", "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1121%2F10.0035576&format=json&resultType=core"}
+      ]
+    }
+  },
+  "wave-diffraction": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Picture straight ripples reaching a barrier with a gap.",
+          "The barrier blocks most of the line of ripples.",
+          "On the far side of the gap, some ripples curve out to the sides.",
+          "That spreading through a gap or around an edge is called diffraction."
+        ],
+        "s2": [
+          "A wavelength is the spacing between the high ridges of neighboring ripples.",
+          "Compare that spacing with the width of the gap.",
+          "Ripples spread widely when the gap is about as wide as one wavelength.",
+          "With a much wider gap, most ripples continue forward, though they still spread near its edges."
+        ],
+        "s3": [
+          "You can sometimes hear a voice from around a corner.",
+          "Some of the sound can spread past the edge of the wall.",
+          "Lower notes have longer wavelengths than higher notes in the same air.",
+          "Those longer waves tend to spread farther around the same edge."
+        ],
+        "s4": [
+          "Draw evenly spaced ripple lines heading toward a wall with a wide gap.",
+          "On the far side, sketch nearly straight ripples that curve near the edges.",
+          "Draw the same incoming ripples again, but make the gap one ridge spacing wide.",
+          "Sketch wider curves after this gap to show the stronger spread."
+        ],
+        "s5": [
+          "Light can spread as it passes tiny openings, too.",
+          "A diffraction grating is a surface with many closely spaced lines or grooves.",
+          "Light from the lines overlaps, and different colors are strengthened in different directions.",
+          "That lets instruments sort mixed light by wavelength."
+        ]
+      },
+      "words": {
+        "diffraction": "the spreading of waves around an edge or through an opening",
+        "wavelength": "the distance from one high point of a wave to the next",
+        "diffraction grating": "a surface with many evenly spaced lines that can sort light by wavelength"
+      },
+      "quiz": [
+        {"q": "Which opening gives a ripple the widest spread: one, three, or ten wavelengths across?", "choices": ["One wavelength across", "Three wavelengths across", "Ten wavelengths across"], "answer": 0, "why": "Spreading becomes more noticeable when the gap is close to the ripple spacing."},
+        {"q": "You keep a gap the same size but increase the wavelength. What generally happens to the spread?", "choices": ["It narrows", "It stays fixed", "It widens"], "answer": 2, "why": "The gap becomes smaller compared with the spacing between ripples."},
+        {"q": "Two equally strong notes meet the same doorway. Which tends to spread more around its edge?", "choices": ["The higher note", "The lower note", "Both spread equally because they are equally strong"], "answer": 1, "why": "In the same air, the lower note has a longer wavelength."},
+        {"q": "A grating sends red and blue light in different directions. How could that help an observer?", "choices": ["They could tell which colors are present in mixed light", "They could make the two colors have the same wavelength", "They could stop the light waves from spreading"], "answer": 0, "why": "Sorting the colors by direction lets the observer examine them separately."}
+      ],
+      "howWeKnow": [
+        "Water wave patterns show that narrowing the opening changes the shape of ripples beyond it.",
+        "NASA describes how instruments use gratings to separate light into different wavelengths."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax: Single-Slit Diffraction", "url": "https://openstax.org/books/university-physics-volume-3/pages/4-1-single-slit-diffraction"},
+        {"title": "OpenStax: Diffraction Gratings", "url": "https://openstax.org/books/university-physics-volume-3/pages/4-4-diffraction-gratings"},
+        {"title": "NASA: Wave Behaviors", "url": "https://science.nasa.gov/ems/03_behaviors/"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Diffraction is the spreading of a wave past an edge or through an opening.",
+          "A slit is a long, narrow opening.",
+          "A wavefront is a line joining points at the same stage of a wave cycle in a flat drawing.",
+          "Straight wavefronts can approach a slit in a barrier.",
+          "Beyond the slit, the fronts can curve into places that straight paths from the opening would miss."
+        ],
+        "s2": [
+          "To predict the pattern, treat each part of the opening as sending out a small wave.",
+          "Interference is what happens when these small waves overlap and their effects add.",
+          "With matching timing across the slit, the small waves reinforce each other straight ahead.",
+          "Off to the side, the waves travel unequal distances before they meet.",
+          "In certain directions, the timing differences let the waves cancel."
+        ],
+        "s3": [
+          "Wavelength is the distance over which a wave pattern repeats once.",
+          "For a distant screen, a wider slit generally produces a narrower central band of light.",
+          "At a fixed slit width, a longer wavelength makes that band wider.",
+          "A nanometer is one billionth of a meter.",
+          "A micrometer is one millionth of a meter.",
+          "For light with a wavelength of 500 nanometers, a slit 100 times wider measures 50 micrometers across.",
+          "In that example, the first dark stripe on each side lies about 0.57 degrees from straight ahead."
+        ],
+        "s4": [
+          "Use a single-slit simulation showing a distant screen to compare two openings with the same color of light.",
+          "Change the width of the slit but keep the screen distance fixed.",
+          "Measure the central bright band between the first dark stripes.",
+          "The narrower slit should produce the wider band.",
+          "Repeat at a second color to test whether longer wavelengths spread more through the same opening."
+        ],
+        "s5": [
+          "A coronagraph is an instrument that reduces glare from a star so nearby objects are easier to see.",
+          "Blocking the star's central image does not stop its light from spreading around instrument edges.",
+          "Remaining starlight can hide a faint planet near the star in the image.",
+          "NASA's Roman coronagraph uses shaped masks together with flexible mirrors to reduce stray starlight.",
+          "The design aims to make faint planets stand out more clearly."
+        ]
+      },
+      "words": {
+        "diffraction": "spreading of waves after an opening or edge interrupts their path",
+        "slit": "a long and narrow opening",
+        "wavefront": "a line or surface connecting points at the same stage of a wave cycle",
+        "interference": "reinforcement or weakening where overlapping waves add together",
+        "wavelength": "distance along a wave over which one cycle repeats",
+        "coronagraph": "an instrument that cuts glare from a star to reveal fainter nearby objects"
+      },
+      "quiz": [
+        {"q": "One slit is narrower than another. With the same light and screen distance, which gives the wider central band?", "choices": ["The wider slit", "Both give the same width", "The narrower slit"], "answer": 2, "why": "A smaller opening relative to wavelength increases the angular spread."},
+        {"q": "Red light replaces blue light in a single-slit simulation. What happens to the central band if nothing else changes?", "choices": ["It widens", "It narrows", "It stays the same width"], "answer": 0, "why": "Red light has the longer wavelength, so the same opening spreads it more."},
+        {"q": "A pattern has dark stripes even though light reaches the entire slit. What best explains the darkness?", "choices": ["The slit changes the light to a color we cannot see", "Waves from different parts of the slit cancel in those directions", "Light travels faster toward the dark stripes"], "answer": 1, "why": "Different path lengths make the waves oppose each other at certain angles."},
+        {"q": "Which comparison best tests whether wavelength affects the width of the band?", "choices": ["Keep one color and change the screen distance", "Change both color and slit width together", "Keep the slit and screen fixed and change only the color"], "answer": 2, "why": "Changing only the wavelength separates its effect from the effects of slit width and screen distance."},
+        {"q": "A coronagraph blocks a star's central image, but edge glare hides a planet. Which mask change best addresses the cause?", "choices": ["Reshape masks to reduce light spreading into the planet's image", "Enlarge the central mask until it also covers the planet's image", "Let more central starlight through without changing the edges"], "answer": 0, "why": "Shaped masks can reduce diffracted starlight near the planet's image without simply hiding the planet."}
+      ],
+      "howWeKnow": [
+        "OpenStax shows how wavelength and slit width predict angles where dark stripes appear in a diffraction pattern.",
+        "NASA describes how Roman's masks and adjustable mirrors are designed to reduce diffracted starlight in images."
+      ],
+      "openQuestion": "What mix of masks and adjustable mirrors will best reveal an Earth-like planet close to its star across several wavelengths?",
+      "sources": [
+        {"title": "OpenStax: Single-Slit Diffraction", "url": "https://openstax.org/books/university-physics-volume-3/pages/4-1-single-slit-diffraction"},
+        {"title": "NASA: Wave Behaviors", "url": "https://science.nasa.gov/ems/03_behaviors/"},
+        {"title": "NASA: Visible Light", "url": "https://science.nasa.gov/ems/09_visiblelight/"},
+        {"title": "NASA: Roman Space Telescope Coronagraph", "url": "https://science.nasa.gov/mission/roman-space-telescope/coronagraph/"}
+      ]
+    }
+  },
+  "doppler-effect": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Imagine a vehicle playing one steady note as it comes toward you.",
+          "You hear a higher note during its approach than you would if it were parked.",
+          "Pitch tells how high or low a sound seems.",
+          "The pitch drops as the vehicle goes by and moves away."
+        ],
+        "s2": [
+          "Imagine the vehicle moving more slowly than sound through still air.",
+          "Sound travels as repeated squeezes in the air.",
+          "A moving vehicle sends out each new squeeze from a new place.",
+          "Ahead of the vehicle, successive squeezes have less space between them.",
+          "Behind the vehicle, they have more space between them.",
+          "Frequency is how many repeats pass a spot each second."
+        ],
+        "s3": [
+          "Closer squeezes pass your ears more often and make the note sound higher.",
+          "The change in received frequency caused by motion is called the Doppler effect.",
+          "You might notice it when a car playing a steady note goes past.",
+          "A recording can show a pitch change even if the vehicle kept making the same note."
+        ],
+        "s4": [
+          "Draw three dots along a line to mark a moving horn's positions at equally spaced times.",
+          "Imagine a new sound ring starting at each dot.",
+          "At the final time, the oldest ring is largest because it has traveled longest.",
+          "Sketch the rings to compare their spacing ahead of the dots and behind them."
+        ],
+        "s5": [
+          "A quiet sound can still have a high pitch.",
+          "A passing horn might sound loudest near you, but loudness does not explain its pitch change.",
+          "Motion can shift the waves of light, too.",
+          "Astronomers compare patterns in starlight to see whether stars move toward or away from Earth."
+        ]
+      },
+      "words": {
+        "pitch": "how high or low a sound seems",
+        "frequency": "the number of wave repeats passing a point each second",
+        "Doppler effect": "a change in received wave frequency caused by movement of the source or listener"
+      },
+      "quiz": [
+        {"q": "What would make a steady horn sound higher to someone standing still?", "choices": ["The horn moves away", "The horn moves toward them", "The parked horn gets louder"], "answer": 1, "why": "An approaching horn sends each new squeeze from a closer position."},
+        {"q": "In the sound-ring sketch, why is the oldest ring largest?", "choices": ["It has had the most time to spread", "It started louder than the others", "It travels faster than the newer rings"], "answer": 0, "why": "All the rings spread at the same speed, but the oldest had a head start."},
+        {"q": "A steady horn grows quieter while keeping the same pitch in a recording. What evidence is missing for a Doppler shift?", "choices": ["A drop in loudness", "A change in the length of the recording", "A change in the rate of wave repeats"], "answer": 2, "why": "The Doppler effect changes how often the waves arrive, not just how loud they sound."},
+        {"q": "Two vehicles make the same note while moving straight away. Which one sounds lower to a person left behind?", "choices": ["The slower one", "The faster one", "Both sound the same"], "answer": 1, "why": "The faster vehicle moves farther between repeats, spreading the waves out more behind it."}
+      ],
+      "howWeKnow": [
+        "OpenStax diagrams show how equally timed sound waves spread from different points along a moving path.",
+        "Astronomers compare the positions of dark lines in starlight to track a star's motion."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax: Doppler Effect and Sonic Booms", "url": "https://openstax.org/books/physics/pages/14-3-doppler-effect-and-sonic-booms"},
+        {"title": "NASA: Visible Light", "url": "https://science.nasa.gov/ems/09_visiblelight/"},
+        {"title": "NASA: How We Find and Characterize Exoplanets", "url": "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Pitch is how high or low a sound seems to a listener.",
+          "For a steady tone, pitch mainly follows frequency, the number of wave cycles arriving each second.",
+          "The Doppler effect is a change in received frequency caused by movement of the source or observer.",
+          "An approaching source can sound higher without changing the note it produces.",
+          "A receding source can sound lower even if it was making that same note throughout."
+        ],
+        "s2": [
+          "Consider a speaker moving below sound speed through still air.",
+          "The speaker travels a little between the starts of successive cycles.",
+          "Wavelength is the distance from one wave cycle to the next at matching points.",
+          "Ahead of the speaker, its forward motion shortens the wavelength in the air.",
+          "With wave speed unchanged in still air, shorter wavelengths make cycles arrive more often.",
+          "Behind the same speaker, the cycles are spread out and arrive less often."
+        ],
+        "s3": [
+          "Radial velocity tells how fast the source moves toward or away from the observer along their line of sight.",
+          "For a stationary observer, direct approach gives a larger upward shift than an approach at an angle at the same speed.",
+          "Imagine a source emitting 500 cycles per second and moving straight toward a still listener at 20 meters per second.",
+          "If sound travels at 340 meters per second in the still air, the listener receives about 531 cycles per second.",
+          "At the same speed directly away, the listener receives about 472 cycles per second."
+        ],
+        "s4": [
+          "Compare the pitch trace and the loudness trace in a recording of a steady tone passing a microphone.",
+          "The pitch trace can start above the source frequency and finish below it.",
+          "The loudness trace might rise and fall as the distance changes.",
+          "Use a recording of the same source at rest as a comparison.",
+          "A pattern that appears only with motion is better evidence than a single loud moment."
+        ],
+        "s5": [
+          "A spectral line is a narrow wavelength feature in light that can serve as a reference mark.",
+          "When a star moves toward Earth, its spectral lines shift toward shorter wavelengths.",
+          "When it moves away, its lines shift toward longer wavelengths.",
+          "An orbiting planet's gravity can make a star move back and forth along our view.",
+          "Astronomers used repeated shifts to report a planet orbiting the Sun-like star 51 Pegasi in 1995.",
+          "As a star spins, dark patches on its surface can change its spectral lines and mimic a planet's signal."
+        ]
+      },
+      "words": {
+        "pitch": "how high or low a sound seems",
+        "frequency": "number of wave cycles passing a point per second",
+        "Doppler effect": "change in observed wave frequency caused by motion of the source or observer",
+        "wavelength": "distance along a wave between matching points in neighboring cycles",
+        "radial velocity": "speed and direction of motion toward or away from an observer",
+        "spectral line": "a narrow mark at a particular wavelength in a spread of light"
+      },
+      "quiz": [
+        {"q": "Two horns emit the same tone at equal speeds below sound speed in still air. Which sounds higher to a stationary listener?", "choices": ["The one approaching partly sideways", "Both sound equally high", "The one coming directly toward the listener"], "answer": 2, "why": "More of the direct approach is along the listener's line of sight, so the cycles bunch up more in that direction."},
+        {"q": "A horn at rest sends 500 cycles per second. Moving straight away, it is measured at 472 cycles per second. What explains the change?", "choices": ["Its cycles are farther apart along the path to the listener", "The sound waves slow down in the still air", "Its amplitude rises as it recedes"], "answer": 0, "why": "The moving source emits each new cycle farther away, spacing the cycles farther apart behind it."},
+        {"q": "A recording gets louder and then quieter, but its steady tone does not change frequency. What is the best conclusion?", "choices": ["The sound definitely shifted as the source approached", "Loudness alone does not show a Doppler shift", "The receding source must have produced a lower note"], "answer": 1, "why": "The evidence for a Doppler shift would be a change in observed frequency."},
+        {"q": "A star's spectral lines repeatedly shift shorter and then longer. What motion would fit that evidence?", "choices": ["Motion always away at a steady speed", "Motion only sideways at a steady distance", "Alternating motion toward and away from Earth"], "answer": 2, "why": "The opposite shifts mark opposite directions along our view of the star."},
+        {"q": "Two otherwise identical stars have the same wobble speed, but we see one orbit edge-on and the other face-on. Which gives a larger orbital Doppler signal?", "choices": ["The edge-on system", "The face-on system", "They give equal signals"], "answer": 0, "why": "In the edge-on system, more of the star's motion points toward or away from Earth."}
+      ],
+      "howWeKnow": [
+        "OpenStax gives a sound-wave model that predicts received frequencies for a stationary listener and a moving source.",
+        "NASA describes how astronomers track shifts in starlight over time to measure a star's motion.",
+        "Researchers simulated spectra from a spinning star with one dark patch to test a way of removing the patch's signal."
+      ],
+      "openQuestion": "How can astronomers reliably separate an Earth-mass planet's small Doppler signal from changes on an active star's surface?",
+      "sources": [
+        {"title": "OpenStax: Doppler Effect and Sonic Booms", "url": "https://openstax.org/books/physics/pages/14-3-doppler-effect-and-sonic-booms"},
+        {"title": "NASA: Visible Light", "url": "https://science.nasa.gov/ems/09_visiblelight/"},
+        {"title": "NASA: How We Find and Characterize Exoplanets", "url": "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/"},
+        {"title": "Mitigating stellar activity in radial velocity measurements through the spectral tracking of starspots (abstract via Crossref)", "url": "https://api.crossref.org/works/10.1051%2F0004-6361%2F202347859"}
+      ]
+    }
+  }
+}

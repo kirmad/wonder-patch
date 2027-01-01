@@ -1,0 +1,119 @@
+{
+  "digest": "efd3152c70968d48f8b7710b22ca1c58be78170ef74feb2875275a314a7cdcd8",
+  "entries": {
+    "pteropelyx": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Pteropelyx",
+          "url": "https://en.wikipedia.org/wiki/Pteropelyx"
+        },
+        {
+          "title": "Cope's original description of Pteropelyx",
+          "url": "https://archive.org/stream/jstor-2451543/2451543_djvu.txt"
+        },
+        {
+          "title": "Paleobiology Database: Pteropelyx occurrence",
+          "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Pteropelyx&show=coords,loc,stratext,refattr&limit=20"
+        },
+        {
+          "title": "Corythosaurus",
+          "url": "https://en.wikipedia.org/wiki/Corythosaurus"
+        },
+        {
+          "title": "Crossref: Complex Dental Structure and Wear Biomechanics in Hadrosaurid Dinosaurs, abstract",
+          "url": "https://api.crossref.org/works/10.1126/science.1224495"
+        }
+      ],
+      "fixes": [
+        "Replaced the detailed differential-wear claim with the six tooth tissues explicitly supported by the dental study's abstract.",
+        "Replaced the uninformative OpenAlex dental record and unread museum citation with the independently read Crossref abstract and Cope's original description.",
+        "Made the diet question's incorrect choices plausible claims of direct evidence, while retaining comparison with relatives as the supported answer."
+      ],
+      "uncertain": [
+        "Cope reports no skull or teeth; the Corythosaurus identification remains a proposal, not an established synonymy.",
+        "The database supports a Campanian Judith River occurrence, not an exact age for the individual; its diet remains an inference from hadrosaurid relatives."
+      ],
+      "level1Differences": []
+    },
+    "magnosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Magnosaurus",
+          "url": "https://en.wikipedia.org/wiki/Magnosaurus"
+        },
+        {
+          "title": "OpenAlex: Benson's 2010 redescription of Magnosaurus nethercombensis, abstract",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1080/14772011003603515"
+        },
+        {
+          "title": "Bajocian",
+          "url": "https://en.wikipedia.org/wiki/Bajocian"
+        }
+      ],
+      "fixes": [
+        "Replaced the unread interval citation and its attribution with the independently read Bajocian reference, which gives approximately 170.9 to 168.2 million years ago.",
+        "Defined Bajocian explicitly as a stage at its first appearance; retained the distinction between the stage's duration and the fossil's early Bajocian age.",
+        "Confirmed the jaw-opening diagnosis and the separate hip and thigh evidence for tetanuran relationships against Benson's abstract."
+      ],
+      "uncertain": [
+        "Fragmentary remains do not identify particular prey; oldest-definite-tetanuran wording is explicitly limited to the assessment published in 2010.",
+        "The Magnosaurus overview repeats an older numerical age near 175 million years, but the reviewed stage reference supports the text's rounded age near 170 million."
+      ],
+      "level1Differences": []
+    },
+    "antrodemus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Antrodemus",
+          "url": "https://en.wikipedia.org/wiki/Antrodemus"
+        }
+      ],
+      "fixes": [
+        "Removed the Princeton historical memoir as support for identifying the original fragment; retained the reference that directly addresses that specimen.",
+        "Replaced implausible naming-question distractors with plausible mistakes about specimen completeness and discovery location.",
+        "Confirmed the half-vertebra identification, secondhand provenance, 1870 and 1873 naming history, Gilmore's 1920 interpretation, and Madsen's 1976 reassessment."
+      ],
+      "uncertain": [
+        "The original discovery was not documented securely enough to establish the geological formation; Morrison Formation and Late Jurassic assignments remain qualified.",
+        "Resemblance to Allosaurus does not establish a synonymy, and meat eating is conditional on the inferred relationship."
+      ],
+      "level1Differences": [
+        "Qualify s4's statement that the bone came from Middle Park, and the matching Where found fact, as a reported locality: the Antrodemus reference describes Hayden obtaining it secondhand in 1869 from an unknown discoverer.",
+        "Broaden the provenance warning beyond the exact rock layer: the Antrodemus reference states that even its geological formation is uncertain, with the Morrison Formation only probable."
+      ]
+    },
+    "jubbulpuria": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Jubbulpuria",
+          "url": "https://en.wikipedia.org/wiki/Jubbulpuria"
+        },
+        {
+          "title": "DataCite: Mohabey and colleagues' review of small-bodied Indian theropods, abstract",
+          "url": "https://api.datacite.org/dois/10.7302/22416"
+        },
+        {
+          "title": "Maastrichtian",
+          "url": "https://en.wikipedia.org/wiki/Maastrichtian"
+        }
+      ],
+      "fixes": [
+        "Corrected the genus-versus-species wording in the proposed Laevisuchus synonymy and explained genus before using it.",
+        "Replaced the unread geological interval citation with the independently read Maastrichtian reference, which supports the rounded 72 to 66 million year stage range.",
+        "Improved the bone-comparison question's distractors to address plausible confusion about shared layers and similar sizes.",
+        "Confirmed the two partial distal caudal syntypes and the review's explanation that vertebral position can account for differences previously used to separate names."
+      ],
+      "uncertain": [
+        "The 2024 Laevisuchus synonymy is presented as a study's proposal; connected material would better test the anatomical association.",
+        "The tail fragments do not securely establish total body length, particular prey, or an exact fossil age within the Maastrichtian."
+      ],
+      "level1Differences": [
+        "Reconsider the dinosaurs-other-big-meat-eaters group: the independently read Mohabey review explicitly treats Jubbulpuria among small-bodied Indian theropods, consistent with Level 1's own small-relatives wording."
+      ]
+    }
+  }
+}

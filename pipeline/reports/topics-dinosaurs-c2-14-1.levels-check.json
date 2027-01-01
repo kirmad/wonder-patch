@@ -1,0 +1,122 @@
+{
+  "digest": "1d6c3ab3041ac31554f6815cbf3011d217bafbf6793cb6bb38ba06bae53c826d",
+  "entries": {
+    "ouranosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "The Venice specimen of Ouranosaurus nigeriensis (Dinosauria, Ornithopoda) (PeerJ, 2017)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5480399/"
+        },
+        {
+          "title": "Ouranosaurus and Zalmoxes: MediaWiki plain-text extract request (Ouranosaurus extract returned)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Ouranosaurus%7CZalmoxes&format=json"
+        }
+      ],
+      "fixes": [
+        "Qualified the roughly seven-meter length as a fossil-based estimate, not an adult maximum. The Venice study identifies the principal mounted animal as immature and says complete adult length is unknown.",
+        "Revised quiz alternatives and the back-covering explanation to distinguish a preserved tissue outline from bone measurements without claiming a flat impression necessarily measures tissue thickness."
+      ],
+      "uncertain": [
+        "The PeerJ study supports elongated neural spines reaching about seven times centrum height, but soft-tissue thickness and function remain unresolved; display is a favored hypothesis, not a demonstrated behavior.",
+        "The Venice paper lists competing Barremian, Aptian, and Aptian-Albian ages within the Early Cretaceous. The MediaWiki extract identifies the Cameroon material as indeterminate, unlike the substantially complete Niger skeletons."
+      ],
+      "level1Differences": []
+    },
+    "rhabdodon": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "The Rhabdodontidae (Dinosauria, Ornithischia), an enigmatic dinosaur group endemic to the Late Cretaceous European Archipelago (Fossil Record, 2023; full article XML)",
+          "url": "https://fr.pensoft.net/article/108967/download/xml/"
+        },
+        {
+          "title": "Rhabdodon (English Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Rhabdodon"
+        },
+        {
+          "title": "Exploring the diversity and disparity of rhabdodontomorph ornithopods from the Late Cretaceous European archipelago (Scientific Reports, 2025)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12044058/"
+        },
+        {
+          "title": "A hidden diversity of ceratopsian dinosaurs in Late Cretaceous Europe (Nature, 2026; abstract read through Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038%2Fs41586-025-09897-w&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Replaced the outdated treatment of Rhabdodon septimanicus as an unresolved second Rhabdodon species with its 2025 reassignment to Obelignathus, based on the primary study's examination of 31 dentaries.",
+        "Removed the superseded juvenile-jaw framing, added the newer study to both source lists, and replaced the open question with the still unresolved assignment of additional French fossils.",
+        "Distinguished surface weathering and abrasion associated with possible fossil reworking from tooth wear produced during feeding. Updated the related reasoning question and evidence explanation using the 2023 review.",
+        "Improved several quiz alternatives while retaining their verified zero-based answer positions."
+      ],
+      "uncertain": [
+        "The 2023 review and 2025 study identify unresolved assignments among French material; larger length estimates depend on those assignments. Fragmentary Spanish referrals and potentially reworked youngest French teeth remain qualified.",
+        "The independently read 2026 Nature abstract reports that some supposed rhabdodontids are ceratopsians, but does not name affected specimens. The full article was unavailable during this check, so no additional specimen-level reassignment was inferred from the abstract."
+      ],
+      "level1Differences": []
+    },
+    "tenontosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Tenontosaurus (Natural History Museum)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/tenontosaurus.html"
+        },
+        {
+          "title": "Tenontosaurus (English Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Tenontosaurus"
+        },
+        {
+          "title": "The Ontogenetic Osteohistology of Tenontosaurus tilletti (PLOS ONE, 2012)",
+          "url": "https://doi.org/10.1371/journal.pone.0033539"
+        }
+      ],
+      "fixes": [
+        "Added the Natural History Museum's approximate 120-110-million-year range alongside the 115-108-million-year estimate rather than presenting the narrower interval as settled.",
+        "Improved feeding, tail-support, and Deinonychus quiz alternatives without changing the supported distinction between feeding evidence and proof of hunting.",
+        "Independently confirmed the roughly seven-meter museum estimate, two named species, Texas-limited known record of T. dossi, stiffening bony tendons, and the primary growth study's rapid early growth followed by several years of slower growth."
+      ],
+      "uncertain": [
+        "References give different numerical age ranges; both place Tenontosaurus in the Early Cretaceous.",
+        "Nearby fern fossils indicate available vegetation rather than verified meals. The Wikipedia account treats supposed swallowed seeds as probable mineral concretions.",
+        "Repeated Deinonychus associations support a possible feeding relationship, not a demonstrated kill or coordinated hunting. A species' known fossil localities do not establish its complete living range."
+      ],
+      "level1Differences": [
+        "Qualify the Level 1 When fact's 115-108-million-year interval as one estimate: the independently read Natural History Museum entry instead gives 120-110 million years ago.",
+        "Change 'helped stop its tail from bending' to 'helped limit how much its tail bent.' The independently read Tenontosaurus reference describes stiffening by bony tendons, not a completely immobile tail."
+      ]
+    },
+    "zalmoxes": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "The Rhabdodontidae (Dinosauria, Ornithischia), an enigmatic dinosaur group endemic to the Late Cretaceous European Archipelago (Fossil Record, 2023; full article XML)",
+          "url": "https://fr.pensoft.net/article/108967/download/xml/"
+        },
+        {
+          "title": "Exploring the diversity and disparity of rhabdodontomorph ornithopods from the Late Cretaceous European archipelago (Scientific Reports, 2025)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12044058/"
+        },
+        {
+          "title": "A hidden diversity of ceratopsian dinosaurs in Late Cretaceous Europe (Nature, 2026; abstract read through Europe PMC)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038%2Fs41586-025-09897-w&format=json&resultType=core"
+        }
+      ],
+      "fixes": [
+        "Restored genus-level scope by naming Z. robustus and Z. shqiperorum instead of silently treating the entry as Z. robustus alone. Explicitly attached the 2.4-meter reconstruction to Z. robustus.",
+        "Qualified the Maastrichtian statement because the 2023 review also reports material assigned to Zalmoxes from the latest Campanian.",
+        "Added the 2025 study's warning that material grouped as Zalmoxes needs reassessment, and replaced the unread Wikipedia citation with independently read scholarly evidence.",
+        "Improved skull, tooth-wear, habitat, and identification quiz alternatives. Preserved uncertainty about posture, specific foods, and differences in feeding habits."
+      ],
+      "uncertain": [
+        "The 2023 review reports a 2.4-meter reconstructed subadult or adult Z. robustus, not an established maximum adult size; rounding to about two and a half meters is appropriate only with specimen and growth qualifications.",
+        "Hind-limb comparisons suggest possible four-limbed posture, but incomplete skeletons limit certainty. The review also says the proposed mobile-skull feeding mechanism cannot currently be confirmed.",
+        "Both the 2023 review and 2025 jaw study call for reassessment of referred material. The independently read 2026 abstract adds broader uncertainty about supposed rhabdodontids, but does not identify which Zalmoxes specimens, if any, are affected; the full article was unavailable.",
+        "Differences from Transylvanosaurus suggest possible differences in feeding, not identified plant preferences. Fossil-bearing settings support more than a swamp-only habitat, while individual bones could move before burial."
+      ],
+      "level1Differences": [
+        "Qualify the Level 1 label 'Estimated adult length' as an estimate for a nearly grown or adult Z. robustus specimen, not an established adult standard. The independently read 2023 review gives a 2.4-meter subadult/adult reconstruction."
+      ]
+    }
+  }
+}

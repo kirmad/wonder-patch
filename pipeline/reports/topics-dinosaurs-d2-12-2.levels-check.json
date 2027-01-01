@@ -1,0 +1,95 @@
+{
+  "digest": "d7a132112e5523f32b1fe00d6812c3e63884489d4763b60df3a18d24bedd2e10",
+  "entries": {
+    "hylaeosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Hylaeosaurus - Natural History Museum, London",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/hylaeosaurus.html"
+        },
+        {
+          "title": "Hylaeosaurus - Wikipedia, read through MediaWiki",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Hylaeosaurus&format=json"
+        }
+      ],
+      "fixes": [
+        "Clarified that most of the skull is missing, rather than describing it as merely unavailable or entirely absent; the encyclopedia's specimen account records limited skull remains.",
+        "Broadened the Level 3 open question beyond a nodosaurid-versus-ankylosaurid choice: the encyclopedia summarizes additional proposed positions outside those two branches."
+      ],
+      "uncertain": [
+        "Five meters is an estimated length, not a measurement of a complete skeleton; published estimates summarized in the encyclopedia vary.",
+        "The shoulder spines' defensive function and the dinosaur's precise family-tree position remain interpretations; the text keeps these qualified."
+      ],
+      "level1Differences": []
+    },
+    "invictarx": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A new nodosaurid ankylosaur (Dinosauria: Thyreophora) from the Upper Cretaceous Menefee Formation of New Mexico - PeerJ",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6110256/"
+        }
+      ],
+      "fixes": [
+        "Corrected the proposed hip-shield evidence in both levels and the dependent Level 2 quiz and evidence statement. The description identifies flat surfaces and thick, non-tapering margins resembling joined pelvic armor, not rough edges, as the relevant evidence.",
+        "Replaced the approximately 79-million-year point estimate with a broader age constraint. The description places the specimens below overlying rocks estimated at 78.0-78.5 million years and explicitly notes an imprecise formation chronology.",
+        "Reworked one Level 3 reconstruction question to compare useful fossil discoveries rather than use implausible claims about thin plates and cross-species comparisons."
+      ],
+      "uncertain": [
+        "The pelvic shield is probable, not preserved as a complete joined shield; armor positions remain inferred from comparisons.",
+        "The description supports an early Campanian age but does not directly date the individual fossils. Level 1's roughly 79-million-year estimate is not a demonstrated contradiction, but should not be treated as a measured specimen age.",
+        "Plant eating is inferred from nodosaurid relationships; none of the three described specimens preserves a skull."
+      ],
+      "level1Differences": []
+    },
+    "jakapil": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A new Cretaceous thyreophoran from Patagonia supports a South American lineage of armoured dinosaurs - Scientific Reports",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9372066/"
+        },
+        {
+          "title": "Albian zircon U-Pb crystallization ages from tuff beds in the Candeleros and Huincul formations, Neuquen Basin, Argentina - CONICET research record",
+          "url": "https://bicyt.conicet.gov.ar/fichas/produccion/13239992"
+        },
+        {
+          "title": "Jakapil - Wikipedia, read through MediaWiki",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Jakapil&format=json"
+        }
+      ],
+      "fixes": [
+        "Changed the locomotion evidence from inferred short arms to relatively small or narrow upper-arm bones compared with thigh bones. The 2022 description explicitly says humeral length is unknown and uses relative bone widths.",
+        "Added a Level 2 distinction between dating an ash bed and dating the dinosaur itself.",
+        "Added a plain-language uranium-to-lead explanation of zircon dating at Level 3, keeping each step in a separate sentence.",
+        "Made the Level 2 walking question compare discoveries that each preserve useful anatomical information."
+      ],
+      "uncertain": [
+        "The 2022 description favors bipedality but notes incomplete limbs and stout hand bones associated with four-legged support; stance remains qualified.",
+        "The 2026 study's CONICET abstract reports a Candeleros ash age of 111.4 plus or minus 1.1 million years and supports an Early Cretaceous formation age. This is not a direct date on the Jakapil skeleton.",
+        "The encyclopedia summarizes competing relationship analyses; the text does not present its exact armored-dinosaur placement as settled.",
+        "The known individual was subadult, so its estimated length below 1.5 meters does not establish adult size."
+      ],
+      "level1Differences": [
+        "Revise 'Its short arms suggest it walked on two legs' and the matching quiz explanation to refer to relatively small arm bones, not established arm length. The 2022 Scientific Reports description says humeral length is unknown and infers stance from relative bone widths; it also cautions that the incomplete skeleton leaves locomotion uncertain."
+      ]
+    },
+    "jinyunpelta": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "The most basal ankylosaurine dinosaur from the Albian-Cenomanian of China, with implications for the evolution of the tail club - Scientific Reports, Europe PMC full text",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5829254/fullTextXML"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "Table 3 reports maximum knob width of 43.1 centimeters and length of 45.5 centimeters. The discussion inconsistently calls 45.5 centimeters a transverse diameter; retained the approximately 43-centimeter width in all levels because the table and detailed description agree.",
+        "The study assigns the formation a broad approximately 105.9-96-million-year interval; about 100 million years is appropriately approximate, not a direct fossil date.",
+        "The fossil establishes club construction and an early occurrence, not its first evolutionary appearance or whether defense was its main behavioral role."
+      ],
+      "level1Differences": []
+    }
+  }
+}

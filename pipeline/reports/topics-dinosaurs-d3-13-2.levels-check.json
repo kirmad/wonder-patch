@@ -1,0 +1,85 @@
+{
+  "digest": "42395db7c01f1fa7c270d8760912fbd9cdb03d5c5f6b08195e1d3b696dce239b",
+  "entries": {
+    "ferrisaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Arbour and Evans (2019): A new leptoceratopsid dinosaur from Maastrichtian-aged deposits of the Sustut Basin, northern British Columbia, Canada",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6842559/"
+        }
+      ],
+      "fixes": [
+        "Clarified the second evolutionary analysis and its quiz explanation: Arbour and Evans recovered a leptoceratopsid placement in 63 percent of its trees, but not consistently across them.",
+        "Made the embedded-bone dating question explicitly hypothetical; the 2017 locality evidence described by Arbour and Evans included a turtle fragment, not new embedded Ferrisaurus bones."
+      ],
+      "uncertain": [
+        "Arbour and Evans assign the 68.2-67.2-million-year estimate to the presumed source locality; railway rubble prevents an exact original-layer association.",
+        "The missing skull limits both feeding reconstructions and tests of close relationships; probable plant feeding remains an inference from relatives."
+      ],
+      "level1Differences": []
+    },
+    "furcatoceratops": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "National Museum of Nature and Science (2023): Announcement of Furcatoceratops elucidans, horn anatomy and growth evidence (Japanese)",
+          "url": "https://www.kahaku.go.jp/news/albums/abm.php?d=928&f=abm00009311.pdf&n=1176927.pdf"
+        },
+        {
+          "title": "Furcatoceratops: Specimen, classification and fossil-layer age",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/html/Furcatoceratops"
+        }
+      ],
+      "fixes": [
+        "Removed the unsupported claim that a horn core is solid; the museum describes the bone supporting the horn.",
+        "Added the seasonal basis for interpreting growth lines as annual markers, following the museum's explanation of the two lines and estimated age of two to three years.",
+        "Clarified subadult in both its first explanation and glossary definition, while retaining the museum-supported conclusion that growth was incomplete.",
+        "Replaced implausible quiz distractors with mistaken anatomical and dating inferences; preserved the correct answer positions."
+      ],
+      "uncertain": [
+        "The 75.6-million-year fossil-layer age is a model estimate with an approximate 75.9-75.3-million-year interval, not an exact death date.",
+        "The museum presents early fusion at the horn bases as a possible support mechanism, not a demonstrated function.",
+        "The specimen is immature; adult horn shape and the horns' actual uses remain uncertain."
+      ],
+      "level1Differences": []
+    },
+    "graciliceratops": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Graciliceratops: Discovery, preserved anatomy, immature skeleton and geological setting",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/html/Graciliceratops"
+        }
+      ],
+      "fixes": [
+        "Replaced a trivial statement about empty space in the frill with an explanation of comparative anatomical evidence.",
+        "Clarified sacral vertebrae as spine bones connected to the hips, consistently in the first explanation and glossary."
+      ],
+      "uncertain": [
+        "The source reports formation-age estimates of 95.9 plus or minus 6.0 and 89.6 plus or minus 4.0 million years; rounded 96-90-million-year wording is not an exact species duration.",
+        "Unjoined sacral arches and bodies support incomplete growth; the specimen does not establish adult size or adult frill proportions.",
+        "Fossil fruits document regional flowering plants, not a confirmed Graciliceratops meal."
+      ],
+      "level1Differences": []
+    },
+    "gremlin": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Gremlin slobodorum: Isolated frontal, diagnostic ridge, relationships and Oldman Formation setting",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/html/Gremlin_slobodorum"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible Level 2 comparison-question distractors with habitat and individual-age misconceptions; retained equivalent anatomical positions as the supported answer."
+      ],
+      "uncertain": [
+        "Only one isolated right frontal is known; probable plant feeding and a beak are inferred from relatives rather than preserved mouth structures.",
+        "The published analysis leaves close relationships unresolved despite the usual leptoceratopsid identification.",
+        "The Oldman Formation locality supports an age near 77 million years and a river-plain setting, not the species' full geographical range."
+      ],
+      "level1Differences": []
+    }
+  }
+}

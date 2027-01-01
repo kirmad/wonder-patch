@@ -1,0 +1,527 @@
+{
+  "thermal-expansion": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A steel beam in the sun can be longer than the same beam in shade.",
+          "The change may be too small to see without measuring.",
+          "This increase in size as a material warms is called thermal expansion.",
+          "A long beam can gain more length than a short one made of the same steel.",
+          "That comparison works when both beams warm by the same amount."
+        ],
+        "s2": [
+          "Atoms are tiny building blocks of materials like steel.",
+          "The atoms in steel vibrate, or move back and forth.",
+          "When warmed, neighboring atoms swing farther apart than they squeeze together.",
+          "Their average spacing grows even though the atoms themselves do not get bigger.",
+          "The tiny changes add up along the length of the beam."
+        ],
+        "s3": [
+          "An expansion joint lets two parts of a bridge move a little as temperatures change.",
+          "A gap at the joint can narrow when the parts grow toward each other.",
+          "The gap can widen again as the parts cool and shorten.",
+          "Room to move helps keep the changing length from bending or damaging the structure."
+        ],
+        "s4": [
+          "Look for a photo of a bridge joint with two rows of metal teeth.",
+          "Trace the two rows on separate pieces of paper.",
+          "Slide the rows toward each other without letting the tips touch.",
+          "Notice how the teeth fit between one another while the gap changes.",
+          "Your model shows how one kind of joint can move without removing the crossing surface."
+        ],
+        "s5": [
+          "Liquid freshwater near freezing behaves differently from most warming materials.",
+          "When very cold freshwater warms toward four degrees Celsius, it takes up less space.",
+          "Density tells how much matter fits into a certain amount of space.",
+          "The same amount of water becomes denser when it takes up less space.",
+          "In a cold pond, denser water can sink below colder water near the surface."
+        ]
+      },
+      "words": {
+        "thermal expansion": "An increase in size as a material warms",
+        "atoms": "Tiny building blocks of ordinary matter",
+        "expansion joint": "A connection that leaves room for parts to move as their sizes change",
+        "density": "How much mass fits in a given amount of space"
+      },
+      "quiz": [
+        {"q": "Two steel beams warm by the same amount. Which gains more length?", "choices": ["The shorter beam", "The longer beam", "Both gain the same length"], "answer": 1, "why": "The longer beam has more tiny spaces along its length whose changes can add up."},
+        {"q": "What happens if the steel sections on both sides of a gap grow toward it?", "choices": ["The gap narrows", "The gap widens", "The gap stays the same width"], "answer": 0, "why": "The ends of the sections move closer together."},
+        {"q": "What changes inside an unblocked steel beam as it warms and expands?", "choices": ["The number of atoms rises", "The individual atoms get bigger", "The average spacing between atoms grows"], "answer": 2, "why": "The beam gains length because of changes in spacing, not because it gains atoms."},
+        {"q": "What happens to liquid freshwater warmed from one to three degrees Celsius?", "choices": ["It takes up more space", "It takes up less space", "It takes up the same space"], "answer": 1, "why": "Very cold freshwater contracts as it warms toward four degrees Celsius at ordinary pressure."}
+      ],
+      "howWeKnow": [
+        "Researchers can warm a metal tube and track its moving end with a pointer.",
+        "Measurements of pure liquid water show that its density peaks near four degrees Celsius."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax: Thermal Expansion of Solids and Liquids", "url": "https://openstax.org/books/college-physics-2e/pages/13-2-thermal-expansion-of-solids-and-liquids"},
+        {"title": "Wikipedia: Thermal expansion", "url": "https://en.wikipedia.org/wiki/Thermal_expansion"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Linear expansion is an increase in length as a material warms.",
+          "A linear expansion coefficient tells what fraction of the starting length a material gains per degree of warming.",
+          "The coefficient for ordinary steel is roughly twelve millionths per degree Celsius.",
+          "Using that coefficient, a ten-meter steel beam warmed evenly by twenty degrees Celsius would gain about 2.4 millimeters.",
+          "That estimate assumes the beam can move freely."
+        ],
+        "s2": [
+          "Atoms in a solid vibrate around their usual positions.",
+          "Warming ordinary steel makes those vibrations larger.",
+          "A larger vibration pushes neighboring atoms closer together during part of each cycle.",
+          "At very short distances, another small squeeze takes a lot of energy.",
+          "Stretching the same distance from the usual spacing takes less energy than squeezing.",
+          "This imbalance shifts the average spacing outward as vibrations grow."
+        ],
+        "s3": [
+          "An expansion joint gives connected parts room to shift as their lengths change.",
+          "A bridge joint must leave enough clearance for the hottest conditions expected at the site.",
+          "If the joint closes completely, further expansion can squeeze the beam.",
+          "Enough squeezing can buckle a beam, bending it sideways.",
+          "The required clearance depends partly on how much bridge length moves toward the joint."
+        ],
+        "s4": [
+          "Imagine measuring the length of one steel strip at five temperatures.",
+          "Plot the increase in length against the increase in temperature.",
+          "Over a small temperature range, the points should be close to a straight line.",
+          "The slope is the length gained per degree of warming.",
+          "Now divide the slope by the starting length to estimate the linear expansion coefficient.",
+          "Dividing out the starting length lets you compare strips of different lengths."
+        ],
+        "s5": [
+          "Negative thermal expansion means a material takes up less space as it warms.",
+          "At ordinary pressure, pure liquid water shows this behavior between freezing and about four degrees Celsius.",
+          "Near freezing, many water molecules form loose, open arrangements.",
+          "Warming disrupts some of those arrangements, letting the molecules pack closer together.",
+          "Some solids also shrink when warmed, though for different reasons.",
+          "A composite is a material made from two or more distinct materials.",
+          "A composite can pair one material that shrinks with another that grows to limit the overall change."
+        ]
+      },
+      "words": {
+        "linear expansion": "An increase in length as a material warms",
+        "linear expansion coefficient": "The fractional change in length per degree of temperature change",
+        "expansion joint": "A connection designed to allow movement when parts change size",
+        "slope": "How much a graph rises or falls per step across",
+        "negative thermal expansion": "A decrease in size when a material warms",
+        "composite": "A material combining distinct ingredients that retain their own structure"
+      },
+      "quiz": [
+        {"q": "Two free steel beams warm by twenty degrees Celsius. How does doubling the starting length change the result?", "choices": ["It doubles the length gained", "It halves the length gained", "It leaves the length gained unchanged"], "answer": 0, "why": "The same fractional increase applies to twice as much starting length."},
+        {"q": "Two strips of equal starting length warm freely. Strip B has the steeper length-versus-temperature graph. What does that suggest?", "choices": ["Strip B has the smaller expansion coefficient", "The strips must have the same expansion coefficient", "Strip B has the larger expansion coefficient"], "answer": 2, "why": "A steeper graph means more length gained per degree, and the starting lengths are equal."},
+        {"q": "What is likely if a bridge beam keeps warming after its joint runs out of room?", "choices": ["The beam is pulled tighter", "The beam is squeezed", "The beam stays free to lengthen"], "answer": 1, "why": "The blocked ends resist further lengthening, putting the beam under compression."},
+        {"q": "Which result shows negative thermal expansion for a fixed amount of liquid?", "choices": ["Its volume rises as temperature rises", "Its volume rises as temperature falls", "Its volume stays flat as temperature rises"], "answer": 1, "why": "If the liquid expands on cooling, it contracts on warming across that same range."},
+        {"q": "Which pair is the best starting point for a composite that barely changes size when warmed?", "choices": ["One material that expands and one that contracts", "Two materials that expand by the same fraction", "Two materials that contract by the same fraction"], "answer": 0, "why": "Opposing changes can partly cancel if the materials are combined in suitable proportions."}
+      ],
+      "howWeKnow": [
+        "In one measurement method, a pointer tracks the end of a heated metal tube while a thermometer tracks its temperature.",
+        "OpenStax tabulates coefficients for different materials and graphs the measured density pattern of water near freezing."
+      ],
+      "openQuestion": "Which combinations of expanding and shrinking materials best resist damage while keeping nearly constant size through repeated temperature changes?",
+      "sources": [
+        {"title": "OpenStax: Thermal Expansion of Solids and Liquids", "url": "https://openstax.org/books/college-physics-2e/pages/13-2-thermal-expansion-of-solids-and-liquids"},
+        {"title": "Wikipedia: Thermal expansion", "url": "https://en.wikipedia.org/wiki/Thermal_expansion"},
+        {"title": "Wikipedia: Negative thermal expansion", "url": "https://en.wikipedia.org/wiki/Negative_thermal_expansion"},
+        {"title": "Wikipedia: Properties of water", "url": "https://en.wikipedia.org/wiki/Properties_of_water"},
+        {"title": "Takenaka: Negative thermal expansion materials: technological key for control of thermal expansion", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5090290/"}
+      ]
+    }
+  },
+  "electric-charge": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A rubbed balloon can tug on a scrap of paper without touching it.",
+          "Electric charge is a property of matter that helps explain this tug.",
+          "Charge comes in two kinds, called positive and negative.",
+          "Electric forces can act across a gap, even when the objects stand still."
+        ],
+        "s2": [
+          "Electrons are tiny particles with negative charge.",
+          "Protons are particles with positive charge, usually held inside the centers of atoms.",
+          "An object is neutral when its positive and negative charges balance.",
+          "When a neutral object gains electrons, it ends up with more negative than positive charge.",
+          "A neutral object that loses electrons becomes positive instead."
+        ],
+        "s3": [
+          "Two objects with extra negative charge tend to push each other away.",
+          "We say the objects repel each other when they push apart.",
+          "Two objects with extra positive charge repel each other too.",
+          "Objects with opposite charges tend to pull toward each other.",
+          "The pull or push between simple charges grows weaker as they move farther apart."
+        ],
+        "s4": [
+          "Draw two circles and put three plus signs and three minus signs inside each.",
+          "Draw a second picture with one minus sign moved from one circle to the other.",
+          "Count the signs inside each circle again.",
+          "Notice that one circle now has extra negative charge.",
+          "Both circles together still have the same total number of plus and minus signs."
+        ],
+        "s5": [
+          "A negatively charged balloon can pull on paper that is still neutral.",
+          "The balloon pushes some of the paper's negative charge slightly farther away.",
+          "The closer positive charge feels a stronger pull than the farther negative charge feels a push.",
+          "The paper can move toward the balloon without gaining any charge first."
+        ]
+      },
+      "words": {
+        "electric charge": "A property of matter that produces electric pushes and pulls",
+        "electrons": "Tiny particles with negative electric charge",
+        "protons": "Particles in atoms with positive electric charge",
+        "neutral": "Having positive and negative charges that balance",
+        "repel": "Push away from one another"
+      },
+      "quiz": [
+        {"q": "What happens to a neutral object when it gives electrons to another object?", "choices": ["It becomes more negative", "It stays neutral", "It becomes positive"], "answer": 2, "why": "Losing negative charge leaves more positive charge than negative charge."},
+        {"q": "How does the push change as two small negative charges move farther apart?", "choices": ["It gets weaker", "It gets stronger", "It changes into a pull"], "answer": 0, "why": "Distance weakens the push, but it does not change the signs of the charges."},
+        {"q": "Why can a charged balloon pull on neutral paper?", "choices": ["The paper loses all its negative charge", "Charge shifts slightly within the paper", "The forces on the paper become weaker on the near side"], "answer": 1, "why": "The nearer pull can be stronger than the farther push, even when the paper remains neutral."},
+        {"q": "One of two neutral objects gets all its extra electrons from the other. What happens to their combined charge?", "choices": ["It becomes negative", "It becomes positive", "It stays balanced"], "answer": 2, "why": "The same electrons are still present when both objects are counted together."}
+      ],
+      "howWeKnow": [
+        "In one demonstration, a charged comb lifts paper strips without touching them.",
+        "Researchers measured tiny oil drops and found that their charges came in matching steps."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax: Electric Charge", "url": "https://openstax.org/books/university-physics-volume-2/pages/5-1-electric-charge"},
+        {"title": "OpenStax: Conductors, Insulators, and Charging by Induction", "url": "https://openstax.org/books/university-physics-volume-2/pages/5-2-conductors-insulators-and-charging-by-induction"},
+        {"title": "Wikipedia: Oil drop experiment", "url": "https://en.wikipedia.org/wiki/Oil_drop_experiment"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Net charge is what remains when positive and negative charges are added with their signs.",
+          "A proton and an electron have equal amounts of charge with opposite signs.",
+          "A proton and an electron together therefore have zero net charge.",
+          "The coulomb is the standard unit for measuring charge.",
+          "An electron's charge has a magnitude of about 0.00000000000000000016 coulombs."
+        ],
+        "s2": [
+          "Charge is quantized, meaning it comes in steps rather than every possible amount.",
+          "For ordinary objects, the step is the size of one electron's charge.",
+          "In 1909, Robert Millikan and Harvey Fletcher began studying the charges of tiny oil drops.",
+          "An electric field describes the force per unit of positive charge at each location.",
+          "The researchers compared a drop's motion with and without an electric field.",
+          "The charges they calculated were whole-number multiples of one small amount."
+        ],
+        "s3": [
+          "Charge conservation means the total charge of a system stays fixed if no charge enters or leaves.",
+          "Rubbing two surfaces can transfer charge from one surface to the other.",
+          "With a transfer of electrons, the surface that loses electrons becomes more positive.",
+          "The other surface becomes equally more negative.",
+          "If the pair started with zero net charge, its combined net charge remains zero."
+        ],
+        "s4": [
+          "Draw two small charged spheres far enough apart to treat their charges as points.",
+          "Coulomb's law relates the force between two point charges to their charges and their separation.",
+          "Doubling either charge alone doubles the strength of the force at the same distance.",
+          "Doubling their separation cuts the force to one quarter of its original strength.",
+          "Draw shorter force arrows for the spheres at the greater distance.",
+          "If you reverse the sign of just one charge, the arrows reverse direction."
+        ],
+        "s5": [
+          "A charged balloon can stick to a neutral wall.",
+          "Polarization is the slight separation of positive and negative charge within matter.",
+          "A negatively charged balloon shifts nearby negative charge in the wall slightly away.",
+          "The positive charge on the near side feels a stronger force than the negative charge farther away.",
+          "The resulting attraction does not require charge to pass from the balloon to the wall."
+        ]
+      },
+      "words": {
+        "net charge": "The total left after positive and negative charges are added with their signs",
+        "coulomb": "The standard unit of electric charge",
+        "quantized": "Limited to separate steps instead of all possible amounts",
+        "electric field": "The electric force per unit of positive charge at a location",
+        "charge conservation": "The rule that total charge stays fixed when none enters or leaves",
+        "Coulomb's law": "The rule relating the force between point charges to their charges and distance apart",
+        "polarization": "A separation of positive and negative charge within matter"
+      },
+      "quiz": [
+        {"q": "Starting with two neutral surfaces, electrons move from A to B. Which result fits charge conservation?", "choices": ["A and B gain equal negative charges", "A turns positive and B gains an equal negative charge", "A stays neutral and B turns negative"], "answer": 1, "why": "B gains just as much negative charge as A loses."},
+        {"q": "A point charge stays fixed while an identical charge is moved twice as far away. How strong is the force now?", "choices": ["One quarter as strong", "One half as strong", "Four times as strong"], "answer": 0, "why": "The force falls with the square of the distance, so doubling distance divides the force by four."},
+        {"q": "Which pattern in precise oil-drop measurements would best support quantized charge?", "choices": ["All measured amounts crowd randomly around zero", "The charge of each drop depends only on its size", "Different drops carry one, two, or three times the same small amount"], "answer": 2, "why": "Repeated whole-number multiples point to a common step in the possible charges."},
+        {"q": "What would happen to the direction of the force if a positive balloon replaced a negative one near a neutral wall?", "choices": ["The wall would repel the balloon", "The wall would still attract the balloon", "The balloon and wall would exert no force on each other"], "answer": 1, "why": "Polarization reverses, but the nearer charge again has the opposite sign from the balloon."},
+        {"q": "Two point charges are doubled without changing their separation. How does the force strength change?", "choices": ["It quadruples", "It doubles", "It stays the same"], "answer": 0, "why": "The force depends on the product of the two charges, so each doubling contributes a factor of two."}
+      ],
+      "howWeKnow": [
+        "Millikan and Fletcher used drops' motion under gravity and electric forces to infer how much charge each drop carried.",
+        "Experiments with pairs of charges show that the force drops to one quarter when the separation doubles."
+      ],
+      "openQuestion": "When pieces of the same material rub together, which surface changes decide whether each piece ends up positive or negative?",
+      "sources": [
+        {"title": "OpenStax: Electric Charge", "url": "https://openstax.org/books/university-physics-volume-2/pages/5-1-electric-charge"},
+        {"title": "OpenStax: Coulomb's Law", "url": "https://openstax.org/books/university-physics-volume-2/pages/5-3-coulombs-law"},
+        {"title": "OpenStax: Conductors, Insulators, and Charging by Induction", "url": "https://openstax.org/books/university-physics-volume-2/pages/5-2-conductors-insulators-and-charging-by-induction"},
+        {"title": "Wikipedia: Oil drop experiment", "url": "https://en.wikipedia.org/wiki/Oil_drop_experiment"},
+        {"title": "Wikipedia: Triboelectric effect", "url": "https://en.wikipedia.org/wiki/Triboelectric_effect"}
+      ]
+    }
+  },
+  "electric-current": {
+    "2": {
+      "sections": {
+        "s1": [
+          "Imagine watching one narrow spot inside a wire.",
+          "Electric current tells how much electric charge passes that spot each second.",
+          "Electrons are tiny particles that carry charge through metal wires.",
+          "More charge passing the spot in the same time means a larger current."
+        ],
+        "s2": [
+          "A circuit is a path that can carry electric current.",
+          "A battery can keep charges moving in a loop of wires and a lamp.",
+          "An open switch breaks the loop.",
+          "Charges are still in the wires, but no steady current goes around the broken loop."
+        ],
+        "s3": [
+          "When a flashlight is on, its battery supplies energy to the lamp.",
+          "The lamp gives off light and also warms up.",
+          "The lamp does not use up electric charge when it changes the energy.",
+          "In a steady current, as much charge leaves the lamp each second as enters it."
+        ],
+        "s4": [
+          "Mark a line across a drawing of a loop.",
+          "Slide a row of paper dots along the loop.",
+          "Have a partner count the dots that pass the line in five seconds.",
+          "Try again at a faster speed and compare the two counts.",
+          "Each dot stands for the same amount of charge, so a higher count means more current."
+        ],
+        "s5": [
+          "The ampere is the unit used to measure current.",
+          "A current of two amperes carries twice as much charge per second as one ampere.",
+          "Current can also flow through salty water because it contains moving particles with charge.",
+          "Ions are atoms or groups of atoms with extra or missing electrons.",
+          "Some ions are positive, while others are negative."
+        ]
+      },
+      "words": {
+        "electric current": "The rate at which electric charge passes a place",
+        "electrons": "Tiny particles with negative electric charge",
+        "circuit": "A path through which electric charge can flow",
+        "ampere": "A unit for measuring electric current",
+        "ions": "Atoms or groups of atoms with an electric charge"
+      },
+      "quiz": [
+        {"q": "Eight dots pass the mark in four seconds, then eight pass in two seconds. Which round shows more current?", "choices": ["The two-second round", "The four-second round", "The rounds show equal current"], "answer": 0, "why": "The same charge passing in less time means more charge passes each second."},
+        {"q": "What changes when you open the switch in the flashlight loop?", "choices": ["The battery no longer has any charge inside", "Steady current around the loop stops", "Current keeps going around the loop"], "answer": 1, "why": "Opening the switch leaves a gap in the path, but it does not remove charge from the parts."},
+        {"q": "What would you find if you counted charge entering and leaving a steadily glowing lamp?", "choices": ["More enters than leaves", "More leaves than enters", "The same amount enters and leaves each second"], "answer": 2, "why": "The lamp gets energy without using up the charge that passes through it."},
+        {"q": "What makes an electric current through salty water possible?", "choices": ["Charged pieces of the salt can move in the water", "Only uncharged water molecules move in the water", "The salt locks every charged particle in place"], "answer": 0, "why": "Dissolved salt provides ions that can carry charge as they move."}
+      ],
+      "howWeKnow": [
+        "An ammeter measures how much charge passes through a circuit each second.",
+        "Colored ions in some liquids let researchers see charged particles moving through the liquid."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "OpenStax: Current", "url": "https://openstax.org/books/college-physics-2e/pages/20-1-current"},
+        {"title": "Wikipedia: Electric current", "url": "https://en.wikipedia.org/wiki/Electric_current"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Electric current measures how fast charge passes through a surface, such as a slice across a wire.",
+          "A coulomb is a standard unit of electric charge.",
+          "An ampere is one coulomb of charge passing per second.",
+          "A steady current of three amperes moves six coulombs past that slice in two seconds.",
+          "If a current changes during an interval, dividing charge by time gives its average over that interval.",
+          "An ammeter is a meter that measures current."
+        ],
+        "s2": [
+          "Charge carriers are the moving particles that carry electric charge.",
+          "In copper, the mobile carriers are electrons already present in the wire.",
+          "An electric field, which exerts a force on charge, gives those electrons a small average motion.",
+          "That average motion in a particular direction is called drift.",
+          "In ordinary wires, the change in the electric field travels much faster than any electron drifts.",
+          "A lamp can therefore respond before an electron near the switch could reach it."
+        ],
+        "s3": [
+          "Conventional current uses the direction positive charge would move.",
+          "In a metal wire, electrons drift opposite the conventional current direction.",
+          "In salty water, ions are atoms or groups of atoms with extra or missing electrons.",
+          "Positive and negative ions can move in opposite directions through the solution.",
+          "Both movements contribute to conventional current in the same direction."
+        ],
+        "s4": [
+          "Draw a single closed loop with a battery and a lamp.",
+          "Mark one slice of wire before the lamp and one after it.",
+          "Predict what an ammeter would read at each slice after the current settles.",
+          "The readings must match because the charge inside the lamp is not steadily piling up.",
+          "A separate energy measurement would show that the lamp transfers energy to its surroundings."
+        ],
+        "s5": [
+          "Electrical resistance is a measure of how much a material or device opposes current.",
+          "An ordinary metal wire with resistance warms when it carries current.",
+          "Superconductivity is a state in which a material can carry steady current without electrical resistance.",
+          "A current in a closed superconducting loop can continue without a battery while the material remains superconducting.",
+          "Keeping the material cold may still require power.",
+          "Known superconductors need particular conditions, often cooling far below everyday temperatures."
+        ]
+      },
+      "words": {
+        "ampere": "One coulomb of charge passing a point per second",
+        "ammeter": "An instrument that measures electric current",
+        "charge carriers": "Particles that carry charge as they move through a material or space",
+        "drift": "The average directed motion of charge carriers",
+        "conventional current": "Current reported in the direction that positive charges would move",
+        "electrical resistance": "A measure of opposition to electric current",
+        "superconductivity": "A state in which a material has no electrical resistance to steady current"
+      },
+      "quiz": [
+        {"q": "Two currents each move six coulombs. One takes two seconds and the other takes four. How do their averages compare?", "choices": ["The slower transfer has twice the current", "They have equal current", "The faster transfer has twice the current"], "answer": 2, "why": "Moving the same charge in half the time doubles the average rate."},
+        {"q": "Positive ions move right and negative ions move left in a solution. What is the net conventional current direction?", "choices": ["Right, because both motions contribute that way", "Left, because negative ions set the direction", "Neither direction, because the two motions cancel"], "answer": 0, "why": "A negative charge moving left counts like a positive charge moving right."},
+        {"q": "A lamp responds much faster than electrons drift from a switch to it. What best explains the short delay?", "choices": ["The lamp uses only electrons from the switch", "A change in the electric field reaches the lamp quickly", "The electron drift and the signal travel at the same speed"], "answer": 1, "why": "Charges already near the lamp respond when the change in the field reaches them."},
+        {"q": "In one loop, a meter reads more current entering a lamp than leaving it. Why can't that difference last?", "choices": ["A lasting difference would steadily build up charge in the lamp", "The lamp releases light, so it must release extra charge", "The two currents run in opposite directions through the lamp"], "answer": 0, "why": "Charge conservation requires any excess entering charge to accumulate if it does not leave."},
+        {"q": "Compare ordinary wire loops, one copper and one kept superconducting. Which can maintain steady current without a battery or changing magnetic field?", "choices": ["Only the copper current", "Both currents equally well", "Only the superconducting current"], "answer": 2, "why": "Resistance makes the copper current decay, while the superconducting loop can carry steady current with no resistance."}
+      ],
+      "howWeKnow": [
+        "OpenStax compares electrical signal speeds near one hundred million meters per second with typical drift speeds far below one meter per second.",
+        "A lasting magnetic field around a superconducting loop provides evidence that current continues without a power source."
+      ],
+      "openQuestion": "Which materials, if any, can carry a steady superconducting current at room temperature and ordinary air pressure?",
+      "sources": [
+        {"title": "OpenStax: Current", "url": "https://openstax.org/books/college-physics-2e/pages/20-1-current"},
+        {"title": "Wikipedia: Electric current", "url": "https://en.wikipedia.org/wiki/Electric_current"},
+        {"title": "Wikipedia: Persistent current", "url": "https://en.wikipedia.org/wiki/Persistent_current"},
+        {"title": "Wikipedia: Room-temperature superconductor", "url": "https://en.wikipedia.org/wiki/Room-temperature_superconductor"}
+      ]
+    }
+  },
+  "voltage": {
+    "2": {
+      "sections": {
+        "s1": [
+          "A battery has a voltage between its two ends, even when it sits unused.",
+          "Voltage compares the electric energy of equal positive charges placed at two points.",
+          "The volt is the unit we use for that difference in energy per amount of charge.",
+          "A bigger voltage means a bigger energy change for the same amount of charge."
+        ],
+        "s2": [
+          "Electric current tells how much charge passes a spot each second.",
+          "A battery can help keep a current flowing around a closed loop.",
+          "An open switch leaves a gap that stops current around that loop.",
+          "The battery still has voltage when the switch is open.",
+          "Voltage and current answer different questions about the circuit."
+        ],
+        "s3": [
+          "Draw two lamps on different paths between the same pair of battery ends.",
+          "Each separate path is called a branch.",
+          "In this drawing, ignore the tiny voltage changes along the wires.",
+          "Each lamp spans the same pair of points, so the voltage is equal across them.",
+          "One lamp may let more charge pass each second than the other.",
+          "That difference depends on how much each lamp opposes the flow of charge."
+        ],
+        "s4": [
+          "Draw a battery with a lamp connected by two wires.",
+          "Add a voltmeter, a tool that compares the voltage between two points.",
+          "Draw one meter lead to each side of the lamp.",
+          "Sketch both leads touching the same point in a second drawing.",
+          "The second setup would read zero because it compares a point with itself."
+        ],
+        "s5": [
+          "Two batteries can have the same voltage when they are not powering anything.",
+          "One may show a lower voltage than the other when both power matching lamps.",
+          "A battery's own materials can make it harder for charge to flow inside.",
+          "Voltage on the label does not tell you how well a battery powers every device."
+        ]
+      },
+      "words": {
+        "voltage": "Electric energy difference per amount of positive charge between two points",
+        "volt": "The unit used to measure voltage",
+        "electric current": "How much charge flows past a place per second",
+        "branch": "A separate path through part of a circuit",
+        "voltmeter": "A meter that measures voltage between two points"
+      },
+      "quiz": [
+        {"q": "What happens when the switch in a simple battery and lamp loop is opened?", "choices": ["Current and battery voltage both drop to zero", "Current stops but the battery still has voltage", "Current keeps flowing and the battery voltage stays the same"], "answer": 1, "why": "The battery can keep an energy difference per charge without a current around the loop."},
+        {"q": "Two lamps sit on separate paths between the same points. What must be equal across the lamps?", "choices": ["The voltage", "The current", "The light given off"], "answer": 0, "why": "Both lamps connect across the same pair of points."},
+        {"q": "Where should you imagine the two meter leads touching to measure the voltage across a lamp?", "choices": ["Both on the lamp's left side", "Both on the lamp's right side", "One on each side of the lamp"], "answer": 2, "why": "The meter compares the two sides, not a point with itself."},
+        {"q": "What happens to the energy change for the same amount of charge if the voltage doubles?", "choices": ["It stays the same", "It doubles", "It becomes half as large"], "answer": 1, "why": "Twice the energy difference for each bit of charge gives twice the total energy change."}
+      ],
+      "howWeKnow": [
+        "A voltmeter compares two points, so readings can check whether two lamp branches share a voltage.",
+        "Measurements across a battery can differ depending on whether it is powering a device."
+      ],
+      "openQuestion": "",
+      "sources": [
+        {"title": "Wikipedia: Voltage", "url": "https://en.wikipedia.org/wiki/Voltage"},
+        {"title": "OpenStax: Electric Potential Energy and Potential Difference", "url": "https://openstax.org/books/college-physics-2e/pages/19-1-electric-potential-energy-potential-difference"},
+        {"title": "OpenStax: Electromotive Force and Terminal Voltage", "url": "https://openstax.org/books/college-physics-2e/pages/21-2-electromotive-force-terminal-voltage"},
+        {"title": "OpenStax: Resistors in Series and Parallel", "url": "https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel"}
+      ]
+    },
+    "3": {
+      "sections": {
+        "s1": [
+          "Electric potential energy is the energy a charge has because of its position among other charges.",
+          "Potential difference, also called voltage, is the change in that energy per unit of charge between two points.",
+          "A joule is a unit used to measure energy.",
+          "A coulomb is a unit used to measure electric charge.",
+          "One volt means one joule of energy difference per coulomb of charge.",
+          "Transferring three coulombs across two volts changes electric potential energy by six joules in magnitude.",
+          "The sign of the energy change depends on the sign of the charge and which way it moves."
+        ],
+        "s2": [
+          "Chemical reactions in a battery maintain a potential difference across its ends, called terminals.",
+          "Terminal voltage is the voltage between those two ends.",
+          "With the circuit open, there is no continuous path for an external current.",
+          "The terminal voltage does not have to vanish when the external current stops.",
+          "Closing the circuit gives charge a path through which energy can be transferred to a device."
+        ],
+        "s3": [
+          "A parallel circuit has separate branches between the same pair of connection points.",
+          "Ignoring voltage changes along the wires, every branch between those points has the same voltage.",
+          "Resistance measures how much a device opposes electric current.",
+          "At the same voltage, a resistor with a greater resistance carries a smaller current.",
+          "Equal branch voltages therefore do not guarantee equal branch currents."
+        ],
+        "s4": [
+          "Draw a battery feeding two resistors on separate branches.",
+          "A voltmeter measures the voltage between two points.",
+          "Imagine using a digital meter, whose display can show positive or negative numbers.",
+          "Draw the voltmeter leads touching opposite ends of one resistor.",
+          "Predict what happens if you swap those leads without moving the resistor.",
+          "The magnitude of the reading stays the same, but its sign reverses.",
+          "That change reflects the reversed order of the comparison."
+        ],
+        "s5": [
+          "Internal resistance is the opposition to current inside a battery itself.",
+          "When a battery supplies current, part of its energy goes into warming its own materials.",
+          "The terminal voltage is then lower than it was with the circuit open, under comparable conditions.",
+          "If internal resistance stays constant, drawing twice the current doubles the voltage drop inside the battery.",
+          "Two batteries with equal open-circuit voltages can supply different terminal voltages to the same device."
+        ]
+      },
+      "words": {
+        "electric potential energy": "Energy associated with the position of charge in an electric field",
+        "potential difference": "The difference in electric potential energy per unit of charge between two points",
+        "terminal voltage": "The voltage between the ends of a battery or other source",
+        "parallel circuit": "A circuit with paths that connect the same pair of points",
+        "voltmeter": "An instrument for measuring the electric potential difference between two points",
+        "internal resistance": "Opposition to charge flow inside a source such as a battery"
+      },
+      "quiz": [
+        {"q": "Two coulombs cross a six-volt difference. How much energy would four coulombs transfer across the same voltage?", "choices": ["Twenty-four joules", "Twelve joules", "Six joules"], "answer": 0, "why": "At six joules per coulomb, four coulombs correspond to twenty-four joules."},
+        {"q": "An ideal battery supplies two parallel resistors. What changes between branches if one resistor has twice the resistance?", "choices": ["That branch gets twice the voltage and equal current", "That branch gets half the current and equal voltage", "That branch gets half the voltage and equal current"], "answer": 1, "why": "The branches share both endpoints, and at fixed voltage, doubling resistance halves current."},
+        {"q": "A meter reads positive three volts across a lamp. What does it read with the leads swapped?", "choices": ["Positive three volts", "Zero volts", "Negative three volts"], "answer": 2, "why": "Reversing the order reverses the sign of a difference without changing its size."},
+        {"q": "Two batteries have equal open-circuit voltages. At the same supplied current, which will show the greater voltage drop?", "choices": ["The one with higher internal resistance", "The one with lower internal resistance", "Neither, because their open-circuit voltages match"], "answer": 0, "why": "At the same current, greater resistance inside a battery causes a larger internal drop."},
+        {"q": "A battery powers a lamp in a single loop. What happens just after the switch opens, in the simple battery model?", "choices": ["Current rises while terminal voltage falls", "Current stops while terminal voltage rises toward its open-circuit value", "Current stops and terminal voltage falls to zero"], "answer": 1, "why": "When the current stops, there is no longer a voltage drop from current flowing through the battery's internal resistance."}
+      ],
+      "howWeKnow": [
+        "A voltmeter's reading changes sign when the leads are swapped, showing that voltage depends on the order of the comparison.",
+        "Comparing meter readings with a battery idle and under load can reveal a voltage drop inside the battery."
+      ],
+      "openQuestion": "Which coatings best protect the connections inside batteries with solid charge-carrying layers through years of charging at high voltages?",
+      "sources": [
+        {"title": "Wikipedia: Voltage", "url": "https://en.wikipedia.org/wiki/Voltage"},
+        {"title": "OpenStax: Electric Potential Energy and Potential Difference", "url": "https://openstax.org/books/college-physics-2e/pages/19-1-electric-potential-energy-potential-difference"},
+        {"title": "OpenStax: Electromotive Force and Terminal Voltage", "url": "https://openstax.org/books/college-physics-2e/pages/21-2-electromotive-force-terminal-voltage"},
+        {"title": "Wikipedia: Solid-state battery", "url": "https://en.wikipedia.org/wiki/Solid-state_battery"},
+        {"title": "OpenStax: Resistors in Series and Parallel", "url": "https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel"}
+      ]
+    }
+  }
+}

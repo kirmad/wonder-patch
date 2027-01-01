@@ -1,0 +1,95 @@
+{
+  "digest": "e4bf3d8b7dc2bd68223480050c8faa538285ed7e44af066083c7c53bb3de5804",
+  "entries": {
+    "tonganosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Li and colleagues (2010): original Tonganosaurus description",
+          "url": "http://www.ivpp.cas.cn/cbw/gjzdwxb/xbwzxz/201009/P020100925377793406491.pdf"
+        },
+        {
+          "title": "Tonganosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Tonganosaurus"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "The precise fossil horizon and proposed late Early Jurassic age remain uncertain. Wikipedia reports conflicting positions within the Yimen Formation, so neither the age nor unusually early family membership is treated as securely established."
+      ],
+      "level1Differences": [
+        "Likely bone-name mix-up in Level 1 s2 and its shin-bone quiz: Li et al. describe a straight, robust humerus, meaning upper arm bone (pp. 191, 198). The tibia has a curved inner edge (p. 192). Revise the sentence, quiz, and matching glossary term to use the upper arm. Table 2 gives humerus 628 mm, tibia 562 mm, and femur 840 mm; the three-quarter ratio correctly used in Level 3 concerns the humerus, despite Wikipedia assigning it to the tibia."
+      ]
+    },
+    "tongnanlong": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Wei and colleagues (2025): original Tongnanlong description (Europe PMC full text)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12246415/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Added the burial sandstone and its wavy texture as the study's direct evidence for a lakeshore or shallow-lake setting; fish alone establish only regional water habitats.",
+        "Replaced the unreferenced older-grain explanation with the actual unresolved conflict between fossil correlations and zircon dates; revised the related reasoning question.",
+        "Improved identification-question distractors and retained only the independently read original study as the source for both levels.",
+        "Retained the supported 1.82-meter scapula and cautious 25-26 meter length estimate. Wei et al. give fibula-based estimates of 23-26 meters and scapula-based estimates of 24.5-28 meters."
+      ],
+      "uncertain": [
+        "Total length depends on reference-animal proportions rather than a complete skeleton; 25-26 meters is not a precise measured range.",
+        "Wei et al. favor Late Jurassic fossil comparisons but acknowledge Early Cretaceous zircon results. The date remains disputed.",
+        "Formation-wide aquatic fossils alone do not establish this individual's behavior. However, the study separately interprets its burial sandstone as a lakeshore to shallow-lake deposit, supporting Level 1's nearby-lake statement."
+      ],
+      "level1Differences": []
+    },
+    "traukutitan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Traukutitan (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Traukutitan"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible Level 3 distractors with competing interpretations of joint-shape evidence.",
+        "Retained the supported thirteen tail vertebrae, two femurs, partial articulation, flat posterior middle-tail joints, lowermost Bajo de la Carpa occurrence, Santonian assignment and 1993/2011 description history."
+      ],
+      "uncertain": [
+        "Closest titanosaur relationships remain tentative; the independently read account presents lognkosaur membership as possible, not established.",
+        "About 85 million years is an approximate expression of the Santonian assignment, not a direct date measured from this skeleton.",
+        "This independent check used the retrieved Wikipedia account rather than the primary description; no unread primary paper is cited."
+      ],
+      "level1Differences": []
+    },
+    "triunfosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Mannion and Carvalho (2026): Triunfosaurus re-evaluation, repository abstract",
+          "url": "https://discovery.ucl.ac.uk/id/eprint/10223599/"
+        },
+        {
+          "title": "Mannion and Carvalho (2026): accepted Triunfosaurus manuscript",
+          "url": "https://discovery.ucl.ac.uk/id/eprint/10223599/3/Mannion_Triunfosaurus%20MS_revised.pdf"
+        },
+        {
+          "title": "Triunfosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Triunfosaurus"
+        }
+      ],
+      "fixes": [
+        "Removed Level 2's outdated claim that the hip shape distinguishes the genus. The revised diagnosis on manuscript p. 4 uses three tail features, not the previously proposed hip traits.",
+        "Added concrete diagnostic examples in both levels: a bump on a forward tail-bone projection and, in Level 3, ridges on a bone beneath the tail.",
+        "Explained the somphospondylan grouping more plainly and added how changing trait weights yields different evolutionary placements.",
+        "Improved the classification and geographic-origin reasoning distractors, and cited the independently read accepted manuscript in both levels."
+      ],
+      "uncertain": [
+        "The accepted manuscript confirms a 576-character matrix. Equal-weight analyses place Triunfosaurus just outside Titanosauria, whereas reweighting places it in an early titanosaur branch; its membership remains unresolved.",
+        "Wikipedia's original hip-based diagnosis is superseded by the accepted manuscript. The manuscript supports association of the hip and tail remains using their proportions and discovery together.",
+        "The re-evaluation identifies geographic and temporal gaps in the fossil record, so neither Brazilian origin nor direct ancestry of titanosaurs is established.",
+        "Wikipedia describes a pollen-supported early Early Cretaceous age while allowing possible younger deposits; the content appropriately avoids a precise numerical age."
+      ],
+      "level1Differences": []
+    }
+  }
+}

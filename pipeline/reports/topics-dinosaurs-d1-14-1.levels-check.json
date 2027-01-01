@@ -1,0 +1,112 @@
+{
+  "digest": "15f4ce22251ea58688f36c6f5d5da8f1c48aabda75dd2c6314a0ed0a8a0c2cf0",
+  "entries": {
+    "arcusaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Arcusaurus (Wikipedia; independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Arcusaurus"
+        },
+        {
+          "title": "A new basal sauropodomorph dinosaur from the Early Jurassic of South Africa: Crossref publication record",
+          "url": "https://api.crossref.org/works/10.1080/02724634.2011.560626"
+        }
+      ],
+      "fixes": [
+        "Replaced the unreadable OpenAlex citation with the independently read Crossref publication record, accurately labeled as metadata rather than an abstract.",
+        "Changed the conditional 35-million-year fossil gap from an unsupported upper limit to an approximate estimate, matching Wikipedia's account of the disputed family tree.",
+        "Improved quiz distractors and distinguished evidence of at least two individuals from an exact population count; Wikipedia documents duplicate right nasal bones.",
+        "Checked the jaw shelves, four premaxillary teeth per side, 2006 collection, nearby scattered bones, and juvenile interpretation against the independently read article."
+      ],
+      "uncertain": [
+        "Wikipedia treats the site's Pliensbachian age as tentative and notes that conflicting anatomical features cast doubt on the proposed family-tree position.",
+        "Plant eating remains an inference from relatives, not a demonstrated food list; hypothetical tooth wear is not presented as an observed finding.",
+        "Level 1's approximately 15-centimeter juvenile skull estimate could not be independently corroborated from the accessible article. Crossref supplied no abstract, OpenAlex returned no usable text, and primary full-text hosts blocked access; this is a verification limit, not a demonstrated numerical error."
+      ],
+      "level1Differences": []
+    },
+    "asylosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Asylosaurus (Wikipedia; independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Asylosaurus"
+        },
+        {
+          "title": "Ballell, Rayfield and Benton (2020): Thecodontosaurus osteological redescription, accepted manuscript",
+          "url": "https://research-information.bris.ac.uk/ws/files/240841300/MS_Ballell_et_al_2020_JVP.pdf"
+        }
+      ],
+      "fixes": [
+        "Replaced the OpenAlex citation with the independently read University of Bristol manuscript.",
+        "Added the documented reasons for taxonomic doubt: damaged comparison crests and possible fossil distortion, rather than relying only on hypothetical variation within a species. The manuscript's Asylosaurus discussion identifies these limitations.",
+        "Made the trunk definition consistently exclude the head, neck, limbs, and tail, and explained associated skeletons as bones linked to individual animals.",
+        "Improved length-estimate distractors and connected the evidence summary to the 2020 reassessment.",
+        "Compared both levels with Level 1: the cave-fill wording, reduced outer fingers, approximate two-meter estimate, and disputed distinctness are compatible with the sources read."
+      ],
+      "uncertain": [
+        "The 2020 manuscript regards the genus as of highly questionable validity, not conclusively established as a separate species or synonym.",
+        "The two-meter length is a published reconstruction reported by Wikipedia, not a measurement of a complete skeleton.",
+        "Plant eating or mixed feeding remains uncertain because the name-bearing skeleton does not preserve jaws."
+      ],
+      "level1Differences": []
+    },
+    "blikanasaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Blikanasaurus (Wikipedia; independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Blikanasaurus"
+        },
+        {
+          "title": "Partial hindlimb of Blikanasaurus cromptoni: Crossref record of Galton and van Heerden's 1985 description",
+          "url": "https://api.crossref.org/works/10.1016/s0016-6995(85)80003-6"
+        },
+        {
+          "title": "Partial hindlimb of Blikanasaurus cromptoni: Elsevier article metadata",
+          "url": "https://api.elsevier.com/content/article/PII:S0016699585800036?httpAccept=text/xml"
+        }
+      ],
+      "fixes": [
+        "Revised the gait quiz to infer weight support without claiming that the foot establishes a particular walking style; Wikipedia presents quadrupedality as a hypothesis.",
+        "Made the diet and second-site quiz distractors more plausible while retaining a single best, correctly indexed answer.",
+        "Checked sauropodomorph classification, the partial lower hind limb, approximately 1965 discovery, Ladybrand metatarsal, and tentative ilium attribution against Wikipedia; publication metadata confirms the 1985 description."
+      ],
+      "uncertain": [
+        "The sparse hind-limb material does not settle walking style, food preferences, or whole-body proportions; the proposed ilium attribution remains unconfirmed.",
+        "Level 1's four-meter body estimate was not independently corroborated by the sources read. The accessible article supplies no total length, and the publisher API and Crossref supplied metadata rather than an anatomical abstract. The levels appropriately avoid repeating that numerical estimate; its omission does not demonstrate that Level 1 is wrong."
+      ],
+      "level1Differences": []
+    },
+    "efraasia": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Efraasia (Wikipedia; independently read through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Efraasia"
+        },
+        {
+          "title": "Yates (2003): The species taxonomy of the sauropodomorph dinosaurs from the Lowenstein Formation of Germany, Crossref abstract",
+          "url": "https://api.crossref.org/works/10.1111/j.0031-0239.2003.00301.x"
+        },
+        {
+          "title": "Marl (Wikipedia; independently read introductory extract through MediaWiki)",
+          "url": "https://en.wikipedia.org/wiki/Marl"
+        }
+      ],
+      "fixes": [
+        "Explained estimate in the Level 2 section and made possible food gripping conditional rather than claiming that this feeding behavior is established.",
+        "Reworded the finger-length comparison independently and simplified marl without introducing unexplained calcium-carbonate terminology; the separately read marl reference distinguishes the material from hardened marlstone.",
+        "Verified the 627-millimeter femur, approximately 6.5-meter inferred adult length, approximately 210-million-year age, quarry location, and six-meter overburden against Wikipedia.",
+        "Verified the two groups separated by Yates and the Efraasia minor and Plateosaurus gracilis assignments against the research abstract, which explicitly discusses skull, tooth, sacral, tail, and pelvic differences.",
+        "Compared Level 1's age, locality, juvenile skeletons, estimated adult size, and dedication to Eberhard Fraas with the independently read sources; no correction is established."
+      ],
+      "uncertain": [
+        "The femur length is a fossil measurement; total adult length is an extrapolation, not a complete-skeleton measurement.",
+        "The ability to walk on four limbs remains disputed, and forearm rotation is presented as an interpretation relevant to palm-down walking rather than a settled observation of gait."
+      ],
+      "level1Differences": []
+    }
+  }
+}

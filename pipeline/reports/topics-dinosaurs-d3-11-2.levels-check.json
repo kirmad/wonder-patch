@@ -1,0 +1,88 @@
+{
+  "digest": "8653f80474d0b680f7a37667d13451cce8f9ffe342e87bca8898dde643f072e5",
+  "entries": {
+    "hesperornithoides": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Hartman and colleagues (2019): A new paravian dinosaur from the Late Jurassic of North America supports a late acquisition of avian flight",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6626525/fullTextXML"
+        }
+      ],
+      "fixes": [],
+      "uncertain": [
+        "The 89-centimeter length is reconstructed, and the 2019 study's troodontid placement remains an analysis-dependent relationship.",
+        "The preserved crouch does not establish sleep; the wetland interpretation does not establish how much time the animal spent there."
+      ],
+      "level1Differences": []
+    },
+    "hulsanpes": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Cau and Madzia (2018): Redescription and affinities of Hulsanpes perlei (Dinosauria, Theropoda) from the Upper Cretaceous of Mongolia",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5978397/"
+        }
+      ],
+      "fixes": [
+        "Added an explicitly study-attributed raptor classification to Level 2, consistent with Cau and Madzia's placement within Dromaeosauridae.",
+        "Changed Level 2's four-centimeter foot-bone length from a measurement to an estimate; Table 1 marks the 39-millimeter metatarsal III value as estimated."
+      ],
+      "uncertain": [
+        "Cau and Madzia tentatively assign the fossil-bearing formation to the middle to later Campanian.",
+        "Immaturity is inferred from size and bone texture; adult size and actual running speed remain unknown.",
+        "The proposed stabilizing function of the flange is an anatomical inference, not a measured performance result for this animal."
+      ],
+      "level1Differences": []
+    },
+    "hypnovenator": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Kubota and colleagues (2024): Hypnovenator anatomy, resting posture and geological setting",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11272788/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Replaced finger-bone grooves with shallow hollows in both levels and updated the glossary and quiz wording; the description identifies paired shallow, subtriangular fossae on manual phalanx I-1.",
+        "Explained troodontids in plain words when introducing the family in each level."
+      ],
+      "uncertain": [
+        "The missing skull prevents testing head position, and the preserved posture cannot distinguish sleep from quiet rest.",
+        "The fossil bed has not been relocated; approximately 112 and 106 million years are surrounding-layer zircon constraints, not a direct fossil date.",
+        "The early troodontine placement and grouping with Gobivenator are results of the cited 2024 analysis."
+      ],
+      "level1Differences": [
+        "Revise Level 1 s1's 'grooves along one finger bone' to two shallow hollows near its base; Kubota and colleagues describe paired shallow, subtriangular fossae rather than lengthwise grooves."
+      ]
+    },
+    "imperobator": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Motta and colleagues (2025): Unenlagiid affinities for Imperobator antarcticus (Paraves: Theropoda): Paleobiogeographical implications, publisher abstract",
+          "url": "https://www.ameghiniana.org.ar/index.php/ameghiniana/article/view/3604"
+        },
+        {
+          "title": "Imperobator: discovery, anatomy, classification and paleoenvironment",
+          "url": "https://en.wikipedia.org/wiki/Imperobator"
+        },
+        {
+          "title": "Porfiri and colleagues (2024): Diuqin lechiguanae gen. et sp. nov., a new unenlagiine from Patagonia",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11177497/fullTextXML"
+        }
+      ],
+      "fixes": [
+        "Removed the specific toe-width comparison from both levels because it could not be independently substantiated in the accessible material; retained documented foot-shape comparisons and incomplete toe evidence."
+      ],
+      "uncertain": [
+        "The 2025 publisher abstract directly verifies the proposed unenlagiid placement, narrowed middle metatarsal, and 175-taxon, 850-character matrix; the full paper requires a subscription.",
+        "The two-to-three-meter body-length estimate and disputed ankle-bone identification were checked against the independently read Wikipedia synthesis, not the inaccessible full 2025 paper.",
+        "The incomplete skeleton leaves relationships and body size provisional; marine burial alone does not demonstrate aquatic habits."
+      ],
+      "level1Differences": [
+        "Review and specifically source Level 1 s1's unusually wide toe-bone claim before retaining it. Its anatomical identity and width comparison could not be independently verified; Motta and colleagues' accessible abstract instead supports the narrowed middle foot bone as relationship evidence. The toe-width claim is unverified, not demonstrated false."
+      ]
+    }
+  }
+}

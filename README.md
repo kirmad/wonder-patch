@@ -1,5 +1,7 @@
 # Wonder Patch
 
+**Visit: https://wonderpatch.org**
+
 An illustrated learning site for curious kids to explore by themselves: 503 animals and more than 2,000 topics in science, dinosaurs, plants, history, people, places, health, art and technology, in English and Spanish. It is a plain static site with no dependencies: HTML, CSS, JavaScript and local pictures.
 
 The articles were written with AI, then checked against sources by a second AI pass. No subject expert, teacher or native Spanish speaker has reviewed them, so mistakes are possible. If you find one, please open an issue.
@@ -106,6 +108,10 @@ node scripts/publish.mjs ../wonder-patch --message "What changed"
 ```
 
 This copies the finished site to a separate git folder, rebuilds and checks it there, then commits and pushes. Work in progress, old designs, and photos and videos still waiting for approval are left out.
+
+## Search engines
+
+The app keeps its pages behind `#`, which search engines ignore. When the site is deployed, `scripts/seo.mjs` also writes a plain page for every article, family, game, drawing activity and printable, plus `sitemap.xml`, `robots.txt` and `404.html`. New topics get a page automatically. A new game or printable needs a short description in `scripts/seo-words.mjs`; the deploy stops with a reminder if one is missing. To see the result locally, copy the site files to a folder and run `node scripts/seo.mjs <folder>`.
 
 ## Deploy to GitHub Pages
 

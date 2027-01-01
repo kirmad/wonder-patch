@@ -1,0 +1,110 @@
+{
+  "digest": "9d507bee3872d2a0e857503fec8b0a6f46eb4361ea0f2ce910181bacd705336d",
+  "entries": {
+    "gargoyleosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Pelvis of Gargoyleosaurus (Dinosauria: Ankylosauria) and the Origin and Evolution of the Ankylosaur Pelvis",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3828194/fullTextXML"
+        },
+        {
+          "title": "Gargoyleosaurus (Natural History Museum, London)",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/gargoyleosaurus.html"
+        },
+        {
+          "title": "Gargoyleosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Gargoyleosaurus"
+        }
+      ],
+      "fixes": [
+        "Distinguished the nearly horizontal upper hip bone from the stronger outward flare of later ankylosaurs; the pelvis paper explicitly reports little lateral flaring.",
+        "Aligned the Level 3 hip question and explanation with that distinction.",
+        "Added the independently read overview supporting skull bumps and the broad, classification-neutral term ankylosaur."
+      ],
+      "uncertain": [
+        "The pelvis paper interprets differences between the two neck-armor pieces as probably growth-related, not demonstrated growth stages; the open question retains this uncertainty.",
+        "The museum and Wikipedia give different numerical age ranges and length estimates. About 150 million years ago remains appropriately approximate; Level 1's 3-4 meter estimate spans their length estimates."
+      ],
+      "level1Differences": []
+    },
+    "gobisaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Gobisaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Gobisaurus"
+        },
+        {
+          "title": "The most basal ankylosaurine dinosaur from the Albian-Cenomanian of China, with implications for the evolution of the tail club",
+          "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5829254/unicode"
+        }
+      ],
+      "fixes": [
+        "Clarified the direction of the dating update: the overview reports a 2024 reassignment to the Early Cretaceous Miaogou Formation, whereas some older estimates favored the Late Cretaceous.",
+        "Replaced the inaccessible Europe PMC full-text citation with the independently read NCBI BioC version of the same skull-comparison paper. Its beak comparison supports the narrower-beak claim."
+      ],
+      "uncertain": [
+        "The overview records competing historical dates; the newer Early Cretaceous assignment is favored without claiming an exact numerical age.",
+        "Assigning the tail-bearing Zhongyuansaurus material to Gobisaurus remains disputed, so neither level treats its tail as a securely identified Gobisaurus tail."
+      ],
+      "level1Differences": [
+        "Update s4 and the When fact to note that newer work favors an Early Cretaceous age rather than presenting all age estimates as equally current. The independently read Gobisaurus overview attributes the Miaogou reassignment to Hao and colleagues (2024); an exact age remains uncertain."
+      ]
+    },
+    "hoplitosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Osteology of the armored Dinosauria in the United States National Museum, with special reference to the genus Stegosaurus (Gilmore, 1914; Hoplitosaurus description)",
+          "url": "https://archive.org/stream/osteologyofarmor00gilm/osteologyofarmor00gilm_djvu.txt"
+        },
+        {
+          "title": "Hoplitosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Hoplitosaurus"
+        }
+      ],
+      "fixes": [
+        "Qualified the tail-vertebra attribution in both levels and Level 2 howWeKnow. Gilmore rejected three of six nearby caudal vertebrae as too large for the individual and questioned the association of the other three.",
+        "Clarified that a complete Polacanthus-like hip shield is not preserved, rather than implying the living animal certainly lacked one.",
+        "Added the later rejection of synonymy with Polacanthus: the overview reports that some supposed similarities were widespread or caused by damage.",
+        "Replaced a misleading quiz distractor implying both dinosaur names referred to soldiers.",
+        "Verified the 33-centimeter armor height against Gilmore's 330-millimeter measurement."
+      ],
+      "uncertain": [
+        "Incomplete and damaged remains limit placement among ankylosaurs and reconstruction of armor positions.",
+        "Nearby tail bones are not securely attributable to the named individual; missing hip armor cannot establish its absence in life."
+      ],
+      "level1Differences": [
+        "Revise s5's unqualified statement that people found its tail bones. Gilmore's 1914 description, page 117, questions whether any of the associated caudal vertebrae belong to this individual. Say that nearby tail bones may belong, rather than treating the association as certain."
+      ]
+    },
+    "hungarosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Hungarosaurus (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Hungarosaurus"
+        },
+        {
+          "title": "Multi-proxy dentition analyses reveal niche partitioning between sympatric herbivorous dinosaurs",
+          "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC9718793/unicode"
+        }
+      ],
+      "fixes": [
+        "Added how swallowed grit can mark teeth, linking microwear to the evidence used for low browsing.",
+        "Replaced a generic limb-support sentence with the role of limb proportions in estimating feeding height.",
+        "Added backward lower-jaw movement during chewing, supported by the feeding study's description of a palinal powerstroke.",
+        "Replaced the inaccessible Europe PMC citation with the independently read NCBI BioC full text.",
+        "Confirmed the approximately one-meter maximum browsing height, 30-centimeter fossil bed, and 28 versus 58 percent crown-volume comparisons; retained their restriction to selected teeth."
+      ],
+      "uncertain": [
+        "The tooth study cannot uniquely distinguish softer vegetation from less intensive oral processing; both alternatives remain explicit.",
+        "Microwear is consistent with low browsing but does not identify particular plants; the original total and arrangement of armor pieces are not established by the recovered count."
+      ],
+      "level1Differences": [
+        "Qualify s3's claim that tooth marks suggest soft plants. The feeding study supports vegetation softer than Mochlodon's or less intensive chewing, not an unqualified soft-plant diet. Retain the cautious low-browsing inference and mention the alternative explanation."
+      ]
+    }
+  }
+}

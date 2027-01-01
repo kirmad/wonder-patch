@@ -1,0 +1,90 @@
+{
+  "digest": "6b046719fb64142e31be7ae48f59540488d4c26288519907e6b2f8bd549df1d1",
+  "entries": {
+    "nopcsaspondylus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "The lost fossil of the first discovered rebbachisaurid: reassessment of Nopcsaspondylus alarconensis (abstract via OpenAlex)",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1080/08912963.2025.2594006"
+        },
+        {
+          "title": "Nopcsaspondylus: discovery history and illustrated vertebra (Wikipedia)",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/html/Nopcsaspondylus"
+        }
+      ],
+      "fixes": [
+        "Replaced implausible quiz distractors with alternatives about locality, size, and fossil access; preserved answer positions. The reassessment supports family-level identification but not a distinct species."
+      ],
+      "uncertain": [
+        "The original vertebra is lost, so drawings cannot settle details they omit. The reassessment treats Nopcsaspondylus as a nomen dubium.",
+        "Retained only a broad Cretaceous age; the Wikipedia account and reassessment abstract give differing finer chronological context."
+      ],
+      "level1Differences": []
+    },
+    "notocolossus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A gigantic new dinosaur from Argentina and the evolution of the sauropod hind foot (Scientific Reports, full text via NCBI)",
+          "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC4725985/ascii"
+        }
+      ],
+      "fixes": [
+        "Clarified that the foot's short, thick metatarsals have similar lengths, rather than suggesting close packing alone explains its unusual structure. The paper proposes more even weight distribution.",
+        "Added the paper's qualification that blunt toe tips could reflect disease or injury rather than normal anatomy.",
+        "Aligned the compact glossary definition and foot quiz with the revised explanation; replaced an implausible mass-estimate distractor."
+      ],
+      "uncertain": [
+        "Weight distribution is a proposed functional interpretation, not a measured walking result.",
+        "The paper cannot exclude abnormal toe-tip anatomy, and the incomplete skeletons leave whole-body proportions and growth-related foot changes unresolved."
+      ],
+      "level1Differences": []
+    },
+    "nullotitan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Paleontological discoveries in the Chorrillo Formation (2019): discovery history, geological setting, fossil wood, and palynology",
+          "url": "https://revista.macn.gob.ar/index.php/RevMus/article/download/655/537"
+        },
+        {
+          "title": "Nullotitan: skeletal description, discovery, and competing family-tree results (Wikipedia extract)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Nullotitan&format=json"
+        }
+      ],
+      "fixes": [
+        "Corrected both levels: the fibula has an S-shaped curve viewed from the front or back, not specifically along its rear edge.",
+        "Replaced an independently unverified tail-hollow measurement and tendon interpretation with matched-position comparisons and the documented 45-centimeter neck-bone length.",
+        "Removed the unverified assertion that no duplicate bones occurred; retained the explicitly interpreted association of scattered remains.",
+        "Replaced an implausible glacier quiz distractor while retaining the source-supported explanation of the species name."
+      ],
+      "uncertain": [
+        "The original skeleton is incomplete and scattered; its estimated length and association should not be treated as direct whole-skeleton measurements.",
+        "Fossil wood and pollen establish regional vegetation, not Nullotitan's meals. Competing analyses leave its closest relatives unresolved."
+      ],
+      "level1Differences": []
+    },
+    "oceanotitan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "A new macronarian sauropod from the Upper Jurassic of Portugal (original description abstract via OpenAlex)",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1080/02724634.2019.1578782"
+        },
+        {
+          "title": "Oceanotitan: discovery, diagnostic anatomy, classification, and depositional setting (Wikipedia extract)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Oceanotitan&format=json"
+        }
+      ],
+      "fixes": [
+        "Replaced fin-shaped shoulders and seabed living as quiz distractors with alternatives about depositional setting and saltwater adaptations. The name refers to the modern Atlantic discovery locality."
+      ],
+      "uncertain": [
+        "The 2019 analyses agree on Titanosauriformes but differ on the narrower somphospondylan placement; the text explicitly presents those as historical results.",
+        "Only an incomplete skeleton is documented. Missing neck and skull material limit direct body-length and feeding reconstructions; river deposition does not establish a particular diet."
+      ],
+      "level1Differences": []
+    }
+  }
+}

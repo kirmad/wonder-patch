@@ -1,0 +1,98 @@
+{
+  "digest": "bcafcdeddb0b3324b131c74b7d0dd2bf9399028417cc22a1bb6476a0bf015f3b",
+  "entries": {
+    "compsosuchus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Novas, Agnolin, and Bandyopadhyay (2004): Cretaceous theropods from India, especially page 78 and figure 10",
+          "url": "https://revista.macn.gob.ar/index.php/RevMus/article/download/74/67"
+        },
+        {
+          "title": "Wikipedia API: Compsosuchus overview",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Compsosuchus"
+        }
+      ],
+      "fixes": [
+        "Clarified the fused first-neck-bone fragment in plain language and replaced an unsupported orientation claim with the documented limit of an isolated neck specimen.",
+        "Introduced centrum without an unexplained vertebra reference and attributed the narrower abelisaurid identification to the 2004 review.",
+        "Specified that the small air opening lies below and behind the side bump, as described on page 78; revised the matching quiz with anatomically plausible alternatives."
+      ],
+      "uncertain": [
+        "The 2004 review recognizes abelisaurid features but no distinguishing features supporting a separate species; the current overview uses the broader abelisauroid classification.",
+        "Diet is inferred from relationships, not demonstrated by teeth or feeding remains belonging to the neck specimen."
+      ],
+      "level1Differences": []
+    },
+    "cristatusaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Sales and Schultz (2017): Spinosaur taxonomy and evolution of craniodental features: Evidence from Brazil",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0187070"
+        },
+        {
+          "title": "Wikipedia API: Cristatusaurus overview",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Cristatusaurus"
+        },
+        {
+          "title": "Wikipedia MediaWiki extract: Cristatusaurus description and paleoecology",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Cristatusaurus&format=json"
+        }
+      ],
+      "fixes": [
+        "Corrected the palate comparison: Sales and Schultz describe a palate projecting below the tooth row in Cristatusaurus, whereas the Suchomimus palate is visible through breaks rather than below that row.",
+        "Revised howWeKnow to distinguish the observed palate difference from jaw slenderness, which the study says could reflect juvenile growth."
+      ],
+      "uncertain": [
+        "Sales and Schultz identify potentially meaningful differences but do not settle whether Cristatusaurus and Suchomimus represent separate kinds.",
+        "About 112 million years is an approximate age for the Elrhaz setting, not a direct date measured from these jaw pieces.",
+        "Gripping anatomy supports possible fish consumption, not an exclusive fish diet or a measured amount of time spent in water."
+      ],
+      "level1Differences": []
+    },
+    "dryptosauroides": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Novas, Agnolin, and Bandyopadhyay (2004): Cretaceous theropods from India, especially pages 67-69 and 81-82",
+          "url": "https://revista.macn.gob.ar/index.php/RevMus/article/download/74/67"
+        },
+        {
+          "title": "Wikipedia API: Dryptosauroides overview",
+          "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Dryptosauroides"
+        }
+      ],
+      "fixes": [
+        "Distinguished the review's broad abelisauroid placement from its comparison with an abelisaurid; defined abelisauroids at first use and in the glossary.",
+        "Defined vertebrae to include the bony tail and replaced a claim about hunting with the more limited meat-eating comparison supported by the fossils.",
+        "Revised Level 2 quiz alternatives to test anatomical comparisons, the need for a complete tail, and the difference between group membership and individual identity."
+      ],
+      "uncertain": [
+        "The review directly examined only GSI K20/609 among the six original vertebrae; its strongest firsthand comparison concerns that specimen.",
+        "The review identifies proximal tail vertebrae of an indeterminate abelisauroid and treats the name as doubtful; similarity to Ornithomimoides does not establish synonymy.",
+        "The large vertebrae suggest a large animal but do not provide a secure exact body length, mass, or direct dietary evidence."
+      ],
+      "level1Differences": []
+    },
+    "ornithomimoides": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Novas, Agnolin, and Bandyopadhyay (2004): Cretaceous theropods from India, especially pages 67-69 and 81-82",
+          "url": "https://revista.macn.gob.ar/index.php/RevMus/article/download/74/67"
+        }
+      ],
+      "fixes": [
+        "Clarified that the larger and smaller fossil sets received two species names, rather than suggesting that researchers merely sorted bones by size.",
+        "Replaced a definite hunting comparison with the supported, more limited comparison to meat-eating dinosaurs."
+      ],
+      "uncertain": [
+        "The review interprets the material as proximal tail bones of indeterminate abelisauroids and recognizes no features diagnosing a separate Ornithomimoides kind.",
+        "Growth and position along the tail are possible explanations to test, not demonstrated explanations for the differences between the named sets.",
+        "No connected skeleton links the tail material to feeding structures, so the dietary inference remains indirect."
+      ],
+      "level1Differences": []
+    }
+  }
+}

@@ -8,6 +8,7 @@
   const places = new Map();
   let waiting, current = null, byLink = true, first = true;
   W.go = hash => { byLink = true; if (location.hash === hash) route(); else location.hash = hash; };
+  const homeTitle = document.title;
   async function route(stay) {
     const turn = ++W.turn, back = !byLink && !first;
     byLink = false;
@@ -39,7 +40,7 @@
     clearTimeout(waiting); main.removeAttribute('aria-busy'); $('.route-loading')?.remove();
     W.shown = location.hash;
     current = location.hash;
-    document.title = title === 'Wonder Patch' ? title : `${title} | Wonder Patch`;
+    document.title = title === 'Wonder Patch' ? homeTitle : `${title} | Wonder Patch`;
     $$('.menu a').forEach(a => a.toggleAttribute('data-here', name === a.hash.slice(2) || (a.hash === '#/games' && /game/.test(name))));
     if (name !== 'search') search.value = ''; else if (search.value.trim() !== args[0]) search.value = args[0] || '';
     if (stay === true) return;

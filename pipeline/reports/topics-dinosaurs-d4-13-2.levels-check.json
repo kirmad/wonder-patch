@@ -1,0 +1,104 @@
+{
+  "digest": "a2b5732f20baa241798b8357781720e8c973cbf5e1e74e88ea1f91175f29670a",
+  "entries": {
+    "petrustitan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Petrustitan (Wikipedia article read through MediaWiki)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Petrustitan&format=json"
+        },
+        {
+          "title": "Revision of Romanian sauropod dinosaurs reveals high titanosaur diversity and body-size disparity on the latest Cretaceous Hateg Island (primary study abstract via Semantic Scholar)",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1080/14772019.2024.2441516?fields=title,abstract,openAccessPdf"
+        }
+      ],
+      "fixes": [
+        "Removed wording implying that the two lower-leg fossils necessarily represent one individual's leg. The reference identifies a left fibula lectotype and left tibia paralectotype sharing a catalogue number, which alone does not establish association.",
+        "Corrected the analysis description from groups or specimens to groups of animals: the primary abstract reports 152 taxa scored for 570 characters.",
+        "Replaced implausible quiz distractors and made the size-estimate question explicitly require excluding bones reassigned to Uriash."
+      ],
+      "uncertain": [
+        "Exact body length, maximum adult size, and specific food plants are not established by the name-bearing lower-leg material.",
+        "The primary abstract supports South American affinities and only partial contemporaneity among Hateg titanosaurs, not a directly observed migration route."
+      ],
+      "level1Differences": []
+    },
+    "phosphatotitan": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Phosphatotitan (Wikipedia article read through MediaWiki)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Phosphatotitan&format=json"
+        },
+        {
+          "title": "A titanosaurian sauropod with South American affinities from Morocco (original Diversity article, full-text XML)",
+          "url": "https://mdpi-res.com/d_attachment/diversity/diversity-18-00241/article_deploy/diversity-18-00241.xml"
+        }
+      ],
+      "fixes": [
+        "Specified that the size comparison measures the main body of a trunk vertebra, not the entire bone; the primary paper compares 15.9 centimeters with a 40-centimeter average in Patagotitan.",
+        "Clarified that cubed linear scaling assumes comparable body proportions and yields an estimate, adding the approximate kilogram equivalent of four metric tonnes. The paper's calculation gives approximately 3.5 to 4.3 tonnes.",
+        "Explained Maastrichtian at first use and qualified the fossil layer's date: the primary paper calls Lower Couche III probably late, but not latest, Maastrichtian and says its precise age is unknown.",
+        "Reworked the coastal-fossil quiz to distinguish burial setting from evidence of swimming or underwater feeding."
+      ],
+      "uncertain": [
+        "The inferred mass depends on scaling assumptions, and the partial skeleton has cracking and crushing documented in the description.",
+        "Island dwarfism remains a proposed explanation, not a demonstrated cause; the paper also considers environmental selection for smaller herbivores and uncertainty about Morocco's isolation.",
+        "The proposed relationship with South American titanosaurs does not by itself identify the timing or route of ancestral movement."
+      ],
+      "level1Differences": []
+    },
+    "phuwiangosaurus": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Phuwiangosaurus (Wikipedia article read through MediaWiki)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Phuwiangosaurus&format=json"
+        },
+        {
+          "title": "A new skeleton of Phuwiangosaurus sirindhornae from NE Thailand (primary study abstract via Crossref)",
+          "url": "https://api.crossref.org/works/10.1144/sp315.14"
+        },
+        {
+          "title": "Bone histology and its implications for the life history and growth of Phuwiangosaurus sirindhornae (primary study abstract via Crossref)",
+          "url": "https://api.crossref.org/works/10.1144/sp315.15"
+        }
+      ],
+      "fixes": [
+        "Replaced wording that neck bones grew longer toward the middle with an explicit comparison of their positions, avoiding confusion with growth through age.",
+        "Revised reconstruction and maturity quiz distractors to compare relevant evidence rather than impossible effects on rock age or measurability.",
+        "Independently confirmed the approximately 60-percent-complete subadult, unfused vertebral joins, and skull material in the skeleton-study abstract; confirmed the 38.5-to-112-centimeter thigh-bone sample in the histology abstract."
+      ],
+      "uncertain": [
+        "The known specimens do not establish maximum adult size; rock ages describe the deposits rather than individual lifespans.",
+        "The article describes uncertain relationships within titanosauriform sauropods. Both levels appropriately use the broader sauropod classification rather than presenting it as an unquestioned titanosaur.",
+        "Plant eating is supported by anatomy and relationships, but particular food plants are not identified."
+      ],
+      "level1Differences": []
+    },
+    "pilmatueia": {
+      "checked": true,
+      "sources": [
+        {
+          "title": "Pilmatueia (Wikipedia article read through MediaWiki)",
+          "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Pilmatueia&format=json"
+        },
+        {
+          "title": "Critical reappraisal of a putative dicraeosaurid sauropod dinosaur from the Middle Jurassic of Gondwana and a revised view of diplodocoid evolutionary relationships and biogeography (primary study abstract via Semantic Scholar)",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1080/14772019.2025.2550760?fields=title,abstract,openAccessPdf"
+        }
+      ],
+      "fixes": [
+        "Improved quiz distractors about air spaces, relationships, and fossil ages to address plausible inference errors.",
+        "Replaced the repetitive Level 3 bone-mass question with reasoning about regional evidence: neck chambers do not establish identical internal structures throughout the backbone.",
+        "Confirmed the named rear back bone, forked projections, neck pneumatic chambers, lack of typical openings in back-bone centra, Valanginian locality, and podocarp context against the independently read article."
+      ],
+      "uncertain": [
+        "Family placement remains disputed. The independently read Wikipedia synthesis describes the 2025 early-branching diplodocid result, possible mixed material, and uncertain attribution of skull evidence; the accessible primary abstract provides broader diplodocoid context but does not discuss Pilmatueia specifically.",
+        "Exact length, specific diet, and attribution of additional skull evidence remain uncertain; nearby podocarp fossils establish environmental presence rather than consumption."
+      ],
+      "level1Differences": []
+    }
+  }
+}
